@@ -61,6 +61,7 @@ flutter:
     - assets/segments/Minshawy_Murattal_128kbps/
     - assets/sounds/
     - assets/geo/
+    - assets/duas/
     - assets/commentary/
     - assets/fonts/OFL.txt
   fonts:

@@ -84,6 +84,8 @@ String suggestedMethod(String country) => switch (country.toUpperCase()) {
   'SG' || 'MY' || 'BN' => 'singapore',
   'RU' => 'russia',
   'PT' => 'portugal',
+  // closest to the London Unified Timetable
+  'GB' || 'IE' => 'moonsightingCommittee',
   'IR' => 'tehran',
   _ => 'muslimWorldLeague',
 };
@@ -94,7 +96,7 @@ PrayerDay prayerDay(int year, int month, int day, double lat, double lon, Prayer
   final p = _params(cfg.method);
   p.madhab = cfg.hanafi ? adhan.Madhab.hanafi : adhan.Madhab.shafi;
   p.highLatitudeRule = switch (cfg.highLat) {
-    HighLat.auto => lat.abs() > 48 ? adhan.HighLatitudeRule.seventhOfTheNight : adhan.HighLatitudeRule.middleOfTheNight,
+    HighLat.auto => lat.abs() > 48 ? adhan.HighLatitudeRule.twilightAngle : adhan.HighLatitudeRule.middleOfTheNight,
     HighLat.middleOfNight => adhan.HighLatitudeRule.middleOfTheNight,
     HighLat.seventhOfNight => adhan.HighLatitudeRule.seventhOfTheNight,
     HighLat.twilightAngle => adhan.HighLatitudeRule.twilightAngle,
