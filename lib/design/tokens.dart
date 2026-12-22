@@ -82,7 +82,7 @@ ThemeData buildTheme(BayanColors c, Brightness b, {required bool arabic}) {
   final fallback = arabic ? const ['Plus Jakarta Sans'] : const ['IBM Plex Sans Arabic'];
   TextStyle s(double size, double h, FontWeight w, {Color? color, double? sp}) => TextStyle(
     fontFamily: family, fontFamilyFallback: fallback, fontSize: size, height: arabic ? 1.55 : h / size,
-    fontWeight: w, color: color ?? c.ink, letterSpacing: arabic ? 0 : sp, leadingDistribution: TextLeadingDistribution.even,
+    fontWeight: w, color: color ?? c.ink, letterSpacing: arabic ? 0 : (sp ?? 0), leadingDistribution: TextLeadingDistribution.even,
   );
   final bold = arabic ? FontWeight.w700 : FontWeight.w700;
   final text = TextTheme(

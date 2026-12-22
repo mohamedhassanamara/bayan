@@ -144,7 +144,7 @@ class _SkyPainter extends CustomPainter {
 
   /// The text side stays clear: the arc crosses the far half of the sky.
   Offset _arc(double s, double w, double hz) {
-    final x = side == null ? .08 + .84 * s : .5 + .42 * s;
+    final x = side == null ? .08 + .84 * s : .66 + .26 * s;
     return Offset(w * (side == TextDirection.rtl ? 1 - x : x), hz * (.98 - .66 * math.sin(math.pi * s)));
   }
 

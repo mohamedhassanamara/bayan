@@ -31,7 +31,7 @@ import 'draft.dart';
 import 'word_sheets.dart';
 
 /// Larger ayahs get smaller tiles, so the board fits the screen.
-double boardSize(int words) => words > 24 ? 22 : (words > 12 ? 25 : 28);
+double boardSize(int words) => words > 24 ? 22 : (words > 12 ? 25 : (words > 8 ? 29 : 34));
 
 class StageTitle extends StatelessWidget {
   const StageTitle(this.title, this.help, {super.key});
@@ -106,7 +106,7 @@ class _MeaningState extends ConsumerState<MeaningStage> {
         SectionTitle(l.wordByWord),
         Directionality(
           textDirection: TextDirection.rtl,
-          child: Wrap(
+          child: SizedBox(width: double.infinity, child: Wrap(
             spacing: 6,
             runSpacing: 12,
             children: [
@@ -120,13 +120,13 @@ class _MeaningState extends ConsumerState<MeaningStage> {
                       mainAxisSize: MainAxisSize.min,
                       children: [
                         Text(words[i], style: verseStyle(context, 25, height: 1.8)),
-                        Text(card?.vocab.where((v) => v.word == i).firstOrNull?.meaning.of(context.isArabic) ?? info?[i].gloss ?? '', textAlign: TextAlign.center, maxLines: 3, overflow: TextOverflow.ellipsis, style: context.t.bodySmall),
+                        Text(card?.vocab.where((v) => v.word == i).firstOrNull?.meaning.of(context.isArabic) ?? info?[i].gloss ?? '', textDirection: context.isArabic ? TextDirection.rtl : TextDirection.ltr, textAlign: TextAlign.center, maxLines: 3, overflow: TextOverflow.ellipsis, style: context.t.bodySmall),
                       ],
                     ),
                   ),
                 ),
             ],
-          ),
+          )),
         ),
       ],
     );

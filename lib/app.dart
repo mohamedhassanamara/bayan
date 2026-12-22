@@ -1,3 +1,4 @@
+import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -27,7 +28,10 @@ class BayanShell extends ConsumerWidget {
       locale,
       (context, child) => VerseScope(
         guide: ref.watch(tajweedGuideProvider),
-        child: AnimatedSwitcher(duration: Motion.base, child: KeyedSubtree(key: ValueKey(Localizations.localeOf(context).languageCode), child: child!)),
+        child: AnnotatedRegion<SystemUiOverlayStyle>(
+          value: Theme.of(context).brightness == Brightness.dark ? SystemUiOverlayStyle.light : SystemUiOverlayStyle.dark,
+          child: AnimatedSwitcher(duration: Motion.base, child: KeyedSubtree(key: ValueKey(Localizations.localeOf(context).languageCode), child: child!)),
+        ),
       ),
     );
   }

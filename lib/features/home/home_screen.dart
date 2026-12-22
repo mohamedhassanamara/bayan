@@ -92,7 +92,7 @@ class _SkyHeader extends ConsumerWidget {
                   ),
                 ] else ...[
                   Text(context.l.setCityTitle, style: context.t.displayMedium!.copyWith(color: ink)),
-                  Text(context.l.setCityBody, style: context.t.titleMedium!.copyWith(color: ink, fontWeight: FontWeight.w600)),
+                  SizedBox(width: MediaQuery.sizeOf(context).width * .56, child: Text(context.l.setCityBody, style: context.t.titleMedium!.copyWith(color: ink, fontWeight: FontWeight.w600))),
                 ],
               ],
             ),
@@ -127,7 +127,8 @@ class _NextAction extends ConsumerWidget {
     };
     return AnimatedContainer(
       duration: context.motion(const Duration(milliseconds: 900)),
-      decoration: BoxDecoration(color: ground, borderRadius: const BorderRadius.vertical(bottom: Radius.circular(Gap.sheet))),
+      // the shadow closes the hairline between the two slivers
+      decoration: BoxDecoration(color: ground, borderRadius: const BorderRadius.vertical(bottom: Radius.circular(Gap.sheet)), boxShadow: [BoxShadow(color: ground, offset: const Offset(0, -1.5))]),
       padding: const EdgeInsets.fromLTRB(20, 2, 20, 20),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,

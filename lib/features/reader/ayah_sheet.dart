@@ -115,7 +115,7 @@ class _AyahSheetState extends ConsumerState<_AyahSheet> {
                   onTap: () => showWordSheet(context, r, i),
                   child: ConstrainedBox(
                     constraints: const BoxConstraints(minWidth: 56, maxWidth: 140),
-                    child: Column(children: [Text(words[i], style: verseStyle(context, 23, height: 1.8)), Text(info?[i].gloss ?? '', textAlign: TextAlign.center, maxLines: 2, style: context.t.bodySmall)]),
+                    child: Column(children: [Text(words[i], style: verseStyle(context, 23, height: 1.8)), Text(info?[i].gloss ?? '', textDirection: TextDirection.ltr, textAlign: TextAlign.center, maxLines: 2, style: context.t.bodySmall)]),
                   ),
                 ),
             ],

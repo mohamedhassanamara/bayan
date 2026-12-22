@@ -226,12 +226,15 @@ class TreePainter extends CustomPainter {
   void _olives(Canvas canvas) {
     final n = slots.length;
     final r = oliveRadius(n);
+    final leaves = foliage(surah, mastery);
     for (var i = 0; i < n; i++) {
       final (x, y) = olivePosition(surah, i, n);
       final s = states[i];
       final o = Offset(x, y);
       if (s.learned == 0) {
-        if (!simple) canvas.drawCircle(o, r * .32, Paint()..color = colors.leafDark.withValues(alpha: .55));
+        // a bud needs a leaf to sit on: the canopy grows out to meet the rest
+        final held = leaves.any((l) => math.pow((x - l.cx) / (l.r * 1.05), 2) + math.pow((y - l.cy) / (l.r * .75), 2) < 1);
+        if (!simple && held) canvas.drawCircle(o, r * .32, Paint()..color = colors.leafDark.withValues(alpha: .55));
         continue;
       }
       var scale = 1.0, glint = 0.0;
