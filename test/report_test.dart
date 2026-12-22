@@ -10,6 +10,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:package_info_plus/package_info_plus.dart';
 
 import 'support/harness.dart';
 
@@ -87,6 +88,7 @@ void main() {
       });
     }
     testWidgets('prefilled report is saved and gets a number', (tester) async {
+      PackageInfo.setMockInitialValues(appName: 'Bayan', packageName: 'app.bayan.bayan', version: '1.2.3', buildNumber: '4', buildSignature: '');
       final app = await pumpLook(tester, const Look('tall', size: Size(390, 2600)), () => const ReportScreen(ayah: (surah: 114, ayah: 4), field: ReportField.commentary));
       await tester.tap(find.text('What this ayah says'));
       await settle(tester, 2);
@@ -99,7 +101,7 @@ void main() {
       expect(find.textContaining('B-'), findsOneWidget);
       expect(find.textContaining('not connected to our report inbox'), findsOneWidget);
       final row = await tester.runAsync(() => app.db.select(app.db.reportRows).getSingle());
-      expect(jsonDecode(row!.payload), containsPair('part', 'theme'));
+      expect(jsonDecode(row!.payload), allOf(containsPair('part', 'theme'), containsPair('app', '1.2.3 (4)')));
       await shoot(tester, 'report_sent');
     });
     testWidgets('from nothing: choose an ayah, then a field', (tester) async {

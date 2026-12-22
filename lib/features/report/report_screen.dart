@@ -58,9 +58,11 @@ class _ReportState extends ConsumerState<ReportScreen> {
   }
 
   Future<void> _send() async {
-    final l = context.l;
+    final l = context.l, lang = context.isArabic ? 'ar' : 'en';
+    final version = await ref.read(versionProvider.future).catchError((_) => '');
+    if (!mounted) return;
     final r = Report(
-      ref: newReference(), created: ref.read(nowProvider)(), lang: context.isArabic ? 'ar' : 'en', app: ref.read(versionProvider).value ?? '', content: ref.read(contentVersionProvider),
+      ref: newReference(), created: ref.read(nowProvider)(), lang: lang, app: version, content: ref.read(contentVersionProvider),
       text: _text.text.trim(), surah: _app ? null : _r!.surah, ayah: _app ? null : _r!.ayah, field: _app ? null : _field, part: _app ? null : _part,
       fix: _fix.text.trim(), source: _source.text.trim(), contact: _contact.text.trim(),
     );
