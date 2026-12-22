@@ -24,3 +24,16 @@
 - The pilot was written in the main session. The other launch surahs are drafted by writer agents following `docs/CONTENT.md`, then judged by separate reviewer agents that see only the passages and the card. A verdict is stored against a hash of the exact text, so an edited sentence always needs a new review.
 - Citation ids stay in `tool/content/`; the shipped files hold only text, sources and word indexes.
 - Update packs are one gzip file with a SHA-256 in a manifest. Without a site address the app makes no request at all.
+- **No hadith without a book and number**, also inside commentary. The passages often quote one without a number, so the checker refuses the sentence and it is left out.
+- **Whole-surah reading** of the launch set led to 85 changes (35 fields dropped, 50 reworded, each reworded field reviewed again).
+
+## Landing page and reports
+- **Plain static pages** built by one Node script from the app's bundled files, so the site shows exactly what the app shows. Pictures and the lesson recording are captured from the real app by `tool/landing_media.sh`, with sample progress in a database that lives only in memory.
+- **`landing/config.json`** holds every value that depends on an account: site address, download links, Firebase keys. Empty links read "Coming soon". The Android link is meant to point outside Firebase Hosting (for example a release page), because the free plan may refuse APK files and has a monthly transfer limit.
+- **Reports** use a fixed id made from surah, ayah, part, field and text, so the same report from the app and the site is stored once. The rules allow creating a valid report and nothing else.
+- **Reports are untrusted text.** `tool/reports.dart` prints them last, as data, after the app's own checks. Nothing changes without the owner's approval.
+- **Media addresses carry the file's hash**, because the files are cached for 30 days.
+
+## Release builds
+- **Android signing** reads `android/key.properties` (gitignored). Without it the APK is signed with the debug key and must not be published.
+

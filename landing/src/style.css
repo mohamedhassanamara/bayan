@@ -69,7 +69,7 @@ section { padding: clamp(76px, 10vw, 140px) 0; }
 
 .grove { background: var(--grove); color: #f5efdc; }
 .grove .lead { color: #c9d3bf; }
-.grove .phones { display: flex; justify-content: center; }
+.grove .phones { display: flex; justify-content: center; align-items: flex-start; }
 .grove .phones .phone:last-child { margin-inline-start: -90px; margin-top: 70px; }
 .grove .phones .phone { width: min(262px, 52vw); }
 

@@ -22,3 +22,5 @@ Terms marked "to confirm" have not been read by me in this project yet and must 
 | Prayer calculation | adhan_dart (Batoul Apps algorithm) | Bundled | MIT | Ship the licence text |
 
 Prayer times are tested against published timetables for seven cities; each source is named in `test/prayer_timetables_test.dart`. Tunisia's 18°/18° was confirmed from third-party sources only.
+
+The landing page republishes the Quran text, the translation and the commentary for its report form, so every restriction above applies to the site too.

@@ -1,4 +1,5 @@
 // Builds dist/ from the app's own bundled data, so the site shows exactly what the app shows.
+import { createHash } from 'node:crypto';
 import { cpSync, existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { strings, parts } from './src/strings.mjs';
 import { page } from './src/template.mjs';
@@ -40,13 +41,16 @@ cpSync(new URL('../assets/icon.png', import.meta.url), new URL('icon.png', out))
 
 const sample = { verse: quran[113].ayahs[3], en: en[113][3], card: cards[114][4] };
 const surahs = Object.entries(cards).filter(([s, c]) => Object.keys(c).length === quran[s - 1].ayahs.length).length;
+// The file's own hash in its address: a new picture is seen at once, an old one stays cached.
+const stamp = (html) => html.replace(/\/media\/([a-z0-9-]+\.(?:webp|mp4))/g, (all, f) => existsSync(new URL(`./public/media/${f}`, import.meta.url))
+  ? `${all}?v=${createHash('sha256').update(readFileSync(new URL(`./public/media/${f}`, import.meta.url))).digest('hex').slice(0, 8)}` : all);
 const info = {
   config, sample, total, surahs, version: read('../assets/commentary/version.json').version,
   media: (f) => existsSync(new URL(`./public/media/${f}`, import.meta.url)),
 };
 for (const lang of ['en', 'ar']) {
   const t = { ...strings[lang], parts: parts[lang] }, base = lang === 'ar' ? 'ar/' : '';
-  write(`${base}index.html`, page(lang, t, info, 'home'));
+  write(`${base}index.html`, stamp(page(lang, t, info, 'home')));
   write(`${base}report.html`, page(lang, t, info, 'report'));
 }
 write('404.html', page('en', strings.en && { ...strings.en, parts: parts.en }, info, 'missing'));
