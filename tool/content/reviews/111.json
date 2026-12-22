@@ -131,5 +131,22 @@
  "5.theme.-66c88637cd05f1d2": {
   "verdict": "supported",
   "id": "M1"
+ },
+ "1.theme.-590055d67af64b57": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "4.theme.1410c7f56e12c6da": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "Throwing thorns is stated as plain fact, but the passages give it as one of several explanations of \"carrier of firewood\" (B1 and K6, against gossip in B2 and K5), and this card's own note says only \"some said\". That gives a disputed point as settled and contradicts the note. Fix, citing N1, K2, S1: \"His wife will enter the Fire too. She supported him in his disbelief and did all she could to harm the Prophet, peace be upon him.\" / \"ستدخل زوجته النار معه، فقد كانت عونا له على كفره، وتسعى بكل ما تقدر عليه في أذية النبي صلى الله عليه وسلم.\""
+ },
+ "4.note.-53b18122bfc46f7c": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "4.theme.64a8fb2dfa7a70d3": {
+  "verdict": "supported",
+  "id": "K2"
  }
 }

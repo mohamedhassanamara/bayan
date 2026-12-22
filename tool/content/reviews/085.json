@@ -510,5 +510,21 @@
  "19.note.-5c0c94c3a2e1572a": {
   "verdict": "supported",
   "id": "S1"
+ },
+ "6.reflection.-1cc2ff1929e1d61": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "9.vocab2.-3f655ba433853825": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "12.note.3fd4e2aeeaca8fa5": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "17.theme.-77b3e5f3906c07f4": {
+  "verdict": "supported",
+  "id": "T3"
  }
 }

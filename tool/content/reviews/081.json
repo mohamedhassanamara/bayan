@@ -685,5 +685,13 @@
  "26.note.-798064b174d48978": {
   "verdict": "supported",
   "id": "B1"
+ },
+ "15.note.-93bcd111c69200a": {
+  "verdict": "supported",
+  "id": "T9"
+ },
+ "20.reflection.-5d4c533ea4402a24": {
+  "verdict": "follows",
+  "id": ""
  }
 }

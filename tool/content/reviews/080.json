@@ -955,5 +955,13 @@
  "35.note.-57daa163fe1c5b4d": {
   "verdict": "supported",
   "id": "K3"
+ },
+ "1.note.-16dc85d9e2f68cd8": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "42.reflection.3924f87c5a7fc423": {
+  "verdict": "follows",
+  "id": ""
  }
 }

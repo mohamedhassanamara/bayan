@@ -810,5 +810,33 @@
  "21.vocab2.-78aa049bbebcb8ad": {
   "verdict": "supported",
   "id": "K1"
+ },
+ "7.note.533988161a8e20e1": {
+  "verdict": "supported",
+  "id": "K4"
+ },
+ "16.action.-13b8efd07ca7d836": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "17.theme.-fa89ca53defa30e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "18.theme.-58c25ac57367432c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "19.theme.0d3ad99928e9b344": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "20.theme.-37470e34617cb59a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "21.theme.-f272692bdcbf7ac": {
+  "verdict": "supported",
+  "id": "N2"
  }
 }

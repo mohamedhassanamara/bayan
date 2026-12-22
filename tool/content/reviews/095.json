@@ -261,5 +261,13 @@
  "4.theme.23886b5dd3888761": {
   "verdict": "supported",
   "id": "M1"
+ },
+ "3.similar.-fd0109c637f6899": {
+  "verdict": "supported",
+  "id": "T7"
+ },
+ "5.note.-15ccb6c9783f1810": {
+  "verdict": "supported",
+  "id": "S1"
  }
 }

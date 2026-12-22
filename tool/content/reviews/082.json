@@ -439,5 +439,9 @@
  "18.reflection.3fb214be697a7a4e": {
   "verdict": "follows",
   "id": ""
+ },
+ "17.note.-5c3de3b756c7779b": {
+  "verdict": "supported",
+  "id": "T1"
  }
 }

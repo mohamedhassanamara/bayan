@@ -93,5 +93,18 @@
  "1.vocab4.20d7ffe0cd07e316": {
   "verdict": "supported",
   "id": "M1"
+ },
+ "1.theme.53fbf6922642f16c": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "3.note.21760aaa07bbe4fe": {
+  "verdict": "partly",
+  "id": "B7",
+  "why": "B7 says the Prophet knew it. The card uses bare pronouns (\"he understood ... his death\", \"إنه علم ... بقرب وفاته\") right after naming Ibn Abbas, so both languages, the Arabic especially, can read as Ibn Abbas learning of his own death. Fix: \"Ibn Abbas said that the Prophet, peace be upon him, understood from this surah that his own death was near.\" / \"وقال ابن عباس إن النبي صلى الله عليه وسلم علم من هذه السورة بقرب أجله.\""
+ },
+ "3.note.-322ff7c0cfdfada0": {
+  "verdict": "supported",
+  "id": "M1"
  }
 }

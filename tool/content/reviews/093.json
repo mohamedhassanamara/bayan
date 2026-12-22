@@ -303,5 +303,17 @@
  "5.prayer.-d8eaa656cab9ee3": {
   "verdict": "follows",
   "id": ""
+ },
+ "2.similar.-670a738b6e5b559": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "3.theme.76e23570c94bc407": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "7.similar.0491eb8f7b42ee2d": {
+  "verdict": "supported",
+  "id": "K1"
  }
 }

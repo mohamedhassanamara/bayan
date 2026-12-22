@@ -817,5 +817,25 @@
   "verdict": "partly",
   "id": "N1",
   "why": "Both parts are in M1 and N1, but the object of the looking is disputed and the card gives the bliss as settled. B1 and T1 say they look at the disbelievers in the Fire. Unless another field of this card already says so, attribute it. Fix EN: 'On adorned couches they look. One explanation: at the bliss Allah has given them, and among the greatest of it is looking at His noble Face. Another: at the disbelievers in the Fire.' AR: 'على السرر المزينة ينظرون. قيل: إلى ما أعطاهم الله من النعيم، ومن أعظمه النظر إلى وجهه الكريم. وقيل: إلى الكفار وهم في النار.' Add B1 or T1 to the cites."
+ },
+ "1.similar.7a174efa68be8dc9": {
+  "verdict": "supported",
+  "id": "B5"
+ },
+ "19.theme.-1d010689aaf18fb1": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "24.reflection.-24b576b30a309590": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "35.theme.1fdd33e7207a159b": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "35.note.6443b8cf9d21b98c": {
+  "verdict": "supported",
+  "id": "K1"
  }
 }

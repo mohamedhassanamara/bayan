@@ -1018,5 +1018,13 @@
  "44.similar.2ed438ba83c81d80": {
   "verdict": "supported",
   "id": "S1"
+ },
+ "25.note.-21d48171b6911943": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "41.reflection.1e2fecda8bd822a5": {
+  "verdict": "follows",
+  "id": ""
  }
 }

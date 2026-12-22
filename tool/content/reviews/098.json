@@ -209,5 +209,13 @@
  "4.note.-40e5457689893fe1": {
   "verdict": "supported",
   "id": "N1"
+ },
+ "4.similar.-447132cdfa44eb03": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "5.similar.-a8b00b9ce5aa79f": {
+  "verdict": "supported",
+  "id": "K2"
  }
 }

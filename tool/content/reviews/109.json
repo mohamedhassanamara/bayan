@@ -147,5 +147,17 @@
  "6.theme.0968337af4dd0e65": {
   "verdict": "supported",
   "id": "M1"
+ },
+ "1.theme.1726233cd856fe4e": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "2.theme.725c2fc84210723f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "6.similar.76231eb3f7e63dbd": {
+  "verdict": "supported",
+  "id": "K1"
  }
 }

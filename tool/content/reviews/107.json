@@ -194,5 +194,13 @@
   "verdict": "partly",
   "id": "M1",
   "why": "The languages differ: English means the repayment that happens on Judgement Day, as in M1; the Arabic says the meaning here is the Day itself 'and what is in it of the two', which is also awkward. Fix AR: 'الدين: الجزاء والحساب، والمراد هنا الجزاء يوم القيامة'; EN: 'repayment and reckoning; here, the repayment on Judgement Day'."
+ },
+ "1.vocab3.-bc2341452c769ce": {
+  "verdict": "supported",
+  "id": "B5"
+ },
+ "4.reflection.3e25cc0ecc2f5d18": {
+  "verdict": "follows",
+  "id": ""
  }
 }

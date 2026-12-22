@@ -140,5 +140,13 @@
  "5.vocab1.-728b9655923ee1c9": {
   "verdict": "supported",
   "id": "M1"
+ },
+ "1.note.-758d2924789e0ce5": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "5.note.-551df84ee777720c": {
+  "verdict": "supported",
+  "id": "S1"
  }
 }

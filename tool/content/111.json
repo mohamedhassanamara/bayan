@@ -137,10 +137,11 @@
  },
  "4": {
   "theme": {
-   "en": "His wife will enter the Fire too. She supported him in his disbelief, and she used to throw thorns in the path of the Prophet, peace be upon him, to harm him.",
-   "ar": "ستدخل زوجته النار معه، فقد كانت عونا له على كفره، وكانت تلقي الشوك في طريق النبي صلى الله عليه وسلم لتؤذيه.",
+   "en": "His wife will enter the Fire too. She supported him in his disbelief and in harming the Prophet, peace be upon him.",
+   "ar": "ستدخل زوجته النار معه، فقد كانت عونا له على كفره وعلى أذى النبي صلى الله عليه وسلم.",
    "src": [
-    "N1",
+    "M1",
+    "S1",
     "K2"
    ]
   },
