@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "version": 1,
- "file": "pack-1.json.gz",
- "sha256": "e9474223f381df32cfdc1d3d8febda5b12708755cee3d21ba88805ad41597461",
- "files": 0
+ "version": 2,
+ "file": "pack-2.json.gz",
+ "sha256": "d3947152a1bd4fdbe6d283b60222ff28db6103869b59d6c6b1a60b783fcbcdda",
+ "files": 39
 }

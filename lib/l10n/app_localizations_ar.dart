@@ -55,7 +55,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get undo => 'تراجع';
 
   @override
-  String get skip => 'تخطٍّ';
+  String get skip => 'تخطي';
 
   @override
   String get continueLabel => 'متابعة';

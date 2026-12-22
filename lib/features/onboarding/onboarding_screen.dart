@@ -119,7 +119,7 @@ class _OnboardingState extends ConsumerState<OnboardingScreen> {
                                       ),
                                       Pressable(
                                         onTap: () => _to(_i == 0 ? last : _i + 1),
-                                        child: SizedBox(height: 48, child: Center(child: Padding(padding: const EdgeInsets.symmetric(horizontal: 8), child: Text(l.skip, textScaler: MediaQuery.textScalerOf(context).clamp(maxScaleFactor: 1.3), style: context.t.labelLarge)))),
+                                        child: SizedBox(height: 48, child: Center(child: Padding(padding: const EdgeInsets.symmetric(horizontal: 14), child: Text(l.skip, textScaler: MediaQuery.textScalerOf(context).clamp(maxScaleFactor: 1.3), style: context.t.labelLarge)))),
                                       ),
                                     ],
                                   ),
