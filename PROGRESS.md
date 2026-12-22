@@ -1,6 +1,6 @@
 # Progress
 
-**Next action:** Phase 5, step 5.1 (content tool, checks, ledger). Phase 4 only waits for the owner's yes.
+**Next action:** Phase 8, next unit from `dart run tool/content.dart next`. Phase 4 only waits for the owner's yes.
 
 ## Phase 0: migrate
 - [x] 0.1 Audit of the web project
@@ -23,7 +23,7 @@
 - [x] 2.4 Reviews  - [x] 2.5 Placement test  - [x] 2.6 Audio (background, downloads)
 - [x] 2.7 Read mode  - [x] 2.8 Garden  - [x] 2.9 Tajweed academy
 - [x] 2.10 Settings, export/import  - [x] 2.11 Onboarding
-- [ ] The Report button points at `/report`, built with phase 7
+- [x] The Report button opens the report form
 
 ## Phase 3: daily tools
 - [x] 3.1 Prayer times  - [x] 3.2 Qibla  - [x] 3.3 Tasbih  - [x] 3.4 Duaa  - [x] 3.5 Reminders  - [x] 3.6 Widgets
@@ -35,8 +35,21 @@
 - [ ] waiting for the owner's yes: the folder also holds Firebase config for another app, benchmark data and feed backups. Then delete only `_legacy_web/`
 
 ## Phase 5: content engine
-- [ ] 5.1 Tool, checks, ledger  - [ ] 5.2 Pilot (1, 112, 113, 114, 67:1-5)  - [ ] 5.3 Surahs 111 to 78  - [ ] 5.4 Content packs
+- [x] 5.1 Tool, checks, ledger  - [x] 5.2 Pilot (1, 112, 113, 114, 67:1-5)  - [x] 5.3 Surahs 111 to 78  - [x] 5.4 Content packs
+- [x] Whole-surah reading of 1, 67:1-5 and 78 to 114; `docs/content/N.md` for each
 
 ## Phase 6: full test pass
+- [x] Unit, widget and screenshot tests; names, tap sizes and contrast checked on every screen (light, dark, both languages)
+- [x] End-to-end test: iOS simulator, Android emulator, Android in airplane mode
+- [x] Release APK (debug key) and release iOS build (unsigned)
+- [x] Release app walked as a new user on Android: status bar icons fixed
+- [ ] Not possible here: real phones (qibla, sounds by ear, signing), see the README and `docs/RELEASE.md`
+
 ## Phase 7: landing page and reports
+- [x] Site in both languages with real captures, report form, rules tested in the emulator, `tool/reports.dart`
+- [x] `docs/RELEASE.md` with the deploy commands. Nothing is deployed
+
 ## Phase 8: remaining content (77 back to 2)
+Per unit (`dart run tool/content.dart next`): write from passages, `check` clean, `packet`, a fresh reviewer writes `tool/cache/review/<unit>.json`, `record`, fix at most twice or `drop`, whole-surah reading, `finish`, commit. New long surahs need their folder under `assets:` in `pubspec.yaml`. Then `dart run tool/build_pack.dart --bump` and rebuild the site.
+- [ ] 67:6 to 77 in progress
+- [ ] 66 back to 2
