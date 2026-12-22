@@ -1918,6 +1918,318 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Tanzil · Bayan'**
   String get credits;
+
+  /// No description provided for @gardenTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Garden'**
+  String get gardenTitle;
+
+  /// No description provided for @gardenEmptyTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Your first tree is waiting'**
+  String get gardenEmptyTitle;
+
+  /// No description provided for @gardenEmptyBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Every ayah you learn becomes an olive on its surah\'s tree.'**
+  String get gardenEmptyBody;
+
+  /// No description provided for @orchardTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'The orchard'**
+  String get orchardTitle;
+
+  /// No description provided for @orchardCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{n, plural, =0{114 trees to grow} =1{1 tree growing} other{{n} trees growing}}'**
+  String orchardCount(int n);
+
+  /// No description provided for @masteredOf.
+  ///
+  /// In en, this message translates to:
+  /// **'{n} of {m} mastered'**
+  String masteredOf(int n, int m);
+
+  /// No description provided for @treeHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Tap an olive to see its ayah.'**
+  String get treeHint;
+
+  /// No description provided for @growTree.
+  ///
+  /// In en, this message translates to:
+  /// **'Tend this tree'**
+  String get growTree;
+
+  /// No description provided for @oliveEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'Not learned yet'**
+  String get oliveEmpty;
+
+  /// No description provided for @oliveLearned.
+  ///
+  /// In en, this message translates to:
+  /// **'Learned'**
+  String get oliveLearned;
+
+  /// No description provided for @oliveMastered.
+  ///
+  /// In en, this message translates to:
+  /// **'Mastered'**
+  String get oliveMastered;
+
+  /// No description provided for @oliveNext.
+  ///
+  /// In en, this message translates to:
+  /// **'Review {date}'**
+  String oliveNext(String date);
+
+  /// No description provided for @oliveLast.
+  ///
+  /// In en, this message translates to:
+  /// **'Last reviewed {date}'**
+  String oliveLast(String date);
+
+  /// No description provided for @learnThis.
+  ///
+  /// In en, this message translates to:
+  /// **'Learn this ayah'**
+  String get learnThis;
+
+  /// No description provided for @statsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Your journey'**
+  String get statsTitle;
+
+  /// No description provided for @statsStreakBest.
+  ///
+  /// In en, this message translates to:
+  /// **'Longest: {n}'**
+  String statsStreakBest(int n);
+
+  /// No description provided for @statsRest.
+  ///
+  /// In en, this message translates to:
+  /// **'A missed day is a rest day. You have {n} left in these two weeks.'**
+  String statsRest(int n);
+
+  /// No description provided for @statsLast4.
+  ///
+  /// In en, this message translates to:
+  /// **'The last 4 weeks'**
+  String get statsLast4;
+
+  /// No description provided for @legendDone.
+  ///
+  /// In en, this message translates to:
+  /// **'Practised'**
+  String get legendDone;
+
+  /// No description provided for @legendRest.
+  ///
+  /// In en, this message translates to:
+  /// **'Rest'**
+  String get legendRest;
+
+  /// No description provided for @legendExcused.
+  ///
+  /// In en, this message translates to:
+  /// **'Excused'**
+  String get legendExcused;
+
+  /// No description provided for @excusedTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Excused days'**
+  String get excusedTitle;
+
+  /// No description provided for @excusedBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Tap a day to excuse it. Your streak waits for you, and you never need to say why.'**
+  String get excusedBody;
+
+  /// No description provided for @excusedToday.
+  ///
+  /// In en, this message translates to:
+  /// **'Excuse today'**
+  String get excusedToday;
+
+  /// No description provided for @statsLevel.
+  ///
+  /// In en, this message translates to:
+  /// **'Level {n}'**
+  String statsLevel(int n);
+
+  /// No description provided for @statsToNext.
+  ///
+  /// In en, this message translates to:
+  /// **'{n} Nur to the next level'**
+  String statsToNext(int n);
+
+  /// No description provided for @statsAyahs.
+  ///
+  /// In en, this message translates to:
+  /// **'Ayahs learned'**
+  String get statsAyahs;
+
+  /// No description provided for @statsMastered.
+  ///
+  /// In en, this message translates to:
+  /// **'Mastered'**
+  String get statsMastered;
+
+  /// No description provided for @statsSurahs.
+  ///
+  /// In en, this message translates to:
+  /// **'Surahs complete'**
+  String get statsSurahs;
+
+  /// No description provided for @statsPages.
+  ///
+  /// In en, this message translates to:
+  /// **'Pages read'**
+  String get statsPages;
+
+  /// No description provided for @badgesTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Milestones'**
+  String get badgesTitle;
+
+  /// No description provided for @badgeOn.
+  ///
+  /// In en, this message translates to:
+  /// **'{date}'**
+  String badgeOn(String date);
+
+  /// No description provided for @academyTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Tajweed'**
+  String get academyTitle;
+
+  /// No description provided for @academyIntro.
+  ///
+  /// In en, this message translates to:
+  /// **'Eight colours show how to recite. Choose one to learn it and try a short quiz.'**
+  String get academyIntro;
+
+  /// No description provided for @academyNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Colours follow the Madinah tajweed mushaf legend.'**
+  String get academyNote;
+
+  /// No description provided for @academyExamples.
+  ///
+  /// In en, this message translates to:
+  /// **'In the Quran'**
+  String get academyExamples;
+
+  /// No description provided for @academyNoExamples.
+  ///
+  /// In en, this message translates to:
+  /// **'The source text marks no verse with this rule, so there are no examples to show.'**
+  String get academyNoExamples;
+
+  /// No description provided for @academyQuiz.
+  ///
+  /// In en, this message translates to:
+  /// **'Quick quiz'**
+  String get academyQuiz;
+
+  /// No description provided for @academyQuestion.
+  ///
+  /// In en, this message translates to:
+  /// **'Which rule applies to the highlighted letters?'**
+  String get academyQuestion;
+
+  /// No description provided for @academyWrong.
+  ///
+  /// In en, this message translates to:
+  /// **'It is: {name}'**
+  String academyWrong(String name);
+
+  /// No description provided for @academyScore.
+  ///
+  /// In en, this message translates to:
+  /// **'{n} of {m} right'**
+  String academyScore(int n, int m);
+
+  /// No description provided for @academyAgain.
+  ///
+  /// In en, this message translates to:
+  /// **'Another round'**
+  String get academyAgain;
+
+  /// No description provided for @qalLetters.
+  ///
+  /// In en, this message translates to:
+  /// **'The five echo letters'**
+  String get qalLetters;
+
+  /// No description provided for @qalLettersBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Qaf, Ta (the heavy one), Ba, Jim and Dal. Remember them as “qutbu jad”.'**
+  String get qalLettersBody;
+
+  /// No description provided for @qalLevels.
+  ///
+  /// In en, this message translates to:
+  /// **'Three strengths'**
+  String get qalLevels;
+
+  /// No description provided for @qalLevelsBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Minor: inside a word or phrase, a light echo. Middle: when you stop on the letter with no shaddah, a clear echo. Major: when you stop on a letter that has a shaddah, the strongest echo.'**
+  String get qalLevelsBody;
+
+  /// No description provided for @qalHow.
+  ///
+  /// In en, this message translates to:
+  /// **'How to do it'**
+  String get qalHow;
+
+  /// No description provided for @qalHowBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Close the letter fully, then release it with a small bounce of sound. Do not add a vowel; the echo is a spring, not an “a” or “e”.'**
+  String get qalHowBody;
+
+  /// No description provided for @qalQuiz.
+  ///
+  /// In en, this message translates to:
+  /// **'Does this letter echo?'**
+  String get qalQuiz;
+
+  /// No description provided for @qalYes.
+  ///
+  /// In en, this message translates to:
+  /// **'Yes, it echoes'**
+  String get qalYes;
+
+  /// No description provided for @qalNo.
+  ///
+  /// In en, this message translates to:
+  /// **'No, it has a vowel'**
+  String get qalNo;
+
+  /// No description provided for @qalNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Only echoes marked in the source text are counted as qalqalah here.'**
+  String get qalNote;
 }
 
 class _AppLocalizationsDelegate

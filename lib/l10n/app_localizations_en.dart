@@ -1078,4 +1078,198 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get credits => 'Tanzil · Bayan';
+
+  @override
+  String get gardenTitle => 'Garden';
+
+  @override
+  String get gardenEmptyTitle => 'Your first tree is waiting';
+
+  @override
+  String get gardenEmptyBody =>
+      'Every ayah you learn becomes an olive on its surah\'s tree.';
+
+  @override
+  String get orchardTitle => 'The orchard';
+
+  @override
+  String orchardCount(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n trees growing',
+      one: '1 tree growing',
+      zero: '114 trees to grow',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String masteredOf(int n, int m) {
+    return '$n of $m mastered';
+  }
+
+  @override
+  String get treeHint => 'Tap an olive to see its ayah.';
+
+  @override
+  String get growTree => 'Tend this tree';
+
+  @override
+  String get oliveEmpty => 'Not learned yet';
+
+  @override
+  String get oliveLearned => 'Learned';
+
+  @override
+  String get oliveMastered => 'Mastered';
+
+  @override
+  String oliveNext(String date) {
+    return 'Review $date';
+  }
+
+  @override
+  String oliveLast(String date) {
+    return 'Last reviewed $date';
+  }
+
+  @override
+  String get learnThis => 'Learn this ayah';
+
+  @override
+  String get statsTitle => 'Your journey';
+
+  @override
+  String statsStreakBest(int n) {
+    return 'Longest: $n';
+  }
+
+  @override
+  String statsRest(int n) {
+    return 'A missed day is a rest day. You have $n left in these two weeks.';
+  }
+
+  @override
+  String get statsLast4 => 'The last 4 weeks';
+
+  @override
+  String get legendDone => 'Practised';
+
+  @override
+  String get legendRest => 'Rest';
+
+  @override
+  String get legendExcused => 'Excused';
+
+  @override
+  String get excusedTitle => 'Excused days';
+
+  @override
+  String get excusedBody =>
+      'Tap a day to excuse it. Your streak waits for you, and you never need to say why.';
+
+  @override
+  String get excusedToday => 'Excuse today';
+
+  @override
+  String statsLevel(int n) {
+    return 'Level $n';
+  }
+
+  @override
+  String statsToNext(int n) {
+    return '$n Nur to the next level';
+  }
+
+  @override
+  String get statsAyahs => 'Ayahs learned';
+
+  @override
+  String get statsMastered => 'Mastered';
+
+  @override
+  String get statsSurahs => 'Surahs complete';
+
+  @override
+  String get statsPages => 'Pages read';
+
+  @override
+  String get badgesTitle => 'Milestones';
+
+  @override
+  String badgeOn(String date) {
+    return '$date';
+  }
+
+  @override
+  String get academyTitle => 'Tajweed';
+
+  @override
+  String get academyIntro =>
+      'Eight colours show how to recite. Choose one to learn it and try a short quiz.';
+
+  @override
+  String get academyNote => 'Colours follow the Madinah tajweed mushaf legend.';
+
+  @override
+  String get academyExamples => 'In the Quran';
+
+  @override
+  String get academyNoExamples =>
+      'The source text marks no verse with this rule, so there are no examples to show.';
+
+  @override
+  String get academyQuiz => 'Quick quiz';
+
+  @override
+  String get academyQuestion =>
+      'Which rule applies to the highlighted letters?';
+
+  @override
+  String academyWrong(String name) {
+    return 'It is: $name';
+  }
+
+  @override
+  String academyScore(int n, int m) {
+    return '$n of $m right';
+  }
+
+  @override
+  String get academyAgain => 'Another round';
+
+  @override
+  String get qalLetters => 'The five echo letters';
+
+  @override
+  String get qalLettersBody =>
+      'Qaf, Ta (the heavy one), Ba, Jim and Dal. Remember them as “qutbu jad”.';
+
+  @override
+  String get qalLevels => 'Three strengths';
+
+  @override
+  String get qalLevelsBody =>
+      'Minor: inside a word or phrase, a light echo. Middle: when you stop on the letter with no shaddah, a clear echo. Major: when you stop on a letter that has a shaddah, the strongest echo.';
+
+  @override
+  String get qalHow => 'How to do it';
+
+  @override
+  String get qalHowBody =>
+      'Close the letter fully, then release it with a small bounce of sound. Do not add a vowel; the echo is a spring, not an “a” or “e”.';
+
+  @override
+  String get qalQuiz => 'Does this letter echo?';
+
+  @override
+  String get qalYes => 'Yes, it echoes';
+
+  @override
+  String get qalNo => 'No, it has a vowel';
+
+  @override
+  String get qalNote =>
+      'Only echoes marked in the source text are counted as qalqalah here.';
 }

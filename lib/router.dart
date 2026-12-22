@@ -6,7 +6,11 @@ import 'data/quran.dart';
 import 'data/settings.dart';
 import 'design/tokens.dart';
 import 'domain/srs.dart';
+import 'domain/tajweed/tajweed.dart';
+import 'features/academy/academy_screen.dart';
 import 'features/dev/gallery.dart';
+import 'features/garden/garden_screen.dart';
+import 'features/garden/stats_screen.dart';
 import 'features/home/home_screen.dart';
 import 'features/learn/learn_screen.dart';
 import 'features/learn/surah_screen.dart';
@@ -51,6 +55,7 @@ final routerProvider = Provider<GoRouter>((ref) {
           StatefulShellBranch(routes: [GoRoute(path: '/home', builder: (_, _) => const HomeScreen())]),
           StatefulShellBranch(routes: [GoRoute(path: '/learn', builder: (_, _) => const LearnScreen())]),
           StatefulShellBranch(routes: [GoRoute(path: '/read', builder: (_, _) => const ReadTab())]),
+          StatefulShellBranch(routes: [GoRoute(path: '/garden', builder: (_, _) => const GardenScreen())]),
         ],
       ),
       GoRoute(path: '/surah/:s', builder: (_, s) => surah(s, (x) => SurahScreen(surah: x, unit: s.uri.queryParameters['unit']))),
@@ -59,6 +64,10 @@ final routerProvider = Provider<GoRouter>((ref) {
       GoRoute(path: '/known/:s', pageBuilder: (_, s) => risePage(s, surah(s, (x) => PlacementScreen(surah: x, unit: s.uri.queryParameters['unit'])))),
       GoRoute(path: '/reader/:s/:a', builder: (_, s) => ayah(s, (r) => ReaderScreen(start: r))),
       GoRoute(path: '/search', builder: (_, _) => const SearchScreen()),
+      GoRoute(path: '/garden/:s', builder: (_, s) => surah(s, (x) => TreeScreen(surah: x))),
+      GoRoute(path: '/stats', builder: (_, _) => const StatsScreen()),
+      GoRoute(path: '/academy', builder: (_, _) => const AcademyScreen()),
+      GoRoute(path: '/academy/:c', builder: (_, s) => switch (TajweedCategory.values.asNameMap()[s.pathParameters['c']]) { final c? => CategoryScreen(category: c), _ => const NotFoundScreen() }),
       GoRoute(path: '/dev/gallery', builder: (_, _) => const GalleryScreen()),
     ],
   );

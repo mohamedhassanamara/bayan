@@ -656,5 +656,140 @@
  "previousAyah": "Previous ayah",
  "nextAyahPlay": "Next ayah",
  "sajdaHere": "Prostration ayah",
- "credits": "Tanzil · Bayan"
+ "credits": "Tanzil · Bayan",
+ "gardenTitle": "Garden",
+ "gardenEmptyTitle": "Your first tree is waiting",
+ "gardenEmptyBody": "Every ayah you learn becomes an olive on its surah's tree.",
+ "orchardTitle": "The orchard",
+ "orchardCount": "{n, plural, =0{114 trees to grow} =1{1 tree growing} other{{n} trees growing}}",
+ "@orchardCount": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "masteredOf": "{n} of {m} mastered",
+ "@masteredOf": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   },
+   "m": {
+    "type": "int"
+   }
+  }
+ },
+ "treeHint": "Tap an olive to see its ayah.",
+ "growTree": "Tend this tree",
+ "oliveEmpty": "Not learned yet",
+ "oliveLearned": "Learned",
+ "oliveMastered": "Mastered",
+ "oliveNext": "Review {date}",
+ "@oliveNext": {
+  "placeholders": {
+   "date": {
+    "type": "String"
+   }
+  }
+ },
+ "oliveLast": "Last reviewed {date}",
+ "@oliveLast": {
+  "placeholders": {
+   "date": {
+    "type": "String"
+   }
+  }
+ },
+ "learnThis": "Learn this ayah",
+ "statsTitle": "Your journey",
+ "statsStreakBest": "Longest: {n}",
+ "@statsStreakBest": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "statsRest": "A missed day is a rest day. You have {n} left in these two weeks.",
+ "@statsRest": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "statsLast4": "The last 4 weeks",
+ "legendDone": "Practised",
+ "legendRest": "Rest",
+ "legendExcused": "Excused",
+ "excusedTitle": "Excused days",
+ "excusedBody": "Tap a day to excuse it. Your streak waits for you, and you never need to say why.",
+ "excusedToday": "Excuse today",
+ "statsLevel": "Level {n}",
+ "@statsLevel": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "statsToNext": "{n} Nur to the next level",
+ "@statsToNext": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "statsAyahs": "Ayahs learned",
+ "statsMastered": "Mastered",
+ "statsSurahs": "Surahs complete",
+ "statsPages": "Pages read",
+ "badgesTitle": "Milestones",
+ "badgeOn": "{date}",
+ "@badgeOn": {
+  "placeholders": {
+   "date": {
+    "type": "String"
+   }
+  }
+ },
+ "academyTitle": "Tajweed",
+ "academyIntro": "Eight colours show how to recite. Choose one to learn it and try a short quiz.",
+ "academyNote": "Colours follow the Madinah tajweed mushaf legend.",
+ "academyExamples": "In the Quran",
+ "academyNoExamples": "The source text marks no verse with this rule, so there are no examples to show.",
+ "academyQuiz": "Quick quiz",
+ "academyQuestion": "Which rule applies to the highlighted letters?",
+ "academyWrong": "It is: {name}",
+ "@academyWrong": {
+  "placeholders": {
+   "name": {
+    "type": "String"
+   }
+  }
+ },
+ "academyScore": "{n} of {m} right",
+ "@academyScore": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   },
+   "m": {
+    "type": "int"
+   }
+  }
+ },
+ "academyAgain": "Another round",
+ "qalLetters": "The five echo letters",
+ "qalLettersBody": "Qaf, Ta (the heavy one), Ba, Jim and Dal. Remember them as “qutbu jad”.",
+ "qalLevels": "Three strengths",
+ "qalLevelsBody": "Minor: inside a word or phrase, a light echo. Middle: when you stop on the letter with no shaddah, a clear echo. Major: when you stop on a letter that has a shaddah, the strongest echo.",
+ "qalHow": "How to do it",
+ "qalHowBody": "Close the letter fully, then release it with a small bounce of sound. Do not add a vowel; the echo is a spring, not an “a” or “e”.",
+ "qalQuiz": "Does this letter echo?",
+ "qalYes": "Yes, it echoes",
+ "qalNo": "No, it has a vowel",
+ "qalNote": "Only echoes marked in the source text are counted as qalqalah here."
 }

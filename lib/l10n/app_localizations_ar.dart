@@ -1099,4 +1099,198 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get credits => 'Tanzil · بيان';
+
+  @override
+  String get gardenTitle => 'البستان';
+
+  @override
+  String get gardenEmptyTitle => 'شجرتك الأولى تنتظر';
+
+  @override
+  String get gardenEmptyBody => 'كل آية تتعلمها تصير زيتونة على شجرة سورتها.';
+
+  @override
+  String get orchardTitle => 'البستان كله';
+
+  @override
+  String orchardCount(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n شجرة تنمو',
+      many: '$n شجرة تنمو',
+      few: '$n أشجار تنمو',
+      two: 'شجرتان تنموان',
+      one: 'شجرة واحدة تنمو',
+      zero: '114 شجرة بانتظارك',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String masteredOf(int n, int m) {
+    return '$n من $m متقنة';
+  }
+
+  @override
+  String get treeHint => 'اضغط زيتونة لترى آيتها.';
+
+  @override
+  String get growTree => 'اعتنِ بهذه الشجرة';
+
+  @override
+  String get oliveEmpty => 'لم تُحفظ بعد';
+
+  @override
+  String get oliveLearned => 'محفوظة';
+
+  @override
+  String get oliveMastered => 'متقنة';
+
+  @override
+  String oliveNext(String date) {
+    return 'المراجعة $date';
+  }
+
+  @override
+  String oliveLast(String date) {
+    return 'آخر مراجعة $date';
+  }
+
+  @override
+  String get learnThis => 'تعلّم هذه الآية';
+
+  @override
+  String get statsTitle => 'رحلتك';
+
+  @override
+  String statsStreakBest(int n) {
+    return 'الأطول: $n';
+  }
+
+  @override
+  String statsRest(int n) {
+    return 'اليوم الفائت يوم راحة. بقي لك $n في هذين الأسبوعين.';
+  }
+
+  @override
+  String get statsLast4 => 'آخر 4 أسابيع';
+
+  @override
+  String get legendDone => 'مارست';
+
+  @override
+  String get legendRest => 'راحة';
+
+  @override
+  String get legendExcused => 'عذر';
+
+  @override
+  String get excusedTitle => 'أيام العذر';
+
+  @override
+  String get excusedBody =>
+      'اضغط يومًا لتعذر نفسك فيه. تتابعك ينتظرك، ولا تحتاج إلى ذكر السبب.';
+
+  @override
+  String get excusedToday => 'اعذرني اليوم';
+
+  @override
+  String statsLevel(int n) {
+    return 'المستوى $n';
+  }
+
+  @override
+  String statsToNext(int n) {
+    return '$n نور للمستوى التالي';
+  }
+
+  @override
+  String get statsAyahs => 'آيات محفوظة';
+
+  @override
+  String get statsMastered => 'متقنة';
+
+  @override
+  String get statsSurahs => 'سور مكتملة';
+
+  @override
+  String get statsPages => 'صفحات مقروءة';
+
+  @override
+  String get badgesTitle => 'محطات';
+
+  @override
+  String badgeOn(String date) {
+    return '$date';
+  }
+
+  @override
+  String get academyTitle => 'التجويد';
+
+  @override
+  String get academyIntro =>
+      'ثمانية ألوان تبيّن كيفية التلاوة. اختر لونًا لتتعلمه وجرّب اختبارًا قصيرًا.';
+
+  @override
+  String get academyNote => 'الألوان وفق دليل مصحف المدينة للتجويد.';
+
+  @override
+  String get academyExamples => 'في القرآن';
+
+  @override
+  String get academyNoExamples =>
+      'النص المصدر لا يوسم آية بهذا الحكم، لذا لا توجد أمثلة لعرضها.';
+
+  @override
+  String get academyQuiz => 'اختبار سريع';
+
+  @override
+  String get academyQuestion => 'أي حكم ينطبق على الحروف المظلّلة؟';
+
+  @override
+  String academyWrong(String name) {
+    return 'الإجابة: $name';
+  }
+
+  @override
+  String academyScore(int n, int m) {
+    return '$n صحيحة من $m';
+  }
+
+  @override
+  String get academyAgain => 'جولة أخرى';
+
+  @override
+  String get qalLetters => 'حروف القلقلة الخمسة';
+
+  @override
+  String get qalLettersBody =>
+      'القاف والطاء والباء والجيم والدال، ويجمعها قولهم: «قُطْبُ جَد».';
+
+  @override
+  String get qalLevels => 'ثلاث مراتب';
+
+  @override
+  String get qalLevelsBody =>
+      'الصغرى: في وسط الكلمة أو العبارة، اهتزاز خفيف. الوسطى: عند الوقف على الحرف دون تشديد، اهتزاز واضح. الكبرى: عند الوقف على حرف مشدّد، وهي أقوى القلقلة.';
+
+  @override
+  String get qalHow => 'كيف تؤديها';
+
+  @override
+  String get qalHowBody =>
+      'أغلق الحرف تمامًا ثم أطلقه باهتزاز صغير في الصوت. لا تُضِف حركة؛ القلقلة نبضة لا فتحة ولا كسرة.';
+
+  @override
+  String get qalQuiz => 'هل يهتز هذا الحرف؟';
+
+  @override
+  String get qalYes => 'نعم، يهتز';
+
+  @override
+  String get qalNo => 'لا، عليه حركة';
+
+  @override
+  String get qalNote => 'لا تُحسب هنا إلا القلقلة الموسومة في النص المصدر.';
 }
