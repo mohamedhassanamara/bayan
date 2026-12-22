@@ -247,6 +247,7 @@ class MushafPage extends ConsumerWidget {
         }();
         return GestureDetector(
           behavior: HitTestBehavior.opaque,
+          excludeFromSemantics: true,
           onTap: onBlank,
           child: SingleChildScrollView(
             child: ConstrainedBox(

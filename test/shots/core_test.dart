@@ -9,7 +9,7 @@ import 'package:material_ui/material_ui.dart';
 import '../support/harness.dart';
 import '../support/sample.dart';
 
-Widget framed(Widget child, int index) => Scaffold(body: child, bottomNavigationBar: Builder(builder: (_) => NavBar(items: const [(Icons.home_outlined, Icons.home_rounded, 'Home'), (Icons.route_outlined, Icons.route_rounded, 'Learn'), (Icons.menu_book_outlined, Icons.menu_book_rounded, 'Read'), (Icons.park_outlined, Icons.park_rounded, 'Garden'), (Icons.grid_view_outlined, Icons.grid_view_rounded, 'More')], index: index, onTap: (_) {})));
+Widget framed(Widget child, int index) => Scaffold(body: child, bottomNavigationBar: Builder(builder: (_) => NavBar(items: const [(Icons.home_outlined, Icons.home_rounded, 'Home'), (Icons.route_outlined, Icons.route_rounded, 'Learn'), (Icons.menu_book_outlined, Icons.menu_book_rounded, 'Read'), (Icons.nature_outlined, Icons.nature_rounded, 'Garden'), (Icons.grid_view_outlined, Icons.grid_view_rounded, 'More')], index: index, onTap: (_) {})));
 
 void main() {
   setUpAll(loadTestData);

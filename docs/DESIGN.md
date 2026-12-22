@@ -18,7 +18,7 @@ Three materials, each with one meaning.
 | inkSoft | #56685D | #BDB7A0 | secondary text, at least 4.5:1 |
 | primary | #193326 | #8FCBA5 | the one main action |
 | onPrimary | #FDFCF8 | #0F1B14 | |
-| progress | #277C57 | #5DB585 | progress, done, correct |
+| progress | #237350 | #5DB585 | progress, done, correct |
 | gold | #D49B24 | #E5B54A | mastered olives, streak, celebration only |
 | goldInk | #845606 | #F0CC78 | gold text |
 | clay | #A84A32 | #E58B72 | wrong tile, delete |

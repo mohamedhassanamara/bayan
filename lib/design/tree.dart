@@ -108,6 +108,7 @@ class _TreeViewState extends State<TreeView> with TickerProviderStateMixin {
   Widget build(BuildContext context) => LayoutBuilder(
     builder: (context, box) => GestureDetector(
       behavior: HitTestBehavior.opaque,
+      excludeFromSemantics: true, // the list under the tree says the same in words
       onTapUp: widget.onOlive == null
           ? null
           : (d) {

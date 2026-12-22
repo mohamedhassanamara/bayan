@@ -5,7 +5,7 @@
 @font-face { font-family: Amiri; src: url(/fonts/amiri-quran.woff2) format("woff2"); font-display: swap; }
 :root {
   --page: #fdfcf8; --card: #f6f2e8; --raised: #fff; --line: #e6dfcf; --ink: #193326; --soft: #56685d; --primary: #193326; --on: #fdfcf8;
-  --progress: #277c57; --progress-soft: #ddebe1; --gold-ink: #845606; --gold-soft: #faefd2; --clay: #a84a32; --clay-soft: #f8e3db; --highlight: #f7e3ae;
+  --progress: #237350; --progress-soft: #ddebe1; --gold-ink: #845606; --gold-soft: #faefd2; --clay: #a84a32; --clay-soft: #f8e3db; --highlight: #f7e3ae;
   --grove: #1d3f2c; --ease: cubic-bezier(.33, 1, .68, 1);
 }
 @media (prefers-color-scheme: dark) {

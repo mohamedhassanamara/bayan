@@ -204,7 +204,7 @@ class ReminderService extends Notifier<ReminderStatus> {
     return NotificationDetails(
       android: AndroidNotificationDetails(
         prayer ? 'prayer' : 'daily', prayer ? l.ntChPrayer : l.ntChDaily, importance: prayer ? Importance.high : Importance.defaultImportance,
-        priority: prayer ? Priority.high : Priority.defaultPriority, color: const Color(0xFF277C57), category: AndroidNotificationCategory.reminder,
+        priority: prayer ? Priority.high : Priority.defaultPriority, color: const Color(0xFF237350), category: AndroidNotificationCategory.reminder,
         // a prayer reminder that has passed says nothing useful
         timeoutAfter: k == ReminderKind.before ? 30 * 60 * 1000 : null,
       ),

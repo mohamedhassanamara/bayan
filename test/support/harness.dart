@@ -135,4 +135,17 @@ Future<void> shoot(WidgetTester tester, String name) async {
       ..createSync(recursive: true)
       ..writeAsBytesSync(data!.buffer.asUint8List());
   });
+  if (RegExp(r'_(light|dark|ar|ar_dark)$').hasMatch(name)) await accessible(tester, name);
+}
+
+/// Every control has a spoken name and is big enough, and text can be read.
+Future<void> accessible(WidgetTester tester, String name) async {
+  final semantics = tester.ensureSemantics();
+  await tester.pump();
+  final bad = <String>[
+    for (final g in [labeledTapTargetGuideline, iOSTapTargetGuideline, textContrastGuideline])
+      if (await g.evaluate(tester) case final e when !e.passed) '$name: ${e.reason}',
+  ];
+  semantics.dispose();
+  expect(bad, isEmpty);
 }

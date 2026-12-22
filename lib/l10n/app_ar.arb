@@ -691,5 +691,6 @@
  "reportPrivacy": "يصلنا ما في هذه الصفحة فقط، مع رقم إصدار التطبيق وإصدار التعليقات.",
  "reportAyahOf": "الآية (1-{n})",
  "reportPAction": "شيء تفعله",
- "reportPPrayer": "في الصلاة"
+ "reportPPrayer": "في الصلاة",
+ "emptyPlace": "موضع فارغ {n}"
 }

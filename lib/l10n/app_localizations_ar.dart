@@ -2458,4 +2458,9 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get reportPPrayer => 'في الصلاة';
+
+  @override
+  String emptyPlace(int n) {
+    return 'موضع فارغ $n';
+  }
 }

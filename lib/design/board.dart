@@ -5,6 +5,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../services/feedback.dart';
 import 'tokens.dart';
+import 'widgets.dart' show L10nContext;
 import 'verse.dart';
 
 /// Something on the answer lines: a fixed word, or a place for a tile.
@@ -136,7 +137,7 @@ class _TileBoardState extends State<TileBoard> {
                   duration: context.motion(Motion.quick), curve: Motion.curve,
                   left: slotRects[id]!.left, top: slotRects[id]!.top + 6, width: slotRects[id]!.width, height: lineH - 12,
                   child: Semantics(
-                    button: widget.onSlot != null, selected: active,
+                    button: widget.onSlot != null, selected: active, label: context.l.emptyPlace(id + 1),
                     child: GestureDetector(
                       onTap: widget.onSlot == null ? null : () => widget.onSlot!(id),
                       child: AnimatedContainer(

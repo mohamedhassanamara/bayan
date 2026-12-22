@@ -16,6 +16,7 @@ flutter test integration_test/tour_test.dart -d $sim 2>&1 | while read -r line; 
   esac
 done
 for l in en ar; do
-  avconvert --source $raw/lesson-$l.mov --output $out/lesson-$l.mp4 --preset PresetHEVC1920x1080 --replace >/dev/null 2>&1 || avconvert --source $raw/lesson-$l.mov --output $out/lesson-$l.mp4 --preset Preset960x540 --replace
+  avconvert --source $raw/lesson-$l.mov --output $out/lesson-$l.mp4 --preset Preset960x540 --replace
+  qlmanage -t -s 1311 -o $raw $raw/lesson-$l.mov >/dev/null 2>&1 && cwebp -quiet -q 84 $raw/lesson-$l.mov.png -o $out/lesson-$l.webp
 done
 ls -la $out

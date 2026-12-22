@@ -4246,6 +4246,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'In prayer'**
   String get reportPPrayer;
+
+  /// No description provided for @emptyPlace.
+  ///
+  /// In en, this message translates to:
+  /// **'Empty place {n}'**
+  String emptyPlace(int n);
 }
 
 class _AppLocalizationsDelegate

@@ -18,7 +18,7 @@ class ShellScreen extends ConsumerWidget {
       (Icons.home_outlined, Icons.home_rounded, l.navHome),
       (Icons.route_outlined, Icons.route_rounded, l.navLearn),
       (Icons.menu_book_outlined, Icons.menu_book_rounded, l.navRead),
-      (Icons.park_outlined, Icons.park_rounded, l.navGarden),
+      (Icons.nature_outlined, Icons.nature_rounded, l.navGarden),
       (Icons.grid_view_outlined, Icons.grid_view_rounded, l.navMore),
     ];
     return Scaffold(

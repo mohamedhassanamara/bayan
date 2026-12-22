@@ -2439,4 +2439,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get reportPPrayer => 'In prayer';
+
+  @override
+  String emptyPlace(int n) {
+    return 'Empty place $n';
+  }
 }

@@ -13,7 +13,7 @@ class BayanColors extends ThemeExtension<BayanColors> {
   static const light = BayanColors(
     page: Color(0xFFFDFCF8), card: Color(0xFFF6F2E8), raised: Color(0xFFFFFFFF), line: Color(0xFFE6DFCF),
     ink: Color(0xFF193326), inkSoft: Color(0xFF56685D), primary: Color(0xFF193326), onPrimary: Color(0xFFFDFCF8),
-    progress: Color(0xFF277C57), progressSoft: Color(0xFFDDEBE1), gold: Color(0xFFD49B24), goldInk: Color(0xFF845606),
+    progress: Color(0xFF237350), progressSoft: Color(0xFFDDEBE1), gold: Color(0xFFD49B24), goldInk: Color(0xFF845606),
     goldSoft: Color(0xFFFAEFD2), clay: Color(0xFFA84A32), claySoft: Color(0xFFF8E3DB), highlight: Color(0xFFF7E3AE),
   );
   static const dark = BayanColors(

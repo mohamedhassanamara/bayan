@@ -1435,5 +1435,13 @@
   }
  },
  "reportPAction": "Something to do",
- "reportPPrayer": "In prayer"
+ "reportPPrayer": "In prayer",
+ "emptyPlace": "Empty place {n}",
+ "@emptyPlace": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ }
 }

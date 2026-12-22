@@ -103,7 +103,7 @@ class BayanButton extends StatelessWidget {
       onTap: busy ? null : onTap,
       child: AnimatedContainer(
         duration: context.motion(Motion.quick),
-        constraints: BoxConstraints(minHeight: dense ? 44 : 56, minWidth: expand ? double.infinity : 0),
+        constraints: BoxConstraints(minHeight: dense ? 44 : 56, minWidth: expand ? double.infinity : 48),
         padding: EdgeInsets.symmetric(horizontal: dense ? 18 : 24, vertical: 8),
         decoration: BoxDecoration(color: off && kind == ButtonKind.filled ? c.line : bg, borderRadius: BorderRadius.circular(30)),
         child: Row(

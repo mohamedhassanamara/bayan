@@ -180,7 +180,7 @@ class TreeScreen extends ConsumerWidget {
                     ],
                   ),
                   const SizedBox(height: 10),
-                  Pressable(onTap: () => _list(context, slots), child: Padding(padding: const EdgeInsets.symmetric(vertical: 12), child: Text(l.treeHint, textAlign: TextAlign.center, style: context.t.bodySmall))),
+                  Pressable(onTap: () => _list(context, slots), child: Padding(padding: const EdgeInsets.symmetric(vertical: 14), child: Text(l.treeHint, textAlign: TextAlign.center, style: context.t.bodySmall))),
                   BayanButton(l.growTree, onTap: () => context.push('/surah/$surah')),
                 ],
               ),

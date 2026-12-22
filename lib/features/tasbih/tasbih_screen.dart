@@ -83,7 +83,8 @@ class _TasbihState extends ConsumerState<TasbihScreen> with TickerProviderStateM
               children: [
                 BayanAppBar(title: l.tasbih, actions: [IconTap(Icons.history_rounded, label: l.tsHistory, onTap: () => _history(context))]),
                 Pressable(
-                  onTap: () => _choose(context), hint: l.tsChoose,
+                  onTap: () => _choose(context),
+                  label: '${bead == null ? own?.label ?? '' : context.isArabic ? bead.ar : '${bead.translit}. ${bead.en}'}. ${l.tsChoose}',
                   child: ConstrainedBox(
                     constraints: BoxConstraints(maxHeight: MediaQuery.sizeOf(context).height * .3),
                     child: SingleChildScrollView(
