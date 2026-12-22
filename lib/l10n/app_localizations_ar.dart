@@ -1589,4 +1589,660 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get calcMethod => 'طريقة الحساب';
+
+  @override
+  String get prNow => 'الآن';
+
+  @override
+  String prNextIn(String a, String b) {
+    return '$a بعد $b';
+  }
+
+  @override
+  String prMark(String a) {
+    return 'سجّل أنك صليت $a';
+  }
+
+  @override
+  String prMarked(String a) {
+    return '$a، تمت الصلاة';
+  }
+
+  @override
+  String prUnmark(String a) {
+    return '$a مسجلة. اضغط للتراجع.';
+  }
+
+  @override
+  String prNotYet(String a) {
+    return 'لم يدخل وقت $a بعد';
+  }
+
+  @override
+  String prCount(int n) {
+    return '$n من 5 صلوات اليوم';
+  }
+
+  @override
+  String get prAllFive => 'الصلوات الخمس اليوم';
+
+  @override
+  String get prLastThird => 'الثلث الأخير من الليل';
+
+  @override
+  String get prMonth => 'الشهر';
+
+  @override
+  String get prMonthTitle => 'مواقيت الشهر';
+
+  @override
+  String get prPrevMonth => 'الشهر السابق';
+
+  @override
+  String get prNextMonth => 'الشهر التالي';
+
+  @override
+  String get prDay => 'اليوم';
+
+  @override
+  String prMethodNote(String a) {
+    return 'محسوبة على هاتفك بطريقة $a. قد يختلف مسجدك بدقائق قليلة.';
+  }
+
+  @override
+  String get prAdjust => 'الطريقة والتعديل والمكان';
+
+  @override
+  String get prsPlace => 'المكان';
+
+  @override
+  String get prsMethod => 'طريقة الحساب';
+
+  @override
+  String get prsAsr => 'العصر';
+
+  @override
+  String get prsAsrShafi => 'المثل الأول (الجمهور)';
+
+  @override
+  String get prsAsrHanafi => 'المثل الثاني (الحنفية)';
+
+  @override
+  String get prsHighLat => 'المناطق البعيدة عن خط الاستواء';
+
+  @override
+  String get prsHighLatHelp => 'تستعمل في الليالي التي لا يغيب فيها الشفق.';
+
+  @override
+  String get prsAuto => 'تلقائي';
+
+  @override
+  String get prsMiddle => 'منتصف الليل';
+
+  @override
+  String get prsSeventh => 'سبع الليل';
+
+  @override
+  String get prsAngle => 'زاوية الشفق';
+
+  @override
+  String get prsOffsets => 'طابق مسجدك';
+
+  @override
+  String get prsOffsetsHelp => 'زد أو أنقص دقائق لكل صلاة.';
+
+  @override
+  String prsMinutes(String a) {
+    return '$a د';
+  }
+
+  @override
+  String get prsHijri => 'التاريخ الهجري';
+
+  @override
+  String get prsHijriHelp => 'عدّله إن بدأ الشهر في بلدك في يوم آخر.';
+
+  @override
+  String get prsEarlier => 'أبكر';
+
+  @override
+  String get prsLater => 'أبعد';
+
+  @override
+  String get qbTitle => 'القبلة';
+
+  @override
+  String get qbTurnRight => 'استدر يمينا';
+
+  @override
+  String get qbTurnLeft => 'استدر يسارا';
+
+  @override
+  String get qbFacing => 'أنت مستقبل القبلة';
+
+  @override
+  String qbDegrees(int n) {
+    return '$n° من الشمال';
+  }
+
+  @override
+  String qbDistance(String a) {
+    return '$a كم إلى الكعبة';
+  }
+
+  @override
+  String get qbWeak => 'البوصلة غير دقيقة الآن';
+
+  @override
+  String get qbWeakBody =>
+      'ابتعد عن المعادن والمغناطيس، ثم حرّك هاتفك في الهواء على شكل الرقم 8.';
+
+  @override
+  String get qbNone => 'لا توجد قراءة بوصلة على هذا الهاتف';
+
+  @override
+  String get qbNoneBody =>
+      'استعن بهذا الرسم: الشمال في الأعلى. اعرف الشمال من الشمس أو الخريطة، ثم اتجه مع السهم.';
+
+  @override
+  String get qbNeedPlace => 'اختر مكانك أولا';
+
+  @override
+  String get qbNeedPlaceBody => 'الاتجاه يعتمد على مكانك.';
+
+  @override
+  String get qbFlat => 'أمسك الهاتف بشكل أفقي';
+
+  @override
+  String get north => 'ش';
+
+  @override
+  String get tsTap => 'اضغط في أي مكان للعد';
+
+  @override
+  String tsOf(int n) {
+    return 'من $n';
+  }
+
+  @override
+  String get tsReached => 'اكتمل العدد';
+
+  @override
+  String tsRounds(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n دورة',
+      few: '$n دورات',
+      two: 'دورتان',
+      one: 'دورة واحدة',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get tsReset => 'ابدأ من جديد';
+
+  @override
+  String get tsResetHold => 'اضغط مطولا للبدء من جديد';
+
+  @override
+  String get tsUndo => 'أنقص واحدة';
+
+  @override
+  String get tsTarget => 'العدد';
+
+  @override
+  String get tsNoTarget => 'بلا عدد محدد';
+
+  @override
+  String get tsCustom => 'آخر';
+
+  @override
+  String get tsCustomTitle => 'اختر عددا';
+
+  @override
+  String get tsChoose => 'اختر الذكر';
+
+  @override
+  String get tsAddOwn => 'أضف ذكرك';
+
+  @override
+  String get tsOwnHint => 'اكتبه كما تقوله';
+
+  @override
+  String get tsOwnNote => 'خاص بك، بلا مرجع';
+
+  @override
+  String get tsHistory => 'السجل';
+
+  @override
+  String get tsHistoryEmpty => 'ستظهر هنا الأعداد التي أتممتها';
+
+  @override
+  String get tsHistoryEmptyBody => 'أتمم عددا، أو اخرج أثناء العد، فيحفظ هنا.';
+
+  @override
+  String tsTotal(int n) {
+    return '$n اليوم';
+  }
+
+  @override
+  String get tsKept => 'حُفظ العدد';
+
+  @override
+  String get tsNoLook =>
+      'نبضة خفيفة مع كل ضغطة، وأقوى كل 11، وطويلة عند بلوغ العدد.';
+
+  @override
+  String get adNow => 'لهذا الوقت';
+
+  @override
+  String get adDaily => 'كل يوم';
+
+  @override
+  String get adSituations => 'عند الحاجة';
+
+  @override
+  String get adFavourites => 'المفضلة';
+
+  @override
+  String get adFavEmpty => 'لا شيء هنا بعد';
+
+  @override
+  String get adFavEmptyBody => 'اضغط على القلب بجانب الدعاء ليبقى قريبا منك.';
+
+  @override
+  String get adSearch => 'ابحث بالعربية أو الإنجليزية';
+
+  @override
+  String adCount(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n دعاء',
+      few: '$n أدعية',
+      two: 'دعاءان',
+      one: 'دعاء واحد',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String adTimes(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n مرة',
+      few: '$n مرات',
+      two: 'مرتان',
+      one: 'مرة واحدة',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get adDoneAll => 'تم';
+
+  @override
+  String get adDoneAllBody => 'تقبل الله منك.';
+
+  @override
+  String get adAgain => 'أعد من البداية';
+
+  @override
+  String get adSaveFav => 'أضف إلى المفضلة';
+
+  @override
+  String get adDropFav => 'أزل من المفضلة';
+
+  @override
+  String adHadith(String a, String b) {
+    return '$a $b';
+  }
+
+  @override
+  String adQuran(String a) {
+    return 'القرآن $a';
+  }
+
+  @override
+  String adLeft(int n) {
+    return 'بقي $n';
+  }
+
+  @override
+  String get cat_morning => 'أذكار الصباح';
+
+  @override
+  String get cat_evening => 'أذكار المساء';
+
+  @override
+  String get cat_prayer => 'بعد الصلاة';
+
+  @override
+  String get cat_sleep => 'عند النوم';
+
+  @override
+  String get cat_wake => 'عند الاستيقاظ';
+
+  @override
+  String get cat_home => 'المنزل';
+
+  @override
+  String get cat_mosque => 'المسجد';
+
+  @override
+  String get cat_food => 'الطعام والشراب';
+
+  @override
+  String get cat_travel => 'السفر';
+
+  @override
+  String get cat_distress => 'الهم والكرب';
+
+  @override
+  String get cat_choice => 'الاستخارة';
+
+  @override
+  String get cat_illness => 'المرض';
+
+  @override
+  String get cat_loss => 'المصيبة';
+
+  @override
+  String get cat_weather => 'المطر والريح';
+
+  @override
+  String get cat_people => 'مع الناس';
+
+  @override
+  String get cat_forgive => 'الاستغفار';
+
+  @override
+  String get cat_hajj => 'الحج والعمرة';
+
+  @override
+  String get rmIntro =>
+      'كل شيء متوقف حتى تشغله. التذكيرات تعمل على هاتفك بدون إنترنت.';
+
+  @override
+  String get rmPrayers => 'مواقيت الصلاة';
+
+  @override
+  String get rmBefore => 'قبلها أيضا';
+
+  @override
+  String get rmBeforeNone => 'بلا تنبيه قبلها';
+
+  @override
+  String rmBeforeN(int n) {
+    return 'قبلها بـ $n د';
+  }
+
+  @override
+  String get rmAtTime => 'عند دخول الوقت';
+
+  @override
+  String get rmLesson => 'المراجعة والدرس';
+
+  @override
+  String get rmAnchor => 'ما تقرؤه في الصلاة';
+
+  @override
+  String get rmAnchorBody => 'من الصلوات التي اخترتها في دروسك';
+
+  @override
+  String get rmMorning => 'أذكار الصباح';
+
+  @override
+  String get rmEvening => 'أذكار المساء';
+
+  @override
+  String get rmKhatma => 'ورد الختمة';
+
+  @override
+  String get rmKhatmaNone => 'يبدأ عندما تنشئ خطة ختمة';
+
+  @override
+  String get rmKahf => 'سورة الكهف يوم الجمعة';
+
+  @override
+  String get rmStreak => 'الحفاظ على التتابع';
+
+  @override
+  String get rmStreakBody => 'فقط في يوم لم تبدأ فيه بعد';
+
+  @override
+  String get rmYours => 'يومك';
+
+  @override
+  String get rmQuiet => 'ساعات الهدوء';
+
+  @override
+  String get rmQuietBody => 'لا يصل فيها إلا تنبيه الصلاة';
+
+  @override
+  String get rmQuietLimits => 'اجعله هادئا';
+
+  @override
+  String get rmFrom => 'من';
+
+  @override
+  String get rmTo => 'إلى';
+
+  @override
+  String get rmMax => 'الحد الأقصى يوميا';
+
+  @override
+  String get rmMaxBody => 'لا تحسب الصلوات';
+
+  @override
+  String get rmTime => 'في وقت محدد';
+
+  @override
+  String get rmAfterPrayer => 'بعد صلاة';
+
+  @override
+  String rmAfterN(int n, String a) {
+    return 'بعد $a بـ $n د';
+  }
+
+  @override
+  String rmAfter0(String a) {
+    return 'عند $a';
+  }
+
+  @override
+  String get rmTest => 'اختبر التذكيرات';
+
+  @override
+  String get rmTestBody => 'شاهد ما هو مجدول بالضبط';
+
+  @override
+  String get rmNeedPlace => 'تنبيهات الصلاة تحتاج مكانك';
+
+  @override
+  String get rmAllow => 'اسمح بالإشعارات';
+
+  @override
+  String get rmAllowBody => 'لم يُسمح لبيان بإرسال الإشعارات بعد.';
+
+  @override
+  String get rmDenied =>
+      'الإشعارات متوقفة لتطبيق بيان. يمكنك تشغيلها من إعدادات الهاتف.';
+
+  @override
+  String get rmOpenSettings => 'افتح الإعدادات';
+
+  @override
+  String get rmExact => 'اسمح بالأوقات الدقيقة';
+
+  @override
+  String get rmExactBody => 'بدونه قد يؤخر أندرويد التذكيرات عدة دقائق.';
+
+  @override
+  String get rmBattery => 'هل تصل التذكيرات متأخرة؟';
+
+  @override
+  String get rmBatteryBody =>
+      'توقف بعض الهواتف التطبيقات لتوفير البطارية. اختر \"غير مقيد\" لتطبيق بيان في إعدادات البطارية.';
+
+  @override
+  String get rmSendNow => 'أرسل واحدا الآن';
+
+  @override
+  String get rmSendSoon => 'أرسل واحدا بعد 10 ثوان';
+
+  @override
+  String get rmSent => 'أُرسل. سيصل بعد لحظات.';
+
+  @override
+  String get rmSoon => 'أقفل الهاتف وانتظر 10 ثوان.';
+
+  @override
+  String rmPlanned(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n تذكيرا مجدولا',
+      few: '$n تذكيرات مجدولة',
+      two: 'تذكيران مجدولان',
+      one: 'تذكير واحد مجدول',
+      zero: 'لا شيء مجدول',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String rmPlannedUntil(String a) {
+    return 'يحتفظ بها الهاتف حتى $a. فتح بيان يمدد الجدول.';
+  }
+
+  @override
+  String rmMismatch(int n, int m) {
+    return 'لدى الهاتف $n من $m. اضغط لإعادة الجدولة.';
+  }
+
+  @override
+  String get rmNothing => 'شغّل تذكيرا ليظهر هنا';
+
+  @override
+  String get rmNothingBody => 'سترى وقت كل تذكير ونصه بالضبط.';
+
+  @override
+  String get rmHeld => 'لن ترسل';
+
+  @override
+  String get rmHeldBody => 'بسبب ساعات الهدوء أو الحد اليومي';
+
+  @override
+  String get rmStatusOk => 'الإشعارات مسموحة';
+
+  @override
+  String get rmStatusExactOk => 'الأوقات الدقيقة مسموحة';
+
+  @override
+  String ntPrayer(String a) {
+    return '$a';
+  }
+
+  @override
+  String ntPrayerBody(String a) {
+    return 'حان وقت صلاة $a';
+  }
+
+  @override
+  String ntRecite(String a, String b) {
+    return 'اقرأ $a في $b';
+  }
+
+  @override
+  String ntBefore(String a, int n) {
+    return '$a بعد $n د';
+  }
+
+  @override
+  String ntBeforeBody(String a) {
+    return 'عند $a';
+  }
+
+  @override
+  String get ntLesson => 'دقائق هادئة';
+
+  @override
+  String get ntLessonBody => 'درسك التالي جاهز';
+
+  @override
+  String ntReviews(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n مراجعة جاهزة',
+      few: '$n مراجعات جاهزة',
+      two: 'مراجعتان جاهزتان',
+      one: 'مراجعة واحدة جاهزة',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get ntMorningBody => 'ابدأ يومك بالذكر';
+
+  @override
+  String get ntEveningBody => 'اختم يومك بالذكر';
+
+  @override
+  String get ntKhatma => 'ورد الختمة';
+
+  @override
+  String get ntKhatmaBody => 'صفحات اليوم في انتظارك';
+
+  @override
+  String get ntKahf => 'سورة الكهف يوم الجمعة';
+
+  @override
+  String get ntKahfBody => 'افتحها واقرأ على مهلك';
+
+  @override
+  String get ntStreak => 'ما زال في اليوم متسع';
+
+  @override
+  String ntStreakBody(int n) {
+    return 'مراجعة قصيرة تكمل أيامك الـ $n';
+  }
+
+  @override
+  String get ntRenew => 'افتح بيان لتستمر التذكيرات';
+
+  @override
+  String get ntRenewBody => 'يحتفظ الهاتف بعدد محدود في كل مرة';
+
+  @override
+  String get ntChPrayer => 'مواقيت الصلاة';
+
+  @override
+  String get ntChDaily => 'تذكيرات يومية';
+
+  @override
+  String get wReminders => 'هل تريد تذكيرات؟';
+
+  @override
+  String get wRemindersBody =>
+      'اختر ما ينفعك. سيطلب هاتفك بعدها الإذن بالإشعارات.';
+
+  @override
+  String get wRemPrayers => 'الصلوات الخمس';
+
+  @override
+  String get wRemLesson => 'درس قصير كل يوم';
+
+  @override
+  String get wRemAdhkar => 'أذكار الصباح والمساء';
+
+  @override
+  String get on => 'يعمل';
+
+  @override
+  String get off => 'متوقف';
 }

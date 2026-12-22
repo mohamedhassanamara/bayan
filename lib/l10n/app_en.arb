@@ -917,5 +917,422 @@
  "wFirst": "Start with Al-Fatihah",
  "wLook": "Look around first",
  "wRead": "Open the Quran",
- "calcMethod": "Calculation method"
+ "calcMethod": "Calculation method",
+ "prNow": "Now",
+ "prNextIn": "{a} in {b}",
+ "@prNextIn": {
+  "placeholders": {
+   "a": {
+    "type": "String"
+   },
+   "b": {
+    "type": "String"
+   }
+  }
+ },
+ "prMark": "Mark {a} as prayed",
+ "@prMark": {
+  "placeholders": {
+   "a": {
+    "type": "String"
+   }
+  }
+ },
+ "prMarked": "{a}, prayed",
+ "@prMarked": {
+  "placeholders": {
+   "a": {
+    "type": "String"
+   }
+  }
+ },
+ "prUnmark": "{a} is marked as prayed. Tap to undo.",
+ "@prUnmark": {
+  "placeholders": {
+   "a": {
+    "type": "String"
+   }
+  }
+ },
+ "prNotYet": "{a} has not begun yet",
+ "@prNotYet": {
+  "placeholders": {
+   "a": {
+    "type": "String"
+   }
+  }
+ },
+ "prCount": "{n} of 5 prayed today",
+ "@prCount": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "prAllFive": "All five today",
+ "prLastThird": "Last third of the night",
+ "prMonth": "Month",
+ "prMonthTitle": "Month view",
+ "prPrevMonth": "Previous month",
+ "prNextMonth": "Next month",
+ "prDay": "Day",
+ "prMethodNote": "Worked out on your phone with {a}. Your mosque may differ by a few minutes.",
+ "@prMethodNote": {
+  "placeholders": {
+   "a": {
+    "type": "String"
+   }
+  }
+ },
+ "prAdjust": "Method, offsets and place",
+ "prsPlace": "Place",
+ "prsMethod": "Calculation method",
+ "prsAsr": "Asr",
+ "prsAsrShafi": "Earlier (Shafi'i, Maliki, Hanbali)",
+ "prsAsrHanafi": "Later (Hanafi)",
+ "prsHighLat": "Far from the equator",
+ "prsHighLatHelp": "Used on nights when the sky never gets fully dark.",
+ "prsAuto": "Automatic",
+ "prsMiddle": "Middle of the night",
+ "prsSeventh": "One seventh of the night",
+ "prsAngle": "Twilight angle",
+ "prsOffsets": "Match your mosque",
+ "prsOffsetsHelp": "Add or take away minutes for each prayer.",
+ "prsMinutes": "{a} min",
+ "@prsMinutes": {
+  "placeholders": {
+   "a": {
+    "type": "String"
+   }
+  }
+ },
+ "prsHijri": "Hijri date",
+ "prsHijriHelp": "Shift it if your country began the month on another day.",
+ "prsEarlier": "Earlier",
+ "prsLater": "Later",
+ "qbTitle": "Qibla",
+ "qbTurnRight": "Turn right",
+ "qbTurnLeft": "Turn left",
+ "qbFacing": "You are facing the qibla",
+ "qbDegrees": "{n}° from north",
+ "@qbDegrees": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "qbDistance": "{a} km to the Kaaba",
+ "@qbDistance": {
+  "placeholders": {
+   "a": {
+    "type": "String"
+   }
+  }
+ },
+ "qbWeak": "The compass is not sure right now",
+ "qbWeakBody": "Move away from metal and magnets, then draw a figure of eight in the air with your phone.",
+ "qbNone": "This phone gives no compass reading",
+ "qbNoneBody": "Use this drawing: north is at the top. Find north from the sun or a map, then face the arrow.",
+ "qbNeedPlace": "Choose your place first",
+ "qbNeedPlaceBody": "The direction depends on where you are.",
+ "qbFlat": "Hold the phone flat",
+ "north": "N",
+ "tsTap": "Tap anywhere to count",
+ "tsOf": "of {n}",
+ "@tsOf": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "tsReached": "Target reached",
+ "tsRounds": "{n, plural, =1{1 round} other{{n} rounds}}",
+ "@tsRounds": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "tsReset": "Start again",
+ "tsResetHold": "Hold to start again",
+ "tsUndo": "Take one back",
+ "tsTarget": "Target",
+ "tsNoTarget": "No target",
+ "tsCustom": "Other",
+ "tsCustomTitle": "Choose a number",
+ "tsChoose": "Choose a dhikr",
+ "tsAddOwn": "Add your own",
+ "tsOwnHint": "Write it as you say it",
+ "tsOwnNote": "Yours only, without a reference",
+ "tsHistory": "History",
+ "tsHistoryEmpty": "Your finished counts will be here",
+ "tsHistoryEmptyBody": "Reach a target, or leave with a count in hand, and it is saved.",
+ "tsTotal": "{n} today",
+ "@tsTotal": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "tsKept": "Count kept",
+ "tsNoLook": "A light tap each time, a stronger one every 11, and a long one at the target.",
+ "adNow": "For now",
+ "adDaily": "Every day",
+ "adSituations": "For a moment",
+ "adFavourites": "Favourites",
+ "adFavEmpty": "Nothing here yet",
+ "adFavEmptyBody": "Tap the heart on a duaa to keep it close.",
+ "adSearch": "Search in Arabic or English",
+ "adCount": "{n, plural, =1{1 duaa} other{{n} duaas}}",
+ "@adCount": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "adTimes": "{n, plural, =1{Once} other{{n} times}}",
+ "@adTimes": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "adDoneAll": "Done for now",
+ "adDoneAllBody": "May Allah accept it from you.",
+ "adAgain": "Go through again",
+ "adSaveFav": "Add to favourites",
+ "adDropFav": "Remove from favourites",
+ "adHadith": "{a} {b}",
+ "@adHadith": {
+  "placeholders": {
+   "a": {
+    "type": "String"
+   },
+   "b": {
+    "type": "String"
+   }
+  }
+ },
+ "adQuran": "Quran {a}",
+ "@adQuran": {
+  "placeholders": {
+   "a": {
+    "type": "String"
+   }
+  }
+ },
+ "adLeft": "{n} left",
+ "@adLeft": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "cat_morning": "Morning",
+ "cat_evening": "Evening",
+ "cat_prayer": "After prayer",
+ "cat_sleep": "Before sleep",
+ "cat_wake": "Waking up",
+ "cat_home": "Home",
+ "cat_mosque": "Mosque",
+ "cat_food": "Food and drink",
+ "cat_travel": "Travel",
+ "cat_distress": "Worry and distress",
+ "cat_choice": "Making a choice",
+ "cat_illness": "Illness",
+ "cat_loss": "Loss and grief",
+ "cat_weather": "Rain and wind",
+ "cat_people": "With people",
+ "cat_forgive": "Forgiveness",
+ "cat_hajj": "Hajj and Umrah",
+ "rmIntro": "Everything is off until you turn it on. Reminders are made on your phone and work offline.",
+ "rmPrayers": "Prayer times",
+ "rmBefore": "Also before",
+ "rmBeforeNone": "Not before",
+ "rmBeforeN": "{n} min before",
+ "@rmBeforeN": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "rmAtTime": "At prayer time",
+ "rmLesson": "Reviews and lesson",
+ "rmAnchor": "What to recite in prayer",
+ "rmAnchorBody": "From the prayers you chose in your lessons",
+ "rmMorning": "Morning adhkar",
+ "rmEvening": "Evening adhkar",
+ "rmKhatma": "Khatma portion",
+ "rmKhatmaNone": "Starts once you have a khatma plan",
+ "rmKahf": "Al-Kahf on Friday",
+ "rmStreak": "Keep the streak",
+ "rmStreakBody": "Only on a day without a lesson yet",
+ "rmYours": "Your day",
+ "rmQuiet": "Quiet hours",
+ "rmQuietBody": "Only prayer reminders come through",
+ "rmQuietLimits": "Keep it calm",
+ "rmFrom": "From",
+ "rmTo": "To",
+ "rmMax": "At most a day",
+ "rmMaxBody": "Prayers are not counted",
+ "rmTime": "At a set time",
+ "rmAfterPrayer": "After a prayer",
+ "rmAfterN": "{n} min after {a}",
+ "@rmAfterN": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   },
+   "a": {
+    "type": "String"
+   }
+  }
+ },
+ "rmAfter0": "At {a}",
+ "@rmAfter0": {
+  "placeholders": {
+   "a": {
+    "type": "String"
+   }
+  }
+ },
+ "rmTest": "Test my reminders",
+ "rmTestBody": "See exactly what is planned next",
+ "rmNeedPlace": "Prayer reminders need your place",
+ "rmAllow": "Allow notifications",
+ "rmAllowBody": "Bayan has no permission to notify you yet.",
+ "rmDenied": "Notifications are off for Bayan. You can turn them on in your phone settings.",
+ "rmOpenSettings": "Open settings",
+ "rmExact": "Allow exact times",
+ "rmExactBody": "Without this, Android may deliver reminders several minutes late.",
+ "rmBattery": "Reminders arriving late?",
+ "rmBatteryBody": "Some phones stop apps to save battery. Set Bayan to \"Unrestricted\" in its battery settings.",
+ "rmSendNow": "Send one now",
+ "rmSendSoon": "Send one in 10 seconds",
+ "rmSent": "Sent. It should arrive in a moment.",
+ "rmSoon": "Lock the phone and wait 10 seconds.",
+ "rmPlanned": "{n, plural, =0{Nothing planned} =1{1 planned} other{{n} planned}}",
+ "@rmPlanned": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "rmPlannedUntil": "The phone holds them until {a}. Opening Bayan plans further.",
+ "@rmPlannedUntil": {
+  "placeholders": {
+   "a": {
+    "type": "String"
+   }
+  }
+ },
+ "rmMismatch": "The phone holds {n} of {m}. Tap to plan again.",
+ "@rmMismatch": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   },
+   "m": {
+    "type": "int"
+   }
+  }
+ },
+ "rmNothing": "Turn on a reminder to see it here",
+ "rmNothingBody": "You will see the exact time and words of each one.",
+ "rmHeld": "Held back",
+ "rmHeldBody": "By quiet hours or your daily limit",
+ "rmStatusOk": "Notifications are allowed",
+ "rmStatusExactOk": "Exact times are allowed",
+ "ntPrayer": "{a}",
+ "@ntPrayer": {
+  "placeholders": {
+   "a": {
+    "type": "String"
+   }
+  }
+ },
+ "ntPrayerBody": "It is time for {a}",
+ "@ntPrayerBody": {
+  "placeholders": {
+   "a": {
+    "type": "String"
+   }
+  }
+ },
+ "ntRecite": "Recite {a} in {b}",
+ "@ntRecite": {
+  "placeholders": {
+   "a": {
+    "type": "String"
+   },
+   "b": {
+    "type": "String"
+   }
+  }
+ },
+ "ntBefore": "{a} in {n} min",
+ "@ntBefore": {
+  "placeholders": {
+   "a": {
+    "type": "String"
+   },
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "ntBeforeBody": "At {a}",
+ "@ntBeforeBody": {
+  "placeholders": {
+   "a": {
+    "type": "String"
+   }
+  }
+ },
+ "ntLesson": "A few quiet minutes",
+ "ntLessonBody": "Your next lesson is ready",
+ "ntReviews": "{n, plural, =1{1 review is ready} other{{n} reviews are ready}}",
+ "@ntReviews": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "ntMorningBody": "Begin the day with remembrance",
+ "ntEveningBody": "Close the day with remembrance",
+ "ntKhatma": "Your khatma portion",
+ "ntKhatmaBody": "Today's pages are waiting in the reader",
+ "ntKahf": "Al-Kahf on Friday",
+ "ntKahfBody": "Open it where you like and read",
+ "ntStreak": "There is still time today",
+ "ntStreakBody": "One short review keeps your {n} days going",
+ "@ntStreakBody": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "ntRenew": "Open Bayan to keep reminders going",
+ "ntRenewBody": "The phone only holds a limited number at a time",
+ "ntChPrayer": "Prayer times",
+ "ntChDaily": "Daily reminders",
+ "wReminders": "Would you like reminders?",
+ "wRemindersBody": "Pick what helps. Your phone will then ask you to allow notifications.",
+ "wRemPrayers": "The five prayers",
+ "wRemLesson": "A short lesson each day",
+ "wRemAdhkar": "Morning and evening adhkar",
+ "on": "On",
+ "off": "Off"
 }

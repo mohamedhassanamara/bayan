@@ -81,6 +81,17 @@ S = [
  dict(id=190, cats='people', ref=('abudawud',2130)), dict(id=196, cats='people', ref=('abudawud',4859)), dict(id=200, cats='people', ref=('abudawud',5125)),
  dict(id=233, cats='hajj', ref=('bukhari',1549)),
 ]
+# Short phrases for the counter: key, source item, where to cut, target, reference
+T = [
+ ('subhan', 106, 'سُبْحَانَ اللَّهِ', 'Subhanal-lah', 'How Perfect Allah is', 33, ('bukhari', 843)),
+ ('hamd', 106, 'الْحَمْدُ لِلَّهِ', 'Alhamdu lillah', 'All praise is for Allah', 33, ('bukhari', 843)),
+ ('akbar', 106, 'اللَّهُ أَكْبَرُ', 'Allahu akbar', 'Allah is the greatest', 33, ('bukhari', 843)),
+ ('istighfar', 66, 'أَسْتَغْفِرُ اللَّهَ', 'Astaghfirul-lah', 'I ask Allah for forgiveness', 100, ('tirmidhi', 300)),
+ ('bihamdih', 91, 'سُبْحَانَ اللَّهِ وَبِحَمْدِهِ', 'Subhanal-lahi wabihamdih', 'How perfect Allah is and I praise Him', 100, ('bukhari', 6405)),
+ ('tahlil', 93, 'لاَ إِلَهَ إِلاَّ اللَّهُ', 'La ilaha illal-lah', 'None has the right to be worshipped except Allah', 100, ('bukhari', 6403)),
+ ('hawla', 260, 'لاَ حَوْلَ وَلاَ قُوَّةَ إِلاَّ بِاللَّهِ', 'la hawla wala quwwata illa billah', 'There is no might nor power except with Allah', 33, ('bukhari', 4205)),
+ ('salawat', 53, 'اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ', 'Allahumma salli AAala Muhammad', 'O Allah, send prayers upon Muhammad', 100, ('bukhari', 3370)),
+]
 CATS = 'morning evening prayer sleep wake home mosque food travel distress choice illness loss weather people forgive hajj'.split()
 BOOKS = 'bukhari muslim abudawud tirmidhi nasai ibnmajah'.split()
 
@@ -220,9 +231,21 @@ def main():
         else: item.update(ar=ar, tr=tr or None, en=english(en))
         assert all(c in CATS for c in item['cats'])
         out.append(item)
+    beads = []
+    for key, i, a, t, e, n, r in T:
+        x = D[i][1]
+        try: ar = tidy(cut(x['ARABIC_TEXT'], [(a, a)]))
+        except ValueError: problems.append((key, 'cut', x['ARABIC_TEXT'])); continue
+        def find(f, v):  # letters as printed in the book, whatever the case
+            j = tidy(x[f]).lower().find(v.lower())
+            if j < 0: problems.append((key, f, tidy(x[f])[:260])); return ''
+            return tidy(x[f])[j:j + len(v)]
+        tr, en = find('LANGUAGE_ARABIC_TRANSLATED_TEXT', t), find('TRANSLATED_TEXT', e)
+        if max(cover(norm(ar), norm(re.sub('(^|\\s)و[\u064b-\u0652]*(?=ال)', r'\1', h['text']))) for h, _ in H[r]) < 1: problems.append((key, 'not in', r))
+        beads.append(dict(id=key, ar=ar, tr=translit(tr), en=en[:1].upper() + en[1:], target=n, book=r[0], number=r[1]))
     if problems:
         for p in problems: print('PROBLEM', *p)
         sys.exit(1)
-    json.dump(dict(version=1, items=out), open(OUT, 'w'), ensure_ascii=False, separators=(',', ':'))
+    json.dump(dict(version=1, items=out, beads=beads), open(OUT, 'w'), ensure_ascii=False, separators=(',', ':'))
     c = collections.Counter(k for i in out for k in i['cats']); print(len(out), 'items', dict(c))
 if __name__ == '__main__': main()

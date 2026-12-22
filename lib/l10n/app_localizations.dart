@@ -2776,6 +2776,1098 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Calculation method'**
   String get calcMethod;
+
+  /// No description provided for @prNow.
+  ///
+  /// In en, this message translates to:
+  /// **'Now'**
+  String get prNow;
+
+  /// No description provided for @prNextIn.
+  ///
+  /// In en, this message translates to:
+  /// **'{a} in {b}'**
+  String prNextIn(String a, String b);
+
+  /// No description provided for @prMark.
+  ///
+  /// In en, this message translates to:
+  /// **'Mark {a} as prayed'**
+  String prMark(String a);
+
+  /// No description provided for @prMarked.
+  ///
+  /// In en, this message translates to:
+  /// **'{a}, prayed'**
+  String prMarked(String a);
+
+  /// No description provided for @prUnmark.
+  ///
+  /// In en, this message translates to:
+  /// **'{a} is marked as prayed. Tap to undo.'**
+  String prUnmark(String a);
+
+  /// No description provided for @prNotYet.
+  ///
+  /// In en, this message translates to:
+  /// **'{a} has not begun yet'**
+  String prNotYet(String a);
+
+  /// No description provided for @prCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{n} of 5 prayed today'**
+  String prCount(int n);
+
+  /// No description provided for @prAllFive.
+  ///
+  /// In en, this message translates to:
+  /// **'All five today'**
+  String get prAllFive;
+
+  /// No description provided for @prLastThird.
+  ///
+  /// In en, this message translates to:
+  /// **'Last third of the night'**
+  String get prLastThird;
+
+  /// No description provided for @prMonth.
+  ///
+  /// In en, this message translates to:
+  /// **'Month'**
+  String get prMonth;
+
+  /// No description provided for @prMonthTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Month view'**
+  String get prMonthTitle;
+
+  /// No description provided for @prPrevMonth.
+  ///
+  /// In en, this message translates to:
+  /// **'Previous month'**
+  String get prPrevMonth;
+
+  /// No description provided for @prNextMonth.
+  ///
+  /// In en, this message translates to:
+  /// **'Next month'**
+  String get prNextMonth;
+
+  /// No description provided for @prDay.
+  ///
+  /// In en, this message translates to:
+  /// **'Day'**
+  String get prDay;
+
+  /// No description provided for @prMethodNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Worked out on your phone with {a}. Your mosque may differ by a few minutes.'**
+  String prMethodNote(String a);
+
+  /// No description provided for @prAdjust.
+  ///
+  /// In en, this message translates to:
+  /// **'Method, offsets and place'**
+  String get prAdjust;
+
+  /// No description provided for @prsPlace.
+  ///
+  /// In en, this message translates to:
+  /// **'Place'**
+  String get prsPlace;
+
+  /// No description provided for @prsMethod.
+  ///
+  /// In en, this message translates to:
+  /// **'Calculation method'**
+  String get prsMethod;
+
+  /// No description provided for @prsAsr.
+  ///
+  /// In en, this message translates to:
+  /// **'Asr'**
+  String get prsAsr;
+
+  /// No description provided for @prsAsrShafi.
+  ///
+  /// In en, this message translates to:
+  /// **'Earlier (Shafi\'i, Maliki, Hanbali)'**
+  String get prsAsrShafi;
+
+  /// No description provided for @prsAsrHanafi.
+  ///
+  /// In en, this message translates to:
+  /// **'Later (Hanafi)'**
+  String get prsAsrHanafi;
+
+  /// No description provided for @prsHighLat.
+  ///
+  /// In en, this message translates to:
+  /// **'Far from the equator'**
+  String get prsHighLat;
+
+  /// No description provided for @prsHighLatHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'Used on nights when the sky never gets fully dark.'**
+  String get prsHighLatHelp;
+
+  /// No description provided for @prsAuto.
+  ///
+  /// In en, this message translates to:
+  /// **'Automatic'**
+  String get prsAuto;
+
+  /// No description provided for @prsMiddle.
+  ///
+  /// In en, this message translates to:
+  /// **'Middle of the night'**
+  String get prsMiddle;
+
+  /// No description provided for @prsSeventh.
+  ///
+  /// In en, this message translates to:
+  /// **'One seventh of the night'**
+  String get prsSeventh;
+
+  /// No description provided for @prsAngle.
+  ///
+  /// In en, this message translates to:
+  /// **'Twilight angle'**
+  String get prsAngle;
+
+  /// No description provided for @prsOffsets.
+  ///
+  /// In en, this message translates to:
+  /// **'Match your mosque'**
+  String get prsOffsets;
+
+  /// No description provided for @prsOffsetsHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'Add or take away minutes for each prayer.'**
+  String get prsOffsetsHelp;
+
+  /// No description provided for @prsMinutes.
+  ///
+  /// In en, this message translates to:
+  /// **'{a} min'**
+  String prsMinutes(String a);
+
+  /// No description provided for @prsHijri.
+  ///
+  /// In en, this message translates to:
+  /// **'Hijri date'**
+  String get prsHijri;
+
+  /// No description provided for @prsHijriHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'Shift it if your country began the month on another day.'**
+  String get prsHijriHelp;
+
+  /// No description provided for @prsEarlier.
+  ///
+  /// In en, this message translates to:
+  /// **'Earlier'**
+  String get prsEarlier;
+
+  /// No description provided for @prsLater.
+  ///
+  /// In en, this message translates to:
+  /// **'Later'**
+  String get prsLater;
+
+  /// No description provided for @qbTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Qibla'**
+  String get qbTitle;
+
+  /// No description provided for @qbTurnRight.
+  ///
+  /// In en, this message translates to:
+  /// **'Turn right'**
+  String get qbTurnRight;
+
+  /// No description provided for @qbTurnLeft.
+  ///
+  /// In en, this message translates to:
+  /// **'Turn left'**
+  String get qbTurnLeft;
+
+  /// No description provided for @qbFacing.
+  ///
+  /// In en, this message translates to:
+  /// **'You are facing the qibla'**
+  String get qbFacing;
+
+  /// No description provided for @qbDegrees.
+  ///
+  /// In en, this message translates to:
+  /// **'{n}° from north'**
+  String qbDegrees(int n);
+
+  /// No description provided for @qbDistance.
+  ///
+  /// In en, this message translates to:
+  /// **'{a} km to the Kaaba'**
+  String qbDistance(String a);
+
+  /// No description provided for @qbWeak.
+  ///
+  /// In en, this message translates to:
+  /// **'The compass is not sure right now'**
+  String get qbWeak;
+
+  /// No description provided for @qbWeakBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Move away from metal and magnets, then draw a figure of eight in the air with your phone.'**
+  String get qbWeakBody;
+
+  /// No description provided for @qbNone.
+  ///
+  /// In en, this message translates to:
+  /// **'This phone gives no compass reading'**
+  String get qbNone;
+
+  /// No description provided for @qbNoneBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Use this drawing: north is at the top. Find north from the sun or a map, then face the arrow.'**
+  String get qbNoneBody;
+
+  /// No description provided for @qbNeedPlace.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose your place first'**
+  String get qbNeedPlace;
+
+  /// No description provided for @qbNeedPlaceBody.
+  ///
+  /// In en, this message translates to:
+  /// **'The direction depends on where you are.'**
+  String get qbNeedPlaceBody;
+
+  /// No description provided for @qbFlat.
+  ///
+  /// In en, this message translates to:
+  /// **'Hold the phone flat'**
+  String get qbFlat;
+
+  /// No description provided for @north.
+  ///
+  /// In en, this message translates to:
+  /// **'N'**
+  String get north;
+
+  /// No description provided for @tsTap.
+  ///
+  /// In en, this message translates to:
+  /// **'Tap anywhere to count'**
+  String get tsTap;
+
+  /// No description provided for @tsOf.
+  ///
+  /// In en, this message translates to:
+  /// **'of {n}'**
+  String tsOf(int n);
+
+  /// No description provided for @tsReached.
+  ///
+  /// In en, this message translates to:
+  /// **'Target reached'**
+  String get tsReached;
+
+  /// No description provided for @tsRounds.
+  ///
+  /// In en, this message translates to:
+  /// **'{n, plural, =1{1 round} other{{n} rounds}}'**
+  String tsRounds(int n);
+
+  /// No description provided for @tsReset.
+  ///
+  /// In en, this message translates to:
+  /// **'Start again'**
+  String get tsReset;
+
+  /// No description provided for @tsResetHold.
+  ///
+  /// In en, this message translates to:
+  /// **'Hold to start again'**
+  String get tsResetHold;
+
+  /// No description provided for @tsUndo.
+  ///
+  /// In en, this message translates to:
+  /// **'Take one back'**
+  String get tsUndo;
+
+  /// No description provided for @tsTarget.
+  ///
+  /// In en, this message translates to:
+  /// **'Target'**
+  String get tsTarget;
+
+  /// No description provided for @tsNoTarget.
+  ///
+  /// In en, this message translates to:
+  /// **'No target'**
+  String get tsNoTarget;
+
+  /// No description provided for @tsCustom.
+  ///
+  /// In en, this message translates to:
+  /// **'Other'**
+  String get tsCustom;
+
+  /// No description provided for @tsCustomTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose a number'**
+  String get tsCustomTitle;
+
+  /// No description provided for @tsChoose.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose a dhikr'**
+  String get tsChoose;
+
+  /// No description provided for @tsAddOwn.
+  ///
+  /// In en, this message translates to:
+  /// **'Add your own'**
+  String get tsAddOwn;
+
+  /// No description provided for @tsOwnHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Write it as you say it'**
+  String get tsOwnHint;
+
+  /// No description provided for @tsOwnNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Yours only, without a reference'**
+  String get tsOwnNote;
+
+  /// No description provided for @tsHistory.
+  ///
+  /// In en, this message translates to:
+  /// **'History'**
+  String get tsHistory;
+
+  /// No description provided for @tsHistoryEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'Your finished counts will be here'**
+  String get tsHistoryEmpty;
+
+  /// No description provided for @tsHistoryEmptyBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Reach a target, or leave with a count in hand, and it is saved.'**
+  String get tsHistoryEmptyBody;
+
+  /// No description provided for @tsTotal.
+  ///
+  /// In en, this message translates to:
+  /// **'{n} today'**
+  String tsTotal(int n);
+
+  /// No description provided for @tsKept.
+  ///
+  /// In en, this message translates to:
+  /// **'Count kept'**
+  String get tsKept;
+
+  /// No description provided for @tsNoLook.
+  ///
+  /// In en, this message translates to:
+  /// **'A light tap each time, a stronger one every 11, and a long one at the target.'**
+  String get tsNoLook;
+
+  /// No description provided for @adNow.
+  ///
+  /// In en, this message translates to:
+  /// **'For now'**
+  String get adNow;
+
+  /// No description provided for @adDaily.
+  ///
+  /// In en, this message translates to:
+  /// **'Every day'**
+  String get adDaily;
+
+  /// No description provided for @adSituations.
+  ///
+  /// In en, this message translates to:
+  /// **'For a moment'**
+  String get adSituations;
+
+  /// No description provided for @adFavourites.
+  ///
+  /// In en, this message translates to:
+  /// **'Favourites'**
+  String get adFavourites;
+
+  /// No description provided for @adFavEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing here yet'**
+  String get adFavEmpty;
+
+  /// No description provided for @adFavEmptyBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Tap the heart on a duaa to keep it close.'**
+  String get adFavEmptyBody;
+
+  /// No description provided for @adSearch.
+  ///
+  /// In en, this message translates to:
+  /// **'Search in Arabic or English'**
+  String get adSearch;
+
+  /// No description provided for @adCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{n, plural, =1{1 duaa} other{{n} duaas}}'**
+  String adCount(int n);
+
+  /// No description provided for @adTimes.
+  ///
+  /// In en, this message translates to:
+  /// **'{n, plural, =1{Once} other{{n} times}}'**
+  String adTimes(int n);
+
+  /// No description provided for @adDoneAll.
+  ///
+  /// In en, this message translates to:
+  /// **'Done for now'**
+  String get adDoneAll;
+
+  /// No description provided for @adDoneAllBody.
+  ///
+  /// In en, this message translates to:
+  /// **'May Allah accept it from you.'**
+  String get adDoneAllBody;
+
+  /// No description provided for @adAgain.
+  ///
+  /// In en, this message translates to:
+  /// **'Go through again'**
+  String get adAgain;
+
+  /// No description provided for @adSaveFav.
+  ///
+  /// In en, this message translates to:
+  /// **'Add to favourites'**
+  String get adSaveFav;
+
+  /// No description provided for @adDropFav.
+  ///
+  /// In en, this message translates to:
+  /// **'Remove from favourites'**
+  String get adDropFav;
+
+  /// No description provided for @adHadith.
+  ///
+  /// In en, this message translates to:
+  /// **'{a} {b}'**
+  String adHadith(String a, String b);
+
+  /// No description provided for @adQuran.
+  ///
+  /// In en, this message translates to:
+  /// **'Quran {a}'**
+  String adQuran(String a);
+
+  /// No description provided for @adLeft.
+  ///
+  /// In en, this message translates to:
+  /// **'{n} left'**
+  String adLeft(int n);
+
+  /// No description provided for @cat_morning.
+  ///
+  /// In en, this message translates to:
+  /// **'Morning'**
+  String get cat_morning;
+
+  /// No description provided for @cat_evening.
+  ///
+  /// In en, this message translates to:
+  /// **'Evening'**
+  String get cat_evening;
+
+  /// No description provided for @cat_prayer.
+  ///
+  /// In en, this message translates to:
+  /// **'After prayer'**
+  String get cat_prayer;
+
+  /// No description provided for @cat_sleep.
+  ///
+  /// In en, this message translates to:
+  /// **'Before sleep'**
+  String get cat_sleep;
+
+  /// No description provided for @cat_wake.
+  ///
+  /// In en, this message translates to:
+  /// **'Waking up'**
+  String get cat_wake;
+
+  /// No description provided for @cat_home.
+  ///
+  /// In en, this message translates to:
+  /// **'Home'**
+  String get cat_home;
+
+  /// No description provided for @cat_mosque.
+  ///
+  /// In en, this message translates to:
+  /// **'Mosque'**
+  String get cat_mosque;
+
+  /// No description provided for @cat_food.
+  ///
+  /// In en, this message translates to:
+  /// **'Food and drink'**
+  String get cat_food;
+
+  /// No description provided for @cat_travel.
+  ///
+  /// In en, this message translates to:
+  /// **'Travel'**
+  String get cat_travel;
+
+  /// No description provided for @cat_distress.
+  ///
+  /// In en, this message translates to:
+  /// **'Worry and distress'**
+  String get cat_distress;
+
+  /// No description provided for @cat_choice.
+  ///
+  /// In en, this message translates to:
+  /// **'Making a choice'**
+  String get cat_choice;
+
+  /// No description provided for @cat_illness.
+  ///
+  /// In en, this message translates to:
+  /// **'Illness'**
+  String get cat_illness;
+
+  /// No description provided for @cat_loss.
+  ///
+  /// In en, this message translates to:
+  /// **'Loss and grief'**
+  String get cat_loss;
+
+  /// No description provided for @cat_weather.
+  ///
+  /// In en, this message translates to:
+  /// **'Rain and wind'**
+  String get cat_weather;
+
+  /// No description provided for @cat_people.
+  ///
+  /// In en, this message translates to:
+  /// **'With people'**
+  String get cat_people;
+
+  /// No description provided for @cat_forgive.
+  ///
+  /// In en, this message translates to:
+  /// **'Forgiveness'**
+  String get cat_forgive;
+
+  /// No description provided for @cat_hajj.
+  ///
+  /// In en, this message translates to:
+  /// **'Hajj and Umrah'**
+  String get cat_hajj;
+
+  /// No description provided for @rmIntro.
+  ///
+  /// In en, this message translates to:
+  /// **'Everything is off until you turn it on. Reminders are made on your phone and work offline.'**
+  String get rmIntro;
+
+  /// No description provided for @rmPrayers.
+  ///
+  /// In en, this message translates to:
+  /// **'Prayer times'**
+  String get rmPrayers;
+
+  /// No description provided for @rmBefore.
+  ///
+  /// In en, this message translates to:
+  /// **'Also before'**
+  String get rmBefore;
+
+  /// No description provided for @rmBeforeNone.
+  ///
+  /// In en, this message translates to:
+  /// **'Not before'**
+  String get rmBeforeNone;
+
+  /// No description provided for @rmBeforeN.
+  ///
+  /// In en, this message translates to:
+  /// **'{n} min before'**
+  String rmBeforeN(int n);
+
+  /// No description provided for @rmAtTime.
+  ///
+  /// In en, this message translates to:
+  /// **'At prayer time'**
+  String get rmAtTime;
+
+  /// No description provided for @rmLesson.
+  ///
+  /// In en, this message translates to:
+  /// **'Reviews and lesson'**
+  String get rmLesson;
+
+  /// No description provided for @rmAnchor.
+  ///
+  /// In en, this message translates to:
+  /// **'What to recite in prayer'**
+  String get rmAnchor;
+
+  /// No description provided for @rmAnchorBody.
+  ///
+  /// In en, this message translates to:
+  /// **'From the prayers you chose in your lessons'**
+  String get rmAnchorBody;
+
+  /// No description provided for @rmMorning.
+  ///
+  /// In en, this message translates to:
+  /// **'Morning adhkar'**
+  String get rmMorning;
+
+  /// No description provided for @rmEvening.
+  ///
+  /// In en, this message translates to:
+  /// **'Evening adhkar'**
+  String get rmEvening;
+
+  /// No description provided for @rmKhatma.
+  ///
+  /// In en, this message translates to:
+  /// **'Khatma portion'**
+  String get rmKhatma;
+
+  /// No description provided for @rmKhatmaNone.
+  ///
+  /// In en, this message translates to:
+  /// **'Starts once you have a khatma plan'**
+  String get rmKhatmaNone;
+
+  /// No description provided for @rmKahf.
+  ///
+  /// In en, this message translates to:
+  /// **'Al-Kahf on Friday'**
+  String get rmKahf;
+
+  /// No description provided for @rmStreak.
+  ///
+  /// In en, this message translates to:
+  /// **'Keep the streak'**
+  String get rmStreak;
+
+  /// No description provided for @rmStreakBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Only on a day without a lesson yet'**
+  String get rmStreakBody;
+
+  /// No description provided for @rmYours.
+  ///
+  /// In en, this message translates to:
+  /// **'Your day'**
+  String get rmYours;
+
+  /// No description provided for @rmQuiet.
+  ///
+  /// In en, this message translates to:
+  /// **'Quiet hours'**
+  String get rmQuiet;
+
+  /// No description provided for @rmQuietBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Only prayer reminders come through'**
+  String get rmQuietBody;
+
+  /// No description provided for @rmQuietLimits.
+  ///
+  /// In en, this message translates to:
+  /// **'Keep it calm'**
+  String get rmQuietLimits;
+
+  /// No description provided for @rmFrom.
+  ///
+  /// In en, this message translates to:
+  /// **'From'**
+  String get rmFrom;
+
+  /// No description provided for @rmTo.
+  ///
+  /// In en, this message translates to:
+  /// **'To'**
+  String get rmTo;
+
+  /// No description provided for @rmMax.
+  ///
+  /// In en, this message translates to:
+  /// **'At most a day'**
+  String get rmMax;
+
+  /// No description provided for @rmMaxBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Prayers are not counted'**
+  String get rmMaxBody;
+
+  /// No description provided for @rmTime.
+  ///
+  /// In en, this message translates to:
+  /// **'At a set time'**
+  String get rmTime;
+
+  /// No description provided for @rmAfterPrayer.
+  ///
+  /// In en, this message translates to:
+  /// **'After a prayer'**
+  String get rmAfterPrayer;
+
+  /// No description provided for @rmAfterN.
+  ///
+  /// In en, this message translates to:
+  /// **'{n} min after {a}'**
+  String rmAfterN(int n, String a);
+
+  /// No description provided for @rmAfter0.
+  ///
+  /// In en, this message translates to:
+  /// **'At {a}'**
+  String rmAfter0(String a);
+
+  /// No description provided for @rmTest.
+  ///
+  /// In en, this message translates to:
+  /// **'Test my reminders'**
+  String get rmTest;
+
+  /// No description provided for @rmTestBody.
+  ///
+  /// In en, this message translates to:
+  /// **'See exactly what is planned next'**
+  String get rmTestBody;
+
+  /// No description provided for @rmNeedPlace.
+  ///
+  /// In en, this message translates to:
+  /// **'Prayer reminders need your place'**
+  String get rmNeedPlace;
+
+  /// No description provided for @rmAllow.
+  ///
+  /// In en, this message translates to:
+  /// **'Allow notifications'**
+  String get rmAllow;
+
+  /// No description provided for @rmAllowBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Bayan has no permission to notify you yet.'**
+  String get rmAllowBody;
+
+  /// No description provided for @rmDenied.
+  ///
+  /// In en, this message translates to:
+  /// **'Notifications are off for Bayan. You can turn them on in your phone settings.'**
+  String get rmDenied;
+
+  /// No description provided for @rmOpenSettings.
+  ///
+  /// In en, this message translates to:
+  /// **'Open settings'**
+  String get rmOpenSettings;
+
+  /// No description provided for @rmExact.
+  ///
+  /// In en, this message translates to:
+  /// **'Allow exact times'**
+  String get rmExact;
+
+  /// No description provided for @rmExactBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Without this, Android may deliver reminders several minutes late.'**
+  String get rmExactBody;
+
+  /// No description provided for @rmBattery.
+  ///
+  /// In en, this message translates to:
+  /// **'Reminders arriving late?'**
+  String get rmBattery;
+
+  /// No description provided for @rmBatteryBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Some phones stop apps to save battery. Set Bayan to \"Unrestricted\" in its battery settings.'**
+  String get rmBatteryBody;
+
+  /// No description provided for @rmSendNow.
+  ///
+  /// In en, this message translates to:
+  /// **'Send one now'**
+  String get rmSendNow;
+
+  /// No description provided for @rmSendSoon.
+  ///
+  /// In en, this message translates to:
+  /// **'Send one in 10 seconds'**
+  String get rmSendSoon;
+
+  /// No description provided for @rmSent.
+  ///
+  /// In en, this message translates to:
+  /// **'Sent. It should arrive in a moment.'**
+  String get rmSent;
+
+  /// No description provided for @rmSoon.
+  ///
+  /// In en, this message translates to:
+  /// **'Lock the phone and wait 10 seconds.'**
+  String get rmSoon;
+
+  /// No description provided for @rmPlanned.
+  ///
+  /// In en, this message translates to:
+  /// **'{n, plural, =0{Nothing planned} =1{1 planned} other{{n} planned}}'**
+  String rmPlanned(int n);
+
+  /// No description provided for @rmPlannedUntil.
+  ///
+  /// In en, this message translates to:
+  /// **'The phone holds them until {a}. Opening Bayan plans further.'**
+  String rmPlannedUntil(String a);
+
+  /// No description provided for @rmMismatch.
+  ///
+  /// In en, this message translates to:
+  /// **'The phone holds {n} of {m}. Tap to plan again.'**
+  String rmMismatch(int n, int m);
+
+  /// No description provided for @rmNothing.
+  ///
+  /// In en, this message translates to:
+  /// **'Turn on a reminder to see it here'**
+  String get rmNothing;
+
+  /// No description provided for @rmNothingBody.
+  ///
+  /// In en, this message translates to:
+  /// **'You will see the exact time and words of each one.'**
+  String get rmNothingBody;
+
+  /// No description provided for @rmHeld.
+  ///
+  /// In en, this message translates to:
+  /// **'Held back'**
+  String get rmHeld;
+
+  /// No description provided for @rmHeldBody.
+  ///
+  /// In en, this message translates to:
+  /// **'By quiet hours or your daily limit'**
+  String get rmHeldBody;
+
+  /// No description provided for @rmStatusOk.
+  ///
+  /// In en, this message translates to:
+  /// **'Notifications are allowed'**
+  String get rmStatusOk;
+
+  /// No description provided for @rmStatusExactOk.
+  ///
+  /// In en, this message translates to:
+  /// **'Exact times are allowed'**
+  String get rmStatusExactOk;
+
+  /// No description provided for @ntPrayer.
+  ///
+  /// In en, this message translates to:
+  /// **'{a}'**
+  String ntPrayer(String a);
+
+  /// No description provided for @ntPrayerBody.
+  ///
+  /// In en, this message translates to:
+  /// **'It is time for {a}'**
+  String ntPrayerBody(String a);
+
+  /// No description provided for @ntRecite.
+  ///
+  /// In en, this message translates to:
+  /// **'Recite {a} in {b}'**
+  String ntRecite(String a, String b);
+
+  /// No description provided for @ntBefore.
+  ///
+  /// In en, this message translates to:
+  /// **'{a} in {n} min'**
+  String ntBefore(String a, int n);
+
+  /// No description provided for @ntBeforeBody.
+  ///
+  /// In en, this message translates to:
+  /// **'At {a}'**
+  String ntBeforeBody(String a);
+
+  /// No description provided for @ntLesson.
+  ///
+  /// In en, this message translates to:
+  /// **'A few quiet minutes'**
+  String get ntLesson;
+
+  /// No description provided for @ntLessonBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Your next lesson is ready'**
+  String get ntLessonBody;
+
+  /// No description provided for @ntReviews.
+  ///
+  /// In en, this message translates to:
+  /// **'{n, plural, =1{1 review is ready} other{{n} reviews are ready}}'**
+  String ntReviews(int n);
+
+  /// No description provided for @ntMorningBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Begin the day with remembrance'**
+  String get ntMorningBody;
+
+  /// No description provided for @ntEveningBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Close the day with remembrance'**
+  String get ntEveningBody;
+
+  /// No description provided for @ntKhatma.
+  ///
+  /// In en, this message translates to:
+  /// **'Your khatma portion'**
+  String get ntKhatma;
+
+  /// No description provided for @ntKhatmaBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Today\'s pages are waiting in the reader'**
+  String get ntKhatmaBody;
+
+  /// No description provided for @ntKahf.
+  ///
+  /// In en, this message translates to:
+  /// **'Al-Kahf on Friday'**
+  String get ntKahf;
+
+  /// No description provided for @ntKahfBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Open it where you like and read'**
+  String get ntKahfBody;
+
+  /// No description provided for @ntStreak.
+  ///
+  /// In en, this message translates to:
+  /// **'There is still time today'**
+  String get ntStreak;
+
+  /// No description provided for @ntStreakBody.
+  ///
+  /// In en, this message translates to:
+  /// **'One short review keeps your {n} days going'**
+  String ntStreakBody(int n);
+
+  /// No description provided for @ntRenew.
+  ///
+  /// In en, this message translates to:
+  /// **'Open Bayan to keep reminders going'**
+  String get ntRenew;
+
+  /// No description provided for @ntRenewBody.
+  ///
+  /// In en, this message translates to:
+  /// **'The phone only holds a limited number at a time'**
+  String get ntRenewBody;
+
+  /// No description provided for @ntChPrayer.
+  ///
+  /// In en, this message translates to:
+  /// **'Prayer times'**
+  String get ntChPrayer;
+
+  /// No description provided for @ntChDaily.
+  ///
+  /// In en, this message translates to:
+  /// **'Daily reminders'**
+  String get ntChDaily;
+
+  /// No description provided for @wReminders.
+  ///
+  /// In en, this message translates to:
+  /// **'Would you like reminders?'**
+  String get wReminders;
+
+  /// No description provided for @wRemindersBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Pick what helps. Your phone will then ask you to allow notifications.'**
+  String get wRemindersBody;
+
+  /// No description provided for @wRemPrayers.
+  ///
+  /// In en, this message translates to:
+  /// **'The five prayers'**
+  String get wRemPrayers;
+
+  /// No description provided for @wRemLesson.
+  ///
+  /// In en, this message translates to:
+  /// **'A short lesson each day'**
+  String get wRemLesson;
+
+  /// No description provided for @wRemAdhkar.
+  ///
+  /// In en, this message translates to:
+  /// **'Morning and evening adhkar'**
+  String get wRemAdhkar;
+
+  /// No description provided for @on.
+  ///
+  /// In en, this message translates to:
+  /// **'On'**
+  String get on;
+
+  /// No description provided for @off.
+  ///
+  /// In en, this message translates to:
+  /// **'Off'**
+  String get off;
 }
 
 class _AppLocalizationsDelegate

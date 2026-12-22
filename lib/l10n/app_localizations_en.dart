@@ -1578,4 +1578,655 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get calcMethod => 'Calculation method';
+
+  @override
+  String get prNow => 'Now';
+
+  @override
+  String prNextIn(String a, String b) {
+    return '$a in $b';
+  }
+
+  @override
+  String prMark(String a) {
+    return 'Mark $a as prayed';
+  }
+
+  @override
+  String prMarked(String a) {
+    return '$a, prayed';
+  }
+
+  @override
+  String prUnmark(String a) {
+    return '$a is marked as prayed. Tap to undo.';
+  }
+
+  @override
+  String prNotYet(String a) {
+    return '$a has not begun yet';
+  }
+
+  @override
+  String prCount(int n) {
+    return '$n of 5 prayed today';
+  }
+
+  @override
+  String get prAllFive => 'All five today';
+
+  @override
+  String get prLastThird => 'Last third of the night';
+
+  @override
+  String get prMonth => 'Month';
+
+  @override
+  String get prMonthTitle => 'Month view';
+
+  @override
+  String get prPrevMonth => 'Previous month';
+
+  @override
+  String get prNextMonth => 'Next month';
+
+  @override
+  String get prDay => 'Day';
+
+  @override
+  String prMethodNote(String a) {
+    return 'Worked out on your phone with $a. Your mosque may differ by a few minutes.';
+  }
+
+  @override
+  String get prAdjust => 'Method, offsets and place';
+
+  @override
+  String get prsPlace => 'Place';
+
+  @override
+  String get prsMethod => 'Calculation method';
+
+  @override
+  String get prsAsr => 'Asr';
+
+  @override
+  String get prsAsrShafi => 'Earlier (Shafi\'i, Maliki, Hanbali)';
+
+  @override
+  String get prsAsrHanafi => 'Later (Hanafi)';
+
+  @override
+  String get prsHighLat => 'Far from the equator';
+
+  @override
+  String get prsHighLatHelp =>
+      'Used on nights when the sky never gets fully dark.';
+
+  @override
+  String get prsAuto => 'Automatic';
+
+  @override
+  String get prsMiddle => 'Middle of the night';
+
+  @override
+  String get prsSeventh => 'One seventh of the night';
+
+  @override
+  String get prsAngle => 'Twilight angle';
+
+  @override
+  String get prsOffsets => 'Match your mosque';
+
+  @override
+  String get prsOffsetsHelp => 'Add or take away minutes for each prayer.';
+
+  @override
+  String prsMinutes(String a) {
+    return '$a min';
+  }
+
+  @override
+  String get prsHijri => 'Hijri date';
+
+  @override
+  String get prsHijriHelp =>
+      'Shift it if your country began the month on another day.';
+
+  @override
+  String get prsEarlier => 'Earlier';
+
+  @override
+  String get prsLater => 'Later';
+
+  @override
+  String get qbTitle => 'Qibla';
+
+  @override
+  String get qbTurnRight => 'Turn right';
+
+  @override
+  String get qbTurnLeft => 'Turn left';
+
+  @override
+  String get qbFacing => 'You are facing the qibla';
+
+  @override
+  String qbDegrees(int n) {
+    return '$n° from north';
+  }
+
+  @override
+  String qbDistance(String a) {
+    return '$a km to the Kaaba';
+  }
+
+  @override
+  String get qbWeak => 'The compass is not sure right now';
+
+  @override
+  String get qbWeakBody =>
+      'Move away from metal and magnets, then draw a figure of eight in the air with your phone.';
+
+  @override
+  String get qbNone => 'This phone gives no compass reading';
+
+  @override
+  String get qbNoneBody =>
+      'Use this drawing: north is at the top. Find north from the sun or a map, then face the arrow.';
+
+  @override
+  String get qbNeedPlace => 'Choose your place first';
+
+  @override
+  String get qbNeedPlaceBody => 'The direction depends on where you are.';
+
+  @override
+  String get qbFlat => 'Hold the phone flat';
+
+  @override
+  String get north => 'N';
+
+  @override
+  String get tsTap => 'Tap anywhere to count';
+
+  @override
+  String tsOf(int n) {
+    return 'of $n';
+  }
+
+  @override
+  String get tsReached => 'Target reached';
+
+  @override
+  String tsRounds(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n rounds',
+      one: '1 round',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get tsReset => 'Start again';
+
+  @override
+  String get tsResetHold => 'Hold to start again';
+
+  @override
+  String get tsUndo => 'Take one back';
+
+  @override
+  String get tsTarget => 'Target';
+
+  @override
+  String get tsNoTarget => 'No target';
+
+  @override
+  String get tsCustom => 'Other';
+
+  @override
+  String get tsCustomTitle => 'Choose a number';
+
+  @override
+  String get tsChoose => 'Choose a dhikr';
+
+  @override
+  String get tsAddOwn => 'Add your own';
+
+  @override
+  String get tsOwnHint => 'Write it as you say it';
+
+  @override
+  String get tsOwnNote => 'Yours only, without a reference';
+
+  @override
+  String get tsHistory => 'History';
+
+  @override
+  String get tsHistoryEmpty => 'Your finished counts will be here';
+
+  @override
+  String get tsHistoryEmptyBody =>
+      'Reach a target, or leave with a count in hand, and it is saved.';
+
+  @override
+  String tsTotal(int n) {
+    return '$n today';
+  }
+
+  @override
+  String get tsKept => 'Count kept';
+
+  @override
+  String get tsNoLook =>
+      'A light tap each time, a stronger one every 11, and a long one at the target.';
+
+  @override
+  String get adNow => 'For now';
+
+  @override
+  String get adDaily => 'Every day';
+
+  @override
+  String get adSituations => 'For a moment';
+
+  @override
+  String get adFavourites => 'Favourites';
+
+  @override
+  String get adFavEmpty => 'Nothing here yet';
+
+  @override
+  String get adFavEmptyBody => 'Tap the heart on a duaa to keep it close.';
+
+  @override
+  String get adSearch => 'Search in Arabic or English';
+
+  @override
+  String adCount(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n duaas',
+      one: '1 duaa',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String adTimes(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n times',
+      one: 'Once',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get adDoneAll => 'Done for now';
+
+  @override
+  String get adDoneAllBody => 'May Allah accept it from you.';
+
+  @override
+  String get adAgain => 'Go through again';
+
+  @override
+  String get adSaveFav => 'Add to favourites';
+
+  @override
+  String get adDropFav => 'Remove from favourites';
+
+  @override
+  String adHadith(String a, String b) {
+    return '$a $b';
+  }
+
+  @override
+  String adQuran(String a) {
+    return 'Quran $a';
+  }
+
+  @override
+  String adLeft(int n) {
+    return '$n left';
+  }
+
+  @override
+  String get cat_morning => 'Morning';
+
+  @override
+  String get cat_evening => 'Evening';
+
+  @override
+  String get cat_prayer => 'After prayer';
+
+  @override
+  String get cat_sleep => 'Before sleep';
+
+  @override
+  String get cat_wake => 'Waking up';
+
+  @override
+  String get cat_home => 'Home';
+
+  @override
+  String get cat_mosque => 'Mosque';
+
+  @override
+  String get cat_food => 'Food and drink';
+
+  @override
+  String get cat_travel => 'Travel';
+
+  @override
+  String get cat_distress => 'Worry and distress';
+
+  @override
+  String get cat_choice => 'Making a choice';
+
+  @override
+  String get cat_illness => 'Illness';
+
+  @override
+  String get cat_loss => 'Loss and grief';
+
+  @override
+  String get cat_weather => 'Rain and wind';
+
+  @override
+  String get cat_people => 'With people';
+
+  @override
+  String get cat_forgive => 'Forgiveness';
+
+  @override
+  String get cat_hajj => 'Hajj and Umrah';
+
+  @override
+  String get rmIntro =>
+      'Everything is off until you turn it on. Reminders are made on your phone and work offline.';
+
+  @override
+  String get rmPrayers => 'Prayer times';
+
+  @override
+  String get rmBefore => 'Also before';
+
+  @override
+  String get rmBeforeNone => 'Not before';
+
+  @override
+  String rmBeforeN(int n) {
+    return '$n min before';
+  }
+
+  @override
+  String get rmAtTime => 'At prayer time';
+
+  @override
+  String get rmLesson => 'Reviews and lesson';
+
+  @override
+  String get rmAnchor => 'What to recite in prayer';
+
+  @override
+  String get rmAnchorBody => 'From the prayers you chose in your lessons';
+
+  @override
+  String get rmMorning => 'Morning adhkar';
+
+  @override
+  String get rmEvening => 'Evening adhkar';
+
+  @override
+  String get rmKhatma => 'Khatma portion';
+
+  @override
+  String get rmKhatmaNone => 'Starts once you have a khatma plan';
+
+  @override
+  String get rmKahf => 'Al-Kahf on Friday';
+
+  @override
+  String get rmStreak => 'Keep the streak';
+
+  @override
+  String get rmStreakBody => 'Only on a day without a lesson yet';
+
+  @override
+  String get rmYours => 'Your day';
+
+  @override
+  String get rmQuiet => 'Quiet hours';
+
+  @override
+  String get rmQuietBody => 'Only prayer reminders come through';
+
+  @override
+  String get rmQuietLimits => 'Keep it calm';
+
+  @override
+  String get rmFrom => 'From';
+
+  @override
+  String get rmTo => 'To';
+
+  @override
+  String get rmMax => 'At most a day';
+
+  @override
+  String get rmMaxBody => 'Prayers are not counted';
+
+  @override
+  String get rmTime => 'At a set time';
+
+  @override
+  String get rmAfterPrayer => 'After a prayer';
+
+  @override
+  String rmAfterN(int n, String a) {
+    return '$n min after $a';
+  }
+
+  @override
+  String rmAfter0(String a) {
+    return 'At $a';
+  }
+
+  @override
+  String get rmTest => 'Test my reminders';
+
+  @override
+  String get rmTestBody => 'See exactly what is planned next';
+
+  @override
+  String get rmNeedPlace => 'Prayer reminders need your place';
+
+  @override
+  String get rmAllow => 'Allow notifications';
+
+  @override
+  String get rmAllowBody => 'Bayan has no permission to notify you yet.';
+
+  @override
+  String get rmDenied =>
+      'Notifications are off for Bayan. You can turn them on in your phone settings.';
+
+  @override
+  String get rmOpenSettings => 'Open settings';
+
+  @override
+  String get rmExact => 'Allow exact times';
+
+  @override
+  String get rmExactBody =>
+      'Without this, Android may deliver reminders several minutes late.';
+
+  @override
+  String get rmBattery => 'Reminders arriving late?';
+
+  @override
+  String get rmBatteryBody =>
+      'Some phones stop apps to save battery. Set Bayan to \"Unrestricted\" in its battery settings.';
+
+  @override
+  String get rmSendNow => 'Send one now';
+
+  @override
+  String get rmSendSoon => 'Send one in 10 seconds';
+
+  @override
+  String get rmSent => 'Sent. It should arrive in a moment.';
+
+  @override
+  String get rmSoon => 'Lock the phone and wait 10 seconds.';
+
+  @override
+  String rmPlanned(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n planned',
+      one: '1 planned',
+      zero: 'Nothing planned',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String rmPlannedUntil(String a) {
+    return 'The phone holds them until $a. Opening Bayan plans further.';
+  }
+
+  @override
+  String rmMismatch(int n, int m) {
+    return 'The phone holds $n of $m. Tap to plan again.';
+  }
+
+  @override
+  String get rmNothing => 'Turn on a reminder to see it here';
+
+  @override
+  String get rmNothingBody =>
+      'You will see the exact time and words of each one.';
+
+  @override
+  String get rmHeld => 'Held back';
+
+  @override
+  String get rmHeldBody => 'By quiet hours or your daily limit';
+
+  @override
+  String get rmStatusOk => 'Notifications are allowed';
+
+  @override
+  String get rmStatusExactOk => 'Exact times are allowed';
+
+  @override
+  String ntPrayer(String a) {
+    return '$a';
+  }
+
+  @override
+  String ntPrayerBody(String a) {
+    return 'It is time for $a';
+  }
+
+  @override
+  String ntRecite(String a, String b) {
+    return 'Recite $a in $b';
+  }
+
+  @override
+  String ntBefore(String a, int n) {
+    return '$a in $n min';
+  }
+
+  @override
+  String ntBeforeBody(String a) {
+    return 'At $a';
+  }
+
+  @override
+  String get ntLesson => 'A few quiet minutes';
+
+  @override
+  String get ntLessonBody => 'Your next lesson is ready';
+
+  @override
+  String ntReviews(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n reviews are ready',
+      one: '1 review is ready',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get ntMorningBody => 'Begin the day with remembrance';
+
+  @override
+  String get ntEveningBody => 'Close the day with remembrance';
+
+  @override
+  String get ntKhatma => 'Your khatma portion';
+
+  @override
+  String get ntKhatmaBody => 'Today\'s pages are waiting in the reader';
+
+  @override
+  String get ntKahf => 'Al-Kahf on Friday';
+
+  @override
+  String get ntKahfBody => 'Open it where you like and read';
+
+  @override
+  String get ntStreak => 'There is still time today';
+
+  @override
+  String ntStreakBody(int n) {
+    return 'One short review keeps your $n days going';
+  }
+
+  @override
+  String get ntRenew => 'Open Bayan to keep reminders going';
+
+  @override
+  String get ntRenewBody => 'The phone only holds a limited number at a time';
+
+  @override
+  String get ntChPrayer => 'Prayer times';
+
+  @override
+  String get ntChDaily => 'Daily reminders';
+
+  @override
+  String get wReminders => 'Would you like reminders?';
+
+  @override
+  String get wRemindersBody =>
+      'Pick what helps. Your phone will then ask you to allow notifications.';
+
+  @override
+  String get wRemPrayers => 'The five prayers';
+
+  @override
+  String get wRemLesson => 'A short lesson each day';
+
+  @override
+  String get wRemAdhkar => 'Morning and evening adhkar';
+
+  @override
+  String get on => 'On';
+
+  @override
+  String get off => 'Off';
 }

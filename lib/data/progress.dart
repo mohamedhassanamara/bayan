@@ -108,7 +108,7 @@ class Gain {
   bool get leveledUp => levelAfter > levelBefore;
 }
 
-const _kvKeys = ['lastUnit', 'lastRead', 'khatma', 'nurBase', 'longestBefore', 'pagesToday'];
+const _kvKeys = ['lastUnit', 'lastRead', 'khatma', 'nurBase', 'longestBefore', 'pagesToday', 'adhkar'];
 
 Future<Progress> loadProgress(AppDatabase db) async {
   final kv = <String, dynamic>{

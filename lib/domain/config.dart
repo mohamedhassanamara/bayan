@@ -53,3 +53,12 @@ abstract final class UnitRules {
 }
 
 const ayahTotal = 6236;
+
+abstract final class ReminderRules {
+  /// iOS keeps 64 pending notifications. Everything here stays under 60.
+  static const capacity = 59;
+  static const horizonDays = 30;
+
+  /// Reminders a day other than prayers.
+  static const dailyMax = 4;
+}
