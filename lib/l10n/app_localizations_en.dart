@@ -2295,4 +2295,10 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get prNextDay => 'Next day';
+
+  @override
+  String get less => 'Less';
+
+  @override
+  String get more => 'More';
 }

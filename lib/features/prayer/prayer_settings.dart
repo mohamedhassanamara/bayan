@@ -31,18 +31,18 @@ class StepperRow extends StatelessWidget {
               children: [Text(title, style: context.t.bodyLarge!.copyWith(fontWeight: FontWeight.w600)), if (subtitle != null) Text(subtitle!, style: context.t.bodySmall)],
             ),
           ),
-          b(Icons.remove_rounded, context.l.prsEarlier, value - step),
+          b(Icons.remove_rounded, context.l.less, value - step),
           ConstrainedBox(
             constraints: const BoxConstraints(minWidth: 44),
             child: Semantics(
-              liveRegion: true,
+              container: true, liveRegion: true,
               child: AnimatedSwitcher(
                 duration: context.motion(Motion.quick),
                 child: Text(shown, key: ValueKey(shown), textAlign: TextAlign.center, textDirection: TextDirection.ltr, style: context.t.titleMedium!.copyWith(fontFeatures: const [FontFeature.tabularFigures()])),
               ),
             ),
           ),
-          b(Icons.add_rounded, context.l.prsLater, value + step),
+          b(Icons.add_rounded, context.l.more, value + step),
         ],
       ),
     );

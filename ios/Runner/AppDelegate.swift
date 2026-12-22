@@ -1,6 +1,7 @@
 import CoreLocation
 import Flutter
 import UIKit
+import UserNotifications
 import workmanager_apple
 
 @main
@@ -11,6 +12,8 @@ import workmanager_apple
     _ application: UIApplication,
     didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?
   ) -> Bool {
+    // without this a tapped reminder opens the app but not its page
+    UNUserNotificationCenter.current().delegate = self as? UNUserNotificationCenterDelegate
     // iOS decides when this runs; the app also plans again every time it opens
     WorkmanagerPlugin.registerPeriodicTask(withIdentifier: "app.bayan.bayan.refresh", frequency: NSNumber(value: 6 * 60 * 60))
     WorkmanagerPlugin.setPluginRegistrantCallback { registry in GeneratedPluginRegistrant.register(with: registry) }

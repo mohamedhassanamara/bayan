@@ -191,7 +191,7 @@ class RowItem extends StatelessWidget {
         ),
       ),
     );
-    return onTap == null ? MergeSemantics(child: row) : Pressable(onTap: onTap, scale: .99, child: MergeSemantics(child: row));
+    return MergeSemantics(child: onTap == null ? row : Pressable(onTap: onTap, scale: .99, child: row));
   }
 }
 

@@ -2314,4 +2314,10 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get prNextDay => 'اليوم التالي';
+
+  @override
+  String get less => 'أقل';
+
+  @override
+  String get more => 'أكثر';
 }

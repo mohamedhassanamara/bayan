@@ -646,5 +646,7 @@
  "wgStreak": "{n, plural, =1{يوم واحد} two{يومان} few{{n} أيام} other{{n} يوما}}",
  "rmAnchorAsk": "ذكّرني عند {a}",
  "prPrevDay": "اليوم السابق",
- "prNextDay": "اليوم التالي"
+ "prNextDay": "اليوم التالي",
+ "less": "أقل",
+ "more": "أكثر"
 }
