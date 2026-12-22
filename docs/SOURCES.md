@@ -13,3 +13,4 @@ Terms marked "to confirm" have not been read by me in this project yet and must 
 | Word timings | Quran Foundation API | Bundled | Same | **Conflicts with bundling** |
 | Recitations | everyayah.com | Streamed, user downloads | To confirm | To confirm |
 | Fonts: Amiri Quran, IBM Plex Sans Arabic, Plus Jakarta Sans | Google Fonts | Bundled | SIL OFL 1.1 | Ship the licence text |
+| City list for prayer times | GeoNames cities15000 | Bundled (reduced) | CC BY 4.0 | Credit |

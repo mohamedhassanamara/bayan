@@ -274,6 +274,396 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Long press to hear this word'**
   String get hintLongPressWord;
+
+  /// No description provided for @fajr.
+  ///
+  /// In en, this message translates to:
+  /// **'Fajr'**
+  String get fajr;
+
+  /// No description provided for @sunrise.
+  ///
+  /// In en, this message translates to:
+  /// **'Sunrise'**
+  String get sunrise;
+
+  /// No description provided for @dhuhr.
+  ///
+  /// In en, this message translates to:
+  /// **'Dhuhr'**
+  String get dhuhr;
+
+  /// No description provided for @asr.
+  ///
+  /// In en, this message translates to:
+  /// **'Asr'**
+  String get asr;
+
+  /// No description provided for @maghrib.
+  ///
+  /// In en, this message translates to:
+  /// **'Maghrib'**
+  String get maghrib;
+
+  /// No description provided for @isha.
+  ///
+  /// In en, this message translates to:
+  /// **'Isha'**
+  String get isha;
+
+  /// No description provided for @inHoursMinutes.
+  ///
+  /// In en, this message translates to:
+  /// **'in {n} h {m} min'**
+  String inHoursMinutes(int n, int m);
+
+  /// No description provided for @inMinutes.
+  ///
+  /// In en, this message translates to:
+  /// **'in {n} min'**
+  String inMinutes(int n);
+
+  /// No description provided for @nowLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'now'**
+  String get nowLabel;
+
+  /// No description provided for @setCityTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Set your city'**
+  String get setCityTitle;
+
+  /// No description provided for @setCityBody.
+  ///
+  /// In en, this message translates to:
+  /// **'for prayer times and the real sky'**
+  String get setCityBody;
+
+  /// No description provided for @homeReviewTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'{n, plural, =1{1 review is ready} other{{n} reviews are ready}}'**
+  String homeReviewTitle(int n);
+
+  /// No description provided for @homeReviewBody.
+  ///
+  /// In en, this message translates to:
+  /// **'A few minutes keeps them fresh.'**
+  String get homeReviewBody;
+
+  /// No description provided for @homeReviewAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Start review'**
+  String get homeReviewAction;
+
+  /// No description provided for @homeLessonEyebrow.
+  ///
+  /// In en, this message translates to:
+  /// **'Next lesson'**
+  String get homeLessonEyebrow;
+
+  /// No description provided for @homeResumeEyebrow.
+  ///
+  /// In en, this message translates to:
+  /// **'Pick up where you left off'**
+  String get homeResumeEyebrow;
+
+  /// No description provided for @homeLessonAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Start lesson'**
+  String get homeLessonAction;
+
+  /// No description provided for @homeResumeAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Resume lesson'**
+  String get homeResumeAction;
+
+  /// No description provided for @homeAllDone.
+  ///
+  /// In en, this message translates to:
+  /// **'You have learned every ayah'**
+  String get homeAllDone;
+
+  /// No description provided for @homeAllDoneBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Keep them close with a page of reading.'**
+  String get homeAllDoneBody;
+
+  /// No description provided for @homeOpenReader.
+  ///
+  /// In en, this message translates to:
+  /// **'Open the Quran'**
+  String get homeOpenReader;
+
+  /// No description provided for @homeOrLearn.
+  ///
+  /// In en, this message translates to:
+  /// **'or learn a new ayah'**
+  String get homeOrLearn;
+
+  /// No description provided for @today.
+  ///
+  /// In en, this message translates to:
+  /// **'Today'**
+  String get today;
+
+  /// No description provided for @goalProgress.
+  ///
+  /// In en, this message translates to:
+  /// **'{n} of {m}'**
+  String goalProgress(int n, int m);
+
+  /// No description provided for @goalDone.
+  ///
+  /// In en, this message translates to:
+  /// **'Goal reached'**
+  String get goalDone;
+
+  /// No description provided for @goalLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'today\'s goal'**
+  String get goalLabel;
+
+  /// No description provided for @streakDays.
+  ///
+  /// In en, this message translates to:
+  /// **'{n, plural, =1{1 day} other{{n} days}}'**
+  String streakDays(int n);
+
+  /// No description provided for @streakLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'in a row'**
+  String get streakLabel;
+
+  /// No description provided for @streakStart.
+  ///
+  /// In en, this message translates to:
+  /// **'Your first day starts here'**
+  String get streakStart;
+
+  /// No description provided for @restDaysLeft.
+  ///
+  /// In en, this message translates to:
+  /// **'{n, plural, =0{No rest days left for now} =1{1 rest day in hand} other{{n} rest days in hand}}'**
+  String restDaysLeft(int n);
+
+  /// No description provided for @continueReading.
+  ///
+  /// In en, this message translates to:
+  /// **'Continue reading'**
+  String get continueReading;
+
+  /// No description provided for @readingFrom.
+  ///
+  /// In en, this message translates to:
+  /// **'{name}, ayah {n}'**
+  String readingFrom(String name, int n);
+
+  /// No description provided for @morningAdhkar.
+  ///
+  /// In en, this message translates to:
+  /// **'Morning adhkar'**
+  String get morningAdhkar;
+
+  /// No description provided for @eveningAdhkar.
+  ///
+  /// In en, this message translates to:
+  /// **'Evening adhkar'**
+  String get eveningAdhkar;
+
+  /// No description provided for @adhkarNow.
+  ///
+  /// In en, this message translates to:
+  /// **'Good now, until {time}'**
+  String adhkarNow(String time);
+
+  /// No description provided for @tasbih.
+  ///
+  /// In en, this message translates to:
+  /// **'Tasbih'**
+  String get tasbih;
+
+  /// No description provided for @qibla.
+  ///
+  /// In en, this message translates to:
+  /// **'Qibla'**
+  String get qibla;
+
+  /// No description provided for @prayerTimes.
+  ///
+  /// In en, this message translates to:
+  /// **'Prayer times'**
+  String get prayerTimes;
+
+  /// No description provided for @duaAdhkar.
+  ///
+  /// In en, this message translates to:
+  /// **'Duaa and adhkar'**
+  String get duaAdhkar;
+
+  /// No description provided for @learnTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Your path'**
+  String get learnTitle;
+
+  /// No description provided for @chooseSurah.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose a surah'**
+  String get chooseSurah;
+
+  /// No description provided for @searchSurah.
+  ///
+  /// In en, this message translates to:
+  /// **'Search by name or number'**
+  String get searchSurah;
+
+  /// No description provided for @statusDone.
+  ///
+  /// In en, this message translates to:
+  /// **'Learned'**
+  String get statusDone;
+
+  /// No description provided for @statusActive.
+  ///
+  /// In en, this message translates to:
+  /// **'In progress'**
+  String get statusActive;
+
+  /// No description provided for @statusReady.
+  ///
+  /// In en, this message translates to:
+  /// **'Ready'**
+  String get statusReady;
+
+  /// No description provided for @statusLater.
+  ///
+  /// In en, this message translates to:
+  /// **'Later'**
+  String get statusLater;
+
+  /// No description provided for @statusMastered.
+  ///
+  /// In en, this message translates to:
+  /// **'Mastered'**
+  String get statusMastered;
+
+  /// No description provided for @learnedOf.
+  ///
+  /// In en, this message translates to:
+  /// **'{n} of {m} learned'**
+  String learnedOf(int n, int m);
+
+  /// No description provided for @reviewNode.
+  ///
+  /// In en, this message translates to:
+  /// **'{n, plural, =1{1 review} other{{n} reviews}}'**
+  String reviewNode(int n);
+
+  /// No description provided for @lockTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'This one comes later'**
+  String get lockTitle;
+
+  /// No description provided for @lockBody.
+  ///
+  /// In en, this message translates to:
+  /// **'The path works best in order, but it is yours. Start here if you want to.'**
+  String get lockBody;
+
+  /// No description provided for @lockStart.
+  ///
+  /// In en, this message translates to:
+  /// **'Start anyway'**
+  String get lockStart;
+
+  /// No description provided for @iKnowThis.
+  ///
+  /// In en, this message translates to:
+  /// **'I know this'**
+  String get iKnowThis;
+
+  /// No description provided for @partsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Parts'**
+  String get partsTitle;
+
+  /// No description provided for @startLesson.
+  ///
+  /// In en, this message translates to:
+  /// **'Start'**
+  String get startLesson;
+
+  /// No description provided for @resumeLesson.
+  ///
+  /// In en, this message translates to:
+  /// **'Resume'**
+  String get resumeLesson;
+
+  /// No description provided for @relearn.
+  ///
+  /// In en, this message translates to:
+  /// **'Repeat the lesson'**
+  String get relearn;
+
+  /// No description provided for @continueAyah.
+  ///
+  /// In en, this message translates to:
+  /// **'Continue with ayah {n}'**
+  String continueAyah(int n);
+
+  /// No description provided for @surahDoneTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Every ayah here is learned'**
+  String get surahDoneTitle;
+
+  /// No description provided for @notFoundTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing here'**
+  String get notFoundTitle;
+
+  /// No description provided for @notFoundBody.
+  ///
+  /// In en, this message translates to:
+  /// **'This page does not exist. Your path is still where you left it.'**
+  String get notFoundBody;
+
+  /// No description provided for @goHome.
+  ///
+  /// In en, this message translates to:
+  /// **'Go to Home'**
+  String get goHome;
+
+  /// No description provided for @testMe.
+  ///
+  /// In en, this message translates to:
+  /// **'Test this part'**
+  String get testMe;
+
+  /// No description provided for @lastTest.
+  ///
+  /// In en, this message translates to:
+  /// **'Last test {n} of {m}'**
+  String lastTest(int n, int m);
+
+  /// No description provided for @known.
+  ///
+  /// In en, this message translates to:
+  /// **'Known'**
+  String get known;
 }
 
 class _AppLocalizationsDelegate

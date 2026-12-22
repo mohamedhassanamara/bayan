@@ -31,14 +31,20 @@ class SkyColors {
     return SkyColors(l(a.top, b.top), l(a.mid, b.mid), l(a.low, b.low), l(a.far, b.far), l(a.near, b.near));
   }
 
+  /// The near hill, deep enough to carry cream text.
+  Color get ground => Color.lerp(near, const Color(0xFF102519), .5)!;
+
   /// Text on the upper sky: cream by night, deep green by day.
   Color get ink => top.computeLuminance() > .22 ? const Color(0xFF12291E) : const Color(0xFFFDF8EA);
 }
 
 /// The living sky. Moves smoothly to a new moment when [moment] changes.
 class SkyView extends StatefulWidget {
-  const SkyView({super.key, required this.moment, this.child, this.hills = true, this.moonAge = 14, this.horizon = .8});
+  const SkyView({super.key, required this.moment, this.child, this.hills = true, this.moonAge = 14, this.horizon = .8, this.textSide = false});
   final SkyMoment moment;
+
+  /// Keeps the sun and moon away from the reading side.
+  final bool textSide;
   final Widget? child;
   final bool hills;
 
@@ -80,7 +86,7 @@ class _SkyViewState extends State<SkyView> with SingleTickerProviderStateMixin {
     builder: (_, phase, child) => ClipRect(
       child: CustomPaint(
         isComplex: true,
-        painter: _SkyPainter(SkyMoment(phase, widget.moment.sun, widget.moment.moon), _time, widget.hills, widget.moonAge, widget.horizon),
+        painter: _SkyPainter(SkyMoment(phase, widget.moment.sun, widget.moment.moon), _time, widget.hills, widget.moonAge, widget.horizon, widget.textSide ? Directionality.of(context) : null),
         child: child,
       ),
     ),
@@ -89,12 +95,13 @@ class _SkyViewState extends State<SkyView> with SingleTickerProviderStateMixin {
 }
 
 class _SkyPainter extends CustomPainter {
-  _SkyPainter(this.m, this.time, this.hills, this.moonAge, this.horizon) : super(repaint: time);
+  _SkyPainter(this.m, this.time, this.hills, this.moonAge, this.horizon, this.side) : super(repaint: time);
   final SkyMoment m;
   final ValueNotifier<double> time;
   final bool hills;
   final int moonAge;
   final double horizon;
+  final TextDirection? side;
 
   static final _stars = () {
     final r = mulberry32(114);
@@ -135,7 +142,11 @@ class _SkyPainter extends CustomPainter {
     if (hills) _hills(canvas, size, hz, c);
   }
 
-  Offset _arc(double s, double w, double hz) => Offset(w * (.08 + .84 * s), hz * (.98 - .74 * math.sin(math.pi * s)));
+  /// The text side stays clear: the arc crosses the far half of the sky.
+  Offset _arc(double s, double w, double hz) {
+    final x = side == null ? .08 + .84 * s : .5 + .42 * s;
+    return Offset(w * (side == TextDirection.rtl ? 1 - x : x), hz * (.98 - .66 * math.sin(math.pi * s)));
+  }
 
   void _moon(Canvas canvas, Offset o, double a, Color sky) {
     const r = 17.0;
@@ -184,7 +195,7 @@ class _SkyPainter extends CustomPainter {
       ..lineTo(w, h)
       ..lineTo(0, h)
       ..close();
-    canvas.drawPath(near, Paint()..color = c.near);
+    canvas.drawPath(near, Paint()..color = c.ground);
   }
 
   void _miniTree(Canvas canvas, Offset base, double s, Color color) {
@@ -204,5 +215,5 @@ class _SkyPainter extends CustomPainter {
   }
 
   @override
-  bool shouldRepaint(_SkyPainter o) => o.m.phase != m.phase || o.m.sun != m.sun || o.m.moon != m.moon || o.moonAge != moonAge || o.hills != hills || o.horizon != horizon;
+  bool shouldRepaint(_SkyPainter o) => o.m.phase != m.phase || o.m.sun != m.sun || o.m.moon != m.moon || o.moonAge != moonAge || o.hills != hills || o.horizon != horizon || o.side != side;
 }

@@ -1,0 +1,56 @@
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:go_router/go_router.dart';
+import 'package:material_ui/material_ui.dart';
+
+import 'data/quran.dart';
+import 'data/settings.dart';
+import 'design/tokens.dart';
+import 'domain/srs.dart';
+import 'features/dev/gallery.dart';
+import 'features/home/home_screen.dart';
+import 'features/learn/learn_screen.dart';
+import 'features/learn/surah_screen.dart';
+import 'features/not_found.dart';
+import 'features/shell.dart';
+
+final rootKey = GlobalKey<NavigatorState>();
+
+/// Rises gently over the page below. Used for focused work such as a lesson.
+Page<void> risePage(GoRouterState s, Widget child) => CustomTransitionPage(
+  key: s.pageKey, child: child, transitionDuration: Motion.slow, reverseTransitionDuration: Motion.base,
+  transitionsBuilder: (context, a, _, child) {
+    final c = CurvedAnimation(parent: a, curve: Motion.curve, reverseCurve: Curves.easeInCubic);
+    return FadeTransition(opacity: c, child: context.reduceMotion ? child : SlideTransition(position: Tween(begin: const Offset(0, .05), end: Offset.zero).animate(c), child: child));
+  },
+);
+
+final routerProvider = Provider<GoRouter>((ref) {
+  final q = ref.read(quranProvider);
+  int n(GoRouterState s, String k) => int.tryParse(s.pathParameters[k] ?? '') ?? 0;
+  Widget ayah(GoRouterState s, Widget Function(AyahRef r) f) {
+    final su = n(s, 's'), a = n(s, 'a');
+    return q.isValid(su, a) ? f((surah: su, ayah: a)) : const NotFoundScreen();
+  }
+
+  Widget surah(GoRouterState s, Widget Function(int s) f) => n(s, 's') >= 1 && n(s, 's') <= 114 ? f(n(s, 's')) : const NotFoundScreen();
+  // ignore: unused_local_variable
+  final helpers = (ayah,);
+  return GoRouter(
+    navigatorKey: rootKey,
+    initialLocation: '/home',
+    errorBuilder: (_, _) => const NotFoundScreen(),
+    redirect: (_, s) => !ref.read(settingsProvider)(Prefs.onboarded) && s.matchedLocation != '/welcome' ? '/welcome' : null,
+    routes: [
+      StatefulShellRoute(
+        builder: (_, _, shell) => shell,
+        navigatorContainerBuilder: (_, shell, children) => ShellScreen(shell: shell, children: children),
+        branches: [
+          StatefulShellBranch(routes: [GoRoute(path: '/home', builder: (_, _) => const HomeScreen())]),
+          StatefulShellBranch(routes: [GoRoute(path: '/learn', builder: (_, _) => const LearnScreen())]),
+        ],
+      ),
+      GoRoute(path: '/surah/:s', builder: (_, s) => surah(s, (x) => SurahScreen(surah: x, unit: s.uri.queryParameters['unit']))),
+      GoRoute(path: '/dev/gallery', builder: (_, _) => const GalleryScreen()),
+    ],
+  );
+});

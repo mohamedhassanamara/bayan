@@ -60,6 +60,7 @@ flutter:
     - assets/segments/Alafasy_128kbps/
     - assets/segments/Minshawy_Murattal_128kbps/
     - assets/sounds/
+    - assets/geo/
   fonts:
     - family: Amiri Quran
       fonts: [{asset: assets/fonts/AmiriQuran-Regular.ttf}]

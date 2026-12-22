@@ -14,12 +14,14 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_riverpod/misc.dart' show Override;
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:timezone/data/latest_all.dart' as tzdata;
 
 late Quran quran;
 late TajweedGuide guide;
 bool _loaded = false;
 
 Future<void> loadTestData() async {
+  tzdata.initializeTimeZones();
   if (_loaded) return;
   TestWidgetsFlutterBinding.ensureInitialized();
   Future<void> font(String family, List<String> files) async {

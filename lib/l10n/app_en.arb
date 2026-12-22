@@ -74,5 +74,169 @@
  },
  "meccan": "Meccan",
  "medinan": "Medinan",
- "hintLongPressWord": "Long press to hear this word"
+ "hintLongPressWord": "Long press to hear this word",
+ "fajr": "Fajr",
+ "sunrise": "Sunrise",
+ "dhuhr": "Dhuhr",
+ "asr": "Asr",
+ "maghrib": "Maghrib",
+ "isha": "Isha",
+ "inHoursMinutes": "in {n} h {m} min",
+ "@inHoursMinutes": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   },
+   "m": {
+    "type": "int"
+   }
+  }
+ },
+ "inMinutes": "in {n} min",
+ "@inMinutes": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "nowLabel": "now",
+ "setCityTitle": "Set your city",
+ "setCityBody": "for prayer times and the real sky",
+ "homeReviewTitle": "{n, plural, =1{1 review is ready} other{{n} reviews are ready}}",
+ "@homeReviewTitle": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "homeReviewBody": "A few minutes keeps them fresh.",
+ "homeReviewAction": "Start review",
+ "homeLessonEyebrow": "Next lesson",
+ "homeResumeEyebrow": "Pick up where you left off",
+ "homeLessonAction": "Start lesson",
+ "homeResumeAction": "Resume lesson",
+ "homeAllDone": "You have learned every ayah",
+ "homeAllDoneBody": "Keep them close with a page of reading.",
+ "homeOpenReader": "Open the Quran",
+ "homeOrLearn": "or learn a new ayah",
+ "today": "Today",
+ "goalProgress": "{n} of {m}",
+ "@goalProgress": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   },
+   "m": {
+    "type": "int"
+   }
+  }
+ },
+ "goalDone": "Goal reached",
+ "goalLabel": "today's goal",
+ "streakDays": "{n, plural, =1{1 day} other{{n} days}}",
+ "@streakDays": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "streakLabel": "in a row",
+ "streakStart": "Your first day starts here",
+ "restDaysLeft": "{n, plural, =0{No rest days left for now} =1{1 rest day in hand} other{{n} rest days in hand}}",
+ "@restDaysLeft": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "continueReading": "Continue reading",
+ "readingFrom": "{name}, ayah {n}",
+ "@readingFrom": {
+  "placeholders": {
+   "name": {
+    "type": "String"
+   },
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "morningAdhkar": "Morning adhkar",
+ "eveningAdhkar": "Evening adhkar",
+ "adhkarNow": "Good now, until {time}",
+ "@adhkarNow": {
+  "placeholders": {
+   "time": {
+    "type": "String"
+   }
+  }
+ },
+ "tasbih": "Tasbih",
+ "qibla": "Qibla",
+ "prayerTimes": "Prayer times",
+ "duaAdhkar": "Duaa and adhkar",
+ "learnTitle": "Your path",
+ "chooseSurah": "Choose a surah",
+ "searchSurah": "Search by name or number",
+ "statusDone": "Learned",
+ "statusActive": "In progress",
+ "statusReady": "Ready",
+ "statusLater": "Later",
+ "statusMastered": "Mastered",
+ "learnedOf": "{n} of {m} learned",
+ "@learnedOf": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   },
+   "m": {
+    "type": "int"
+   }
+  }
+ },
+ "reviewNode": "{n, plural, =1{1 review} other{{n} reviews}}",
+ "@reviewNode": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "lockTitle": "This one comes later",
+ "lockBody": "The path works best in order, but it is yours. Start here if you want to.",
+ "lockStart": "Start anyway",
+ "iKnowThis": "I know this",
+ "partsTitle": "Parts",
+ "startLesson": "Start",
+ "resumeLesson": "Resume",
+ "relearn": "Repeat the lesson",
+ "continueAyah": "Continue with ayah {n}",
+ "@continueAyah": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "surahDoneTitle": "Every ayah here is learned",
+ "notFoundTitle": "Nothing here",
+ "notFoundBody": "This page does not exist. Your path is still where you left it.",
+ "goHome": "Go to Home",
+ "testMe": "Test this part",
+ "lastTest": "Last test {n} of {m}",
+ "@lastTest": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   },
+   "m": {
+    "type": "int"
+   }
+  }
+ },
+ "known": "Known"
 }
