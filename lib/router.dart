@@ -10,7 +10,10 @@ import 'features/dev/gallery.dart';
 import 'features/home/home_screen.dart';
 import 'features/learn/learn_screen.dart';
 import 'features/learn/surah_screen.dart';
+import 'features/lesson/lesson_screen.dart';
 import 'features/not_found.dart';
+import 'features/placement/placement_screen.dart';
+import 'features/review/review_screen.dart';
 import 'features/shell.dart';
 
 final rootKey = GlobalKey<NavigatorState>();
@@ -33,8 +36,6 @@ final routerProvider = Provider<GoRouter>((ref) {
   }
 
   Widget surah(GoRouterState s, Widget Function(int s) f) => n(s, 's') >= 1 && n(s, 's') <= 114 ? f(n(s, 's')) : const NotFoundScreen();
-  // ignore: unused_local_variable
-  final helpers = (ayah,);
   return GoRouter(
     navigatorKey: rootKey,
     initialLocation: '/home',
@@ -50,6 +51,9 @@ final routerProvider = Provider<GoRouter>((ref) {
         ],
       ),
       GoRoute(path: '/surah/:s', builder: (_, s) => surah(s, (x) => SurahScreen(surah: x, unit: s.uri.queryParameters['unit']))),
+      GoRoute(path: '/lesson/:s/:a', pageBuilder: (_, s) => risePage(s, ayah(s, (r) => LessonScreen(key: ValueKey(r), r: r)))),
+      GoRoute(path: '/review', pageBuilder: (_, s) => risePage(s, const ReviewScreen())),
+      GoRoute(path: '/known/:s', pageBuilder: (_, s) => risePage(s, surah(s, (x) => PlacementScreen(surah: x, unit: s.uri.queryParameters['unit'])))),
       GoRoute(path: '/dev/gallery', builder: (_, _) => const GalleryScreen()),
     ],
   );

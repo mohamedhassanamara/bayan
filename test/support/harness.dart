@@ -7,6 +7,7 @@ import 'package:bayan/data/db.dart';
 import 'package:bayan/data/progress.dart';
 import 'package:bayan/data/quran.dart';
 import 'package:bayan/data/settings.dart';
+import 'package:drift/drift.dart' show driftRuntimeOptions;
 import 'package:drift/native.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
@@ -21,6 +22,7 @@ late TajweedGuide guide;
 bool _loaded = false;
 
 Future<void> loadTestData() async {
+  driftRuntimeOptions.dontWarnAboutMultipleDatabases = true;
   tzdata.initializeTimeZones();
   if (_loaded) return;
   TestWidgetsFlutterBinding.ensureInitialized();

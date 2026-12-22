@@ -374,6 +374,7 @@ class CountUp extends StatelessWidget {
     curve: Motion.curve,
     builder: (_, v, _) => Text(
       context.d('$prefix${v.round()}'),
+      textDirection: TextDirection.ltr,
       semanticsLabel: context.d('$prefix$value'),
       style: (style ?? context.t.titleLarge!).copyWith(fontFeatures: const [FontFeature.tabularFigures()]),
     ),

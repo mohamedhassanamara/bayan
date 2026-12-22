@@ -128,7 +128,7 @@ class _TileBoardState extends State<TileBoard> {
           clipBehavior: Clip.none,
           children: [
             for (final (t, r) in fixed)
-              Positioned.fromRect(rect: r, child: Center(child: Text(t, textDirection: TextDirection.rtl, textScaler: scaler, softWrap: false, overflow: TextOverflow.visible, style: verseStyle(context, widget.size, height: 1.9)))),
+              Positioned.fromRect(rect: r, child: Transform.translate(offset: Offset(0, -widget.size * .17), child: Center(child: Text(t, textDirection: TextDirection.rtl, textScaler: scaler, softWrap: false, overflow: TextOverflow.visible, style: verseStyle(context, widget.size, height: 1.9))))),
             for (final it in widget.items)
               if (it case Slot(:final id, tile: null, :final active))
                 AnimatedPositioned(
@@ -277,7 +277,8 @@ class _FlyingTileState extends State<_FlyingTile> with TickerProviderStateMixin 
               ),
               child: child,
             ),
-            child: Text(widget.text, textDirection: TextDirection.rtl, textScaler: widget.scaler, softWrap: false, overflow: TextOverflow.visible, style: verseStyle(context, widget.fontSize, height: 1.9)),
+            // the font sits low on its line: lift it to the middle of the tile
+            child: Transform.translate(offset: Offset(0, -widget.fontSize * .17), child: Text(widget.text, textDirection: TextDirection.rtl, textScaler: widget.scaler, softWrap: false, overflow: TextOverflow.visible, style: verseStyle(context, widget.fontSize, height: 1.9))),
           ),
         ),
       ),

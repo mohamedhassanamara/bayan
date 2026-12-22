@@ -663,7 +663,7 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String inDays(int n, String today, String tomorrow) {
+  String inDays(int n) {
     String _temp0 = intl.Intl.pluralLogic(
       n,
       locale: localeName,
@@ -704,4 +704,164 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get badgeEarned => 'New badge';
+
+  @override
+  String get navLearnHear => 'Hear this word';
+
+  @override
+  String get badgeFirstAyah => 'First ayah';
+
+  @override
+  String get badgeFirstSurah => 'First surah';
+
+  @override
+  String get badgeStreak7 => '7 days in a row';
+
+  @override
+  String get badgeStreak30 => '30 days in a row';
+
+  @override
+  String get badgeAyahs100 => '100 ayahs';
+
+  @override
+  String get badgeJuzAmma => 'Juz\' \'Amma';
+
+  @override
+  String get badgeFirstTest => 'First test passed';
+
+  @override
+  String get reviewTitle => 'Review';
+
+  @override
+  String reviewOf(int n, int m) {
+    return '$n of $m';
+  }
+
+  @override
+  String get reviewEmptyTitle => 'Nothing to review today';
+
+  @override
+  String reviewEmptyBody(String date) {
+    return 'What you have learned is resting. The next review is $date.';
+  }
+
+  @override
+  String get reviewEmptyNew =>
+      'When you learn an ayah, it comes back here just before you would forget it.';
+
+  @override
+  String reviewAfter(int n) {
+    return 'After ayah $n';
+  }
+
+  @override
+  String get reviewStart => 'The opening of the surah';
+
+  @override
+  String reviewNextIn(String date) {
+    return 'Back $date';
+  }
+
+  @override
+  String get reviewDoneTitle => 'Review complete';
+
+  @override
+  String reviewDoneBody(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n ayahs refreshed',
+      one: '1 ayah refreshed',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get reviewMore => 'Review more';
+
+  @override
+  String get knowTitle => 'I know this';
+
+  @override
+  String get knowIntro =>
+      'Up to ten questions. Pass, and these ayahs join your reviews as known.';
+
+  @override
+  String get knowRule => 'One slip in ten is fine. Only the first try counts.';
+
+  @override
+  String get knowPick => 'Choose a part to test';
+
+  @override
+  String get knowStart => 'Start the test';
+
+  @override
+  String get knowSkip => 'Mark as known without a test';
+
+  @override
+  String get knowSkipTitle => 'Mark without testing?';
+
+  @override
+  String get knowSkipBody =>
+      'These ayahs will come up for review in 3 days, so you will soon see how well they hold.';
+
+  @override
+  String get knowSkipAction => 'Mark as known';
+
+  @override
+  String get qNext => 'Which ayah comes next?';
+
+  @override
+  String get qPrevious => 'Which ayah comes before?';
+
+  @override
+  String qRebuild(int n) {
+    return 'Build ayah $n';
+  }
+
+  @override
+  String get qFill => 'Fill the gaps';
+
+  @override
+  String get qOrder => 'Put these ayahs in order';
+
+  @override
+  String get qCheck => 'Check';
+
+  @override
+  String get qRight => 'Right';
+
+  @override
+  String get qWrong => 'Not this time';
+
+  @override
+  String get qSeeRight => 'This is the ayah:';
+
+  @override
+  String get testPassed => 'You know these';
+
+  @override
+  String testPassedBody(int n, int m) {
+    return '$n of $m right. Their first review is in 3 days.';
+  }
+
+  @override
+  String get testMissed => 'Almost there';
+
+  @override
+  String testMissedBody(int n, int m) {
+    return '$n of $m right. Nothing has changed. These are worth another look:';
+  }
+
+  @override
+  String get testAgain => 'Try new questions';
+
+  @override
+  String get testNextPart => 'Test the next part';
+
+  @override
+  String get leaveTest => 'Leave the test?';
+
+  @override
+  String get leaveTestBody => 'This attempt will not count.';
 }

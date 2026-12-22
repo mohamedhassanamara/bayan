@@ -673,7 +673,7 @@ class AppLocalizationsAr extends AppLocalizations {
   }
 
   @override
-  String inDays(int n, String today, String tomorrow) {
+  String inDays(int n) {
     String _temp0 = intl.Intl.pluralLogic(
       n,
       locale: localeName,
@@ -717,4 +717,167 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get badgeEarned => 'وسام جديد';
+
+  @override
+  String get navLearnHear => 'اسمع هذه الكلمة';
+
+  @override
+  String get badgeFirstAyah => 'أول آية';
+
+  @override
+  String get badgeFirstSurah => 'أول سورة';
+
+  @override
+  String get badgeStreak7 => '7 أيام على التوالي';
+
+  @override
+  String get badgeStreak30 => '30 يومًا على التوالي';
+
+  @override
+  String get badgeAyahs100 => '100 آية';
+
+  @override
+  String get badgeJuzAmma => 'جزء عمّ';
+
+  @override
+  String get badgeFirstTest => 'أول اختبار ناجح';
+
+  @override
+  String get reviewTitle => 'مراجعة';
+
+  @override
+  String reviewOf(int n, int m) {
+    return '$n من $m';
+  }
+
+  @override
+  String get reviewEmptyTitle => 'لا مراجعات اليوم';
+
+  @override
+  String reviewEmptyBody(String date) {
+    return 'ما حفظته مستقر. المراجعة التالية $date.';
+  }
+
+  @override
+  String get reviewEmptyNew => 'حين تتعلم آية تعود إليك هنا قبيل أن تنساها.';
+
+  @override
+  String reviewAfter(int n) {
+    return 'بعد الآية $n';
+  }
+
+  @override
+  String get reviewStart => 'مطلع السورة';
+
+  @override
+  String reviewNextIn(String date) {
+    return 'تعود $date';
+  }
+
+  @override
+  String get reviewDoneTitle => 'تمت المراجعة';
+
+  @override
+  String reviewDoneBody(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: 'تجددت $n آية',
+      many: 'تجددت $n آية',
+      few: 'تجددت $n آيات',
+      two: 'تجددت آيتان',
+      one: 'تجددت آية واحدة',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get reviewMore => 'راجع المزيد';
+
+  @override
+  String get knowTitle => 'أحفظ هذه';
+
+  @override
+  String get knowIntro =>
+      'حتى عشرة أسئلة. إن نجحت أُضيفت هذه الآيات إلى مراجعاتك كمعروفة.';
+
+  @override
+  String get knowRule =>
+      'زلّة واحدة من عشر لا بأس بها. تُحتسب المحاولة الأولى فقط.';
+
+  @override
+  String get knowPick => 'اختر قسمًا للاختبار';
+
+  @override
+  String get knowStart => 'ابدأ الاختبار';
+
+  @override
+  String get knowSkip => 'اعتبرها معروفة بلا اختبار';
+
+  @override
+  String get knowSkipTitle => 'بلا اختبار؟';
+
+  @override
+  String get knowSkipBody =>
+      'ستعود هذه الآيات للمراجعة بعد 3 أيام، فترى قريبًا مدى رسوخها.';
+
+  @override
+  String get knowSkipAction => 'اعتبرها معروفة';
+
+  @override
+  String get qNext => 'أي آية تأتي بعدها؟';
+
+  @override
+  String get qPrevious => 'أي آية تأتي قبلها؟';
+
+  @override
+  String qRebuild(int n) {
+    return 'ركّب الآية $n';
+  }
+
+  @override
+  String get qFill => 'أكمل الفراغات';
+
+  @override
+  String get qOrder => 'رتّب هذه الآيات';
+
+  @override
+  String get qCheck => 'تحقق';
+
+  @override
+  String get qRight => 'صحيح';
+
+  @override
+  String get qWrong => 'ليس هذه المرة';
+
+  @override
+  String get qSeeRight => 'هذه هي الآية:';
+
+  @override
+  String get testPassed => 'أنت تحفظها';
+
+  @override
+  String testPassedBody(int n, int m) {
+    return '$n من $m صحيحة. أول مراجعة لها بعد 3 أيام.';
+  }
+
+  @override
+  String get testMissed => 'اقتربت';
+
+  @override
+  String testMissedBody(int n, int m) {
+    return '$n من $m صحيحة. لم يتغير شيء. هذه تستحق نظرة أخرى:';
+  }
+
+  @override
+  String get testAgain => 'جرّب أسئلة جديدة';
+
+  @override
+  String get testNextPart => 'اختبر القسم التالي';
+
+  @override
+  String get leaveTest => 'تغادر الاختبار؟';
+
+  @override
+  String get leaveTestBody => 'لن تُحتسب هذه المحاولة.';
 }

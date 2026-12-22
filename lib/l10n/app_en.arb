@@ -398,12 +398,6 @@
   "placeholders": {
    "n": {
     "type": "int"
-   },
-   "today": {
-    "type": "String"
-   },
-   "tomorrow": {
-    "type": "String"
    }
   }
  },
@@ -432,5 +426,115 @@
   }
  },
  "ruleMore": "More about this colour",
- "badgeEarned": "New badge"
+ "badgeEarned": "New badge",
+ "navLearnHear": "Hear this word",
+ "badgeFirstAyah": "First ayah",
+ "badgeFirstSurah": "First surah",
+ "badgeStreak7": "7 days in a row",
+ "badgeStreak30": "30 days in a row",
+ "badgeAyahs100": "100 ayahs",
+ "badgeJuzAmma": "Juz' 'Amma",
+ "badgeFirstTest": "First test passed",
+ "reviewTitle": "Review",
+ "reviewOf": "{n} of {m}",
+ "@reviewOf": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   },
+   "m": {
+    "type": "int"
+   }
+  }
+ },
+ "reviewEmptyTitle": "Nothing to review today",
+ "reviewEmptyBody": "What you have learned is resting. The next review is {date}.",
+ "@reviewEmptyBody": {
+  "placeholders": {
+   "date": {
+    "type": "String"
+   }
+  }
+ },
+ "reviewEmptyNew": "When you learn an ayah, it comes back here just before you would forget it.",
+ "reviewAfter": "After ayah {n}",
+ "@reviewAfter": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "reviewStart": "The opening of the surah",
+ "reviewNextIn": "Back {date}",
+ "@reviewNextIn": {
+  "placeholders": {
+   "date": {
+    "type": "String"
+   }
+  }
+ },
+ "reviewDoneTitle": "Review complete",
+ "reviewDoneBody": "{n, plural, =1{1 ayah refreshed} other{{n} ayahs refreshed}}",
+ "@reviewDoneBody": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "reviewMore": "Review more",
+ "knowTitle": "I know this",
+ "knowIntro": "Up to ten questions. Pass, and these ayahs join your reviews as known.",
+ "knowRule": "One slip in ten is fine. Only the first try counts.",
+ "knowPick": "Choose a part to test",
+ "knowStart": "Start the test",
+ "knowSkip": "Mark as known without a test",
+ "knowSkipTitle": "Mark without testing?",
+ "knowSkipBody": "These ayahs will come up for review in 3 days, so you will soon see how well they hold.",
+ "knowSkipAction": "Mark as known",
+ "qNext": "Which ayah comes next?",
+ "qPrevious": "Which ayah comes before?",
+ "qRebuild": "Build ayah {n}",
+ "@qRebuild": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "qFill": "Fill the gaps",
+ "qOrder": "Put these ayahs in order",
+ "qCheck": "Check",
+ "qRight": "Right",
+ "qWrong": "Not this time",
+ "qSeeRight": "This is the ayah:",
+ "testPassed": "You know these",
+ "testPassedBody": "{n} of {m} right. Their first review is in 3 days.",
+ "@testPassedBody": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   },
+   "m": {
+    "type": "int"
+   }
+  }
+ },
+ "testMissed": "Almost there",
+ "testMissedBody": "{n} of {m} right. Nothing has changed. These are worth another look:",
+ "@testMissedBody": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   },
+   "m": {
+    "type": "int"
+   }
+  }
+ },
+ "testAgain": "Try new questions",
+ "testNextPart": "Test the next part",
+ "leaveTest": "Leave the test?",
+ "leaveTestBody": "This attempt will not count."
 }

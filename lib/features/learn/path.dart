@@ -161,7 +161,7 @@ class _OliveNodeState extends State<OliveNode> with SingleTickerProviderStateMix
         child: Center(
           child: widget.look == NodeLook.review
               ? Icon(Icons.replay_rounded, color: fg, size: 28)
-              : Text(widget.mark, textScaler: TextScaler.noScaling, style: context.t.titleMedium!.copyWith(color: fg, fontSize: 19)),
+              : Padding(padding: EdgeInsets.all(widget.size * .16), child: FittedBox(fit: BoxFit.scaleDown, child: Text(widget.mark, maxLines: 1, textScaler: TextScaler.noScaling, style: context.t.titleMedium!.copyWith(color: fg, fontSize: widget.size < 50 ? 16 : 19)))),
         ),
       ),
     );

@@ -1227,7 +1227,7 @@ abstract class AppLocalizations {
   ///
   /// In en, this message translates to:
   /// **'{n, plural, =0{today} =1{tomorrow} other{in {n} days}}'**
-  String inDays(int n, String today, String tomorrow);
+  String inDays(int n);
 
   /// No description provided for @levelUp.
   ///
@@ -1282,6 +1282,276 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'New badge'**
   String get badgeEarned;
+
+  /// No description provided for @navLearnHear.
+  ///
+  /// In en, this message translates to:
+  /// **'Hear this word'**
+  String get navLearnHear;
+
+  /// No description provided for @badgeFirstAyah.
+  ///
+  /// In en, this message translates to:
+  /// **'First ayah'**
+  String get badgeFirstAyah;
+
+  /// No description provided for @badgeFirstSurah.
+  ///
+  /// In en, this message translates to:
+  /// **'First surah'**
+  String get badgeFirstSurah;
+
+  /// No description provided for @badgeStreak7.
+  ///
+  /// In en, this message translates to:
+  /// **'7 days in a row'**
+  String get badgeStreak7;
+
+  /// No description provided for @badgeStreak30.
+  ///
+  /// In en, this message translates to:
+  /// **'30 days in a row'**
+  String get badgeStreak30;
+
+  /// No description provided for @badgeAyahs100.
+  ///
+  /// In en, this message translates to:
+  /// **'100 ayahs'**
+  String get badgeAyahs100;
+
+  /// No description provided for @badgeJuzAmma.
+  ///
+  /// In en, this message translates to:
+  /// **'Juz\' \'Amma'**
+  String get badgeJuzAmma;
+
+  /// No description provided for @badgeFirstTest.
+  ///
+  /// In en, this message translates to:
+  /// **'First test passed'**
+  String get badgeFirstTest;
+
+  /// No description provided for @reviewTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Review'**
+  String get reviewTitle;
+
+  /// No description provided for @reviewOf.
+  ///
+  /// In en, this message translates to:
+  /// **'{n} of {m}'**
+  String reviewOf(int n, int m);
+
+  /// No description provided for @reviewEmptyTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing to review today'**
+  String get reviewEmptyTitle;
+
+  /// No description provided for @reviewEmptyBody.
+  ///
+  /// In en, this message translates to:
+  /// **'What you have learned is resting. The next review is {date}.'**
+  String reviewEmptyBody(String date);
+
+  /// No description provided for @reviewEmptyNew.
+  ///
+  /// In en, this message translates to:
+  /// **'When you learn an ayah, it comes back here just before you would forget it.'**
+  String get reviewEmptyNew;
+
+  /// No description provided for @reviewAfter.
+  ///
+  /// In en, this message translates to:
+  /// **'After ayah {n}'**
+  String reviewAfter(int n);
+
+  /// No description provided for @reviewStart.
+  ///
+  /// In en, this message translates to:
+  /// **'The opening of the surah'**
+  String get reviewStart;
+
+  /// No description provided for @reviewNextIn.
+  ///
+  /// In en, this message translates to:
+  /// **'Back {date}'**
+  String reviewNextIn(String date);
+
+  /// No description provided for @reviewDoneTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Review complete'**
+  String get reviewDoneTitle;
+
+  /// No description provided for @reviewDoneBody.
+  ///
+  /// In en, this message translates to:
+  /// **'{n, plural, =1{1 ayah refreshed} other{{n} ayahs refreshed}}'**
+  String reviewDoneBody(int n);
+
+  /// No description provided for @reviewMore.
+  ///
+  /// In en, this message translates to:
+  /// **'Review more'**
+  String get reviewMore;
+
+  /// No description provided for @knowTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'I know this'**
+  String get knowTitle;
+
+  /// No description provided for @knowIntro.
+  ///
+  /// In en, this message translates to:
+  /// **'Up to ten questions. Pass, and these ayahs join your reviews as known.'**
+  String get knowIntro;
+
+  /// No description provided for @knowRule.
+  ///
+  /// In en, this message translates to:
+  /// **'One slip in ten is fine. Only the first try counts.'**
+  String get knowRule;
+
+  /// No description provided for @knowPick.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose a part to test'**
+  String get knowPick;
+
+  /// No description provided for @knowStart.
+  ///
+  /// In en, this message translates to:
+  /// **'Start the test'**
+  String get knowStart;
+
+  /// No description provided for @knowSkip.
+  ///
+  /// In en, this message translates to:
+  /// **'Mark as known without a test'**
+  String get knowSkip;
+
+  /// No description provided for @knowSkipTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Mark without testing?'**
+  String get knowSkipTitle;
+
+  /// No description provided for @knowSkipBody.
+  ///
+  /// In en, this message translates to:
+  /// **'These ayahs will come up for review in 3 days, so you will soon see how well they hold.'**
+  String get knowSkipBody;
+
+  /// No description provided for @knowSkipAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Mark as known'**
+  String get knowSkipAction;
+
+  /// No description provided for @qNext.
+  ///
+  /// In en, this message translates to:
+  /// **'Which ayah comes next?'**
+  String get qNext;
+
+  /// No description provided for @qPrevious.
+  ///
+  /// In en, this message translates to:
+  /// **'Which ayah comes before?'**
+  String get qPrevious;
+
+  /// No description provided for @qRebuild.
+  ///
+  /// In en, this message translates to:
+  /// **'Build ayah {n}'**
+  String qRebuild(int n);
+
+  /// No description provided for @qFill.
+  ///
+  /// In en, this message translates to:
+  /// **'Fill the gaps'**
+  String get qFill;
+
+  /// No description provided for @qOrder.
+  ///
+  /// In en, this message translates to:
+  /// **'Put these ayahs in order'**
+  String get qOrder;
+
+  /// No description provided for @qCheck.
+  ///
+  /// In en, this message translates to:
+  /// **'Check'**
+  String get qCheck;
+
+  /// No description provided for @qRight.
+  ///
+  /// In en, this message translates to:
+  /// **'Right'**
+  String get qRight;
+
+  /// No description provided for @qWrong.
+  ///
+  /// In en, this message translates to:
+  /// **'Not this time'**
+  String get qWrong;
+
+  /// No description provided for @qSeeRight.
+  ///
+  /// In en, this message translates to:
+  /// **'This is the ayah:'**
+  String get qSeeRight;
+
+  /// No description provided for @testPassed.
+  ///
+  /// In en, this message translates to:
+  /// **'You know these'**
+  String get testPassed;
+
+  /// No description provided for @testPassedBody.
+  ///
+  /// In en, this message translates to:
+  /// **'{n} of {m} right. Their first review is in 3 days.'**
+  String testPassedBody(int n, int m);
+
+  /// No description provided for @testMissed.
+  ///
+  /// In en, this message translates to:
+  /// **'Almost there'**
+  String get testMissed;
+
+  /// No description provided for @testMissedBody.
+  ///
+  /// In en, this message translates to:
+  /// **'{n} of {m} right. Nothing has changed. These are worth another look:'**
+  String testMissedBody(int n, int m);
+
+  /// No description provided for @testAgain.
+  ///
+  /// In en, this message translates to:
+  /// **'Try new questions'**
+  String get testAgain;
+
+  /// No description provided for @testNextPart.
+  ///
+  /// In en, this message translates to:
+  /// **'Test the next part'**
+  String get testNextPart;
+
+  /// No description provided for @leaveTest.
+  ///
+  /// In en, this message translates to:
+  /// **'Leave the test?'**
+  String get leaveTest;
+
+  /// No description provided for @leaveTestBody.
+  ///
+  /// In en, this message translates to:
+  /// **'This attempt will not count.'**
+  String get leaveTestBody;
 }
 
 class _AppLocalizationsDelegate

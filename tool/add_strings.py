@@ -11,7 +11,7 @@ for line in sys.stdin:
     if not line.strip() or line.startswith('#'): continue
     k, e, a = line.split('|')
     E[k], A[k] = e.replace('\\n', '\n'), a.replace('\\n', '\n')
-    names = list(dict.fromkeys(re.findall(r'\{(\w+)(?:\}|,\s*plural)', e)))
+    names = list(dict.fromkeys(re.findall(r'(?<!\w)\{(\w+)(?:\}|,\s*plural)', e)))
     if names: E['@' + k] = {'placeholders': {n: {'type': 'int' if n in ('n', 'm') else 'String'} for n in names}}
 json.dump(E, open(en, 'w'), ensure_ascii=False, indent=1)
 json.dump(A, open(ar, 'w'), ensure_ascii=False, indent=1)

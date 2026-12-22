@@ -272,6 +272,7 @@ class Recitation extends Notifier<Playback> {
   Future<void> toggle() => state.active ? pause() : resume();
 
   Future<void> stop() async {
+    if (!ref.mounted) return;
     _generation++;
     _gap?.cancel();
     _sleep?.cancel();
