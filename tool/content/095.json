@@ -1,0 +1,417 @@
+{
+ "1": {
+  "theme": {
+   "en": "Allah swears by the fig and the olive, two well-known fruits with many benefits.",
+   "ar": "يقسم الله بالتين والزيتون، وهما ثمرتان معروفتان كثيرتا المنافع.",
+   "src": [
+    "N1",
+    "S3"
+   ]
+  },
+  "note": {
+   "en": "Many early scholars said these are simply the fig we eat and the olive we press for oil. Others took them as places, such as two mosques in the Levant.",
+   "ar": "قال عدد من السلف: هما التين الذي يؤكل والزيتون الذي يعصر منه الزيت. وقيل: هما موضعان، كمسجدين بالشام.",
+   "src": [
+    "S3",
+    "B3",
+    "B8"
+   ]
+  },
+  "similar": {
+   "en": "Some scholars link the oaths of this surah to three places where great messengers were sent. The fig and olive point to Jerusalem, where Isa was sent, peace be upon him.",
+   "ar": "ربط بعض العلماء أقسام هذه السورة بثلاثة أماكن بعث فيها رسل كبار، فالتين والزيتون إشارة إلى بيت المقدس حيث بعث عيسى عليه السلام.",
+   "src": [
+    "K10",
+    "K11"
+   ]
+  },
+  "reflection": {
+   "en": "What everyday food do you enjoy without often stopping to wonder at it?",
+   "ar": "أي طعام تأكله كل يوم وقلما تتوقف لتتعجب من خلقه؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "At your next meal, slow down for one fruit and thank Allah for it.",
+   "ar": "في وجبتك القادمة، تمهل عند ثمرة واحدة واشكر الله عليها.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "the fig",
+    "ar": "التين: الفاكهة المعروفة",
+    "src": [
+     "S3",
+     "T3"
+    ]
+   },
+   {
+    "w": 1,
+    "en": "the olive",
+    "ar": "الزيتون: الثمر الذي يعصر منه الزيت",
+    "src": [
+     "B3",
+     "T3"
+    ]
+   }
+  ]
+ },
+ "2": {
+  "theme": {
+   "en": "Allah swears by Mount Sinai, where He spoke to Musa, peace be upon him.",
+   "ar": "يقسم الله بجبل طور سيناء الذي كلم عليه موسى عليه السلام.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "One view is that this is simply the name of a known mountain. Another takes the second word as a description: blessed and beautiful.",
+   "ar": "من الأقوال أنه اسم جبل معروف، ومنها أن الكلمة الثانية وصف للجبل بأنه مبارك حسن.",
+   "src": [
+    "T20",
+    "T16"
+   ]
+  },
+  "reflection": {
+   "en": "Is there a place where you have felt especially close to Allah? What made it so?",
+   "ar": "هل من مكان شعرت فيه بقرب خاص من الله؟ وما الذي جعله كذلك؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Spend a few minutes somewhere quiet outdoors, and speak to Allah in your own words.",
+   "ar": "اقض دقائق في مكان هادئ في الطبيعة، وناج ربك بكلماتك.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "mountain",
+    "ar": "طور: جبل",
+    "src": [
+     "B1",
+     "T14"
+    ]
+   },
+   {
+    "w": 1,
+    "en": "Sinai, in one view",
+    "ar": "سينين: سيناء، على أحد الأقوال",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "3": {
+  "theme": {
+   "en": "Allah swears by Makkah, the secure city, where whoever enters is safe, and where Muhammad, peace be upon him, was sent.",
+   "ar": "يقسم الله بمكة، البلد الآمن الذي يأمن من دخله، وفيه بعث محمد صلى الله عليه وسلم.",
+   "src": [
+    "M1",
+    "B1"
+   ]
+  },
+  "note": {
+   "en": "Allah swears by these sacred places because He chose them and sent from them the best of the prophets.",
+   "ar": "أقسم الله بهذه المواضع المقدسة التي اختارها، وبعث منها أفضل الأنبياء.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "similar": {
+   "en": "One passage connects this safety with {{ayah:29:67:0-9}}: Allah made Makkah a safe sanctuary while people all around it were being snatched away.",
+   "ar": "قرن هذا الأمان بقوله تعالى: {{ayah:29:67:0-9}}، فقد جعل الله مكة حرما آمنا والناس حولها يتخطفون.",
+   "src": [
+    "T7"
+   ]
+  },
+  "reflection": {
+   "en": "With whom do you feel completely safe, and what do they do that gives you that feeling?",
+   "ar": "مع من تشعر بالأمان التام؟ وما الذي يفعله فيمنحك هذا الشعور؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Make your home feel a little safer for someone: listen without interrupting.",
+   "ar": "اجعل بيتك أكثر أمانا لأحد من فيه: استمع إليه دون مقاطعة.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "the city, here Makkah",
+    "ar": "البلد: المدينة، والمراد مكة",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "safe, secure",
+    "ar": "الأمين: الآمن",
+    "src": [
+     "B1",
+     "T4"
+    ]
+   }
+  ]
+ },
+ "4": {
+  "theme": {
+   "en": "This is what the oaths lead to: Allah created the human being in the best form, balanced and upright.",
+   "ar": "هذا ما أقسم الله عليه: أنه خلق الإنسان في أعدل خلق وأحسن صورة.",
+   "src": [
+    "M1",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "People were given balanced limbs and an upright stature, and were adorned with reason and discernment. They lack nothing they need, outwardly or inwardly.",
+   "ar": "خلق الإنسان متناسب الأعضاء منتصب القامة، وزين بالعقل والتمييز، ولم يفقد شيئا يحتاج إليه في ظاهره وباطنه.",
+   "src": [
+    "S1",
+    "B1"
+   ]
+  },
+  "reflection": {
+   "en": "How might you speak to yourself differently if you remembered who shaped you?",
+   "ar": "كيف يتغير حديثك مع نفسك إذا تذكرت من الذي صورك؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Use one ability of your body or mind to help someone: carry, fix, write or explain.",
+   "ar": "استعمل قدرة من قدرات جسدك أو عقلك في مساعدة أحد: احمل أو أصلح أو اكتب أو اشرح.",
+   "from": "note"
+  },
+  "prayer": {
+   "en": "As you stand upright in prayer, thank Allah for the form He gave you.",
+   "ar": "وأنت منتصب في صلاتك، احمد الله على الصورة التي خلقك عليها.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "best",
+    "ar": "أحسن: أفضل وأجمل",
+    "src": [
+     "T5",
+     "N2"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "form, upright shaping",
+    "ar": "تقويم: خلق معتدل وصورة مستقيمة",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "5": {
+  "theme": {
+   "en": "Then Allah returns him to the lowest of the low. Some explain this as the Fire, for those who do not obey Allah. Others explain it as the weakness of extreme old age.",
+   "ar": "ثم يرده الله إلى أسفل سافلين. قيل: إلى النار إن لم يطع الله، وقيل: إلى الهرم وأرذل العمر.",
+   "src": [
+    "N2",
+    "B1",
+    "K2"
+   ]
+  },
+  "note": {
+   "en": "One passage links this to gratitude: after such great blessings, most people turned away from thanking the One who gave them.",
+   "ar": "ربط بعض المفسرين هذا بالشكر، فبعد هذه النعم العظيمة انحرف أكثر الخلق عن شكر من أنعم بها.",
+   "src": [
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "Which blessing of body or mind would you like to use well while you have it?",
+   "ar": "أي نعمة في بدنك أو عقلك تحب أن تحسن استعمالها ما دامت معك؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Call or visit an older person, and ask them to tell you a story from their life.",
+   "ar": "اتصل بكبير في السن أو زره، واطلب منه أن يحكي لك قصة من حياته.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "We returned him",
+    "ar": "رددناه: أرجعناه",
+    "src": [
+     "M1",
+     "N2"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "lowest",
+    "ar": "أسفل: أدنى موضعا",
+    "src": [
+     "B3"
+    ]
+   }
+  ]
+ },
+ "6": {
+  "theme": {
+   "en": "The exception is those who believe and do righteous deeds. For them is a lasting reward that is never cut off.",
+   "ar": "يستثنى من ذلك الذين آمنوا بالله وعملوا الأعمال الصالحة، فلهم ثواب دائم لا ينقطع.",
+   "src": [
+    "M1",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "For those who take the previous verse to mean old age, believers who grow frail still have recorded for them what they used to do when young and healthy.",
+   "ar": "على القول بأن المراد في الآية السابقة الهرم، فإن المؤمن إذا ضعف يكتب له مثل ما كان يعمل في شبابه وصحته.",
+   "src": [
+    "B2"
+   ]
+  },
+  "reflection": {
+   "en": "What good habit would you love to be known for when you are old?",
+   "ar": "أي عادة صالحة تحب أن تعرف بها حين تكبر؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Begin one small act of worship that you could keep up for years.",
+   "ar": "ابدأ عبادة صغيرة تستطيع أن تداوم عليها سنين.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 6,
+    "en": "a reward",
+    "ar": "أجر: ثواب",
+    "src": [
+     "M1"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "cut off",
+    "ar": "ممنون: مقطوع",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   }
+  ]
+ },
+ "7": {
+  "theme": {
+   "en": "After such clear signs of Allah's power, what could make a person deny the Day of Requital?",
+   "ar": "بعد هذه الدلائل الواضحة على قدرة الله، أي شيء يحمل الإنسان على التكذيب بيوم الجزاء؟",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "The argument is simple. Whoever was able to create you the first time is able to bring you back.",
+   "ar": "الحجة واضحة: من قدر على خلقك أول مرة قادر على أن يبعثك.",
+   "src": [
+    "K1",
+    "B3"
+   ]
+  },
+  "similar": {
+   "en": "Some take the words as addressed to the Prophet, peace be upon him: who can deny you after these proofs? Others say every person is addressed.",
+   "ar": "قيل: الخطاب للنبي صلى الله عليه وسلم، أي: من يكذبك بعد هذه الحجج؟ وقيل: الخطاب للإنسان.",
+   "src": [
+    "T1",
+    "T4"
+   ]
+  },
+  "reflection": {
+   "en": "Which stage of your own life, from childhood until now, makes you think most about Allah's power?",
+   "ar": "أي مرحلة من عمرك، منذ طفولتك إلى الآن، تدعوك أكثر إلى التفكر في قدرة الله؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "makes you deny",
+    "ar": "يكذبك: يحملك على التكذيب",
+    "src": [
+     "M1",
+     "T4"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "here, the reckoning and requital",
+    "ar": "الدين: هنا الحساب والجزاء",
+    "src": [
+     "S1",
+     "B3"
+    ]
+   }
+  ]
+ },
+ "8": {
+  "theme": {
+   "en": "Allah is the most just of judges, who wrongs no one. He will judge between His servants, repaying good for good and evil for evil.",
+   "ar": "الله أحكم الحاكمين، لا يظلم أحدا، يحكم بين عباده فيجازي المحسن بإحسانه والمسيء بإساءته.",
+   "src": [
+    "K1",
+    "M1"
+   ]
+  },
+  "note": {
+   "en": "Part of His justice is that He will bring about the Day of Judgement, and the wronged will receive their right from whoever wronged them.",
+   "ar": "من عدل الله أن يقيم القيامة، فيأخذ للمظلوم في الدنيا حقه ممن ظلمه.",
+   "src": [
+    "K2"
+   ]
+  },
+  "similar": {
+   "en": "It is reported that when the Prophet, peace be upon him, recited this question, he would answer: \"Yes indeed.\"",
+   "ar": "روي أن النبي صلى الله عليه وسلم كان إذا قرأ هذا السؤال قال: بلى.",
+   "src": [
+    "T3"
+   ]
+  },
+  "reflection": {
+   "en": "Is there an unfairness you have been carrying that you could leave with the best of judges?",
+   "ar": "هل هناك ظلم أثقل قلبك وتود أن تكل أمره إلى أعدل الحاكمين؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "When you next hear a disagreement, hear both sides before you form a view.",
+   "ar": "إذا سمعت بخلاف بين اثنين، فاستمع إلى الطرفين قبل أن تكون رأيك.",
+   "from": "theme"
+  },
+  "prayer": {
+   "en": "The surah ends with a question. Pause for a breath and let your heart answer it.",
+   "ar": "تختم السورة بسؤال، فتوقف لحظة ودع قلبك يجيب عنه.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "the most just and wise in judgement",
+    "ar": "أحكم: أعدل وأتقن حكما",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "the judges",
+    "ar": "الحاكمين: القضاة",
+    "src": [
+     "B1"
+    ]
+   }
+  ]
+ }
+}

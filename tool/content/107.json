@@ -1,0 +1,321 @@
+{
+ "1": {
+  "theme": {
+   "en": "The surah opens with a question: have you seen the one who denies the resurrection and the repayment of deeds?",
+   "ar": "تبدأ السورة بسؤال: هل عرفت حال من يكذب بالبعث والجزاء؟",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "One explanation adds that he denies Allah's reward and punishment, and so does not obey what Allah commands and forbids.",
+   "ar": "مما قيل في وصفه: إنه يكذب بثواب الله وعقابه، فلا يطيعه في أمره ونهيه.",
+   "src": [
+    "T2"
+   ]
+  },
+  "reflection": {
+   "en": "How does knowing that deeds are repaid change the way you treat people?",
+   "ar": "كيف يغير يقينك بالجزاء تعاملك مع الناس؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "denies, calls untrue",
+    "ar": "يكذب: ينكر ولا يصدق",
+    "src": [
+     "S3",
+     "T2"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "the repayment of deeds; here, on Judgement Day",
+    "ar": "الدين: الجزاء والحساب",
+    "src": [
+     "M1",
+     "B5"
+    ]
+   }
+  ]
+ },
+ "2": {
+  "theme": {
+   "en": "This is the one who pushes the orphan away harshly from what is his, because his heart is hard.",
+   "ar": "هو الذي يدفع اليتيم عن حقه بعنف وشدة، لقسوة قلبه.",
+   "src": [
+    "N1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "He shows the orphan no mercy, and one reason given is that he neither hopes for reward nor fears punishment.",
+   "ar": "لا يرحم اليتيم، ومما ذكر في سبب ذلك أنه لا يرجو ثوابا ولا يخاف عقابا.",
+   "src": [
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "Who around you has lost someone who used to look after them, and what might make their week easier?",
+   "ar": "من حولك ممن فقد من كان يرعاه؟ وما الذي قد يخفف عنه هذا الأسبوع؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Speak gently to a child, and give them your full attention for a few minutes.",
+   "ar": "كلم طفلا بلطف، وامنحه انتباهك كله بضع دقائق.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "pushes away roughly",
+    "ar": "يدع: يدفع بعنف وجفوة",
+    "src": [
+     "B1",
+     "S1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "the orphan, whose father died while he was young",
+    "ar": "اليتيم: من مات أبوه وهو صغير",
+    "src": [
+     "N1"
+    ]
+   }
+  ]
+ },
+ "3": {
+  "theme": {
+   "en": "He does not urge himself or others to feed people in need.",
+   "ar": "لا يحث نفسه ولا غيره على إطعام المحتاجين.",
+   "src": [
+    "M1",
+    "T2"
+   ]
+  },
+  "note": {
+   "en": "If he will not even encourage others to feed the poor, it is less likely still that he would feed them himself.",
+   "ar": "إذا كان لا يحث غيره على إطعام المسكين، فمن باب أولى أنه لا يطعمه بنفسه.",
+   "src": [
+    "S1",
+    "N1"
+   ]
+  },
+  "similar": {
+   "en": "The same words about urging one another to feed the poor come in {{ayah:89:18:0-4}}, next to a verse about honouring the orphan.",
+   "ar": "يتكرر ذكر الحض على إطعام المسكين في {{ayah:89:18:0-4}}، بعد آية عن إكرام اليتيم.",
+   "src": [
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "Whose encouragement once led you to do something generous?",
+   "ar": "من الذي شجعك يوما على عمل فيه كرم؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Invite a friend to join you in providing a meal for someone who needs it.",
+   "ar": "ادع صديقا إلى أن يشاركك في تقديم وجبة لمحتاج.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "urges, encourages",
+    "ar": "يحض: يحث",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "the poor person who lacks what he needs",
+    "ar": "المسكين: الفقير الذي لا يملك ما يكفيه",
+    "src": [
+     "K1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "4": {
+  "theme": {
+   "en": "A warning of ruin and severe punishment is given to some who pray. The next verse says who they are: those heedless of their prayer.",
+   "ar": "وعيد بالهلاك والعذاب الشديد لبعض المصلين، وتبين الآية التالية من هم: الغافلون عن صلاتهم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Abbas and others said that these are the hypocrites, who pray in public and do not pray in private.",
+   "ar": "قال ابن عباس وغيره: هم المنافقون الذين يصلون في العلانية ولا يصلون في السر.",
+   "src": [
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "What is prayer like for you when no one else is there?",
+   "ar": "كيف تكون صلاتك حين لا يكون معك أحد؟",
+   "from": "note"
+  },
+  "prayer": {
+   "en": "Do not stop your thoughts here. Carry on to the next verse, where the meaning is completed.",
+   "ar": "لا تقف بفكرك هنا، بل تابع إلى الآية التالية ففيها تمام المعنى.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "so ruin and punishment",
+    "ar": "فويل: هلاك وعذاب",
+    "src": [
+     "M1"
+    ]
+   },
+   {
+    "w": 1,
+    "en": "those who pray",
+    "ar": "المصلين: أهل الصلاة",
+    "src": [
+     "S1",
+     "K2"
+    ]
+   }
+  ]
+ },
+ "5": {
+  "theme": {
+   "en": "They are careless about their prayer. They let its time pass and neglect its essential parts.",
+   "ar": "هم المتهاونون بصلاتهم، يضيعون وقتها ويخلون بأركانها.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "The verse says heedless \"of\" their prayer, not \"in\" it. Slips of attention during prayer happen to everyone, and they are not what is blamed here.",
+   "ar": "جاء اللفظ بالسهو \"عن\" الصلاة لا \"في\" الصلاة، فالسهو أثناءها يقع من كل أحد، وليس هو المذموم هنا.",
+   "src": [
+    "S1",
+    "K3"
+   ]
+  },
+  "reflection": {
+   "en": "Which of the five prayers is easiest for you to keep on time, and what makes it easier?",
+   "ar": "أي الصلوات الخمس أسهل عليك أن تصليها في وقتها؟ وما الذي يسهلها؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Plan tomorrow around one prayer, so that you are ready before its time comes.",
+   "ar": "رتب يومك غدا حول إحدى الصلوات، بحيث تكون مستعدا قبل دخول وقتها.",
+   "from": "theme"
+  },
+  "prayer": {
+   "en": "If you lose focus, there is no need for despair. Return gently to the words you are reciting.",
+   "ar": "إن غاب تركيزك فلا تيأس، وارجع برفق إلى ما تتلوه.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "heedless, neglectful",
+    "ar": "ساهون: لاهون مضيعون",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "6": {
+  "theme": {
+   "en": "They do their prayer and good deeds to be seen by people, not sincerely for Allah.",
+   "ar": "يعملون أعمالهم ويصلون ليراهم الناس، ولا يخلصون العمل لله.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "similar": {
+   "en": "A verse about the hypocrites describes them in a similar way: they stand for prayer lazily, wanting people to see them, {{ayah:4:142:6-13}}.",
+   "ar": "في وصف المنافقين آية قريبة المعنى {{ayah:4:142:6-13}}، فهم يقومون إلى الصلاة متكاسلين مراءاة للناس.",
+   "src": [
+    "B1"
+   ]
+  },
+  "reflection": {
+   "en": "What helps you bring your intention back to Allah when others are watching?",
+   "ar": "ما الذي يعينك على رد نيتك إلى الله حين ينظر إليك الناس؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Help someone quietly, and leave it untold.",
+   "ar": "ساعد شخصا في هدوء، واترك الأمر دون أن تحكيه لأحد.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "do deeds so that people see them",
+    "ar": "يراءون: يعملون ليراهم الناس",
+    "src": [
+     "S1",
+     "T2"
+    ]
+   }
+  ]
+ },
+ "7": {
+  "theme": {
+   "en": "They refuse to help others even with things that cost nothing to lend, such as household vessels.",
+   "ar": "يمنعون عن الناس حتى ما لا يضرهم أن يعيروه، كالآنية ونحوها.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-ma'un is explained in more than one way. Some said it is zakah. Others said it is what people lend each other, such as an axe, a pot or a bucket.",
+   "ar": "في معنى الماعون أكثر من قول: فقيل هو الزكاة، وقيل ما يتعاوره الناس بينهم كالفأس والقدر والدلو.",
+   "src": [
+    "B1",
+    "B2",
+    "K7"
+   ]
+  },
+  "reflection": {
+   "en": "Which small thing that someone lent you, or did for you, do you still remember?",
+   "ar": "أي شيء صغير أعارك إياه أحد أو صنعه لك، وما زلت تذكره؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Offer to lend something useful you own to a neighbour or a colleague.",
+   "ar": "اعرض على جار أو زميل أن تعيره شيئا نافعا عندك.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "and they withhold",
+    "ar": "ويمنعون: يحبسون عن غيرهم",
+    "src": [
+     "T2"
+    ]
+   },
+   {
+    "w": 1,
+    "en": "small useful things people lend; zakah is also reported",
+    "ar": "الماعون: ما يعار من المنافع كالآنية، وقيل الزكاة",
+    "src": [
+     "N1",
+     "S1"
+    ]
+   }
+  ]
+ }
+}

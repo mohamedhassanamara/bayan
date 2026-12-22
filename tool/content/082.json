@@ -1,0 +1,770 @@
+{
+ "1": {
+  "theme": {
+   "en": "The surah opens with the Day the sky splits apart and its order breaks down. One explanation adds that it opens for the angels to descend.",
+   "ar": "تفتتح السورة بيوم تنشق فيه السماء ويختل نظامها، ومما قيل في ذلك أنها تتشقق لنزول الملائكة منها.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "similar": {
+   "en": "A hadith names this surah with two others, At-Takwir and Al-Inshiqaq, for anyone who would be glad to look at the Day of Resurrection as if seeing it with their own eyes.",
+   "ar": "في الحديث أن من سره أن ينظر إلى يوم القيامة كأنه يراه بعينه فليقرأ ثلاث سور: التكوير والانفطار والانشقاق.",
+   "src": [
+    "K3"
+   ]
+  },
+  "reflection": {
+   "en": "The sky is the steadiest thing many of us know. What changes in you when you picture it coming apart?",
+   "ar": "السماء من أثبت ما نراه كل يوم، فماذا يتغير فيك حين تتخيلها وهي تنشق؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Step outside, look at the sky for a minute, and thank Allah for the order you see in it.",
+   "ar": "اخرج وتأمل السماء دقيقة، واحمد الله على ما ترى فيها من نظام.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "split apart",
+    "ar": "انفطرت: انشقت",
+    "src": [
+     "S3",
+     "B2"
+    ]
+   }
+  ]
+ },
+ "2": {
+  "theme": {
+   "en": "The stars fall and scatter, and the beauty they gave the sky is gone.",
+   "ar": "تتساقط النجوم متناثرة، ويزول ما كان للسماء من جمال.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "Which beautiful things around you do you enjoy most, knowing that they will not last?",
+   "ar": "أي جمال حولك تستمتع به أكثر من غيره، وأنت تعلم أنه لا يدوم؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "the stars",
+    "ar": "الكواكب: النجوم",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "fell and scattered",
+    "ar": "انتثرت: تساقطت متفرقة",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "3": {
+  "theme": {
+   "en": "The seas are opened into one another until they mix and become a single sea.",
+   "ar": "تفتح البحار بعضها على بعض، فتختلط وتصير بحرا واحدا.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "Early scholars described this in several ways: fresh water mixes with salt, the seas overflow, they are filled, or their water disappears.",
+   "ar": "تعددت عبارات السلف في وصف ذلك: يختلط العذب بالمالح، أو تفيض البحار، أو تمتلئ، أو يذهب ماؤها.",
+   "src": [
+    "B1",
+    "K2",
+    "K3"
+   ]
+  },
+  "reflection": {
+   "en": "Sky, stars and now seas: what do these scenes, one after another, tell you about the world we lean on?",
+   "ar": "السماء ثم النجوم ثم البحار: ماذا تقول لك هذه المشاهد المتتابعة عن الدنيا التي نعتمد عليها؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "were opened, one into another",
+    "ar": "فجرت: فتح بعضها في بعض",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   }
+  ]
+ },
+ "4": {
+  "theme": {
+   "en": "The soil of the graves is turned over and the dead come out, to be gathered before Allah and repaid for their deeds.",
+   "ar": "يقلب تراب القبور ويخرج من فيها من الأموات، ليحشروا بين يدي الله ويجازوا على أعمالهم.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "The Arabs used this verb for a water basin that is turned over until its bottom becomes its top.",
+   "ar": "كانت العرب تستعمل هذا الفعل للحوض إذا قلب فصار أسفله أعلاه.",
+   "src": [
+    "B1",
+    "T4"
+   ]
+  },
+  "reflection": {
+   "en": "Is there someone in a grave whom you hope to meet again? What would you like to do for them now?",
+   "ar": "هل في القبور من ترجو لقاءه؟ وماذا تحب أن تفعل من أجله الآن؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Make a sincere dua for someone you know who has died, and mention them by name.",
+   "ar": "ادع بصدق لميت تعرفه، وسمه باسمه في دعائك.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "were turned over",
+    "ar": "بعثرت: قلب ترابها",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "5": {
+  "theme": {
+   "en": "Then every soul will know all its deeds: what it sent ahead, and what it left behind.",
+   "ar": "عندئذ تعلم كل نفس أعمالها كلها: ما قدمته منها وما أخرته.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "What was \"left behind\" is explained in different ways: a practice others follow after us, good deeds we left undone, or the wealth we leave to heirs.",
+   "ar": "في معنى ما أخرته النفس أقوال: سنة يعمل بها الناس من بعدها، أو عمل صالح تركته، أو مال خلفته للورثة.",
+   "src": [
+    "T5",
+    "T13",
+    "B2"
+   ]
+  },
+  "reflection": {
+   "en": "What good would you be glad for people to keep doing after you?",
+   "ar": "ما الخير الذي يسرك أن يواصله الناس من بعدك؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Teach someone one useful thing they can go on using without you.",
+   "ar": "علم غيرك شيئا نافعا يستطيع أن يعمل به من دونك.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "it sent ahead, of deeds",
+    "ar": "قدمت: ما عملته من قبل",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "and left behind; its meaning here is explained in several ways",
+    "ar": "وأخرت: تركت وراءها، وفي المراد بها هنا أقوال",
+    "src": [
+     "M1",
+     "T5"
+    ]
+   }
+  ]
+ },
+ "6": {
+  "theme": {
+   "en": "Allah questions the person who denies Him: what deceived you about your generous Lord, who gave you time and did not rush to punish you?",
+   "ar": "يسأل الله الإنسان الكافر به: ما الذي غرك بربك الكريم، وقد أمهلك ولم يعاجلك بالعقوبة؟",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Early Muslims gave different answers to this question: ignorance, Satan, or the fact that Allah was gentle and did not punish at once.",
+   "ar": "أجاب السلف عن هذا السؤال بأجوبة مختلفة: الجهل، أو الشيطان، أو أن الله رفق بالإنسان ولم يعاقبه أول مرة.",
+   "src": [
+    "B4",
+    "K5",
+    "K6"
+   ]
+  },
+  "reflection": {
+   "en": "How would you like to respond to the time and patience Allah has given you?",
+   "ar": "كيف تحب أن تقابل ما منحك الله من مهلة وحلم؟",
+   "from": "theme"
+  },
+  "prayer": {
+   "en": "Pause after this question and let it reach you before you continue.",
+   "ar": "قف قليلا بعد هذا السؤال، ودعه يصل إلى قلبك قبل أن تكمل.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "deceived you",
+    "ar": "غرك: خدعك",
+    "src": [
+     "B1",
+     "N1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "the Generous, full of good",
+    "ar": "الكريم: الجواد كثير الخير",
+    "src": [
+     "N1"
+    ]
+   }
+  ]
+ },
+ "7": {
+  "theme": {
+   "en": "He brought you into being when you were nothing, and gave you a sound, upright and balanced form.",
+   "ar": "أوجدك بعد أن لم تكن شيئا، وجعلك سوي الخلق معتدل القامة والأعضاء.",
+   "src": [
+    "M1",
+    "K1"
+   ]
+  },
+  "note": {
+   "en": "The last word is recited in two ways. One is explained as \"made you balanced\", the other as \"turned you toward whatever form He willed\".",
+   "ar": "في الكلمة الأخيرة قراءتان: فسرت إحداهما بأنه جعلك معتدل الخلق، وفسرت الأخرى بأنه أمالك إلى أي صورة شاء.",
+   "src": [
+    "B1",
+    "B2",
+    "T3",
+    "T4"
+   ]
+  },
+  "reflection": {
+   "en": "Think of something your body did for you this morning without your noticing. How might you show thanks for it?",
+   "ar": "ما الذي قام به جسدك من أجلك هذا الصباح دون أن تنتبه؟ وكيف تشكر الله عليه؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Use your hands or your strength to help someone with a task.",
+   "ar": "أعن غيرك في عمل بيديك أو بقوتك.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "and made you sound and even",
+    "ar": "فسواك: جعلك سوي الخلق",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   }
+  ]
+ },
+ "8": {
+  "theme": {
+   "en": "Allah put you together in the form He willed.",
+   "ar": "خلقك الله وركبك في الصورة التي شاءها.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "One explanation speaks of family likeness: to a father, a mother, or an uncle. Another is that He could have given you a form other than a human one.",
+   "ar": "قيل: المراد الشبه بأب أو أم أو خال أو عم، وقيل: لو شاء لجعلك في صورة غير صورة الإنسان.",
+   "src": [
+    "K1",
+    "B3"
+   ]
+  },
+  "reflection": {
+   "en": "Whose features or habits do people see in you, and what do you feel when they mention it?",
+   "ar": "بمن يشبهك الناس من أهلك؟ وما شعورك حين يذكرون ذلك؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Call a relative and ask about someone in the family you never met.",
+   "ar": "اتصل بقريب لك، واسأله عن أحد من العائلة لم تدركه.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "form, shape",
+    "ar": "صورة: هيئة وشكل",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "9": {
+  "theme": {
+   "en": "The matter is not as the deniers claim. The truth is that they deny the Day of Reckoning and Recompense.",
+   "ar": "ليس الأمر كما يزعم المكذبون، بل هم يكذبون بيوم الحساب والجزاء.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Behind their defiance is a denial held in the heart: they do not believe in the return to Allah, so they do not work for that Day.",
+   "ar": "وراء جرأتهم على المعاصي تكذيب في القلوب بالمعاد والحساب، ولذلك لا يعملون لذلك اليوم.",
+   "src": [
+    "K1",
+    "M1"
+   ]
+  },
+  "reflection": {
+   "en": "When the Last Day feels close and real, what do you find yourself doing differently?",
+   "ar": "حين تستحضر اليوم الآخر، ما الذي يختلف في تصرفك؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "recompense and reckoning, here",
+    "ar": "الدين: الجزاء والحساب هنا",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "10": {
+  "theme": {
+   "en": "Angels have been appointed over people. They watch and preserve a record of what each person does.",
+   "ar": "وكل الله بالناس ملائكة يراقبون أعمالهم ويحفظونها عليهم.",
+   "src": [
+    "M1",
+    "B1"
+   ]
+  },
+  "reflection": {
+   "en": "Much of the good people do goes unseen. How does it feel to know that yours is kept?",
+   "ar": "كثير من الخير لا ينتبه إليه أحد، فما شعورك وأنت تعلم أن عملك محفوظ؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Do a kindness that you mention to no one.",
+   "ar": "اصنع معروفا ولا تخبر به أحدا.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "watchers who keep a record of deeds",
+    "ar": "حافظين: رقباء يحفظون الأعمال",
+    "src": [
+     "B1",
+     "T1"
+    ]
+   }
+  ]
+ },
+ "11": {
+  "theme": {
+   "en": "These angels are noble in the sight of Allah, and they write down what people say and do.",
+   "ar": "هؤلاء الملائكة كرام عند الله، يكتبون أقوال الناس وأعمالهم.",
+   "src": [
+    "M1",
+    "B1"
+   ]
+  },
+  "note": {
+   "en": "Since such noble angels are with us, it is fitting to honour and respect them.",
+   "ar": "وما دام هؤلاء الكرام معنا، فاللائق بنا أن نكرمهم ونجلهم.",
+   "src": [
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "How do you act around a guest you deeply respect? What might that look like when you are alone?",
+   "ar": "كيف تتصرف أمام ضيف تجله؟ وكيف يكون ذلك وأنت وحدك؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Before you send your next message, read it once more and choose kinder words if you can.",
+   "ar": "قبل أن ترسل رسالتك القادمة، أعد قراءتها واختر لها ألطف الكلمات.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "noble, in the sight of Allah",
+    "ar": "كراما: ذوي كرامة عند الله",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   },
+   {
+    "w": 1,
+    "en": "writing, as scribes of deeds",
+    "ar": "كاتبين: يكتبون الأعمال",
+    "src": [
+     "M1",
+     "E1"
+    ]
+   }
+  ]
+ },
+ "12": {
+  "theme": {
+   "en": "The recording angels know what people do, both good and bad, and they keep count of it.",
+   "ar": "الملائكة الحافظون يعلمون ما يفعله الناس من خير أو شر، ويحصونه عليهم.",
+   "src": [
+    "T1",
+    "B1"
+   ]
+  },
+  "note": {
+   "en": "One explanation includes the deeds of the heart here as well as the deeds of the body.",
+   "ar": "ومما قيل: يدخل في هذا عمل القلب مع عمل الجوارح.",
+   "src": [
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "What good thing happened only in your heart this week, such as a sincere wish or a moment of patience?",
+   "ar": "أي خير كان في قلبك وحده هذا الأسبوع، كنية صادقة أو لحظة صبر؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "you do",
+    "ar": "تفعلون: تعملون",
+    "src": [
+     "T1",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "13": {
+  "theme": {
+   "en": "The righteous, who give Allah and His servants their due, will be in lasting bliss.",
+   "ar": "الأبرار الذين يقومون بحقوق الله وحقوق عباده في نعيم دائم.",
+   "src": [
+    "N1",
+    "M1"
+   ]
+  },
+  "note": {
+   "en": "One explanation sees this bliss as wider than Paradise: it touches the heart, soul and body in this life, in the grave, and in the lasting home.",
+   "ar": "ومما قيل: هذا النعيم للقلب والروح والبدن، في الدنيا وفي البرزخ وفي دار القرار.",
+   "src": [
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "Among the people in your life, whose right would you like to take better care of?",
+   "ar": "من بين الناس في حياتك، حق من تحب أن تعتني به أكثر؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Return something you borrowed, or settle a small promise you made.",
+   "ar": "أعد شيئا استعرته، أو أوف بوعد صغير قطعته.",
+   "from": "theme"
+  },
+  "prayer": {
+   "en": "Ask Allah in your sujud to make you one of the righteous.",
+   "ar": "اسأل الله في سجودك أن يجعلك من الأبرار.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "the righteous, who do much good and obey Allah",
+    "ar": "الأبرار: أهل الخير والطاعة",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "bliss",
+    "ar": "نعيم: ما يتنعم به",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "14": {
+  "theme": {
+   "en": "The wicked, who neglected the rights of Allah and of His servants, will be in a blazing fire.",
+   "ar": "الفجار الذين قصروا في حقوق الله وحقوق عباده في نار مستعرة.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "An early scholar was asked about this verse, \"Then where is the mercy of Allah?\" He replied with another verse: it is near to those who do good.",
+   "ar": "سئل أحد السلف عند هذه الآية: فأين رحمة الله؟ فأجاب بآية أخرى معناها أنها قريبة ممن يحسنون.",
+   "src": [
+    "B4",
+    "B5"
+   ]
+  },
+  "reflection": {
+   "en": "What act of goodness is within your reach, as a way of seeking that mercy?",
+   "ar": "أي إحسان في متناول يدك تطلب به تلك الرحمة؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Ask Allah's forgiveness for one specific thing, then follow it with something good.",
+   "ar": "استغفر الله من أمر بعينه، ثم أتبعه بعمل صالح.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "the wicked; also explained here as those who disbelieved in their Lord",
+    "ar": "الفجار: المقصرون في حقوق الله وعباده، وقيل هنا: الذين كفروا بربهم",
+    "src": [
+     "N1",
+     "T1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "blazing fire",
+    "ar": "جحيم: نار تستعر",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "15": {
+  "theme": {
+   "en": "They will enter it and suffer its heat on the Day when people are repaid for their deeds.",
+   "ar": "يدخلونها ويقاسون حرها يوم يجازى الناس بأعمالهم.",
+   "src": [
+    "M1",
+    "T1"
+   ]
+  },
+  "reflection": {
+   "en": "If there is something you wish to put right while there is time, what would the first step be?",
+   "ar": "إن كان هناك ما تود إصلاحه ما دام في الوقت سعة، فما أول خطوة؟",
+   "from": "theme"
+  },
+  "prayer": {
+   "en": "Ask Allah quietly for safety from the Fire when you reach this verse in a voluntary prayer.",
+   "ar": "إذا بلغت هذه الآية في صلاة نافلة، فاسأل الله في سرك السلامة من النار.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "they enter it and suffer its heat",
+    "ar": "يصلونها: يدخلونها ويعانون حرها",
+    "src": [
+     "M1"
+    ]
+   }
+  ]
+ },
+ "16": {
+  "theme": {
+   "en": "They will never be away from it. They stay in it and do not leave.",
+   "ar": "لا يغيبون عنها أبدا، بل يلازمونها ولا يخرجون منها.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "The two outcomes match in this: the wicked remain in the Fire, and in the same way the righteous remain in bliss.",
+   "ar": "تتشابه العاقبتان في الدوام: فالفجار ماكثون في الجحيم، وكذلك الأبرار في النعيم.",
+   "src": [
+    "T1",
+    "T2"
+   ]
+  },
+  "reflection": {
+   "en": "What lasting good would you like to ask Allah for, for yourself and those you love?",
+   "ar": "ما الخير الباقي الذي تحب أن تسأل الله إياه لنفسك ولمن تحب؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "absent, away",
+    "ar": "غائبين: مفارقين",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   }
+  ]
+ },
+ "17": {
+  "theme": {
+   "en": "A question is asked to show how immense the Day of Reckoning is: what could make you know what it is?",
+   "ar": "سؤال يبين عظمة يوم الحساب: ما الذي يعلمك حقيقة هذا اليوم؟",
+   "src": [
+    "N1",
+    "K1"
+   ]
+  },
+  "note": {
+   "en": "The question is addressed to the Prophet Muhammad ﷺ: what could make you aware of what this Day of reckoning and repayment is?",
+   "ar": "الخطاب هنا للنبي محمد ﷺ: أي شيء يشعرك ما يوم الحساب والمجازاة؟",
+   "src": [
+    "T1",
+    "T3"
+   ]
+  },
+  "reflection": {
+   "en": "Which question about the Last Day do you find yourself returning to?",
+   "ar": "أي سؤال عن اليوم الآخر تجد نفسك تعود إليه؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "made you know",
+    "ar": "أدراك: أعلمك",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   }
+  ]
+ },
+ "18": {
+  "theme": {
+   "en": "The same question comes a second time, to stress how astonishing and great that Day is.",
+   "ar": "يعود السؤال نفسه مرة ثانية، تعجيبا من شأن ذلك اليوم وبيانا لعظمته.",
+   "src": [
+    "N1",
+    "B1"
+   ]
+  },
+  "note": {
+   "en": "The repetition strengthens the point, and the next verse then explains the Day.",
+   "ar": "التكرار هنا للتأكيد، ثم تأتي الآية التالية لتفسر ذلك اليوم.",
+   "src": [
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "Has a repeated reminder ever reached you when the first one did not? What had changed?",
+   "ar": "هل وصل إليك تذكير في المرة الثانية ولم يصل في الأولى؟ ما الذي تغير؟",
+   "from": "note"
+  },
+  "prayer": {
+   "en": "Read the repeated question more slowly than the first.",
+   "ar": "اقرأ السؤال المكرر أبطأ من الأول.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "then, once more",
+    "ar": "ثم: حرف عطف، جاء بعده تكرار السؤال",
+    "src": [
+     "K1",
+     "B1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "repayment and reckoning, here",
+    "ar": "الدين: المجازاة والحساب هنا",
+    "src": [
+     "T1"
+    ]
+   }
+  ]
+ },
+ "19": {
+  "theme": {
+   "en": "On that Day no one will be able to benefit anyone else, and the whole matter will belong to Allah alone.",
+   "ar": "في ذلك اليوم لا يقدر أحد على أن ينفع أحدا، والأمر كله لله وحده.",
+   "src": [
+    "M1",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "No one can rescue another unless Allah permits it for whom He wills and is pleased with. He judges between people and takes the right of the wronged from the one who wronged them.",
+   "ar": "لا يخلص أحد أحدا إلا بإذن من الله لمن شاء ورضي، وهو يفصل بين العباد ويأخذ للمظلوم حقه من ظالمه.",
+   "src": [
+    "K1",
+    "S2"
+   ]
+  },
+  "similar": {
+   "en": "One tafsir links this ending to a verse in Al-Fatihah that calls Allah {{ayah:1:4:0-2}}.",
+   "ar": "ربط بعض المفسرين هذه الخاتمة بقوله تعالى في الفاتحة: {{ayah:1:4:0-2}}.",
+   "src": [
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "Where do you long to see justice done, and how does it feel to know that Allah will judge?",
+   "ar": "أين تتمنى أن يتحقق العدل؟ وما شعورك وأنت تعلم أن الله سيفصل بين الناس؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "While you are able to benefit someone, offer one person your help.",
+   "ar": "ما دمت قادرا على نفع غيرك، فاعرض المساعدة على شخص واحد.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "is able, has power",
+    "ar": "تملك: تقدر وتستطيع",
+    "src": [
+     "M1",
+     "N2"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "and the command, the whole matter",
+    "ar": "والأمر: الشأن كله",
+    "src": [
+     "M1",
+     "T4"
+    ]
+   }
+  ]
+ }
+}

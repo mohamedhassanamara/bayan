@@ -1,0 +1,931 @@
+{
+ "1": {
+  "theme": {
+   "en": "Allah swears by the sacred city, Makkah.",
+   "ar": "يقسم الله بالبلد الحرام، وهو مكة المكرمة.",
+   "src": [
+    "M1",
+    "B2"
+   ]
+  },
+  "note": {
+   "en": "The verse opens with a word that usually means \"no\", yet it is an oath. One early explanation is that the \"no\" answers those who denied, and then the oath begins.",
+   "ar": "في أول الآية حرف \"لا\" ومعناها مع ذلك القسم. ومما قيل: إن \"لا\" رد على المنكرين، ثم ابتدأ القسم بعدها.",
+   "src": [
+    "B2",
+    "K3"
+   ]
+  },
+  "reflection": {
+   "en": "What comes to your heart when you think of Makkah?",
+   "ar": "ماذا يحضر في قلبك حين تذكر مكة؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Learn one new thing about Makkah today, and share it with your family.",
+   "ar": "تعرف اليوم على شيء جديد عن مكة، وحدث به أهلك.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "I swear",
+    "ar": "أقسم: أحلف",
+    "src": [
+     "B2",
+     "M1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "the city, here Makkah",
+    "ar": "البلد: المراد مكة",
+    "src": [
+     "M1",
+     "B2"
+    ]
+   }
+  ]
+ },
+ "2": {
+  "theme": {
+   "en": "The Prophet is told that what he does in this city is lawful for him. This is explained as permission to fight there when Makkah was opened to him.",
+   "ar": "يخاطب الله نبيه بأن ما يصنعه في هذا البلد حلال له، وفسر ذلك بالإذن له في القتال فيه عند فتح مكة.",
+   "src": [
+    "M1",
+    "K1",
+    "B3"
+   ]
+  },
+  "note": {
+   "en": "The permission was for him alone, for a short part of one day. Makkah remains sacred until the Day of Resurrection.",
+   "ar": "كان الإذن له وحده ساعة من نهار، ومكة حرام بحرمة الله إلى يوم القيامة.",
+   "src": [
+    "B2",
+    "K4"
+   ]
+  },
+  "reflection": {
+   "en": "Which places call you to be more careful and gentle when you enter them?",
+   "ar": "أي الأماكن تجد نفسك فيها أكثر رفقا وانتباها؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "lawful, free to act",
+    "ar": "حل: حلال",
+    "src": [
+     "B1",
+     "T1"
+    ]
+   }
+  ]
+ },
+ "3": {
+  "theme": {
+   "en": "Allah swears by a father and his children. Many early scholars said this means Adam and his descendants.",
+   "ar": "يقسم الله بوالد وما ولد، وقال كثير من السلف: المراد آدم وذريته.",
+   "src": [
+    "M1",
+    "K2"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir finds that this suits the oath by Makkah: first the mother of towns, then the father of people. Al-Tabari takes the verse to mean every parent and child.",
+   "ar": "يرى ابن كثير أن هذا مناسب للقسم بمكة: أم القرى أولا، ثم أبو البشر. واختار الطبري أن المراد كل والد وولده.",
+   "src": [
+    "K3",
+    "K4",
+    "T21"
+   ]
+  },
+  "reflection": {
+   "en": "What have you received from those who came before you in your family?",
+   "ar": "ما الذي وصل إليك ممن سبقوك في عائلتك؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Call a parent, a child or an older relative and ask how they are.",
+   "ar": "اتصل بأحد والديك أو أولادك أو بقريب كبير في السن، واسأل عن حاله.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "by a father (an oath)",
+    "ar": "ووالد: قسم بالوالد",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "fathered",
+    "ar": "ولد: أنجب",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   }
+  ]
+ },
+ "4": {
+  "theme": {
+   "en": "The oaths lead to this: human beings were created in toil, facing the hardships of this world and working through them.",
+   "ar": "جاء القسم على هذا المعنى: خلق الإنسان في تعب ومشقة، يعاني شدائد الدنيا ويعالج أمورها.",
+   "src": [
+    "M1",
+    "T19"
+   ]
+  },
+  "note": {
+   "en": "Another explanation, reported from several early scholars, is that human beings were created upright and well proportioned.",
+   "ar": "ونقل عن عدد من السلف تفسير آخر: أن الإنسان خلق منتصبا معتدل القامة.",
+   "src": [
+    "B9",
+    "K1",
+    "T10"
+   ]
+  },
+  "reflection": {
+   "en": "Does knowing that effort is part of every human life change how you see your own tiring days?",
+   "ar": "هل تتغير نظرتك إلى أيامك المتعبة حين تعلم أن المشقة جزء من حياة كل إنسان؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Lighten someone's load today: carry something, finish a chore, or simply listen.",
+   "ar": "خفف اليوم عن شخص متعب: احمل عنه شيئا، أو أنجز له عملا، أو استمع إليه.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "the human being",
+    "ar": "الإنسان: ابن آدم",
+    "src": [
+     "M1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "hardship, toil",
+    "ar": "كبد: شدة ومشقة",
+    "src": [
+     "M1",
+     "B8"
+    ]
+   }
+  ]
+ },
+ "5": {
+  "theme": {
+   "en": "Does a person think, in sin or in wealth, that no one has power over him, not even his Lord who created him?",
+   "ar": "أيظن الإنسان، في معصيته أو بما جمع من مال، أن أحدا لا يقدر عليه، ولو كان ربه الذي خلقه؟",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "It is reported that this came down about a man known for his strength. The answer is that Allah overcomes him.",
+   "ar": "ذكر أن الآية نزلت في رجل عرف بشدته وقوته. والجواب أن الله غالبه وقاهره.",
+   "src": [
+    "T2",
+    "T3"
+   ]
+  },
+  "reflection": {
+   "en": "How does it feel to remember that your strength and what you own are both in Allah's hands?",
+   "ar": "كيف تشعر حين تتذكر أن قوتك وما تملكه كلاهما بيد الله؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "does he think?",
+    "ar": "أيحسب: أيظن",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "has power, is able",
+    "ar": "يقدر: يستطيع ويتمكن",
+    "src": [
+     "M1"
+    ]
+   }
+  ]
+ },
+ "6": {
+  "theme": {
+   "en": "He boasts: \"I have spent a great deal of wealth\", piles of it.",
+   "ar": "يقول متباهيا: أنفقت مالا كثيرا، بعضه فوق بعض.",
+   "src": [
+    "N1",
+    "M1"
+   ]
+  },
+  "note": {
+   "en": "His word for spending is \"destroyed\". Al-Sa'di explains that money spent on desires and sins brings no benefit back, while money spent on good for Allah's sake is a trade that multiplies.",
+   "ar": "عبر عن الإنفاق بالإهلاك. ويوضح السعدي أن ما ينفق في الشهوات والمعاصي لا ينتفع به صاحبه، أما ما ينفق في الخير لمرضاة الله فتجارة رابحة مضاعفة.",
+   "src": [
+    "S2"
+   ]
+  },
+  "reflection": {
+   "en": "Looking back at this year, which spending are you most glad about?",
+   "ar": "حين تنظر إلى هذا العام، ما الإنفاق الذي أنت أكثر سرورا به؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Give a small amount to something good, and keep it between you and Allah.",
+   "ar": "أنفق مبلغا يسيرا في وجه من وجوه الخير، واجعله بينك وبين الله.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "I destroyed, meaning I spent",
+    "ar": "أهلكت: أفنيت، والمراد أنفقت",
+    "src": [
+     "M1",
+     "S2"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "a great amount, piled up",
+    "ar": "لبدا: كثيرا بعضه فوق بعض",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "7": {
+  "theme": {
+   "en": "Does the one who boasts of his spending think that Allah does not see him, and will not ask how he earned his wealth and where he spent it?",
+   "ar": "أيظن من يتباهى بما أنفق أن الله لا يراه، ولا يحاسبه على ماله من أين اكتسبه وفيم أنفقه؟",
+   "src": [
+    "M1",
+    "N2",
+    "E1"
+   ]
+  },
+  "note": {
+   "en": "Allah did see him. His deeds are kept, and noble angels write down everything he does, the good and the bad.",
+   "ar": "بل قد رآه الله وحفظ عليه أعماله، والملائكة الكرام يكتبون كل ما عمله من خير وشر.",
+   "src": [
+    "S2"
+   ]
+  },
+  "reflection": {
+   "en": "Nobody noticed a good thing you did, but Allah saw it. What does that mean to you?",
+   "ar": "عملت خيرا لم ينتبه إليه أحد، لكن الله رآه. ماذا يعني لك ذلك؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Look over one recent expense and thank Allah for what it brought you.",
+   "ar": "راجع شيئا أنفقت فيه مالك مؤخرا، واحمد الله على ما جاءك منه من نفع.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "saw him",
+    "ar": "يره: يبصره",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   }
+  ]
+ },
+ "8": {
+  "theme": {
+   "en": "Allah reminds this person of His gifts, beginning with two eyes to see with.",
+   "ar": "يذكر الله هذا الإنسان بنعمه، ويبدأ بعينين يبصر بهما.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "The blessings are listed so that he may take a lesson. Qatadah said they are clear blessings, and Allah has us acknowledge them so that we give thanks.",
+   "ar": "عدد الله نعمه ليعتبر بها الإنسان. وقال قتادة: هي نعم ظاهرة، يقررنا الله بها كي نشكر.",
+   "src": [
+    "B1"
+   ]
+  },
+  "reflection": {
+   "en": "What is the most beautiful thing your eyes have seen this week?",
+   "ar": "ما أجمل ما رأته عيناك هذا الأسبوع؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Use your eyes for something good: read a page of the Quran, or notice who needs help.",
+   "ar": "استعمل عينيك في خير: اقرأ صفحة من القرآن، أو انتبه إلى من يحتاج إلى مساعدة.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "We make, We give",
+    "ar": "نجعل: نخلق ونعطي",
+    "src": [
+     "M1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "two eyes",
+    "ar": "عينين: مثنى عين",
+    "src": [
+     "M1"
+    ]
+   }
+  ]
+ },
+ "9": {
+  "theme": {
+   "en": "He also gave him a tongue and two lips to speak with, so he can express what is inside him.",
+   "ar": "وجعل له لسانا وشفتين ينطق بها، فيعبر عما في نفسه.",
+   "src": [
+    "M1",
+    "K1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir adds what the lips do: they help with speaking and eating, and they give beauty to the face.",
+   "ar": "ويذكر ابن كثير من منافع الشفتين أنهما تعينان على الكلام والأكل، وفيهما جمال للوجه.",
+   "src": [
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "Whose kind words have stayed with you for a long time?",
+   "ar": "كلمات من ما زالت طيبة في ذاكرتك منذ زمن؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Tell someone clearly what you appreciate about them.",
+   "ar": "قل لشخص بوضوح ما الذي تقدره فيه.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "and a tongue",
+    "ar": "ولسانا: عضو النطق",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   },
+   {
+    "w": 1,
+    "en": "and two lips",
+    "ar": "وشفتين: مثنى شفة",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   }
+  ]
+ },
+ "10": {
+  "theme": {
+   "en": "Allah showed the human being two roads, the road of good and the road of evil, and made guidance clear from error.",
+   "ar": "بين الله للإنسان طريق الخير وطريق الشر، وميز له الهدى من الضلال.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "The word used is for a road on high ground. Al-Sa'di points out that the eyes, tongue and lips were gifts of this world, and this is a gift of religion.",
+   "ar": "النجد في اللغة طريق في ارتفاع. ويشير السعدي إلى أن ما سبق من نعم الدنيا، وهذه من نعم الدين.",
+   "src": [
+    "B1",
+    "T3",
+    "S1"
+   ]
+  },
+  "similar": {
+   "en": "This is compared with 76:3, which says that Allah guided the human being to the way, whether he is grateful or ungrateful.",
+   "ar": "قورنت هذه الآية بآية سورة الإنسان: {{ayah:76:3:0-6}}.",
+   "src": [
+    "B1",
+    "T4"
+   ]
+  },
+  "reflection": {
+   "en": "Who helped you to see the good road when you were unsure?",
+   "ar": "من الذي أعانك على رؤية طريق الخير حين ترددت؟",
+   "from": "theme"
+  },
+  "prayer": {
+   "en": "When you ask in Al-Fatihah to be guided to the straight path, remember these two roads.",
+   "ar": "حين تسأل الله في الفاتحة الهداية إلى الصراط المستقيم، تذكر هذين الطريقين.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "and We guided him, showed him",
+    "ar": "وهديناه: أرشدناه وبينا له",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 1,
+    "en": "the two roads, good and evil",
+    "ar": "النجدين: الطريقين، الخير والشر",
+    "src": [
+     "M1",
+     "T3"
+    ]
+   }
+  ]
+ },
+ "11": {
+  "theme": {
+   "en": "Yet he did not take on the steep path. The verse is also read as urging him: why not cross it by spending his wealth well?",
+   "ar": "لكنه لم يقتحم العقبة ولم يجاوزها. وفسرت الآية أيضا بالحث: هلا تجاوزها بإنفاق ماله في الخير؟",
+   "src": [
+    "B2",
+    "S1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "One explanation sees the climb as an image of struggling with oneself, one's desires and Satan in order to do good. It is also reported that the steep path is in Hell.",
+   "ar": "مما قيل: إن صعود العقبة مثل لمجاهدة النفس والهوى والشيطان في أعمال البر. ونقل أيضا أن العقبة في جهنم.",
+   "src": [
+    "B3",
+    "B5"
+   ]
+  },
+  "reflection": {
+   "en": "Which good deed feels like an uphill climb to you, and what would the first step be?",
+   "ar": "أي عمل صالح تشعر أنه صعود شاق؟ وما أول خطوة فيه؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Choose a good deed you find hard, and do only its first small part.",
+   "ar": "اختر عملا صالحا يثقل عليك، وابدأ بجزء صغير منه فقط.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "entered into something hard",
+    "ar": "اقتحم: دخل في أمر شديد",
+    "src": [
+     "B3"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "the steep path",
+    "ar": "العقبة: الطريق الصاعد الشاق",
+    "src": [
+     "B3",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "12": {
+  "theme": {
+   "en": "A question to the Prophet: what could tell you what the steep path is, and what helps a person cross it?",
+   "ar": "سؤال موجه إلى النبي: ما الذي يعلمك ما العقبة، وما يعين على تجاوزها؟",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Sufyan ibn Uyaynah noticed that wherever the Quran asks \"what could make you know\" in this form, it then gives the answer. Here the answer follows in the next verses.",
+   "ar": "قال سفيان بن عيينة: كل ما قيل فيه \"وما أدراك\" فقد جاء الإخبار به. وهنا يأتي الجواب في الآيات التالية.",
+   "src": [
+    "B2",
+    "T3"
+   ]
+  },
+  "reflection": {
+   "en": "Before you read on, what would you have guessed the answer to be?",
+   "ar": "قبل أن تكمل القراءة، ماذا كنت تتوقع أن يكون الجواب؟",
+   "from": "theme"
+  },
+  "prayer": {
+   "en": "Pause briefly after this question, then recite the answer slowly.",
+   "ar": "قف قليلا بعد هذا السؤال، ثم اقرأ الجواب على مهل.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "made you know",
+    "ar": "أدراك: أعلمك",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   }
+  ]
+ },
+ "13": {
+  "theme": {
+   "en": "The first answer is freeing a person from slavery, or helping them to pay for their freedom.",
+   "ar": "أول الجواب عتق إنسان من الرق، أو إعانته على أداء ثمن حريته.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di adds that freeing a Muslim held captive by disbelievers is even more deserving of being included here.",
+   "ar": "ويضيف السعدي أن فكاك الأسير المسلم عند الكفار يدخل في هذا من باب أولى.",
+   "src": [
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "What can hold people back from living freely today, and who around you is helping them?",
+   "ar": "ما الذي يقيد حرية الناس في زماننا؟ ومن حولك يسعى في عونهم؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Find out about one trusted effort that helps people out of debt or captivity.",
+   "ar": "ابحث عن جهة موثوقة تعين الناس على الخلاص من الدين أو الأسر.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "freeing",
+    "ar": "فك: إطلاق وتحرير",
+    "src": [
+     "S1",
+     "B3"
+    ]
+   },
+   {
+    "w": 1,
+    "en": "a neck, meaning a person held in slavery",
+    "ar": "رقبة: عنق، والمراد إنسان مملوك",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "14": {
+  "theme": {
+   "en": "Or it is giving food on a day of severe hunger, when food is hard to find and people need it most.",
+   "ar": "أو إطعام الطعام في يوم مجاعة شديدة، حين يقل الطعام وتشتد الحاجة إليه.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "The timing matters in this verse. Ibrahim an-Nakha'i described it as a day when food is precious, and the food goes to those in greatest need.",
+   "ar": "للوقت شأن في هذه الآية. وصفه إبراهيم النخعي بأنه يوم الطعام فيه عزيز، ويكون الإطعام فيه لأشد الناس حاجة.",
+   "src": [
+    "K2",
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "Has someone ever helped you at exactly the moment you needed it?",
+   "ar": "هل أعانك أحد في اللحظة التي احتجت فيها إلى العون تماما؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Share a meal, or send some food to a place that feeds people.",
+   "ar": "شارك غيرك وجبة، أو أرسل طعاما إلى جهة تطعم المحتاجين.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "giving food",
+    "ar": "إطعام: تقديم الطعام",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "hunger, famine",
+    "ar": "مسغبة: مجاعة",
+    "src": [
+     "K1",
+     "B3"
+    ]
+   }
+  ]
+ },
+ "15": {
+  "theme": {
+   "en": "The food goes to an orphan, a child who has lost his father, and who is a relative.",
+   "ar": "والإطعام ليتيم، وهو طفل فقد أباه، تربطه بالمطعم قرابة.",
+   "src": [
+    "M1",
+    "T2"
+   ]
+  },
+  "note": {
+   "en": "One gift does two things here: it is charity, and it keeps the ties of family.",
+   "ar": "في هذا الإطعام فضلان معا: الصدقة وصلة الرحم.",
+   "src": [
+    "N1"
+   ]
+  },
+  "reflection": {
+   "en": "Is there a child in your wider family who would be glad of your attention?",
+   "ar": "هل في عائلتك الكبيرة طفل يفرحه اهتمامك؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Send a message or a small gift to a relative you have not spoken to for a while.",
+   "ar": "أرسل رسالة أو هدية صغيرة إلى قريب لم تكلمه منذ مدة.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "an orphan, a child without a father",
+    "ar": "يتيما: صغيرا فقد أباه",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "kinship",
+    "ar": "مقربة: قرابة",
+    "src": [
+     "B1",
+     "K1"
+    ]
+   }
+  ]
+ },
+ "16": {
+  "theme": {
+   "en": "Or to a poor person who owns nothing, brought down to the dust by need.",
+   "ar": "أو لفقير لا يملك شيئا، قد ألصقته الحاجة بالتراب.",
+   "src": [
+    "M1",
+    "B1"
+   ]
+  },
+  "note": {
+   "en": "The early scholars pictured this person in several ways: someone with no home, a stranger far from his land, or someone in debt. Ibn Kathir says these meanings are close to each other.",
+   "ar": "وصف السلف هذا المسكين بأوصاف منها: من لا بيت له، والغريب عن وطنه، والمدين المحتاج. وقال ابن كثير: كل هذه قريبة المعنى.",
+   "src": [
+    "K2",
+    "K4",
+    "K5",
+    "K7"
+   ]
+  },
+  "reflection": {
+   "en": "Which kind of need is easy to walk past without noticing?",
+   "ar": "أي أنواع الحاجة قد نمر بها دون أن ننتبه إليها؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Greet someone who is struggling, ask their name, and offer what you can.",
+   "ar": "سلم على شخص يمر بضيق، واسأله عن اسمه، وقدم له ما تستطيع.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "a very poor person",
+    "ar": "مسكينا: فقيرا",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "poverty that leaves one in the dust",
+    "ar": "متربة: فقر يلصق صاحبه بالتراب",
+    "src": [
+     "B1",
+     "B3"
+    ]
+   }
+  ]
+ },
+ "17": {
+  "theme": {
+   "en": "With these deeds he must also be one of the believers, who encourage each other to be patient and to show mercy to people.",
+   "ar": "ويكون مع هذه الأعمال من المؤمنين الذين يوصي بعضهم بعضا بالصبر، ويوصي بعضهم بعضا برحمة الناس.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "These good deeds benefit a person only with faith. Patience here covers obeying Allah, keeping away from sin, and what He decrees that is painful.",
+   "ar": "هذه الأعمال إنما تنفع مع الإيمان. والصبر هنا يشمل الصبر على طاعة الله، وعن معصيته، وعلى أقداره المؤلمة.",
+   "src": [
+    "B1",
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "Who reminds you to be patient, and whom could you remind gently?",
+   "ar": "من الذي يذكرك بالصبر؟ ومن تستطيع أن تذكره به برفق؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Write a few encouraging words to someone going through a hard time.",
+   "ar": "اكتب كلمات تشجيع إلى شخص يمر بوقت صعب.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 5,
+    "en": "and advised each other",
+    "ar": "وتواصوا: أوصى بعضهم بعضا",
+    "src": [
+     "M1",
+     "B2"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "to patience",
+    "ar": "بالصبر: بالثبات والاحتمال",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "to mercy",
+    "ar": "بالمرحمة: بالرحمة",
+    "src": [
+     "M1",
+     "B2"
+    ]
+   }
+  ]
+ },
+ "18": {
+  "theme": {
+   "en": "Those who do these things are the people of the right, who will be taken to the right on the Day of Resurrection, to Paradise.",
+   "ar": "الذين يفعلون ذلك هم أصحاب اليمين، يؤخذ بهم يوم القيامة ذات اليمين إلى الجنة.",
+   "src": [
+    "N1",
+    "T2"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di sums them up: they fulfilled what Allah commanded, both His rights and the rights of His servants, and left what they were forbidden.",
+   "ar": "يلخص السعدي حالهم: أدوا ما أمر الله به من حقوقه وحقوق عباده، وتركوا ما نهوا عنه.",
+   "src": [
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "Where in your week do your duty to Allah and your care for people meet?",
+   "ar": "أين يلتقي في أسبوعك أداء حق الله والإحسان إلى الناس؟",
+   "from": "note"
+  },
+  "prayer": {
+   "en": "As you recite this, ask Allah in your heart to make you one of them.",
+   "ar": "عند قراءة هذه الآية، اسأل الله في قلبك أن يجعلك منهم.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "companions, people of",
+    "ar": "أصحاب: أهل",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "the right side",
+    "ar": "الميمنة: جهة اليمين",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "19": {
+  "theme": {
+   "en": "Those who disbelieve in Allah's verses are the people of the left. On the Day of Resurrection they will be taken to the left, to the Fire.",
+   "ar": "والذين كفروا بآيات الله هم أصحاب الشمال، يؤخذ بهم يوم القيامة ذات الشمال إلى النار.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di describes them by what was left behind: they did not believe in Allah, did not do good, and did not show mercy to His servants.",
+   "ar": "يصفهم السعدي بما نبذوه: لم يؤمنوا بالله، ولا عملوا صالحا، ولا رحموا عباد الله.",
+   "src": [
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "Which verse of the Quran has helped your faith the most?",
+   "ar": "أي آية من القرآن كان لها أكبر أثر في إيمانك؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "disbelieved",
+    "ar": "كفروا: لم يؤمنوا",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "the left side",
+    "ar": "المشأمة: جهة الشمال",
+    "src": [
+     "M1",
+     "T3"
+    ]
+   }
+  ]
+ },
+ "20": {
+  "theme": {
+   "en": "Their punishment is a fire closed over them on the Day of Resurrection, with no way out.",
+   "ar": "جزاؤهم نار مغلقة عليهم يوم القيامة، لا خروج لهم منها.",
+   "src": [
+    "M1",
+    "K1"
+   ]
+  },
+  "note": {
+   "en": "The last word comes from shutting a door firmly.",
+   "ar": "الكلمة الأخيرة من قولهم: أوصدت الباب، إذا أغلقته وأطبقته.",
+   "src": [
+    "B2"
+   ]
+  },
+  "reflection": {
+   "en": "The surah showed a way up through freeing, feeding and mercy. Which of these is within your reach?",
+   "ar": "دلت السورة على طريق الصعود: العتق والإطعام والرحمة. أيها أقرب إلى يدك؟",
+   "from": "theme"
+  },
+  "prayer": {
+   "en": "At the end of this surah, ask Allah to protect you and those you love from the Fire.",
+   "ar": "عند ختام السورة، اسأل الله أن يقيك ومن تحب من النار.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "fire",
+    "ar": "نار: المراد نار جهنم",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "closed, shut tight",
+    "ar": "مؤصدة: مغلقة مطبقة",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   }
+  ]
+ }
+}

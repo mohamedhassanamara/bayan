@@ -2328,4 +2328,115 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get srcTafsir =>
       'Tafsir passages behind the commentary: al-Tabari, al-Baghawi, Ibn Kathir, al-Sa\'di, al-Muyassar, al-Mukhtasar';
+
+  @override
+  String get reportAboutAyah => 'An ayah';
+
+  @override
+  String get reportAboutApp => 'The app';
+
+  @override
+  String get reportChooseAyah => 'Choose the ayah';
+
+  @override
+  String get reportChange => 'Change';
+
+  @override
+  String get reportWhat => 'What looks wrong?';
+
+  @override
+  String get reportFText => 'Quran text';
+
+  @override
+  String get reportFTajweed => 'Tajweed colour';
+
+  @override
+  String get reportFTranslation => 'Translation';
+
+  @override
+  String get reportFWords => 'Word meaning';
+
+  @override
+  String get reportFCommentary => 'Commentary';
+
+  @override
+  String get reportFAudio => 'Audio';
+
+  @override
+  String get reportFOther => 'Something else';
+
+  @override
+  String get reportPickWord => 'Which word? (optional)';
+
+  @override
+  String get reportPickPart => 'Which part? (optional)';
+
+  @override
+  String get reportNoCard => 'This ayah has no commentary yet.';
+
+  @override
+  String get reportDescribe => 'What did you notice?';
+
+  @override
+  String get reportDescribeHint => 'Write in Arabic or English.';
+
+  @override
+  String get reportAppHint => 'What happened, and what did you expect?';
+
+  @override
+  String get reportMore => 'Add a correction, source or contact';
+
+  @override
+  String get reportFix => 'Suggested correction';
+
+  @override
+  String get reportSource => 'Source, for example a book and page';
+
+  @override
+  String get reportContact => 'Email, only if you want an answer';
+
+  @override
+  String get reportSend => 'Send report';
+
+  @override
+  String get reportTooShort => 'A few more words will help us find it.';
+
+  @override
+  String get reportAlready => 'You already reported exactly this. Thank you.';
+
+  @override
+  String get reportThanks => 'Thank you for looking closely';
+
+  @override
+  String get reportSentBody =>
+      'Your report arrived. Each one is checked against the sources before anything changes.';
+
+  @override
+  String get reportSavedBody =>
+      'Your report is saved on this phone and will be sent when a connection is available.';
+
+  @override
+  String get reportClosedBody =>
+      'Your report is saved on this phone. This version of the app is not connected to our report inbox yet; it will be sent once it is.';
+
+  @override
+  String get reportNumber => 'Reference';
+
+  @override
+  String get reportCopied => 'Reference copied';
+
+  @override
+  String get reportPrivacy =>
+      'We receive only what is on this page, with the app version and the commentary version.';
+
+  @override
+  String reportAyahOf(int n) {
+    return 'Ayah (1-$n)';
+  }
+
+  @override
+  String get reportPAction => 'Something to do';
+
+  @override
+  String get reportPPrayer => 'In prayer';
 }

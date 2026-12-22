@@ -1,0 +1,229 @@
+{
+ "1": {
+  "theme": {
+   "en": "Abu Lahab, the Prophet's own uncle, treated him with hostility and harm. The verse declares his loss and the failure of his efforts.",
+   "ar": "كان أبو لهب عم النبي صلى الله عليه وسلم شديد العداوة والأذى له، فأعلنت الآية خسرانه وخيبة سعيه.",
+   "src": [
+    "M1",
+    "S3"
+   ]
+  },
+  "note": {
+   "en": "Only the hands are named. One explanation is that they stand for the man himself, as Arabs name a part and mean the whole. Another is that his deeds are meant.",
+   "ar": "ذكرت اليدان وحدهما، ومما قيل: إن المراد أبو لهب نفسه، على عادة العرب في ذكر الجزء وإرادة الكل، وقيل: المراد عمله.",
+   "src": [
+    "B6",
+    "T4"
+   ]
+  },
+  "reflection": {
+   "en": "If you looked at what your hands were busy with this week, what would you be glad to see?",
+   "ar": "لو نظرت فيما انشغلت به يداك هذا الأسبوع، فما الذي يسرك أن تراه؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Do something kind for a relative, even if it is only a short message.",
+   "ar": "أحسن إلى أحد أقاربك، ولو برسالة قصيرة.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "lost, came to ruin",
+    "ar": "تبت: خسرت",
+    "src": [
+     "M1",
+     "T3"
+    ]
+   },
+   {
+    "w": 1,
+    "en": "two hands",
+    "ar": "يدا: مثنى يد",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "2": {
+  "theme": {
+   "en": "His wealth and his children could not help him. They could not hold back any of Allah's punishment from him.",
+   "ar": "لم ينفعه ماله ولا ولده، ولم يدفعا عنه شيئا من عذاب الله.",
+   "src": [
+    "M2",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "\"What he earned\" is explained by a number of early scholars as his children, since a person's child is counted among his earnings.",
+   "ar": "فسر عدد من السلف كسبه هنا بأولاده، لأن ولد الإنسان معدود من كسبه.",
+   "src": [
+    "B2",
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "What do you rely on most when things get hard, and how far can it really carry you?",
+   "ar": "علام تعتمد أكثر ما تعتمد حين تشتد الأمور؟ وإلى أي حد ينفعك؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Give a small amount of your money to someone who needs it.",
+   "ar": "أعط شيئا يسيرا من مالك لمن يحتاج إليه.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "availed, was of use by keeping harm away",
+    "ar": "أغنى: نفع ودفع",
+    "src": [
+     "B2",
+     "N1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "earned; here explained as his children",
+    "ar": "كسب: ما حصله، وفسر هنا بولده",
+    "src": [
+     "T6",
+     "B2"
+    ]
+   }
+  ]
+ },
+ "3": {
+  "theme": {
+   "en": "On the Day of Judgement he will enter a blazing fire and suffer its intense heat.",
+   "ar": "سيدخل يوم القيامة نارا مشتعلة شديدة الإحراق، ويقاسي حرها.",
+   "src": [
+    "M1",
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "When a verse speaks of the Fire, what would you like to ask Allah for?",
+   "ar": "حين تمر بك آية تذكر النار، ماذا تحب أن تسأل الله؟",
+   "from": "theme"
+  },
+  "prayer": {
+   "en": "As you recite this verse, let your heart ask Allah for safety from the Fire.",
+   "ar": "وأنت تقرأ هذه الآية، اسأل الله بقلبك السلامة من النار.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "he will enter",
+    "ar": "سيصلى: سيدخل",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "flame",
+    "ar": "لهب: اشتعال النار",
+    "src": [
+     "N1",
+     "K1"
+    ]
+   }
+  ]
+ },
+ "4": {
+  "theme": {
+   "en": "His wife will enter the Fire too. She supported him in his disbelief, and she used to throw thorns in the Prophet's path to harm him.",
+   "ar": "ستدخل زوجته النار معه، فقد كانت عونا له على كفره، وكانت تلقي الشوك في طريق النبي صلى الله عليه وسلم لتؤذيه.",
+   "src": [
+    "N1",
+    "K2"
+   ]
+  },
+  "note": {
+   "en": "\"Carrier of firewood\" is explained in more than one way. Some said she carried thorns to throw in his path. Others said she spread gossip and stirred up hostility between people.",
+   "ar": "في وصفها بحمل الحطب أكثر من قول: فقيل كانت تحمل الشوك وتطرحه في طريقه، وقيل كانت تمشي بالنميمة وتلقي العداوة بين الناس.",
+   "src": [
+    "B1",
+    "B2",
+    "K5"
+   ]
+  },
+  "reflection": {
+   "en": "How can two people who are close help each other towards what is good?",
+   "ar": "كيف يعين القريبان أحدهما الآخر على الخير؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "If you hear something that could set two people against each other, let it stop with you.",
+   "ar": "إن سمعت كلاما قد يفسد بين اثنين، فليقف عندك.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "carrier, one who carries",
+    "ar": "حمالة: التي تحمل",
+    "src": [
+     "B1",
+     "T2"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "firewood",
+    "ar": "الحطب: ما توقد به النار",
+    "src": [
+     "B3",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "5": {
+  "theme": {
+   "en": "Around her neck will be a tightly twisted rope, by which she is dragged to the Fire.",
+   "ar": "يكون في عنقها حبل محكم الفتل تساق به إلى النار.",
+   "src": [
+    "M1",
+    "E1"
+   ]
+  },
+  "note": {
+   "en": "This surah came down while Abu Lahab and his wife were still alive. It said they would be punished, which meant they would not accept Islam, and it happened as Allah said.",
+   "ar": "نزلت السورة وأبو لهب وامرأته على قيد الحياة، وأخبرت بأنهما سيعذبان، ومعنى ذلك أنهما لن يسلما، فوقع الأمر كما أخبر الله.",
+   "src": [
+    "S2"
+   ]
+  },
+  "reflection": {
+   "en": "What does it change for you to know that Allah's knowledge covers what has not yet happened?",
+   "ar": "ماذا يغير فيك أن علم الله يحيط بما لم يقع بعد؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "her neck",
+    "ar": "جيدها: عنقها",
+    "src": [
+     "B1",
+     "T2"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "tightly twisted fibre; other meanings are reported",
+    "ar": "مسد: ليف محكم الفتل، ونقلت فيه معان أخرى",
+    "src": [
+     "K11",
+     "S1"
+    ]
+   }
+  ]
+ }
+}

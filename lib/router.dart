@@ -31,6 +31,8 @@ import 'features/prayer/qibla_screen.dart';
 import 'features/reader/read_tab.dart';
 import 'features/reader/reader_screen.dart';
 import 'features/reminders/reminders_screen.dart';
+import 'features/report/report_screen.dart';
+import 'domain/report.dart';
 import 'features/review/review_screen.dart';
 import 'features/shell.dart';
 import 'features/tasbih/tasbih_screen.dart';
@@ -100,6 +102,11 @@ final routerProvider = Provider<GoRouter>((ref) {
       GoRoute(path: '/reminders', builder: (_, _) => const RemindersScreen()),
       GoRoute(path: '/reminders/test', builder: (_, _) => const ReminderTestScreen()),
       GoRoute(path: '/settings', builder: (_, _) => const SettingsScreen()),
+      GoRoute(path: '/report', builder: (_, s) {
+        final p = s.uri.queryParameters, n = int.tryParse(p['s'] ?? ''), a = int.tryParse(p['a'] ?? '');
+        final ok = n != null && a != null && ref.read(quranProvider).isValid(n, a);
+        return ReportScreen(ayah: ok ? (surah: n, ayah: a) : null, field: ReportField.values.asNameMap()[p['field']]);
+      }),
       GoRoute(path: '/about', builder: (_, _) => const AboutScreen()),
       GoRoute(path: '/dev', builder: (_, _) => const DevScreen()),
       GoRoute(path: '/dev/gallery', builder: (_, _) => const GalleryScreen()),

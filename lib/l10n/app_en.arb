@@ -1393,5 +1393,47 @@
    }
   }
  },
- "srcTafsir": "Tafsir passages behind the commentary: al-Tabari, al-Baghawi, Ibn Kathir, al-Sa'di, al-Muyassar, al-Mukhtasar"
+ "srcTafsir": "Tafsir passages behind the commentary: al-Tabari, al-Baghawi, Ibn Kathir, al-Sa'di, al-Muyassar, al-Mukhtasar",
+ "reportAboutAyah": "An ayah",
+ "reportAboutApp": "The app",
+ "reportChooseAyah": "Choose the ayah",
+ "reportChange": "Change",
+ "reportWhat": "What looks wrong?",
+ "reportFText": "Quran text",
+ "reportFTajweed": "Tajweed colour",
+ "reportFTranslation": "Translation",
+ "reportFWords": "Word meaning",
+ "reportFCommentary": "Commentary",
+ "reportFAudio": "Audio",
+ "reportFOther": "Something else",
+ "reportPickWord": "Which word? (optional)",
+ "reportPickPart": "Which part? (optional)",
+ "reportNoCard": "This ayah has no commentary yet.",
+ "reportDescribe": "What did you notice?",
+ "reportDescribeHint": "Write in Arabic or English.",
+ "reportAppHint": "What happened, and what did you expect?",
+ "reportMore": "Add a correction, source or contact",
+ "reportFix": "Suggested correction",
+ "reportSource": "Source, for example a book and page",
+ "reportContact": "Email, only if you want an answer",
+ "reportSend": "Send report",
+ "reportTooShort": "A few more words will help us find it.",
+ "reportAlready": "You already reported exactly this. Thank you.",
+ "reportThanks": "Thank you for looking closely",
+ "reportSentBody": "Your report arrived. Each one is checked against the sources before anything changes.",
+ "reportSavedBody": "Your report is saved on this phone and will be sent when a connection is available.",
+ "reportClosedBody": "Your report is saved on this phone. This version of the app is not connected to our report inbox yet; it will be sent once it is.",
+ "reportNumber": "Reference",
+ "reportCopied": "Reference copied",
+ "reportPrivacy": "We receive only what is on this page, with the app version and the commentary version.",
+ "reportAyahOf": "Ayah (1-{n})",
+ "@reportAyahOf": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "reportPAction": "Something to do",
+ "reportPPrayer": "In prayer"
 }

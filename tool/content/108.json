@@ -1,0 +1,158 @@
+{
+ "1": {
+  "theme": {
+   "en": "Allah tells the Prophet that He has given him abundant good. Part of it is the river of al-Kawthar in Paradise.",
+   "ar": "يخبر الله نبيه صلى الله عليه وسلم أنه أعطاه الخير الكثير، ومنه نهر الكوثر في الجنة.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Some explained al-Kawthar as a river in Paradise, others as abundant good. Sa'id ibn Jubayr joined the two: the river is part of the good that Allah gave him.",
+   "ar": "فسر بعضهم الكوثر بنهر في الجنة، وفسره آخرون بالخير الكثير، وجمع سعيد بن جبير بينهما فقال: النهر من الخير الذي أعطاه الله إياه.",
+   "src": [
+    "T4",
+    "T12",
+    "B5",
+    "B6"
+   ]
+  },
+  "reflection": {
+   "en": "If you began to list the good Allah has given you, what would come first?",
+   "ar": "لو بدأت تعد ما أعطاك الله من خير، فبم تبدأ؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Write down three good things in your life that you did not have to ask for.",
+   "ar": "اكتب 3 نعم في حياتك جاءتك من غير أن تطلبها.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "We have given you",
+    "ar": "أعطيناك: آتيناك",
+    "src": [
+     "M1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "abundant good, including the river in Paradise",
+    "ar": "الكوثر: الخير الكثير، ومنه نهر في الجنة",
+    "src": [
+     "M1",
+     "B9"
+    ]
+   }
+  ]
+ },
+ "2": {
+  "theme": {
+   "en": "Thank Allah for this gift by praying to Him alone and offering your sacrifice for Him alone.",
+   "ar": "اشكر الله على هذه النعمة، فاجعل صلاتك له وحده وذبحك له وحده.",
+   "src": [
+    "M1",
+    "K1"
+   ]
+  },
+  "note": {
+   "en": "One explanation of why these two are named: prayer holds the humility of heart and body, and sacrifice means giving up wealth that people naturally love.",
+   "ar": "مما قيل في تخصيص هاتين العبادتين: إن في الصلاة خضوع القلب والجوارح، وفي النحر بذل المال الذي تحبه النفوس.",
+   "src": [
+    "S1"
+   ]
+  },
+  "similar": {
+   "en": "A similar call is in {{ayah:6:162:2-8}}, where prayer, sacrifice, life and death are all for Allah.",
+   "ar": "نظيرها {{ayah:6:162:2-8}}، حيث جعلت الصلاة والنسك والحياة والموت كلها لله.",
+   "src": [
+    "K2"
+   ]
+  },
+  "reflection": {
+   "en": "How might thanks look different when it is something you do and not only something you say?",
+   "ar": "كيف يكون الشكر حين تعبر عنه بعملك، لا بلسانك فقط؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Share a meal, or part of one, with a neighbour or someone in need.",
+   "ar": "شارك جارا أو محتاجا طعامك، ولو بشيء يسير منه.",
+   "from": "note"
+  },
+  "prayer": {
+   "en": "Before you begin, recall one gift from Allah and let this prayer be your thanks for it.",
+   "ar": "قبل أن تبدأ صلاتك، تذكر نعمة من الله، واجعل هذه الصلاة شكرا عليها.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "so pray",
+    "ar": "فصل: أد الصلاة",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "and sacrifice; other meanings are reported",
+    "ar": "وانحر: اذبح، ونقلت فيه معان أخرى",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "3": {
+  "theme": {
+   "en": "The one who hates the Prophet, and hates the guidance he brought, is the one cut off from all good.",
+   "ar": "من يبغض النبي صلى الله عليه وسلم ويبغض ما جاء به من الهدى هو المقطوع من كل خير.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "It is reported that al-As ibn Wa'il used to say the Prophet would be forgotten after his death, as he had no descendants. Other people are also named as the occasion.",
+   "ar": "مما روي أن العاص بن وائل كان يقول إن النبي صلى الله عليه وسلم سينقطع ذكره بعد موته لأنه لا عقب له، وذكر غيره أيضا في سبب النزول.",
+   "src": [
+    "B4",
+    "K3"
+   ]
+  },
+  "reflection": {
+   "en": "What good would you like people to remember you for?",
+   "ar": "بأي خير تحب أن يذكرك الناس؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Read one short story from the Prophet's life and share it with someone at home.",
+   "ar": "اقرأ موقفا قصيرا من سيرة النبي صلى الله عليه وسلم، وحدث به أهل بيتك.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "the one who hates you",
+    "ar": "شانئك: مبغضك",
+    "src": [
+     "T2",
+     "S1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "the one cut off from all good",
+    "ar": "الأبتر: المقطوع من كل خير",
+    "src": [
+     "S1",
+     "M1"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,153 @@
+{
+ "1": {
+  "theme": {
+   "en": "Allah swears by time, the night and day in which people do all their deeds.",
+   "ar": "يقسم الله بالزمان، وهو الليل والنهار، وفيه تقع أعمال الناس كلها.",
+   "src": [
+    "N1",
+    "S3"
+   ]
+  },
+  "note": {
+   "en": "Some explained the word as time in general, others as the late afternoon. One view is that the oath covers everything the word can mean.",
+   "ar": "فسر العصر بالدهر، وفسر بوقت العصر، ومما قيل: إن القسم يشمل كل ما يدل عليه هذا الاسم.",
+   "src": [
+    "M1",
+    "T4",
+    "T8"
+   ]
+  },
+  "reflection": {
+   "en": "Which part of today would you be happy to live again?",
+   "ar": "أي جزء من يومك يسرك أن تعيشه مرة أخرى؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "This afternoon, stop for two minutes and notice how the day has gone.",
+   "ar": "توقف عصر هذا اليوم دقيقتين، وتأمل كيف مضى يومك.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "by time; also explained as the late afternoon",
+    "ar": "والعصر: قسم بالدهر، وقيل بوقت العصر",
+    "src": [
+     "B2",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "2": {
+  "theme": {
+   "en": "The oath is about this: human beings are in loss and ruin. The next verse tells who is excepted.",
+   "ar": "جواب القسم: أن الإنسان في خسارة وهلاك، وتذكر الآية التالية من يستثنى من ذلك.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Loss has different degrees. For one person it may be complete, in this world and the next. For another it may be only in some ways.",
+   "ar": "الخسارة درجات متفاوتة، فقد تكون تامة في الدنيا والآخرة، وقد تكون من بعض الوجوه دون بعض.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "reflection": {
+   "en": "What do you count as a real gain at the end of a year?",
+   "ar": "ما الذي تعده ربحا حقيقيا في نهاية كل عام؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "the human being, all people",
+    "ar": "الإنسان: جنس بني آدم",
+    "src": [
+     "T2",
+     "N1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "loss",
+    "ar": "خسر: نقصان وهلاك",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "3": {
+  "theme": {
+   "en": "Saved from loss are those who believe, do good deeds, and encourage one another to hold to the truth and to be patient.",
+   "ar": "ينجو من الخسارة من آمن وعمل صالحا، وتواصى مع غيره بالتمسك بالحق وبالصبر.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "One explanation: with the first two, faith and good deeds, a person completes themselves. With the other two, they help to complete others.",
+   "ar": "مما قيل فيها: بالإيمان والعمل الصالح يكمل الإنسان نفسه، وبالتواصي بالحق والتواصي بالصبر يكمل غيره.",
+   "src": [
+    "S6"
+   ]
+  },
+  "similar": {
+   "en": "It is reported in the passage on this surah that two Companions would not part until one had recited it to the other.",
+   "ar": "مما روي أن الرجلين من الصحابة كانا إذا التقيا لم يتفرقا حتى يقرأ أحدهما هذه السورة على الآخر.",
+   "src": [
+    "K12"
+   ]
+  },
+  "reflection": {
+   "en": "Who reminds you gently of what is right, and whom could you encourage in the same way?",
+   "ar": "من يذكرك بالحق برفق؟ ومن تستطيع أن تشجعه بالطريقة نفسها؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Send a few kind words to someone who is going through something that needs patience.",
+   "ar": "أرسل كلمات طيبة إلى شخص يمر بأمر يحتاج إلى صبر.",
+   "from": "theme"
+  },
+  "prayer": {
+   "en": "As you recite the four qualities, ask Allah in your heart for the one you need most now.",
+   "ar": "وأنت تقرأ الصفات الأربع، اسأل الله بقلبك أن يرزقك أحوجها إليك الآن.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 5,
+    "en": "and advised one another",
+    "ar": "وتواصوا: أوصى بعضهم بعضا",
+    "src": [
+     "B1",
+     "N1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "to the truth",
+    "ar": "بالحق: بالاستمساك بما هو حق",
+    "src": [
+     "N1",
+     "S4"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "to patience",
+    "ar": "بالصبر: بالثبات على طاعة الله",
+    "src": [
+     "S5",
+     "T10"
+    ]
+   }
+  ]
+ }
+}

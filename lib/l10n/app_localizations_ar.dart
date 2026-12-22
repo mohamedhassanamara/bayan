@@ -2347,4 +2347,115 @@ class AppLocalizationsAr extends AppLocalizations {
   @override
   String get srcTafsir =>
       'نصوص التفسير التي بنيت عليها التعليقات: الطبري والبغوي وابن كثير والسعدي والميسر والمختصر';
+
+  @override
+  String get reportAboutAyah => 'آية';
+
+  @override
+  String get reportAboutApp => 'التطبيق';
+
+  @override
+  String get reportChooseAyah => 'اختر الآية';
+
+  @override
+  String get reportChange => 'تغيير';
+
+  @override
+  String get reportWhat => 'ما الذي يبدو خطأ؟';
+
+  @override
+  String get reportFText => 'نص القرآن';
+
+  @override
+  String get reportFTajweed => 'لون التجويد';
+
+  @override
+  String get reportFTranslation => 'الترجمة';
+
+  @override
+  String get reportFWords => 'معنى كلمة';
+
+  @override
+  String get reportFCommentary => 'التعليق';
+
+  @override
+  String get reportFAudio => 'الصوت';
+
+  @override
+  String get reportFOther => 'شيء آخر';
+
+  @override
+  String get reportPickWord => 'أي كلمة؟ (اختياري)';
+
+  @override
+  String get reportPickPart => 'أي جزء؟ (اختياري)';
+
+  @override
+  String get reportNoCard => 'لا يوجد تعليق على هذه الآية بعد.';
+
+  @override
+  String get reportDescribe => 'ماذا لاحظت؟';
+
+  @override
+  String get reportDescribeHint => 'اكتب بالعربية أو الإنجليزية.';
+
+  @override
+  String get reportAppHint => 'ماذا حدث، وماذا كنت تتوقع؟';
+
+  @override
+  String get reportMore => 'أضف تصحيحا أو مصدرا أو وسيلة تواصل';
+
+  @override
+  String get reportFix => 'التصحيح المقترح';
+
+  @override
+  String get reportSource => 'المصدر، مثل كتاب ورقم صفحة';
+
+  @override
+  String get reportContact => 'البريد، فقط إن أردت ردا';
+
+  @override
+  String get reportSend => 'إرسال البلاغ';
+
+  @override
+  String get reportTooShort => 'بضع كلمات أخرى تساعدنا على إيجاده.';
+
+  @override
+  String get reportAlready => 'سبق أن أبلغت عن هذا بالضبط. شكرا لك.';
+
+  @override
+  String get reportThanks => 'شكرا على عنايتك';
+
+  @override
+  String get reportSentBody =>
+      'وصل بلاغك. نراجع كل بلاغ على المصادر قبل تغيير أي شيء.';
+
+  @override
+  String get reportSavedBody =>
+      'حفظ بلاغك على هذا الهاتف، وسيرسل عند توفر الاتصال.';
+
+  @override
+  String get reportClosedBody =>
+      'حفظ بلاغك على هذا الهاتف. هذا الإصدار غير متصل بصندوق البلاغات بعد، وسيرسل عند اتصاله.';
+
+  @override
+  String get reportNumber => 'رقم البلاغ';
+
+  @override
+  String get reportCopied => 'نسخ رقم البلاغ';
+
+  @override
+  String get reportPrivacy =>
+      'يصلنا ما في هذه الصفحة فقط، مع رقم إصدار التطبيق وإصدار التعليقات.';
+
+  @override
+  String reportAyahOf(int n) {
+    return 'الآية (1-$n)';
+  }
+
+  @override
+  String get reportPAction => 'شيء تفعله';
+
+  @override
+  String get reportPPrayer => 'في الصلاة';
 }

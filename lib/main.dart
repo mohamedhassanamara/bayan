@@ -25,6 +25,7 @@ import 'services/content_pack.dart';
 import 'services/feedback.dart';
 import 'services/home_widgets.dart';
 import 'services/reminders.dart';
+import 'services/reports.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -129,6 +130,7 @@ class _BayanAppState extends ConsumerState<BayanApp> {
     if (route != null) _open(route);
     _changed();
     unawaited(startBackground());
+    unawaited(ref.read(reportQueueProvider).flush());
     unawaited(ref.read(contentVersionProvider.notifier).start());
     HomeWidget.widgetClicked.listen(_fromWidget, onError: (_) {});
     try {
@@ -147,7 +149,9 @@ class _BayanAppState extends ConsumerState<BayanApp> {
     super.initState();
     _life = AppLifecycleListener(onResume: () async {
       await readPhoneZone();
-      if (mounted) _changed();
+      if (!mounted) return;
+      _changed();
+      unawaited(ref.read(reportQueueProvider).flush());
     });
     ref
       ..listenManual(settingsProvider, (_, _) => _changed())

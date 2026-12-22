@@ -4036,6 +4036,216 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Tafsir passages behind the commentary: al-Tabari, al-Baghawi, Ibn Kathir, al-Sa\'di, al-Muyassar, al-Mukhtasar'**
   String get srcTafsir;
+
+  /// No description provided for @reportAboutAyah.
+  ///
+  /// In en, this message translates to:
+  /// **'An ayah'**
+  String get reportAboutAyah;
+
+  /// No description provided for @reportAboutApp.
+  ///
+  /// In en, this message translates to:
+  /// **'The app'**
+  String get reportAboutApp;
+
+  /// No description provided for @reportChooseAyah.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose the ayah'**
+  String get reportChooseAyah;
+
+  /// No description provided for @reportChange.
+  ///
+  /// In en, this message translates to:
+  /// **'Change'**
+  String get reportChange;
+
+  /// No description provided for @reportWhat.
+  ///
+  /// In en, this message translates to:
+  /// **'What looks wrong?'**
+  String get reportWhat;
+
+  /// No description provided for @reportFText.
+  ///
+  /// In en, this message translates to:
+  /// **'Quran text'**
+  String get reportFText;
+
+  /// No description provided for @reportFTajweed.
+  ///
+  /// In en, this message translates to:
+  /// **'Tajweed colour'**
+  String get reportFTajweed;
+
+  /// No description provided for @reportFTranslation.
+  ///
+  /// In en, this message translates to:
+  /// **'Translation'**
+  String get reportFTranslation;
+
+  /// No description provided for @reportFWords.
+  ///
+  /// In en, this message translates to:
+  /// **'Word meaning'**
+  String get reportFWords;
+
+  /// No description provided for @reportFCommentary.
+  ///
+  /// In en, this message translates to:
+  /// **'Commentary'**
+  String get reportFCommentary;
+
+  /// No description provided for @reportFAudio.
+  ///
+  /// In en, this message translates to:
+  /// **'Audio'**
+  String get reportFAudio;
+
+  /// No description provided for @reportFOther.
+  ///
+  /// In en, this message translates to:
+  /// **'Something else'**
+  String get reportFOther;
+
+  /// No description provided for @reportPickWord.
+  ///
+  /// In en, this message translates to:
+  /// **'Which word? (optional)'**
+  String get reportPickWord;
+
+  /// No description provided for @reportPickPart.
+  ///
+  /// In en, this message translates to:
+  /// **'Which part? (optional)'**
+  String get reportPickPart;
+
+  /// No description provided for @reportNoCard.
+  ///
+  /// In en, this message translates to:
+  /// **'This ayah has no commentary yet.'**
+  String get reportNoCard;
+
+  /// No description provided for @reportDescribe.
+  ///
+  /// In en, this message translates to:
+  /// **'What did you notice?'**
+  String get reportDescribe;
+
+  /// No description provided for @reportDescribeHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Write in Arabic or English.'**
+  String get reportDescribeHint;
+
+  /// No description provided for @reportAppHint.
+  ///
+  /// In en, this message translates to:
+  /// **'What happened, and what did you expect?'**
+  String get reportAppHint;
+
+  /// No description provided for @reportMore.
+  ///
+  /// In en, this message translates to:
+  /// **'Add a correction, source or contact'**
+  String get reportMore;
+
+  /// No description provided for @reportFix.
+  ///
+  /// In en, this message translates to:
+  /// **'Suggested correction'**
+  String get reportFix;
+
+  /// No description provided for @reportSource.
+  ///
+  /// In en, this message translates to:
+  /// **'Source, for example a book and page'**
+  String get reportSource;
+
+  /// No description provided for @reportContact.
+  ///
+  /// In en, this message translates to:
+  /// **'Email, only if you want an answer'**
+  String get reportContact;
+
+  /// No description provided for @reportSend.
+  ///
+  /// In en, this message translates to:
+  /// **'Send report'**
+  String get reportSend;
+
+  /// No description provided for @reportTooShort.
+  ///
+  /// In en, this message translates to:
+  /// **'A few more words will help us find it.'**
+  String get reportTooShort;
+
+  /// No description provided for @reportAlready.
+  ///
+  /// In en, this message translates to:
+  /// **'You already reported exactly this. Thank you.'**
+  String get reportAlready;
+
+  /// No description provided for @reportThanks.
+  ///
+  /// In en, this message translates to:
+  /// **'Thank you for looking closely'**
+  String get reportThanks;
+
+  /// No description provided for @reportSentBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Your report arrived. Each one is checked against the sources before anything changes.'**
+  String get reportSentBody;
+
+  /// No description provided for @reportSavedBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Your report is saved on this phone and will be sent when a connection is available.'**
+  String get reportSavedBody;
+
+  /// No description provided for @reportClosedBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Your report is saved on this phone. This version of the app is not connected to our report inbox yet; it will be sent once it is.'**
+  String get reportClosedBody;
+
+  /// No description provided for @reportNumber.
+  ///
+  /// In en, this message translates to:
+  /// **'Reference'**
+  String get reportNumber;
+
+  /// No description provided for @reportCopied.
+  ///
+  /// In en, this message translates to:
+  /// **'Reference copied'**
+  String get reportCopied;
+
+  /// No description provided for @reportPrivacy.
+  ///
+  /// In en, this message translates to:
+  /// **'We receive only what is on this page, with the app version and the commentary version.'**
+  String get reportPrivacy;
+
+  /// No description provided for @reportAyahOf.
+  ///
+  /// In en, this message translates to:
+  /// **'Ayah (1-{n})'**
+  String reportAyahOf(int n);
+
+  /// No description provided for @reportPAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Something to do'**
+  String get reportPAction;
+
+  /// No description provided for @reportPPrayer.
+  ///
+  /// In en, this message translates to:
+  /// **'In prayer'**
+  String get reportPPrayer;
 }
 
 class _AppLocalizationsDelegate

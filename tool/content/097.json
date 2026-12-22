@@ -1,0 +1,243 @@
+{
+ "1": {
+  "theme": {
+   "en": "Allah began sending down the Quran on the Night of Decree, a night in the month of Ramadan.",
+   "ar": "ابتدأ الله إنزال القرآن في ليلة القدر، وهي من ليالي شهر رمضان.",
+   "src": [
+    "M1",
+    "S3"
+   ]
+  },
+  "note": {
+   "en": "Ibn Abbas and others said the Quran came down as a whole to the lowest heaven, and then to the Prophet, peace be upon him, in parts over 23 years. It is also said to be 20.",
+   "ar": "قال ابن عباس وغيره: نزل القرآن جملة واحدة إلى السماء الدنيا، ثم نزل مفرقا على النبي صلى الله عليه وسلم في 23 سنة، وقيل: في 20 سنة.",
+   "src": [
+    "K3",
+    "B3"
+   ]
+  },
+  "similar": {
+   "en": "Another verse describes the same night as a blessed one: {{ayah:44:3:0-4}}.",
+   "ar": "وصفت الليلة نفسها في آية أخرى بأنها مباركة: {{ayah:44:3:0-4}}.",
+   "src": [
+    "K2"
+   ]
+  },
+  "reflection": {
+   "en": "The Quran reached people part by part, over years. What does that say to you about your own pace with it?",
+   "ar": "وصل القرآن إلى الناس شيئا فشيئا على مدى سنين، فماذا يعني لك هذا وأنت تتعلمه؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Take one small portion of the Quran and stay with it for a week.",
+   "ar": "اختر قدرا يسيرا من القرآن وعش معه أسبوعا.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "decree, or honour and great worth",
+    "ar": "القدر: التقدير، وقيل: الشرف وعلو المنزلة",
+    "src": [
+     "S3",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "2": {
+  "theme": {
+   "en": "The question draws attention to how great this night is, and how much goodness and blessing it holds.",
+   "ar": "السؤال هنا لتعظيم شأن هذه الليلة، والتنبيه على ما فيها من الخير والبركة.",
+   "src": [
+    "S1",
+    "M1"
+   ]
+  },
+  "note": {
+   "en": "Why this name? Some said because the matters of the year are decreed in it, some because of its honour, and some because good deeds have great worth in it.",
+   "ar": "لماذا سميت بهذا الاسم؟ قيل: لأن أمور السنة تقدر فيها، وقيل: لشرفها وعظمتها، وقيل: لأن العمل الصالح فيها ذو قدر عند الله.",
+   "src": [
+    "B1",
+    "B5",
+    "B7"
+   ]
+  },
+  "reflection": {
+   "en": "A question can make us stop and look again. What good thing in your life deserves a second look?",
+   "ar": "قد يوقفنا السؤال لننظر من جديد، فأي نعمة في حياتك تستحق نظرة ثانية؟",
+   "from": "theme"
+  },
+  "prayer": {
+   "en": "Leave a short silence after this question before you recite the answer.",
+   "ar": "اسكت قليلا بعد هذا السؤال قبل أن تقرأ جوابه.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "made you know",
+    "ar": "أدراك: أعلمك وأشعرك",
+    "src": [
+     "T1"
+    ]
+   }
+  ]
+ },
+ "3": {
+  "theme": {
+   "en": "A good deed on this night is better than the deeds of a thousand months that do not have this night in them.",
+   "ar": "العمل الصالح في هذه الليلة خير من عمل ألف شهر ليس فيها ليلة القدر.",
+   "src": [
+    "N1",
+    "B3"
+   ]
+  },
+  "note": {
+   "en": "A thousand months is more than 80 years, a long human life. Allah favoured this community with a night whose deeds outweigh that.",
+   "ar": "ألف شهر تزيد على 80 سنة، وهي عمر إنسان طويل العمر. وقد من الله على هذه الأمة بليلة يزيد العمل فيها على ذلك.",
+   "src": [
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "If a short time can hold so much good, how do you see the free minutes in your week?",
+   "ar": "إذا كان الوقت القصير يتسع لكل هذا الخير، فكيف ترى الدقائق الفارغة في أسبوعك؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Write down one good deed you would love to do on the nights of next Ramadan, and keep the note.",
+   "ar": "اكتب عملا صالحا تحب أن تفعله في ليالي رمضان القادم، واحتفظ بالورقة.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "a thousand",
+    "ar": "ألف: العدد 1000",
+    "src": [
+     "S1",
+     "N1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "a month",
+    "ar": "شهر: واحد الشهور",
+    "src": [
+     "N1"
+    ]
+   }
+  ]
+ },
+ "4": {
+  "theme": {
+   "en": "On this night the angels and Jibril come down in great number, by their Lord's permission, with every matter He has decreed for that year.",
+   "ar": "يكثر في هذه الليلة نزول الملائكة وجبريل عليه السلام بإذن ربهم، بكل أمر قضاه الله في تلك السنة.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "\"The Spirit\" is explained as Jibril, mentioned by himself after the angels as a group. It is also said to mean a certain kind of angel.",
+   "ar": "قيل: المراد بالروح جبريل عليه السلام، ذكر وحده بعد ذكر الملائكة عموما، وقيل: الروح صنف من الملائكة.",
+   "src": [
+    "K2",
+    "K3"
+   ]
+  },
+  "similar": {
+   "en": "One passage recalls other times when angels come down: when the Quran is recited. They also surround circles of remembrance.",
+   "ar": "ذكر في تفسيرها أن الملائكة تتنزل كذلك عند تلاوة القرآن، وتحيط بحلق الذكر.",
+   "src": [
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "The year ahead is already known to Allah. Which part of it would you like to entrust to Him?",
+   "ar": "العام القادم معلوم عند الله، فأي أمر فيه تحب أن تفوضه إليه؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Invite someone at home to sit with you for a few minutes of Quran.",
+   "ar": "ادع أحد أهل بيتك إلى أن يجلس معك دقائق مع القرآن.",
+   "from": "similar"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "come down, in great number",
+    "ar": "تنزل: يكثر نزولها",
+    "src": [
+     "N1",
+     "S1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "by permission",
+    "ar": "بإذن: بأمر وسماح",
+    "src": [
+     "M1",
+     "T3"
+    ]
+   }
+  ]
+ },
+ "5": {
+  "theme": {
+   "en": "The whole night is peace and safety, with no evil in it, until dawn breaks.",
+   "ar": "الليلة كلها سلام وأمان لا شر فيها، حتى يطلع الفجر.",
+   "src": [
+    "N1",
+    "T1"
+   ]
+  },
+  "note": {
+   "en": "Some explained the peace as the angels greeting the people of the mosques from sunset to dawn. Others said the night itself is all peace and goodness.",
+   "ar": "قيل: السلام هنا تسليم الملائكة على أهل المساجد من غروب الشمس إلى طلوع الفجر، وقيل: الليلة نفسها سلام وخير كلها.",
+   "src": [
+    "B2",
+    "B4"
+   ]
+  },
+  "similar": {
+   "en": "The Prophet, peace be upon him, used to stay in the mosque in retreat and worship much in the last ten nights of Ramadan, hoping for this night.",
+   "ar": "كان النبي صلى الله عليه وسلم يعتكف ويكثر من العبادة في العشر الأواخر من رمضان رجاء ليلة القدر.",
+   "src": [
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "Where do you find peace at night, and who around you could use some of it?",
+   "ar": "أين تجد السكينة في ليلك؟ ومن حولك يحتاج إلى شيء منها؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Greet the people at home with salam this evening, and make the evening a gentle one for them.",
+   "ar": "سلم على أهل بيتك هذا المساء، واجعله مساء لطيفا عليهم.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "peace, safety from evil",
+    "ar": "سلام: أمان وسلامة من الشر",
+    "src": [
+     "N1",
+     "T1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "rising, breaking",
+    "ar": "مطلع: طلوع",
+    "src": [
+     "B7",
+     "T10"
+    ]
+   }
+  ]
+ }
+}

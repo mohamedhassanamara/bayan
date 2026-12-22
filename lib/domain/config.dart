@@ -71,3 +71,17 @@ abstract final class ContentConfig {
   static const timeout = Duration(seconds: 20);
   static const maxBytes = 12 * 1024 * 1024;
 }
+
+/// Where reports go. Public identifiers, not secrets: the Firestore rules allow
+/// creating a valid report and nothing else.
+abstract final class ReportConfig {
+  static const project = String.fromEnvironment('BAYAN_FIREBASE_PROJECT');
+  static const apiKey = String.fromEnvironment('BAYAN_FIREBASE_API_KEY');
+  static const appId = String.fromEnvironment('BAYAN_FIREBASE_APP_ID');
+  static const sender = String.fromEnvironment('BAYAN_FIREBASE_SENDER');
+
+  /// host:port of the local emulator, for tests.
+  static const emulator = String.fromEnvironment('BAYAN_REPORT_EMULATOR');
+  static const ready = project != '';
+  static const url = emulator != '' ? 'http://$emulator/v1' : 'https://firestore.googleapis.com/v1';
+}
