@@ -1552,6 +1552,372 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'This attempt will not count.'**
   String get leaveTestBody;
+
+  /// No description provided for @readTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Read'**
+  String get readTitle;
+
+  /// No description provided for @readNow.
+  ///
+  /// In en, this message translates to:
+  /// **'Continue reading'**
+  String get readNow;
+
+  /// No description provided for @readStartHere.
+  ///
+  /// In en, this message translates to:
+  /// **'Begin reading'**
+  String get readStartHere;
+
+  /// No description provided for @readSearch.
+  ///
+  /// In en, this message translates to:
+  /// **'Search the Quran'**
+  String get readSearch;
+
+  /// No description provided for @readSearchHint.
+  ///
+  /// In en, this message translates to:
+  /// **'A word, a phrase, or 2:255'**
+  String get readSearchHint;
+
+  /// No description provided for @tabSurahs.
+  ///
+  /// In en, this message translates to:
+  /// **'Surahs'**
+  String get tabSurahs;
+
+  /// No description provided for @tabJuz.
+  ///
+  /// In en, this message translates to:
+  /// **'Juz\''**
+  String get tabJuz;
+
+  /// No description provided for @tabSaved.
+  ///
+  /// In en, this message translates to:
+  /// **'Saved'**
+  String get tabSaved;
+
+  /// No description provided for @savedEmptyTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing saved yet'**
+  String get savedEmptyTitle;
+
+  /// No description provided for @savedEmptyBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Tap an ayah while reading to bookmark it or write a note.'**
+  String get savedEmptyBody;
+
+  /// No description provided for @goToPage.
+  ///
+  /// In en, this message translates to:
+  /// **'Go to page'**
+  String get goToPage;
+
+  /// No description provided for @searchResults.
+  ///
+  /// In en, this message translates to:
+  /// **'{n, plural, =0{Nothing found} =1{1 ayah} other{{n} ayahs}}'**
+  String searchResults(int n);
+
+  /// No description provided for @khatmaTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Khatma plan'**
+  String get khatmaTitle;
+
+  /// No description provided for @khatmaStart.
+  ///
+  /// In en, this message translates to:
+  /// **'Plan a khatma'**
+  String get khatmaStart;
+
+  /// No description provided for @khatmaBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Read the whole Quran at your own pace. Pages spread out again if a day is missed.'**
+  String get khatmaBody;
+
+  /// No description provided for @khatmaDays.
+  ///
+  /// In en, this message translates to:
+  /// **'{n, plural, =1{1 day} other{{n} days}}'**
+  String khatmaDays(int n);
+
+  /// No description provided for @khatmaPerDay.
+  ///
+  /// In en, this message translates to:
+  /// **'About {n} pages a day'**
+  String khatmaPerDay(int n);
+
+  /// No description provided for @khatmaToday.
+  ///
+  /// In en, this message translates to:
+  /// **'Today: pages {n} to {m}'**
+  String khatmaToday(int n, int m);
+
+  /// No description provided for @khatmaTodayDone.
+  ///
+  /// In en, this message translates to:
+  /// **'Today\'s portion is done'**
+  String get khatmaTodayDone;
+
+  /// No description provided for @khatmaProgress.
+  ///
+  /// In en, this message translates to:
+  /// **'Page {n} of 604'**
+  String khatmaProgress(int n);
+
+  /// No description provided for @khatmaFinished.
+  ///
+  /// In en, this message translates to:
+  /// **'Khatma complete. May it be accepted.'**
+  String get khatmaFinished;
+
+  /// No description provided for @khatmaStop.
+  ///
+  /// In en, this message translates to:
+  /// **'End this plan'**
+  String get khatmaStop;
+
+  /// No description provided for @khatmaStopBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Your place in the Quran stays saved.'**
+  String get khatmaStopBody;
+
+  /// No description provided for @readOptions.
+  ///
+  /// In en, this message translates to:
+  /// **'Reading options'**
+  String get readOptions;
+
+  /// No description provided for @layoutPages.
+  ///
+  /// In en, this message translates to:
+  /// **'Pages'**
+  String get layoutPages;
+
+  /// No description provided for @layoutScroll.
+  ///
+  /// In en, this message translates to:
+  /// **'Scroll'**
+  String get layoutScroll;
+
+  /// No description provided for @readingTheme.
+  ///
+  /// In en, this message translates to:
+  /// **'Paper'**
+  String get readingTheme;
+
+  /// No description provided for @themeApp.
+  ///
+  /// In en, this message translates to:
+  /// **'App'**
+  String get themeApp;
+
+  /// No description provided for @themeSepia.
+  ///
+  /// In en, this message translates to:
+  /// **'Sepia'**
+  String get themeSepia;
+
+  /// No description provided for @themeDark.
+  ///
+  /// In en, this message translates to:
+  /// **'Dark'**
+  String get themeDark;
+
+  /// No description provided for @themeLight.
+  ///
+  /// In en, this message translates to:
+  /// **'Light'**
+  String get themeLight;
+
+  /// No description provided for @themeSystem.
+  ///
+  /// In en, this message translates to:
+  /// **'Phone'**
+  String get themeSystem;
+
+  /// No description provided for @textSize.
+  ///
+  /// In en, this message translates to:
+  /// **'Text size'**
+  String get textSize;
+
+  /// No description provided for @translation.
+  ///
+  /// In en, this message translates to:
+  /// **'Translation'**
+  String get translation;
+
+  /// No description provided for @keepAwake.
+  ///
+  /// In en, this message translates to:
+  /// **'Keep the screen on'**
+  String get keepAwake;
+
+  /// No description provided for @playFromHere.
+  ///
+  /// In en, this message translates to:
+  /// **'Play from here'**
+  String get playFromHere;
+
+  /// No description provided for @bookmark.
+  ///
+  /// In en, this message translates to:
+  /// **'Bookmark'**
+  String get bookmark;
+
+  /// No description provided for @bookmarked.
+  ///
+  /// In en, this message translates to:
+  /// **'Bookmarked'**
+  String get bookmarked;
+
+  /// No description provided for @noteLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Note'**
+  String get noteLabel;
+
+  /// No description provided for @noteHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Write something to remember'**
+  String get noteHint;
+
+  /// No description provided for @memorizeThis.
+  ///
+  /// In en, this message translates to:
+  /// **'Memorize this'**
+  String get memorizeThis;
+
+  /// No description provided for @shareImage.
+  ///
+  /// In en, this message translates to:
+  /// **'Share as image'**
+  String get shareImage;
+
+  /// No description provided for @reportIssue.
+  ///
+  /// In en, this message translates to:
+  /// **'Report an issue'**
+  String get reportIssue;
+
+  /// No description provided for @commentary.
+  ///
+  /// In en, this message translates to:
+  /// **'Commentary'**
+  String get commentary;
+
+  /// No description provided for @sleepTimer.
+  ///
+  /// In en, this message translates to:
+  /// **'Sleep timer'**
+  String get sleepTimer;
+
+  /// No description provided for @sleepOff.
+  ///
+  /// In en, this message translates to:
+  /// **'Off'**
+  String get sleepOff;
+
+  /// No description provided for @sleepMinutes.
+  ///
+  /// In en, this message translates to:
+  /// **'{n} minutes'**
+  String sleepMinutes(int n);
+
+  /// No description provided for @sleepSurah.
+  ///
+  /// In en, this message translates to:
+  /// **'End of the surah'**
+  String get sleepSurah;
+
+  /// No description provided for @sleepingIn.
+  ///
+  /// In en, this message translates to:
+  /// **'Stops {time}'**
+  String sleepingIn(String time);
+
+  /// No description provided for @downloadSurah.
+  ///
+  /// In en, this message translates to:
+  /// **'Download this surah'**
+  String get downloadSurah;
+
+  /// No description provided for @downloaded.
+  ///
+  /// In en, this message translates to:
+  /// **'Downloaded, plays offline'**
+  String get downloaded;
+
+  /// No description provided for @downloading.
+  ///
+  /// In en, this message translates to:
+  /// **'Downloading {n}%'**
+  String downloading(int n);
+
+  /// No description provided for @downloadFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'The download stopped. Tap to continue.'**
+  String get downloadFailed;
+
+  /// No description provided for @removeDownload.
+  ///
+  /// In en, this message translates to:
+  /// **'Remove the download'**
+  String get removeDownload;
+
+  /// No description provided for @chooseReciter.
+  ///
+  /// In en, this message translates to:
+  /// **'Reciter'**
+  String get chooseReciter;
+
+  /// No description provided for @play.
+  ///
+  /// In en, this message translates to:
+  /// **'Play'**
+  String get play;
+
+  /// No description provided for @pause.
+  ///
+  /// In en, this message translates to:
+  /// **'Pause'**
+  String get pause;
+
+  /// No description provided for @previousAyah.
+  ///
+  /// In en, this message translates to:
+  /// **'Previous ayah'**
+  String get previousAyah;
+
+  /// No description provided for @nextAyahPlay.
+  ///
+  /// In en, this message translates to:
+  /// **'Next ayah'**
+  String get nextAyahPlay;
+
+  /// No description provided for @sajdaHere.
+  ///
+  /// In en, this message translates to:
+  /// **'Prostration ayah'**
+  String get sajdaHere;
+
+  /// No description provided for @credits.
+  ///
+  /// In en, this message translates to:
+  /// **'Tanzil · Bayan'**
+  String get credits;
 }
 
 class _AppLocalizationsDelegate

@@ -13,6 +13,8 @@ import 'features/learn/surah_screen.dart';
 import 'features/lesson/lesson_screen.dart';
 import 'features/not_found.dart';
 import 'features/placement/placement_screen.dart';
+import 'features/reader/read_tab.dart';
+import 'features/reader/reader_screen.dart';
 import 'features/review/review_screen.dart';
 import 'features/shell.dart';
 
@@ -48,12 +50,15 @@ final routerProvider = Provider<GoRouter>((ref) {
         branches: [
           StatefulShellBranch(routes: [GoRoute(path: '/home', builder: (_, _) => const HomeScreen())]),
           StatefulShellBranch(routes: [GoRoute(path: '/learn', builder: (_, _) => const LearnScreen())]),
+          StatefulShellBranch(routes: [GoRoute(path: '/read', builder: (_, _) => const ReadTab())]),
         ],
       ),
       GoRoute(path: '/surah/:s', builder: (_, s) => surah(s, (x) => SurahScreen(surah: x, unit: s.uri.queryParameters['unit']))),
       GoRoute(path: '/lesson/:s/:a', pageBuilder: (_, s) => risePage(s, ayah(s, (r) => LessonScreen(key: ValueKey(r), r: r)))),
       GoRoute(path: '/review', pageBuilder: (_, s) => risePage(s, const ReviewScreen())),
       GoRoute(path: '/known/:s', pageBuilder: (_, s) => risePage(s, surah(s, (x) => PlacementScreen(surah: x, unit: s.uri.queryParameters['unit'])))),
+      GoRoute(path: '/reader/:s/:a', builder: (_, s) => ayah(s, (r) => ReaderScreen(start: r))),
+      GoRoute(path: '/search', builder: (_, _) => const SearchScreen()),
       GoRoute(path: '/dev/gallery', builder: (_, _) => const GalleryScreen()),
     ],
   );

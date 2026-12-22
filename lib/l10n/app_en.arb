@@ -536,5 +536,125 @@
  "testAgain": "Try new questions",
  "testNextPart": "Test the next part",
  "leaveTest": "Leave the test?",
- "leaveTestBody": "This attempt will not count."
+ "leaveTestBody": "This attempt will not count.",
+ "readTitle": "Read",
+ "readNow": "Continue reading",
+ "readStartHere": "Begin reading",
+ "readSearch": "Search the Quran",
+ "readSearchHint": "A word, a phrase, or 2:255",
+ "tabSurahs": "Surahs",
+ "tabJuz": "Juz'",
+ "tabSaved": "Saved",
+ "savedEmptyTitle": "Nothing saved yet",
+ "savedEmptyBody": "Tap an ayah while reading to bookmark it or write a note.",
+ "goToPage": "Go to page",
+ "searchResults": "{n, plural, =0{Nothing found} =1{1 ayah} other{{n} ayahs}}",
+ "@searchResults": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "khatmaTitle": "Khatma plan",
+ "khatmaStart": "Plan a khatma",
+ "khatmaBody": "Read the whole Quran at your own pace. Pages spread out again if a day is missed.",
+ "khatmaDays": "{n, plural, =1{1 day} other{{n} days}}",
+ "@khatmaDays": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "khatmaPerDay": "About {n} pages a day",
+ "@khatmaPerDay": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "khatmaToday": "Today: pages {n} to {m}",
+ "@khatmaToday": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   },
+   "m": {
+    "type": "int"
+   }
+  }
+ },
+ "khatmaTodayDone": "Today's portion is done",
+ "khatmaProgress": "Page {n} of 604",
+ "@khatmaProgress": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "khatmaFinished": "Khatma complete. May it be accepted.",
+ "khatmaStop": "End this plan",
+ "khatmaStopBody": "Your place in the Quran stays saved.",
+ "readOptions": "Reading options",
+ "layoutPages": "Pages",
+ "layoutScroll": "Scroll",
+ "readingTheme": "Paper",
+ "themeApp": "App",
+ "themeSepia": "Sepia",
+ "themeDark": "Dark",
+ "themeLight": "Light",
+ "themeSystem": "Phone",
+ "textSize": "Text size",
+ "translation": "Translation",
+ "keepAwake": "Keep the screen on",
+ "playFromHere": "Play from here",
+ "bookmark": "Bookmark",
+ "bookmarked": "Bookmarked",
+ "noteLabel": "Note",
+ "noteHint": "Write something to remember",
+ "memorizeThis": "Memorize this",
+ "shareImage": "Share as image",
+ "reportIssue": "Report an issue",
+ "commentary": "Commentary",
+ "sleepTimer": "Sleep timer",
+ "sleepOff": "Off",
+ "sleepMinutes": "{n} minutes",
+ "@sleepMinutes": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "sleepSurah": "End of the surah",
+ "sleepingIn": "Stops {time}",
+ "@sleepingIn": {
+  "placeholders": {
+   "time": {
+    "type": "String"
+   }
+  }
+ },
+ "downloadSurah": "Download this surah",
+ "downloaded": "Downloaded, plays offline",
+ "downloading": "Downloading {n}%",
+ "@downloading": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "downloadFailed": "The download stopped. Tap to continue.",
+ "removeDownload": "Remove the download",
+ "chooseReciter": "Reciter",
+ "play": "Play",
+ "pause": "Pause",
+ "previousAyah": "Previous ayah",
+ "nextAyahPlay": "Next ayah",
+ "sajdaHere": "Prostration ayah",
+ "credits": "Tanzil · Bayan"
 }

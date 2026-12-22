@@ -175,7 +175,8 @@ String foldArabic(String s) => s
 
 /// Searchable list of all surahs. Pops with the chosen number.
 class SurahPicker extends ConsumerStatefulWidget {
-  const SurahPicker({super.key, this.courseFirst = true});
+  const SurahPicker({super.key, this.courseFirst = true, this.onPick});
+  final ValueChanged<int>? onPick;
   final bool courseFirst;
   @override
   ConsumerState<SurahPicker> createState() => _SurahPickerState();
@@ -201,7 +202,7 @@ class _SurahPickerState extends ConsumerState<SurahPicker> {
         const SizedBox(height: 12),
         for (final n in list)
           Pressable(
-            onTap: () => Navigator.pop(context, n), scale: .99,
+            onTap: () => widget.onPick != null ? widget.onPick!(n) : Navigator.pop(context, n), scale: .99,
             child: Padding(
               padding: const EdgeInsets.symmetric(vertical: 10),
               child: Row(

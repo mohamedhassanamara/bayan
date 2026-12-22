@@ -864,4 +864,218 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get leaveTestBody => 'This attempt will not count.';
+
+  @override
+  String get readTitle => 'Read';
+
+  @override
+  String get readNow => 'Continue reading';
+
+  @override
+  String get readStartHere => 'Begin reading';
+
+  @override
+  String get readSearch => 'Search the Quran';
+
+  @override
+  String get readSearchHint => 'A word, a phrase, or 2:255';
+
+  @override
+  String get tabSurahs => 'Surahs';
+
+  @override
+  String get tabJuz => 'Juz\'';
+
+  @override
+  String get tabSaved => 'Saved';
+
+  @override
+  String get savedEmptyTitle => 'Nothing saved yet';
+
+  @override
+  String get savedEmptyBody =>
+      'Tap an ayah while reading to bookmark it or write a note.';
+
+  @override
+  String get goToPage => 'Go to page';
+
+  @override
+  String searchResults(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n ayahs',
+      one: '1 ayah',
+      zero: 'Nothing found',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get khatmaTitle => 'Khatma plan';
+
+  @override
+  String get khatmaStart => 'Plan a khatma';
+
+  @override
+  String get khatmaBody =>
+      'Read the whole Quran at your own pace. Pages spread out again if a day is missed.';
+
+  @override
+  String khatmaDays(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n days',
+      one: '1 day',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String khatmaPerDay(int n) {
+    return 'About $n pages a day';
+  }
+
+  @override
+  String khatmaToday(int n, int m) {
+    return 'Today: pages $n to $m';
+  }
+
+  @override
+  String get khatmaTodayDone => 'Today\'s portion is done';
+
+  @override
+  String khatmaProgress(int n) {
+    return 'Page $n of 604';
+  }
+
+  @override
+  String get khatmaFinished => 'Khatma complete. May it be accepted.';
+
+  @override
+  String get khatmaStop => 'End this plan';
+
+  @override
+  String get khatmaStopBody => 'Your place in the Quran stays saved.';
+
+  @override
+  String get readOptions => 'Reading options';
+
+  @override
+  String get layoutPages => 'Pages';
+
+  @override
+  String get layoutScroll => 'Scroll';
+
+  @override
+  String get readingTheme => 'Paper';
+
+  @override
+  String get themeApp => 'App';
+
+  @override
+  String get themeSepia => 'Sepia';
+
+  @override
+  String get themeDark => 'Dark';
+
+  @override
+  String get themeLight => 'Light';
+
+  @override
+  String get themeSystem => 'Phone';
+
+  @override
+  String get textSize => 'Text size';
+
+  @override
+  String get translation => 'Translation';
+
+  @override
+  String get keepAwake => 'Keep the screen on';
+
+  @override
+  String get playFromHere => 'Play from here';
+
+  @override
+  String get bookmark => 'Bookmark';
+
+  @override
+  String get bookmarked => 'Bookmarked';
+
+  @override
+  String get noteLabel => 'Note';
+
+  @override
+  String get noteHint => 'Write something to remember';
+
+  @override
+  String get memorizeThis => 'Memorize this';
+
+  @override
+  String get shareImage => 'Share as image';
+
+  @override
+  String get reportIssue => 'Report an issue';
+
+  @override
+  String get commentary => 'Commentary';
+
+  @override
+  String get sleepTimer => 'Sleep timer';
+
+  @override
+  String get sleepOff => 'Off';
+
+  @override
+  String sleepMinutes(int n) {
+    return '$n minutes';
+  }
+
+  @override
+  String get sleepSurah => 'End of the surah';
+
+  @override
+  String sleepingIn(String time) {
+    return 'Stops $time';
+  }
+
+  @override
+  String get downloadSurah => 'Download this surah';
+
+  @override
+  String get downloaded => 'Downloaded, plays offline';
+
+  @override
+  String downloading(int n) {
+    return 'Downloading $n%';
+  }
+
+  @override
+  String get downloadFailed => 'The download stopped. Tap to continue.';
+
+  @override
+  String get removeDownload => 'Remove the download';
+
+  @override
+  String get chooseReciter => 'Reciter';
+
+  @override
+  String get play => 'Play';
+
+  @override
+  String get pause => 'Pause';
+
+  @override
+  String get previousAyah => 'Previous ayah';
+
+  @override
+  String get nextAyahPlay => 'Next ayah';
+
+  @override
+  String get sajdaHere => 'Prostration ayah';
+
+  @override
+  String get credits => 'Tanzil · Bayan';
 }

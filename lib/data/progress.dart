@@ -7,6 +7,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../domain/config.dart';
 import '../domain/dates.dart';
 import '../domain/gamification.dart';
+import '../domain/khatma.dart';
 import '../domain/srs.dart';
 import '../domain/streak.dart';
 import 'clock.dart';
@@ -248,6 +249,10 @@ class ProgressStore extends Notifier<Progress> {
     final today = _today;
     final log = state.kv['pagesToday'] as Map<String, dynamic>?;
     final seen = log?['day'] == today ? (log!['pages'] as List).cast<int>() : const <int>[];
+    if (state.kv['khatma'] case final Map<String, dynamic> k) {
+      final plan = Khatma.fromJson(k), after = plan.read(page, today);
+      if (!identical(plan, after)) setKv('khatma', after.toJson());
+    }
     if (seen.contains(page)) return false;
     setKv('pagesToday', {'day': today, 'pages': [...seen, page]});
     final d = (state.days[today] ?? const DayActivity()).add(pages: 1);

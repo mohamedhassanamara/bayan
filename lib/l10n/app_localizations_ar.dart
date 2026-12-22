@@ -880,4 +880,223 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get leaveTestBody => 'لن تُحتسب هذه المحاولة.';
+
+  @override
+  String get readTitle => 'القراءة';
+
+  @override
+  String get readNow => 'تابع القراءة';
+
+  @override
+  String get readStartHere => 'ابدأ القراءة';
+
+  @override
+  String get readSearch => 'ابحث في القرآن';
+
+  @override
+  String get readSearchHint => 'كلمة أو عبارة أو 2:255';
+
+  @override
+  String get tabSurahs => 'السور';
+
+  @override
+  String get tabJuz => 'الأجزاء';
+
+  @override
+  String get tabSaved => 'المحفوظات';
+
+  @override
+  String get savedEmptyTitle => 'لا محفوظات بعد';
+
+  @override
+  String get savedEmptyBody => 'اضغط آية أثناء القراءة لحفظها أو كتابة ملاحظة.';
+
+  @override
+  String get goToPage => 'انتقل إلى صفحة';
+
+  @override
+  String searchResults(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n آية',
+      many: '$n آية',
+      few: '$n آيات',
+      two: 'آيتان',
+      one: 'آية واحدة',
+      zero: 'لا نتائج',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get khatmaTitle => 'خطة الختمة';
+
+  @override
+  String get khatmaStart => 'خطّط لختمة';
+
+  @override
+  String get khatmaBody =>
+      'اقرأ القرآن كاملًا بوتيرتك. تتوزع الصفحات من جديد إن فاتك يوم.';
+
+  @override
+  String khatmaDays(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n يوم',
+      many: '$n يومًا',
+      few: '$n أيام',
+      two: 'يومان',
+      one: 'يوم واحد',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String khatmaPerDay(int n) {
+    return 'نحو $n صفحة في اليوم';
+  }
+
+  @override
+  String khatmaToday(int n, int m) {
+    return 'اليوم: الصفحات $n إلى $m';
+  }
+
+  @override
+  String get khatmaTodayDone => 'أتممت ورد اليوم';
+
+  @override
+  String khatmaProgress(int n) {
+    return 'الصفحة $n من 604';
+  }
+
+  @override
+  String get khatmaFinished => 'تمّت الختمة. تقبّل الله منك.';
+
+  @override
+  String get khatmaStop => 'أنهِ هذه الخطة';
+
+  @override
+  String get khatmaStopBody => 'يبقى موضعك في القرآن محفوظًا.';
+
+  @override
+  String get readOptions => 'خيارات القراءة';
+
+  @override
+  String get layoutPages => 'صفحات';
+
+  @override
+  String get layoutScroll => 'تمرير';
+
+  @override
+  String get readingTheme => 'الورق';
+
+  @override
+  String get themeApp => 'التطبيق';
+
+  @override
+  String get themeSepia => 'دافئ';
+
+  @override
+  String get themeDark => 'داكن';
+
+  @override
+  String get themeLight => 'فاتح';
+
+  @override
+  String get themeSystem => 'الهاتف';
+
+  @override
+  String get textSize => 'حجم النص';
+
+  @override
+  String get translation => 'الترجمة';
+
+  @override
+  String get keepAwake => 'إبقاء الشاشة مضاءة';
+
+  @override
+  String get playFromHere => 'شغّل من هنا';
+
+  @override
+  String get bookmark => 'حفظ الموضع';
+
+  @override
+  String get bookmarked => 'محفوظة';
+
+  @override
+  String get noteLabel => 'ملاحظة';
+
+  @override
+  String get noteHint => 'اكتب ما تريد تذكّره';
+
+  @override
+  String get memorizeThis => 'احفظ هذه الآية';
+
+  @override
+  String get shareImage => 'مشاركة كصورة';
+
+  @override
+  String get reportIssue => 'الإبلاغ عن خطأ';
+
+  @override
+  String get commentary => 'التعليق';
+
+  @override
+  String get sleepTimer => 'مؤقت النوم';
+
+  @override
+  String get sleepOff => 'إيقاف';
+
+  @override
+  String sleepMinutes(int n) {
+    return '$n دقيقة';
+  }
+
+  @override
+  String get sleepSurah => 'نهاية السورة';
+
+  @override
+  String sleepingIn(String time) {
+    return 'يتوقف $time';
+  }
+
+  @override
+  String get downloadSurah => 'نزّل هذه السورة';
+
+  @override
+  String get downloaded => 'منزّلة وتعمل بلا اتصال';
+
+  @override
+  String downloading(int n) {
+    return 'جارٍ التنزيل $n%';
+  }
+
+  @override
+  String get downloadFailed => 'توقف التنزيل. اضغط للمتابعة.';
+
+  @override
+  String get removeDownload => 'احذف التنزيل';
+
+  @override
+  String get chooseReciter => 'القارئ';
+
+  @override
+  String get play => 'تشغيل';
+
+  @override
+  String get pause => 'إيقاف مؤقت';
+
+  @override
+  String get previousAyah => 'الآية السابقة';
+
+  @override
+  String get nextAyahPlay => 'الآية التالية';
+
+  @override
+  String get sajdaHere => 'آية سجدة';
+
+  @override
+  String get credits => 'Tanzil · بيان';
 }
