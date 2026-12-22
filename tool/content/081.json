@@ -9,8 +9,8 @@
    ]
   },
   "note": {
-   "en": "The word comes from winding a turban, where one part is gathered over another.",
-   "ar": "أصل الكلمة من لف العمامة، حيث يجمع بعضها إلى بعض.",
+   "en": "The word's root meaning is gathering one part of a thing onto another, as when a turban is wound.",
+   "ar": "أصل الكلمة جمع بعض الشيء إلى بعض، ومنه لف العمامة.",
    "src": [
     "B6"
    ]
@@ -81,13 +81,13 @@
   },
   "note": {
    "en": "One tafsir describes stages: they become loose sand, then like fluffed wool, then fine dust, and then they are gone from their places.",
-   "ar": "يصف أحد التفاسير ذلك على مراحل: تصير رملا سائلا، ثم كالصوف المنفوش، ثم غبارا متفرقا، وتزال عن أماكنها.",
+   "ar": "يصف أحد التفاسير ذلك على مراحل: تصير رملا متفككا، ثم كالصوف المنفوش، ثم غبارا متفرقا، وتزال عن أماكنها.",
    "src": [
     "S1"
    ]
   },
   "reflection": {
-   "en": "What in your life seems as fixed as a mountain, and what do you rely on beyond it?",
+   "en": "What in your life seems as fixed as a mountain, and whom do you rely on beyond it?",
    "ar": "ما الذي يبدو لك ثابتا كالجبل في حياتك؟ وعلى من تعتمد فوق ذلك؟",
    "from": "theme"
   },
@@ -105,7 +105,7 @@
  },
  "4": {
   "theme": {
-   "en": "Camels late in pregnancy, wealth that their owners prized and tended, are left neglected on that Day.",
+   "en": "Pregnant camels, wealth that their owners prized and tended, are left neglected on that Day.",
    "ar": "تترك النوق الحوامل مهملة في ذلك اليوم، وهي مال كان أهلها يتنافسون فيه ويعتنون به.",
    "src": [
     "M1",
@@ -152,10 +152,11 @@
  },
  "5": {
   "theme": {
-   "en": "The wild animals are gathered for the Day of Resurrection.",
-   "ar": "تجمع الوحوش ليوم القيامة.",
+   "en": "The wild animals are gathered for the Day of Resurrection. One tafsir adds that they are brought together with people on a single plain.",
+   "ar": "تجمع الوحوش ليوم القيامة، وجاء في أحد التفاسير أنها تجمع مع البشر في أرض واحدة.",
    "src": [
     "M1",
+    "E1",
     "S1"
    ]
   },
@@ -329,8 +330,8 @@
    ]
   },
   "reflection": {
-   "en": "What does it mean to you that a small child, silenced in this world, will be heard by Allah?",
-   "ar": "ماذا يعني لك أن طفلة لم يسمع صوتها في الدنيا سيسألها الله ويظهر براءتها؟",
+   "en": "What does it mean to you that a small child, silenced in this world, will be asked by Allah about what was done to her?",
+   "ar": "ماذا يعني لك أن طفلة لم يسمع صوتها في الدنيا سيسألها الله عما فعل بها؟",
    "from": "theme"
   },
   "prayer": {
@@ -480,9 +481,10 @@
    ]
   },
   "note": {
-   "en": "The events listed in this surah all lead to one of two ends: Paradise or the Fire.",
-   "ar": "الأمور التي عددتها السورة تنتهي إلى أحد مصيرين: الجنة أو النار.",
+   "en": "The events listed before this verse all lead to one of two ends: Paradise or the Fire.",
+   "ar": "الأمور التي عددتها السورة قبل هذه الآية تنتهي إلى أحد مصيرين: الجنة أو النار.",
    "src": [
+    "T8",
     "T9"
    ]
   },
@@ -526,8 +528,8 @@
    ]
   },
   "similar": {
-   "en": "One tafsir links this to a verse in Al Imran, where every soul finds the good it has done brought before it.",
-   "ar": "ربط بعض المفسرين هذه الآية بآية في آل عمران، تجد فيها كل نفس ما عملت من خير حاضرا أمامها.",
+   "en": "One tafsir links this to a verse in Al Imran, where every soul finds the good it did brought before it, and wishes the evil it did were far away.",
+   "ar": "ربط أحد المفسرين هذه الآية بآية في آل عمران، معناها أن كل إنسان يجد ما عمله من خير حاضرا، ويتمنى لو كان ما عمله من سوء بعيدا عنه.",
    "src": [
     "K1"
    ]
@@ -546,21 +548,22 @@
    {
     "w": 3,
     "en": "it brought, of deeds",
-    "ar": "أحضرت: ما قدمته من أعمال",
+    "ar": "أحضرت: جاءت به من عمل",
     "src": [
      "S1",
-     "M1"
+     "K1"
     ]
    }
   ]
  },
  "15": {
   "theme": {
-   "en": "Allah swears by the stars, whose light is hidden from us in the daytime.",
-   "ar": "يقسم الله بالنجوم التي يختفي نورها عنا في النهار.",
+   "en": "Allah swears by the stars, in one explanation, whose light is hidden from us in the daytime.",
+   "ar": "يقسم الله هنا بالنجوم، على أحد الأقوال، وهي التي يختفي نورها عنا في النهار.",
    "src": [
     "M1",
-    "N1"
+    "N1",
+    "T9"
    ]
   },
   "note": {
@@ -590,19 +593,20 @@
  },
  "16": {
   "theme": {
-   "en": "These stars run in their courses and then disappear from view, like a gazelle going into its shelter.",
-   "ar": "تجري هذه النجوم في أفلاكها ثم تغيب عن الأنظار، كما تدخل الظباء بيوتها.",
+   "en": "In one explanation, these are stars that run in their courses and then disappear from view, like a gazelle going into its shelter.",
+   "ar": "على أحد الأقوال، هي نجوم تجري في أفلاكها ثم تغيب عن الأنظار، كما تدخل الظباء بيوتها.",
    "src": [
     "M1",
     "E1",
-    "N1"
+    "T2"
    ]
   },
   "note": {
-   "en": "The second word comes from the shelters where wild animals go to rest and hide.",
-   "ar": "أصل الكلمة الثانية من المكانس، وهي المواضع التي تأوي إليها الوحوش.",
+   "en": "The second word is linked to the places where wild animals take shelter.",
+   "ar": "الكلمة الثانية من الكناس، وهو الموضع الذي يأوي إليه الوحش.",
    "src": [
-    "B9"
+    "B9",
+    "M1"
    ]
   },
   "reflection": {
@@ -679,18 +683,11 @@
  },
  "18": {
   "theme": {
-   "en": "Then an oath by the morning when its light appears, opening little by little until the sun rises.",
-   "ar": "ثم قسم بالصبح إذا ظهر نوره وانتشر شيئا فشيئا حتى تطلع الشمس.",
+   "en": "Then Allah swears by the morning when its light appears, opening little by little until the sun rises.",
+   "ar": "ثم يقسم الله بالصبح إذا ظهر نوره وانتشر شيئا فشيئا حتى تطلع الشمس.",
    "src": [
     "M1",
     "S1"
-   ]
-  },
-  "similar": {
-   "en": "It is reported in Sahih Muslim that a Companion prayed Fajr behind the Prophet ﷺ and heard him recite these verses.",
-   "ar": "روى مسلم أن أحد الصحابة صلى الصبح خلف النبي ﷺ فسمعه يقرأ بهذه الآيات.",
-   "src": [
-    "K1"
    ]
   },
   "reflection": {
@@ -863,7 +860,7 @@
    ]
   },
   "reflection": {
-   "en": "What would the people who see you every day say about your honesty and care?",
+   "en": "What would the people who see you every day say about your honesty and trustworthiness?",
    "ar": "ماذا يقول من يراك كل يوم عن صدقك وأمانتك؟",
    "from": "note"
   },
@@ -957,7 +954,7 @@
   },
   "vocab": [
    {
-    "w": 2,
+    "w": 3,
     "en": "the unseen, meaning the revelation here",
     "ar": "الغيب: ما غاب عن الناس، والمراد به هنا الوحي",
     "src": [
@@ -1025,7 +1022,7 @@
   },
   "note": {
    "en": "The question can also be put this way: why turn away from the Quran, when healing and clarity are in it?",
-   "ar": "ومعنى السؤال أيضا: أين تعدلون عن القرآن وفيه الشفاء والبيان؟",
+   "ar": "ومعنى السؤال أيضا: إلى أين تنصرفون عن القرآن وفيه الشفاء والبيان؟",
    "src": [
     "B1"
    ]
@@ -1096,7 +1093,8 @@
    "ar": "هو تذكير لمن أراد أن يستقيم، فيتبع الحق ويثبت عليه.",
    "src": [
     "M1",
-    "B1"
+    "B1",
+    "T4"
    ]
   },
   "note": {
@@ -1138,10 +1136,11 @@
    ]
   },
   "note": {
-   "en": "It teaches that being guided to this path is by Allah's will, and that no one does good except with help from Him.",
-   "ar": "في الآية إعلام بأن التوفيق إلى الاستقامة بمشيئة الله، وأن أحدا لا يعمل خيرا إلا بتوفيقه.",
+   "en": "No one does good except with help from Allah. One tafsir adds that this verse answers both those who deny His decree and those who claim that people are compelled.",
+   "ar": "لا يعمل أحد خيرا إلا بتوفيق الله. ويضيف أحد التفاسير أن في الآية ردا على من ينفي القدر وعلى من يقول إن الإنسان مجبر.",
    "src": [
-    "B1"
+    "B1",
+    "S2"
    ]
   },
   "reflection": {

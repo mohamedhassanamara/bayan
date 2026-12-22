@@ -67,7 +67,7 @@
   },
   "similar": {
    "en": "A phrase with a similar meaning is {{ayah:70:18:0-1}}, about gathering wealth and storing it away.",
-   "ar": "قريب منها {{ayah:70:18:0-1}}، أي جمع المال وحفظه.",
+   "ar": "قريب من هذا المعنى ما جاء في {{ayah:70:18:0-1}}، في وصف من جمع المال وحفظه عنده.",
    "src": [
     "K1"
    ]
@@ -199,7 +199,7 @@
   },
   "reflection": {
    "en": "How do you listen differently when someone asks you a question before giving the answer?",
-   "ar": "كيف يختلف إنصاتك حين يسبق الجواب سؤال؟",
+   "ar": "كيف يختلف إنصاتك حين يطرح عليك أحد سؤالا قبل أن يخبرك بالجواب؟",
    "from": "theme"
   },
   "prayer": {

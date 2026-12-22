@@ -22,6 +22,9 @@ const grammar = <String, List<String>>{
   'subject': ['فاعل', 'مبتدأ'], 'object of the verb': ['مفعول'], 'grammatical': ['إعراب', 'نصب', 'رفع', 'خفض', 'جر'],
 };
 
+// "The Prophet is told to..." is the verse speaking, and حديث alone can mean any talk.
+final _hadith = RegExp(r'\bhadiths?\b|\bProphet\b(?![^.]{0,40}\b(is|was|to|had) (told|taught))[^.]{0,50}\b(said|says|told|answered|replied|taught|would not|used to)\b', caseSensitive: false);
+final _hadithAr = RegExp('(في الحديث (أن|عن|الصحيح)|الحديث الشريف|(قال|أجابها|أجابه|أجاب)( لها| له)? (النبي|رسول الله)|كان (النبي|رسول الله) [^.]{0,25}(يقول|يقرأ|لا يعرف))');
 String _norm(String s) => bareLetters(s);
 String hashOf(Object? v) {
   // FNV-1a, enough to notice that a text changed
@@ -183,6 +186,7 @@ class Unit {
           final inEn = RegExp('\\b${RegExp.escape(n.key)}\\b', caseSensitive: false).hasMatch(en);
           if (inEn && !works.contains(authors[n.key]) && !n.value.any((x) => hay.contains(_norm(x)))) out.add('$at: "${n.key}" is not in the cited passage');
         }
+        if (_hadith.hasMatch(en) || _hadithAr.hasMatch(ar)) out.add('$at: reports a hadith; without book and number it is left out');
         for (final g in grammar.entries) {
           if (RegExp('\\b${g.key}\\b', caseSensitive: false).hasMatch(en) && !g.value.any((x) => hay.contains(_norm(x)))) out.add('$at: "${g.key}" is not in the cited passage');
         }

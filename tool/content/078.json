@@ -1,0 +1,1730 @@
+{
+ "1": {
+  "theme": {
+   "en": "The surah opens with a question: what are the idolaters asking one another about, now that the Messenger has come to them?",
+   "ar": "تفتتح السورة بسؤال: عن أي شيء يتساءل المشركون فيما بينهم بعد أن جاءهم الرسول؟",
+   "src": [
+    "M1",
+    "B5"
+   ]
+  },
+  "note": {
+   "en": "One explanation is that this has the form of a question, but its purpose is to show how great the matter is.",
+   "ar": "مما قيل إن اللفظ لفظ استفهام، والمراد به تعظيم شأن الأمر المسؤول عنه.",
+   "src": [
+    "B6"
+   ]
+  },
+  "reflection": {
+   "en": "What big question comes up most often among the people you know?",
+   "ar": "ما السؤال الكبير الذي يتكرر أكثر من غيره بين من تعرفهم؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "about what",
+    "ar": "عم: عن أي شيء",
+    "src": [
+     "B3",
+     "S3"
+    ]
+   },
+   {
+    "w": 1,
+    "en": "they ask one another",
+    "ar": "يتساءلون: يسأل بعضهم بعضا",
+    "src": [
+     "N1",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "2": {
+  "theme": {
+   "en": "They are asking about the great news: the Quran, which tells of the resurrection.",
+   "ar": "يتساءلون عن الخبر العظيم، وهو القرآن الذي ينبئ عن البعث.",
+   "src": [
+    "M1",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "Two main explanations are given for \"the great news\": the Quran, and the raising of the dead. Ibn Kathir finds the second clearer.",
+   "ar": "في المراد بالنبأ العظيم قولان: القرآن، والبعث بعد الموت. ورأى ابن كثير أن الثاني أظهر.",
+   "src": [
+    "B1",
+    "K3",
+    "K4"
+   ]
+  },
+  "reflection": {
+   "en": "How would you explain this news to a friend in one sentence?",
+   "ar": "كيف تشرح هذا الخبر لصديق في جملة واحدة؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "the news",
+    "ar": "النبأ: الخبر",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "3": {
+  "theme": {
+   "en": "People disagreed about this news. Some accepted it as true, and some denied it.",
+   "ar": "اختلف الناس في هذا الخبر، فمنهم من صدق به ومنهم من كذب.",
+   "src": [
+    "T2",
+    "B1"
+   ]
+  },
+  "note": {
+   "en": "Another explanation is that they could not agree on what to call the Quran: magic, poetry, fortune-telling, or old tales.",
+   "ar": "ومما فسر به اختلافهم أنهم لم يتفقوا على وصف للقرآن: أهو سحر، أم شعر، أم كهانة، أم أساطير قديمة.",
+   "src": [
+    "M1"
+   ]
+  },
+  "reflection": {
+   "en": "When you disagree with something, how do you make sure you have listened to it first?",
+   "ar": "حين تخالف كلاما، كيف تتأكد أنك أصغيت إليه أولا؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Read one page of the Quran's meaning slowly, as if for the first time.",
+   "ar": "اقرأ معاني صفحة من القرآن بتمهل، كأنك تقرؤها أول مرة.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "disagreeing, divided into groups",
+    "ar": "مختلفون: منقسمون في الرأي",
+    "src": [
+     "T2"
+    ]
+   }
+  ]
+ },
+ "4": {
+  "theme": {
+   "en": "The matter is not as they claim. Those who deny will come to know the outcome of their denial.",
+   "ar": "ليس الأمر كما يزعمون، وسيعلم المكذبون عاقبة تكذيبهم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "\"Kalla\" rejects what they said. They will know once matters are laid bare.",
+   "ar": "في \"كلا\" نفي لما قالوه، وسيعلمون حين تنكشف الأمور.",
+   "src": [
+    "B1"
+   ]
+  },
+  "reflection": {
+   "en": "Is there something you only understood once time made it clear?",
+   "ar": "هل من أمر لم تفهمه إلا بعد أن كشفه لك الزمن؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "no, it is not as they claim",
+    "ar": "كلا: ليس الأمر كما زعموا",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 1,
+    "en": "they will know",
+    "ar": "سيعلمون: سيعرفون العاقبة",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "5": {
+  "theme": {
+   "en": "The warning is repeated to confirm it: they will certainly come to know.",
+   "ar": "يتكرر الوعيد تأكيدا له: سيعلمون ذلك يقينا.",
+   "src": [
+    "M1",
+    "B1"
+   ]
+  },
+  "note": {
+   "en": "This is one warning after another. It is also reported that the first is about the disbelievers and the second about the believers.",
+   "ar": "هو وعيد على إثر وعيد. ونقل أيضا أن الأول في الكافرين والثاني في المؤمنين.",
+   "src": [
+    "B1",
+    "B2"
+   ]
+  },
+  "prayer": {
+   "en": "Let the repetition slow you down, and ask Allah for certainty in your heart.",
+   "ar": "دع التكرار يدعوك إلى التمهل، واسأل الله اليقين في قلبك.",
+   "from": "theme"
+  },
+  "reflection": {
+   "en": "Which reminder do you need to hear more than once?",
+   "ar": "أي تذكير تحتاج أن تسمعه أكثر من مرة؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "then, adding a second warning to the first",
+    "ar": "ثم: حرف عطف، وجاء هنا لوعيد بعد وعيد",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "6": {
+  "theme": {
+   "en": "Allah made the earth level and ready for people, fit for settling, farming, building and travelling.",
+   "ar": "مهد الله الأرض للناس، فصارت صالحة للاستقرار والزرع والبناء والسير.",
+   "src": [
+    "M1",
+    "S2"
+   ]
+  },
+  "note": {
+   "en": "A list of blessings begins here. They are also evidence: the One able to make all this is able to raise the dead.",
+   "ar": "تبدأ هنا سلسلة من النعم، وهي أدلة أيضا: فمن قدر على خلقها قادر على البعث.",
+   "src": [
+    "S1",
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "Where on this earth do you feel most at home?",
+   "ar": "في أي مكان من هذه الأرض تشعر أنك في بيتك؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Take a short walk and notice the ground that carries you.",
+   "ar": "امش قليلا وانتبه إلى الأرض التي تحملك.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "a bed or resting place, made level",
+    "ar": "مهادا: فراشا ممهدا",
+    "src": [
+     "B2",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "7": {
+  "theme": {
+   "en": "The mountains are like pegs that hold the earth, so that it does not shake beneath people.",
+   "ar": "الجبال كالأوتاد تمسك الأرض، فلا تضطرب بالناس.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "Who in your life is like a peg that holds things steady?",
+   "ar": "من في حياتك كالوتد يحفظ لمن حوله ثباتهم؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Send a kind word to someone others lean on.",
+   "ar": "أرسل كلمة طيبة إلى شخص يعتمد عليه من حوله.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "pegs that hold something in place",
+    "ar": "أوتادا: ما يثبت به الشيء",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   }
+  ]
+ },
+ "8": {
+  "theme": {
+   "en": "Allah created people male and female, so that each finds rest in the other.",
+   "ar": "خلق الله الناس ذكورا وإناثا، ليسكن كل منهما إلى الآخر.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir sets this beside a verse on the bond Allah placed between spouses: {{ayah:30:21:10-13}}.",
+   "ar": "يذكر ابن كثير معها آية عما جعله الله بين الزوجين: {{ayah:30:21:10-13}}.",
+   "src": [
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "What small thing makes a home a restful place?",
+   "ar": "ما الشيء الصغير الذي يجعل البيت مكانا للسكينة؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Do one thing that makes life easier for someone at home.",
+   "ar": "افعل شيئا يخفف عن أحد من أهل بيتك.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "kinds, male and female",
+    "ar": "أزواجا: أصنافا، ذكورا وإناثا",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "9": {
+  "theme": {
+   "en": "Sleep is made a pause from activity, so that bodies can rest from their work.",
+   "ar": "جعل الله النوم توقفا عن الحركة والعمل، لترتاح الأبدان.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "One explanation links the word to cutting off. Sleep cuts work short, because work that went on without end would harm the body.",
+   "ar": "مما قيل إن أصل الكلمة من القطع، فالنوم يقطع الأشغال التي لو تمادت لأضرت بالبدن.",
+   "src": [
+    "S1",
+    "B3"
+   ]
+  },
+  "reflection": {
+   "en": "How would your evening change if you saw sleep as a gift?",
+   "ar": "كيف يتغير مساؤك لو رأيت النوم نعمة؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Stop work a little earlier tonight and let your body rest.",
+   "ar": "توقف عن العمل الليلة أبكر قليلا، ودع بدنك يرتاح.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "your sleep",
+    "ar": "نومكم: النوم المعروف",
+    "src": [
+     "M1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "rest, a break from activity",
+    "ar": "سباتا: راحة وانقطاعا عن العمل",
+    "src": [
+     "B1",
+     "B3"
+    ]
+   }
+  ]
+ },
+ "10": {
+  "theme": {
+   "en": "The night is like clothing. Its darkness covers people the way a garment covers the one who wears it.",
+   "ar": "الليل كاللباس، يغطي الناس بظلمته كما يستر الثوب لابسه.",
+   "src": [
+    "N1",
+    "T1"
+   ]
+  },
+  "note": {
+   "en": "This cover has a purpose: in it people come to rest from what they were busy with by day.",
+   "ar": "ولهذا الستر غاية، أن يسكن الناس فيه عما كانوا يعملونه نهارا.",
+   "src": [
+    "T1"
+   ]
+  },
+  "reflection": {
+   "en": "What do you like to set down when night comes?",
+   "ar": "ما الذي تحب أن تضعه عن كتفيك حين يأتي الليل؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "the night",
+    "ar": "الليل: وقت الظلام بعد النهار",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "clothing, a cover",
+    "ar": "لباسا: غطاء يستر كالثوب",
+    "src": [
+     "B1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "11": {
+  "theme": {
+   "en": "The day is made light so that people can go out, earn a living and look after their needs.",
+   "ar": "جعل الله النهار مضيئا لينتشر الناس فيه لكسب معاشهم وقضاء مصالحهم.",
+   "src": [
+    "M1",
+    "T2"
+   ]
+  },
+  "note": {
+   "en": "Earning is described as seeking from Allah's bounty and from the provision He has allotted.",
+   "ar": "وصف طلب الرزق بأنه ابتغاء من فضل الله ومما قسمه للناس.",
+   "src": [
+    "B2",
+    "T2"
+   ]
+  },
+  "reflection": {
+   "en": "How does your work feel when you see it as seeking Allah's bounty?",
+   "ar": "كيف يبدو لك عملك إذا رأيته طلبا لفضل الله؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Before you start work or study, say Bismillah and ask for a good provision.",
+   "ar": "قبل أن تبدأ عملك أو دراستك، قل بسم الله واسأله رزقا طيبا.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "the day, the time of light",
+    "ar": "النهار: وقت الضياء",
+    "src": [
+     "K1",
+     "T2"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "a time for making a living",
+    "ar": "معاشا: وقتا لطلب العيش",
+    "src": [
+     "B1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "12": {
+  "theme": {
+   "en": "Above us Allah built seven heavens, strong and perfectly made, with no cracks in them.",
+   "ar": "بنى الله فوقنا سبع سماوات قوية محكمة، لا شقوق فيها.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Passing nights and days do not wear them out.",
+   "ar": "لا تبليها الليالي والأيام مهما مرت عليها.",
+   "src": [
+    "T3"
+   ]
+  },
+  "reflection": {
+   "en": "Most things we build need repair. What thought does an unworn sky bring you?",
+   "ar": "أكثر ما نبنيه يحتاج إلى إصلاح، فأي خاطر تثيره فيك سماء لا تبلى؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "seven, here the seven heavens",
+    "ar": "سبعا: العدد 7، والمراد السماوات السبع",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "strong and firmly made",
+    "ar": "شدادا: متينة محكمة",
+    "src": [
+     "T3",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "13": {
+  "theme": {
+   "en": "He made the sun a blazing lamp whose light reaches the people of the earth.",
+   "ar": "جعل الله الشمس سراجا متوقدا يصل ضوؤه إلى أهل الأرض.",
+   "src": [
+    "M1",
+    "K1"
+   ]
+  },
+  "note": {
+   "en": "Two gifts meet in this description: light, which creatures cannot do without, and heat, which ripens things and brings other benefits.",
+   "ar": "يجمع الوصف نعمتين: النور الذي لا يستغني عنه الخلق، والحرارة وما فيها من الإنضاج والمنافع.",
+   "src": [
+    "S1",
+    "B4"
+   ]
+  },
+  "reflection": {
+   "en": "What in your day depends on sunlight, from food to mood?",
+   "ar": "ما الذي يعتمد في يومك على ضوء الشمس، من طعامك إلى مزاجك؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Sit in the sunlight for a few minutes and thank Allah for it.",
+   "ar": "اجلس دقائق في ضوء الشمس واشكر الله عليه.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "a lamp, here the sun",
+    "ar": "سراجا: مصباحا، والمراد الشمس",
+    "src": [
+     "M1",
+     "T3"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "blazing, with light and heat",
+    "ar": "وهاجا: متوقدا فيه نور وحرارة",
+    "src": [
+     "B3",
+     "B4"
+    ]
+   }
+  ]
+ },
+ "14": {
+  "theme": {
+   "en": "From the rain clouds He sends down water that pours in plenty.",
+   "ar": "ينزل الله من السحب الممطرة ماء ينصب بكثرة.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Some explain \"al-mu'sirat\" as the winds that press the clouds, others as the clouds themselves. Ibn Kathir finds the clouds clearer.",
+   "ar": "قيل إن المعصرات هي الرياح التي تعصر السحاب، وقيل هي السحاب نفسه، وهو الأظهر عند ابن كثير.",
+   "src": [
+    "B1",
+    "B3",
+    "K5"
+   ]
+  },
+  "reflection": {
+   "en": "What do you remember about the last rain you stood and watched?",
+   "ar": "ماذا تتذكر عن آخر مطر وقفت تتأمله؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Use water with care today, leaving none running for nothing.",
+   "ar": "استعمل الماء اليوم بعناية، ولا تتركه يجري بلا حاجة.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "here, clouds ready to release rain",
+    "ar": "المعصرات: المراد هنا السحب التي حان مطرها",
+    "src": [
+     "M1",
+     "T16"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "pouring down in abundance",
+    "ar": "ثجاجا: منصبا بكثرة",
+    "src": [
+     "B7",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "15": {
+  "theme": {
+   "en": "With that water He brings out grain that people eat and plants that feed their animals.",
+   "ar": "بذلك الماء يخرج الله الحب الذي يأكله الناس، والنبات الذي تأكله الأنعام.",
+   "src": [
+    "B1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di names some of the grains: wheat, barley, corn, rice and others.",
+   "ar": "يعدد السعدي من الحبوب البر والشعير والذرة والأرز وغيرها.",
+   "src": [
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "How many hands and how much rain stood behind the bread you last ate?",
+   "ar": "كم يدا وكم مطرا كان وراء آخر خبز أكلته؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Share a simple meal, or give some grain or bread to someone in need.",
+   "ar": "شارك غيرك وجبة بسيطة، أو أعط محتاجا حبا أو خبزا.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "grain",
+    "ar": "حبا: ما يحصد من الزرع كالقمح والشعير",
+    "src": [
+     "B1",
+     "T2"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "plants",
+    "ar": "نباتا: ما تنبته الأرض",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "16": {
+  "theme": {
+   "en": "The rain also brings out gardens so dense that the branches of their trees wrap into one another.",
+   "ar": "ويخرج بالمطر أيضا بساتين كثيفة تتداخل أغصان أشجارها ويلتف بعضها ببعض.",
+   "src": [
+    "M1",
+    "T7"
+   ]
+  },
+  "note": {
+   "en": "The list of gifts ends with a question it raises: how can the One who gave all this be denied, along with His news of the resurrection?",
+   "ar": "تنتهي النعم إلى سؤال تثيره: كيف يكفر بمن أنعم بها، ويكذب بما أخبر به من البعث؟",
+   "src": [
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "Which of the gifts in these last verses would you miss first?",
+   "ar": "أي النعم المذكورة في الآيات الأخيرة ستفتقدها أولا لو غابت؟",
+   "from": "theme"
+  },
+  "prayer": {
+   "en": "As the list of gifts closes, pause and say Alhamdulillah in your heart.",
+   "ar": "عند ختام هذه النعم، قف لحظة واحمد الله في قلبك.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "gardens, orchards",
+    "ar": "جنات: بساتين",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 1,
+    "en": "dense and intertwined",
+    "ar": "ألفافا: ملتفة مجتمعة",
+    "src": [
+     "M1",
+     "T7"
+    ]
+   }
+  ]
+ },
+ "17": {
+  "theme": {
+   "en": "The Day when Allah decides between all creation has a fixed time, neither delayed nor brought forward.",
+   "ar": "يوم الفصل بين الخلائق له موعد محدد، لا يزاد عليه ولا ينقص منه.",
+   "src": [
+    "M1",
+    "K1"
+   ]
+  },
+  "note": {
+   "en": "The time is set, and no one but Allah knows exactly when it is.",
+   "ar": "الموعد محدد، ولا يعلم وقته على التعيين إلا الله.",
+   "src": [
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "Is there a wrong you have been waiting to see set right?",
+   "ar": "هل هناك ظلم تنتظر أن يرفع ويعود الحق إلى أهله؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "decision, judging between people",
+    "ar": "الفصل: القضاء بين الخلق",
+    "src": [
+     "B1",
+     "T2"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "an appointed time",
+    "ar": "ميقاتا: وقتا محددا",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   }
+  ]
+ },
+ "18": {
+  "theme": {
+   "en": "The angel will blow the Horn a second time, and people will come in crowds for the reckoning.",
+   "ar": "ينفخ الملك في الصور النفخة الثانية، فيأتي الناس جماعات للحساب.",
+   "src": [
+    "M1",
+    "B1"
+   ]
+  },
+  "note": {
+   "en": "One explanation of \"crowds\" is that each community comes with the messenger who was sent to it.",
+   "ar": "مما قيل في معنى الأفواج أن كل أمة تأتي مع الرسول الذي أرسل إليها.",
+   "src": [
+    "T10",
+    "K2"
+   ]
+  },
+  "reflection": {
+   "en": "Whose company would you love to be found in on that day?",
+   "ar": "في صحبة من تحب أن تكون في ذلك اليوم؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Learn one thing about how the Prophet, peace be upon him, treated people.",
+   "ar": "تعلم شيئا واحدا عن معاملة النبي صلى الله عليه وسلم للناس.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "the Horn blown by the angel",
+    "ar": "الصور: القرن الذي ينفخ فيه الملك",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "in groups",
+    "ar": "أفواجا: جماعات",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "19": {
+  "theme": {
+   "en": "The sky will be split open, with gaps like doors, for the angels to come down.",
+   "ar": "تشق السماء فتصير فيها فتوح كالأبواب لنزول الملائكة.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Before this the sky was strong, without a crack. Then it is split and becomes pathways.",
+   "ar": "كانت السماء قبل ذلك شديدة لا صدع فيها، ثم تشقق فتصير طرقا.",
+   "src": [
+    "T2"
+   ]
+  },
+  "reflection": {
+   "en": "What seems unchangeable to you, and what would you see if it changed?",
+   "ar": "ما الذي يبدو لك ثابتا لا يتغير؟ وماذا لو تغير؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "is opened, split",
+    "ar": "فتحت: شقت",
+    "src": [
+     "T2",
+     "S1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "doors, here openings and passages",
+    "ar": "أبوابا: المراد هنا فتوح وطرق",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   }
+  ]
+ },
+ "20": {
+  "theme": {
+   "en": "The mountains will be moved from their places and turned to scattered dust, like a mirage.",
+   "ar": "تسير الجبال من أماكنها حتى تصير هباء متفرقا كالسراب.",
+   "src": [
+    "M1",
+    "T2"
+   ]
+  },
+  "note": {
+   "en": "Someone looking would imagine they are something when they are nothing. After that they vanish completely.",
+   "ar": "يخيل إلى الناظر أنها شيء وليست بشيء، ثم تذهب بعد ذلك كلها فلا يبقى لها أثر.",
+   "src": [
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "What has looked solid from a distance and turned out to be a mirage for you?",
+   "ar": "ما الذي بدا لك متينا من بعيد ثم تبين أنه سراب؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "are moved",
+    "ar": "سيرت: حركت من أماكنها",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "a mirage, seen from afar as water",
+    "ar": "سرابا: ما يظن من بعيد ماء وليس بماء",
+    "src": [
+     "T2",
+     "K1"
+    ]
+   }
+  ]
+ },
+ "21": {
+  "theme": {
+   "en": "Hell lies in wait, prepared for those who transgressed.",
+   "ar": "جهنم مترقبة، أعدها الله للطاغين.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "Some explain the word as \"prepared for them\". Others take it as a path that everyone must cross on the way to Paradise.",
+   "ar": "قيل في معنى الكلمة: معدة لهم. وقيل: هي طريق وممر، فلا يصل أحد إلى الجنة حتى يجتازه.",
+   "src": [
+    "B2",
+    "B1",
+    "K2"
+   ]
+  },
+  "action": {
+   "en": "Ask Allah for protection from the Fire, for yourself and your family.",
+   "ar": "اسأل الله أن يقيك النار أنت وأهلك.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "a place of watching and waiting",
+    "ar": "مرصادا: موضع ترقب ورصد",
+    "src": [
+     "B4",
+     "T2"
+    ]
+   }
+  ]
+ },
+ "22": {
+  "theme": {
+   "en": "It is the place of return for the disbelievers, who went beyond Allah's limits out of arrogance towards their Lord.",
+   "ar": "هي مرجع الكافرين الذين تجاوزوا حدود الله استكبارا على ربهم.",
+   "src": [
+    "T2",
+    "B1"
+   ]
+  },
+  "reflection": {
+   "en": "What helps you keep a soft heart before Allah?",
+   "ar": "ما الذي يعينك على لين القلب بين يدي الله؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "for those who go beyond the limits",
+    "ar": "للطاغين: للمتجاوزين حدود الله",
+    "src": [
+     "T2",
+     "B1"
+    ]
+   },
+   {
+    "w": 1,
+    "en": "a place of return",
+    "ar": "مآبا: مرجعا",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "23": {
+  "theme": {
+   "en": "They stay there for ages that follow one another and do not end.",
+   "ar": "يمكثون فيها أزمنة متعاقبة لا تنقطع.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Scholars gave different lengths for one such age. Al-Hasan said that whenever one ends another begins, so the ages have no count except eternity.",
+   "ar": "اختلفوا في مقدار الحقب الواحد. وقال الحسن: كلما مضى حقب دخل آخر، فليس للأحقاب عدة إلا الخلود.",
+   "src": [
+    "K1",
+    "B4"
+   ]
+  },
+  "prayer": {
+   "en": "You may pause after this verse and ask Allah for His mercy.",
+   "ar": "يمكنك أن تقف بعد هذه الآية وتسأل الله رحمته.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "staying, remaining",
+    "ar": "لابثين: ماكثين",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "ages, long periods of time",
+    "ar": "أحقابا: أزمنة طويلة، جمع حقب",
+    "src": [
+     "K1",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "24": {
+  "theme": {
+   "en": "They find no coolness there to ease the heat, and no drink to quench their thirst.",
+   "ar": "لا يجدون فيها ما يبرد عنهم الحر، ولا شرابا يدفع عطشهم.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "Some explained \"coolness\" here as sleep. Al-Tabari prefers the usual meaning of the word, since Allah's Book is read by what is best known in Arabic.",
+   "ar": "فسر بعضهم البرد هنا بالنوم. ورجح الطبري المعنى المعروف، لأن كتاب الله يفسر على الأغلب من كلام العرب.",
+   "src": [
+    "B1",
+    "T9"
+   ]
+  },
+  "reflection": {
+   "en": "What does a cool drink on a hot day remind you to be thankful for?",
+   "ar": "بم تذكرك شربة باردة في يوم حار من نعم الله؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Offer someone a cold drink of water.",
+   "ar": "قدم لأحدهم شربة ماء بارد.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "coolness",
+    "ar": "بردا: ما يخفف الحر",
+    "src": [
+     "M1",
+     "B3"
+    ]
+   }
+  ]
+ },
+ "25": {
+  "theme": {
+   "en": "All they taste is water of extreme heat and the pus that flows from the people of the Fire.",
+   "ar": "لا يذوقون إلا ماء شديد الحرارة، وما يسيل من صديد أهل النار.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "The second word is explained in more than one way: the discharge that flows there, or a cold so severe that it burns.",
+   "ar": "للكلمة الثانية أكثر من تفسير: فقيل ما يسيل من صديدهم، وقيل برد شديد يحرقهم.",
+   "src": [
+    "B1",
+    "T3",
+    "T14"
+   ]
+  },
+  "action": {
+   "en": "Make a sincere duaa for guidance, for yourself and for someone far from Allah.",
+   "ar": "ادع بصدق بالهداية لنفسك ولمن هو بعيد عن الله.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "very hot water",
+    "ar": "حميما: ماء شديد الحرارة",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "here, the pus of the people of the Fire; or severe cold",
+    "ar": "غساقا: المراد هنا صديد أهل النار، وقيل البرد الشديد",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "26": {
+  "theme": {
+   "en": "This is a repayment that matches the disbelief and wrongdoing they were upon.",
+   "ar": "هذا جزاء موافق لما كانوا عليه من الكفر وسوء العمل.",
+   "src": [
+    "M1",
+    "K1"
+   ]
+  },
+  "note": {
+   "en": "Allah did not wrong them; they wronged themselves.",
+   "ar": "لم يظلمهم الله، بل هم الذين ظلموا أنفسهم.",
+   "src": [
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "How does it affect you to know that Allah wrongs no one?",
+   "ar": "ما أثر أن تعلم أن الله لا يظلم أحدا؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Be exactly fair in one small matter, even if no one is checking.",
+   "ar": "كن منصفا تماما في أمر صغير، ولو لم يراجعك أحد.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "a repayment for deeds",
+    "ar": "جزاء: مقابلا على العمل",
+    "src": [
+     "T1",
+     "B1"
+    ]
+   },
+   {
+    "w": 1,
+    "en": "fitting, matching",
+    "ar": "وفاقا: موافقا",
+    "src": [
+     "B1",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "27": {
+  "theme": {
+   "en": "In this world they had no fear of being called to account, because they did not believe in the resurrection.",
+   "ar": "كانوا في الدنيا لا يخافون الحساب، لأنهم لا يؤمنون بالبعث.",
+   "src": [
+    "M1",
+    "B1"
+   ]
+  },
+  "note": {
+   "en": "Not believing that good and bad are repaid led them to neglect work for the Hereafter.",
+   "ar": "لم يؤمنوا بأن الله يجازي على الخير والشر، فأهملوا العمل للآخرة.",
+   "src": [
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "How does expecting to be asked about something change the way you do it?",
+   "ar": "حين تعلم أنك ستسأل عن عمل، كيف يتغير أداؤك له؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Before bed, look back over your day for two minutes, kindly and honestly.",
+   "ar": "راجع يومك دقيقتين قبل النوم، بصدق ورفق.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "here, they feared",
+    "ar": "يرجون: المراد هنا يخافون",
+    "src": [
+     "M1",
+     "T6"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "a reckoning, being called to account",
+    "ar": "حسابا: محاسبة على العمل",
+    "src": [
+     "B1"
+    ]
+   }
+  ]
+ },
+ "28": {
+  "theme": {
+   "en": "They openly rejected the verses Allah sent down, and were stubborn when clear proofs reached them.",
+   "ar": "كذبوا بآيات الله تكذيبا صريحا، وعاندوا البينات لما جاءتهم.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "What helps you stay open when a clear proof goes against your opinion?",
+   "ar": "ما الذي يعينك على قبول الدليل الواضح إذا خالف رأيك؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "If someone shows you that you were mistaken, thank them and correct it.",
+   "ar": "إذا بين لك أحد خطأ، فاشكره وصححه.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "Our signs, the proofs Allah sent down",
+    "ar": "آياتنا: الحجج والأدلة التي أنزلها الله",
+    "src": [
+     "K1",
+     "T2"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "denial, calling something false",
+    "ar": "كذابا: تكذيبا",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "29": {
+  "theme": {
+   "en": "Every deed, small or large, good or bad, has been counted and written down.",
+   "ar": "كل عمل، صغيرا كان أو كبيرا، خيرا أو شرا، محصى مكتوب.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "No one is punished for something they did not do, and not an atom's weight of anyone's deeds is lost or forgotten.",
+   "ar": "لا يعذب أحد بذنب لم يعمله، ولا يضيع من عمل أحد مثقال ذرة ولا ينسى.",
+   "src": [
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "Which kindness of yours went unnoticed, and are you glad it is written?",
+   "ar": "أي معروف صنعته ولم ينتبه إليه أحد، ويسرك أنه مكتوب؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Do a good deed and tell nobody about it.",
+   "ar": "اعمل عملا صالحا ولا تخبر به أحدا.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "We have counted and recorded it",
+    "ar": "أحصيناه: عددناه وضبطناه",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   }
+  ]
+ },
+ "30": {
+  "theme": {
+   "en": "They will be told to taste the punishment, and that it will only be increased for them, not lightened.",
+   "ar": "يقال لهم: ذوقوا العذاب، فلن يخفف عنكم بل يزاد عليه.",
+   "src": [
+    "M1",
+    "T2"
+   ]
+  },
+  "note": {
+   "en": "A report from Abdullah ibn Amr says no verse is harder on the people of the Fire. Al-Sa'di follows his comment with a prayer that Allah protect us from it.",
+   "ar": "روي عن عبد الله بن عمرو أنه لم ينزل على أهل النار آية أشد من هذه. وأتبع السعدي ذلك بالدعاء أن يجيرنا الله منها.",
+   "src": [
+    "K2",
+    "S2"
+   ]
+  },
+  "prayer": {
+   "en": "Here you may ask Allah inwardly to protect you, then read on to the verses of hope.",
+   "ar": "لك أن تسأل الله هنا في سرك أن يجيرك، ثم تابع إلى آيات الرجاء.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "so taste, experience",
+    "ar": "ذوقوا: جربوا وأحسوا",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "We increase you",
+    "ar": "نزيدكم: نضيف إلى ما عندكم",
+    "src": [
+     "M1"
+    ]
+   }
+  ]
+ },
+ "31": {
+  "theme": {
+   "en": "Now the other side: those mindful of Allah have success, saved from the Fire and brought to Paradise.",
+   "ar": "ثم يأتي الوجه الآخر: للمتقين فوز بالجنة ونجاة من النار.",
+   "src": [
+    "M1",
+    "B1"
+   ]
+  },
+  "note": {
+   "en": "Taqwa is described here in simple terms: holding to obedience and keeping away from disobedience, to be safe from Allah's anger.",
+   "ar": "وصفت التقوى هنا وصفا قريبا: التمسك بطاعة الله والكف عن معصيته، اتقاء لسخطه.",
+   "src": [
+    "S1",
+    "T1"
+   ]
+  },
+  "reflection": {
+   "en": "How does success look to you when it is measured this way?",
+   "ar": "كيف يبدو لك النجاح إذا قيس بهذا المقياس؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Choose one act of obedience you find easy, and do it with full attention.",
+   "ar": "اختر طاعة تسهل عليك، وأدها بحضور قلب.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "for those mindful of Allah",
+    "ar": "للمتقين: للذين يطيعون ربهم ويتقون سخطه",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "success and safety, or its place",
+    "ar": "مفازا: فوزا ونجاة، أو مكان الفوز",
+    "src": [
+     "B1",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "32": {
+  "theme": {
+   "en": "In that place of success are gardens full of fruit trees, and grapevines.",
+   "ar": "في دار الفوز هذه بساتين فيها أصناف الأشجار المثمرة، وأعناب.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "Grapes are named on their own, for their excellence and how plentiful they are in those gardens.",
+   "ar": "خص العنب بالذكر لشرفه وكثرته في تلك البساتين.",
+   "src": [
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "Which garden or green place has stayed in your memory?",
+   "ar": "أي بستان أو مكان أخضر بقي في ذاكرتك؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Give fruit to a neighbour or someone in your family.",
+   "ar": "أهد شيئا من الفاكهة إلى جار أو قريب.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "walled gardens full of trees",
+    "ar": "حدائق: بساتين محاطة ذات أشجار",
+    "src": [
+     "T4",
+     "S1"
+    ]
+   },
+   {
+    "w": 1,
+    "en": "grapes, grapevines",
+    "ar": "أعنابا: كروم العنب",
+    "src": [
+     "M1",
+     "T7"
+    ]
+   }
+  ]
+ },
+ "33": {
+  "theme": {
+   "en": "They will have wives there in the freshness of youth, all of the same age.",
+   "ar": "لهم فيها زوجات في نضارة الشباب، على سن واحدة.",
+   "src": [
+    "S1",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di remarks that companions of one age are usually close and spend their time together in harmony.",
+   "ar": "يذكر السعدي أن من عادة المتقاربات في السن أن يكن متآلفات متعاشرات.",
+   "src": [
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "What makes companionship warm and easy between people?",
+   "ar": "ما الذي يجعل العشرة بين الناس دافئة سهلة؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Call a friend you grew up with.",
+   "ar": "اتصل بصديق نشأت معه.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "equal in age",
+    "ar": "أترابا: مستويات في السن",
+    "src": [
+     "B1",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "34": {
+  "theme": {
+   "en": "They will have a full cup of the wine of Paradise, a delight to those who drink it.",
+   "ar": "لهم كأس مملوءة من خمر الجنة، يلتذ بها من يشربها.",
+   "src": [
+    "M1",
+    "N3",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "The cup is described as full to the brim. The word is also explained as cups that keep coming one after another, or as a clear drink.",
+   "ar": "فسرت الكلمة بأنها كأس مملوءة إلى حافتها. وقيل أيضا: هي كؤوس متتابعة يلي بعضها بعضا، وقيل: صافية.",
+   "src": [
+    "B1",
+    "B2",
+    "B3"
+   ]
+  },
+  "reflection": {
+   "en": "What blessing has reached you in full, more than you expected?",
+   "ar": "أي نعمة وصلتك كاملة، أكثر مما توقعت؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "and a cup, here of drink",
+    "ar": "كأسا: إناء فيه الشراب",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 1,
+    "en": "full to the brim",
+    "ar": "دهاقا: مملوءة",
+    "src": [
+     "B1",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "35": {
+  "theme": {
+   "en": "In Paradise they hear no empty talk and no lies, and no one there calls another a liar.",
+   "ar": "لا يسمعون في الجنة كلاما باطلا ولا كذبا، ولا يتهم بعضهم بعضا بالكذب.",
+   "src": [
+    "M1",
+    "B1"
+   ]
+  },
+  "similar": {
+   "en": "Al-Sa'di explains this with another verse, where what is heard is only peace: {{ayah:56:26:0-3}}.",
+   "ar": "يستشهد السعدي بآية أخرى، ليس فيها إلا السلام: {{ayah:56:26:0-3}}.",
+   "src": [
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "How would a day without a single false word feel?",
+   "ar": "كيف يكون يوم لا تسمع فيه كلمة باطلة؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Bring a little of this into your home: one conversation with no gossip and no exaggeration.",
+   "ar": "أدخل شيئا من هذا إلى بيتك: جلسة كلام بلا غيبة ولا مبالغة.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "empty, useless talk",
+    "ar": "لغوا: كلاما باطلا لا فائدة فيه",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "lying, or calling one another liars",
+    "ar": "كذابا: كذبا أو تكذيبا",
+    "src": [
+     "B1",
+     "B2"
+    ]
+   }
+  ]
+ },
+ "36": {
+  "theme": {
+   "en": "All this is a repayment from your Lord and a gift from His grace, ample and enough.",
+   "ar": "كل ذلك جزاء من ربك وعطاء من فضله، واف كاف.",
+   "src": [
+    "M1",
+    "K1"
+   ]
+  },
+  "note": {
+   "en": "The word for \"ample\" is related to the phrase Hasbi Allah, Allah is enough for me. It is a repayment, yet the reward is multiplied, so it is also a gift.",
+   "ar": "الكلمة هنا من باب قولنا حسبي الله، أي الله كافي. وهو جزاء، غير أن الأجر يضاعف فيه، فهو عطاء أيضا.",
+   "src": [
+    "K2",
+    "T3"
+   ]
+  },
+  "reflection": {
+   "en": "Where in your life could you say, with calm, that Allah is enough?",
+   "ar": "في أي جانب من حياتك تستطيع أن تقول مطمئنا: الله يكفيني؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Give someone a little more than you owe them.",
+   "ar": "أعط أحدا أكثر قليلا مما له عليك.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "a gift",
+    "ar": "عطاء: ما يعطى تفضلا",
+    "src": [
+     "T2",
+     "B1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "here, ample and sufficient",
+    "ar": "حسابا: المراد هنا كافيا وافيا",
+    "src": [
+     "B1",
+     "K1"
+    ]
+   }
+  ]
+ },
+ "37": {
+  "theme": {
+   "en": "The Giver is Lord of the heavens and the earth and all between, the Most Merciful. No one can address Him then without His permission.",
+   "ar": "هو رب السماوات والأرض وما بينهما، الرحمن، ولا يقدر أحد يومئذ أن يخاطبه إلا بإذنه.",
+   "src": [
+    "M1",
+    "K2"
+   ]
+  },
+  "note": {
+   "en": "His mercy and His greatness stand side by side: the name of the One whose mercy covers everything, then a day when all creation is silent.",
+   "ar": "تقترن الرحمة هنا بالعظمة: اسم الرحمن الذي وسعت رحمته كل شيء، ثم يوم يسكت فيه الخلق جميعا.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  "reflection": {
+   "en": "The door of duaa is open to you now. What would you like to say to your Lord?",
+   "ar": "باب الدعاء مفتوح لك الآن، فماذا تحب أن تقول لربك؟",
+   "from": "theme"
+  },
+  "prayer": {
+   "en": "Let the name Ar-Rahman settle in your heart as you recite it.",
+   "ar": "استحضر معنى اسم الرحمن في قلبك وأنت تقرؤه.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 5,
+    "en": "the One whose mercy covers everything",
+    "ar": "الرحمن: الذي وسعت رحمته كل شيء",
+    "src": [
+     "S2",
+     "K1"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "speaking, addressing Him",
+    "ar": "خطابا: مخاطبة وكلاما",
+    "src": [
+     "K2",
+     "B3"
+    ]
+   }
+  ]
+ },
+ "38": {
+  "theme": {
+   "en": "The Spirit and the angels will stand in rows. No one speaks except one the Most Merciful permits and who says what is right.",
+   "ar": "يقوم الروح والملائكة صفوفا، ولا يتكلم أحد إلا بإذن من الرحمن، وبشرط أن يكون قوله صوابا.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "Who the Spirit is here is disputed: Gabriel, a mighty angel, or human beings, among other views. Ibn Kathir leans to human beings, and notes that al-Tabari did not settle on any of them.",
+   "ar": "اختلف في المراد بالروح هنا: فقيل جبريل، وقيل ملك عظيم، وقيل بنو آدم، وقيل غير ذلك. ومال ابن كثير إلى أنهم بنو آدم، وذكر أن الطبري لم يقطع بشيء منها.",
+   "src": [
+    "K6",
+    "K11",
+    "K3",
+    "K12",
+    "K13"
+   ]
+  },
+  "reflection": {
+   "en": "What would change if you asked of your words first: is this right?",
+   "ar": "ماذا يتغير لو سألت نفسك قبل الكلام: أهذا صواب؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "In one conversation, wait a moment before you answer.",
+   "ar": "تمهل لحظة قبل أن تجيب في حوار واحد.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "in rows",
+    "ar": "صفا: مصطفين",
+    "src": [
+     "M1",
+     "S2"
+    ]
+   },
+   {
+    "w": 13,
+    "en": "what is right and true",
+    "ar": "صوابا: قولا سديدا حقا",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "39": {
+  "theme": {
+   "en": "That Day is certain to come. Whoever wishes can take a way back to their Lord through faith and good deeds.",
+   "ar": "ذلك اليوم واقع لا شك فيه، فمن شاء جعل له إلى ربه مرجعا بالإيمان والعمل الصالح.",
+   "src": [
+    "M1",
+    "T5"
+   ]
+  },
+  "note": {
+   "en": "The choice comes after both hope and warning, good news and caution.",
+   "ar": "جاء هذا الاختيار بعد الترغيب والترهيب، والبشارة والإنذار.",
+   "src": [
+    "S2"
+   ]
+  },
+  "reflection": {
+   "en": "The way is open. What would be your next small step on it?",
+   "ar": "الطريق مفتوح، فما خطوتك الصغيرة التالية فيه؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Return to one good habit you once had, starting small.",
+   "ar": "عد إلى عادة طيبة كانت لك، وابدأ بالقليل.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "true, certain to happen",
+    "ar": "الحق: الواقع لا شك فيه",
+    "src": [
+     "B1",
+     "T3"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "a return, a way back",
+    "ar": "مآبا: مرجعا وطريقا",
+    "src": [
+     "B1",
+     "K1"
+    ]
+   }
+  ]
+ },
+ "40": {
+  "theme": {
+   "en": "A warning of a punishment that is near: a day when each person sees what they did, and the disbeliever wishes he were dust.",
+   "ar": "هذا إنذار بعذاب قريب، يوم يرى كل إنسان ما قدم من عمل، ويتمنى الكافر لو كان ترابا.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "It is called near because everything that is coming is near.",
+   "ar": "وصف بأنه قريب لأن كل ما هو آت قريب.",
+   "src": [
+    "B1",
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "What would you be glad to find among the things your hands sent ahead?",
+   "ar": "ما الذي يسرك أن تجده فيما قدمت يداك؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Use your hands for one good thing: help, write, carry, or give.",
+   "ar": "استعمل يديك في خير: ساعد، أو اكتب، أو احمل، أو أعط.",
+   "from": "theme"
+  },
+  "prayer": {
+   "en": "When the surah ends, ask Allah to accept the good you have done and forgive the rest.",
+   "ar": "إذا ختمت السورة، فاسأل الله أن يقبل ما أحسنت ويغفر ما سواه.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "We have warned you",
+    "ar": "أنذرناكم: حذرناكم",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "sent ahead, did beforehand",
+    "ar": "قدمت: عملت من قبل",
+    "src": [
+     "M1",
+     "B2"
+    ]
+   }
+  ]
+ }
+}

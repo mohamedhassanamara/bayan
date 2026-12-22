@@ -1,0 +1,348 @@
+{
+ "1": {
+  "theme": {
+   "en": "On the Day of Resurrection the earth will be shaken with a violent shaking, until what stands on it falls.",
+   "ar": "ترج الأرض يوم القيامة رجا شديدا حتى يسقط ما عليها.",
+   "src": [
+    "M1",
+    "S3"
+   ]
+  },
+  "note": {
+   "en": "Its mountains will be crushed and its hills levelled, until it becomes a flat plain.",
+   "ar": "تندك جبالها وتسوى تلالها، حتى تصير أرضا مستوية.",
+   "src": [
+    "S3"
+   ]
+  },
+  "reflection": {
+   "en": "The ground feels like the steadiest thing we have. What gives you steadiness beyond it?",
+   "ar": "الأرض أثبت ما نعرف، فما الذي يمنحك ثباتا أبعد منها؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "is shaken violently",
+    "ar": "زلزلت: حركت حركة شديدة",
+    "src": [
+     "M1",
+     "B3"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "its shaking",
+    "ar": "زلزالها: تحريكها ورجها",
+    "src": [
+     "B3",
+     "T3"
+    ]
+   }
+  ]
+ },
+ "2": {
+  "theme": {
+   "en": "The earth will bring out what is inside it, the dead and the treasures.",
+   "ar": "تخرج الأرض ما في بطنها من الموتى والكنوز.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "similar": {
+   "en": "A verse with the same meaning says that the earth will throw out what is in it and become empty, {{ayah:84:4:0-3}}.",
+   "ar": "ومثلها في المعنى قوله تعالى عن الأرض {{ayah:84:4:0-3}}، أي أخرجت ما في جوفها حتى خلت منه.",
+   "src": [
+    "K3"
+   ]
+  },
+  "reflection": {
+   "en": "What have you stored away that could do some good now?",
+   "ar": "ما الذي تدخره ويمكن أن ينفع أحدا الآن؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Take one useful thing out of storage and give it to someone.",
+   "ar": "أخرج شيئا نافعا مما خزنته، وأعطه لمن يستفيد منه.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "its burdens, the dead and treasures in it",
+    "ar": "أثقالها: ما في بطنها من الموتى والكنوز",
+    "src": [
+     "S1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "3": {
+  "theme": {
+   "en": "People will ask in bewilderment, \"What is wrong with the earth?\" It used to be still beneath them, and now it shakes.",
+   "ar": "يتساءل الإنسان متحيرا عن شأن الأرض، فقد كانت ساكنة تحته وصارت تضطرب.",
+   "src": [
+    "M1",
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "When something familiar suddenly changes, where does your heart turn first?",
+   "ar": "حين يتغير فجأة أمر ألفته، إلى أين يتجه قلبك أولا؟",
+   "from": "theme"
+  },
+  "prayer": {
+   "en": "Let your voice carry the question in this verse, then listen for the answer that follows.",
+   "ar": "اقرأ الآية بنبرة السؤال، ثم انتبه للجواب الذي يليها.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "the human being, people",
+    "ar": "الإنسان: المراد الناس",
+    "src": [
+     "T2",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "4": {
+  "theme": {
+   "en": "On that day the earth will tell what was done on it, both good and bad.",
+   "ar": "تخبر الأرض في ذلك اليوم بما عمل عليها من خير وشر.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "The earth is one of the witnesses that will testify to what people did on its surface.",
+   "ar": "الأرض من جملة الشهود الذين يشهدون على الناس بما عملوا على ظهرها.",
+   "src": [
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "Which place on earth would have something good to say about you?",
+   "ar": "أي مكان على الأرض تظن أن عنده خبرا طيبا عنك؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Leave a good trace in a place you pass through: pick up litter or clear something from the path.",
+   "ar": "اترك أثرا طيبا في مكان تمر به: ارفع ما ألقي فيه، أو أزل ما يؤذي من الطريق.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "it tells",
+    "ar": "تحدث: تخبر",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "its news, what was done on it",
+    "ar": "أخبارها: ما عمل على ظهرها",
+    "src": [
+     "B1",
+     "K1"
+    ]
+   }
+  ]
+ },
+ "5": {
+  "theme": {
+   "en": "The earth will speak because Allah commanded it to, and it does not disobey Him.",
+   "ar": "تخبر الأرض بذلك لأن الله أمرها به، وهي لا تعصي أمره.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "Is there an instruction from Allah that you find easy and pleasant to follow?",
+   "ar": "هل من أمر من أوامر الله تجد في طاعته سهولة وراحة؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Take a short walk and notice the earth, the trees and the sky as things under Allah's command.",
+   "ar": "امش قليلا وتأمل الأرض والشجر والسماء، وكلها تحت أمر الله.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "inspired; here, commanded",
+    "ar": "أوحى: أعلم، والمراد هنا أمر",
+    "src": [
+     "B1",
+     "K4"
+    ]
+   }
+  ]
+ },
+ "6": {
+  "theme": {
+   "en": "On that day people will leave the place of reckoning in separate groups, to be shown the deeds they did.",
+   "ar": "ينصرف الناس يومئذ من موقف الحساب جماعات متفرقة، ليروا ما عملوه في الدنيا.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Abbas explained that they will see the repayment for their deeds. Some go to the right, to Paradise, and some to the left, to the Fire.",
+   "ar": "قال ابن عباس: ليروا جزاء أعمالهم، فمنهم من يؤخذ به ذات اليمين إلى الجنة، ومنهم من يؤخذ به ذات الشمال إلى النار.",
+   "src": [
+    "B3",
+    "B1"
+   ]
+  },
+  "reflection": {
+   "en": "Which of your deeds would you be happy to see again?",
+   "ar": "أي أعمالك يسعدك أن تراه مرة أخرى؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Do something today that you would be glad to be shown later.",
+   "ar": "اعمل اليوم شيئا يسرك أن يعرض عليك فيما بعد.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "will leave, go back",
+    "ar": "يصدر: يرجع وينصرف",
+    "src": [
+     "B1",
+     "N1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "in separate groups",
+    "ar": "أشتاتا: متفرقين",
+    "src": [
+     "S1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "7": {
+  "theme": {
+   "en": "Whoever does good, even the weight of a tiny ant, will see it and its reward.",
+   "ar": "من عمل خيرا ولو بوزن نملة صغيرة رآه ورأى ثوابه.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "If something this tiny is seen and repaid, then whatever is larger will certainly be.",
+   "ar": "إذا كان أحقر الأشياء يرى ويجازى عليه، فما كان أكبر منه أولى بذلك.",
+   "src": [
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "What tiny kindness did someone show you that you have not forgotten?",
+   "ar": "أي لطف صغير صنعه معك أحد ولم تنسه؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Do a kindness so small that you would normally skip it.",
+   "ar": "اصنع معروفا صغيرا كنت تتجاوزه عادة لصغره.",
+   "from": "theme"
+  },
+  "prayer": {
+   "en": "Give one short part of your prayer, such as a single tasbih, your full attention.",
+   "ar": "أعط جزءا قصيرا من صلاتك، كتسبيحة واحدة، انتباهك كله.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "the weight of",
+    "ar": "مثقال: وزن",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "a tiny ant",
+    "ar": "ذرة: نملة صغيرة",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "good",
+    "ar": "خيرا: عملا صالحا",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   }
+  ]
+ },
+ "8": {
+  "theme": {
+   "en": "The same holds for evil: a wrong as light as a tiny ant will be seen by the one who did it, and its punishment too.",
+   "ar": "وكذلك الشر، فمن فعل منه أقل القليل، ولو كان في وزن نملة، فسيراه ويرى عقابه.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Abbas said that everyone will be shown their deeds. Allah will forgive the believer's bad deeds and reward him for the good. The disbeliever's good deeds will be rejected, and he will be punished for the bad.",
+   "ar": "قال ابن عباس: كل إنسان يريه الله عمله، فأما المؤمن فيغفر الله سيئاته ويثيبه بحسناته، وأما الكافر فترد حسناته ويعذب بسيئاته.",
+   "src": [
+    "B2",
+    "T6"
+   ]
+  },
+  "reflection": {
+   "en": "What does it mean to you that Allah forgives the believer's bad deeds?",
+   "ar": "ماذا يعني لك أن الله يغفر سيئات المؤمن؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Put right one small thing you have let pass, such as a late reply or an unkept promise.",
+   "ar": "أصلح أمرا صغيرا أهملته، كرد تأخر أو وعد لم تف به.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "evil, wrong",
+    "ar": "شرا: عملا سيئا",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "will see it",
+    "ar": "يره: يشاهده",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ }
+}

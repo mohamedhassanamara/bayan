@@ -1,0 +1,80 @@
+{
+ "1.theme.-1a7f9772a31c257d": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "1.note.-60d7692472232187": {
+  "verdict": "supported",
+  "id": "T8"
+ },
+ "1.reflection.-5add65720514c28b": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "1.action.-105e3c641ee88b8c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "1.similar.-ee5d24db6e759f4": {
+  "verdict": "supported",
+  "id": "K12",
+  "why": "Optional: \"The Companions\" is clearer as \"the Prophet's Companions\"."
+ },
+ "1.vocab0.-62a583b49567947e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "2.theme.-41089ecee79777d3": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "2.note.2ae7af3d525877c8": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "2.reflection.-3c854dbf6594d8d1": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "2.vocab1.295caa71190ef1ef": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "2.vocab3.-1006165ac90f4ffd": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "3.theme.-1a41ea368072d13c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "3.note.-6aa33e40f1eee17a": {
+  "verdict": "supported",
+  "id": "S6"
+ },
+ "3.reflection.-78f07cf3f400c9a4": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "3.action.2bfca57d3773c57c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "3.prayer.261e81378366d7a1": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "3.vocab5.56092818732f882d": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "3.vocab6.-7d962c4b52adada5": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "3.vocab8.0c239a73d8f44d76": {
+  "verdict": "partly",
+  "id": "S5",
+  "why": "English gives the plain word \"to patience\"; the Arabic narrows it to \"steadiness in obeying Allah\", although the cited S5 also includes patience in leaving sin and in hardship. Fix: \"بالصبر: بالثبات والتحمل، على الطاعة وعن المعصية وعند البلاء\", or simply \"بالثبات والتحمل\"."
+ }
+}

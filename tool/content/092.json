@@ -1,0 +1,1002 @@
+{
+ "1": {
+  "theme": {
+   "en": "Allah swears by the night when it covers the earth with its darkness.",
+   "ar": "يقسم الله بالليل حين يغطي الأرض بظلامه.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Night and day are the time in which people do their many different deeds. When night covers them, they return to their homes and rest from their labour.",
+   "ar": "الليل والنهار زمن تقع فيه أعمال الناس على اختلافها، فإذا عمهم الليل أوى كل إلى مسكنه واستراح من تعبه.",
+   "src": [
+    "S3"
+   ]
+  },
+  "reflection": {
+   "en": "When you come home at the end of a day, which part of it are you glad to have lived?",
+   "ar": "حين تعود إلى بيتك في آخر النهار، أي ساعة منه تسعد بأنك عشتها؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Give your body its rest tonight, and thank Allah for the night as you lie down.",
+   "ar": "أعط جسدك حقه من الراحة الليلة، واشكر الله على نعمة الليل وأنت تستعد للنوم.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "covers",
+    "ar": "يغشى: يغطي",
+    "src": [
+     "M1",
+     "S3"
+    ]
+   }
+  ]
+ },
+ "2": {
+  "theme": {
+   "en": "And He swears by the day when it appears, bright and clear, out of the darkness.",
+   "ar": "ويقسم بالنهار إذا ظهر وانكشف بضيائه من ظلام الليل.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Qatadah held that Allah swears by things because of their great standing with Him. In daylight people see their way and go out to their needs.",
+   "ar": "يرى قتادة أن الله يقسم بالشيء لعظم شأنه عنده. وبنور النهار يستضيء الناس وينتشرون في مصالحهم.",
+   "src": [
+    "T2",
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "What became clear to you only after some time had passed?",
+   "ar": "ما الأمر الذي لم يتضح لك إلا بعد مرور الوقت؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Look at one ordinary thing in full daylight for a minute: a leaf, a face, the sky.",
+   "ar": "تأمل شيئا مألوفا في ضوء النهار دقيقة: ورقة شجر أو وجها أو السماء.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "appeared clearly",
+    "ar": "تجلى: ظهر وانكشف",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "3": {
+  "theme": {
+   "en": "And He swears by His creating of the male and the female.",
+   "ar": "ويقسم بخلقه الذكر والأنثى.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "The wording can be read in two ways: as an oath by the act of creating them, or as an oath by the Creator Himself.",
+   "ar": "يحتمل اللفظ وجهين: أن يكون القسم بخلق الذكر والأنثى، أو أن يكون بالخالق نفسه سبحانه.",
+   "src": [
+    "S1",
+    "T3",
+    "T4"
+   ]
+  },
+  "reflection": {
+   "en": "Whose way of seeing things, different from yours, has made your life richer?",
+   "ar": "من الذي أغنت حياتك نظرته إلى الأمور، مع أنها تختلف عن نظرتك؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Do something kind for your mother, father, wife, husband, brother or sister.",
+   "ar": "قدم شيئا لطيفا لأمك أو أبيك أو زوجك أو أخيك أو أختك.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "the male",
+    "ar": "الذكر: خلاف الأنثى",
+    "src": [
+     "M1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "the female",
+    "ar": "الأنثى: خلاف الذكر",
+    "src": [
+     "M1"
+    ]
+   }
+  ]
+ },
+ "4": {
+  "theme": {
+   "en": "This is what the oaths affirm: people's efforts differ. Some do good, which leads to Paradise, and some do evil, which leads to the Fire.",
+   "ar": "هذا ما أقسم الله عليه: أن أعمال الناس مختلفة، فمنها حسنات تؤدي إلى الجنة، ومنها سيئات تؤدي إلى النار.",
+   "src": [
+    "M1",
+    "B1"
+   ]
+  },
+  "note": {
+   "en": "The oaths were by opposites, night and day, male and female. What they affirm is a pair of opposites too: those who do good and those who do evil.",
+   "ar": "كان القسم بأشياء متقابلة: الليل والنهار، والذكر والأنثى، فجاء المقسم عليه متقابلا أيضا: فاعل خير وفاعل شر.",
+   "src": [
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "What are most of your efforts going toward these days, and are you happy with that?",
+   "ar": "إلى أين يذهب معظم سعيك هذه الأيام؟ وهل أنت راض عن ذلك؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Before one task, ask yourself whom it is for, and let the answer guide how you do it.",
+   "ar": "قبل عمل واحد، اسأل نفسك: لمن أعمله؟ ودع الجواب يوجه طريقتك فيه.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "your effort, your deeds",
+    "ar": "سعيكم: عملكم",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "varied, different",
+    "ar": "شتى: مختلف متفرق",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "5": {
+  "theme": {
+   "en": "The first kind of person gives what Allah has told them to give, and is mindful of Him by avoiding what He forbade.",
+   "ar": "الصنف الأول: من أعطى ما أمره الله بإعطائه، واتقى الله باجتناب ما نهى عنه.",
+   "src": [
+    "M1",
+    "K1"
+   ]
+  },
+  "note": {
+   "en": "One passage takes giving broadly: wealth given in zakah and charity, and also worship with the body, such as prayer and fasting.",
+   "ar": "في أحد التفاسير أن العطاء هنا واسع: يشمل المال في الزكاة والصدقة، ويشمل عبادات البدن كالصلاة والصوم.",
+   "src": [
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "Besides money, what do you have that you could give to others gladly?",
+   "ar": "غير المال، ما الذي عندك وتستطيع أن تعطيه لغيرك بطيب نفس؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Put aside something to give this week, before the money finds another use.",
+   "ar": "خصص هذا الأسبوع مبلغا للعطاء قبل أن تصرفه في غيره.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "gave",
+    "ar": "أعطى: بذل وأنفق",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "was mindful of Allah, avoiding what He forbade",
+    "ar": "اتقى: اجتنب ما نهى الله عنه",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "6": {
+  "theme": {
+   "en": "And they believe in what Allah has promised: that He will replace what they give.",
+   "ar": "ويصدق بما وعده الله به، وهو أن يخلف عليه ما أنفقه.",
+   "src": [
+    "M1",
+    "T1"
+   ]
+  },
+  "note": {
+   "en": "What is \"the best\"? Some said it is the words \"there is no god but Allah\", some said Paradise, and some said that Allah will replace what is spent.",
+   "ar": "ما المراد بالحسنى؟ قيل: كلمة التوحيد \"لا إله إلا الله\"، وقيل: الجنة، وقيل: الخلف من الله على ما أنفق.",
+   "src": [
+    "B1",
+    "B2",
+    "B3"
+   ]
+  },
+  "reflection": {
+   "en": "Have you ever given something away and found that you did not miss it? What was that like?",
+   "ar": "هل أعطيت شيئا يوما ثم وجدت أنك لم تفتقده؟ كيف كان ذلك؟",
+   "from": "theme"
+  },
+  "prayer": {
+   "en": "As you recite, bring to mind one promise of Allah that you hold on to.",
+   "ar": "وأنت تقرأ، استحضر وعدا من وعود الله تتمسك به.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "believed it to be true",
+    "ar": "صدق: آمن وأيقن",
+    "src": [
+     "M1",
+     "B3"
+    ]
+   },
+   {
+    "w": 1,
+    "en": "the best, here Allah's promised return in one view",
+    "ar": "الحسنى: الأحسن، والمراد هنا في أحد الأقوال ما وعد الله به من الخلف",
+    "src": [
+     "M1",
+     "T18"
+    ]
+   }
+  ]
+ },
+ "7": {
+  "theme": {
+   "en": "Allah will make good deeds and giving easy for them, and ease their affairs.",
+   "ar": "سييسر الله له العمل الصالح والإنفاق في سبيله، ويسهل عليه أمره.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "Some early scholars said: part of the reward of a good deed is another good deed after it. Another explanation is that \"the easy way\" means Paradise.",
+   "ar": "قال بعض السلف: من ثواب الحسنة الحسنة بعدها. وقيل: المراد باليسرى الجنة.",
+   "src": [
+    "K2"
+   ]
+  },
+  "similar": {
+   "en": "Asked why anyone should work if all is decreed, the Prophet, peace be upon him, said: \"Work, for each is made ready for what he was created for.\" Then he recited these verses.",
+   "ar": "لما سئل النبي صلى الله عليه وسلم عن فائدة العمل مع أن الأمر مقدر، قال: \"اعملوا فكل ميسر لما خلق له\"، ثم قرأ هذه الآيات.",
+   "src": [
+    "K4",
+    "K6",
+    "K7"
+   ]
+  },
+  "reflection": {
+   "en": "Which good deed has become easier for you with time? What was the first step like?",
+   "ar": "أي عمل صالح صار أسهل عليك مع الوقت؟ وكيف كانت الخطوة الأولى؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "After one good deed, follow it straight away with a second, small one.",
+   "ar": "بعد أن تفعل خيرا، أتبعه مباشرة بخير آخر صغير.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "We will make it easy for him",
+    "ar": "سنيسره: سنسهل له ونهيئه",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 1,
+    "en": "the easier way, doing what pleases Allah",
+    "ar": "اليسرى: الحال اليسيرة، وهي العمل بما يرضي الله",
+    "src": [
+     "B1",
+     "T3"
+    ]
+   }
+  ]
+ },
+ "8": {
+  "theme": {
+   "en": "The other kind of person holds back the wealth they should give, and thinks they have no need of Allah.",
+   "ar": "الصنف الآخر: من بخل بماله فلم يبذله فيما يجب عليه، واستغنى عن الله.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "Feeling free of need shows itself here in not asking: they do not ask Allah for His favour, or long for His reward.",
+   "ar": "يظهر هذا الاستغناء في ترك الطلب: فلا يسأل الله من فضله، ولا يرغب في ثوابه.",
+   "src": [
+    "M1",
+    "B1"
+   ]
+  },
+  "reflection": {
+   "en": "What small everyday matter could you begin asking Allah about?",
+   "ar": "أي أمر صغير من أمور يومك يمكن أن تبدأ بسؤال الله فيه؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Lend or give something useful that has been sitting unused at home.",
+   "ar": "أعر أو أهد شيئا نافعا في بيتك لم يعد أحد يستعمله.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "withheld, was miserly",
+    "ar": "بخل: منع ما عنده ولم يبذله",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "considered himself in no need",
+    "ar": "استغنى: رأى نفسه غير محتاج",
+    "src": [
+     "M1",
+     "K2"
+    ]
+   }
+  ]
+ },
+ "9": {
+  "theme": {
+   "en": "And they deny what Allah has promised, the return and the reward for what is spent in His way.",
+   "ar": "ويكذب بما وعد الله من الخلف والثواب على الإنفاق في سبيله.",
+   "src": [
+    "M1",
+    "K1"
+   ]
+  },
+  "note": {
+   "en": "The explanations mirror those of the earlier verse: some say it means denying that Allah replaces what is given, some say His oneness, and some say Paradise.",
+   "ar": "الأقوال هنا نظير الأقوال في الآية السابقة: قيل: كذب بالخلف من الله، وقيل: بتوحيده، وقيل: بالجنة.",
+   "src": [
+    "T2",
+    "T3",
+    "T4",
+    "T6"
+   ]
+  },
+  "reflection": {
+   "en": "What strengthens your trust in a promise whose result you cannot see yet?",
+   "ar": "ما الذي يقوي ثقتك بوعد لم تر أثره بعد؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "denied",
+    "ar": "كذب: أنكر ولم يصدق",
+    "src": [
+     "M1",
+     "T3"
+    ]
+   },
+   {
+    "w": 1,
+    "en": "the best, here Allah's promised return in one view",
+    "ar": "الحسنى: الأحسن، والمراد هنا في أحد الأقوال الخلف الموعود",
+    "src": [
+     "M1",
+     "T3"
+    ]
+   }
+  ]
+ },
+ "10": {
+  "theme": {
+   "en": "For such a person, evil deeds become easy, and doing good becomes hard.",
+   "ar": "من كان كذلك يسهل عليه عمل الشر ويعسر عليه فعل الخير.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "Many verses carry this meaning: Allah rewards whoever intends good by helping them to it, and whoever intends evil by leaving them without that help. All of it is by a set decree.",
+   "ar": "في هذا المعنى آيات كثيرة: يجازي الله من قصد الخير بالتوفيق له، ومن قصد الشر بالخذلان، وكل ذلك بقدر مقدر.",
+   "src": [
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "What good are you hoping for right now, and what help would you ask Allah for with it?",
+   "ar": "أي خير تقصده الآن؟ وما العون الذي تسأل الله إياه فيه؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Make one good deed easier for yourself: lay out the prayer mat, or set a reminder to give.",
+   "ar": "سهل على نفسك عملا صالحا: جهز سجادة الصلاة، أو ضع تذكيرا بالصدقة.",
+   "from": "theme"
+  },
+  "prayer": {
+   "en": "You can ask Allah in sujud to make good easy for you and to keep you from evil.",
+   "ar": "يمكنك أن تسأل الله في سجودك أن ييسر لك الخير ويصرف عنك الشر.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "the harder way, doing what Allah dislikes",
+    "ar": "العسرى: الحال العسيرة، وهي العمل بما يكرهه الله",
+    "src": [
+     "S1",
+     "T10"
+    ]
+   }
+  ]
+ },
+ "11": {
+  "theme": {
+   "en": "The wealth they held back will be of no use to them when they perish and enter the Fire.",
+   "ar": "لا ينفعه ماله الذي بخل به إذا هلك ودخل النار.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "When a person dies, only their good deeds go with them.",
+   "ar": "إذا مات الإنسان لم يصحبه إلا عمله الصالح.",
+   "src": [
+    "S1"
+   ]
+  },
+  "similar": {
+   "en": "The last word is explained in two ways: some said it means dying, and others said falling into Hell.",
+   "ar": "في الكلمة الأخيرة قولان: قيل: معناها إذا مات، وقيل: إذا سقط في جهنم.",
+   "src": [
+    "T8",
+    "T12"
+   ]
+  },
+  "reflection": {
+   "en": "Which of your deeds would you most like to have with you?",
+   "ar": "أي أعمالك تتمنى أكثر أن يصحبك؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Give toward something that keeps helping people, like water, books or trees.",
+   "ar": "أسهم في شيء يستمر نفعه للناس، كالماء أو الكتب أو الأشجار.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "benefits",
+    "ar": "يغني: ينفع",
+    "src": [
+     "N1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "fell, or died in another view",
+    "ar": "تردى: سقط، وقيل: مات",
+    "src": [
+     "T3",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "12": {
+  "theme": {
+   "en": "Allah has taken it upon Himself to make the path of guidance clear from the path of error.",
+   "ar": "تكفل الله بأن يبين طريق الهدى من طريق الضلال.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "This comes from Allah's grace and wisdom. The way of guidance leads to Him and brings a person near to His pleasure.",
+   "ar": "هذا البيان من فضل الله وحكمته، وطريق الهدى يوصل إلى الله ويدني من رضاه.",
+   "src": [
+    "N1",
+    "S1"
+   ]
+  },
+  "similar": {
+   "en": "Some explained it as: whoever follows guidance will reach Allah. They compared it with {{ayah:16:9:0-3}}.",
+   "ar": "قال بعضهم: معناها أن من سلك الهدى وصل إلى الله، وقرنوها بقوله تعالى: {{ayah:16:9:0-3}}.",
+   "src": [
+    "B3",
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "At a crossroads in your life, what helped you see the right way?",
+   "ar": "حين وقفت مرة أمام طريقين، ما الذي أعانك على رؤية الصواب؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Look up one question about your religion that you have been wondering about, from a source you trust.",
+   "ar": "ابحث عن جواب سؤال في دينك يشغلك، من مصدر تثق به.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "guidance, making the truth clear",
+    "ar": "الهدى: بيان الحق",
+    "src": [
+     "B1",
+     "T2"
+    ]
+   }
+  ]
+ },
+ "13": {
+  "theme": {
+   "en": "The Hereafter and this world both belong to Allah. He does with them as He wills, and no one else has that.",
+   "ar": "الآخرة والدنيا ملك لله، يتصرف فيهما بما يشاء، وليس ذلك لأحد غيره.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Whoever seeks either of them from anyone but their Owner has missed the way. So let hopes be turned to Him.",
+   "ar": "من طلبهما من غير مالكهما فقد أخطأ الطريق، فليتوجه الراغبون إلى الله وحده.",
+   "src": [
+    "B1",
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "How does a worry about tomorrow change when you remember who owns tomorrow?",
+   "ar": "كيف يتغير قلقك على الغد إذا تذكرت أن الغد ملك لله؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Before you send an application or a request to someone, ask Allah for it first.",
+   "ar": "قبل أن ترسل طلبا إلى أحد، اسأل الله إياه أولا.",
+   "from": "note"
+  },
+  "prayer": {
+   "en": "In your dua, ask for something of this world and something of the next.",
+   "ar": "اجمع في دعائك بين حاجة من الدنيا وحاجة من الآخرة.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "the Hereafter",
+    "ar": "الآخرة: الحياة الآخرة",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "the first life, this world",
+    "ar": "الأولى: الحياة الدنيا",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   }
+  ]
+ },
+ "14": {
+  "theme": {
+   "en": "Allah has warned people of a blazing fire, the fire of Hell.",
+   "ar": "حذر الله الناس من نار تتوقد وتتوهج، وهي نار جهنم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "The warning tells people what to do now: beware of disobeying your Lord and disbelieving in Him in this world, so that you do not burn there in the next.",
+   "ar": "في الإنذار دعوة إلى الحذر الآن: احذروا معصية ربكم والكفر به في الدنيا، حتى لا تصلوا النار في الآخرة.",
+   "src": [
+    "T3"
+   ]
+  },
+  "reflection": {
+   "en": "Which warning from someone who cared about you turned out to be a kindness?",
+   "ar": "أي تحذير جاءك من شخص يهتم بك، ثم عرفت أنه كان رحمة بك؟",
+   "from": "theme"
+  },
+  "prayer": {
+   "en": "Here you may pause and ask Allah for protection from the Fire.",
+   "ar": "يمكنك أن تتوقف هنا وتسأل الله الوقاية من النار.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "I have warned you",
+    "ar": "أنذرتكم: حذرتكم وخوفتكم",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "blazes",
+    "ar": "تلظى: تتوقد وتتوهج",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "15": {
+  "theme": {
+   "en": "Only the most wretched will suffer its heat: the disbeliever, who denied Allah's Prophet and turned away from faith.",
+   "ar": "لا يقاسي حر هذه النار إلا الأشقى، وهو الكافر الذي كذب نبي الله وأعرض عن الإيمان.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir explains this as entering it in such a way that it surrounds a person from every side.",
+   "ar": "فسر ابن كثير ذلك بأنه دخول تحيط فيه النار بصاحبها من جميع جوانبه.",
+   "src": [
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "Faith is a gift. Who or what helped it reach you?",
+   "ar": "الإيمان نعمة، فمن الذي كان سببا في وصولها إليك؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Make dua for someone you would love to see guided.",
+   "ar": "ادع بالهداية لشخص تحب له الخير.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "enters it and suffers its heat",
+    "ar": "يصلاها: يدخلها ويقاسي حرها",
+    "src": [
+     "T2",
+     "M1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "the most wretched",
+    "ar": "الأشقى: شديد الشقاء",
+    "src": [
+     "N1"
+    ]
+   }
+  ]
+ },
+ "16": {
+  "theme": {
+   "en": "This is the one who denied what the Messenger brought, and turned away from obeying Allah.",
+   "ar": "هو الذي كذب بما جاء به الرسول، وأعرض عن طاعة الله.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Two things are joined here: denial in the heart, and turning away from action with the body.",
+   "ar": "اجتمع هنا أمران: تكذيب بالقلب، وإعراض عن العمل بالجوارح.",
+   "src": [
+    "K1"
+   ]
+  },
+  "similar": {
+   "en": "The Prophet, peace be upon him, said that whoever obeys him enters Paradise, and whoever disobeys him has refused.",
+   "ar": "أخبر النبي صلى الله عليه وسلم أن من أطاعه دخل الجنة، ومن عصاه فقد أبى.",
+   "src": [
+    "K3"
+   ]
+  },
+  "reflection": {
+   "en": "What helps your heart and your actions stay close to each other?",
+   "ar": "ما الذي يعينك على أن يبقى قلبك وعملك متوافقين؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Learn one practice of the Prophet, peace be upon him, and try it out this week.",
+   "ar": "تعلم سنة من سنن النبي صلى الله عليه وسلم، وجربها هذا الأسبوع.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "denied",
+    "ar": "كذب: لم يصدق",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "turned away",
+    "ar": "تولى: أعرض",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "17": {
+  "theme": {
+   "en": "The one who is truly mindful of Allah will be kept far away from the Fire.",
+   "ar": "سيبعد عن النار من كان شديد التقوى.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Abu Bakr, may Allah be pleased with him, is among the first people meant by this verse and those after it.",
+   "ar": "أبو بكر رضي الله عنه من أوائل المقصودين بهذه الآية وما بعدها.",
+   "src": [
+    "M1"
+   ]
+  },
+  "reflection": {
+   "en": "Whose example of faith makes you want to do better, and what exactly do you admire in it?",
+   "ar": "من الذي يدعوك إيمانه إلى أن تكون أفضل؟ وما الذي يعجبك فيه تحديدا؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Read a short account of Abu Bakr's life, and note one quality you would like to learn.",
+   "ar": "اقرأ شيئا يسيرا من سيرة أبي بكر رضي الله عنه، ودون خصلة تحب أن تتعلمها.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "will be kept away from it",
+    "ar": "سيجنبها: سيباعد عنها",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 1,
+    "en": "the very mindful of Allah",
+    "ar": "الأتقى: شديد التقوى",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "18": {
+  "theme": {
+   "en": "They give their wealth in good causes to purify themselves of sins, seeking Allah.",
+   "ar": "ينفق ماله في وجوه الخير ليطهر نفسه من الذنوب، قاصدا وجه الله.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "\"To purify himself\" is also explained as wanting to be pure in Allah's sight, giving without showing off or seeking a name.",
+   "ar": "وفي معنى التزكي أيضا: أنه يطلب أن يكون زاكيا عند الله، بلا رياء ولا سمعة.",
+   "src": [
+    "B1"
+   ]
+  },
+  "similar": {
+   "en": "It is reported that Abu Bakr used to buy weak slaves and set them free. His father suggested buying those who could protect him, and these verses came down.",
+   "ar": "روي أن أبا بكر كان يشتري الضعفاء من العبيد فيعتقهم، فأشار عليه أبوه أن يشتري من يحميه، فنزلت هذه الآيات.",
+   "src": [
+    "B2",
+    "B3"
+   ]
+  },
+  "reflection": {
+   "en": "Who around you is easily overlooked, and what might they need?",
+   "ar": "من الذي يسهل أن يغفل الناس عنه ممن حولك؟ وإلى ماذا قد يحتاج؟",
+   "from": "similar"
+  },
+  "action": {
+   "en": "Give something this week in a way that nobody can trace back to you.",
+   "ar": "أعط هذا الأسبوع شيئا بطريقة لا يعرف بها أحد أنه منك.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "gives",
+    "ar": "يؤتي: يعطي",
+    "src": [
+     "B1",
+     "T2"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "purifies himself",
+    "ar": "يتزكى: يتطهر",
+    "src": [
+     "T3",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "19": {
+  "theme": {
+   "en": "What they spend is not to repay a favour anyone has done for them.",
+   "ar": "لا ينفق ما ينفقه ليكافئ أحدا على معروف سبق منه إليه.",
+   "src": [
+    "M1",
+    "T3"
+   ]
+  },
+  "note": {
+   "en": "It is said that this came down because of Abu Bakr, may Allah be pleased with him. Its meaning still includes everyone who has this fine quality.",
+   "ar": "قيل: إن الآية نزلت بسبب أبي بكر رضي الله عنه، وهي مع ذلك تشمل كل من اتصف بهذا الوصف الفاضل.",
+   "src": [
+    "S2"
+   ]
+  },
+  "reflection": {
+   "en": "What does it feel like to help someone who can never pay you back?",
+   "ar": "كيف تشعر حين تساعد من لا يستطيع أن يرد لك الجميل؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Do a favour for someone you owe nothing, and expect nothing from them.",
+   "ar": "أسد معروفا إلى شخص ليس له عليك فضل، ولا تنتظر منه شيئا.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "a favour",
+    "ar": "نعمة: معروف وإحسان",
+    "src": [
+     "M1",
+     "T3"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "is repaid",
+    "ar": "تجزى: يكافأ عليها",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "20": {
+  "theme": {
+   "en": "They want only the face of their Lord, the Most High, and seek His pleasure.",
+   "ar": "لا يريد بذلك إلا وجه ربه الأعلى، ويطلب رضاه.",
+   "src": [
+    "M1",
+    "B1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir explains it as hoping to see Allah in the Hereafter, in the gardens of Paradise.",
+   "ar": "فسرها ابن كثير بالطمع في رؤية الله في الدار الآخرة في روضات الجنات.",
+   "src": [
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "When thanks do not come for something you did, what helps you stay glad that you did it?",
+   "ar": "إذا لم يشكرك أحد على خير فعلته، فما الذي يبقيك سعيدا بأنك فعلته؟",
+   "from": "theme"
+  },
+  "prayer": {
+   "en": "When you praise your Lord, the Most High, in sujud, remember that His pleasure is what you hope for.",
+   "ar": "حين تسبح ربك الأعلى في سجودك، تذكر أن رضاه هو ما ترجوه.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "seeking",
+    "ar": "ابتغاء: طلب",
+    "src": [
+     "B1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "the Most High",
+    "ar": "الأعلى: العالي على خلقه",
+    "src": [
+     "M1"
+    ]
+   }
+  ]
+ },
+ "21": {
+  "theme": {
+   "en": "They will surely be pleased with the generous reward Allah gives them in the Hereafter.",
+   "ar": "ولا بد أن يرضى بما يعطيه الله في الآخرة من الجزاء الكريم.",
+   "src": [
+    "M1",
+    "B1"
+   ]
+  },
+  "note": {
+   "en": "The reward comes when they meet their Lord, in return for what they gave in His way in this world.",
+   "ar": "ينال هذا الجزاء إذا لقي ربه، عوضا عما أعطاه في سبيله في الدنيا.",
+   "src": [
+    "T2"
+   ]
+  },
+  "similar": {
+   "en": "The Prophet, peace be upon him, spoke of Paradise's keepers calling those who give. Abu Bakr asked if anyone would be called by all of them. He said: \"Yes, and I hope you will be one of them.\"",
+   "ar": "ذكر النبي صلى الله عليه وسلم أن خزنة الجنة تدعو المنفقين، فسأله أبو بكر: هل يدعى أحد منها كلها؟ قال: \"نعم وأرجو أن تكون منهم\".",
+   "src": [
+    "K2",
+    "K3"
+   ]
+  },
+  "reflection": {
+   "en": "The surah began with night and ends with contentment. What would you like to carry with you from it?",
+   "ar": "بدأت السورة بالليل وختمت بالرضا، فماذا تحب أن تحمل معك منها؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Choose one kind of giving from this surah and make it a monthly habit.",
+   "ar": "اختر بابا من أبواب العطاء في هذه السورة، واجعله عادة شهرية.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "will be pleased",
+    "ar": "يرضى: يسر ويقنع بما أعطي",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ }
+}

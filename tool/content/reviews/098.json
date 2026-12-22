@@ -1,0 +1,196 @@
+{
+ "1.theme.2c9b94cbb5b81c18": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "1.note.52e10397a0142763": {
+  "verdict": "partly",
+  "id": "T11",
+  "why": "Languages differ: EN \"one explanation\", AR \"أحد القولين\" says there are exactly two. The packet itself (98:4 B4-B5) reports a third, that munfakkin means \"perishing\". Fix AR: \"هذا أحد الأقوال في الآية.\""
+ },
+ "1.reflection.-7876300d42b486a4": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "1.similar.31ed9cfbac6abdd1": {
+  "verdict": "supported",
+  "id": "K1",
+  "why": "Optional: \"have him recite this surah\" is closer to أقرئك than \"teach him\"."
+ },
+ "1.vocab8.-47108a30a5d878b1": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "1.vocab11.-285a41d5830439bc": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "2.theme.-472f38f25a864d91": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "2.note.-f99bb0a45f4b023": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "2.reflection.69b4021321e2282d": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "2.action.-7ce487c43c692662": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "2.vocab4.77b23c1cf7f239fa": {
+  "verdict": "supported",
+  "id": "B1",
+  "why": "Optional: AR \"كتبا مكتوبة\" reads as \"books\"; \"صفحات مكتوبة\" matches \"written pages\"."
+ },
+ "2.vocab5.3dd814eced27fd3c": {
+  "verdict": "supported",
+  "id": "T5"
+ },
+ "3.theme.0e58dddf88eb8876": {
+  "verdict": "supported",
+  "id": "M1",
+  "why": "Optional: EN \"commands\", AR \"أحكام\" (rulings); \"rulings\" would match M1."
+ },
+ "3.note.284f7d5129dc2415": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "3.reflection.-6f2c619a2b268cee": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "3.prayer.-4f9adc45a665ab4a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "3.vocab2.-38d4ffed60143f09": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "4.theme.39285151ae154f1a": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "4.note.-668f76ad400a4577": {
+  "verdict": "supported",
+  "id": "N1",
+  "why": "Optional: AR \"نبوته\" and \"منهم\" have no noun before them in this field; write \"نبوة محمد صلى الله عليه وسلم\" and \"من أهل الكتاب\"."
+ },
+ "4.reflection.-13a68face2ab769f": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "4.action.0d58f984e3df6af2": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "4.similar.-11e1b92623a2c8b2": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "4.vocab1.-2bb719275e10303a": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "5.theme.091ff69ecd627e60": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "5.note.082f23656c9d0926": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "5.reflection.44c04657246eed01": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "5.action.-7f8dc08082cd5dae": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "5.prayer.5ada476f834df503": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "5.similar.6077f0b0cd7e0e86": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "5.vocab5.7a9db60d0d4f8232": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "5.vocab8.-312ad1778286b526": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "6.theme.-4ab1cb2594013610": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "6.note.0373492f9cc3f528": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "6.reflection.-4be4712778916b51": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "6.prayer.-51d1a6b7240d9cfa": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "6.vocab15.0660ba9917ca3edb": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "7.theme.-37cd2847ea8ef06d": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "7.note.-32cc5b707be3a576": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "7.reflection.7fcb9f70d06563eb": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "7.action.-ef62d24565cf64c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "7.vocab4.-7b12085513b7b1b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "8.theme.-4118540c6fab67ed": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "8.note.-57166357dd3be75e": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "8.reflection.32d0f607f1617048": {
+  "verdict": "follows",
+  "id": "",
+  "why": "Optional: \"We often work hard to please people\" states a habit of the reader; the question works without it."
+ },
+ "8.prayer.17343f41a435420f": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "8.vocab4.5a45e56ff1cb2750": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "8.vocab19.-353e7bfed6afac15": {
+  "verdict": "supported",
+  "id": "S2"
+ }
+}

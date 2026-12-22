@@ -31,15 +31,24 @@ Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   await SystemChrome.setPreferredOrientations([DeviceOrientation.portraitUp]);
   registerLicences();
+  runApp(await bootstrap());
+  unawaited(Feel.init());
+}
+
+/// The player can be set up once per process; the rest is read again each time
+/// (the integration tests restart the app this way).
+Future<(BayanAudioHandler, String)?>? _player;
+
+Future<Widget> bootstrap() async {
   tzdata.initializeTimeZones();
   final results = await Future.wait<Object?>([
-    loadQuran(), openData(), _audio(),
+    loadQuran(), openData(), _player ??= _audio(),
     readPhoneZone(),
   ]);
   final (quran, guide) = results[0]! as (Quran, TajweedGuide);
   final data = results[1]! as OpenedData;
   final audio = results[2] as (BayanAudioHandler, String)?;
-  runApp(ProviderScope(
+  return ProviderScope(
     overrides: [
       quranProvider.overrideWithValue(quran),
       tajweedGuideProvider.overrideWithValue(guide),
@@ -49,8 +58,7 @@ Future<void> main() async {
       if (audio != null) ...[audioHandlerProvider.overrideWithValue(audio.$1), audioFolderProvider.overrideWithValue(audio.$2)],
     ],
     child: BayanApp(startedFresh: data.damaged),
-  ));
-  unawaited(Feel.init());
+  );
 }
 
 Future<(BayanAudioHandler, String)?> _audio() async {

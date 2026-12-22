@@ -6,6 +6,7 @@
 //   check <unit>        code checks on a draft
 //   packet <unit>       writes tool/cache/review/<unit>.md for a fresh reviewer
 //   record <unit>       stores tool/cache/review/<unit>.json, the reviewer's answers
+//   failed <unit>       what the reviewer turned down, with reasons
 //   finish <unit>       ships what was accepted, writes docs/content/<unit>.md and the ledger
 // A unit is 114, or 2/rub_01 for surahs before 78.
 import 'dart:convert';
@@ -97,6 +98,13 @@ void main(List<String> args) {
           print('  $a.$f (${u.failures(a, f)}): ${u.verdict(a, f)!['verdict']}. ${u.verdict(a, f)!['why'] ?? ''}');
         }
       }
+    case ['failed', ...final list]:
+      for (final s in list) {
+        final u = unit(s);
+        for (final (a, f) in u.failed()) {
+          print('$s @$a $f (turned down ${u.failures(a, f)}x): ${u.verdict(a, f)!['verdict']}. ${u.verdict(a, f)!['why'] ?? ''}\n   EN: ${u.claims(a)[f]!['en']}\n   AR: ${u.claims(a)[f]!['ar']}');
+        }
+      }
     case ['finish', ...final list]:
       for (final s in list) {
         final u = unit(s);
@@ -106,6 +114,6 @@ void main(List<String> args) {
       }
       ledger();
     default:
-      print('status | next | passages | write | check | packet | record | finish');
+      print('status | next | passages | write | check | packet | record | failed | finish');
   }
 }

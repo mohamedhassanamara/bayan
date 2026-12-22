@@ -1,0 +1,9 @@
+{
+  "name": "bayan-landing",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test test/core.test.mjs && JAVA_HOME=${JAVA21_HOME:-/opt/homebrew/opt/openjdk@21} PATH=${JAVA21_HOME:-/opt/homebrew/opt/openjdk@21}/bin:$PATH firebase emulators:exec --only firestore --project demo-bayan 'node --test test/rules.test.mjs'"
+  }
+}

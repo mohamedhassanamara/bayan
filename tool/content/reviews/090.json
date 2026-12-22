@@ -1,0 +1,481 @@
+{
+ "1.theme.39d51f973be736f0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "1.note.-1a76fa3a5fba649e": {
+  "verdict": "partly",
+  "id": "K3",
+  "why": "K3 only says \"لا رد عليهم\" (a reply to them); it does not say who \"they\" are. \"Those who denied / المنكرين\" is added. Fix: \"One early explanation is that the 'no' is a reply to them, and then the oath begins\"; AR \"إن 'لا' رد عليهم، ثم ابتدأ القسم بعدها\"."
+ },
+ "1.reflection.4506a8c13cb07d13": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "1.action.7f724bda098aa7bf": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "1.vocab1.0d19cb26562a6a3a": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "1.vocab3.-15edd5c722706cc": {
+  "verdict": "partly",
+  "id": "B2",
+  "why": "The Arabic gives only the intended place and not the basic meaning of the word, while the English gives both. Fix: \"البلد: المدينة، والمراد هنا مكة\"."
+ },
+ "2.theme.52fade232f42856a": {
+  "verdict": "supported",
+  "id": "M1",
+  "why": "Optional: N1 also reports \"مقيم\" (you reside in this city) and B4 another reading. \"Many explained this as permission...\" would show that it is not the only view."
+ },
+ "2.note.16732a60b2c4bd19": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "2.reflection.44cb2882b701501c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "2.vocab1.626738c302a2b533": {
+  "verdict": "supported",
+  "id": "B1",
+  "why": "Optional: add \"here\", since N1 explains the word as \"residing\". \"free to act\" has no match in Arabic; either drop it or add \"لا حرج عليك\"."
+ },
+ "3.theme.258ecc61a87179f1": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "3.note.-1e3dc198d10f3ee0": {
+  "verdict": "supported",
+  "id": "T21"
+ },
+ "3.reflection.-2f94405e7c654aab": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "3.action.35fc6ed75ae999da": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "3.vocab0.-5d1d9c875e911671": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "3.vocab2.01b5c489ba085a68": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "4.theme.-51286627e0b4d86e": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "\"The oaths lead to this / جاء القسم على هذا المعنى\" is not in M1 or T19. It is in T2 (\"هذا هو جواب القسم\") and S1. Fix: add T2 to the citations."
+ },
+ "4.note.-79f1842a3700ae42": {
+  "verdict": "supported",
+  "id": "B9"
+ },
+ "4.reflection.-3edf621ff9aea13": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "4.action.28e94a0619c0c0ad": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "4.vocab2.159491099741171b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "4.vocab4.67307745db6cbf77": {
+  "verdict": "supported",
+  "id": "B8",
+  "why": "Optional: B9 and K1 explain the word as uprightness, so write \"here hardship, toil\" / \"المراد هنا شدة ومشقة\"."
+ },
+ "5.theme.38c0e9adba3a82e3": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "5.note.-2a74322593e01997": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "5.reflection.-2f3f2d251a61bdf3": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "5.vocab0.-680d7ab36a42900d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "5.vocab3.-4fc0fa0cf283f2e6": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "6.theme.2b9c33e2118ccf12": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "6.note.-5497cc4b9e4994c4": {
+  "verdict": "supported",
+  "id": "S2",
+  "why": "Optional: S2 says it is Allah who names this spending \"destruction\". \"His word\" could be read only as the man's choice; \"The verse calls the spending destruction\" is safer and matches the Arabic passive."
+ },
+ "6.reflection.1bc0efb29e5c75d3": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "6.action.-2a7b024401fbf766": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "6.vocab1.0f88d6a1053195d4": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "6.vocab3.4904e3bcaace65b6": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "7.theme.59017d02060c4bae": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "7.note.-7ef6ef4ef99ea157": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "7.reflection.7948479a37c3078c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "7.action.57537c4c81f65ece": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "7.vocab3.-2dd6b97203fde317": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "8.theme.-15c2dd674df8d763": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "8.note.6f4aa1d074b7662e": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "8.reflection.-35994f2dcad3c9ee": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "8.action.-726b12f1ccf0daf9": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "8.vocab1.-6cd7ac66c3e21cb5": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "8.vocab3.3a562d8109ea8855": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "9.theme.5903b16bada6fce5": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "9.note.3f33bb5faeab91ed": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "9.reflection.7867c18352a4f53b": {
+  "verdict": "follows",
+  "id": "",
+  "why": "Optional: \"كلمات من ما زالت\" reads two ways (man/min) and is awkward. Better: \"من الذي بقيت كلماته الطيبة في ذاكرتك زمنا طويلا؟\""
+ },
+ "9.action.-618f08a7d3e7492c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "9.vocab0.-16ed5d4868844f85": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "9.vocab1.1a2133f485671b9c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "10.theme.4bfa7e7dec868cc2": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "10.note.41a03c73266ced2f": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "10.reflection.1e67ae4ae038a940": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "10.prayer.4216a2deb9aa3d5d": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "10.similar.18d1d985564107a2": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "10.vocab0.34bf7428a73b6340": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "10.vocab1.3acb4e18d75bc61a": {
+  "verdict": "supported",
+  "id": "M1",
+  "why": "Optional: \"الطريقين: طريق الخير وطريق الشر\" is smoother than \"الطريقين، الخير والشر\"."
+ },
+ "11.theme.600081407b23c150": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "11.note.-1076fae12d3b377b": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "11.reflection.-14194d3376f4ba3b": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "11.action.67f44af78d63d277": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "11.vocab1.412dca7e006c765f": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "11.vocab2.2c83c17cbe484ced": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "12.theme.-1f0ee3786d8b9ed5": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "12.note.-e0a691bd56a65c3": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "12.reflection.6e2c564876c4aa91": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "12.prayer.-6d20c01fc53f5c4": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "12.vocab1.-6c992a5ed45c6eb9": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "13.theme.-3566266991519da2": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "13.note.-b9ce4a05aef1280": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "13.reflection.-27ee7a07cb64a6f1": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "13.action.23e693fb44def70e": {
+  "verdict": "follows",
+  "id": "",
+  "why": "Optional: debt is not in the claim. \"helps people out of captivity or forced labour\" would be closer."
+ },
+ "13.vocab0.190058c440c04505": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "13.vocab1.00ee5cfdce25fec9": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "14.theme.568511d132a53d92": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "14.note.-df3591c43bfd43f": {
+  "verdict": "supported",
+  "id": "K2",
+  "why": "Optional: \"عزيز\" here means scarce and hard to get; \"when food is scarce\" is clearer than \"precious\"."
+ },
+ "14.reflection.4da57b70baf26cd0": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "14.action.-63ab905719957a7": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "14.vocab1.37707237f0342cb5": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "14.vocab5.0999f4e16414d916": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "15.theme.-2510870e2c68f287": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "15.note.-1cec36faccd07a81": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "15.reflection.-c524fc550988e21": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "15.action.-5efcef0df7585b90": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "15.vocab0.2d41246e777c1004": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "15.vocab2.0-3fb02c31eb402e": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "16.theme.-1752b1b1102dce01": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "16.note.-521ea22f8e353b18": {
+  "verdict": "supported",
+  "id": "K7"
+ },
+ "16.reflection.-571b76946c17ab0e": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "16.action.0d4ae35baa404ce0": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "16.vocab1.58d5d4fd1ba02c5f": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "Different strength: English \"a very poor person\", Arabic only \"فقيرا\". M1 says \"فقيرا\"; the severity in K1 explains \"ذا متربة\". Fix: EN \"a poor person in need\"; AR \"مسكينا: فقيرا محتاجا\"."
+ },
+ "16.vocab3.-74a266139c7e268e": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "17.theme.-5a4a0a3cc5077dbb": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "17.note.-29940a027e69b25a": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "17.reflection.7342ca8cc76b09c6": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "17.action.35fdd20d70f9de0a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "17.vocab5.327f66862a510c8d": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "17.vocab6.7a42c7a529b0a0ed": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "17.vocab8.-6b7fa2b81e1a2ed5": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "18.theme.04671771f52770aa": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "18.note.3914d2b15f54e2a0": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "18.reflection.-4983ef0aa608795f": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "18.prayer.-77a36e4ebf2aca45": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "18.vocab1.-1019fbcca53e20f7": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "18.vocab2.-64dd531568fa1b4a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "19.theme.50e5b7a3167d2994": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "19.note.-4daca444d3ba1eaa": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "S1 says they threw these things behind their backs (\"نبذوا... وراء ظهورهم\"). \"what was left behind\" is passive and softens it; the Arabic \"نبذوه\" keeps it. Fix: \"Al-Sa'di describes them by what they cast aside: ...\"."
+ },
+ "19.reflection.2c86f5154f1aa084": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "19.vocab1.3ed3bca676a7c148": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "19.vocab5.77f724daa50724d0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "20.theme.-5400809d70eb583c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "20.note.36378a72d4b07f49": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "20.reflection.-5f3d99c68af905d2": {
+  "verdict": "follows",
+  "id": "",
+  "why": "Optional: the list leaves out faith, which ayah 17 makes the condition; add it so that deeds alone do not seem enough. \"أقرب إلى يدك\" is a literal idiom; \"أيها أيسر لك الآن؟\" is more natural."
+ },
+ "20.prayer.-524d248c68a44626": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "20.vocab1.-3dbb8a426a7eb8f3": {
+  "verdict": "partly",
+  "id": "T2",
+  "why": "The languages differ: English only \"fire\", Arabic only \"the fire of Hell\" and no basic meaning. Fix: EN \"a fire, here Hell\"; AR \"نار: لهب محرق، والمراد هنا نار جهنم\"."
+ },
+ "20.vocab2.-1d6ba23cef026ac3": {
+  "verdict": "supported",
+  "id": "M1"
+ }
+}

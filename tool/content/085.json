@@ -1,0 +1,911 @@
+{
+ "1": {
+  "theme": {
+   "en": "Allah swears by the sky and the stations in it, through which the sun and the moon move in perfect order.",
+   "ar": "يقسم الله بالسماء وما فيها من منازل تسير فيها الشمس والقمر على أكمل نظام.",
+   "src": [
+    "M1",
+    "S3"
+   ]
+  },
+  "note": {
+   "en": "The word \"buruj\" is explained in more than one way: the stations of the sun and moon, the stars, or lofty palaces in the sky.",
+   "ar": "فسرت البروج بأكثر من معنى: منازل الشمس والقمر، أو النجوم، أو القصور في السماء.",
+   "src": [
+    "K2",
+    "T5",
+    "T9"
+   ]
+  },
+  "reflection": {
+   "en": "What do you feel when you notice how orderly the sky above you is?",
+   "ar": "بم تشعر حين تنتبه إلى انتظام السماء فوقك؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Find the moon tonight and see how its place or shape differs from last week.",
+   "ar": "ابحث عن القمر الليلة، وانظر كيف تغير موضعه أو شكله عن الأسبوع الماضي.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "here, stations of the sun and moon, or stars",
+    "ar": "البروج: المراد هنا منازل الشمس والقمر أو النجوم",
+    "src": [
+     "M1",
+     "T12"
+    ]
+   }
+  ]
+ },
+ "2": {
+  "theme": {
+   "en": "He swears by the promised Day, the Day of Judgment, when He will gather all creation, the first and the last.",
+   "ar": "ويقسم باليوم الموعود، يوم القيامة، الذي وعد أن يجمع فيه الخلق أولهم وآخرهم.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir says he did not see those early scholars differ about which day this is. Allah's promise of it does not fail.",
+   "ar": "يذكر ابن كثير أنه لم ير خلافا بين من نقل عنهم من السلف في المراد بهذا اليوم، والله لا يخلف وعده.",
+   "src": [
+    "K1",
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "Whom would you love to meet among all the people gathered that Day?",
+   "ar": "من تتمنى أن تلقاه بين الناس حين يجتمعون في ذلك اليوم؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "promised",
+    "ar": "الموعود: الذي وعد الله به",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "3": {
+  "theme": {
+   "en": "He swears by every witness and everything witnessed. One example is a prophet who bears witness about his community.",
+   "ar": "ويقسم بكل شاهد وكل مشهود، ومن أمثلة ذلك النبي الذي يشهد على أمته.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "Many views are reported about this pair, such as Friday and the Day of Arafah, or Muhammad, peace be upon him, and the Day of Judgment.",
+   "ar": "نقلت في هذا أقوال كثيرة، منها أن الشاهد يوم الجمعة والمشهود يوم عرفة، ومنها أن الشاهد محمد صلى الله عليه وسلم والمشهود يوم القيامة.",
+   "src": [
+    "B2",
+    "B4",
+    "T7"
+   ]
+  },
+  "reflection": {
+   "en": "If the places you visit could speak, what would you like them to say about you?",
+   "ar": "لو تكلمت الأماكن التي تزورها، فماذا تحب أن تقول عنك؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "a witness, one who is present and sees",
+    "ar": "شاهد: من يحضر ويرى ويشهد",
+    "src": [
+     "S1",
+     "N1"
+    ]
+   },
+   {
+    "w": 1,
+    "en": "what is witnessed",
+    "ar": "مشهود: ما يشهد أو يشهد عليه",
+    "src": [
+     "S1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "4": {
+  "theme": {
+   "en": "Cursed are those who dug a great trench in the earth, to burn believers who refused to leave their faith.",
+   "ar": "لعن الذين شقوا في الأرض أخدودا عظيما ليحرقوا فيه مؤمنين أبوا أن يتركوا دينهم.",
+   "src": [
+    "M1",
+    "S2",
+    "K1"
+   ]
+  },
+  "note": {
+   "en": "The believers were pressed to give up their religion. Those who held on to their faith were thrown into the fire.",
+   "ar": "ضغط الكافرون على المؤمنين ليرجعوا عن دينهم، فمن ثبت على إيمانه ألقوه في النار.",
+   "src": [
+    "S2",
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "What do you think keeps a person firm when faith becomes costly?",
+   "ar": "ما الذي يثبت الإنسان في رأيك حين يكون ثمن الإيمان غاليا؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Pray for people who are being harmed because of their faith.",
+   "ar": "ادع لمن يؤذون بسبب إيمانهم.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "here, cursed",
+    "ar": "قتل: المراد هنا لعن",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "a long trench dug in the ground",
+    "ar": "الأخدود: الشق العظيم في الأرض",
+    "src": [
+     "S2",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "5": {
+  "theme": {
+   "en": "In the trench they lit a fierce fire, fed with fuel, and threw the believers into it alive.",
+   "ar": "أوقدوا في الأخدود نارا شديدة ذات وقود، وألقوا المؤمنين فيها أحياء.",
+   "src": [
+    "M1",
+    "N3"
+   ]
+  },
+  "note": {
+   "en": "One report from Al-Rabi' ibn Anas says that Allah took the souls of those believers before the fire touched them.",
+   "ar": "مما روي عن الربيع بن أنس أن الله قبض أرواح أولئك المؤمنين قبل أن تمسهم النار.",
+   "src": [
+    "B1"
+   ]
+  },
+  "reflection": {
+   "en": "Whose courage in faith, from the past or from your own family, has stayed with you?",
+   "ar": "من الذي بقي ثباته على الإيمان في ذاكرتك، من السابقين أو من أهلك؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "firewood, fuel",
+    "ar": "الوقود: الحطب الذي توقد به النار",
+    "src": [
+     "T3"
+    ]
+   }
+  ]
+ },
+ "6": {
+  "theme": {
+   "en": "They sat at the edge of the burning trench, there to torture the believers.",
+   "ar": "كانوا قاعدين على حافة الأخدود المشتعل لتعذيب المؤمنين.",
+   "src": [
+    "M1",
+    "T4",
+    "B1"
+   ]
+  },
+  "note": {
+   "en": "The verse says they sat \"over\" the fire, and the meaning is the edge of the trench. Listeners would understand this.",
+   "ar": "في الآية أنهم قعود على النار، والمراد حافة الأخدود، وهذا مما يفهمه السامع.",
+   "src": [
+    "T4"
+   ]
+  },
+  "reflection": {
+   "en": "When you see someone being hurt, what helps you to act and not only sit and look?",
+   "ar": "حين ترى من يؤذى، ما الذي يعينك على أن تفعل شيئا ولا تكتفي بالنظر؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "sitting",
+    "ar": "قعود: جالسون",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "7": {
+  "theme": {
+   "en": "They were present themselves, watching what they were doing to the believers.",
+   "ar": "كانوا حاضرين بأنفسهم يشاهدون ما يفعلونه بالمؤمنين.",
+   "src": [
+    "M1",
+    "T2"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di counts this among the greatest forms of tyranny and hardness of heart: they fought the believers, tortured them, and attended it as well.",
+   "ar": "عد السعدي هذا من أعظم التجبر وقسوة القلب، إذ حاربوا المؤمنين وعذبوهم وحضروا ذلك بأنفسهم.",
+   "src": [
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "What keeps your heart soft toward the pain of others?",
+   "ar": "ما الذي يبقي قلبك رقيقا أمام ألم الآخرين؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Ask one person who is going through something hard how they are, and listen.",
+   "ar": "اسأل شخصا يمر بظرف صعب عن حاله، وأصغ إليه.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 5,
+    "en": "present, witnessing",
+    "ar": "شهود: حاضرون يشاهدون",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "8": {
+  "theme": {
+   "en": "Their only complaint against the believers was that they believed in Allah, the Mighty whom none can overcome, the Praised in all things.",
+   "ar": "لم يعيبوا على المؤمنين شيئا إلا إيمانهم بالله العزيز الذي لا يغلب، المحمود في كل شيء.",
+   "src": [
+    "M1",
+    "K1"
+   ]
+  },
+  "note": {
+   "en": "What was held against them was the very thing they deserve praise for, and the source of their happiness.",
+   "ar": "الأمر الذي أخذوه عليهم هو نفسه ما يمدحون عليه، وفيه سعادتهم.",
+   "src": [
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "Have you ever been criticized for something you know is good? What did you do with that?",
+   "ar": "هل انتقدك أحد يوما على أمر تعلم أنه خير؟ وكيف تعاملت مع ذلك؟",
+   "from": "note"
+  },
+  "prayer": {
+   "en": "When you praise Allah in prayer, remember He is the Mighty and the Praised, even when events are hard to understand.",
+   "ar": "حين تحمد الله في صلاتك، تذكر أنه العزيز الحميد، وإن صعب عليك فهم ما يجري.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "they resented, found fault with",
+    "ar": "نقموا: كرهوا وعابوا",
+    "src": [
+     "B1",
+     "M1"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "the Praised, worthy of praise",
+    "ar": "الحميد: المحمود",
+    "src": [
+     "M1",
+     "T8"
+    ]
+   }
+  ]
+ },
+ "9": {
+  "theme": {
+   "en": "The heavens and the earth belong to Him alone, and He sees everything, including what was done to those believers.",
+   "ar": "له وحده ملك السماوات والأرض، وهو مطلع على كل شيء، ومنه ما فعل بأولئك المؤمنين.",
+   "src": [
+    "M1",
+    "T2"
+   ]
+  },
+  "note": {
+   "en": "This is a warning to the oppressors: Allah witnessed their deeds and will repay them.",
+   "ar": "في هذا تحذير للظالمين، فالله شاهد على أفعالهم ومجازيهم عليها.",
+   "src": [
+    "T2",
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "How does it change your sadness over an injustice to know that Allah saw all of it?",
+   "ar": "حين تحزن لظلم وقع، ماذا يغير فيك أن تعلم أن الله رآه كله؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "kingdom, ownership and authority",
+    "ar": "ملك: سلطان وتصرف",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "Witness, aware of everything",
+    "ar": "شهيد: مطلع لا يخفى عليه شيء",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   }
+  ]
+ },
+ "10": {
+  "theme": {
+   "en": "Those who tortured the believing men and women and did not repent will have the punishment of Hell and the burning Fire.",
+   "ar": "الذين عذبوا المؤمنين والمؤمنات ثم لم يتوبوا لهم عذاب جهنم وعذاب النار المحرقة.",
+   "src": [
+    "M1",
+    "K2"
+   ]
+  },
+  "note": {
+   "en": "Al-Hasan al-Basri pointed to the generosity in the words about repentance: they killed those close to Allah, and He still calls them to repent.",
+   "ar": "نبه الحسن البصري إلى ما في ذكر التوبة من كرم وجود: قتلوا أولياء الله، وهو يدعوهم إلى التوبة.",
+   "src": [
+    "K3",
+    "S2"
+   ]
+  },
+  "reflection": {
+   "en": "If the door was open even to them, what does that say to you about returning to Allah?",
+   "ar": "إذا كان الباب مفتوحا حتى لهؤلاء، فماذا يقول لك هذا عن الرجوع إلى الله؟",
+   "from": "note"
+  },
+  "prayer": {
+   "en": "Ask Allah for forgiveness in your prostration, for something particular, with hope.",
+   "ar": "استغفر الله في سجودك من أمر بعينه، وقلبك مليء بالرجاء.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "here, tortured and burned",
+    "ar": "فتنوا: المراد هنا عذبوا وأحرقوا",
+    "src": [
+     "B1",
+     "K1"
+    ]
+   },
+   {
+    "w": 13,
+    "en": "the burning fire",
+    "ar": "الحريق: النار المحرقة",
+    "src": [
+     "S1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "11": {
+  "theme": {
+   "en": "Those who believe and do good deeds will have gardens with rivers flowing beneath them. That is the great success.",
+   "ar": "للذين آمنوا وعملوا الصالحات جنات تجري الأنهار من تحت قصورها وأشجارها، وذلك هو الفوز العظيم.",
+   "src": [
+    "M1",
+    "E2"
+   ]
+  },
+  "note": {
+   "en": "At-Tabari includes here the very people who were burned in the trench, along with all who affirm that Allah is One. After the punishment of the wrongdoers comes the reward of the believers.",
+   "ar": "يدخل الطبري في هؤلاء من أحرقهم أصحاب الأخدود، ومعهم سائر أهل التوحيد. وقد جاء ثواب المؤمنين بعد ذكر عقوبة الظالمين.",
+   "src": [
+    "T1",
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "They seemed to have lost everything, and this verse calls it success. How do you measure success?",
+   "ar": "بدا أنهم خسروا كل شيء، والآية تتحدث عن الفوز. فكيف تقيس أنت النجاح؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Choose one good deed you can finish before the day ends, and do it.",
+   "ar": "اختر عملا صالحا يمكنك إتمامه قبل نهاية اليوم، وافعله.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 6,
+    "en": "gardens",
+    "ar": "جنات: بساتين",
+    "src": [
+     "T3",
+     "E1"
+    ]
+   },
+   {
+    "w": 12,
+    "en": "the success, winning what was sought",
+    "ar": "الفوز: الظفر بالمطلوب",
+    "src": [
+     "M1",
+     "T4"
+    ]
+   }
+  ]
+ },
+ "12": {
+  "theme": {
+   "en": "When Allah seizes the wrongdoer, His seizing is severe, even if He gives him time for a while.",
+   "ar": "إذا أخذ الله الظالم كان أخذه قويا شديدا، وإن أمهله حينا من الزمن.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "At-Tabari hears in this a warning to the Prophet's own people, that they could meet something like what befell the people of the trench.",
+   "ar": "يرى الطبري في هذا تحذيرا لقوم النبي أن يصيبهم نظير ما أصاب أصحاب الأخدود.",
+   "src": [
+    "T3"
+   ]
+  },
+  "similar": {
+   "en": "It is linked to another verse about Allah's seizing of wrongdoing towns: {{ayah:11:102:0-7}}.",
+   "ar": "ربطت بآية أخرى في أخذ الله للقرى الظالمة: {{ayah:11:102:0-7}}.",
+   "src": [
+    "S1",
+    "B1"
+   ]
+  },
+  "reflection": {
+   "en": "Is there anyone whose right you would like to make good while there is time?",
+   "ar": "هل هناك من تود أن ترد إليه حقه ما دام في الوقت متسع؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Return something you borrowed, or settle a small debt.",
+   "ar": "أعد شيئا استعرته، أو سدد دينا صغيرا.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "seizing with force",
+    "ar": "بطش: أخذ بقوة وشدة",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "13": {
+  "theme": {
+   "en": "Allah alone begins creation, then brings it back, giving people life again after death.",
+   "ar": "الله وحده يبدأ الخلق ثم يعيده، فيحيي الناس بعد موتهم.",
+   "src": [
+    "S1",
+    "B1"
+   ]
+  },
+  "note": {
+   "en": "Another explanation is that He begins the punishment and repeats it. At-Tabari preferred this, reading it with the verse before.",
+   "ar": "وفي قول آخر أن المراد أنه يبدئ العذاب ويعيده، ورجحه الطبري لاتصاله بالآية السابقة.",
+   "src": [
+    "T4",
+    "T7"
+   ]
+  },
+  "reflection": {
+   "en": "What in your life would you like to begin again, with Allah's help?",
+   "ar": "ما الذي تود أن تبدأه من جديد في حياتك مستعينا بالله؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "begins, originates",
+    "ar": "يبدئ: ينشئ أول مرة",
+    "src": [
+     "B1",
+     "K1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "brings back, repeats",
+    "ar": "يعيد: يرجع الشيء مرة أخرى",
+    "src": [
+     "B1",
+     "K1"
+    ]
+   }
+  ]
+ },
+ "14": {
+  "theme": {
+   "en": "He forgives those who repent, and He loves them.",
+   "ar": "هو الغفور لذنوب من تاب إليه، المحب له.",
+   "src": [
+    "M1",
+    "T2"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di points to a fine meaning in joining these two names: when people repent, Allah forgives their sins and also loves them.",
+   "ar": "يشير السعدي إلى معنى لطيف في الجمع بين الاسمين: إذا تاب أهل الذنوب غفر الله لهم وأحبهم.",
+   "src": [
+    "S3"
+   ]
+  },
+  "reflection": {
+   "en": "What is the difference for you between being forgiven and being loved as well?",
+   "ar": "ما الفرق عندك بين أن يغفر لك وأن تكون مع ذلك محبوبا؟",
+   "from": "note"
+  },
+  "prayer": {
+   "en": "Call on Allah by these two names in your prostration: Ya Ghafur, Ya Wadud.",
+   "ar": "ادع الله بهذين الاسمين في سجودك: يا غفور، يا ودود.",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Forgive someone a small mistake, and be warm with them afterwards.",
+   "ar": "سامح شخصا على خطأ صغير، وكن ودودا معه بعد ذلك.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "the Forgiving",
+    "ar": "الغفور: الذي يغفر الذنوب",
+    "src": [
+     "S1",
+     "M1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "the Loving",
+    "ar": "الودود: المحب لأوليائه",
+    "src": [
+     "B1",
+     "T2"
+    ]
+   }
+  ]
+ },
+ "15": {
+  "theme": {
+   "en": "He is the Lord of the mighty Throne, which is high above all creation.",
+   "ar": "هو صاحب العرش العظيم العالي على جميع الخلائق.",
+   "src": [
+    "M1",
+    "K1"
+   ]
+  },
+  "note": {
+   "en": "\"Glorious\" is recited in two known ways. In one it describes Allah, and in the other it describes the Throne. Both meanings are correct.",
+   "ar": "في كلمة \"المجيد\" قراءتان معروفتان: إحداهما تجعلها صفة لله، والأخرى تجعلها صفة للعرش، وكلا المعنيين صحيح.",
+   "src": [
+    "K1",
+    "T8"
+   ]
+  },
+  "reflection": {
+   "en": "When a problem fills your whole view, what happens if you think of the Throne above everything?",
+   "ar": "حين تملأ مشكلة نظرك كله، ماذا يحدث لو تذكرت العرش الذي يعلو كل شيء؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "the Throne",
+    "ar": "العرش: عرش الله العظيم",
+    "src": [
+     "S1",
+     "B1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "the Glorious, great in His attributes",
+    "ar": "المجيد: العظيم الواسع الصفات",
+    "src": [
+     "S2",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "16": {
+  "theme": {
+   "en": "Whatever Allah wills, He does. He pardons whom He wills and punishes whom He wills, and nothing can prevent Him.",
+   "ar": "يفعل الله ما يريد، يعفو عمن يشاء ويعاقب من يشاء، ولا يمنعه شيء.",
+   "src": [
+    "M1",
+    "B1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di adds a contrast: when creatures want something, they need help and may be prevented. Allah's will needs no helper and has no obstacle.",
+   "ar": "يذكر السعدي فرقا هنا: المخلوق إذا أراد شيئا احتاج إلى معين وقد يعترضه مانع، أما إرادة الله فلا معين لها ولا مانع.",
+   "src": [
+    "S1"
+   ]
+  },
+  "similar": {
+   "en": "It is reported that Abu Bakr, in his final illness, was asked what the physician had said. He answered: \"He told me: I do whatever I will.\"",
+   "ar": "يروى أن أبا بكر الصديق سئل في مرض موته عما قاله له الطبيب، فقال: قال لي إني فعال لما أريد.",
+   "src": [
+    "K1",
+    "K2",
+    "K3"
+   ]
+  },
+  "reflection": {
+   "en": "Which of your plans needs you to do your part, then leave the rest to Allah?",
+   "ar": "أي خططك يحتاج منك أن تقوم بما عليك ثم تترك الباقي لله؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "One who always does what He wills",
+    "ar": "فعال: يفعل ما أراد، ولا يعجزه شيء",
+    "src": [
+     "S1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "17": {
+  "theme": {
+   "en": "The Messenger is asked whether he has heard of the armies that gathered against the truth. It is a call to patience with his people's harm.",
+   "ar": "سؤال للرسول عن خبر الجنود الذين تجمعوا لمحاربة الحق، وفيه دعوة له إلى الصبر على أذى قومه.",
+   "src": [
+    "M1",
+    "T3"
+   ]
+  },
+  "note": {
+   "en": "At-Tabari explains that earlier messengers bore such harm patiently and were not turned away from delivering their message.",
+   "ar": "يبين الطبري أن الرسل السابقين صبروا على مثل هذا الأذى، ولم يصرفهم ذلك عن تبليغ رسالتهم.",
+   "src": [
+    "T3"
+   ]
+  },
+  "reflection": {
+   "en": "Whose story gives you patience when things are difficult?",
+   "ar": "قصة من تمنحك الصبر حين تضيق بك الأمور؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "news, account",
+    "ar": "حديث: خبر",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "armies, gathered forces",
+    "ar": "الجنود: الجموع المتجندة",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "18": {
+  "theme": {
+   "en": "They were Pharaoh, and Thamud, the people of Salih. They denied the messengers, and Allah destroyed them.",
+   "ar": "هم فرعون، وثمود قوم صالح، كذبوا المرسلين فأهلكهم الله.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "Only Pharaoh is named, though his followers are meant too, because he was the head of his army.",
+   "ar": "ذكر فرعون وحده والمراد هو وقومه، لأنه كان رئيس جنده.",
+   "src": [
+    "T4"
+   ]
+  },
+  "reflection": {
+   "en": "Where do others follow your lead, at home, at work or among friends? What would you like them to find there?",
+   "ar": "أين يقتدي بك غيرك، في البيت أو العمل أو بين الأصدقاء؟ وماذا تحب أن يجدوا عندك؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Read a short passage about the prophet Salih and his people.",
+   "ar": "اقرأ مقطعا قصيرا عن نبي الله صالح وقومه.",
+   "from": "theme"
+  }
+ },
+ "19": {
+  "theme": {
+   "en": "It is not that the news of earlier nations never reached them. Those who disbelieve persist in denial, following their desires.",
+   "ar": "لم يكن السبب أن أخبار الأمم السابقة لم تبلغهم، بل الذين كفروا مستمرون في التكذيب اتباعا لأهوائهم.",
+   "src": [
+    "M1",
+    "T1"
+   ]
+  },
+  "note": {
+   "en": "At-Tabari adds that they were following the ways of their forefathers. Al-Sa'di says that signs and counsel do not benefit them.",
+   "ar": "يضيف الطبري أنهم اتبعوا سنن آبائهم. ويقول السعدي إن الآيات لا تنفع فيهم ولا تجدي معهم العظات.",
+   "src": [
+    "T1",
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "What helps you listen fairly to something you would prefer not to hear?",
+   "ar": "ما الذي يعينك على الإنصات بإنصاف لما لا تحب سماعه؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "denial, calling the truth false",
+    "ar": "تكذيب: إنكار الحق ورده",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   }
+  ]
+ },
+ "20": {
+  "theme": {
+   "en": "Allah surrounds them with His knowledge and power. None of their deeds escapes Him.",
+   "ar": "أحاط الله بهم علما وقدرة، فلا يفوته شيء من أعمالهم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "There is a severe warning in this for the disbelievers: they are in His grasp and cannot escape Him.",
+   "ar": "في هذا وعيد شديد للكافرين، فهم في قبضة الله ولا يفوتونه.",
+   "src": [
+    "S1",
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "What feels out of control to you, but is not outside Allah's knowledge and power?",
+   "ar": "ما الأمر الذي تراه خارجا عن السيطرة، وهو لا يخرج عن علم الله وقدرته؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "surrounding, encompassing",
+    "ar": "محيط: لا يخرج عن علمه وقدرته شيء",
+    "src": [
+     "S1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "21": {
+  "theme": {
+   "en": "The Quran is not poetry, as the deniers claimed. It is a noble Quran, wide in meaning and full of good and knowledge.",
+   "ar": "ليس القرآن شعرا كما زعم المكذبون، بل هو قرآن كريم، واسع المعاني كثير الخير والعلم.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "One word answers the claim that it was poetry: \"majid\", meaning noble, great in meaning and abundant in good.",
+   "ar": "كلمة واحدة ترد على من قال إنه شعر: \"مجيد\"، أي كريم عظيم المعاني كثير الخير.",
+   "src": [
+    "S1",
+    "B1",
+    "T2"
+   ]
+  },
+  "reflection": {
+   "en": "Which verse has opened a new meaning for you after you had read it many times?",
+   "ar": "أي آية ظهر لك فيها معنى جديد بعد أن قرأتها مرات كثيرة؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Read the meaning of one verse you already know by heart.",
+   "ar": "اقرأ معنى آية تحفظها من قبل.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "glorious, noble and full of good",
+    "ar": "مجيد: كريم شريف كثير الخير",
+    "src": [
+     "B1",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "22": {
+  "theme": {
+   "en": "It is in a Tablet guarded on high from change, distortion, addition and loss.",
+   "ar": "هو في لوح محفوظ في الملأ الأعلى من التبديل والتحريف والزيادة والنقص.",
+   "src": [
+    "M1",
+    "K1"
+   ]
+  },
+  "note": {
+   "en": "Another recitation makes \"guarded\" describe the Quran itself, so the meaning is a Quran protected from change.",
+   "ar": "في قراءة أخرى تكون كلمة \"محفوظ\" صفة للقرآن نفسه، فالمعنى أنه محفوظ من التغيير.",
+   "src": [
+    "T5",
+    "T6",
+    "B1"
+   ]
+  },
+  "reflection": {
+   "en": "What does it mean to you to hold words that have been kept safe like this?",
+   "ar": "ماذا يعني لك أن بين يديك كلاما حفظ على هذا النحو؟",
+   "from": "theme"
+  },
+  "prayer": {
+   "en": "Recite this last verse without hurrying, giving each letter its due care.",
+   "ar": "اقرأ هذه الآية الأخيرة من غير عجلة، واعتن بحروفها.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "a tablet",
+    "ar": "لوح: المراد هنا اللوح المحفوظ",
+    "src": [
+     "S1",
+     "T2"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "guarded, protected",
+    "ar": "محفوظ: مصون من التغيير",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   }
+  ]
+ }
+}

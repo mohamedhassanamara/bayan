@@ -37,7 +37,14 @@
      "M1"
     ]
    }
-  ]
+  ],
+  "similar": {
+   "en": "It is reported that when two of the Companions met, they would not part until one had recited this surah to the other.",
+   "ar": "مما روي أن الرجلين من الصحابة كانا إذا التقيا لم يتفرقا حتى يقرأ أحدهما هذه السورة على الآخر.",
+   "src": [
+    "K12"
+   ]
+  }
  },
  "2": {
   "theme": {
@@ -96,13 +103,6 @@
    "ar": "مما قيل فيها: بالإيمان والعمل الصالح يكمل الإنسان نفسه، وبالتواصي بالحق والتواصي بالصبر يكمل غيره.",
    "src": [
     "S6"
-   ]
-  },
-  "similar": {
-   "en": "It is reported in the passage on this surah that two Companions would not part until one had recited it to the other.",
-   "ar": "مما روي أن الرجلين من الصحابة كانا إذا التقيا لم يتفرقا حتى يقرأ أحدهما هذه السورة على الآخر.",
-   "src": [
-    "K12"
    ]
   },
   "reflection": {

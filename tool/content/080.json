@@ -1,0 +1,1716 @@
+{
+ "1": {
+  "theme": {
+   "en": "The Prophet ﷺ frowned and turned away. He was busy calling leaders of Quraysh to Islam when a blind man came to him for guidance.",
+   "ar": "عبس النبي ﷺ وأعرض، وكان منشغلا بدعوة كبار قريش إلى الإسلام حين جاءه رجل أعمى يطلب الإرشاد.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "He was eager for people to be guided, and hoped that the wealthy man before him would be. These verses came to him as a gentle reproach.",
+   "ar": "كان ﷺ حريصا على هداية الخلق، ويرجو هداية الغني الذي أمامه، فجاءت الآيات عتابا لطيفا له.",
+   "src": [
+    "S3"
+   ]
+  },
+  "reflection": {
+   "en": "Has a gentle correction ever helped you see something better? What made it easy to accept?",
+   "ar": "هل نفعك يوما عتاب لطيف؟ وما الذي جعلك تتقبله؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "he frowned",
+    "ar": "عبس: قطب وجهه",
+    "src": [
+     "M1",
+     "T3"
+    ]
+   },
+   {
+    "w": 1,
+    "en": "and turned away",
+    "ar": "وتولى: أعرض",
+    "src": [
+     "M1",
+     "B3"
+    ]
+   }
+  ]
+ },
+ "2": {
+  "theme": {
+   "en": "The man was Abdullah ibn Umm Maktum, who was blind. He had come asking the Prophet ﷺ to teach him from what Allah had taught him.",
+   "ar": "الرجل هو عبد الله بن أم مكتوم، وكان أعمى، جاء يطلب من النبي ﷺ أن يعلمه مما علمه الله.",
+   "src": [
+    "M1",
+    "B1"
+   ]
+  },
+  "note": {
+   "en": "He called out several times, not knowing that the Prophet ﷺ was occupied with other people.",
+   "ar": "كرر النداء وهو لا يدري أن النبي ﷺ مقبل على غيره.",
+   "src": [
+    "B1"
+   ]
+  },
+  "reflection": {
+   "en": "When someone interrupts you, what might they not know about your situation, or you about theirs?",
+   "ar": "حين يقاطعك أحد، ما الذي قد لا يعرفه عن حالك، أو لا تعرفه أنت عن حاله؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Offer practical help to someone with a disability, and ask first what would be useful.",
+   "ar": "اعرض المساعدة على شخص من ذوي الإعاقة، واسأله أولا عما ينفعه.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "the blind man",
+    "ar": "الأعمى: فاقد البصر",
+    "src": [
+     "M1",
+     "E2"
+    ]
+   }
+  ]
+ },
+ "3": {
+  "theme": {
+   "en": "The Prophet ﷺ is asked: how could you know? This blind man may be the one who becomes purified of his sins.",
+   "ar": "يقال للنبي ﷺ: وما يعلمك؟ لعل هذا الأعمى يتطهر من ذنوبه.",
+   "src": [
+    "M1",
+    "T2",
+    "T3"
+   ]
+  },
+  "note": {
+   "en": "One explanation of this purity is letting go of bad character and taking on beautiful character.",
+   "ar": "ومما قيل في هذا التطهر: أن يترك الأخلاق السيئة ويتصف بالأخلاق الجميلة.",
+   "src": [
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "Who has surprised you with a goodness that you could not have guessed at first?",
+   "ar": "من فاجأك بخير لم تكن تتوقعه منه أول الأمر؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "makes you know",
+    "ar": "يدريك: يعلمك",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "becomes purified",
+    "ar": "يزكى: يتطهر",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   }
+  ]
+ },
+ "4": {
+  "theme": {
+   "en": "Or he may take the advice he hears to heart, and benefit from it.",
+   "ar": "أو لعله يتعظ بما يسمع من الموعظة فينتفع بها.",
+   "src": [
+    "M1",
+    "B1"
+   ]
+  },
+  "note": {
+   "en": "This benefit is the very purpose for which messengers are sent and reminders given.",
+   "ar": "هذا الانتفاع هو المقصود من بعثة الرسل ومن وعظ الناس وتذكيرهم.",
+   "src": [
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "Which piece of advice, heard years ago, still helps you now?",
+   "ar": "أي نصيحة سمعتها قبل سنوات ما زالت تنفعك إلى الآن؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Thank a person whose advice once did you good.",
+   "ar": "اشكر شخصا نفعتك نصيحته يوما.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "takes heed",
+    "ar": "يذكر: يتعظ",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "the reminder, good counsel",
+    "ar": "الذكرى: الموعظة",
+    "src": [
+     "B1"
+    ]
+   }
+  ]
+ },
+ "5": {
+  "theme": {
+   "en": "Then the other person is described: the one whose wealth made him feel he had no need of faith.",
+   "ar": "ثم يذكر الشخص الآخر، وهو من رأى نفسه بماله مستغنيا عن الإيمان.",
+   "src": [
+    "M1",
+    "B1"
+   ]
+  },
+  "reflection": {
+   "en": "What do your comforts give you, and what can they never give you?",
+   "ar": "ماذا تعطيك أسباب الراحة التي عندك؟ وما الذي لا تستطيع أن تعطيك إياه؟",
+   "from": "theme"
+  },
+  "prayer": {
+   "en": "In sujud, tell Allah in your own words that you need Him.",
+   "ar": "أخبر ربك في سجودك بكلماتك أنك محتاج إليه.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "felt he had no need",
+    "ar": "استغنى: رأى نفسه غير محتاج",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "6": {
+  "theme": {
+   "en": "To him the Prophet ﷺ gave his attention, and listened to his words, in the hope that he would accept Islam.",
+   "ar": "هذا الرجل هو الذي أقبل عليه النبي ﷺ وأصغى إلى كلامه باهتمام، رجاء أن يدخل في الإسلام.",
+   "src": [
+    "B1",
+    "T1"
+   ]
+  },
+  "note": {
+   "en": "The contrast is with someone more deserving of that attention, for this wealthy man neither asked nor sought to learn.",
+   "ar": "في الآية مقابلة مع من هو أولى بهذا الاهتمام، فالغني هنا لم يكن يسأل ولا يطلب العلم.",
+   "src": [
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "How do you decide who gets your time when several people need it?",
+   "ar": "كيف تختار من تعطيه وقتك حين يحتاج إليك أكثر من شخص؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "you turn with full attention",
+    "ar": "تصدى: تتعرض وتقبل باهتمام",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "7": {
+  "theme": {
+   "en": "The Prophet ﷺ is not to blame if that man does not believe and is not purified. His duty is to convey the message.",
+   "ar": "لا شيء على النبي ﷺ إن لم يؤمن ذلك الرجل ولم يتزك، فما عليه إلا البلاغ.",
+   "src": [
+    "B1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "One tafsir draws a principle from this: do not leave a certain good for one that is only imagined.",
+   "ar": "أخذ أحد المفسرين من هذا قاعدة: لا تترك مصلحة متحققة من أجل مصلحة متوهمة.",
+   "src": [
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "Is there an outcome you have been carrying that was never in your hands?",
+   "ar": "هل تحمل هم نتيجة لم تكن يوما في يدك؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Finish one useful thing that is in front of you before you chase another possibility.",
+   "ar": "أتم أمرا نافعا بين يديك، قبل أن تلاحق احتمالا آخر.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "he becomes purified",
+    "ar": "يزكى: يتطهر",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   }
+  ]
+ },
+ "8": {
+  "theme": {
+   "en": "The blind man is different: he came hurrying to the Prophet ﷺ, eager to meet him and looking for what is good.",
+   "ar": "أما الأعمى فحاله مختلفة: جاء إلى النبي ﷺ مسرعا، حريصا على لقائه وباحثا عن الخير.",
+   "src": [
+    "M1",
+    "E1",
+    "N1",
+    "T1"
+   ]
+  },
+  "reflection": {
+   "en": "What would you hurry across town to learn, if you knew that someone could teach you?",
+   "ar": "ما الذي تسرع إلى تعلمه لو عرفت من يعلمك إياه؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Take one real step towards learning something about your faith: ask, register, or open the book.",
+   "ar": "اخط خطوة فعلية نحو تعلم شيء من دينك: اسأل، أو سجل في درس، أو افتح الكتاب.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "hurrying",
+    "ar": "يسعى: يسرع في مشيه",
+    "src": [
+     "M1",
+     "E1"
+    ]
+   }
+  ]
+ },
+ "9": {
+  "theme": {
+   "en": "He came with fear of his Lord in his heart.",
+   "ar": "جاء وفي قلبه خشية من ربه.",
+   "src": [
+    "M1",
+    "T1"
+   ]
+  },
+  "note": {
+   "en": "One tafsir connects this fear with his seeking guidance: he feared Allah lest he fall short in it.",
+   "ar": "ربط أحد التفاسير هذه الخشية بطلبه الهداية، فقد كان يخشى الله أن يقصر فيه.",
+   "src": [
+    "N1"
+   ]
+  },
+  "reflection": {
+   "en": "Two people can sit in the same gathering with very different hearts. What do you hope to bring with yours?",
+   "ar": "قد يجتمع اثنان في مجلس واحد وقلباهما مختلفان، فبأي قلب تحب أن تحضر؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "he fears, meaning his Lord",
+    "ar": "يخشى: يخاف ربه",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   }
+  ]
+ },
+ "10": {
+  "theme": {
+   "en": "The Prophet ﷺ was occupied away from him with the leaders of the idolaters.",
+   "ar": "تشاغل عنه النبي ﷺ بغيره من أكابر المشركين.",
+   "src": [
+    "M1",
+    "E1",
+    "B1"
+   ]
+  },
+  "note": {
+   "en": "From here Allah commanded His Messenger to warn all people alike: noble and weak, poor and rich, men and women, young and old.",
+   "ar": "ومن هنا أمر الله رسوله أن يسوي بين الناس في الإنذار: الشريف والضعيف، والفقير والغني، والرجال والنساء، والصغار والكبار.",
+   "src": [
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "In a room full of people, who tends to be noticed last, and how could you greet them first?",
+   "ar": "في مجلس مليء بالناس، من يلتفت إليه آخرا عادة؟ وكيف تبدأ به أنت؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Sit with someone who is often left out, and ask how they are.",
+   "ar": "اجلس مع شخص يغفل عنه الناس، واسأله عن حاله.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "you are distracted and occupied elsewhere",
+    "ar": "تلهى: تتشاغل",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "11": {
+  "theme": {
+   "en": "No, it should not be so. This surah is a reminder for the Prophet ﷺ and for all who wish to take heed.",
+   "ar": "ليس الأمر كذلك، فهذه السورة موعظة للنبي ﷺ ولكل من شاء أن يتعظ.",
+   "src": [
+    "M1",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "What is the reminder? Some say this surah or its counsel to treat people equally in conveying knowledge. Others say the Quran.",
+   "ar": "ما هذه التذكرة؟ قيل: هذه السورة، أو الوصية بالمساواة بين الناس في إبلاغ العلم، وقيل: القرآن.",
+   "src": [
+    "K1",
+    "K2"
+   ]
+  },
+  "reflection": {
+   "en": "What has this surah reminded you of so far?",
+   "ar": "بماذا ذكرتك هذه السورة حتى الآن؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "a reminder and lesson",
+    "ar": "تذكرة: موعظة وتذكير",
+    "src": [
+     "M1",
+     "T3"
+    ]
+   }
+  ]
+ },
+ "12": {
+  "theme": {
+   "en": "Whoever wishes may remember, and take to heart what is in this Quran.",
+   "ar": "من شاء ذكر واتعظ بما في هذا القرآن.",
+   "src": [
+    "M1",
+    "B1"
+   ]
+  },
+  "note": {
+   "en": "One explanation of remembering it is acting on it. Another is remembering Allah in all one's affairs.",
+   "ar": "مما قيل في معناه: من شاء عمل به، وقيل: من شاء ذكر الله في جميع أموره.",
+   "src": [
+    "S1",
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "Which ordinary moment of your day could hold a little more remembrance?",
+   "ar": "أي لحظة عادية في يومك تتسع لمزيد من الذكر؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Choose one verse you know well and act on it before the day ends.",
+   "ar": "اختر آية تعرفها جيدا، واعمل بها قبل أن ينتهي اليوم.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "wished",
+    "ar": "شاء: أراد",
+    "src": [
+     "B1",
+     "N3"
+    ]
+   }
+  ]
+ },
+ "13": {
+  "theme": {
+   "en": "The Quran is in honoured pages, held in reverence.",
+   "ar": "القرآن في صحف معظمة موقرة.",
+   "src": [
+    "N4",
+    "K1"
+   ]
+  },
+  "note": {
+   "en": "One explanation is that these pages are the Preserved Tablet. Another is that they are the books of the prophets.",
+   "ar": "قيل: المراد بهذه الصحف اللوح المحفوظ، وقيل: كتب الأنبياء.",
+   "src": [
+    "B1",
+    "B2"
+   ]
+  },
+  "reflection": {
+   "en": "What does honouring the Quran look like in your home?",
+   "ar": "كيف يبدو تعظيم القرآن في بيتك؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Give your mushaf a clean and worthy place, somewhere you will easily reach it.",
+   "ar": "اجعل لمصحفك مكانا نظيفا لائقا يسهل أن تصل إليه.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "pages, scrolls",
+    "ar": "صحف: صفحات مكتوبة",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "honoured",
+    "ar": "مكرمة: معظمة موقرة",
+    "src": [
+     "K1",
+     "N4"
+    ]
+   }
+  ]
+ },
+ "14": {
+  "theme": {
+   "en": "These pages are high in rank, and pure from any stain, addition or loss.",
+   "ar": "هذه الصحف عالية القدر، مطهرة من الدنس ومن الزيادة والنقص.",
+   "src": [
+    "N4",
+    "K1"
+   ]
+  },
+  "note": {
+   "en": "They are also described as pure in that the devils cannot reach them or steal from them.",
+   "ar": "ومن طهارتها أيضا أن الشياطين لا تنالها ولا تسترق منها شيئا.",
+   "src": [
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "Much of what we read is edited, lost or forgotten. What does it mean to you to hold words kept pure?",
+   "ar": "كثير مما نقرؤه يتغير أو يضيع أو ينسى، فماذا يعني لك أن تقرأ كلاما محفوظا؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "raised, high in rank",
+    "ar": "مرفوعة: عالية القدر",
+    "src": [
+     "S1",
+     "K1"
+    ]
+   },
+   {
+    "w": 1,
+    "en": "kept pure",
+    "ar": "مطهرة: سالمة من الدنس",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   }
+  ]
+ },
+ "15": {
+  "theme": {
+   "en": "The pages are in the hands of angels, who are envoys between Allah and His servants.",
+   "ar": "هذه الصحف بأيدي ملائكة هم سفراء بين الله وعباده.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "The word is also explained as scribes, or as those who recite. In the sense of envoy, it is used for one who makes peace between people.",
+   "ar": "فسرت الكلمة أيضا بالكتبة وبالقراء، والسفير في اللغة من يسعى بين الناس بالصلح.",
+   "src": [
+    "B1",
+    "B3",
+    "K3"
+   ]
+  },
+  "reflection": {
+   "en": "Who carried the Quran to you: one of your parents, a teacher, a friend? What do you remember of them?",
+   "ar": "من أوصل القرآن إليك: أحد والديك، أو معلم، أو صديق؟ وماذا تذكر عنه؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Carry a kind word between two people who have grown distant.",
+   "ar": "انقل كلمة طيبة بين شخصين تباعدا.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "envoys; scribes in another explanation",
+    "ar": "سفرة: رسل من الملائكة، وقيل: كتبة",
+    "src": [
+     "M1",
+     "B3"
+    ]
+   }
+  ]
+ },
+ "16": {
+  "theme": {
+   "en": "These angels are honoured by their Lord, good in character and pure in what they do.",
+   "ar": "هؤلاء الملائكة كرام عند ربهم، حسنة أخلاقهم، بارة أفعالهم.",
+   "src": [
+    "M1",
+    "N4"
+   ]
+  },
+  "note": {
+   "en": "One tafsir takes a lesson from this for people who carry the Quran: their words and actions should be upright too.",
+   "ar": "أخذ أحد المفسرين من هذا درسا لحامل القرآن: أن تكون أقواله وأفعاله على السداد والرشاد.",
+   "src": [
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "Which verse would you love people to see in the way you treat them?",
+   "ar": "أي آية تتمنى أن يراها الناس في معاملتك لهم؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Let what you recite shape one conversation: speak gently in it.",
+   "ar": "اجعل لما تتلوه أثرا في حديث واحد، وتكلم فيه بلطف.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "honoured, noble",
+    "ar": "كرام: ذوو كرامة عند ربهم",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 1,
+    "en": "dutiful, doing much good",
+    "ar": "بررة: مطيعون كثيرو الخير",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "17": {
+  "theme": {
+   "en": "The disbelieving human is cursed: how severe is his disbelief in his Lord!",
+   "ar": "لعن الإنسان الكافر، فما أشد كفره بربه!",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "The ending can be read as wonder at his disbelief despite all of Allah's kindness to him, or as a question: what led him to disbelieve?",
+   "ar": "في آخر الآية وجهان: التعجب من كفره مع كثرة إحسان الله إليه، أو السؤال: ما الذي حمله على الكفر؟",
+   "src": [
+    "B2",
+    "B3",
+    "T5",
+    "T6"
+   ]
+  },
+  "reflection": {
+   "en": "Which of Allah's kindnesses to you would you name first?",
+   "ar": "أي إحسان من الله إليك تذكره أولا؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Write down 3 blessings from this week and thank Allah for each.",
+   "ar": "اكتب 3 نعم من هذا الأسبوع، واشكر الله على كل واحدة.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "literally \"killed\"; here it means cursed",
+    "ar": "قتل: من القتل، والمراد هنا اللعن",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "18": {
+  "theme": {
+   "en": "A question to the person who disbelieves and acts with arrogance: from what did his Lord create him?",
+   "ar": "سؤال للإنسان الذي يكفر ويتكبر: من أي شيء خلقه ربه؟",
+   "src": [
+    "T1",
+    "M1"
+   ]
+  },
+  "note": {
+   "en": "It is phrased as a question, but its purpose is to make him acknowledge that Allah is his Creator.",
+   "ar": "لفظ الآية استفهام، والمراد به التقرير، ليعلم أن الله خالقه.",
+   "src": [
+    "B1"
+   ]
+  },
+  "reflection": {
+   "en": "How does remembering where we came from change the way we look at other people?",
+   "ar": "كيف يغير تذكر أصلنا نظرتنا إلى الآخرين؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "He created him",
+    "ar": "خلقه: أوجده",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "19": {
+  "theme": {
+   "en": "From a small drop of fluid Allah created him, and He determined his creation stage after stage in his mother's womb.",
+   "ar": "خلقه الله من ماء قليل، وقدر خلقه طورا بعد طور وهو في رحم أمه.",
+   "src": [
+    "M1",
+    "T1"
+   ]
+  },
+  "note": {
+   "en": "One explanation adds that He perfected his outer and inner abilities. Another is that his lifespan, provision and deeds were decreed.",
+   "ar": "ومما قيل: أتقن الله قواه الظاهرة والباطنة، وقيل: قدر أجله ورزقه وعمله.",
+   "src": [
+    "S1",
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "You were cared for before you could ask for anything. What does that tell you about your Lord?",
+   "ar": "لقد نلت العناية قبل أن تستطيع أن تطلب شيئا، فماذا يقول لك ذلك عن ربك؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Ask your mother, or someone who knew you as a baby, about the days when you were born.",
+   "ar": "اسأل أمك، أو من عرفك رضيعا، عن أيام ولادتك.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "a small drop of fluid",
+    "ar": "نطفة: ماء قليل",
+    "src": [
+     "M1",
+     "E1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "and determined his form in stages",
+    "ar": "فقدره: قدر خلقه أطوارا",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "20": {
+  "theme": {
+   "en": "Then Allah made the way easy for him. One explanation is his way out of his mother's womb, another is the path of good and evil made clear.",
+   "ar": "ثم يسر الله له السبيل، فقيل: خروجه من بطن أمه، وقيل: بيان طريق الخير والشر له.",
+   "src": [
+    "M1",
+    "N3",
+    "K1",
+    "K2"
+   ]
+  },
+  "similar": {
+   "en": "Those who explain it as guidance link it to a verse in Al-Insan, which says that Allah showed the human being the way.",
+   "ar": "من فسره بالهداية ربطه بآية في سورة الإنسان معناها أن الله بين للإنسان الطريق.",
+   "src": [
+    "K2",
+    "T9"
+   ]
+  },
+  "reflection": {
+   "en": "Looking at your life so far, where was a way opened for you that you could not have opened alone?",
+   "ar": "حين تتأمل ما مضى من حياتك، أين فتح لك طريق لم تكن لتفتحه وحدك؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Make something easier for another person, such as an errand, a form or a lift.",
+   "ar": "يسر على غيرك أمرا، كقضاء حاجة أو تعبئة ورقة أو توصيلة.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "the way",
+    "ar": "السبيل: الطريق",
+    "src": [
+     "T1",
+     "B2"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "He made it easy",
+    "ar": "يسره: سهله",
+    "src": [
+     "M1",
+     "B2"
+    ]
+   }
+  ]
+ },
+ "21": {
+  "theme": {
+   "en": "Then Allah caused him to die, and gave him a grave to be covered in until he is raised.",
+   "ar": "ثم أماته الله، وجعل له قبرا يوارى فيه إلى أن يبعث.",
+   "src": [
+    "M1",
+    "B1"
+   ]
+  },
+  "note": {
+   "en": "Burial is described as an honour given to human beings, whose bodies are not left on the surface of the earth.",
+   "ar": "وصف الدفن بأنه إكرام للإنسان، فلا يترك جسده على وجه الأرض.",
+   "src": [
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "How have you seen people show care for someone who died?",
+   "ar": "كيف رأيت الناس يعتنون بمن مات منهم؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Offer comfort to a family that has lost someone: a visit, a meal or a call.",
+   "ar": "خفف عن أهل ميت بزيارة أو طعام أو اتصال.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "and gave him a grave",
+    "ar": "فأقبره: جعل له قبرا",
+    "src": [
+     "M1",
+     "T3"
+    ]
+   }
+  ]
+ },
+ "22": {
+  "theme": {
+   "en": "Then, when He wills, Allah will bring him back to life to be judged and repaid.",
+   "ar": "ثم إذا شاء الله بعثه بعد موته للحساب والجزاء.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "From the first drop to the resurrection, Allah alone directs a person's affairs, and no one shares in that with Him.",
+   "ar": "الله وحده هو الذي يدبر أمر الإنسان في هذه المراحل كلها، لا يشاركه في ذلك أحد.",
+   "src": [
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "Creation, life, death, return: which of these stages do you think about most?",
+   "ar": "الخلق ثم الحياة ثم الموت ثم البعث: أي هذه المراحل تشغل تفكيرك أكثر؟",
+   "from": "note"
+  },
+  "prayer": {
+   "en": "As you rise from sujud, remember the One who will raise you again.",
+   "ar": "حين ترفع من سجودك، تذكر من سيبعثك بعد الموت.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "He brought him back to life",
+    "ar": "أنشره: أحياه بعد موته",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "23": {
+  "theme": {
+   "en": "The disbeliever imagines that he has given his Lord His due. He has not: he did not carry out what Allah commanded him.",
+   "ar": "يظن الكافر أنه أدى حق ربه، وليس الأمر كذلك، فهو لم يؤد ما أمره الله به.",
+   "src": [
+    "M1",
+    "N4"
+   ]
+  },
+  "note": {
+   "en": "An early view takes it more widely: no one ever fulfils all that Allah made obligatory on them.",
+   "ar": "وروي عن بعض السلف معنى أعم: لا يؤدي أحد أبدا كل ما فرض عليه.",
+   "src": [
+    "K2",
+    "T5",
+    "T6"
+   ]
+  },
+  "reflection": {
+   "en": "If none of us gives Allah His full due, what does that teach you about asking for His forgiveness?",
+   "ar": "إن كان لا أحد منا يوفي حق الله كاملا، فماذا يعلمك ذلك عن طلب مغفرته؟",
+   "from": "note"
+  },
+  "prayer": {
+   "en": "After your next prayer, say astaghfirullah slowly, with your heart present.",
+   "ar": "بعد صلاتك القادمة، قل أستغفر الله بتمهل وقلب حاضر.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "fulfilled, carried out",
+    "ar": "يقض: يؤد ويفعل",
+    "src": [
+     "M1",
+     "B2"
+    ]
+   }
+  ]
+ },
+ "24": {
+  "theme": {
+   "en": "The human being is told to think about his food: how Allah created and arranged it, and made it a means for him to live.",
+   "ar": "يؤمر الإنسان أن يتدبر طعامه: كيف خلقه الله ودبره له، وجعله سببا لحياته.",
+   "src": [
+    "N1",
+    "B1"
+   ]
+  },
+  "note": {
+   "en": "In this is a reminder of His favour, and also a proof: He who brings plants out of lifeless earth can bring bodies back to life.",
+   "ar": "في هذا تذكير بالنعمة، وفيه دليل أيضا: من يحيي النبات من الأرض الهامدة يحيي الأجسام بعد فنائها.",
+   "src": [
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "Think of your last meal. How many hands and seasons did it pass through before it reached you?",
+   "ar": "تذكر آخر وجبة أكلتها، كم يدا وكم موسما مرت به قبل أن تصل إليك؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Eat one meal without a screen, and pay attention to what is on your plate.",
+   "ar": "تناول وجبة واحدة بلا شاشة، وتأمل ما في طبقك.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "let him look and reflect",
+    "ar": "فلينظر: ليتأمل ويتفكر",
+    "src": [
+     "N1",
+     "S1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "his food",
+    "ar": "طعامه: ما يأكله",
+    "src": [
+     "N1",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "25": {
+  "theme": {
+   "en": "It begins with rain, which Allah sends down on the earth in abundance.",
+   "ar": "يبدأ الأمر بالمطر الذي ينزله الله على الأرض بغزارة.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "What do you usually feel when it rains? What might you add to that feeling now?",
+   "ar": "بم تشعر عادة حين ينزل المطر؟ وماذا يمكن أن تضيف إلى ذلك الشعور الآن؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Save a little water while you wash or cook, as a way of valuing it.",
+   "ar": "وفر قليلا من الماء حين تغتسل أو تطبخ، تقديرا لهذه النعمة.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "We poured down",
+    "ar": "صببنا: أنزلنا بكثرة",
+    "src": [
+     "S1",
+     "T6"
+    ]
+   }
+  ]
+ },
+ "26": {
+  "theme": {
+   "en": "Then Allah splits the earth open so that plants come through.",
+   "ar": "ثم يشق الله الأرض فيخرج منها النبات.",
+   "src": [
+    "M1",
+    "T1"
+   ]
+  },
+  "note": {
+   "en": "One tafsir describes the water settling into the soil and reaching the seeds inside it, until they sprout, rise and appear above the ground.",
+   "ar": "يصف أحد التفاسير الماء وهو يسكن في الأرض ويتخلل الحب المودع فيها، حتى ينبت ويرتفع ويظهر على وجهها.",
+   "src": [
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "What good are you waiting for that may still be growing out of sight?",
+   "ar": "أي خير تنتظره ولعله ما زال ينمو بعيدا عن عينك؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Plant a seed, or water a plant that needs care.",
+   "ar": "ازرع بذرة، أو اسق نبتة تحتاج إلى عناية.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "We split open",
+    "ar": "شققنا: فتقنا",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   }
+  ]
+ },
+ "27": {
+  "theme": {
+   "en": "Allah makes grain grow in it: wheat, barley, corn and other kinds.",
+   "ar": "وينبت الله فيها الحبوب من قمح وشعير وذرة وغيرها.",
+   "src": [
+    "M1",
+    "T1"
+   ]
+  },
+  "note": {
+   "en": "The word covers every kind of grain, with all its varieties.",
+   "ar": "تشمل الكلمة الحبوب كلها على اختلاف أصنافها.",
+   "src": [
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "Bread and rice are on the table so often that we stop seeing them. What everyday food are you most thankful for?",
+   "ar": "الخبز والأرز على موائدنا كثيرا حتى لا نكاد ننتبه إليهما، فأي طعام يومي تشكر الله عليه أكثر؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Put aside some flour, rice or bread for a family that could use it.",
+   "ar": "خصص شيئا من الدقيق أو الأرز أو الخبز لأسرة تحتاج إليه.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "grain of every kind",
+    "ar": "حبا: الحبوب على أنواعها",
+    "src": [
+     "T1",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "28": {
+  "theme": {
+   "en": "He also makes grapes grow, and fresh green fodder for animals.",
+   "ar": "وينبت العنب، وينبت العلف الرطب للدواب.",
+   "src": [
+    "M1",
+    "B2"
+   ]
+  },
+  "note": {
+   "en": "The word for fodder comes from cutting, because it is cut day after day.",
+   "ar": "سمي هذا العلف بالقضب من القطع، لأنه يقطع في كل الأيام.",
+   "src": [
+    "B1"
+   ]
+  },
+  "reflection": {
+   "en": "People's food and animals' food are named side by side. What does that tell you about Allah's care?",
+   "ar": "ذكر طعام الناس وعلف الدواب معا، فماذا يقول لك ذلك عن عناية الله بخلقه؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "fresh fodder cut for animals",
+    "ar": "قضبا: علف رطب تأكله الدواب",
+    "src": [
+     "B1",
+     "K1"
+    ]
+   }
+  ]
+ },
+ "29": {
+  "theme": {
+   "en": "And He makes olives grow, from which oil is pressed, and date palms.",
+   "ar": "وينبت الزيتون الذي يعصر منه الزيت، وينبت النخل.",
+   "src": [
+    "M1",
+    "B1"
+   ]
+  },
+  "note": {
+   "en": "These plants, olives and palms among them, are singled out for their many uses and benefits.",
+   "ar": "خصت هذه الأصناف بالذكر، ومنها الزيتون والنخل، لكثرة فوائدها ومنافعها.",
+   "src": [
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "What do you have that can be useful in more than one way?",
+   "ar": "ماذا لديك مما ينفع بأكثر من وجه؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Share some dates or olives with a neighbour or a colleague.",
+   "ar": "شارك جارا أو زميلا بعض التمر أو الزيتون.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "olives",
+    "ar": "زيتونا: الثمر الذي منه الزيت",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 1,
+    "en": "date palms",
+    "ar": "نخلا: شجر التمر",
+    "src": [
+     "M1",
+     "E1"
+    ]
+   }
+  ]
+ },
+ "30": {
+  "theme": {
+   "en": "And gardens filled with many trees, growing close together.",
+   "ar": "وبساتين كثيرة الأشجار، يلتف بعضها حول بعض.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "The describing word is explained as thick trees, trees intertwined with each other, or tall trees.",
+   "ar": "فسر وصف هذه الحدائق بغلظ أشجارها، وقيل: التفاف بعضها على بعض، وقيل: طولها.",
+   "src": [
+    "B1",
+    "B2",
+    "K4"
+   ]
+  },
+  "reflection": {
+   "en": "Which garden or tree do you remember with affection, and who was with you there?",
+   "ar": "أي بستان أو شجرة تذكرها بمحبة؟ ومن كان معك هناك؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Walk among trees for a while, and leave the place cleaner than you found it.",
+   "ar": "امش بين الأشجار قليلا، واترك المكان أنظف مما كان.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "gardens",
+    "ar": "حدائق: بساتين",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   },
+   {
+    "w": 1,
+    "en": "dense, thick or tall; several explanations are reported",
+    "ar": "غلبا: ملتفة أو غليظة أو طويلة، على أقوال",
+    "src": [
+     "S1",
+     "B1",
+     "K4"
+    ]
+   }
+  ]
+ },
+ "31": {
+  "theme": {
+   "en": "And fruit for people to enjoy, along with pasture for animals to graze.",
+   "ar": "وفاكهة يتلذذ بها الناس، ومرعى تأكل منه البهائم.",
+   "src": [
+    "S1",
+    "S2",
+    "T2",
+    "T3"
+   ]
+  },
+  "note": {
+   "en": "Umar recited this verse and wondered what the last word meant. Then he told himself not to strain over it, and said, in meaning: follow what is clear to you in this Book, and leave what is not.",
+   "ar": "قرأ عمر هذه الآية وسأل عن معنى الكلمة الأخيرة، ثم عد ذلك تكلفا، وقال ما معناه: اتبعوا ما اتضح لكم من هذا الكتاب، ودعوا ما لم يتضح.",
+   "src": [
+    "B6",
+    "B7"
+   ]
+  },
+  "reflection": {
+   "en": "What is already clear to you in the Quran that you would love to live by more fully?",
+   "ar": "ما الذي اتضح لك من القرآن وتحب أن تعيش به أكثر؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "fruit",
+    "ar": "فاكهة: ثمار يتلذذ بها الناس",
+    "src": [
+     "S1",
+     "T2"
+    ]
+   },
+   {
+    "w": 1,
+    "en": "pasture here, what animals graze",
+    "ar": "أبا: الكلأ والمرعى هنا",
+    "src": [
+     "S2",
+     "K8"
+    ]
+   }
+  ]
+ },
+ "32": {
+  "theme": {
+   "en": "All of this is for people to benefit from and enjoy, and for their livestock too.",
+   "ar": "كل هذا لينتفع به الناس ويتمتعوا، وتنتفع به أنعامهم.",
+   "src": [
+    "M1",
+    "T10"
+   ]
+  },
+  "note": {
+   "en": "One tafsir says that looking at these blessings makes it due on a person to thank their Lord and strive to turn to Him in obedience.",
+   "ar": "ذكر أحد المفسرين أن من تأمل هذه النعم أوجب له ذلك شكر ربه والاجتهاد في الإنابة إليه وطاعته.",
+   "src": [
+    "S2"
+   ]
+  },
+  "reflection": {
+   "en": "What does thankfulness look like when it goes beyond words?",
+   "ar": "كيف يكون الشكر حين يتجاوز الكلمات؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "After you eat, say alhamdulillah and mean it for each thing you tasted.",
+   "ar": "بعد طعامك، قل الحمد لله، واستحضر كل ما ذقته.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "a benefit, something to enjoy",
+    "ar": "متاعا: منفعة",
+    "src": [
+     "B1",
+     "M1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "and for your livestock",
+    "ar": "ولأنعامكم: لبهائمكم كالإبل ونحوها",
+    "src": [
+     "T11",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "33": {
+  "theme": {
+   "en": "Then comes the great cry of the Resurrection, so terrible that it deafens the ears.",
+   "ar": "ثم تأتي صيحة القيامة العظيمة التي تصم الأسماع من هولها.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "It is explained as one of the names of the Day of Resurrection, and possibly as the name of the blast of the Trumpet.",
+   "ar": "قيل: هو اسم من أسماء يوم القيامة، وقيل: لعله اسم للنفخة في الصور.",
+   "src": [
+    "K1",
+    "K2"
+   ]
+  },
+  "reflection": {
+   "en": "The surah moves from gardens and fruit to this cry. How does that sudden turn reach you?",
+   "ar": "تنتقل السورة من الحدائق والفاكهة إلى هذه الصيحة، فكيف تجد أثر هذا الانتقال في نفسك؟",
+   "from": "theme"
+  },
+  "prayer": {
+   "en": "Pause briefly before reciting this verse, to prepare your heart for what it describes.",
+   "ar": "قف وقفة قصيرة قبل تلاوة هذه الآية، لتهيئ قلبك لما تصفه.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "the deafening cry",
+    "ar": "الصاخة: الصيحة التي تصم الأسماع",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "34": {
+  "theme": {
+   "en": "On that Day a person will flee from his own brother because of its terror.",
+   "ar": "في ذلك اليوم يهرب الإنسان من أخيه لشدة الهول.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "A brother is among the people dearest to him and most caring towards him, and still he flees.",
+   "ar": "الأخ من أعز الناس على الإنسان ومن أشفقهم عليه، ومع ذلك يفر منه في ذلك اليوم.",
+   "src": [
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "What do you value most about your brothers and sisters, or the friends who are like them?",
+   "ar": "ما الذي تقدره أكثر في إخوتك، أو في أصدقاء كالإخوة؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Call a brother or sister just to hear how they are doing.",
+   "ar": "اتصل بأخ أو أخت لمجرد الاطمئنان.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "flees",
+    "ar": "يفر: يهرب",
+    "src": [
+     "M1",
+     "E1"
+    ]
+   }
+  ]
+ },
+ "35": {
+  "theme": {
+   "en": "He will flee even from his mother and father, because that Day is so immense.",
+   "ar": "ويفر حتى من أمه وأبيه، لأن هول ذلك اليوم عظيم.",
+   "src": [
+    "M1",
+    "K1"
+   ]
+  },
+  "note": {
+   "en": "An early scholar said that people will flee from those dearest and nearest to them, one after another, from the terror of that Day.",
+   "ar": "قال أحد السلف: يفر من الأحب فالأحب والأقرب فالأقرب، من هول ذلك اليوم.",
+   "src": [
+    "K3"
+   ]
+  },
+  "reflection": {
+   "en": "What would you like to say to your parents, or ask Allah for them, while there is time?",
+   "ar": "ماذا تحب أن تقول لوالديك، أو أن تسأل الله لهما، ما دام في العمر متسع؟",
+   "from": "theme"
+  },
+  "prayer": {
+   "en": "Make dua for your mother and father in your sujud.",
+   "ar": "ادع لأمك وأبيك في سجودك.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "and his mother",
+    "ar": "وأمه: والدته",
+    "src": [
+     "M1",
+     "E1"
+    ]
+   }
+  ]
+ },
+ "36": {
+  "theme": {
+   "en": "And from his wife and children, turning to none of them because he is occupied with himself.",
+   "ar": "ومن زوجته وأولاده، لا يلتفت إلى أحد منهم لانشغاله بنفسه.",
+   "src": [
+    "M1",
+    "B1"
+   ]
+  },
+  "note": {
+   "en": "One reason given is fear that they will claim rights that he owed them and wrongs he did to them.",
+   "ar": "ومما ذكر في سبب ذلك: الخوف من أن يطالبوه بما لهم عليه من حقوق ومظالم.",
+   "src": [
+    "T1"
+   ]
+  },
+  "reflection": {
+   "en": "Is there something between you and your family that a calm, kind conversation could settle?",
+   "ar": "هل بينك وبين أحد من أهلك أمر يمكن أن يصلحه حديث طيب هادئ؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Apologise to someone at home for a small thing, simply and without excuses.",
+   "ar": "اعتذر لأحد في بيتك عن أمر صغير، ببساطة ودون تبرير.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "and his wife",
+    "ar": "وصاحبته: زوجته",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 1,
+    "en": "and his children",
+    "ar": "وبنيه: أولاده",
+    "src": [
+     "M1",
+     "E1"
+    ]
+   }
+  ]
+ },
+ "37": {
+  "theme": {
+   "en": "On that Day each person will have a concern that keeps them from everyone else.",
+   "ar": "لكل إنسان في ذلك اليوم أمر يشغله عن غيره.",
+   "src": [
+    "M1",
+    "B1"
+   ]
+  },
+  "reflection": {
+   "en": "What takes up most of your mind these days, and how will it look to you years from now?",
+   "ar": "ما الذي يشغل أكثر تفكيرك هذه الأيام؟ وكيف ستراه بعد سنوات؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Take a few minutes alone to think about how your heart is doing.",
+   "ar": "اخل بنفسك دقائق، وتفقد حال قلبك.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "a matter, a concern",
+    "ar": "شأن: أمر",
+    "src": [
+     "N2",
+     "T3"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "keeps him occupied from others",
+    "ar": "يغنيه: يشغله عن غيره",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "38": {
+  "theme": {
+   "en": "Some faces on that Day will be bright. They are the faces of the believers with whom Allah is pleased.",
+   "ar": "وجوه في ذلك اليوم مضيئة، وهي وجوه المؤمنين الذين رضي الله عنهم.",
+   "src": [
+    "M1",
+    "T3"
+   ]
+  },
+  "note": {
+   "en": "The same word is used in Arabic for the morning when it grows bright.",
+   "ar": "وتستعمل الكلمة نفسها في العربية للصبح إذا أضاء.",
+   "src": [
+    "T3"
+   ]
+  },
+  "reflection": {
+   "en": "Whose face do you love to see lit up, and what brings that light to it?",
+   "ar": "وجه من تحب أن تراه مشرقا؟ وما الذي يبهجه؟",
+   "from": "theme"
+  },
+  "prayer": {
+   "en": "Ask Allah to make your face, and the faces of those you love, bright on that Day.",
+   "ar": "اسأل الله أن يجعل وجهك ووجوه من تحب مضيئة في ذلك اليوم.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "faces",
+    "ar": "وجوه: جمع وجه",
+    "src": [
+     "M1",
+     "E1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "bright, shining",
+    "ar": "مسفرة: مضيئة مشرقة",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "39": {
+  "theme": {
+   "en": "They laugh and rejoice at the mercy and honour that Allah has given them.",
+   "ar": "ضاحكة فرحة بما نالت من رحمة الله وكرامته.",
+   "src": [
+    "M1",
+    "B1"
+   ]
+  },
+  "note": {
+   "en": "The joy begins in their hearts, and then it shows on their faces. These are the people of Paradise.",
+   "ar": "السرور في قلوبهم، وقد ظهر أثره على وجوههم، وهؤلاء هم أهل الجنة.",
+   "src": [
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "What is the best news you have ever received? Can you imagine a joy greater than that?",
+   "ar": "ما أجمل خبر تلقيته في حياتك؟ وهل تتخيل فرحا أعظم منه؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Bring someone a piece of good news, or a reason to smile.",
+   "ar": "احمل إلى أحد خبرا سارا أو سببا للابتسام.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "laughing",
+    "ar": "ضاحكة: من الضحك فرحا",
+    "src": [
+     "M1",
+     "E1"
+    ]
+   },
+   {
+    "w": 1,
+    "en": "rejoicing",
+    "ar": "مستبشرة: فرحة",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "40": {
+  "theme": {
+   "en": "Other faces on that Day will have dust on them. They are the faces of the disbelievers.",
+   "ar": "ووجوه أخرى في ذلك اليوم عليها غبار، وهي وجوه الكفار.",
+   "src": [
+    "M1",
+    "T3"
+   ]
+  },
+  "note": {
+   "en": "One tafsir explains the dust as darkness and the gloom of worry and grief.",
+   "ar": "فسر أحد التفاسير هذه الغبرة بالسواد وكآبة الهم والحزن.",
+   "src": [
+    "B1"
+   ]
+  },
+  "reflection": {
+   "en": "Bright faces and dusty faces are set side by side here. What does the contrast make you hope for?",
+   "ar": "تتقابل هنا وجوه مضيئة ووجوه عليها غبار، فماذا يبعث فيك هذا التقابل من رجاء؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "dust",
+    "ar": "غبرة: غبار",
+    "src": [
+     "M1",
+     "E1"
+    ]
+   }
+  ]
+ },
+ "41": {
+  "theme": {
+   "en": "Darkness will cover those faces.",
+   "ar": "تعلو تلك الوجوه ظلمة وتغشاها.",
+   "src": [
+    "M1",
+    "B1"
+   ]
+  },
+  "note": {
+   "en": "One early explanation is that humiliation covers them. It is also reported that this word and the \"dust\" before it mean the same thing.",
+   "ar": "مما روي عن السلف: تغشاها ذلة، وقيل أيضا: القترة والغبرة شيء واحد.",
+   "src": [
+    "B2",
+    "T7"
+   ]
+  },
+  "reflection": {
+   "en": "What helps you turn back to Allah with hope after a mistake?",
+   "ar": "ما الذي يعينك على الرجوع إلى الله برجاء بعد الخطأ؟",
+   "from": "theme"
+  },
+  "prayer": {
+   "en": "When you recite this, ask Allah for His pardon and for a good ending.",
+   "ar": "حين تقرأ هذه الآية، اسأل الله العفو وحسن الخاتمة.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "covers them",
+    "ar": "ترهقها: تغشاها",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 1,
+    "en": "darkness",
+    "ar": "قترة: ظلمة",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "42": {
+  "theme": {
+   "en": "Those are the people who joined disbelief with wickedness: they denied Allah's signs and dared to do what He forbade.",
+   "ar": "أولئك هم الذين جمعوا بين الكفر والفجور، فكذبوا بآيات الله وتجرؤوا على محارمه.",
+   "src": [
+    "M1",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "The two words are explained as describing two places: disbelief in their hearts, and wickedness in their deeds.",
+   "ar": "فسر الوصفان بأن الكفر في قلوبهم، والفجور في أعمالهم.",
+   "src": [
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "Where do your heart and your actions agree most beautifully? What would help them agree more often?",
+   "ar": "أين يتفق قلبك وعملك أجمل اتفاق؟ وما الذي يعينهما على مزيد من ذلك؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Pick something you believe in deeply and do one small deed that shows it.",
+   "ar": "اختر أمرا تؤمن به من قلبك، واعمل عملا صغيرا يدل عليه.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "the disbelievers",
+    "ar": "الكفرة: جمع كافر",
+    "src": [
+     "B1",
+     "K1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "the wicked in their deeds",
+    "ar": "الفجرة: جمع فاجر، وهم أهل الفجور في أعمالهم",
+    "src": [
+     "B1",
+     "K1"
+    ]
+   }
+  ]
+ }
+}

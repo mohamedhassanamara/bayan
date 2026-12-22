@@ -1,0 +1,84 @@
+{
+ "1.theme.75e74e4f31b73a15": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "1.note.-4c7503741d531e4b": {
+  "verdict": "supported",
+  "id": "S4"
+ },
+ "1.reflection.-4c8a1662ce314921": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "1.action.54c60cb36f97c511": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "1.vocab2.-1c73d4cffc96f918": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "1.vocab4.61283e5151c32988": {
+  "verdict": "partly",
+  "id": "B3",
+  "why": "The Arabic explains الفتح by itself (فتح مكة) and never gives the basic meaning, while the English does (\"the opening\"). Fix: \"والفتح: دخول البلد بعد النصر، والمراد هنا مكة\"."
+ },
+ "2.theme.73f9d89a34e2cf66": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "2.note.-4665703e61cfeaa0": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "2.reflection.-73a0577d616b959": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "2.action.208fad6be7d767b3": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "2.vocab6.-a81adfc8ded393c": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "3.theme.5e03ae67b803645a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "3.note.6c62933868dcfd69": {
+  "verdict": "supported",
+  "id": "B7"
+ },
+ "3.reflection.4a398973f5de6797": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "3.action.-73c9029dfdf2ff39": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "3.prayer.-7ab9503fd925e4c6": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "3.similar.0a4b2721da2d7e2f": {
+  "verdict": "supported",
+  "id": "S2",
+  "why": "Optional: \"بعض المفسرين\" suggests several; one work is cited. \"ومما قيل\" would match \"one reading\"."
+ },
+ "3.vocab0.-44a3a44d62dfa17b": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "3.vocab3.-6ffa9b1990367ffc": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "3.vocab6.0d0f4500da160285": {
+  "verdict": "supported",
+  "id": "N1"
+ }
+}

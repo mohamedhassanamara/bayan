@@ -22,7 +22,7 @@ void main() {
     expect(report('Wrong  Word ').id, report('wrong word').id);
     expect(reportId(surah: 1, ayah: 2, text: 'x'), isNot(reportId(surah: 1, ayah: 3, text: 'x')));
     // the same value as landing/src/report.js produces
-    expect(reportId(surah: 114, ayah: 4, field: 'commentary', part: 'theme', text: 'Wrong word'), hasLength(40));
+    expect(reportId(surah: 114, ayah: 4, field: 'commentary', part: 'theme', text: 'Wrong word'), '733b81191c2b0d1124e85bc4042db789913f2a3a');
   });
   test('limits', () {
     expect(report('hi').problem, ReportProblem.empty);

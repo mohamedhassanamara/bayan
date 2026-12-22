@@ -1,0 +1,719 @@
+{
+ "1.theme.4ebe3989a387622f": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "1.note.-1cff6963a802931c": {
+  "verdict": "supported",
+  "id": "B4"
+ },
+ "1.reflection.70626bc92e5597f2": {
+  "verdict": "follows"
+ },
+ "1.similar.643f6ff25d376ddd": {
+  "verdict": "supported",
+  "id": "B5"
+ },
+ "1.vocab0.38dac8b2b1c84e35": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "1.vocab1.47f6adb7046aed9c": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "2.theme.2a7db1708799f35c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "2.note.2ffa437b1a535c38": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "2.reflection.393ac04f01d3200f": {
+  "verdict": "follows"
+ },
+ "2.vocab2.34dd5bc0906667c2": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "2.vocab5.367444a1de6fb36e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "3.theme.32cee7120b272e93": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "3.note.-f6c36013ba794a4": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "3.reflection.5a60cb0de45149f7": {
+  "verdict": "follows"
+ },
+ "3.action.-234dd585c1d71363": {
+  "verdict": "follows"
+ },
+ "3.similar.6eb0d8297ebe1a56": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "3.vocab4.72c89e08575166dc": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "4.theme.-32497495dcfe0003": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "4.note.692ffe1637d9ef9d": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "4.reflection.786cef877a98b68b": {
+  "verdict": "follows"
+ },
+ "4.vocab1.05a8530a913b3974": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "4.vocab4.-771a20045d48e708": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "5.theme.7c613fbd1050cbad": {
+  "verdict": "supported",
+  "id": "M1",
+  "why": "Optional: Arabic drops \"trials\" (المحن)."
+ },
+ "5.note.73d44044b3ef49fb": {
+  "verdict": "partly",
+  "id": "T1",
+  "why": "Arabic gives the reason as its great standing and severe terror (شدة هوله, as in T1); English softens this to \"how serious it is\". Fix EN: \"It is called great because of its weight and its severe terror.\""
+ },
+ "5.action.03955c4c3d2ff025": {
+  "verdict": "follows"
+ },
+ "5.vocab1.-25caf565b7ec4c7d": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "6.theme.7dbe969db2ae5634": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "6.note.0702b872ccf26ead": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "6.reflection.-313b087c621961e0": {
+  "verdict": "follows"
+ },
+ "6.prayer.729027144b748de9": {
+  "verdict": "follows"
+ },
+ "6.vocab1.47c2d34b6c28c41d": {
+  "verdict": "supported",
+  "id": "E1"
+ },
+ "6.vocab4.-1da9b828568e5f0a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "7.theme.12d5f98e4edf9f8f": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "7.note.1f949c4782118fa3": {
+  "verdict": "supported",
+  "id": "B8",
+  "why": "Optional: Arabic says the lowest, seventh earth; add \"seventh\" in English."
+ },
+ "7.reflection.3107c3da87de28af": {
+  "verdict": "follows"
+ },
+ "7.vocab3.302af39949436e8d": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "7.vocab5.-4865436eac99192d": {
+  "verdict": "supported",
+  "id": "N1",
+  "why": "Optional: Arabic adds that the record is there; B8 or K1 would be a stronger citation for confinement."
+ },
+ "8.theme.-549fa694a3783433": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "8.note.-64ec7e69992646c9": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "8.prayer.6507043fd3fcfeb7": {
+  "verdict": "follows"
+ },
+ "9.theme.5a1e83a875c25777": {
+  "verdict": "supported",
+  "id": "M1",
+  "why": "Optional: K1 reads this as the destiny decreed for them, not their deeds; \"one explanation\" could be noted."
+ },
+ "9.note.-1699bc1bfbbd1f88": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "9.reflection.-6690d6525f36badc": {
+  "verdict": "follows"
+ },
+ "9.action.-686ee5643d837ee7": {
+  "verdict": "follows"
+ },
+ "9.vocab1.3ada6a4f2188cc25": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "10.theme.-cf7f7d19ffcc4e6": {
+  "verdict": "supported",
+  "id": "T2",
+  "why": "Optional: \"these signs\" has no antecedent in English; \"Allah's verses\" matches the Arabic."
+ },
+ "10.note.104fbbf50f3f0ba9": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "10.vocab1.-2ac5b2eb7d4f51c3": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "10.vocab2.-42aa0cd7b8de23ad": {
+  "verdict": "supported",
+  "id": "E1"
+ },
+ "11.theme.-6063422ad3b304dc": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "11.note.-58a0f8f83bec94a4": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "11.reflection.545da143c0943818": {
+  "verdict": "follows"
+ },
+ "11.action.-49fb6fb9943cbf87": {
+  "verdict": "follows"
+ },
+ "11.vocab3.-16d7610b7b407f26": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "12.theme.7b7bf6629e3a6943": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "12.note.-3d6347816809e2b9": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "12.reflection.2d3bf066dca0d06d": {
+  "verdict": "follows"
+ },
+ "12.vocab5.116760df5f3d32eb": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "12.vocab6.47c64162a1fecde2": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "13.theme.2fb5e3e49c757d65": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "13.note.4fddecf6215302f8": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "13.reflection.-4e7d9a016e11e010": {
+  "verdict": "follows"
+ },
+ "13.action.10a09f4260a16958": {
+  "verdict": "follows"
+ },
+ "13.similar.-5d6baf670ec4e7ef": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "13.vocab1.-1c802e871286eed6": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "13.vocab5.25886f42f1511783": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "14.theme.-1a83abd1eab2c207": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "14.note.-25350d152eee8627": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "14.reflection.-7c1c422f50721f17": {
+  "verdict": "follows"
+ },
+ "14.action.735ec465d8f59a5e": {
+  "verdict": "follows",
+  "why": "Optional: \"If a habit weighs on your heart...\" assumes less about the reader."
+ },
+ "14.prayer.-6b7d75708b832fd0": {
+  "verdict": "follows"
+ },
+ "14.vocab2.-20f4916ffe12cd0d": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "14.vocab7.6939952f3309e645": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "\"they used to earn\" includes the neighbouring word كانوا; the printed word is only يكسبون. Fix EN: \"they earn; here, the sins they commit\"."
+ },
+ "15.theme.6c12a821615d1c4f": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "Disputed point given as settled: T2 and B1 also report being kept from His honour and mercy, and the card never says so. Fix: \"Most commentators explain that they will be kept from seeing their Lord; others say from His honour and mercy.\" / \"قال أكثر المفسرين: يمنعون من رؤية ربهم، وقيل: من كرامته ورحمته.\" Cite B2, B1."
+ },
+ "15.note.0e35eece5f912942": {
+  "verdict": "partly",
+  "id": "K2",
+  "why": "The sources say Al-Shafi'i found evidence (دليل, دلالة) in the verse; \"drew hope\" is added and differs from Arabic استدل. Fix EN: \"Al-Shafi'i took this verse as evidence that the believers will see their Lord, since those people are kept from Him.\""
+ },
+ "15.reflection.5132f953840cfbcf": {
+  "verdict": "follows"
+ },
+ "15.prayer.-2b3ceb52ba43fb44": {
+  "verdict": "follows"
+ },
+ "15.similar.17e646259f28f7b4": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "15.vocab5.0f58c431d8b0fd96": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "16.theme.-20a666caaac74811": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "16.note.-1a976a36b472c1df": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "16.prayer.-eb60621488d0a39": {
+  "verdict": "follows"
+ },
+ "16.vocab2.0362bd120bfce5ef": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "16.vocab3.71702ac7fa7eede1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "17.theme.594fa17dee8cc11b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "17.note.-1b331a9d30f5719b": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "17.reflection.-75f2a3a85144c573": {
+  "verdict": "follows"
+ },
+ "17.action.3562d5ac51687ca4": {
+  "verdict": "follows"
+ },
+ "18.theme.647184a79a486385": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "18.note.-7ac8abb92b154130": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "18.reflection.-4e5632015093d271": {
+  "verdict": "follows"
+ },
+ "18.vocab3.-4bf19568805f65a9": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "18.vocab5.-375e1f054248ab5b": {
+  "verdict": "supported",
+  "id": "B7"
+ },
+ "19.theme.7b9b6061d1dbf0b3": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "19.note.-2eab166b2f87c738": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "19.reflection.-541ba40db9dbbec0": {
+  "verdict": "follows"
+ },
+ "19.prayer.-59451cb359a3b67d": {
+  "verdict": "follows"
+ },
+ "20.theme.-5f9b7f9327571a0b": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "20.note.-4371cca7765d8914": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "20.reflection.-40c0760becf29db3": {
+  "verdict": "follows"
+ },
+ "20.action.7cfbdc3c9acc016d": {
+  "verdict": "follows",
+  "why": "Optional: \"quiet line\" and \"سطرا جميلا\" differ; use \"good line\"."
+ },
+ "21.theme.6e504079fddd709e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "21.note.-42248c47980e5412": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "21.reflection.17270537be002edd": {
+  "verdict": "misleading",
+  "why": "The languages differ on a factual statement: English says the deed is \"honoured in the heavens\", Arabic says it is witnessed (يشهده). The claim is only about witnessing. Fix EN: \"...unknown on earth and witnessed in the heavens.\""
+ },
+ "21.vocab0.27c6ba9c201e6184": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "21.vocab1.-3c2204fcdc5c1f0a": {
+  "verdict": "partly",
+  "id": "E1",
+  "why": "Arabic adds \"here, the angels\", which English lacks, and which conflicts with this card's own note including souls of prophets and martyrs. Fix AR: \"المقربون: القريبون من الله\"."
+ },
+ "22.theme.-55504c630437dc84": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "22.note.-713d1923d1062408": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "22.reflection.6f4d061d6f8c5f52": {
+  "verdict": "follows"
+ },
+ "22.vocab1.369770493a3f5bed": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "22.vocab3.-67f687e58985f1d2": {
+  "verdict": "supported",
+  "id": "S1",
+  "why": "Optional: Arabic addition omits the soul (S1 lists heart, soul, body) and is absent in English; \"متعة وسعادة\" is enough."
+ },
+ "23.theme.-67af18f36aa5d16f": {
+  "verdict": "supported",
+  "id": "S1",
+  "why": "Optional: K1 and B1 report other objects of the looking; the note partly covers this."
+ },
+ "23.note.1674950b99f30588": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "23.reflection.-42533d4572fd99c1": {
+  "verdict": "follows"
+ },
+ "23.vocab1.-22c6e285f00f5c49": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "23.vocab2.-36da9e59adf7e838": {
+  "verdict": "supported",
+  "id": "E1",
+  "why": "Optional: \"بأعينهم\" is not in English; \"ينظرون: يبصرون\" is enough."
+ },
+ "24.theme.-51c8b05b5502fccf": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "24.note.1e97e7b9916554be": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "24.reflection.23e41c3449d3432b": {
+  "verdict": "follows"
+ },
+ "24.action.02bbac765fa484a8": {
+  "verdict": "follows"
+ },
+ "24.vocab0.-5d040fced3dfbee3": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "24.vocab3.5fc12b58397a166f": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "25.theme.-22b9fde5510c4a9f": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "25.note.-52fd3c57b825423d": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "25.reflection.-4d2b9f331ee12e4f": {
+  "verdict": "follows"
+ },
+ "25.action.-18af8c09aadc1262": {
+  "verdict": "follows"
+ },
+ "25.vocab2.-38f58614ad8f5e2": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "25.vocab3.23930ff81c1e7758": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "26.theme.3fc443b961f855e6": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "English says \"its end carries the scent\", Arabic (and M1) says the scent comes from it right to its end. The meaning of the phrase is also disputed (seal, mixture, end). Fix EN: \"It gives off the scent of musk to its very end.\"; add \"one explanation\" / \"مما قيل\" if space allows."
+ },
+ "26.note.2c6fed1d63cff9d9": {
+  "verdict": "supported",
+  "id": "B6"
+ },
+ "26.reflection.-140513fb845965f8": {
+  "verdict": "follows",
+  "why": "Optional: \"من حولك يشجعك\" is hard to parse unvowelled; use \"أي الناس حولك يشجعك على الخير بمجرد قربك منه؟\""
+ },
+ "26.action.-129b39779773c410": {
+  "verdict": "follows"
+ },
+ "26.similar.05e8f1907e4fd27c": {
+  "verdict": "supported",
+  "id": "K5"
+ },
+ "26.vocab0.0e3de31abc9ab9ab": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "26.vocab4.6fd98888cca2c80f": {
+  "verdict": "supported",
+  "id": "M1",
+  "why": "Optional: S1 does not explain this word; M1 alone supports it."
+ },
+ "27.theme.-37494d4cb503f81c": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "27.note.-268622866a2df822": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "27.reflection.-7aef0333c9098017": {
+  "verdict": "follows"
+ },
+ "27.similar.-aada168d9763ecf": {
+  "verdict": "supported",
+  "id": "B8"
+ },
+ "27.vocab0.581a5dcd3c7e7846": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "27.vocab2.01e3bb2a03134706": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "28.theme.12235387bf305099": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "28.note.03bf6dfc9f250a3f": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "28.reflection.0465312f070293eb": {
+  "verdict": "follows"
+ },
+ "28.prayer.-11ef1a6e7661bf63": {
+  "verdict": "follows"
+ },
+ "28.vocab0.-33d723308936d73": {
+  "verdict": "supported",
+  "id": "E1"
+ },
+ "29.theme.78900438f54bfb61": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "29.note.58988ee2322b6960": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "29.reflection.-18f100a03fa9b1b7": {
+  "verdict": "follows"
+ },
+ "29.vocab2.139cb8d2f3f65f30": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "29.vocab7.-224714969bc9199e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "30.theme.-2be2c21820a875b4": {
+  "verdict": "supported",
+  "id": "M1",
+  "why": "Optional: B1 and T1 read it as the believers passing by them."
+ },
+ "30.note.185095880c5e5f33": {
+  "verdict": "supported",
+  "id": "S1",
+  "why": "Optional: \"small\" is the writer's remark; citing B1 (eyelid and eyebrow) supports it."
+ },
+ "30.reflection.-2c0507b8bc9add62": {
+  "verdict": "follows"
+ },
+ "30.action.-7eaa5aae80dfb592": {
+  "verdict": "follows",
+  "why": "Optional: \"من يهمل\" can read as \"one who neglects\"; use \"من لا يلتفت إليه أحد\"."
+ },
+ "30.vocab3.020ba4a8288aa99e": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "31.theme.-5fee51422ae45e9": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "31.note.70cc74d44303ffe8": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "31.reflection.634cbd5ad8821402": {
+  "verdict": "follows"
+ },
+ "31.action.-3fb244a1e99d4a95": {
+  "verdict": "follows"
+ },
+ "31.vocab1.-752cf3455913245c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "31.vocab5.72bcc9a837fee822": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "32.theme.-48cb23ce9da8aa0a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "32.note.-1e2dfe04ab34102b": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "32.reflection.2a7a97b7ce245b1b": {
+  "verdict": "follows"
+ },
+ "32.vocab1.04db2ef4ef9b48ec": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "32.vocab5.-4f1c58f202e4a5b4": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "33.theme.-1c2c80625094c207": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "33.note.-4f571a2651153593": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "33.reflection.228500b07fc77a81": {
+  "verdict": "misleading",
+  "why": "\"if you worried less about other people's business\" / \"لو خف انشغالك بشؤون غيرك\" presumes the reader has this failing. Fix: \"What helps you keep your attention on your own deeds?\" / \"ما الذي يعينك على الانشغال بعملك أنت؟\""
+ },
+ "33.action.-70a6d3574ec2547": {
+  "verdict": "follows",
+  "why": "Optional: \"If a remark about someone comes to mind, leave it unsaid\" assumes less."
+ },
+ "33.vocab1.7e8d8329915c691b": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "33.vocab3.-79072e27fda28369": {
+  "verdict": "supported",
+  "id": "E1"
+ },
+ "34.theme.-164f1cab2e3faa66": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "34.note.11a45e59b045ec08": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "34.reflection.-16ba1836cf409ca1": {
+  "verdict": "follows"
+ },
+ "34.action.5f8adf617004441b": {
+  "verdict": "follows"
+ },
+ "34.vocab0.476c40b59dc5a6bc": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "35.theme.3760e7ec6d5f4c61": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "Only one line of explanation is given as settled. B1 and T1 say they look at the disbelievers in the Fire, and the card does not mention it. Fix: add to the note \"Another explanation is that they look at the disbelievers in the Fire.\" / \"وقيل: ينظرون إلى الكفار في النار.\" and cite T1."
+ },
+ "35.note.3793bb5dcd328cc0": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "35.reflection.-2962e5bec27ea4da": {
+  "verdict": "follows"
+ },
+ "35.prayer.77d74ff4b3233d89": {
+  "verdict": "follows"
+ },
+ "36.theme.24dcae3a3eae1a8f": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "36.note.6b856a551d5b343b": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "36.reflection.-42cd63c99d85a98d": {
+  "verdict": "follows"
+ },
+ "36.action.-33b5d45e1ef5715": {
+  "verdict": "follows"
+ },
+ "36.vocab1.-63ab6cd157f4bf1e": {
+  "verdict": "supported",
+  "id": "B1"
+ }
+}

@@ -1,0 +1,326 @@
+{
+ "1.theme.-2a0a47d07361fd7a": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "1.note.-375fe9768b58236f": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "1.reflection.-77a5a3d750bdd457": {
+  "verdict": "follows"
+ },
+ "1.action.55e2463f0c394a4c": {
+  "verdict": "follows"
+ },
+ "1.vocab1.-4a23c0f05319d484": {
+  "verdict": "supported",
+  "id": "B4"
+ },
+ "2.theme.-1021f4481a9d8092": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "2.note.3b9f3b348af6c556": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "2.reflection.-d3c8dd5cec71f36": {
+  "verdict": "follows"
+ },
+ "2.prayer.22f274ea864dc055": {
+  "verdict": "follows"
+ },
+ "2.vocab1.-2164ec769c55d510": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "3.theme.-11c91589a063dcbd": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "3.note.-70cdc4efdb97beb1": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "3.reflection.-19bc1b63b43ee7d7": {
+  "verdict": "follows"
+ },
+ "3.vocab1.68b833ea99b6fb6e": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "4.theme.-637c73da684743a1": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "4.note.5ba348e52de0a447": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "4.reflection.676c9c2a5555b364": {
+  "verdict": "follows",
+  "why": "Optional grammar: 'Which of your quiet good deeds are you glad to know is recorded?'"
+ },
+ "4.action.-104203d360066e87": {
+  "verdict": "follows"
+ },
+ "4.similar.464512e583ead9de": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "4.vocab5.1755c9c515eddfd0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "5.theme.76758056a824e740": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "5.note.611b164e8149a472": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "5.reflection.-459b915a201358e9": {
+  "verdict": "follows"
+ },
+ "5.similar.-779105dfcbe8545b": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "5.vocab0.026e2a23080847d0": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "6.theme.-5b0a8b8036f24704": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "6.note.7db1b1d57c3221e5": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "6.reflection.178defabd72f5513": {
+  "verdict": "follows"
+ },
+ "6.action.-3358a7f22e7f4db4": {
+  "verdict": "follows"
+ },
+ "6.vocab3.376fa88de71dd538": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "7.theme.-35adbd9b9ad7527e": {
+  "verdict": "partly",
+  "id": "K1",
+  "why": "'Many explain it' ranks a view; the cited sentences do not say 'many', and the Arabic says only 'فسر'. Fix: 'It is explained as the man's backbone and the woman's chest; another view is that both belong to the man.'"
+ },
+ "7.note.-1536e9279e55f4ad": {
+  "verdict": "supported",
+  "id": "T7"
+ },
+ "7.vocab3.-40b2cc2db7e2bb65": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "7.vocab4.5783047c8d9144be": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "8.theme.-151e60b470580531": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "8.note.5bf1cae57af2da8a": {
+  "verdict": "supported",
+  "id": "B4"
+ },
+ "8.reflection.008bc9abf3aaedb5": {
+  "verdict": "follows"
+ },
+ "8.prayer.-1defe278892f3c90": {
+  "verdict": "follows"
+ },
+ "8.vocab2.0f8bb38a149d85cb": {
+  "verdict": "supported",
+  "id": "N3"
+ },
+ "8.vocab3.-7d37d60235e3f876": {
+  "verdict": "supported",
+  "id": "E1"
+ },
+ "9.theme.4f14f40e41563193": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "9.note.-602e85d62cff1a88": {
+  "verdict": "supported",
+  "id": "T8"
+ },
+ "9.reflection.-2b5a1a1ae132f97b": {
+  "verdict": "follows"
+ },
+ "9.action.2b48e9c7aac1cfa7": {
+  "verdict": "follows"
+ },
+ "9.vocab1.-300492ba68e0f317": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "9.vocab2.-239b2a2e95305a66": {
+  "verdict": "supported",
+  "id": "T5"
+ },
+ "10.theme.11d0d4e07296dada": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "10.note.623d06e8075e83c3": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "10.prayer.7232c5d3b092918b": {
+  "verdict": "follows"
+ },
+ "10.vocab3.2672f16de513ecd2": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "10.vocab5.04c65629670a45dd": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "11.theme.10486f52e8dc50a4": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "11.note.-28085c7366300271": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "11.reflection.43706c55f9156fc5": {
+  "verdict": "follows"
+ },
+ "11.action.69ad3de7b21c709d": {
+  "verdict": "follows"
+ },
+ "11.vocab2.2c2af07bee42afe4": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "12.theme.0d11afbb5109ad09": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "12.note.239cd3a73e0fea82": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "12.action.5453f6345b7261e8": {
+  "verdict": "misleading",
+  "why": "The Arabic is faulty: 'تشق التراب أو شقا في الرصيف' says the plant splits a crack, not that it grows through one. Fix: 'ابحث عن نبتة صغيرة تخرج من التراب أو من شق في الرصيف.'"
+ },
+ "12.similar.3d2b4a9dda9bb19b": {
+  "verdict": "supported",
+  "id": "T11",
+  "why": "Optional: Arabic is awkward; try 'وفي تفسير منقول عن السلف قرئت معها آية أخرى'."
+ },
+ "12.vocab2.6aca5368917023f7": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "13.theme.29abd301bc76d873": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "13.note.-664fa805e263aba6": {
+  "verdict": "supported",
+  "id": "K2",
+  "why": "Optional: 'second' oath is stated under ayah 11, not in the cited B1; 'this oath' is enough."
+ },
+ "13.reflection.-435d5c102558ec76": {
+  "verdict": "follows"
+ },
+ "13.vocab1.7f0dd47d800f8fa5": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "13.vocab2.6ae012214248d0c3": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "14.theme.13d363c4babf3755": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "14.note.-462fa7f995d39549": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "14.reflection.698360e0c6ea1408": {
+  "verdict": "follows"
+ },
+ "14.action.7e7c37b8b7cd47c3": {
+  "verdict": "follows"
+ },
+ "14.vocab2.6017b2973eee9896": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "15.theme.-7834c96eba9990d1": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "15.note.-63bb09d8751c1584": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "15.reflection.-508fd5cad219d2a6": {
+  "verdict": "follows"
+ },
+ "15.vocab1.-7380577f63c2ee60": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "16.theme.-4f659dbb6b140fb3": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "16.note.67102279a6d774e7": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "16.reflection.-5ba2240c0ed0f6cc": {
+  "verdict": "follows",
+  "why": "Optional: 'Allah is not absent from it' is loose; clearer 'that Allah knows of it' / 'أن الله يعلمه'."
+ },
+ "16.prayer.11abbbd0f007d7c3": {
+  "verdict": "follows"
+ },
+ "17.theme.-2d349b99968b7a0d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "17.note.7b90a6a475ae2617": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "17.reflection.4782e36eddf8f499": {
+  "verdict": "follows"
+ },
+ "17.action.-260e6d2ca9b38a83": {
+  "verdict": "follows"
+ },
+ "17.similar.779ac1812448776d": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "17.vocab0.-38cc5b6df8002cab": {
+  "verdict": "supported",
+  "id": "T6"
+ },
+ "17.vocab3.-52116fb4f35afc7a": {
+  "verdict": "supported",
+  "id": "T3"
+ }
+}

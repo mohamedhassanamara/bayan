@@ -50,6 +50,9 @@ dev_dependencies:
   drift_dev: ^2.36.0
   build_runner: ^2.17.2
   sqlite3: ^3.9.3
+  integration_test:
+    sdk: flutter
+  googleapis_auth: ^2.4.0
 flutter:
   uses-material-design: true
   generate: true

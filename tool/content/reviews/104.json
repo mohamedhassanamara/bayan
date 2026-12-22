@@ -1,0 +1,194 @@
+{
+ "1.theme.-ec6d18e7853a1b9": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "1.note.-628e2af82d16bf5c": {
+  "verdict": "supported",
+  "id": "S3",
+  "why": "Optional: \"mocking by gesture\" drops \"and action\" and is narrower than \"العيب\"; \"finding fault by gesture and action\". \"في الغيبة\" can read as backbiting; use \"في غياب الشخص\"."
+ },
+ "1.reflection.74b43ada7c5e28fd": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "1.action.-45fe0bc23cfd0111": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "1.vocab0.46532fd461652215": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "1.vocab2.-54eff30f1d260ce7": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "The note says the two words are disputed, yet this gloss gives one sense as settled, and \"constant\" (كثير) is not in the cited N1 or T4, only in M1. Fix: cite M1 and write \"here, one who backbites often; explained in several ways\" / \"همزة: كثير الاغتياب هنا، وفسرت بغير ذلك\"."
+ },
+ "1.vocab3.5606e1cb3aa9d824": {
+  "verdict": "supported",
+  "id": "T7"
+ },
+ "2.theme.12b9b4e08d2da33b": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "2.reflection.-1ec7fadcb8fe1247": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "2.action.-55059c582323bb0f": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "2.similar.580262a979f54ee6": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "2.vocab1.-355881b9136dd785": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "2.vocab3.-2364605c5092f3d1": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "3.theme.-24fe22f3c92be8cc": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "3.note.-6bb853eed5b419be": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "3.reflection.3622d1e2cee3ed51": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "3.vocab0.-445d38b8be3b8251": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "3.vocab3.-371ad800bda4d28": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "4.theme.-5e66bebe194e112e": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "4.note.7ec38d40ea9f0485": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "4.reflection.-52a25fadc3ff7288": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "4.vocab0.-793c298da71ff5ee": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "4.vocab1.-59d382e46a1d2eaf": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "5.theme.58257c9776a48211": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "5.reflection.-2236c4270fabadb1": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "5.prayer.-4f9bb24e0a50fe3b": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "5.vocab1.-6c992a5ed45c6eb9": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "6.theme.-2b529ed771f16b6b": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "6.note.532f3fd3b1a6e377": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "6.reflection.7aae183618cc2252": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "6.action.076e56ad2cbd2110": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "6.vocab2.-2bc4af5f98d54af4": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "7.theme.-16a91796ff520f8f": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "7.reflection.-3c06d6b307f0fccb": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "7.action.49e1bd45c12c71d5": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "7.vocab1.-27b470801b3360fb": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "7.vocab3.-13a035b13a646b1c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "8.theme.47e82ab550f83541": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "8.reflection.6fab5f5e8925586f": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "8.prayer.-51761f9bdb4fa78e": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "8.vocab2.6555c124f91c4602": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "9.theme.15d87bdf5faa4d1c": {
+  "verdict": "supported",
+  "id": "M1",
+  "why": "Optional: the note reports other views of the columns, so opening the theme with \"One explanation:\" would keep the card consistent."
+ },
+ "9.note.-78d768935504d050": {
+  "verdict": "supported",
+  "id": "K7"
+ },
+ "9.reflection.36ad15c0e7e3707e": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "9.action.-1bd13b12d0dcc9d2": {
+  "verdict": "misleading",
+  "id": "",
+  "why": "\"Someone you once hurt\" / \"شخص آذيته يوما\" assumes that the reader has hurt someone, against the rule of assuming nothing bad. Fix: \"for yourself and for someone you know\" / \"لك ولشخص تعرفه\"."
+ },
+ "9.vocab1.-229ada6a6606bfad": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "9.vocab2.-47884e16db7e5495": {
+  "verdict": "supported",
+  "id": "M1"
+ }
+}

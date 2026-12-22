@@ -1,0 +1,620 @@
+{
+ "1.theme.-5c248f621597d479": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "1.note.3f1e14546960e018": {
+  "verdict": "supported",
+  "id": "K5"
+ },
+ "1.reflection.-63b734e7d7b13ec7": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "1.vocab2.-56c5d4f0c7c0afc4": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "1.vocab3.2b9ebb8f87c5668b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "2.theme.-5bf410078209370b": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "2.note.25d81ec40376d933": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "2.reflection.36232b19622249e9": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "2.vocab0.286d3fe3dcd7f937": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "2.vocab2.-102f07a6c5f31dac": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "3.theme.1f91cfa9724ced7e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "3.note.1bfee633e9d90754": {
+  "verdict": "partly",
+  "id": "S3",
+  "why": "English says \"worked hard at worship\"; the Arabic says only \"worked hard\". B1 speaks of work and toil outside Islam; worship is in S2 (\"أهل عبادات وعمل\"), which is not cited. Also S3 calls the first meaning certain (\"الصواب المقطوع به\"), stronger than \"prefers\". Fix: cite S2, AR \"من اجتهدوا في العبادة والعمل\", and \"Al-Sa'di holds that the first meaning is the right one\"."
+ },
+ "3.reflection.-33dd87b8c74bf8e3": {
+  "verdict": "follows",
+  "id": "",
+  "why": "Optional: this follows from the note (effort in worship), not from the theme; tag it <note."
+ },
+ "3.action.-131577b2fd184378": {
+  "verdict": "follows",
+  "id": "",
+  "why": "Optional: this follows from the note, not from the theme; tag it <note."
+ },
+ "3.vocab0.159688200410776d": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "3.vocab1.1d395f571a23b3de": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "4.theme.-c1da16168e7f1ee": {
+  "verdict": "supported",
+  "id": "S1",
+  "why": "Optional: the Arabic moves from \"تلك الوجوه\" to \"بهم\"; \"تحيط بها\" keeps the agreement."
+ },
+ "4.reflection.01ac2209493b72e8": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "4.prayer.-34bd29433c08781": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "4.vocab0.-2cd3d07902db97ca": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "\"enters and feels the heat of\" is an incomplete phrase; the Arabic is complete. Fix: \"enters and suffers its heat\"."
+ },
+ "4.vocab2.0261b0bc8c6b5bc0": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "5.theme.6532829a8b4a0dbd": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "5.note.-35a86b4d45a0f6ae": {
+  "verdict": "supported",
+  "id": "T2",
+  "why": "Optional: \"and ready\" has no match in Arabic or in T11 (\"حاضرة\"); \"is present there\" is enough."
+ },
+ "5.reflection.640a11a39d3df1e5": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "5.action.-2099de8a341a9276": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "5.vocab0.-1e36a6fbe40c9cb2": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "5.vocab2.3e4d557354b5cd19": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "5.vocab3.-68714c75b894d1a0": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "6.theme.-29f5243b35e95df6": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "6.note.0bdd4b5fdc599358": {
+  "verdict": "supported",
+  "id": "K5"
+ },
+ "6.reflection.-1e2acf1519c6d616": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "6.vocab2.-3aed73bcbe8c2964": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "6.vocab5.-1fcf1fb9a3712955": {
+  "verdict": "supported",
+  "id": "B1",
+  "why": "Optional: the sense is disputed (T14, T17), so add \"here\" or \"in one explanation\"."
+ },
+ "7.theme.-ce1f6450afe8288": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "7.note.-66fba1527768594a": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "7.reflection.-5005fadd8646bf94": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "7.action.-60d9e5f8cb786acc": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "7.vocab1.42f6bf457e4902da": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "7.vocab3.4430d8e397f49c1f": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "7.vocab5.-4b0f1ef00e84a647": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "8.theme.39d285235381b961": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "8.note.-353fe3c528bb492f": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "8.reflection.32ae71f813f4fb1b": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "8.action.6c294fb192c6e664": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "8.vocab1.4afb692d098708fb": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "8.vocab2.3a07c73ab9d1b5a6": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "9.theme.-74f58e790e934946": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "9.note.-32a744bfab28f9d2": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "9.reflection.50bd883437e71404": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "9.action.-2cb494c8e45822ad": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "9.vocab0.002d5aa8e9a5089c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "9.vocab1.-162e38a9e16241a7": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "10.theme.304614b34f48592f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "10.note.2f4982000a34e38f": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "10.reflection.-4ba1a656af9eb1fd": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "10.prayer.-4d4c7fc8d8471c16": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "10.vocab1.7990175f77365353": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "10.vocab2.65b492548f44948b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "11.theme.-1843d20aa47a74cb": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "11.note.4ed844fc6e541ea6": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "11.reflection.5653ee8494371e0c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "11.action.-3d68a40be45df63a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "11.similar.-3eb5d528d6a4588": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "11.vocab1.-24393609dddf0fb1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "11.vocab3.-2d1852ad146800c7": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "12.theme.0538aa9d5f1858ec": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "12.note.-52849fc7fb9531b7": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "12.reflection.-1d624975d68bb412": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "12.action.-7b219c9a9de1c13b": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "12.vocab1.53c2945af4345226": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "12.vocab2.-38111826c609d582": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "13.theme.-2d1dc7e23449c0a8": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "13.note.14ab922d0a3aa300": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "13.reflection.726a049bd8f7de2b": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "13.vocab1.6af6d1236ec2077d": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "13.vocab2.7b83e007daaadfad": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "14.theme.3737cccb3460faf0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "14.note.0172e58a74160193": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "14.reflection.-6a0f812aa3b360e9": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "14.action.05cb0fa6c352188c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "14.vocab0.-366886f34ef28c98": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "14.vocab1.-386906a818652c3e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "15.theme.439cb95ea470bbcb": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "15.note.57d8e032daa6ed6b": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "15.reflection.311dbccf8a7bfe9b": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "15.action.13e584536bcf1aa7": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "15.vocab0.-5b6f16e0307d78bd": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "15.vocab1.-70870cfb4fa548e3": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "16.theme.-4f8882088f0cdea0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "16.note.20da02b2e9bb21fd": {
+  "verdict": "supported",
+  "id": "B2",
+  "why": "Optional: \"soft\" is not in B2 or the Arabic; write \"rugs with a pile\"."
+ },
+ "16.reflection.-5ed1581fb8b11c67": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "16.vocab0.2579928d8be1134d": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "16.vocab1.4f03cb9f0ca62446": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "17.theme.-1e61e897891c8e8c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "17.note.-1e6d24d4b0b8d009": {
+  "verdict": "partly",
+  "id": "K1",
+  "why": "English \"they kneel for heavy loads\" is not in K1, which says they yield (\"تلين للحمل الثقيل\"), as the Arabic does. Fix: \"yet they yield to heavy loads and follow a weak guide\"."
+ },
+ "17.reflection.-676f5f50a08e0cac": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "17.action.4a636fbdc92e8ab5": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "17.vocab1.-5b47d1beb370f85b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "17.vocab3.75fc26f0ee1d5e6d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "17.vocab5.-35c4dfbf1e6bf1ba": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "18.theme.4202c7a60ccd7079": {
+  "verdict": "supported",
+  "id": "M1",
+  "why": "Rule remark: \"وإلى السماء كيف\" repeats three words of the verse outside a quote; e.g. \"ثم النظر إلى السماء، وقد رفعها الله...\"."
+ },
+ "18.note.-65709348c5a0f0c4": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "18.reflection.361ffb0be1fdf4d7": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "18.action.178bedcebe5dabca": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "18.similar.-61d11caa3b4b78bf": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "18.vocab1.1887c18a96765319": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "18.vocab3.-aab6519e72520d6": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "19.theme.-8b0e42966e2fb60": {
+  "verdict": "supported",
+  "id": "M1",
+  "why": "Rule remark: \"وإلى الجبال كيف\" repeats three words of the verse outside a quote; e.g. \"ثم النظر إلى الجبال، وقد نصبها الله...\"."
+ },
+ "19.note.1ef177764cac670a": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "19.reflection.0e7e17f76c55a9a1": {
+  "verdict": "follows",
+  "id": "",
+  "why": "Optional: English asks \"who or what\", Arabic only \"who\"; \"من أو ما الذي يعينك...\" matches."
+ },
+ "19.vocab1.202e242e655ecb26": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "19.vocab3.3a8f1000a686221b": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "20.theme.1ac84c71b8183446": {
+  "verdict": "supported",
+  "id": "M1",
+  "why": "Rule remark: \"وإلى الأرض كيف\" repeats three words of the verse outside a quote; e.g. \"ثم النظر إلى الأرض، وقد بسطها الله...\"."
+ },
+ "20.note.3d928324032b8ae2": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "20.reflection.-59c841abd4348085": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "20.action.1e74936799aac037": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "20.vocab1.6e9ad44731203787": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "20.vocab3.6a46f110ca3553bc": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "21.theme.6ad628266bf509fe": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "21.note.3f45a0c6211d1df8": {
+  "verdict": "supported",
+  "id": "N1",
+  "why": "Optional: not grieving is the explanation of N1 and not wording of the verse; \"The explanation adds that he should not grieve\" avoids confusion."
+ },
+ "21.reflection.78573236f77683cc": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "21.action.-6e219c0fc73c310a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "21.vocab0.-6e02a53c300cc13": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "21.vocab3.2d308befb979f52e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "22.theme.-3226483405325877": {
+  "verdict": "supported",
+  "id": "M1",
+  "why": "Optional: B2 and T12 report the view that this was abrogated by the verses on fighting. The card is silent on it; the editor may want to check that this is intended."
+ },
+ "22.note.-3306e86dc87ee830": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "22.reflection.369d105e86cddcb5": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "22.action.-65eecd216a21b7cd": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "22.vocab2.-6e71e1fa0e5b7e91": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "23.theme.-14e3a752b11b527b": {
+  "verdict": "supported",
+  "id": "M1",
+  "why": "Optional: M1 says he disbelieves in Allah and His Messenger; adding the Messenger keeps the full scope."
+ },
+ "23.note.-73c271568eb13ebf": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "23.reflection.39061a9649fd95de": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "23.vocab2.3c529f20a4b50bd6": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "23.vocab3.39b74654d60ac993": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The Arabic adds \"بالله ورسوله\", which is not part of the printed word and is missing in English. Fix: \"وكفر: جحد ولم يؤمن\"."
+ },
+ "24.theme.-7ce1776b71e7e005": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "M1 says \"خالدا فيها\" and S1 \"الدائم\" (everlasting). \"remaining there / البقاء فيها\" softens this. Fix: \"entering Hell and remaining there forever\" / \"دخول جهنم خالدا فيها\". Rule remark: \"الله العذاب الأكبر\" also repeats three words of the verse; e.g. \"ينال من الله أعظم العذاب\"."
+ },
+ "24.note.-3017d4f2c8b6a5e5": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "24.reflection.-6a73bf4b7b70b692": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "24.prayer.6b25fda55bd0e37d": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "24.vocab2.-1846d0415a92d3dc": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "24.vocab3.7e595a0c5a5e1e15": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "25.theme.-2385f0347bf52de7": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "25.reflection.-10202366e507a1fb": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "25.action.0973cdc7de50fe8a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "25.vocab2.-107af8514761bf79": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "26.theme.-2b95412e0f17f9ae": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "26.note.7342032d35b46b2f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "26.reflection.2d8785208b1c07b0": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "26.action.4211e19d17d5dad0": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "26.prayer.-4879e1b190704bd8": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "26.vocab3.2873317d4a35b365": {
+  "verdict": "supported",
+  "id": "M1"
+ }
+}

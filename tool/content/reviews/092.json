@@ -1,0 +1,524 @@
+{
+ "1.theme.-15067921b92abdd3": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "1.note.-77c1111645bd38ff": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "1.reflection.553543f3760716dc": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "1.action.7b0486073152e720": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "1.vocab2.3d273df9703d23fc": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "2.theme.6d857b954703eb32": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "2.note.572820a137716065": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "2.reflection.3fd2e4334ddbaca8": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "2.action.4e692efe62e5bb0d": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "2.vocab2.3590c8d20601d20a": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "3.theme.060ab90ead79068b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "3.note.6254372ec9ec2181": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "3.reflection.-4d8e80b4d554383": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "3.action.7ce6c71b4078ea6b": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "3.vocab2.-29bc6f7aeaaf891c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "3.vocab3.222c32ccdfcde114": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "4.theme.-5dec0d4c022e7a24": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "4.note.-2c5c5376d647da48": {
+  "verdict": "supported",
+  "id": "K1",
+  "why": "Optional: AR \"متقابلة\" is milder than EN \"opposites\" and the source's متضادة; use \"متضادة\"."
+ },
+ "4.reflection.-127af71458f384ab": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "4.action.-7165ce77062a297": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "4.vocab1.245eaa4e74025a9a": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "4.vocab2.-2d83072b3ab03378": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "5.theme.-55931ffc54ef6c6e": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "5.note.10012e1f82de30e7": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "5.reflection.6294a9ebbab1ee31": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "5.action.-460a8250bd5177df": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "5.vocab2.6084393b77ee9e36": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "5.vocab3.20a3e3f09e2ab75c": {
+  "verdict": "supported",
+  "id": "M1",
+  "why": "Optional: AR leaves out \"mindful of Allah\"; \"اتقى الله باجتناب ما نهى عنه\" matches EN."
+ },
+ "6.theme.65076de56754e67f": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "6.note.-7c5888187ae02e3a": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "6.reflection.-757b8e8829f87643": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "6.prayer.2ef965746b2b4f7e": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "6.vocab0.08e5f08753f463a9": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "6.vocab1.-6336a57b3caa8289": {
+  "verdict": "supported",
+  "id": "T18"
+ },
+ "7.theme.-7140def21b9f48a7": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "7.note.-719d2cba160846b0": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "7.reflection.-5c07a094807249a3": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "7.action.12689df58a11a076": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "7.similar.-2c0f29cfea02e9e5": {
+  "verdict": "supported",
+  "id": "K7",
+  "why": "Optional: ميسر is \"eased toward\"; \"each is eased toward what he was created for\" keeps the link with this verse."
+ },
+ "7.vocab0.-631faf7915e5073d": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "7.vocab1.6f17a414a3defacc": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "8.theme.-386e02110bd65eda": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "8.note.600f3d494913dcfd": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "8.reflection.02536de1af1add81": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "8.action.-4b7f68988ec9f4a4": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "8.vocab2.3c2eb1fb86944fc6": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "8.vocab3.-12412c5d36be054b": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "9.theme.2be54e2bc0ac34cb": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "9.note.4cc97d4c74018382": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "9.reflection.-5175c04ff8796d5d": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "9.vocab0.741b2a62e0f7b9c1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "9.vocab1.7b32cdc7b632a287": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "10.theme.2b54ad21b3ace9ea": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "Softened: M1 says \"We will make evil easy for him and good hard for him\"; the card has these things simply \"become\" easy and hard and drops that Allah does this as a recompense, though the theme of 92:7 names Him. Fix: \"Allah will make evil easy for such a person and doing good hard, as a recompense for what they chose\" (cite M1, K1) / \"من كان كذلك ييسر الله له عمل الشر ويعسر عليه فعل الخير، جزاء على ما قصد\"."
+ },
+ "10.note.148b302caf48e6da": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "10.reflection.-4e60acc798802ced": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "10.action.-38607faf127e6e82": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "10.prayer.-5b67b67ca6c60bb6": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "10.vocab1.-318a05908dffd720": {
+  "verdict": "supported",
+  "id": "T10"
+ },
+ "11.theme.485b2edd2e89c59e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "11.note.2d8f754a56442a9b": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "11.reflection.-4fe1eabad167f858": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "11.action.-1f6abd556315e7c0": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "11.similar.7fb35554d061d7c1": {
+  "verdict": "supported",
+  "id": "T12"
+ },
+ "11.vocab1.648d45961de9fd06": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "11.vocab5.-776c307aa7ca355a": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "12.theme.-7652edb9511dcd7c": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "12.note.-4cba1bf1ee97d24": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "12.reflection.337a9c4033f94b86": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "12.action.39df05ff12a94812": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "12.similar.-37bc873cf74ad8ac": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "12.vocab2.7b0ee3a8bcdd3507": {
+  "verdict": "supported",
+  "id": "T2",
+  "why": "Optional: put the basic meaning first in AR too: \"الهدى: الإرشاد، والمراد بيان الحق\"."
+ },
+ "13.theme.471dba3f62846e27": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "13.note.3bda9cfc8a5ebf2a": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "13.reflection.0bda588513b39892": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "13.action.-782465b7a11b563c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "13.prayer.448c1131b0f899b4": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "13.vocab2.31db135616d30d15": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "13.vocab3.-1c69058b7bca17f7": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "14.theme.-28855fb56d2fbabf": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "14.note.-46e60a203211290a": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "14.reflection.-5d82faf7f8ede238": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "14.prayer.-62dc67885a95e9ef": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "14.vocab0.-4ae08c430c9551d5": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "14.vocab2.1834abf940962a76": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "15.theme.4dc58c86cc74cfc7": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "15.note.1aad9dec32c8416d": {
+  "verdict": "partly",
+  "id": "K1",
+  "why": "The name Ibn Kathir is not in the cited sentence, so the attribution is unsupported and breaks the naming rule. Fix: \"One explanation is that...\" / \"مما قيل: المراد دخول تحيط فيه النار بصاحبها من جميع جوانبه.\""
+ },
+ "15.reflection.-47221826a0bb3781": {
+  "verdict": "follows",
+  "id": "",
+  "why": "Optional: EN \"Who or what\", AR only \"من\" (who); \"فمن أو ما الذي كان سببا\" would match."
+ },
+ "15.action.-e5e1d3aec68b4de": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "15.vocab1.1fbf29f4de7635de": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "15.vocab3.-694e135637e29056": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "Degree differs: EN \"the most wretched\" is a superlative, like the printed word; AR \"شديد الشقاء\" means only \"very wretched\". Fix AR: \"الأشقى: الأشد شقاء\", and cite M1/E1 with N1."
+ },
+ "16.theme.-351bd9061063cc5b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "16.note.-1b42a05c7d0e3f03": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "16.reflection.06dfd170490e38c6": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "16.action.-41f68c2c81f74557": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "16.similar.-741f401ef9c253cc": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "16.vocab1.12fa71300d058308": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "16.vocab2.3c529f20a4b50bd6": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "17.theme.-2d39f8e5918c363": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "17.note.05dd13b459514297": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "17.reflection.-2d22c80771ecbba1": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "17.action.32acbe7aa35a16bb": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "17.vocab0.-bb282cd1be03b83": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "17.vocab1.-1716b4f1a7e188ca": {
+  "verdict": "supported",
+  "id": "M1",
+  "why": "Optional: \"the very mindful of Allah\" is awkward English; \"one deeply mindful of Allah\" reads better."
+ },
+ "18.theme.-444b45267e752d35": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "18.note.-2e90473a5ba6a09d": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "18.reflection.-7af80f81f040ee4c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "18.action.37ad4f8104731e0c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "18.similar.2cca4f8abe7b3bce": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "18.vocab1.6fb015882a588ad0": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "18.vocab3.-73af75395cae1007": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "19.theme.-36ebfe326a569171": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "19.note.-76addd13b7f76744": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "19.reflection.-4d83594ee588ca25": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "19.action.-43193ea5f210635c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "19.vocab4.7901cee5e79da4fb": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "19.vocab5.74bc1ac73e5e5c54": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "20.theme.14ef834ed212fbe7": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "20.note.6db2f8a165619026": {
+  "verdict": "partly",
+  "id": "K1",
+  "why": "The name Ibn Kathir is not in the cited sentence, so the attribution is unsupported and breaks the naming rule. Fix: \"One explanation is hoping to see Allah...\" / \"مما قيل في معناها: الطمع في رؤية الله...\""
+ },
+ "20.reflection.-454622b0cd9d2870": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "20.prayer.-73270fbd2f1db77e": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "20.vocab1.-61e4274a8365ae5f": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "20.vocab4.549a05d35b8c539d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "21.theme.-7488762d94cc55eb": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "21.note.2b38b0a5ab41e203": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "21.reflection.-1bd39b5dd814bcd2": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "21.action.-533f83fce50fac15": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "21.similar.-6c0632852d99e70f": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "21.vocab1.54a820fee406c09a": {
+  "verdict": "supported",
+  "id": "M1"
+ }
+}

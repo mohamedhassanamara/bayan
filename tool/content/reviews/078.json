@@ -1,0 +1,876 @@
+{
+ "1.theme.-62c32fb42de6704d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "1.note.-7554761052bd7cea": {
+  "verdict": "supported",
+  "id": "B6"
+ },
+ "1.reflection.-38b30725ebfe4d2e": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "1.vocab0.-474cbf4437c69e63": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "1.vocab1.-144bc49ba6b8202": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "2.theme.-588385472eb105ba": {
+  "verdict": "supported",
+  "id": "N2",
+  "why": "Accepted because the note gives both explanations."
+ },
+ "2.note.32ed3a702212178d": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "2.reflection.143165030b137cc4": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "2.vocab1.15f081054e789430": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "3.theme.2154b3641024f8d8": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "3.note.3eb9797015ca3c0c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "3.reflection.-6369dca7819fffef": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "3.action.69ab115885019c3e": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "3.vocab3.5d0c36550fa05c70": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "4.theme.0fd3f0f45289e1f1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "4.note.6a58ca8dcfeee017": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "4.reflection.-5d559a7a7a0f823e": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "4.vocab0.5b557531956deef1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "4.vocab1.-a7778c74a0f034b": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "5.theme.-19a5b3f27a7357cc": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "5.note.-8df3a52f6eb6492": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "5.reflection.-2defc570c6f22d25": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "5.prayer.385875999c966454": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "5.vocab0.345dffc79124fcc5": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "6.theme.-6bd1268f1cb8e453": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "6.note.09e6e935afbad666": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "6.reflection.-6760cfae17e83bf9": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "6.action.-6274247b83094e5": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "6.vocab3.5a2ae4bf54cc33a1": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "7.theme.-3000f6075047f607": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "7.reflection.55f3ca2119416c1c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "7.action.6be21ca098fddd62": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "7.vocab1.0b548d34ee3d0c70": {
+  "verdict": "supported",
+  "id": "M1",
+  "why": "Optional: the Arabic is singular in form; \"ما تثبت به الأشياء\" suits the plural."
+ },
+ "8.theme.-2f898c723683cf45": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "8.reflection.-45a728005bbf2c4b": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "8.action.-5f374110879277c2": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "8.similar.20fb221665a4ba9f": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "8.vocab1.5ec928473739d62f": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "9.theme.17ff0ca96e1c9df1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "9.note.-5444f0d36745053d": {
+  "verdict": "partly",
+  "id": "B3",
+  "why": "The link to \"cutting\" is reported in B3 as one view (\"وقيل\"), but both languages, and the Arabic most firmly, state it as the settled origin; T2 explains the word as stillness. Fix: \"One explanation links the word to cutting off...\" / \"مما قيل إن أصل الكلمة من القطع...\"."
+ },
+ "9.reflection.-5001bf95581e71cd": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "9.action.76ba5c88d27a075d": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "9.vocab1.0-b3a8707ee31d86": {
+  "verdict": "supported",
+  "id": "M1",
+  "why": "Optional: \"النوم المعروف\" tells the learner little and leaves out \"your\"; \"نومكم: رقادكم\" is better."
+ },
+ "9.vocab2.-6e3dfdf6ccad5006": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "10.theme.4a9e5e736375d37e": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "10.note.-2af7b4c2d04e5997": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "10.reflection.01f03092c798e4f3": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "10.vocab1.038d2ad9fb4e5604": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "10.vocab2.5f3050cad86a0d76": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "11.theme.15469462a4b2146c": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "11.note.04e9846faae82043": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "11.reflection.-14e660d8ab4e5da0": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "11.action.504c4333652ff771": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "11.vocab1.-95913eceec53b0d": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "11.vocab2.-2fff5ac2b22dd0af": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "12.theme.-4d50d187eea565d5": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "12.note.1a1b711cf95f60fd": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "12.reflection.7f249c69050e966c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "12.vocab2.036f9c35b6e7bb5d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "12.vocab3.31457639dcb2a3fd": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "13.theme.5595725293c2a1db": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "13.note.1f550a342a5aba3b": {
+  "verdict": "supported",
+  "id": "B4"
+ },
+ "13.reflection.-30865333368e2557": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "13.action.-3b6025e719e51168": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "13.vocab1.-254314ba33989263": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "13.vocab2.-27d552264112efec": {
+  "verdict": "supported",
+  "id": "B4"
+ },
+ "14.theme.0015e37557b6b905": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "14.note.-5e7a0d705b331057": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "14.reflection.-4e90feffbc693cb2": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "14.action.4bbe9ededd69da28": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "14.vocab2.7082591ded71478a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "14.vocab4.-12c1cc7462e21b73": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "15.theme.-253c06db99daeb3e": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "15.note.-7b62719a8c76f39c": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "15.reflection.-2e71edd479e3404": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "15.action.-48acc935ac9d1d68": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "15.vocab2.-78b9c671b2ddaa18": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "15.vocab3.-1c2ba045c36e350f": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "16.theme.19fa6357389634a1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "16.note.6d483ad9517ed105": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "16.reflection.-37a03e297713e901": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "16.prayer.-c3a593a25fd89a8": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "16.vocab0.-51b928d8b952028a": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "16.vocab1.-7cc9747ead4c2ec1": {
+  "verdict": "supported",
+  "id": "T7"
+ },
+ "17.theme.-50b21bd0e6a8f1d7": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "17.note.25b78a7d8bb12648": {
+  "verdict": "supported",
+  "id": "E1"
+ },
+ "17.reflection.-2114b7d400f41c0a": {
+  "verdict": "misleading",
+  "id": "",
+  "why": "The Arabic \"ظلم تنتظر أن ينصف صاحبه\" can be read as justice for the one who did the wrong, which is not what the English asks. Fix AR: \"هل هناك ظلم تنتظر أن يرفع ويعود الحق إلى أهله؟\""
+ },
+ "17.vocab2.46ddf772a4e8d589": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "17.vocab4.050d608585eb9639": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "18.theme.3571c72ddd4503e7": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "18.note.7ce02de2f6cce08b": {
+  "verdict": "supported",
+  "id": "T10"
+ },
+ "18.reflection.7c553a65e3452101": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "18.action.-4c163b7cba5ef24f": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "18.vocab3.48971c798ad5a008": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "18.vocab5.2b5c1830a848b298": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "19.theme.14d7d9f7bc7cbd1a": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "19.note.528ed0f13dc57344": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "19.reflection.-441f6200ea2add71": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "19.vocab0.-b996ae57604e3d9": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "19.vocab3.-5ed77e704f721760": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "20.theme.-2e178a5af66f1292": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "20.note.0ae6d51965a59fe8": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "20.reflection.-7a2d1a88e1f7fe3b": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "20.vocab0.-d0f7a92bd224cb4": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "20.vocab3.-38f33c372ee69cac": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "21.theme.1703decb2bd341c4": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "21.note.-474c231323109c36": {
+  "verdict": "supported",
+  "id": "K2",
+  "why": "Optional: \"which no one gets past ... without crossing\" is tangled; \"a path that everyone must cross on the way to Paradise\" is clearer."
+ },
+ "21.action.56b7d7564c70626a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "21.vocab3.4f7f77d5f1edc330": {
+  "verdict": "supported",
+  "id": "B4"
+ },
+ "22.theme.-706bbd0a1e0db08f": {
+  "verdict": "supported",
+  "id": "T2",
+  "why": "Optional: B1 says these are the disbelievers; adding it would keep the scope plain."
+ },
+ "22.reflection.-2cc2c3735e61a50d": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "22.vocab0.769df284fc1a2e34": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "22.vocab1.-1d43244229ac7e45": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "23.theme.71ff95e6f0007f96": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "23.note.-17d9d996469db55": {
+  "verdict": "supported",
+  "id": "B4"
+ },
+ "23.prayer.-50455b986720bd30": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "23.vocab0.00f1ca0781a69218": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "23.vocab2.440554bae06eb810": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "24.theme.-6c92db0401dd103b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "24.note.-6cb42cc3e3a94167": {
+  "verdict": "supported",
+  "id": "T9"
+ },
+ "24.reflection.-a44aae6a55cc807": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "24.action.-59be498ece04cc94": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "24.vocab3.7dd3384f0654616b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "25.theme.-5f9e974a2f4e9ce6": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "25.note.-382b1400fc33103a": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "25.action.3db535a274be8de0": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "25.vocab1.35dcb6defdf05148": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "25.vocab2.-3b4b51502fa38ece": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "26.theme.-5b0629dd09bdbc62": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "26.note.-3d93212f2dec6f42": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "26.reflection.23c5ca714475e06e": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "26.action.-1fd0d19a12d6db59": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "26.vocab0.-3b060dab8209738c": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "26.vocab1.-3aa695376f76d110": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "27.theme.66a6a3ab2c2c642c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "27.note.-58f71f7f7601acd6": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "27.reflection.-786c2b8f0d063aa0": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "27.action.4e947317bec1f102": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "27.vocab3.-37149ccfd6e8c76b": {
+  "verdict": "supported",
+  "id": "M1",
+  "why": "Optional: the usual meaning of the word is to hope for or expect; mentioning it first would help the learner."
+ },
+ "27.vocab4.3fd990d18e2c864e": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "28.theme.-13d86c0890b2ac34": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "28.reflection.37d948f7402ae5ff": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "28.action.6d52a7c2b93530d9": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "28.vocab1.207834937e05b5c3": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "28.vocab2.-2b1a5c994fa8e5a5": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "29.theme.1260bfae4cbe1ea2": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "29.note.1234aa93fd95f82b": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "29.reflection.-38a56018cf79f1f3": {
+  "verdict": "follows",
+  "id": "",
+  "why": "Optional: the English is hard to parse; \"Which kindness of yours went unnoticed, and are you glad it is written?\""
+ },
+ "29.action.-508793130a09a002": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "29.vocab2.-27abccc970904ab": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "30.theme.-67e1565e9e84b86c": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "30.note.49df930893fcf2a1": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "30.prayer.-62ba721d31ba5adb": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "30.vocab0.6590ec94e5f4586a": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The Arabic \"قاسوا العذاب وجربوه\" brings in the punishment, which is a neighbouring word and not part of this one, and differs from the English \"so taste\". Fix AR: \"ذوقوا: جربوا وأحسوا\"; EN: \"so taste, experience\"."
+ },
+ "30.vocab2.6258ebf684ea0d84": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "31.theme.353f6e3b25324c52": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "31.note.-4f1ed8a193a9cfc9": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "31.reflection.1d88d2ebf55b724b": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "31.action.37a72cf3838b2827": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "31.vocab1.-191eb854d274287a": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "31.vocab2.6fbd83f424ee4730": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "32.theme.42884137bdf4ea32": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "32.note.-472dd929914d1083": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "32.reflection.55ac3f168ad0b618": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "32.action.03e321c99cf19b25": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "32.vocab0.-611343c0285225b0": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "32.vocab1.-15a1a5edef2909cf": {
+  "verdict": "supported",
+  "id": "T7"
+ },
+ "33.theme.0056c9f87f0f2bdc": {
+  "verdict": "partly",
+  "id": "N2",
+  "why": "\"Spouses\" is wider than the cited \"زوجات\" and than the Arabic card, which both say wives. Fix EN: \"They will have wives there in the freshness of youth, all of the same age.\""
+ },
+ "33.note.-18b7b8c6089fa66c": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "33.reflection.-4bcadb818e677714": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "33.action.4a63efd360410c0d": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "33.vocab0.-4bbe8e89b2a0d276": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "The languages differ: the Arabic includes \"ناهدات\" (whose breasts have developed), the basic sense in B1 and S1, while the English says only \"in the bloom of youth\". Fix EN: \"young women with developed figures, in early youth\", or drop this gloss in both languages."
+ },
+ "33.vocab1.2c8bc077d4a237c5": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "34.theme.45ad1f10a9b5e2a6": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "34.note.65eb814577c044a0": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "34.reflection.2d6331345bbeb25b": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "34.vocab0.-2f44a1861c27c501": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "34.vocab1.-1ea3e0e2e39092a1": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "35.theme.-2a97aa6e843f929e": {
+  "verdict": "supported",
+  "id": "M1",
+  "why": "Optional: unvowelled \"يكذب\" reads two ways (lies to / calls a liar); \"ولا يتهم بعضهم بعضا بالكذب\" removes the doubt."
+ },
+ "35.reflection.33189b52407e0d77": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "35.action.4575d799a0d85b65": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "35.similar.400646d166742b7a": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "35.vocab3.1764cfaeeb61e6b4": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "35.vocab5.-944a69fb3611059": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "36.theme.019a84e930405ce4": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "36.note.-2afa49c4cff8c121": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "36.reflection.-2058b1d58800673b": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "36.action.45d7a54e4a0016c0": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "36.vocab3.21e5c6e221e35fbf": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "36.vocab4.2d4313c1c8816773": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "37.theme.-7db84bfb861c17e8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "37.note.-41b4d42303601045": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "37.reflection.-398dc129fdbad9d2": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "37.prayer.1d28ee2ebf5be2ab": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "37.vocab5.3ff39808ac23bdbc": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "37.vocab9.47da1c574dd1fe45": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "38.theme.726abde87c0b552d": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "38.note.02f2bd7d73c5b3e8": {
+  "verdict": "supported",
+  "id": "K12",
+  "why": "Optional: Ibn Kathir's own preference (K13, human beings) is left out although he is named; and \"Ibn Jarir\" is called Al-Tabari on other cards."
+ },
+ "38.reflection.-7ffae4b5533772a7": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "38.action.6d89398b0cda2cb8": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "38.vocab4.-2cae717b79b663cb": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "38.vocab13.0aeb79d853c80f7e": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "39.theme.-73b9f9ec4cf79a84": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "39.note.-5bd1b0388b8b5bea": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "39.reflection.-1b0cde8b2aad2979": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "39.action.-5f4acbe52a819064": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "39.vocab2.-8bba108e1c245da": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "39.vocab8.-5ea9b8ed1ab6f18b": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "40.theme.53d64d723b02bf52": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "40.note.26fad7f38eb7e8b5": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "40.reflection.534af39464a9e2c2": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "40.action.-5c92853ff9e72444": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "40.prayer.10f1353fc722b4a9": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "40.vocab1.-5670202489ce0a4e": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "40.vocab8.176f3733a5e07aff": {
+  "verdict": "supported",
+  "id": "B2"
+ }
+}

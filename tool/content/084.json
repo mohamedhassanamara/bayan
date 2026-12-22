@@ -1,0 +1,1022 @@
+{
+ "1": {
+  "theme": {
+   "en": "On the Day of Judgment the sky will split apart. This is one of the signs of that Day.",
+   "ar": "تتشقق السماء يوم القيامة، وانشقاقها من علامات ذلك اليوم.",
+   "src": [
+    "M1",
+    "K4",
+    "B3"
+   ]
+  },
+  "note": {
+   "en": "More is said about how it splits: for the angels to descend, with clouds, or until it becomes like gates.",
+   "ar": "ذكرت في انشقاقها تفاصيل: لنزول الملائكة، أو بالغمام، أو حتى تصير أبوابا.",
+   "src": [
+    "M1",
+    "N1",
+    "T3"
+   ]
+  },
+  "reflection": {
+   "en": "The sky has always been above you, unbroken. What is it like to imagine it changing?",
+   "ar": "لم تر السماء إلا متماسكة فوقك، فكيف تتخيل أن تتغير؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "split apart",
+    "ar": "انشقت: تصدعت وتقطعت",
+    "src": [
+     "M1",
+     "T3"
+    ]
+   }
+  ]
+ },
+ "2": {
+  "theme": {
+   "en": "The sky listens to its Lord and obeys His command to split, and it is right that it should.",
+   "ar": "تستمع السماء لأمر ربها بالانشقاق وتطيعه، وحق لها أن تطيع.",
+   "src": [
+    "M1",
+    "K1"
+   ]
+  },
+  "note": {
+   "en": "The word used here is from listening. At-Tabari notes that in Arabic, to \"hear\" someone can also mean to obey them.",
+   "ar": "أصل \"أذنت\" من الأذن، وهو الاستماع. ويذكر الطبري أن العرب تقول: سمع له، بمعنى أطاعه.",
+   "src": [
+    "B1",
+    "T9"
+   ]
+  },
+  "reflection": {
+   "en": "Where in your life is there a small gap between hearing what is right and doing it?",
+   "ar": "أين تجد في حياتك مسافة صغيرة بين سماع الحق والعمل به؟",
+   "from": "note"
+  },
+  "prayer": {
+   "en": "As you say \"sami'a Allahu liman hamidah\", think of the sky listening to its Lord.",
+   "ar": "حين تقول \"سمع الله لمن حمده\" تذكر السماء وهي تستمع لربها.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "and listened, obeyed",
+    "ar": "وأذنت: واستمعت وانقادت",
+    "src": [
+     "B1",
+     "M1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "and it was right for it to do so",
+    "ar": "وحقت: وحق لها ذلك",
+    "src": [
+     "B1",
+     "K1"
+    ]
+   }
+  ]
+ },
+ "3": {
+  "theme": {
+   "en": "The earth will be spread out and widened, and its mountains levelled.",
+   "ar": "تبسط الأرض يوم القيامة وتوسع، وتدك جبالها.",
+   "src": [
+    "N2",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "It is compared to leather being stretched. Al-Sa'di says it becomes wide enough for all the people standing there, many as they are.",
+   "ar": "شبه ذلك بمد الجلد. ويذكر السعدي أنها تتسع لأهل الموقف جميعا على كثرتهم.",
+   "src": [
+    "S1",
+    "M1"
+   ]
+  },
+  "reflection": {
+   "en": "What do you build or collect that you would like to last beyond this earth?",
+   "ar": "ما الذي تبنيه أو تجمعه وتحب أن يبقى بعد هذه الأرض؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "was stretched, spread wide",
+    "ar": "مدت: بسطت ووسعت",
+    "src": [
+     "K1",
+     "T2"
+    ]
+   }
+  ]
+ },
+ "4": {
+  "theme": {
+   "en": "The earth will bring out the dead and the treasures inside it, and be left empty of them.",
+   "ar": "تخرج الأرض ما في بطنها من الأموات والكنوز، وتتخلى عنهم.",
+   "src": [
+    "M1",
+    "T1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di pictures the treasures in plain view, while people feel regret over what they used to compete for.",
+   "ar": "يصور السعدي الكنوز ظاهرة أمام الخلق، وهم يتحسرون على ما كانوا يتنافسون فيه.",
+   "src": [
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "What do people around you compete for, and how much of it matters to you?",
+   "ar": "على أي شيء يتنافس الناس حولك؟ وكم يهمك منه حقا؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Give away one thing you own but do not need.",
+   "ar": "تبرع بشيء تملكه ولا تحتاج إليه.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "and threw out, brought out",
+    "ar": "وألقت: وأخرجت",
+    "src": [
+     "B1",
+     "T1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "and became empty",
+    "ar": "وتخلت: وخلت مما فيها",
+    "src": [
+     "B1",
+     "E1"
+    ]
+   }
+  ]
+ },
+ "5": {
+  "theme": {
+   "en": "Like the sky, the earth listens to its Lord and yields to His command, as it rightly should.",
+   "ar": "كما انقادت السماء، تستمع الأرض لربها وتنقاد لأمره، وحق لها ذلك.",
+   "src": [
+    "N2",
+    "T8"
+   ]
+  },
+  "note": {
+   "en": "The surah has said \"when\" and the listener waits for what follows. One view is that it is left unsaid: then people will see reward and punishment. Another is that the next verse completes it.",
+   "ar": "تكررت \"إذا\" والسامع ينتظر الجواب. قيل إنه محذوف، تقديره: يرى الإنسان الثواب والعقاب. وقيل إن الآية التالية هي الجواب.",
+   "src": [
+    "B1",
+    "B2"
+   ]
+  },
+  "reflection": {
+   "en": "Sky and earth both answer their Lord. What would answering Him look like in your day?",
+   "ar": "السماء والأرض تستجيبان لربهما، فكيف تكون استجابتك له في يومك؟",
+   "from": "theme"
+  }
+ },
+ "6": {
+  "theme": {
+   "en": "O human being, you are striving and working toward your Lord, and you will meet Him and find what you did, good or bad.",
+   "ar": "أيها الإنسان، إنك ساع إلى ربك وعامل، ثم تلقاه وتلقى ما عملت من خير أو شر.",
+   "src": [
+    "N1",
+    "K1"
+   ]
+  },
+  "note": {
+   "en": "\"You will meet\" can refer to your deeds or to your Lord. Ibn Kathir says the two meanings go together.",
+   "ar": "قد يعود اللقاء على العمل، وقد يعود على الرب سبحانه، ويقول ابن كثير إن القولين متلازمان.",
+   "src": [
+    "K1",
+    "K3"
+   ]
+  },
+  "reflection": {
+   "en": "What takes most of your effort at the moment, and where is it leading you?",
+   "ar": "أين يذهب معظم جهدك هذه الأيام؟ وإلى أين يقودك؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Take one task you have to do anyway, and do it for Allah's sake.",
+   "ar": "خذ عملا لا بد لك منه، واجعله لوجه الله.",
+   "from": "theme"
+  },
+  "prayer": {
+   "en": "Let the words \"your Lord\" stay with you as you recite this verse.",
+   "ar": "تأمل كلمة \"ربك\" وأنت تقرأ هذه الآية.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "striving, working hard",
+    "ar": "كادح: ساع بجهد",
+    "src": [
+     "B1",
+     "N1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "then you will meet Him, or it",
+    "ar": "فملاقيه: فستلقاه",
+    "src": [
+     "K1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "7": {
+  "theme": {
+   "en": "Some will be given the record of their deeds in the right hand. These are believers in their Lord.",
+   "ar": "من الناس من يعطى صحيفة أعماله بيده اليمنى، وهو المؤمن بربه.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "After the general address to every person, the outcome is now set out in detail, starting with the people of happiness.",
+   "ar": "بعد الخطاب العام لكل إنسان يأتي تفصيل الجزاء، ويبدأ بأهل السعادة.",
+   "src": [
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "If this week were one page in your record, which line would you be glad to read?",
+   "ar": "لو كان هذا الأسبوع صفحة في كتابك، فأي سطر يسرك أن تقرأه؟",
+   "from": "theme"
+  },
+  "prayer": {
+   "en": "Ask Allah to give you and your parents your books in the right hand.",
+   "ar": "اسأل الله أن يؤتيك ووالديك كتبكم بأيمانكم.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "his book, the record of his deeds",
+    "ar": "كتابه: صحيفة أعماله",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "in his right hand",
+    "ar": "بيمينه: بيده اليمنى",
+    "src": [
+     "M1",
+     "E1"
+    ]
+   }
+  ]
+ },
+ "8": {
+  "theme": {
+   "en": "He will have an easy reckoning. His deeds are shown to him, the bad is forgiven and the good is rewarded.",
+   "ar": "يحاسب حسابا سهلا، تعرض عليه أعماله، فيغفر له سيئها ويجازى على حسنها.",
+   "src": [
+    "M1",
+    "T1"
+   ]
+  },
+  "note": {
+   "en": "The Prophet, peace be upon him, was asked what the easy reckoning is. He said that a person's record is looked at and he is pardoned.",
+   "ar": "سئل النبي صلى الله عليه وسلم عن الحساب اليسير، فقال: أن ينظر في كتابه فيتجاوز له عنه.",
+   "src": [
+    "T4",
+    "T5",
+    "K5"
+   ]
+  },
+  "similar": {
+   "en": "Al-Sa'di describes Allah reminding the servant of his sins, then telling him that He covered them in this world and covers them for him today.",
+   "ar": "يذكر السعدي أن الله يقرر عبده بذنوبه، ثم يخبره أنه سترها عليه في الدنيا ويسترها له اليوم.",
+   "src": [
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "When you make a mistake, how would you like those around you to treat you?",
+   "ar": "حين يقع منك خطأ، كيف تحب أن يعاملك من حولك؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Overlook a small fault in someone, and do not mention it to others.",
+   "ar": "تجاوز عن زلة صغيرة من أحد، ولا تذكرها لغيره.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "easy",
+    "ar": "يسيرا: سهلا",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   }
+  ]
+ },
+ "9": {
+  "theme": {
+   "en": "He returns to his family in Paradise full of joy, saved from punishment and given his reward.",
+   "ar": "يرجع إلى أهله في الجنة مسرورا، وقد نجا من العذاب وفاز بالثواب.",
+   "src": [
+    "N1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "His joy is at the good and the honour that Allah has given him.",
+   "ar": "سروره بما أعطاه الله من الخير والكرامة.",
+   "src": [
+    "B1",
+    "K2"
+   ]
+  },
+  "reflection": {
+   "en": "Whom do you picture when you think of coming home to family in Paradise?",
+   "ar": "من يخطر ببالك حين تتخيل الرجوع إلى الأهل في الجنة؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Share a moment of joy with your family, and thank Allah for them.",
+   "ar": "شارك أهلك لحظة فرح، واشكر الله عليهم.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "and returns",
+    "ar": "وينقلب: ويرجع",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "joyful, delighted",
+    "ar": "مسرورا: فرحا",
+    "src": [
+     "K2",
+     "E1"
+    ]
+   }
+  ]
+ },
+ "10": {
+  "theme": {
+   "en": "The one who disbelieves in Allah will be given his record in his left hand, from behind his back.",
+   "ar": "أما الكافر بالله فيعطى كتابه بشماله من وراء ظهره.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "At-Tabari uses this to explain why the Quran sometimes mentions the left hand and sometimes the back: both describe the same scene.",
+   "ar": "يوضح الطبري بهذا لماذا يذكر القرآن أحيانا الأخذ بالشمال وأحيانا من وراء الظهر، فكلاهما وصف لحال واحدة.",
+   "src": [
+    "T1"
+   ]
+  },
+  "prayer": {
+   "en": "Ask Allah to keep your heart firm in faith until you meet Him.",
+   "ar": "اسأل الله أن يثبت قلبك على الإيمان حتى تلقاه.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "behind",
+    "ar": "وراء: خلف",
+    "src": [
+     "M1",
+     "E1"
+    ]
+   }
+  ]
+ },
+ "11": {
+  "theme": {
+   "en": "He will cry out for his own destruction when he reads his record.",
+   "ar": "ينادي على نفسه بالهلاك حين يقرأ كتابه.",
+   "src": [
+    "M1",
+    "B1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di mentions the disgrace, and the deeds he finds there that he sent ahead and did not repent from.",
+   "ar": "يذكر السعدي ما يصيبه من الخزي، وما يجده في كتابه من أعمال قدمها ولم يتب منها.",
+   "src": [
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "What makes it easier for you to turn back to Allah soon after a mistake?",
+   "ar": "ما الذي يسهل عليك أن ترجع إلى الله سريعا بعد الخطأ؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Say astaghfirullah for one thing on your mind, trusting that Allah hears you.",
+   "ar": "استغفر الله من أمر يشغل بالك، واثقا أنه يسمعك.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "he will call out",
+    "ar": "يدعو: ينادي",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "destruction, ruin",
+    "ar": "ثبورا: هلاكا",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   }
+  ]
+ },
+ "12": {
+  "theme": {
+   "en": "He will enter the blazing fire of Hell and suffer its heat, surrounded by it on every side.",
+   "ar": "يدخل نار جهنم ويقاسي حرها، وهي تحيط به من كل جانب.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "Another recitation gives the meaning that he is made to enter it, again and again.",
+   "ar": "وفي قراءة أخرى يكون المعنى أنه يدخل فيها إدخالا بعد إدخال.",
+   "src": [
+    "T1",
+    "B2"
+   ]
+  },
+  "prayer": {
+   "en": "At this verse, ask Allah in your heart for safety from the Fire.",
+   "ar": "اسأل الله في قلبك السلامة من النار عند هذه الآية.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "and he will enter and suffer its heat",
+    "ar": "ويصلى: ويدخل ويقاسي الحر",
+    "src": [
+     "M1",
+     "E1"
+    ]
+   },
+   {
+    "w": 1,
+    "en": "blazing fire; here, the fire of Hell",
+    "ar": "سعيرا: نارا متقدة، وهي هنا نار جهنم",
+    "src": [
+     "S1",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "13": {
+  "theme": {
+   "en": "In this world he was happy among his people with his disbelief and sins, not thinking of the outcome.",
+   "ar": "كان في الدنيا فرحا بين أهله بما هو عليه من الكفر والمعاصي، لا يفكر في العواقب.",
+   "src": [
+    "M1",
+    "K1"
+   ]
+  },
+  "note": {
+   "en": "The same word for joy appears for both groups. His was a short joy followed by long sorrow, while the other's comes after being saved.",
+   "ar": "تكرر لفظ السرور مع الفريقين: فهذا فرح يسير أعقبه حزن طويل، وذاك سرور بعد النجاة.",
+   "src": [
+    "K1",
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "Which of your joys becomes more beautiful when you think of meeting Allah?",
+   "ar": "أي أفراحك يزداد جمالا حين تتذكر لقاء الله؟",
+   "from": "theme"
+  }
+ },
+ "14": {
+  "theme": {
+   "en": "He thought he would never return to Allah and be raised after death.",
+   "ar": "ظن أنه لن يرجع إلى الله، وأنه لن يبعث بعد موته.",
+   "src": [
+    "M1",
+    "T1"
+   ]
+  },
+  "note": {
+   "en": "At-Tabari connects this belief to how he lived: he did not hope for reward or fear punishment, so he did not care which sins he committed.",
+   "ar": "يربط الطبري هذا الظن بحياته: لم يكن يرجو ثوابا ولا يخشى عقابا، فلم يبال بما ارتكب من الآثام.",
+   "src": [
+    "T1"
+   ]
+  },
+  "reflection": {
+   "en": "How does believing that you will return to Allah show in an ordinary day of yours?",
+   "ar": "كيف يظهر إيمانك بالرجوع إلى الله في يوم عادي من أيامك؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "thought, believed",
+    "ar": "ظن: اعتقد",
+    "src": [
+     "K1",
+     "E1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "he will return",
+    "ar": "يحور: يرجع",
+    "src": [
+     "K2",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "15": {
+  "theme": {
+   "en": "But he will return. Allah will bring him back as He first created him, and He always saw him fully.",
+   "ar": "بل سيرجع، يعيده الله كما خلقه أول مرة، وقد كان بصيرا بحاله لا يخفى عليه منه شيء.",
+   "src": [
+    "M1",
+    "N3"
+   ]
+  },
+  "note": {
+   "en": "Allah's sight covered him from the day he was created until he was raised, including what he did and where he would end up.",
+   "ar": "شمله بصر الله من يوم خلقه إلى أن بعثه، بما كان يعمل وبما يصير إليه أمره.",
+   "src": [
+    "B1",
+    "T4"
+   ]
+  },
+  "reflection": {
+   "en": "Your Lord has seen every stage of your life. Which one would you most like to talk to Him about?",
+   "ar": "ربك رأى كل مراحل حياتك، فعن أي مرحلة تود أن تناجيه؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 5,
+    "en": "all-seeing, fully aware",
+    "ar": "بصيرا: عليما خبيرا",
+    "src": [
+     "K1",
+     "E2"
+    ]
+   }
+  ]
+ },
+ "16": {
+  "theme": {
+   "en": "Allah swears by the red glow that stays on the horizon after sunset.",
+   "ar": "يقسم الله بالحمرة التي تبقى في الأفق بعد غروب الشمس.",
+   "src": [
+    "M1",
+    "E1"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi reports this from Ibn Abbas and most commentators. Others said it is the whole day, or the whiteness that follows the red.",
+   "ar": "نقل البغوي هذا عن ابن عباس وأكثر المفسرين. وقال آخرون: هو النهار كله، أو البياض الذي يعقب الحمرة.",
+   "src": [
+    "B3",
+    "B1",
+    "B4"
+   ]
+  },
+  "reflection": {
+   "en": "What part of your day do you usually think about when the sun goes down?",
+   "ar": "في أي جزء من يومك تفكر عادة حين تغرب الشمس؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Watch the sky for a few minutes after sunset.",
+   "ar": "تأمل السماء دقائق بعد الغروب.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "the red glow after sunset",
+    "ar": "الشفق: حمرة الأفق بعد الغروب",
+    "src": [
+     "M1",
+     "B3"
+    ]
+   }
+  ]
+ },
+ "17": {
+  "theme": {
+   "en": "He swears by the night and all that it gathers in, creatures that were spread out during the day.",
+   "ar": "ويقسم بالليل وما يجمعه من الدواب التي كانت منتشرة في النهار.",
+   "src": [
+    "M1",
+    "B2"
+   ]
+  },
+  "note": {
+   "en": "When night comes, everything goes back to its shelter.",
+   "ar": "إذا أقبل الليل رجع كل شيء إلى مأواه.",
+   "src": [
+    "B2"
+   ]
+  },
+  "reflection": {
+   "en": "Where do you feel most at rest at the end of a day?",
+   "ar": "أين تجد راحتك في آخر النهار؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Check that someone in your family has all they need before they sleep.",
+   "ar": "اطمئن قبل النوم على أحد أفراد أسرتك.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "gathered in",
+    "ar": "وسق: جمع وضم",
+    "src": [
+     "B1",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "18": {
+  "theme": {
+   "en": "He swears by the moon when it is full and its light complete.",
+   "ar": "ويقسم بالقمر إذا اكتمل نوره وصار بدرا.",
+   "src": [
+    "M1",
+    "B1"
+   ]
+  },
+  "note": {
+   "en": "The word for the full moon is from the same root as the word in the previous verse, a root about gathering.",
+   "ar": "كلمة \"اتسق\" من الوسق، وهو الجمع، فهي من أصل كلمة \"وسق\" في الآية السابقة.",
+   "src": [
+    "B2"
+   ]
+  },
+  "reflection": {
+   "en": "The moon becomes full little by little. What good in you is growing slowly?",
+   "ar": "يكتمل القمر شيئا فشيئا، فأي خير ينمو فيك على مهل؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "became full and complete",
+    "ar": "اتسق: اجتمع وتم نوره",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "19": {
+  "theme": {
+   "en": "This is what the oaths affirm: people will pass through one state after another, from the first drop to life, death and resurrection.",
+   "ar": "هذا جواب القسم: يمر الناس بحال بعد حال، من النطفة إلى الحياة، ثم الموت، ثم البعث.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di sees in these changing stages a sign that Allah alone is the One who directs His servants, with wisdom and mercy.",
+   "ar": "يرى السعدي في تبدل هذه الأحوال دليلا على أن الله وحده يدبر عباده بحكمته ورحمته.",
+   "src": [
+    "S1"
+   ]
+  },
+  "similar": {
+   "en": "Another recitation addresses the Prophet, peace be upon him, alone. Al-Baghawi says that speaking to all people fits the passage better.",
+   "ar": "وفي قراءة أخرى الخطاب للنبي صلى الله عليه وسلم وحده. ويذكر البغوي أن خطاب الناس أشبه بالمعنى.",
+   "src": [
+    "B1",
+    "B5"
+   ]
+  },
+  "reflection": {
+   "en": "Which stage of life are you in now, and what does it ask of you?",
+   "ar": "في أي مرحلة من العمر أنت الآن؟ وماذا تطلب منك؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Visit or call someone at a very different stage of life from yours.",
+   "ar": "زر أو اتصل بشخص في مرحلة من العمر تختلف كثيرا عن مرحلتك.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "you will surely pass through",
+    "ar": "لتركبن: لتمرن وتنتقلن",
+    "src": [
+     "M1",
+     "E1"
+    ]
+   },
+   {
+    "w": 1,
+    "en": "a state, a stage",
+    "ar": "طبقا: حالا",
+    "src": [
+     "M1",
+     "K2"
+    ]
+   }
+  ]
+ },
+ "20": {
+  "theme": {
+   "en": "After the signs have been made clear, what keeps these disbelievers from believing in Allah and the Last Day?",
+   "ar": "بعد أن وضحت الآيات، ما الذي يمنع هؤلاء الكفار من الإيمان بالله واليوم الآخر؟",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "The question is not asking for information. It is a question of disapproval.",
+   "ar": "ليس السؤال هنا لطلب الجواب، بل هو استفهام إنكار.",
+   "src": [
+    "B1"
+   ]
+  },
+  "reflection": {
+   "en": "Which sign in the world around you strengthens your faith?",
+   "ar": "أي آية في الكون حولك تقوي إيمانك؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "they believe",
+    "ar": "يؤمنون: يصدقون ويقرون",
+    "src": [
+     "T2",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "21": {
+  "theme": {
+   "en": "When the Quran is recited to them they do not prostrate to their Lord, nor submit to its commands.",
+   "ar": "إذا قرئ عليهم القرآن لا يسجدون لربهم، ولا ينقادون لأوامره.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "Prostration is explained here as humbling oneself before Allah's Book. Another explanation is prayer.",
+   "ar": "فسر السجود هنا بالخضوع لكتاب الله، وفسر أيضا بالصلاة.",
+   "src": [
+    "T2",
+    "B1"
+   ]
+  },
+  "similar": {
+   "en": "A man who prayed behind the Prophet, peace be upon him, reported prostrating with him in this surah, and said he would keep doing so until he met him.",
+   "ar": "نقل عمن صلى خلف النبي صلى الله عليه وسلم أنه سجد بها خلفه، وقال إنه لا يزال يسجد فيها حتى يلقاه.",
+   "src": [
+    "B2"
+   ]
+  },
+  "reflection": {
+   "en": "How is your heart when you put your forehead down in prostration?",
+   "ar": "كيف يكون حال قلبك حين تضع جبهتك ساجدا؟",
+   "from": "theme"
+  },
+  "prayer": {
+   "en": "Stay a little longer in one prostration, and offer it as your answer to the Quran.",
+   "ar": "أطل سجدة من سجداتك قليلا، واجعلها جوابك للقرآن.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "was recited",
+    "ar": "قرئ: تلي",
+    "src": [
+     "M1",
+     "E1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "they prostrate, humble themselves",
+    "ar": "يسجدون: يخضعون لله بالسجود",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "22": {
+  "theme": {
+   "en": "Those who disbelieve deny what their Messenger brought them: the Quran and the resurrection.",
+   "ar": "الذين كفروا يكذبون بما جاءهم به رسولهم، بالقرآن والبعث.",
+   "src": [
+    "M1",
+    "B1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains that the truth had already become clear to them. Their denial came from stubbornness.",
+   "ar": "يبين السعدي أن الحق كان قد ظهر لهم، وأن تكذيبهم كان عنادا.",
+   "src": [
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "When did you last change your mind because the truth became clear to you?",
+   "ar": "متى غيرت رأيك آخر مرة لأن الحق تبين لك؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "they deny, call it false",
+    "ar": "يكذبون: ينكرون الحق",
+    "src": [
+     "T2",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "23": {
+  "theme": {
+   "en": "Allah knows best what they keep in their hearts and what they do in secret.",
+   "ar": "الله أعلم بما تحويه صدورهم وما يعملونه سرا.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "One early explanation compares the heart to a container: as people store their goods, hearts store deeds, good and bad.",
+   "ar": "في تفسير منقول عن السلف شبه القلب بالوعاء: كما يحفظ المرء متاعه، تجمع القلوب الأعمال خيرها وشرها.",
+   "src": [
+    "T5"
+   ]
+  },
+  "reflection": {
+   "en": "What would you like your heart to be holding at the end of this week?",
+   "ar": "ما الذي تحب أن يحمله قلبك في نهاية هذا الأسبوع؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Let go of one grudge, even a small one.",
+   "ar": "تخل عن ضغينة في قلبك ولو كانت صغيرة.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "they keep inside, conceal",
+    "ar": "يوعون: يكتمون في صدورهم",
+    "src": [
+     "K1",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "24": {
+  "theme": {
+   "en": "The Messenger is told to inform these deniers of a painful punishment awaiting them.",
+   "ar": "أمر الرسول أن يخبر هؤلاء المكذبين بما ينتظرهم من عذاب موجع.",
+   "src": [
+    "M1",
+    "T2"
+   ]
+  },
+  "note": {
+   "en": "The verb usually rendered \"give good news\" is used. Al-Sa'di says such news is named for its effect on the skin, whether joy or grief.",
+   "ar": "جاء التعبير بلفظ البشارة. ويقول السعدي إنها سميت بذلك لأنها تؤثر في البشرة سرورا أو غما.",
+   "src": [
+    "S1"
+   ]
+  },
+  "prayer": {
+   "en": "Continue to the next verse without stopping long, and ask Allah to make you one of those it describes.",
+   "ar": "انتقل إلى الآية التالية دون وقفة طويلة، واسأل الله أن يجعلك ممن وصفتهم.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "so inform them, give them news",
+    "ar": "فبشرهم: فأخبرهم",
+    "src": [
+     "K1",
+     "M1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "painful",
+    "ar": "أليم: موجع",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   }
+  ]
+ },
+ "25": {
+  "theme": {
+   "en": "But those who believe and do good deeds will have a reward that is never cut off and never reduced.",
+   "ar": "لكن الذين آمنوا وعملوا الصالحات لهم أجر غير مقطوع ولا منقوص.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Faith is of the heart and good deeds are of the limbs. At-Tabari includes those among the deniers who repented and believed.",
+   "ar": "الإيمان بالقلوب والعمل الصالح بالجوارح. ويدخل الطبري في الآية من تاب من المكذبين وآمن.",
+   "src": [
+    "K1",
+    "T1"
+   ]
+  },
+  "reflection": {
+   "en": "Which good deed would you like to make a lasting habit?",
+   "ar": "أي عمل صالح تحب أن يصير عادة دائمة عندك؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Pick a small good deed you can keep up, and start with it.",
+   "ar": "اختر عملا صالحا صغيرا تستطيع المداومة عليه، وابدأ به.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 6,
+    "en": "a reward",
+    "ar": "أجر: ثواب",
+    "src": [
+     "M1",
+     "E1"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "cut off, interrupted",
+    "ar": "ممنون: مقطوع",
+    "src": [
+     "B1",
+     "M1"
+    ]
+   }
+  ]
+ }
+}

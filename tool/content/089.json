@@ -1,0 +1,1402 @@
+{
+ "1": {
+  "theme": {
+   "en": "Allah swears by the dawn, when the night ends and the day begins.",
+   "ar": "يقسم الله بالفجر، حين ينتهي الليل ويبدأ النهار.",
+   "src": [
+    "M1",
+    "S4"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di sees in this change of night into day a sign of Allah's perfect power. Some explained the oath as every daybreak, others as the dawn prayer, or the dawn of the Day of Sacrifice.",
+   "ar": "يرى السعدي في إدبار الليل وإقبال النهار دليلا على كمال قدرة الله. وقيل في المراد: الصبح عامة، وقيل: صلاة الفجر، وقيل: فجر يوم النحر.",
+   "src": [
+    "S4",
+    "K3",
+    "K5",
+    "K4"
+   ]
+  },
+  "reflection": {
+   "en": "What do the first minutes of light feel like to you, before the day gets busy?",
+   "ar": "كيف تجد الدقائق الأولى من الضوء قبل أن يزدحم يومك؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Tomorrow after Fajr, sit quietly for a few minutes and watch the day arrive.",
+   "ar": "اجلس غدا بعد صلاة الفجر دقائق في هدوء، وراقب دخول النهار.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "by the dawn (an oath)",
+    "ar": "والفجر: قسم بالصبح",
+    "src": [
+     "M1",
+     "K3"
+    ]
+   }
+  ]
+ },
+ "2": {
+  "theme": {
+   "en": "Allah swears by ten nights. Many early scholars explained them as the first ten of Dhul-Hijjah.",
+   "ar": "يقسم الله بليال عشر، وفسرها كثير من السلف بالعشر الأولى من ذي الحجة.",
+   "src": [
+    "M1",
+    "K1"
+   ]
+  },
+  "note": {
+   "en": "Another explanation is the ten nights of Ramadan. Al-Sa'di accepts either one, because both hold days of great merit and acts of worship not found at other times.",
+   "ar": "وقيل: هي عشر رمضان. ويصحح السعدي القولين، لأن في كل منهما أياما فاضلة وعبادات لا تقع في غيرها.",
+   "src": [
+    "S1",
+    "B3"
+   ]
+  },
+  "reflection": {
+   "en": "Which season of the year brings you closest to Allah? What does it give you?",
+   "ar": "أي مواسم العام تكون فيه أقرب إلى الله؟ وماذا يمنحك؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Find when the next Dhul-Hijjah begins, and mark its first ten days in your calendar.",
+   "ar": "اعرف متى يبدأ شهر ذي الحجة القادم، وضع علامة على أيامه العشرة الأولى في تقويمك.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "and by nights (an oath)",
+    "ar": "وليال: قسم بالليالي",
+    "src": [
+     "M1"
+    ]
+   },
+   {
+    "w": 1,
+    "en": "ten",
+    "ar": "عشر: العدد 10",
+    "src": [
+     "M1"
+    ]
+   }
+  ]
+ },
+ "3": {
+  "theme": {
+   "en": "The oath takes in the even and the odd, everything that comes in pairs and everything single.",
+   "ar": "يشمل القسم الشفع والوتر، أي كل زوج وكل فرد من الأشياء.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Many explanations are reported. One is that creation comes in pairs while Allah alone is One. Others mention the days of Hajj, or prayers with even and odd numbers.",
+   "ar": "نقلت فيها أقوال كثيرة، منها أن الخلق أزواج والله وحده هو الوتر، ومنها أنها من أيام الحج، ومنها أنها الصلوات، شفعها ووترها.",
+   "src": [
+    "B5",
+    "K1",
+    "B8"
+   ]
+  },
+  "reflection": {
+   "en": "Look at the pairs around you, such as sky and earth, or land and sea. What do they tell you about their Maker?",
+   "ar": "تأمل الأزواج من حولك، كالسماء والأرض والبر والبحر. بماذا تخبرك عن خالقها؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "and by the even, what is paired",
+    "ar": "والشفع: الزوج من الأشياء",
+    "src": [
+     "M1"
+    ]
+   },
+   {
+    "w": 1,
+    "en": "and the odd, what is single",
+    "ar": "والوتر: الفرد من الأشياء",
+    "src": [
+     "M1"
+    ]
+   }
+  ]
+ },
+ "4": {
+  "theme": {
+   "en": "Allah swears by the night as it moves along with its darkness, coming and then passing.",
+   "ar": "يقسم الله بالليل إذا سرى بظلامه، فجاء واستمر ثم ذهب.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di sees mercy and wisdom here: the night lowers its darkness over people so that they become still, rest and feel at ease.",
+   "ar": "يرى السعدي في ذلك رحمة وحكمة: يرخي الليل ظلامه على الناس، فيسكنون ويستريحون ويطمئنون.",
+   "src": [
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "When did you last enjoy a truly restful night? What made it so?",
+   "ar": "متى نعمت آخر مرة بليلة هادئة حقا؟ وما الذي جعلها كذلك؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Put your phone away a little earlier tonight and let the night be a time of rest.",
+   "ar": "أبعد هاتفك الليلة قبل موعدك المعتاد بقليل، ودع الليل يكون وقت راحة.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "by the night (an oath)",
+    "ar": "والليل: قسم بالليل",
+    "src": [
+     "M1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "travels, passes along",
+    "ar": "يسر: يسير ويمضي",
+    "src": [
+     "B1",
+     "T2"
+    ]
+   }
+  ]
+ },
+ "5": {
+  "theme": {
+   "en": "Is there not in these oaths enough to convince a person of understanding?",
+   "ar": "أليس في هذه الأقسام ما يكفي لإقناع صاحب العقل؟",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "The word for mind here comes from holding back. The mind is called this because it keeps a person from words and actions that do not suit them.",
+   "ar": "سمي العقل حجرا من معنى المنع، لأنه يمنع صاحبه مما لا يليق به من الأقوال والأفعال.",
+   "src": [
+    "K1",
+    "B1"
+   ]
+  },
+  "reflection": {
+   "en": "When has a moment of thought kept you from saying something you would have regretted?",
+   "ar": "هل تذكر مرة أمسكت فيها عن كلمة بعد لحظة تفكير، فحمدت ذلك؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Before you answer a message that upsets you, wait a few minutes.",
+   "ar": "إذا وصلتك رسالة أزعجتك، فانتظر دقائق قبل أن ترد.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "an oath, here one that convinces",
+    "ar": "قسم: يمين، والمراد هنا يمين مقنعة",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "mind, understanding",
+    "ar": "حجر: عقل",
+    "src": [
+     "S1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "6": {
+  "theme": {
+   "en": "The Prophet is asked to consider what his Lord did to Aad, the people who rejected their messenger Hud.",
+   "ar": "يدعى النبي إلى النظر فيما فعل ربه بعاد، القوم الذين كذبوا رسولهم هودا.",
+   "src": [
+    "M1",
+    "K4"
+   ]
+  },
+  "note": {
+   "en": "\"Seeing\" here is with the heart and insight. The people of Makkah were being warned through a people who had lived longer and been stronger than they were.",
+   "ar": "الرؤية هنا بالقلب والبصيرة. وفي الآية تخويف لأهل مكة بقوم كانوا أطول أعمارا وأشد قوة منهم.",
+   "src": [
+    "S1",
+    "B4"
+   ]
+  },
+  "reflection": {
+   "en": "Which story from the past has taught you something you still use?",
+   "ar": "أي قصة من الماضي علمتك شيئا ما زلت تنتفع به؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "see, here with the heart",
+    "ar": "تر: تنظر، والمراد هنا بقلبك",
+    "src": [
+     "S1",
+     "B2"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "Aad, the people of Hud",
+    "ar": "عاد: قوم النبي هود",
+    "src": [
+     "M1"
+    ]
+   }
+  ]
+ },
+ "7": {
+  "theme": {
+   "en": "These are Aad of Iram. The verse speaks of their pillars, explained as their buildings raised on columns, or as their tall height.",
+   "ar": "هم عاد إرم. وفسر وصفهم بالعماد بأبنيتهم المرفوعة على الأعمدة، وقيل بطول أجسامهم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Iram is explained as a tribe or the ruling house of Aad, a view Ibn Kathir calls good and strong. Others said it was the name of a town.",
+   "ar": "مما قيل في إرم: إنها قبيلة من عاد وبيت مملكتهم، ووصف ابن كثير هذا القول بأنه حسن قوي. وقال آخرون: هي اسم بلدة.",
+   "src": [
+    "K4",
+    "T3"
+   ]
+  },
+  "reflection": {
+   "en": "If someone described your community in one line, what would you hope they mention?",
+   "ar": "لو وصف أحد مجتمعك في سطر واحد، ماذا تتمنى أن يذكر؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "Iram, a tribe of Aad in one explanation",
+    "ar": "إرم: قبيلة من عاد في أحد الأقوال",
+    "src": [
+     "M1",
+     "T14"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "pillars, columns",
+    "ar": "العماد: الأعمدة",
+    "src": [
+     "N1",
+     "K2"
+    ]
+   }
+  ]
+ },
+ "8": {
+  "theme": {
+   "en": "No people like them had been created in the lands, in the size of their bodies and their great strength.",
+   "ar": "لم يخلق مثلهم في البلاد في عظم الأجسام وشدة القوة.",
+   "src": [
+    "M1",
+    "N1",
+    "K1"
+   ]
+  },
+  "note": {
+   "en": "Their prophet Hud reminded them that this strength was a blessing from Allah, and guided them to use it in obeying Him.",
+   "ar": "ذكرهم نبيهم هود بأن هذه القوة نعمة من الله، وأرشدهم إلى أن يستعملوها في طاعته.",
+   "src": [
+    "S1",
+    "K2"
+   ]
+  },
+  "reflection": {
+   "en": "What strength or skill has Allah given you, and who could benefit from it?",
+   "ar": "ما القوة أو المهارة التي وهبها الله لك؟ ومن يمكن أن ينتفع بها؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Use a skill you have to help someone, without being asked.",
+   "ar": "استعمل مهارة عندك في مساعدة شخص، دون أن يطلب منك.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "the like of it",
+    "ar": "مثلها: شبيهها",
+    "src": [
+     "M1",
+     "T4"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "the lands",
+    "ar": "البلاد: البلدان",
+    "src": [
+     "S1"
+    ]
+   }
+  ]
+ },
+ "9": {
+  "theme": {
+   "en": "Then come Thamud, the people of Salih, who cut through the rock of the mountains in their valley and made it into homes.",
+   "ar": "ثم تذكر ثمود، قوم صالح، الذين قطعوا صخور الجبال في واديهم وجعلوا منها بيوتا.",
+   "src": [
+    "M1",
+    "B1"
+   ]
+  },
+  "similar": {
+   "en": "Other verses describe the same thing: 15:82 and 26:149 speak of them carving houses out of the mountains.",
+   "ar": "في آيات أخرى الوصف نفسه: ففي 15:82 و26:149 أنهم نحتوا بيوتا من الجبال.",
+   "src": [
+    "T3",
+    "K2"
+   ]
+  },
+  "reflection": {
+   "en": "What do you think of when you see something that people built long ago?",
+   "ar": "فيم تفكر حين ترى بناء شيده أناس قبل زمن بعيد؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "cut through",
+    "ar": "جابوا: قطعوا",
+    "src": [
+     "B1",
+     "N1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "the rock",
+    "ar": "الصخر: الحجر",
+    "src": [
+     "B1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "in the valley",
+    "ar": "بالواد: في الوادي",
+    "src": [
+     "K1",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "10": {
+  "theme": {
+   "en": "Pharaoh is named next, \"he of the stakes\". One explanation is his soldiers, who held his rule firm. Another is that he tortured people with stakes.",
+   "ar": "ثم يذكر فرعون ذو الأوتاد. قيل: الأوتاد جنوده الذين ثبتوا ملكه، وقيل: كانت له أوتاد يعذب بها الناس.",
+   "src": [
+    "N1",
+    "M1"
+   ]
+  },
+  "note": {
+   "en": "The first explanation is a comparison: soldiers hold a kingdom in place the way stakes hold down whatever they are meant to fix.",
+   "ar": "وفي القول الأول تشبيه: الجنود يثبتون الملك كما تثبت الأوتاد ما يراد إمساكه بها.",
+   "src": [
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "What kind of strength makes the people around it feel safe?",
+   "ar": "أي نوع من القوة يشعر من حوله بالأمان؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Make a sincere dua for people who are suffering under oppression these days.",
+   "ar": "خصص دعوة صادقة لأناس يعانون من الظلم في هذه الأيام.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "the stakes, pegs",
+    "ar": "الأوتاد: جمع وتد، وهو ما يثبت به الشيء",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "11": {
+  "theme": {
+   "en": "Aad, Thamud and Pharaoh all went beyond the limits in tyranny and oppression, each in their own land.",
+   "ar": "عاد وثمود وفرعون كلهم تجاوزوا الحد في الجبروت والظلم، كل في بلده.",
+   "src": [
+    "M1",
+    "B1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di adds that they harmed Allah's servants in their religion and in their worldly life.",
+   "ar": "ويضيف السعدي أنهم آذوا عباد الله في دينهم ودنياهم.",
+   "src": [
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "In what small ways can a person use authority gently, at home or at work?",
+   "ar": "كيف يمكن للمرء أن يكون رفيقا فيما له من سلطة، في البيت أو في العمل؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "If someone depends on you for something, make it easier for them today.",
+   "ar": "إن كان أحد يعتمد عليك في أمر، فيسره عليه اليوم.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "went beyond the limits",
+    "ar": "طغوا: تجاوزوا الحد",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   }
+  ]
+ },
+ "12": {
+  "theme": {
+   "en": "They filled those lands with corruption, through disbelief and all kinds of sins.",
+   "ar": "أكثروا في تلك البلاد الفساد بالكفر وأنواع المعاصي.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "Their corruption reached others. They fought against the messengers, turned people away from Allah's path, and brought harm to those around them.",
+   "ar": "لم يقف فسادهم عندهم، فقد حاربوا الرسل، وصدوا الناس عن سبيل الله، وآذوهم.",
+   "src": [
+    "S1",
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "What good have you seen spread from one person to many others?",
+   "ar": "أي خير رأيته ينتقل من شخص واحد إلى كثيرين؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Repair one small thing that others use, at home, at work or in your street.",
+   "ar": "أصلح شيئا صغيرا يستعمله الناس، في البيت أو العمل أو الشارع.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "and they did much of",
+    "ar": "فأكثروا: زادوا وبالغوا",
+    "src": [
+     "M1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "corruption, here disbelief and sins",
+    "ar": "الفساد: ضد الصلاح، والمراد هنا الكفر والمعاصي",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   }
+  ]
+ },
+ "13": {
+  "theme": {
+   "en": "So Allah sent His severe punishment upon them, because of the corruption they spread and their rebellion against Him.",
+   "ar": "فأنزل الله بهم عذابه الشديد، بسبب إفسادهم في البلاد وطغيانهم.",
+   "src": [
+    "M1",
+    "T1"
+   ]
+  },
+  "note": {
+   "en": "The verse speaks of a \"whip\" of punishment. The whip was known to the Arabs as an extreme pain, so the word came to be used for any severe punishment.",
+   "ar": "عبرت الآية عن العذاب بالسوط، لأن السوط كان عندهم غاية العذاب، فصار يقال لكل نوع شديد منه.",
+   "src": [
+    "B1",
+    "T3"
+   ]
+  },
+  "reflection": {
+   "en": "Allah brought the rule of these oppressors to an end. What hope does that give to people who are wronged?",
+   "ar": "أنهى الله أمر هؤلاء الظالمين. أي أمل يمنحه ذلك لمن وقع عليه ظلم؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "poured, sent down",
+    "ar": "فصب: أنزل",
+    "src": [
+     "K1",
+     "T1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "a whip, used here for severe punishment",
+    "ar": "سوط: ما يجلد به، والمراد هنا شدة العذاب",
+    "src": [
+     "B1"
+    ]
+   }
+  ]
+ },
+ "14": {
+  "theme": {
+   "en": "Allah watches over everything people do, and He will repay each one for it.",
+   "ar": "يرصد الله أعمال الناس كلها ويراقبها، وسيجازي كل واحد بعمله.",
+   "src": [
+    "M1",
+    "K1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Abbas explained that He sees and hears. Ibn Kathir adds that He judges with justice and is far above any wrong. The one who disobeys may be given a little time first.",
+   "ar": "فسرها ابن عباس بأن الله يسمع ويرى، وزاد ابن كثير أنه يحكم بعدله وهو منزه عن الظلم. ومن يعصيه قد يمهله قليلا.",
+   "src": [
+    "B1",
+    "K1",
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "How does it feel to know that no kindness and no hurt escapes Allah's sight?",
+   "ar": "كيف تشعر حين تعلم أن كل إحسان وكل أذى يراه الله؟",
+   "from": "note"
+  },
+  "prayer": {
+   "en": "As you recite this, remember that Allah hears you at this very moment.",
+   "ar": "وأنت تقرأ هذه الآية، تذكر أن الله يسمعك في هذه اللحظة.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "watching, on the lookout",
+    "ar": "بالمرصاد: يرصد ويراقب",
+    "src": [
+     "M1",
+     "B5"
+    ]
+   }
+  ]
+ },
+ "15": {
+  "theme": {
+   "en": "When Allah tests a person with honour and blessings, he takes it as proof of his worth and says: my Lord has honoured me.",
+   "ar": "إذا اختبر الله الإنسان فأكرمه وأنعم عليه، ظن ذلك لكرامته عند ربه، فقال: ربي أكرمني.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Plenty is itself a test, not a sign of being close to Allah. A person may also imagine that the state he is in will last.",
+   "ar": "سعة الرزق نفسها ابتلاء وامتحان، وليست دليلا على القرب من الله. وقد يظن الإنسان أيضا أن حاله ستدوم.",
+   "src": [
+    "K1",
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "If a comfort in your life is a kind of test, what might it be asking of you?",
+   "ar": "إذا كانت نعمة عندك نوعا من الاختبار، فماذا قد تطلب منك؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Pick one blessing you enjoy and share a part of it with someone else.",
+   "ar": "اختر نعمة تستمتع بها، وأشرك غيرك في شيء منها.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "tested him",
+    "ar": "ابتلاه: اختبره",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "was generous to him",
+    "ar": "فأكرمه: أحسن إليه وأعطاه",
+    "src": [
+     "N1",
+     "T2"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "and gave him blessings",
+    "ar": "ونعمه: وسع عليه بالنعم",
+    "src": [
+     "B1",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "16": {
+  "theme": {
+   "en": "And when Allah tests him by limiting his provision, he thinks it means he is worth little to his Lord, and says: my Lord has humiliated me.",
+   "ar": "وإذا اختبره فضيق عليه رزقه، ظن ذلك لهوانه على ربه، فقال: ربي أهانني.",
+   "src": [
+    "M1",
+    "K1"
+   ]
+  },
+  "note": {
+   "en": "Al-Tabari notices what this person leaves out. He complains of poverty, and does not thank Allah for his healthy limbs and the wellbeing of his body.",
+   "ar": "يلفت الطبري إلى ما غاب عن هذا الإنسان: شكا الفقر، ولم يشكر الله على سلامة جوارحه وعافية جسمه.",
+   "src": [
+    "T5"
+   ]
+  },
+  "reflection": {
+   "en": "On a day when money or time feels short, what do you still have?",
+   "ar": "في يوم يضيق فيه المال أو الوقت، ما الذي لا يزال عندك؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Name three things in your body that work well, and thank Allah for them.",
+   "ar": "اذكر ثلاثة أشياء في جسمك تعمل جيدا، واحمد الله عليها.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "and restricted",
+    "ar": "فقدر: ضيق",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "He humiliated me",
+    "ar": "أهانن: أذلني",
+    "src": [
+     "B3",
+     "T5"
+    ]
+   }
+  ]
+ },
+ "17": {
+  "theme": {
+   "en": "No, wealth does not prove Allah's pleasure, nor does hardship prove a person's low worth. The truth is that you do not treat the orphan with honour.",
+   "ar": "كلا، ليست النعمة دليلا على رضا الله، ولا الضيق دليلا على هوان العبد. بل أنتم لا تكرمون اليتيم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Honour does not depend on money. It lies in obeying Allah: giving thanks when He gives plenty, and being patient when He gives less.",
+   "ar": "الكرامة لا تدور على المال، بل على طاعة الله: بالشكر عند الغنى، والصبر عند الفقر.",
+   "src": [
+    "B1",
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "Do you know someone with little money whose character you deeply respect?",
+   "ar": "هل تعرف شخصا قليل المال تجل أخلاقه كثيرا؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Look into sponsoring an orphan, or do something kind for a child who has lost a parent.",
+   "ar": "اسأل عن كفالة يتيم، أو أحسن إلى طفل فقد أحد والديه.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "no, it is not so",
+    "ar": "كلا: ليس الأمر كذلك",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "you honour, treat kindly",
+    "ar": "تكرمون: تحسنون إلى",
+    "src": [
+     "B3",
+     "S2"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "the orphan, who has lost his father",
+    "ar": "اليتيم: من مات أبوه وهو صغير",
+    "src": [
+     "S2",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "18": {
+  "theme": {
+   "en": "Nor do you encourage one another to feed the poor person who cannot find enough to eat.",
+   "ar": "ولا يحث بعضكم بعضا على إطعام المسكين الذي لا يجد ما يأكله.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "The blame is for not urging each other to help. Al-Sa'di links it to holding on tightly to this world and loving it deeply.",
+   "ar": "جاء اللوم على ترك حث بعضهم بعضا على الإحسان. ويرجعه السعدي إلى الشح على الدنيا وشدة محبتها.",
+   "src": [
+    "S1",
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "Who could you invite to do some good together with you?",
+   "ar": "من الذي يمكنك أن تدعوه ليشاركك في عمل خير؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Suggest to a friend or colleague that you give food to someone together.",
+   "ar": "اقترح على صديق أو زميل أن تشتركا في إطعام محتاج.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "you encourage one another",
+    "ar": "تحاضون: يحث بعضكم بعضا",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "food, here feeding",
+    "ar": "طعام: ما يؤكل، والمراد هنا الإطعام",
+    "src": [
+     "M1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "the poor person",
+    "ar": "المسكين: الفقير المحتاج",
+    "src": [
+     "M1"
+    ]
+   }
+  ]
+ },
+ "19": {
+  "theme": {
+   "en": "You devour inheritance greedily, taking the shares of weak people such as women and children, without caring whether it is lawful.",
+   "ar": "وتأكلون الميراث أكلا شديدا، فتأخذون حق الضعفاء من النساء والصغار، ولا تبالون أهو حلال أم حرام.",
+   "src": [
+    "M1",
+    "B1"
+   ]
+  },
+  "note": {
+   "en": "They used to give women and children no share. The word for this eating is also used for clearing a whole table until nothing is left.",
+   "ar": "كانوا لا يورثون النساء ولا الصبيان. ويقال في اللغة: لممت ما على الخوان، إذا أكلت كل ما عليه.",
+   "src": [
+    "B1",
+    "T5"
+   ]
+  },
+  "reflection": {
+   "en": "What helps a family stay fair and kind when money has to be divided?",
+   "ar": "ما الذي يعين الأسرة على العدل والمودة عند قسمة المال؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "If you owe someone something, even a small thing, arrange to give it back.",
+   "ar": "إن كان لأحد عندك حق ولو كان يسيرا، فرتب لإعادته إليه.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "the inheritance",
+    "ar": "التراث: الميراث",
+    "src": [
+     "B1",
+     "K1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "greedy, leaving nothing",
+    "ar": "لما: شديدا لا يترك شيئا",
+    "src": [
+     "B1",
+     "T3"
+    ]
+   }
+  ]
+ },
+ "20": {
+  "theme": {
+   "en": "And you love wealth with an excessive love, so that you hold back from spending it for Allah's sake.",
+   "ar": "وتحبون المال حبا مفرطا، فتبخلون بإنفاقه في سبيل الله.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "The word for \"abundant\" is the one used of water when it gathers and fills a basin. The love meant here is a passion for collecting wealth.",
+   "ar": "الكلمة من قولهم: جم الماء في الحوض، إذا اجتمع وكثر. والمراد حب جمع المال والولع به.",
+   "src": [
+    "B1",
+    "T2"
+   ]
+  },
+  "reflection": {
+   "en": "How would you describe your relationship with money at this stage of your life?",
+   "ar": "كيف تصف علاقتك بالمال في هذه المرحلة من حياتك؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Choose something you have kept but do not use, and give it to someone who will.",
+   "ar": "اختر شيئا تحتفظ به ولا تستعمله، وأعطه لمن ينتفع به.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "wealth",
+    "ar": "المال: ما يملك ويجمع",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "abundant, very much",
+    "ar": "جما: كثيرا",
+    "src": [
+     "B1",
+     "K1"
+    ]
+   }
+  ]
+ },
+ "21": {
+  "theme": {
+   "en": "This is not how you should be. A day is coming when the earth will be shaken hard and broken up.",
+   "ar": "ما هكذا ينبغي أن تكونوا، فسيأتي يوم تزلزل فيه الأرض زلزالا شديدا ويكسر بعضها بعضا.",
+   "src": [
+    "N1",
+    "N2",
+    "M1"
+   ]
+  },
+  "note": {
+   "en": "What people love and compete for will not stay with them. The repeated word means time after time, until nothing is left on the surface of the earth.",
+   "ar": "ما يحبه الناس ويتنافسون فيه لا يبقى لهم. وتكرار الكلمة معناه مرة بعد مرة، حتى لا يبقى على ظهر الأرض شيء.",
+   "src": [
+    "S1",
+    "B2"
+   ]
+  },
+  "reflection": {
+   "en": "Which things in your life do you hope will still matter on that day?",
+   "ar": "أي الأشياء في حياتك ترجو أن يبقى لها قيمة في ذلك اليوم؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "is shaken and crushed",
+    "ar": "دكت: زلزلت وحركت بشدة",
+    "src": [
+     "M1",
+     "T4"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "the earth",
+    "ar": "الأرض: التي نعيش عليها",
+    "src": [
+     "M1"
+    ]
+   }
+  ]
+ },
+ "22": {
+  "theme": {
+   "en": "Your Lord will come to judge between His servants, as He wills, and the angels will come in rows.",
+   "ar": "ويجيء الله للفصل بين عباده كما يشاء، وتجيء الملائكة صفوفا.",
+   "src": [
+    "M1",
+    "K2"
+   ]
+  },
+  "note": {
+   "en": "The angels stand row after row. Al-Sa'di describes these as rows of humility before the King.",
+   "ar": "تأتي الملائكة صفا بعد صف، ويصفها السعدي بأنها صفوف خضوع وذل للملك الجبار.",
+   "src": [
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "What does standing in a row with others, all facing Allah, awaken in you?",
+   "ar": "ماذا يوقظ فيك الوقوف في صف مع غيرك بين يدي الله؟",
+   "from": "note"
+  },
+  "prayer": {
+   "en": "When you next stand in a row for prayer, recall the rows of angels in this verse.",
+   "ar": "حين تقف في صف الصلاة في المرة القادمة، تذكر صفوف الملائكة في هذه الآية.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "and the angels",
+    "ar": "والملك: والملائكة",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "in rows",
+    "ar": "صفا: مصطفين صفوفا",
+    "src": [
+     "S1",
+     "T2"
+    ]
+   }
+  ]
+ },
+ "23": {
+  "theme": {
+   "en": "On that day Hell will be brought. People will remember what they did and neglected, but how could remembering help them then?",
+   "ar": "في ذلك اليوم يجاء بجهنم، ويتذكر الإنسان ما عمل وما فرط فيه، وكيف تنفعه الذكرى حينئذ؟",
+   "src": [
+    "M1",
+    "K2"
+   ]
+  },
+  "note": {
+   "en": "That is a day for being repaid, not a day for action. The time for taking heed and repenting is this life.",
+   "ar": "ذلك يوم جزاء لا يوم عمل، ووقت الاتعاظ والتوبة إنما هو في الدنيا.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "reflection": {
+   "en": "The door of returning to Allah is open now. What would you like to bring to Him first?",
+   "ar": "باب الرجوع إلى الله مفتوح الآن. بماذا تحب أن تبدأ؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Take one quiet minute to ask Allah's forgiveness for something on your mind.",
+   "ar": "خذ دقيقة هادئة، واستغفر الله من أمر يشغل بالك.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "remembers, takes heed",
+    "ar": "يتذكر: يستحضر ما عمل ويتعظ",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "remembering, taking heed",
+    "ar": "الذكرى: التذكر والاتعاظ",
+    "src": [
+     "K2",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "24": {
+  "theme": {
+   "en": "Full of regret, he says: if only I had sent ahead good deeds for my life, meaning the life of the Hereafter.",
+   "ar": "يقول نادما: يا ليتني قدمت أعمالا صالحة لحياتي، أي حياته في الآخرة.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "He calls the Hereafter \"my life\", because it is the real life. Al-Sa'di takes from this that it is the life worth working to perfect.",
+   "ar": "سمى الآخرة حياته، لأنها الحياة الحقيقية. ويأخذ السعدي من هذا أنها الحياة التي ينبغي السعي في كمالها.",
+   "src": [
+    "M1",
+    "S2"
+   ]
+  },
+  "reflection": {
+   "en": "What good deed would you be happy to find waiting for you there?",
+   "ar": "أي عمل صالح تفرح أن تجده في انتظارك هناك؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Start something good that can continue, such as a small regular charity.",
+   "ar": "ابدأ خيرا يمكن أن يستمر، كصدقة صغيرة منتظمة.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "if only I had",
+    "ar": "ليتني: كلمة تمن وندم",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "I sent ahead",
+    "ar": "قدمت: عملت من قبل",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "for my life, that of the Hereafter",
+    "ar": "لحياتي: المراد حياة الآخرة",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "25": {
+  "theme": {
+   "en": "On that day no one can punish as Allah punishes those who disobeyed Him.",
+   "ar": "في ذلك اليوم لا يعذب أحد مثل عذاب الله لمن عصاه.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "His punishment is more severe and more lasting than any other. Al-Sa'di says this is for one who neglected that day and forgot to work for it.",
+   "ar": "عذاب الله أشد وأبقى. وقال السعدي: هذا لمن أهمل ذلك اليوم ونسي العمل له.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "What helps you keep the Hereafter in mind during ordinary days?",
+   "ar": "ما الذي يعينك على تذكر الآخرة في أيامك العادية؟",
+   "from": "note"
+  },
+  "prayer": {
+   "en": "At this verse, ask Allah quietly in your heart for safety on that day.",
+   "ar": "عند هذه الآية، اسأل الله في قلبك السلامة في ذلك اليوم.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "punishes",
+    "ar": "يعذب: يعاقب",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   }
+  ]
+ },
+ "26": {
+  "theme": {
+   "en": "And no one binds in chains as He will bind the disbelievers.",
+   "ar": "ولا يوثق أحد في السلاسل مثل وثاق الله للكافرين.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Another recitation of these two verses reads \"no one will be punished\" and \"no one will be bound\". One explanation then takes them to mean a particular disbeliever.",
+   "ar": "في الآيتين قراءة أخرى بفتح الذال والثاء، أي: لا يعذب أحد ولا يوثق أحد كذلك. وقيل حينئذ: المراد كافر بعينه.",
+   "src": [
+    "B2",
+    "B3"
+   ]
+  },
+  "reflection": {
+   "en": "The next verses turn to the soul at peace. What brings your own soul some peace?",
+   "ar": "تنتقل الآيات بعدها إلى النفس المطمئنة. ما الذي يبعث الطمأنينة في نفسك؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "binds in chains",
+    "ar": "يوثق: يقيد بالسلاسل",
+    "src": [
+     "M1",
+     "B4"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "His binding",
+    "ar": "وثاقه: تقييده بالسلاسل والأغلال",
+    "src": [
+     "M1",
+     "B4"
+    ]
+   }
+  ]
+ },
+ "27": {
+  "theme": {
+   "en": "The believer's soul is then addressed: you soul at peace, settled in faith in Allah and in remembering Him.",
+   "ar": "ثم تنادى نفس المؤمن: يا أيتها النفس المطمئنة إلى الإيمان بالله وذكره.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "What gave it peace? Early scholars mention trust in Allah's promise, certainty that He is its Lord, and contentment with what He decrees.",
+   "ar": "بم اطمأنت؟ ذكر السلف تصديقها بوعد الله، ويقينها بأنه ربها، ورضاها بقضائه.",
+   "src": [
+    "B1",
+    "B2",
+    "B3"
+   ]
+  },
+  "reflection": {
+   "en": "When you remember Allah, at what moments does your heart feel most settled?",
+   "ar": "متى تجد قلبك أكثر سكونا وأنت تذكر الله؟",
+   "from": "theme"
+  },
+  "prayer": {
+   "en": "Slow down at this verse, and let its gentle call reach you.",
+   "ar": "تمهل عند هذه الآية، ودع نداءها الرقيق يصل إليك.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "the soul",
+    "ar": "النفس: نفس المؤمن هنا",
+    "src": [
+     "M1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "at peace, calm and steady",
+    "ar": "المطمئنة: الساكنة الثابتة",
+    "src": [
+     "S1",
+     "K1"
+    ]
+   }
+  ]
+ },
+ "28": {
+  "theme": {
+   "en": "The soul is told to return to its Lord, pleased with Him and His reward, while He is pleased with it.",
+   "ar": "يقال للنفس: ارجعي إلى ربك راضية عنه وعن ثوابه، وهو راض عنك.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "When is this said? Some said at the resurrection, others at death. Ibn Kathir holds that it is said at both, as the angels give the believer good news at both times.",
+   "ar": "متى يقال لها ذلك؟ قيل: عند البعث، وقيل: عند الموت. ويرى ابن كثير أنه يقال في الحالين، كما تبشر الملائكة المؤمن فيهما.",
+   "src": [
+    "T2",
+    "T7",
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "What in your life are you pleased with Allah for, even though it was not what you planned?",
+   "ar": "ما الذي رضيت به من تدبير الله لك، مع أنه لم يكن ما خططت له؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Tell Allah in your own words about one thing you are grateful to Him for.",
+   "ar": "حدث الله بكلماتك عن شيء تشكره عليه.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "return",
+    "ar": "ارجعي: عودي",
+    "src": [
+     "K1",
+     "B1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "pleased, content",
+    "ar": "راضية: قانعة مسرورة بربها وثوابه",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "pleasing to Him, accepted",
+    "ar": "مرضية: رضي الله عنها",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "29": {
+  "theme": {
+   "en": "Then it is told to enter among Allah's righteous servants.",
+   "ar": "ثم يقال لها: ادخلي في جملة عباد الله الصالحين.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "A similar phrase is a prayer in the Quran, asking Allah to admit the one praying, by His mercy, among His righteous servants.",
+   "ar": "نظير ذلك في القرآن دعاء بأن يدخل الله الداعي برحمته في عباده الصالحين.",
+   "src": [
+    "B2"
+   ]
+  },
+  "reflection": {
+   "en": "Whose company would you love to be in, among the righteous servants of Allah?",
+   "ar": "من تحب أن تكون في صحبته من عباد الله الصالحين؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Spend time with good people this week: visit a friend, or join a gathering at the mosque.",
+   "ar": "اقض هذا الأسبوع وقتا مع أهل الخير: زر صديقا، أو احضر درسا في المسجد.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "so enter",
+    "ar": "فادخلي: أمر بالدخول",
+    "src": [
+     "M1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "My servants, the righteous",
+    "ar": "عبادي: المراد الصالحون منهم",
+    "src": [
+     "M1",
+     "B2"
+    ]
+   }
+  ]
+ },
+ "30": {
+  "theme": {
+   "en": "And enter with them into Paradise, which Allah has prepared for them.",
+   "ar": "ويقال لها: ادخلي معهم الجنة التي أعدها الله لهم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "The two commands go together: enter among My servants, and enter My Paradise. It is also reported that the first means entering into obedience to Allah, or into His mercy.",
+   "ar": "جاء الأمران معا: الدخول في عباد الله، ودخول جنته. ونقل أيضا أن معنى الأول: ادخلي في طاعتي، وقيل: في رحمتي.",
+   "src": [
+    "T2",
+    "T6",
+    "T7"
+   ]
+  },
+  "reflection": {
+   "en": "The surah opened with dawn and ends in Paradise. Which verse in between would you like to keep with you?",
+   "ar": "بدأت السورة بالفجر وانتهت بالجنة. أي آية بينهما تحب أن تبقى معك؟",
+   "from": "theme"
+  },
+  "prayer": {
+   "en": "As you finish the surah, ask Allah for Paradise for yourself and your parents.",
+   "ar": "عند ختام السورة، اسأل الله الجنة لك ولوالديك.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "and enter",
+    "ar": "وادخلي: أمر بالدخول",
+    "src": [
+     "M1"
+    ]
+   },
+   {
+    "w": 1,
+    "en": "My Paradise",
+    "ar": "جنتي: الجنة التي أعدها الله لعباده",
+    "src": [
+     "M1"
+    ]
+   }
+  ]
+ }
+}

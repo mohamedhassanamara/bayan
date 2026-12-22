@@ -1,0 +1,295 @@
+{
+ "1.theme.-472d03c8f1aec853": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "1.note.-1d7ebc870fae607a": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "1.reflection.4d08b1e51589e031": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "1.action.-70dfa9282950d82a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "1.similar.0fcdc9f12a5abbe4": {
+  "verdict": "supported",
+  "id": "B10"
+ },
+ "1.vocab0.-7d9730dfbef7b2bf": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "2.theme.0-dadea19b409d73": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "2.note.26473aa4f9697726": {
+  "verdict": "partly",
+  "id": "T15",
+  "why": "The second half (night arriving or departing) is not in B4 or T15. It is true to the packet but uncited. Fix: add T2 and T6 (or B1) to the citations."
+ },
+ "2.reflection.242f728170a151e3": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "2.action.-371fe7566bea2ec7": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "2.similar.0ca71c741cf7c742": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "2.vocab2.-792fa704bf35c62f": {
+  "verdict": "supported",
+  "id": "T15"
+ },
+ "3.theme.-5a6c301ce47b66ed": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "3.note.-7e8f6570da67fc77": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "3.reflection.-7fd19c67da7592b1": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "3.action.39ad90fdcb602e06": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "3.prayer.60d965796a8d6296": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "3.vocab1.588390864c84e449": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "3.vocab4.-471eadaf06d2e480": {
+  "verdict": "supported",
+  "id": "T10"
+ },
+ "4.theme.-6d59b6b4502c5f3": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "4.note.7b54529b39134a7a": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "4.reflection.-10d2dceecdea97a3": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "4.action.-6233f5689b7273fc": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "4.similar.-1f75a1673c61f063": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "4.vocab0.63a50b4e117003fc": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "4.vocab4.-5c0bc0c475b48c5b": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "5.theme.4c9a481fba9e65fc": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "5.note.-90c9b06f49cf288": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "5.reflection.60fb380b38bca26d": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "5.prayer.1654c585c8a810f9": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "5.similar.0b5ad22c1c21c6db": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "5.vocab1.-64942ba0da9ad8a2": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "5.vocab3.3eae3b2ccb0fdece": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "6.theme.0d32ac2c7d1e46da": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "6.note.-55ada6c6331cc7a8": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "6.reflection.20c5db1c628360fc": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "6.action.-38871f7a5a49dd26": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "6.vocab2.-2532f905aa63b929": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "6.vocab3.5931a58d773a2994": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "7.theme.77c04c7e847e7708": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "7.note.6a1aff51dee96413": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "7.reflection.-1bc636a00b2b66a3": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "7.prayer.-499ee502852fb06b": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "7.similar.4369e5bd40da9852": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "7.vocab1.7b11c63f630e5ad6": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "7.vocab2.6d7b95aa613f2b7e": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "8.theme.5d9de178e09cfd16": {
+  "verdict": "supported",
+  "id": "N3"
+ },
+ "8.note.2cd104accea61300": {
+  "verdict": "supported",
+  "id": "B4"
+ },
+ "8.reflection.-7b338eb893acf4b1": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "8.action.-20620d57f2bab8f7": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "8.vocab1.-783dcf6d224ec128": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "8.vocab2.-440e72b9ed2c21c8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "9.theme.026fd543968d39cb": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "9.note.289f8d534ed829a3": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "9.reflection.3d39491fb19ab420": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "9.action.5fad8398ea7c23dd": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "9.similar.209de20cff7e0981": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "9.vocab1.-4e394a87bb43ce86": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "9.vocab3.-71ac5188ba26594f": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "10.theme.4bf0b50fc15f6827": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "10.note.-7b18b4e45902304c": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "10.reflection.-6ec7ae63d8694196": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "10.action.-522e1593e49a9695": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "10.vocab1.1c2d6396f997f21a": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "10.vocab3.-2b891ed2a1e9c42f": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "11.theme.04cab3e0983412a2": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "11.note.16daf70ef03d9f43": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "11.reflection.-5b59f2b97596625b": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "11.action.-2db2c164bc7af82d": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "11.prayer.37f0b234fc36d461": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "11.similar.34f56845baf652af": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "11.vocab1.-53f1fbd49ad8f839": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "11.vocab3.53462ff526555201": {
+  "verdict": "supported",
+  "id": "M1"
+ }
+}

@@ -1,0 +1,209 @@
+{
+ "1.theme.0-31eac6a2e810bd": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "1.note.1bc45f1102a176bf": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "1.reflection.1ee734dfd8bc0834": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "1.action.-4179a272df998d36": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "1.similar.585b1b20a97ba3a0": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "1.vocab1.0cd51f6f3698a207": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "1.vocab3.-8cb675f4a7e4221": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "2.theme.-1302e3150aa1708c": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "\"Many explain\" is not in M1 or N1, and AR says only \"عدد من المفسرين\" (a number of). \"What had come before\" also leaves out the word sins that M1 states. Fix: \"A number of scholars explain this as forgiveness of his past sins\" / \"بمغفرة ما سلف من ذنوبه\", and add B1 to the citations."
+ },
+ "2.note.099d34def38b4a87": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "2.reflection.-2279bfec5fb6b5a3": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "2.prayer.-4a07d9373f37e63c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "2.vocab0.-cf995510e75f6fc": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "2.vocab2.-fe227f71fb48c68": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "3.theme.26c0af975e1b8d32": {
+  "verdict": "supported",
+  "id": "M1",
+  "why": "Optional: \"it almost broke his back\" matches كاد better than \"as if it would\"."
+ },
+ "3.note.2607eca7b1771da7": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "3.reflection.6dd8b894f61a7fb3": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "3.action.28f475360fc0885a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "3.vocab1.-3115acfe354dfab2": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "3.vocab2.-1fc596341fcdfeca": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "4.theme.-7d731d9128a882fe": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "4.note.076591d4c17b8766": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "4.reflection.-78cfe52d8f3f2529": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "4.action.-f3c3cf4d98ae4ed": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "4.prayer.-4dbf1234d40402b8": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "4.vocab0.-71875276228dca86": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "4.vocab2.7889f2930ce1a39c": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "5.theme.09de5196699e8df3": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "5.note.6861a40fb9fa977b": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "5.reflection.-749edb6d80ce3a34": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "5.action.-4d3d41a0057f9506": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "5.vocab2.5e5a98370333fe2d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "5.vocab3.-6fabf098d3f53692": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "6.theme.-c184ebc918cfaa2": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "6.note.7b27277a99942a4a": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "6.reflection.728e761a267e7ddb": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "6.action.337103ecff644747": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "6.prayer.3fbd2d11ddd71c13": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "6.similar.4685c375c66eb500": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "6.vocab1.66081dda943ee4ee": {
+  "verdict": "partly",
+  "id": "T1",
+  "why": "\"soon after\" is not supported: T1 says only that ease follows hardship, and AR has only \"يتبعه\". It could be taken as a promise of quick relief. Fix EN: \"with, here also explained as following after\"."
+ },
+ "7.theme.17e5999d24fd4e1d": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "7.note.-2e1842d0bb222bd9": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "7.reflection.-4e527b843d066b22": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "7.action.-37095a49fb209010": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "7.prayer.304885cdd5bbba4c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "7.vocab1.3ff7de868ba835b3": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "7.vocab2.66467b9ab8f9b63d": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "8.theme.40a3f9260dabdc82": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "8.note.-173f7663ca3fb843": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "8.reflection.-fc508749c19cdec": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "8.action.4fc08e3bf835ffe8": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "8.vocab2.7a920bd3f5b8d97d": {
+  "verdict": "supported",
+  "id": "B3"
+ }
+}

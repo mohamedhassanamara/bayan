@@ -8,13 +8,6 @@
     "N1"
    ]
   },
-  "similar": {
-   "en": "A hadith names this surah with two others, At-Takwir and Al-Inshiqaq, for anyone who would be glad to look at the Day of Resurrection as if seeing it with their own eyes.",
-   "ar": "في الحديث أن من سره أن ينظر إلى يوم القيامة كأنه يراه بعينه فليقرأ ثلاث سور: التكوير والانفطار والانشقاق.",
-   "src": [
-    "K3"
-   ]
-  },
   "reflection": {
    "en": "The sky is the steadiest thing many of us know. What changes in you when you picture it coming apart?",
    "ar": "السماء من أثبت ما نراه كل يوم، فماذا يتغير فيك حين تتخيلها وهي تنشق؟",
@@ -130,8 +123,8 @@
    "from": "theme"
   },
   "action": {
-   "en": "Make a sincere dua for someone you know who has died, and mention them by name.",
-   "ar": "ادع بصدق لميت تعرفه، وسمه باسمه في دعائك.",
+   "en": "Make a sincere dua for a Muslim you knew who has died, and mention them by name.",
+   "ar": "ادع بصدق لمسلم تعرفه قد مات، واذكره باسمه في دعائك.",
    "from": "theme"
   },
   "vocab": [
@@ -178,7 +171,7 @@
    {
     "w": 3,
     "en": "it sent ahead, of deeds",
-    "ar": "قدمت: ما عملته من قبل",
+    "ar": "قدمت: أسلفت من عمل",
     "src": [
      "M1",
      "T2"
@@ -205,7 +198,7 @@
    ]
   },
   "note": {
-   "en": "Early Muslims gave different answers to this question: ignorance, Satan, or the fact that Allah was gentle and did not punish at once.",
+   "en": "Early Muslims gave different answers to this question: ignorance, Satan, or the fact that Allah was gentle and did not punish the first time.",
    "ar": "أجاب السلف عن هذا السؤال بأجوبة مختلفة: الجهل، أو الشيطان، أو أن الله رفق بالإنسان ولم يعاقبه أول مرة.",
    "src": [
     "B4",
@@ -303,7 +296,7 @@
   },
   "reflection": {
    "en": "Whose features or habits do people see in you, and what do you feel when they mention it?",
-   "ar": "بمن يشبهك الناس من أهلك؟ وما شعورك حين يذكرون ذلك؟",
+   "ar": "بمن يشبهك الناس في الملامح أو الطباع؟ وما شعورك حين يذكرون ذلك؟",
    "from": "note"
   },
   "action": {
@@ -333,7 +326,7 @@
    ]
   },
   "note": {
-   "en": "Behind their defiance is a denial held in the heart: they do not believe in the return to Allah, so they do not work for that Day.",
+   "en": "Behind their defiance is a denial held in the heart: they do not believe in the return to Allah and the reckoning, so they do not work for that Day.",
    "ar": "وراء جرأتهم على المعاصي تكذيب في القلوب بالمعاد والحساب، ولذلك لا يعملون لذلك اليوم.",
    "src": [
     "K1",
@@ -360,7 +353,7 @@
  "10": {
   "theme": {
    "en": "Angels have been appointed over people. They watch and preserve a record of what each person does.",
-   "ar": "وكل الله بالناس ملائكة يراقبون أعمالهم ويحفظونها عليهم.",
+   "ar": "على الناس ملائكة رقباء، يحفظون عليهم أعمالهم ويسجلونها.",
    "src": [
     "M1",
     "B1"
@@ -478,7 +471,7 @@
    ]
   },
   "note": {
-   "en": "One explanation sees this bliss as wider than Paradise: it touches the heart, soul and body in this life, in the grave, and in the lasting home.",
+   "en": "One explanation is that this bliss is for the heart, soul and body, in this life, in the grave, and in the lasting home.",
    "ar": "ومما قيل: هذا النعيم للقلب والروح والبدن، في الدنيا وفي البرزخ وفي دار القرار.",
    "src": [
     "S1"
@@ -522,11 +515,12 @@
  },
  "14": {
   "theme": {
-   "en": "The wicked, who neglected the rights of Allah and of His servants, will be in a blazing fire.",
-   "ar": "الفجار الذين قصروا في حقوق الله وحقوق عباده في نار مستعرة.",
+   "en": "The wicked will be in a blazing fire. They are explained as those who neglected the rights of Allah and His servants, and also as those who disbelieved in their Lord.",
+   "ar": "الفجار في نار مستعرة، وفسروا بمن قصروا في حقوق الله وحقوق عباده، وفسروا أيضا بمن كفروا بربهم.",
    "src": [
     "M1",
-    "N1"
+    "N1",
+    "T1"
    ]
   },
   "note": {
@@ -551,9 +545,9 @@
    {
     "w": 1,
     "en": "the wicked; also explained here as those who disbelieved in their Lord",
-    "ar": "الفجار: المقصرون في حقوق الله وعباده، وقيل هنا: الذين كفروا بربهم",
+    "ar": "الفجار: أهل الفجور، وقيل هنا: الذين كفروا بربهم",
     "src": [
-     "N1",
+     "M1",
      "T1"
     ]
    },
@@ -683,8 +677,8 @@
    ]
   },
   "reflection": {
-   "en": "Has a repeated reminder ever reached you when the first one did not? What had changed?",
-   "ar": "هل وصل إليك تذكير في المرة الثانية ولم يصل في الأولى؟ ما الذي تغير؟",
+   "en": "Has a repeated reminder ever moved you when the first one did not? What had changed?",
+   "ar": "هل أثر فيك تذكير متكرر لم يؤثر فيك أول مرة؟ وما الذي تغير؟",
    "from": "note"
   },
   "prayer": {
@@ -693,15 +687,6 @@
    "from": "note"
   },
   "vocab": [
-   {
-    "w": 0,
-    "en": "then, once more",
-    "ar": "ثم: حرف عطف، جاء بعده تكرار السؤال",
-    "src": [
-     "K1",
-     "B1"
-    ]
-   },
    {
     "w": 5,
     "en": "repayment and reckoning, here",
