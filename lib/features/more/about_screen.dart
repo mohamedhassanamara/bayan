@@ -5,6 +5,8 @@ import 'package:material_ui/material_ui.dart';
 import 'package:package_info_plus/package_info_plus.dart';
 import 'package:url_launcher/url_launcher.dart';
 
+import '../../services/content_pack.dart';
+
 import '../../design/tokens.dart';
 import '../../design/widgets.dart';
 import '../../l10n/app_localizations.dart';
@@ -20,6 +22,7 @@ List<(String, String, String)> sources(AppLocalizations l) => [
   (l.srcTajweed, 'alquran.cloud', 'https://alquran.cloud'),
   (l.srcRoots, 'Quranic Arabic Corpus', 'https://corpus.quran.com'),
   (l.srcTranslation, 'Quran Foundation, Saheeh International', 'https://quran.foundation'),
+  (l.srcTafsir, 'Tafsir Center for Quranic Studies, CC BY 4.0', 'https://tafsir.net'),
   (l.srcAudio, 'EveryAyah', 'https://everyayah.com'),
   (l.srcDuas, 'Hisn al-Muslim, hisnmuslim.com', 'https://www.hisnmuslim.com'),
   (l.srcHadith, 'hadith-api', 'https://github.com/fawazahmed0/hadith-api'),
@@ -67,7 +70,7 @@ class AboutScreen extends ConsumerWidget {
           const SizedBox(height: 14),
           BayanButton(l.aboutLicences, kind: ButtonKind.soft, onTap: () => showLicensePage(context: context, applicationName: 'Bayan')),
           const SizedBox(height: 18),
-          Center(child: Text(l.versionLabel(ref.watch(versionProvider).value ?? ''), style: context.t.bodySmall)),
+          Center(child: Text('${l.versionLabel(ref.watch(versionProvider).value ?? '')} · ${l.contentLabel(context.d('${ref.watch(contentVersionProvider)}'))}', style: context.t.bodySmall)),
         ],
       ),
     );

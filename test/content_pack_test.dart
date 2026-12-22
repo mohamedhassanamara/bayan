@@ -1,0 +1,65 @@
+import 'dart:convert';
+import 'dart:io';
+
+import 'package:bayan/services/content_pack.dart';
+import 'package:crypto/crypto.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:http/http.dart' as http;
+import 'package:http/testing.dart';
+
+void main() {
+  late Directory root;
+  setUp(() => root = Directory.systemTemp.createTempSync('packs'));
+  tearDown(() => root.deleteSync(recursive: true));
+
+  List<int> pack(int v, {String path = '114.json', Object schema = 1}) => gzip.encode(utf8.encode(jsonEncode({
+    'files': {
+      path: {'schema_version': schema, 'surah': 114, 'unit': '114', 'ayahs': {'1': {'theme': {'en': 'v$v', 'ar': 'v$v'}, 'sources': <dynamic>[]}}},
+    },
+  })));
+  ContentPacks packs(int v, List<int> body, {String? sum, int bundled = 1, int status = 200, List<int>? served}) => ContentPacks(
+    root: root, bundled: bundled, base: 'https://x.test/content',
+    client: MockClient((r) async => r.url.path.endsWith('manifest.json')
+        ? http.Response(jsonEncode({'schema_version': 1, 'version': v, 'file': 'pack-$v.json.gz', 'sha256': sum ?? '${sha256.convert(body)}'}), status)
+        : http.Response.bytes(served ?? body, 200)),
+  );
+
+  test('a newer pack is checked, swapped in and kept', () async {
+    final a = packs(2, pack(2));
+    expect(a.current(), (1, ''));
+    final dir = await a.refresh();
+    expect(File('$dir/114.json').readAsStringSync(), contains('v2'));
+    expect(a.current(), (2, dir));
+    final b = packs(3, pack(3));
+    await b.refresh();
+    expect(b.current().$1, 3);
+    expect(root.listSync().whereType<Directory>(), hasLength(1), reason: 'old packs are cleaned up');
+    expect(await packs(3, pack(3)).refresh(), isNull, reason: 'same version, nothing to do');
+  });
+
+  test('a bad pack changes nothing', () async {
+    await packs(2, pack(2)).refresh();
+    final good = packs(2, pack(2)).current();
+    for (final p in [
+      packs(3, pack(3), sum: 'nope'),
+      packs(3, pack(3), served: pack(3).sublist(0, 40)),
+      packs(3, pack(3, path: '../../evil.json')),
+      packs(3, pack(3, schema: 2)),
+      packs(3, pack(3), status: 500),
+      packs(3, utf8.encode('not gzip')),
+    ]) {
+      expect(await p.refresh(), isNull);
+      expect(p.current(), good);
+      expect(Directory('${root.path}/incoming').existsSync(), isFalse);
+    }
+  });
+
+  test('content bundled with a newer app wins over an old download', () async {
+    await packs(2, pack(2)).refresh();
+    expect(packs(2, pack(2), bundled: 5).current(), (5, ''));
+  });
+  test('no address, no request', () async {
+    final p = ContentPacks(root: root, bundled: 1, base: '', client: MockClient((_) => throw StateError('asked')));
+    expect(await p.refresh(), isNull);
+  });
+}

@@ -11,6 +11,7 @@ Terms marked "to confirm" have not been read by me in this project yet and must 
 | Word glosses | Quran Foundation API | Bundled | Developer terms: caching up to 7 days | **Conflicts with bundling** |
 | Translation (Saheeh International) | Quran Foundation API | Bundled | Same, plus the publisher's rights | **Conflicts with bundling** |
 | Word timings | Quran Foundation API | Bundled | Same | **Conflicts with bundling** |
+| Tafsir passages (al-Tabari, al-Baghawi, Ibn Kathir, al-Sa'di, al-Muyassar, al-Mukhtasar AR/EN) | Tafsir Center for Quranic Studies, huggingface.co/datasets/tafsircenter/tafsir-mcp-data (revision dbbfa775, `quran.db` sha256 10e61f61…) | Not shipped; read while writing, kept in the ignored cache | CC BY 4.0 for the dataset, credit required | Printed editions behind it are not named; al-Sa'di and al-Muyassar may carry their publishers' rights. The app ships our own commentary, not their text |
 | Recitations | everyayah.com | Streamed, user downloads | To confirm | To confirm |
 | Fonts: Amiri Quran, IBM Plex Sans Arabic, Plus Jakarta Sans | Google Fonts | Bundled | SIL OFL 1.1 | Ship the licence text |
 | City list for prayer times | GeoNames cities15000 | Bundled (reduced) | CC BY 4.0 | Credit |

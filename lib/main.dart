@@ -21,6 +21,7 @@ import 'features/more/about_screen.dart' show registerLicences;
 import 'router.dart';
 import 'services/audio.dart';
 import 'services/background.dart';
+import 'services/content_pack.dart';
 import 'services/feedback.dart';
 import 'services/home_widgets.dart';
 import 'services/reminders.dart';
@@ -128,6 +129,7 @@ class _BayanAppState extends ConsumerState<BayanApp> {
     if (route != null) _open(route);
     _changed();
     unawaited(startBackground());
+    unawaited(ref.read(contentVersionProvider.notifier).start());
     HomeWidget.widgetClicked.listen(_fromWidget, onError: (_) {});
     try {
       _fromWidget(await HomeWidget.initiallyLaunchedFromHomeWidget());

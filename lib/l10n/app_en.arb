@@ -1384,5 +1384,14 @@
  "notNow": "Not now",
  "srcDuas": "Duaa and adhkar",
  "srcHadith": "Hadith texts and numbers",
- "srcMagnet": "Magnetic north for the qibla"
+ "srcMagnet": "Magnetic north for the qibla",
+ "contentLabel": "commentary {v}",
+ "@contentLabel": {
+  "placeholders": {
+   "v": {
+    "type": "String"
+   }
+  }
+ },
+ "srcTafsir": "Tafsir passages behind the commentary: al-Tabari, al-Baghawi, Ibn Kathir, al-Sa'di, al-Muyassar, al-Mukhtasar"
 }

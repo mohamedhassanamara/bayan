@@ -1,0 +1,195 @@
+{
+ "1.theme.5782c6ef53b7f3f3": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "No cited sentence says \"before a single verse is read\". It also contradicts the app, which numbers the basmalah as ayah 1, and whether it is a verse of the surah is disputed. English says \"the message\", Arabic says \"the surah\". Fix: end both at seeking help and blessing as the recitation begins."
+ },
+ "1.note.3f618dff18d7ef02": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "1.reflection.19f19beb2145f504": {
+  "verdict": "follows"
+ },
+ "1.action.-412e849c813a8007": {
+  "verdict": "follows"
+ },
+ "1.prayer.0645321292a8e649": {
+  "verdict": "follows"
+ },
+ "1.vocab1.4663af04c0458d84": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "1.vocab2.-2c165b09a3999c9f": {
+  "verdict": "supported",
+  "id": "M3"
+ },
+ "1.vocab3.-53c257313cc79af9": {
+  "verdict": "supported",
+  "id": "M6"
+ },
+ "2.theme.5d15e1763e5dc1f2": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "2.note.0c5722b2a76b6500": {
+  "verdict": "partly",
+  "id": "B2",
+  "why": "A disputed point given as settled. K16-K18 report disagreement over which is wider and conclude each is wider in one respect; K9 and T15 report the two being used interchangeably. Fix: attribute it (\"some scholars explain\") in both languages."
+ },
+ "2.reflection.1e7ff81d764b4cc3": {
+  "verdict": "follows"
+ },
+ "2.action.-2eb7d2ea73398b35": {
+  "verdict": "follows"
+ },
+ "2.prayer.-134dd6d15737a085": {
+  "verdict": "follows"
+ },
+ "2.vocab0.618205de93e5dddf": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "2.vocab2.-2ff3d06e2a9462dc": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "2.vocab3.2ab3ff330d972c32": {
+  "verdict": "partly",
+  "id": "M2",
+  "why": "Matches M2, but B7 says the meaning is disputed (Ibn Abbas: jinn and humans; Qatadah, Mujahid and al-Hasan: all creation). Minor: mark it as the broader, common explanation."
+ },
+ "3.theme.-2479f36f5e294717": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "3.note.-41a2952d88e4b24c": {
+  "verdict": "partly",
+  "id": "K2",
+  "why": "\"So the heart holds both\" is the writer's inference, not in K2, but reads as part of the reported explanation. \"Awe\" also softens tarhib (warning, causing fear), which the Arabic keeps. Fix: drop the last clause and use \"fear\" or \"warning\"."
+ },
+ "3.reflection.02813f0249c57529": {
+  "verdict": "misleading",
+  "why": "The languages differ: English asks about \"awe\", Arabic about fear (الخوف). Fix: use \"fear\" in English, matching the source's tarhib."
+ },
+ "3.action.-16b4ddc12b94f9bd": {
+  "verdict": "follows"
+ },
+ "4.theme.-76f055cb8ae46197": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "4.note.0d92cb6bf4b21939": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "4.reflection.07df1124440c54d6": {
+  "verdict": "follows"
+ },
+ "4.action.-7bb4b32d1b81c32f": {
+  "verdict": "follows"
+ },
+ "4.prayer.61374f989849b767": {
+  "verdict": "follows"
+ },
+ "4.similar.-6fbadd2d290f363e": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "4.vocab0.2e53df4d88447d5b": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "The languages differ: English drops \"forbids\" and \"punishes\", leaving only reward, and adds \"as He wills\", which the Arabic does not have. Fix: \"owner, who commands and forbids, rewards and punishes\"."
+ },
+ "4.vocab2.1021684aa2ed8245": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "5.theme.-516ac9666eda1f99": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "5.note.-3380d3813003ac6d": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "5.reflection.4d0463916eab689a": {
+  "verdict": "follows"
+ },
+ "5.action.48207b486299cdee": {
+  "verdict": "follows"
+ },
+ "5.prayer.-1bee27861ffb3515": {
+  "verdict": "follows"
+ },
+ "5.vocab1.30029a75e1c6ba90": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "5.vocab3.-3a4f379efb3937fa": {
+  "verdict": "partly",
+  "id": "S2",
+  "why": "The Arabic omits the basic sense \"we seek help\" that the English gives, and S2 alone does not state it. Fix: \"نستعين: نطلب العون من الله معتمدين عليه واثقين به\" and also cite M1 or B4."
+ },
+ "6.theme.7313c5eca20df597": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "6.note.-78cf712fb030d1ec": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "6.reflection.25cc1d49cae33c81": {
+  "verdict": "follows"
+ },
+ "6.action.-45dee1ccb6235684": {
+  "verdict": "follows"
+ },
+ "6.prayer.-16ddc15460b81326": {
+  "verdict": "misleading",
+  "why": "\"فانو به الساعات\" is unnatural Arabic: it literally says to intend the hours by it, and it brings in the language of niyyah, which the English does not. Fix: \"واستحضر حاجتك إلى الهداية في الساعات التي بين هذه الصلاة والتي بعدها\"."
+ },
+ "6.vocab0.-569807538b3e5a8b": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "6.vocab1.-7c95afddac93c443": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "6.vocab2.-258553ecfe65fd86": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "7.theme.-57429b84bed773ca": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "7.note.3242e8bcc0716ce1": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "7.reflection.123da46bf13f5f73": {
+  "verdict": "follows"
+ },
+ "7.action.7c1862a17dfa67db": {
+  "verdict": "follows"
+ },
+ "7.prayer.-1f9cd9cd0de205fe": {
+  "verdict": "follows"
+ },
+ "7.similar.-1d2b6b9340122b98": {
+  "verdict": "supported",
+  "id": "T5"
+ },
+ "7.vocab5.6f5c4ad87edc4028": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "The Arabic only describes who they are and never explains the word (those who incurred anger), while the English does. Fix: \"الذين استحقوا الغضب: عرفوا الحق ولم يعملوا به\"."
+ },
+ "7.vocab8.149fa0790a989620": {
+  "verdict": "supported",
+  "id": "N1"
+ }
+}

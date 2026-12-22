@@ -18,3 +18,9 @@
 - **Content layout**: one JSON per surah (78-114) or per part, keyed by ayah, without manifests: the part bounds come from the bundled index. `tool/src/content_files.dart` refuses anything malformed.
 - **Phase 4 checks passed on 22 Dec 2026** (features, data rebuild without differences, secrets, no references, both builds with the folder renamed). The folder waits for the owner's word because it also holds files the brief did not mention.
 - **Android emulator** `bayan_test` was created for this project; `spotter_android` belongs to another one.
+
+## Commentary
+- Passages come from the Tafsir Center dataset (CC BY 4.0), not from the Quran Foundation API or the APINEX gateway: clear licence, six works, works offline.
+- The pilot was written in the main session. The other launch surahs are drafted by writer agents following `docs/CONTENT.md`, then judged by separate reviewer agents that see only the passages and the card. A verdict is stored against a hash of the exact text, so an edited sentence always needs a new review.
+- Citation ids stay in `tool/content/`; the shipped files hold only text, sources and word indexes.
+- Update packs are one gzip file with a SHA-256 in a manifest. Without a site address the app makes no request at all.

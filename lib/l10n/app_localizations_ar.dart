@@ -2338,4 +2338,13 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get srcMagnet => 'الشمال المغناطيسي للقبلة';
+
+  @override
+  String contentLabel(String v) {
+    return 'التعليقات $v';
+  }
+
+  @override
+  String get srcTafsir =>
+      'نصوص التفسير التي بنيت عليها التعليقات: الطبري والبغوي وابن كثير والسعدي والميسر والمختصر';
 }

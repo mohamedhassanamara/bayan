@@ -1,0 +1,143 @@
+{
+ "1.theme.-5123391cafcf0f4c": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "1.note.0fa21ab62f4575e3": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "1.reflection.3eec1947ff51b9f7": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "1.action.1c349d11439ab5b9": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "1.similar.-5e83c2e261ec83f5": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "1.vocab0.-642f10951ca4de97": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "1.vocab3.627b2dcc540070b8": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "2.theme.0aa97688602fc835": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "2.note.3a4ff59d54c1506e": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "2.reflection.317e1ac8c914af8e": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "2.action.-634a3612e62e8a42": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "2.prayer.-47ddee044c35b293": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "2.vocab4.-25cbca27d92a79b3": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "2.vocab9.3b0e781710093868": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "2.vocab10.671a0ea8362891a0": {
+  "verdict": "supported",
+  "id": "N2",
+  "why": "Arabic \"لذنوب من تاب\" is a fragment; use \"الذي يغفر ذنوب من تاب\"."
+ },
+ "3.theme.4a081f1bb3985866": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "3.note.-124e72fad8fe3187": {
+  "verdict": "supported",
+  "id": "B4"
+ },
+ "3.reflection.1bc0df67e242edab": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "3.action.33f7dadbc3632924": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "3.vocab4.-31106ed37d23a397": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "3.vocab11.5a8ce7ae10326611": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "3.vocab17.-6fa84e16df15f33f": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "4.theme.-774946ca6e5a8c9": {
+  "verdict": "supported",
+  "id": "K6"
+ },
+ "4.note.32b38b59dce2529a": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "Disputed point given as settled: K1 reports Qatadah explaining it as twice, and T2 says \"once after another\". Say \"Many explain\" / \"فسرها كثيرون\" or \"One explanation\"."
+ },
+ "4.reflection.-13901c944b3db64e": {
+  "verdict": "misleading",
+  "id": "",
+  "why": "The languages differ: English asks for a \"question about faith\" and says the verse \"is not afraid\" of a close look; Arabic has neither. The claim is about looking for flaws in the sky, not examining doubts about faith."
+ },
+ "4.action.-423a0d96efee012": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "4.vocab7.-18bc3ed43bac47df": {
+  "verdict": "supported",
+  "id": "T3",
+  "why": "English \"turned away\" (مبعدا) is missing from the Arabic gloss."
+ },
+ "4.vocab9.-240cb9e9fe3e17d1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "5.theme.-3c21027d5e35997e": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "M1 and N1 say the stars themselves were made into shooting flames. \"From them come flames\" / \"جعل منها شهبا\" is a different view, given only as a possibility in K2 (uncited, \"may be drawn from them, and Allah knows best\"). Follow M1, or cite K2 and hedge."
+ },
+ "5.note.5ecdea12ad3fa798": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "5.reflection.-75c861da75924624": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "5.vocab4.18caf30a3aed4f7c": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "5.vocab6.-1f8f2a3a10703ce": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "5.vocab11.-1c46c6a9308e6ca0": {
+  "verdict": "supported",
+  "id": "N1"
+ }
+}

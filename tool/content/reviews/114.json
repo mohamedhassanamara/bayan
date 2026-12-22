@@ -1,0 +1,136 @@
+{
+ "1.theme.5e8a4c41ae287cec": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "1.note.3df2641770ac0e40": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "1.reflection.4cb4fa5410d8c702": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "1.action.51639452ccc54e49": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "2.theme.-2dbce2d72c48540f": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "2.note.04d93ff82f5ad41e": {
+  "verdict": "partly",
+  "id": "T2",
+  "why": "T2 is about those who venerate people the way believers venerate their Lord, and says Allah is more deserving of worship. The card reduces this to \"great respect to those in power\", which suggests ordinary respect is the issue; \"often\" and \"those in power\" are not in T2."
+ },
+ "2.reflection.0811688801e5b339": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "2.vocab0.-482fba5400c73a73": {
+  "verdict": "supported",
+  "id": "M1",
+  "why": "Arabic gloss should be a noun phrase: \"المتصرف فيهم بما يشاء\"."
+ },
+ "3.theme.6b0591cfca5df991": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "3.note.-5a133c136fb5fe98": {
+  "verdict": "supported",
+  "id": "K1",
+  "why": "English \"owned by Him and His servant\" can be misread; use \"and is His servant\"."
+ },
+ "3.reflection.1d984bab78de765c": {
+  "verdict": "follows",
+  "id": "",
+  "why": "Arabic \"أي هذه الثلاث أحوج أن تتذكرها\" is ungrammatical; use \"أي هذه الثلاث أنت أحوج إلى تذكرها هذا الأسبوع\"."
+ },
+ "3.prayer.63159f5aa3b6fead": {
+  "verdict": "follows",
+  "id": "",
+  "why": "Purposes differ slightly: English \"every name is heard\", Arabic \"each description gets its due reflection\"."
+ },
+ "3.vocab0.7edc601192d76147": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "4.theme.-77da73db9a85458f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "4.note.14d362548d56759e": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "4.reflection.52ba16d905de7342": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "4.action.-511efbc35ca9243": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "4.prayer.-25ef59747d47a472": {
+  "verdict": "misleading",
+  "id": "",
+  "why": "\"Returning is itself remembrance\" / \"فالرجوع نفسه ذكر\" is a religious ruling-like statement that is not in the claim or its sources. Keep only: if your mind drifts, come back calmly."
+ },
+ "4.vocab2.-124dba6c560edc9e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "4.vocab3.0fe77bad0cf0592d": {
+  "verdict": "partly",
+  "id": "B2",
+  "why": "Arabic \"الذي يرجع إذا ذكر الله\" reads as \"who returns when Allah is remembered\", the opposite of the English \"draws back\" (B4 uses رجع for coming back to whisper). Use \"الذي يتأخر ويختفي إذا ذكر الله\"."
+ },
+ "5.theme.7f0534f1dd1602e7": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "5.note.-12bdc0e082630718": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "5.reflection.-3a7aae9bb4857475": {
+  "verdict": "follows",
+  "id": "",
+  "why": "\"The voice\" sits badly beside the note, which says whispering is not heard; \"What was the thought telling you?\" is better."
+ },
+ "5.action.48b1ebec2ad16fd6": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "5.vocab1.-2f6fc4532d5aee7c": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "5.vocab3.-7be3841294b37d28": {
+  "verdict": "supported",
+  "id": "M1",
+  "why": "The Arabic label \"صدور الناس\" is wider than the printed word صدور."
+ },
+ "6.theme.-3b4c7cfffe7f662b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "6.note.-7db08d58a4a0e1d5": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "6.reflection.-32028c5b0cede490": {
+  "verdict": "follows",
+  "id": "",
+  "why": "Arabic \"يهونه\" can also mean \"makes it easy\"; \"يقلل من شأنه\" is clearer."
+ },
+ "6.action.-37980e7076523b70": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "6.vocab1.-7cd9ef6d85eef6de": {
+  "verdict": "supported",
+  "id": "M1"
+ }
+}

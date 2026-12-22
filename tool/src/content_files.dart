@@ -158,5 +158,5 @@ List<String> checkContentFile(QuranFacts q, String path, String source) {
 /// Checks every shipped file.
 Map<String, List<String>> checkContentFolder(QuranFacts q, String folder) => {
   for (final f in Directory(folder).listSync(recursive: true).whereType<File>())
-    if (f.path.endsWith('.json') && !f.path.endsWith('/000.json')) f.path.substring(folder.length + 1): checkContentFile(q, f.path.substring(folder.length + 1), f.readAsStringSync()),
+    if (f.path.endsWith('.json') && !f.path.endsWith('/000.json') && !f.path.endsWith('/version.json')) f.path.substring(folder.length + 1): checkContentFile(q, f.path.substring(folder.length + 1), f.readAsStringSync()),
 };

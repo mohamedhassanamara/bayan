@@ -62,3 +62,12 @@ abstract final class ReminderRules {
   /// Reminders a day other than prayers.
   static const dailyMax = 4;
 }
+
+/// Commentary updates and reports. The addresses are given at build time; while
+/// they are empty the app uses its bundled content and keeps reports on the phone.
+abstract final class ContentConfig {
+  static const site = String.fromEnvironment('BAYAN_SITE');
+  static const packBase = site == '' ? '' : '$site/content';
+  static const timeout = Duration(seconds: 20);
+  static const maxBytes = 12 * 1024 * 1024;
+}

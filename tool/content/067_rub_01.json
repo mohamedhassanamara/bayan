@@ -1,0 +1,276 @@
+{
+ "1": {
+  "theme": {
+   "en": "Allah's goodness is immense and reaches all His creation. All dominion is in His hand, and nothing is beyond His power.",
+   "ar": "تعاظم خير الله وعم خلقه جميعا، وبيده الملك كله، ولا يعجزه شيء.",
+   "src": [
+    "M1",
+    "N1",
+    "S3"
+   ]
+  },
+  "note": {
+   "en": "The verse joins two things: He owns everything, and He is able to do whatever He wills. No obstacle stands between Him and it.",
+   "ar": "جمعت الآية بين أمرين: أن الملك كله بيده، وأنه قادر على ما يشاء لا يمنعه مانع.",
+   "src": [
+    "M1",
+    "T4"
+   ]
+  },
+  "reflection": {
+   "en": "What are you holding tightly that was never fully in your control?",
+   "ar": "ما الذي تتمسك به بشدة ولم يكن يوما في يدك تماما؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Name one matter you cannot control, and leave it with Allah in a short du'a.",
+   "ar": "سم أمرا لا تملكه، وفوضه إلى الله بدعاء قصير.",
+   "from": "theme"
+  },
+  "similar": {
+   "en": "It is reported that the Prophet, peace be upon him, would not sleep until he had recited Surah As-Sajdah and this surah.",
+   "ar": "روي أن النبي صلى الله عليه وسلم كان لا ينام حتى يقرأ سورة السجدة وهذه السورة.",
+   "src": [
+    "K2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "how great and abundant is His goodness",
+    "ar": "تبارك: تعاظم وكثر خيره",
+    "src": [
+     "N1",
+     "S3"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "dominion over this world and the next",
+    "ar": "الملك: ملك الدنيا والآخرة وسلطانهما",
+    "src": [
+     "S3",
+     "T3"
+    ]
+   }
+  ]
+ },
+ "2": {
+  "theme": {
+   "en": "Allah created death and life to test which of us is best in deeds. He is Almighty, and He forgives those who repent.",
+   "ar": "خلق الله الموت والحياة ليختبرنا أينا أحسن عملا، وهو العزيز الذي يغفر لمن تاب.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "It says best in deeds, not most in deeds. What counts is how good and how sincere the deed is.",
+   "ar": "قال: أحسن عملا، ولم يقل: أكثر عملا، فالعبرة بحسن العمل وإخلاصه.",
+   "src": [
+    "K2",
+    "N1"
+   ]
+  },
+  "reflection": {
+   "en": "Which one small deed could you do better, instead of adding another?",
+   "ar": "أي عمل صغير يمكنك أن تحسنه بدل أن تزيد عليه غيره؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Do one act of worship today with more care than usual, even if it is short.",
+   "ar": "أد اليوم عبادة واحدة بعناية أكثر من المعتاد، ولو كانت قصيرة.",
+   "from": "note"
+  },
+  "prayer": {
+   "en": "Take a little more time in one rukuʿ or sujud today, aiming for better rather than longer.",
+   "ar": "تأن اليوم في ركوع أو سجود واحد، قاصدا الإحسان لا مجرد الإطالة.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "to test you",
+    "ar": "ليبلوكم: ليختبركم",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "the Almighty, whom no one overcomes",
+    "ar": "العزيز: الذي لا يغلبه أحد",
+    "src": [
+     "M1"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "who forgives those who repent",
+    "ar": "الغفور: الذي يغفر ذنوب من تاب",
+    "src": [
+     "M1",
+     "N2"
+    ]
+   }
+  ]
+ },
+ "3": {
+  "theme": {
+   "en": "Seven heavens rise one above another, and nothing in Allah's creation is out of proportion. Look again: is there any crack?",
+   "ar": "سبع سماوات بعضها فوق بعض، لا ترى في خلق الله تفاوتا، فأعد النظر: هل من شقوق؟",
+   "src": [
+    "M1",
+    "M2",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "The word for flaw comes from \"missing\": one part falling short of another because they are uneven.",
+   "ar": "أصل التفاوت من الفوت، وهو أن يفوت بعض الشيء بعضا لقلة استوائه.",
+   "src": [
+    "B4"
+   ]
+  },
+  "reflection": {
+   "en": "When did you last look at the sky for no reason other than to look?",
+   "ar": "متى نظرت إلى السماء آخر مرة لا لشيء إلا لتتأملها؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Step outside today, look up for one full minute, and say subhanallah.",
+   "ar": "اخرج اليوم وانظر إلى السماء دقيقة كاملة، وقل سبحان الله.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "in layers, one above another",
+    "ar": "طباقا: طبقة فوق طبقة",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   },
+   {
+    "w": 11,
+    "en": "flaw, unevenness",
+    "ar": "تفاوت: خلل واختلاف",
+    "src": [
+     "S1",
+     "B3"
+    ]
+   },
+   {
+    "w": 17,
+    "en": "cracks, splits",
+    "ar": "فطور: شقوق وصدوع",
+    "src": [
+     "K4",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "4": {
+  "theme": {
+   "en": "Look again and again, and your sight comes back humbled and worn out, having found no fault.",
+   "ar": "أعد النظر مرة بعد مرة، يرجع إليك بصرك ذليلا متعبا، ولم ير عيبا ولا خللا.",
+   "src": [
+    "M1",
+    "K6"
+   ]
+  },
+  "note": {
+   "en": "Several commentators explain the \"two times\" mentioned here as looking many times over, not stopping at two.",
+   "ar": "فسر عدد من المفسرين الكرتين هنا بكثرة التكرار، مرة بعد مرة، لا بالاقتصار على اثنتين.",
+   "src": [
+    "S1",
+    "B1"
+   ]
+  },
+  "reflection": {
+   "en": "What do you notice in the sky when you look a second and a third time?",
+   "ar": "ماذا تلاحظ في السماء حين تنظر إليها مرة ثانية وثالثة؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Study one small thing in nature closely today, a leaf or your own hand, and notice how well it is made.",
+   "ar": "تأمل اليوم شيئا صغيرا من الخلق، ورقة شجر أو يدك، ولاحظ إتقان صنعه.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 7,
+    "en": "humbled, turned away",
+    "ar": "خاسئا: ذليلا صاغرا مبعدا",
+    "src": [
+     "K2",
+     "T3"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "worn out, exhausted",
+    "ar": "حسير: كليل متعب",
+    "src": [
+     "K4",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "5": {
+  "theme": {
+   "en": "The nearest sky is adorned with shining stars. They were also made into flames hurled at devils who try to listen in, and a blazing fire awaits those devils in the Hereafter.",
+   "ar": "زين الله السماء القريبة بنجوم مضيئة، وجعلها شهبا يرمى بها الشياطين الذين يسترقون السمع، وأعد لهم في الآخرة عذاب النار.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "The stars are called \"lamps\" because of the light they give.",
+   "ar": "سميت النجوم مصابيح لإضاءتها، والمصباح هو السراج.",
+   "src": [
+    "B2",
+    "T1"
+   ]
+  },
+  "reflection": {
+   "en": "A small light is noticed most in the dark. Where could you be one?",
+   "ar": "أكثر ما يرى الضوء الصغير في الظلام، فأين يمكنك أن تكون ضوءا؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "lamps, meaning the stars",
+    "ar": "مصابيح: النجوم لإضاءتها",
+    "src": [
+     "B2",
+     "T1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "things thrown, to drive the devils away",
+    "ar": "رجوما: ما ترمى به الشياطين",
+    "src": [
+     "B2",
+     "T4"
+    ]
+   },
+   {
+    "w": 11,
+    "en": "the blazing fire",
+    "ar": "السعير: النار الموقدة",
+    "src": [
+     "B2",
+     "N1"
+    ]
+   }
+  ]
+ }
+}

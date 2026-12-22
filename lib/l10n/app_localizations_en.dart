@@ -2319,4 +2319,13 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get srcMagnet => 'Magnetic north for the qibla';
+
+  @override
+  String contentLabel(String v) {
+    return 'commentary $v';
+  }
+
+  @override
+  String get srcTafsir =>
+      'Tafsir passages behind the commentary: al-Tabari, al-Baghawi, Ibn Kathir, al-Sa\'di, al-Muyassar, al-Mukhtasar';
 }

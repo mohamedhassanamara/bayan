@@ -4024,6 +4024,18 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Magnetic north for the qibla'**
   String get srcMagnet;
+
+  /// No description provided for @contentLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'commentary {v}'**
+  String contentLabel(String v);
+
+  /// No description provided for @srcTafsir.
+  ///
+  /// In en, this message translates to:
+  /// **'Tafsir passages behind the commentary: al-Tabari, al-Baghawi, Ibn Kathir, al-Sa\'di, al-Muyassar, al-Mukhtasar'**
+  String get srcTafsir;
 }
 
 class _AppLocalizationsDelegate
