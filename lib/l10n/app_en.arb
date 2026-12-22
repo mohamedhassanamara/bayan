@@ -1,0 +1,78 @@
+{
+ "@@locale": "en",
+ "appName": "Bayan",
+ "navHome": "Home",
+ "navLearn": "Learn",
+ "navRead": "Read",
+ "navGarden": "Garden",
+ "navMore": "More",
+ "cancel": "Cancel",
+ "close": "Close",
+ "done": "Done",
+ "next": "Next",
+ "back": "Back",
+ "retry": "Try again",
+ "save": "Save",
+ "delete": "Delete",
+ "undo": "Undo",
+ "skip": "Skip",
+ "continueLabel": "Continue",
+ "start": "Start",
+ "ayah": "Ayah",
+ "ayahN": "Ayah {n}",
+ "@ayahN": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "ayahRange": "Ayahs {n} to {m}",
+ "@ayahRange": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   },
+   "m": {
+    "type": "int"
+   }
+  }
+ },
+ "ayahCount": "{n, plural, =1{1 ayah} other{{n} ayahs}}",
+ "@ayahCount": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "surah": "Surah",
+ "juzN": "Juz' {n}",
+ "@juzN": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "juzAmma": "Juz' 'Amma",
+ "pageN": "Page {n}",
+ "@pageN": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "unitN": "Part {n}",
+ "@unitN": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "meccan": "Meccan",
+ "medinan": "Medinan",
+ "hintLongPressWord": "Long press to hear this word"
+}

@@ -1,5 +1,5 @@
 name: bayan
-description: "A new Flutter project."
+description: Memorize, understand and live with the Quran.
 publish_to: 'none'
 version: 0.1.0+1
 
@@ -48,5 +48,25 @@ dev_dependencies:
   flutter_lints: ^6.0.0
   drift_dev: ^2.36.0
   build_runner: ^2.17.2
+  sqlite3: ^3.9.3
 flutter:
   uses-material-design: true
+  generate: true
+  assets:
+    - assets/quran/
+    - assets/words/
+    - assets/tajweed/
+    - assets/segments/Husary_128kbps/
+    - assets/segments/Alafasy_128kbps/
+    - assets/segments/Minshawy_Murattal_128kbps/
+    - assets/sounds/
+  fonts:
+    - family: Amiri Quran
+      fonts: [{asset: assets/fonts/AmiriQuran-Regular.ttf}]
+    - family: IBM Plex Sans Arabic
+      fonts:
+        - {asset: assets/fonts/IBMPlexSansArabic-Regular.ttf, weight: 400}
+        - {asset: assets/fonts/IBMPlexSansArabic-Medium.ttf, weight: 500}
+        - {asset: assets/fonts/IBMPlexSansArabic-Bold.ttf, weight: 700}
+    - family: Plus Jakarta Sans
+      fonts: [{asset: assets/fonts/PlusJakartaSans.ttf}]

@@ -1,6 +1,6 @@
 # Progress
 
-**Next action:** Phase 1, step 1.1.
+**Next action:** Phase 2, step 2.1 (shell, Home).
 
 ## Phase 0: migrate
 - [x] 0.1 Audit of the web project
@@ -12,11 +12,11 @@
 - [x] 0.7 No `progress-export.json` in the folder; import is still ported as J3 in phase 2
 
 ## Phase 1: foundation and design system
-- [ ] 1.1 Packages, structure, l10n, Drift database, asset loaders
-- [ ] 1.2 `docs/DESIGN.md`, tokens, themes
-- [ ] 1.3 Components, gallery, golden screenshots
-- [ ] 1.4 Living sky painter
-- [ ] 1.5 Sound render script
+- [x] 1.1 Packages, structure, l10n, Drift database, asset loaders
+- [x] 1.2 `docs/DESIGN.md`, tokens, themes
+- [x] 1.3 Components, gallery, golden screenshots
+- [x] 1.4 Living sky painter
+- [x] 1.5 Sound render script
 
 ## Phase 2: core features
 - [ ] 2.1 Shell and Home  - [ ] 2.2 Learn map and units  - [ ] 2.3 Five-stage lesson
