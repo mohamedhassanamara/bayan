@@ -1,0 +1,90 @@
+{
+  "madd6": {
+    "base": "#b34632",
+    "light": "#b34632",
+    "dark": "#c74e38",
+    "reading_light": "#b34632",
+    "reading_dark": "#c8513b",
+    "color_en": "Dark red",
+    "color_ar": "أحمر داكن",
+    "en": "Madd – 6 counts (compulsory)",
+    "ar": "مد لازم (٦ حركات)"
+  },
+  "madd45": {
+    "base": "#f14e3d",
+    "light": "#f14e3d",
+    "dark": "#f14e3d",
+    "reading_light": "#f04533",
+    "reading_dark": "#f14e3d",
+    "color_en": "Red",
+    "color_ar": "أحمر",
+    "en": "Madd – 4–5 counts (mandatory)",
+    "ar": "مد واجب (٤–٥ حركات)"
+  },
+  "maddPermitted": {
+    "base": "#f38f43",
+    "light": "#e0690e",
+    "dark": "#f38f43",
+    "reading_light": "#d2620d",
+    "reading_dark": "#f38f43",
+    "color_en": "Orange",
+    "color_ar": "برتقالي",
+    "en": "Madd – 2/4/6 counts (permitted)",
+    "ar": "مد جائز (٢ أو ٤ أو ٦)"
+  },
+  "maddNatural": {
+    "base": "#cea452",
+    "light": "#b18632",
+    "dark": "#cea452",
+    "reading_light": "#a57d2f",
+    "reading_dark": "#cea452",
+    "color_en": "Gold",
+    "color_ar": "ذهبي",
+    "en": "Madd – 2 counts (natural)",
+    "ar": "مد طبيعي (حركتان)"
+  },
+  "ghunna": {
+    "base": "#79ab70",
+    "light": "#63995a",
+    "dark": "#79ab70",
+    "reading_light": "#5d8f54",
+    "reading_dark": "#79ab70",
+    "color_en": "Green",
+    "color_ar": "أخضر",
+    "en": "Ghunnah and ikhfa",
+    "ar": "غنة وإخفاء"
+  },
+  "silent": {
+    "base": "#b3b3ab",
+    "light": "#8c8c80",
+    "dark": "#b3b3ab",
+    "reading_light": "#858578",
+    "reading_dark": "#b3b3ab",
+    "color_en": "Grey",
+    "color_ar": "رمادي",
+    "en": "Idgham with silent letter / unpronounced",
+    "ar": "إدغام / حرف لا يُنطق"
+  },
+  "tafkheemRaa": {
+    "base": "#508398",
+    "light": "#508398",
+    "dark": "#508398",
+    "reading_light": "#508398",
+    "reading_dark": "#508398",
+    "color_en": "Teal blue",
+    "color_ar": "أزرق مخضر",
+    "en": "Tafkheem of Raa",
+    "ar": "تفخيم الراء"
+  },
+  "qalqalah": {
+    "base": "#63b1d7",
+    "light": "#3395c5",
+    "dark": "#63b1d7",
+    "reading_light": "#2f8cb9",
+    "reading_dark": "#63b1d7",
+    "color_en": "Sky blue",
+    "color_ar": "أزرق سماوي",
+    "en": "Qalqalah",
+    "ar": "قلقلة"
+  }
+}

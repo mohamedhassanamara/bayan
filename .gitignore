@@ -1,0 +1,25 @@
+# secrets: never commit
+tool/.env
+*.env
+.env*
+!.env.example
+# tafsir passages and raw downloads: never shipped, never committed
+tool/cache/
+# old web project (deleted in phase 4)
+/_legacy_web/
+
+.DS_Store
+.idea/
+*.iml
+.dart_tool/
+.flutter-plugins-dependencies
+/build/
+/coverage/
+**/failures/
+*.log
+node_modules/
+landing/dist/
+.firebase/
+firebase-debug.log*
+firestore-debug.log*
+ui-debug.log

@@ -1,0 +1,1864 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bayan - Quran Hifz, Tadabbur & Tajweed Experience</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Tone.js for elegant audio UI chimes -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.8.49/Tone.js"></script>
+  <!-- Google Fonts: Amiri (Arabic) & Plus Jakarta Sans (UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            quran: ['"Amiri"', 'serif'],
+          },
+          colors: {
+            sage: {
+              50: '#f4f7f4',
+              100: '#e5ece5',
+              600: '#3c6e51',
+              700: '#2d543e',
+              800: '#1b3b2b',
+              900: '#0e241a',
+            },
+            sand: {
+              50: '#FDFCF9',
+              100: '#F7F4EC',
+              200: '#EFE9DC',
+              300: '#DDD2BD',
+            },
+            gold: {
+              400: '#F3C044',
+              500: '#D49B24',
+              600: '#B57C14',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Custom scrollbars & smooth transitions */
+    ::-webkit-scrollbar { width: 6px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: #DDD2BD; border-radius: 999px; }
+    .quran-text {
+      direction: rtl;
+      font-feature-settings: "cv01", "ss01";
+      text-rendering: optimizeLegibility;
+    }
+    @keyframes pulse-subtle {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.05); opacity: 0.92; }
+    }
+    .pulse-node {
+      animation: pulse-subtle 2.5s infinite ease-in-out;
+    }
+    @keyframes wave-recording {
+      0%, 100% { height: 12px; }
+      50% { height: 38px; }
+    }
+    .recording-bar {
+      animation: wave-recording 1.2s infinite ease-in-out;
+    }
+
+    /* ==========================================================================
+       AUTHENTIC DAR AL-MA'RIFAH (STANDARD QURAN TAJWEED) COLOR SPECIFICATION
+       1. Red Spectrum    : Prolongation (المدود) - 6, 4-5, 2 Harakat
+       2. Green Spectrum  : Nasalization (الغنة والإخفاء) - Ghunnah & Ikhfa'
+       3. Cyan / Sky Blue : Qalqalah (القلقلة) - Echo letters
+       4. Purple / Violet : Iqlab (الإقلاب) - Turn to Meem
+       5. Dark Navy Blue  : Tafkheem (التفخيم) - Heavy/Velarized letters
+       6. Grey / Silver   : Unpronounced / Silent / Idgham without Ghunnah
+       ========================================================================== */
+    .tj-madd-lazim   { color: #991b1b; font-weight: bold; cursor: pointer; text-decoration: underline dotted #991b1b; } /* 6 counts: Dark Crimson */
+    .tj-madd-wajib   { color: #dc2626; font-weight: bold; cursor: pointer; text-decoration: underline dotted #dc2626; } /* 4-5 counts: Vivid Red */
+    .tj-madd-tabii   { color: #ea580c; font-weight: bold; cursor: pointer; text-decoration: underline dotted #ea580c; } /* 2 counts: Orange/Amber */
+    .tj-ghunnah      { color: #047857; font-weight: bold; cursor: pointer; text-decoration: underline dotted #047857; } /* Ghunnah 2 counts: Deep Emerald */
+    .tj-ikhfa        { color: #059669; font-weight: bold; cursor: pointer; text-decoration: underline dotted #059669; } /* Ikhfa': Medium Green */
+    .tj-qalqalah     { color: #0284c7; font-weight: bold; cursor: pointer; text-decoration: underline dotted #0284c7; } /* Qalqalah: Cyan/Sky Blue */
+    .tj-iqlab        { color: #7c3aed; font-weight: bold; cursor: pointer; text-decoration: underline dotted #7c3aed; } /* Iqlab: Purple */
+    .tj-tafkheem     { color: #1e3a8a; font-weight: bold; cursor: pointer; text-decoration: underline dotted #1e3a8a; } /* Heavy letters: Dark Navy */
+    .tj-silent       { color: #94a3b8; font-weight: normal; cursor: pointer; opacity: 0.65; }                         /* Silent / Dropped: Grey */
+  </style>
+</head>
+
+<body class="h-full bg-sand-50 text-slate-800 font-sans antialiased select-none flex flex-col justify-between">
+
+  <!-- ================= TOP APP BAR ================= -->
+  <header class="sticky top-0 z-40 bg-sand-50/90 backdrop-blur-md border-b border-sand-200 px-4 py-3">
+    <div class="max-w-xl mx-auto flex items-center justify-between">
+      <!-- App Brand & Current Surah -->
+      <div class="flex items-center space-x-2.5">
+        <div class="w-9 h-9 rounded-xl bg-sage-800 text-gold-400 flex items-center justify-center font-bold text-lg shadow-sm border border-gold-500/30">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+          </svg>
+        </div>
+        <div>
+          <span class="text-xs uppercase font-bold tracking-wider text-sage-600 block">Surah Al-Mulk</span>
+          <h1 class="text-sm font-extrabold text-slate-900 leading-tight">سُورَةُ المُلْكِ</h1>
+        </div>
+      </div>
+
+      <!-- Stats: Istiqamah Streak & Nur Points -->
+      <div class="flex items-center space-x-3">
+        <!-- Streak -->
+        <div class="flex items-center space-x-1.5 bg-amber-50 border border-amber-200/80 px-2.5 py-1 rounded-full text-amber-800 text-xs font-bold" title="Istiqāmah Streak">
+          <svg class="w-4 h-4 text-amber-500 fill-amber-500" viewBox="0 0 24 24">
+            <path d="M12 2.25c-5.385 0-9.75 4.365-9.75 9.75 0 .736.082 1.454.238 2.146.405 1.796 1.34 3.42 2.68 4.673l.08.074a9.71 9.71 0 006.752 2.857 9.712 9.712 0 006.752-2.857l.08-.074c1.34-1.253 2.275-2.877 2.68-4.673.156-.692.238-1.41.238-2.146 0-5.385-4.365-9.75-9.75-9.75z"/>
+          </svg>
+          <span id="streakCount">7</span>
+          <span class="text-[10px] text-amber-700/80 font-medium">days</span>
+        </div>
+
+        <!-- Nur Points (XP) -->
+        <div class="flex items-center space-x-1 bg-emerald-50 border border-emerald-200/80 px-2.5 py-1 rounded-full text-emerald-800 text-xs font-bold" title="Nūr Points">
+          <svg class="w-3.5 h-3.5 text-emerald-600" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+          </svg>
+          <span id="xpCount">420</span>
+        </div>
+
+        <!-- Audio UI chime toggle -->
+        <button id="toggleAudioBtn" onclick="toggleAudio()" class="p-1.5 rounded-lg text-slate-500 hover:text-slate-800 bg-sand-100 hover:bg-sand-200 transition" title="Toggle Sound Chimes">
+          <svg id="audioIconOn" class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z"/>
+          </svg>
+          <svg id="audioIconOff" class="w-4 h-4 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z M17 14l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= MAIN VIEW CONTAINER ================= -->
+  <main class="flex-1 overflow-y-auto max-w-xl w-full mx-auto pb-24 px-4 pt-4">
+
+    <!-- ================= VIEW 1: DUOLINGO-STYLE PATH MAP ================= -->
+    <div id="pathView" class="space-y-6">
+      <!-- Unit Banner -->
+      <div class="bg-gradient-to-r from-sage-800 to-sage-700 text-white p-5 rounded-2xl shadow-sm relative overflow-hidden">
+        <div class="relative z-10">
+          <div class="inline-block px-2.5 py-0.5 rounded-md bg-gold-400/20 text-gold-400 border border-gold-400/30 text-[11px] font-bold tracking-wide uppercase mb-1">
+            Thematic Section 1
+          </div>
+          <h2 class="text-xl font-extrabold text-white">The Sovereign Realm & The Flawless Sky</h2>
+          <p class="text-sand-200 text-xs mt-1 max-w-sm">Ayahs 1–5: Discover the majestic design of the heavens, memorize with correct Tajweed, and anchor each verse in your heart.</p>
+        </div>
+        <!-- Decorative Arabesque arch watermark -->
+        <div class="absolute -right-4 -bottom-6 opacity-10 text-white pointer-events-none">
+          <svg class="w-36 h-36" viewBox="0 0 100 100" fill="currentColor">
+            <path d="M50 0 C20 0 0 30 0 70 L0 100 L100 100 L100 70 C100 30 80 0 50 0 Z"/>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Quick Tajweed Banner in Path -->
+      <div class="bg-white border border-sand-200 rounded-2xl p-3.5 shadow-xs flex items-center justify-between">
+        <div class="flex items-center space-x-3">
+          <div class="w-10 h-10 rounded-xl bg-amber-50 text-amber-700 flex items-center justify-center font-bold text-lg">
+            📖
+          </div>
+          <div>
+            <div class="text-xs font-bold text-slate-800">Tajweed Focus for Ayah 2</div>
+            <div class="text-[11px] text-slate-500">Qalqalah on 'Baa' in <span class="font-bold text-sky-700 font-quran text-sm">لِيَبْلُوَكُمْ</span></div>
+          </div>
+        </div>
+        <button onclick="switchTab('tajweed')" class="text-xs font-bold text-sage-700 bg-sage-50 px-3 py-1.5 rounded-xl border border-sage-200 hover:bg-sage-100 transition">
+          View Rule
+        </button>
+      </div>
+
+      <!-- Duolingo Path Nodes Layout -->
+      <div class="relative py-4 flex flex-col items-center">
+        <!-- Connecting S-Curve Path Line SVG -->
+        <svg class="absolute top-0 left-0 w-full h-full pointer-events-none stroke-sand-300" fill="none" stroke-width="6" stroke-dasharray="8 8" stroke-linecap="round">
+          <path d="M 288 50 Q 288 120 220 150 T 288 270 T 350 380 T 288 490" />
+        </svg>
+
+        <!-- Node 1: Completed -->
+        <div class="my-3 flex flex-col items-center z-10">
+          <button onclick="startLesson('completed')" class="w-16 h-16 rounded-2xl bg-amber-500 text-white flex items-center justify-center shadow-md border-b-4 border-amber-700 active:translate-y-1 transition hover:brightness-105 group relative">
+            <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+            </svg>
+            <span class="absolute -bottom-7 bg-white text-slate-700 text-[10px] font-bold px-2 py-0.5 rounded-full border border-sand-200 whitespace-nowrap shadow-xs">
+              Ayah 1 • Mastered
+            </span>
+          </button>
+        </div>
+
+        <!-- Node 2: Active (Current Focus) -->
+        <div class="my-8 translate-x-[-45px] flex flex-col items-center z-10">
+          <div class="relative">
+            <!-- Pulsing Halo -->
+            <div class="absolute -inset-2 rounded-2xl bg-sage-600/20 blur-sm pulse-node"></div>
+            <button onclick="startLesson('active')" class="w-20 h-20 rounded-2xl bg-sage-800 text-gold-400 flex flex-col items-center justify-center shadow-lg border-b-4 border-sage-900 active:translate-y-1 transition transform hover:scale-105 relative z-10">
+              <svg class="w-9 h-9" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M12 2L1 21h22L12 2zm0 4.5l6.5 11.5H5.5L12 6.5z"/>
+              </svg>
+              <span class="text-[10px] font-extrabold text-gold-400 uppercase tracking-wider mt-0.5">Start</span>
+            </button>
+            <!-- Duolingo style speech bubble above node -->
+            <div class="absolute -top-10 left-1/2 -translate-x-1/2 bg-sage-900 text-gold-400 text-[11px] font-bold px-3 py-1 rounded-lg shadow-md whitespace-nowrap border border-gold-400/30">
+              Ayah 2 • Life & Death
+              <div class="absolute -bottom-1 left-1/2 -translate-x-1/2 w-2 h-2 bg-sage-900 rotate-45"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Node 3: Upcoming (Locked) -->
+        <div class="my-7 translate-x-[50px] flex flex-col items-center z-10 opacity-70">
+          <div class="w-16 h-16 rounded-2xl bg-sand-200 text-slate-400 flex items-center justify-center border-b-4 border-sand-300 relative">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/>
+            </svg>
+            <span class="absolute -bottom-6 text-slate-400 text-[10px] font-semibold whitespace-nowrap">
+              Ayah 3 • The Flawless Sky
+            </span>
+          </div>
+        </div>
+
+        <!-- Node 4: Spaced Muraja'ah Gate (Chest/Review) -->
+        <div class="my-6 flex flex-col items-center z-10">
+          <button onclick="startLesson('review')" class="w-16 h-16 rounded-2xl bg-gradient-to-br from-amber-400 to-amber-600 text-white flex items-center justify-center shadow-md border-b-4 border-amber-700 active:translate-y-1 transition hover:brightness-105 relative">
+            <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/>
+            </svg>
+            <span class="absolute -bottom-6 text-amber-800 text-[10px] font-bold whitespace-nowrap bg-amber-100 px-2 py-0.5 rounded-full border border-amber-200">
+              Spaced Review Checkpoint
+            </span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= VIEW 2: ACTIVE 5-STAGE LESSON ================= -->
+    <div id="lessonView" class="hidden">
+      <!-- Lesson Top Bar: Close button & Progress meter -->
+      <div class="flex items-center space-x-3 mb-4">
+        <button onclick="exitLesson()" class="text-slate-400 hover:text-slate-700 p-1">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+          </svg>
+        </button>
+        <!-- Dynamic Progress Bar -->
+        <div class="flex-1 bg-sand-200 h-3 rounded-full overflow-hidden p-0.5">
+          <div id="lessonProgressBar" class="bg-gradient-to-r from-sage-600 to-emerald-500 h-full rounded-full transition-all duration-500" style="width: 20%;"></div>
+        </div>
+        <!-- Stage indicator -->
+        <span id="stageCounter" class="text-xs font-bold text-sage-700">1/5</span>
+      </div>
+
+      <!-- STAGE 1: TADABBUR PRIMING & MASTER RECITATION -->
+      <div id="stage1" class="lesson-stage space-y-4">
+        <div class="flex items-center justify-between">
+          <div class="inline-flex items-center space-x-2 text-xs font-bold uppercase tracking-wider text-sage-600 bg-sage-50 px-3 py-1 rounded-full border border-sage-200">
+            <span>Phase 1</span>
+            <span>•</span>
+            <span>Tadabbur & Master Voice</span>
+          </div>
+          <!-- Tajweed Color Toggle -->
+          <button onclick="toggleLessonTajweed()" id="tajweedToggleBtn" class="flex items-center space-x-1.5 text-xs font-bold px-2.5 py-1 rounded-xl bg-sand-100 border border-sand-300 text-slate-700 hover:bg-sand-200 transition">
+            <span>✨</span>
+            <span id="tajweedToggleLabel">Tajweed Colors: OFF</span>
+          </button>
+        </div>
+
+        <h3 class="text-xl font-extrabold text-slate-900 leading-snug">
+          The Purpose of Life & Death
+        </h3>
+
+        <!-- Quran Display Card with Authentic Audio Streaming -->
+        <div class="bg-white rounded-2xl p-5 border border-sand-200 shadow-sm text-center relative overflow-hidden">
+          <div class="flex items-center justify-between text-xs text-amber-700 font-semibold mb-2">
+            <span>Ayah 2 • Surah Al-Mulk</span>
+            <span class="text-[11px] text-slate-500">Tap colored letters for Tajweed mechanics</span>
+          </div>
+
+          <!-- Standard Verse Text -->
+          <div id="standardAyahText" class="quran-text text-2xl md:text-3xl font-quran text-slate-900 leading-loose py-2">
+            ٱلَّذِى خَلَقَ ٱلْمَوْتَ وَٱلْحَيَوٰةَ لِيَبْلُوَكُمْ أَيُّكُمْ أَحْسَنُ عَمَلًا ۚ وَهُوَ ٱلْعَزِيزُ ٱلْغَفُورُ
+          </div>
+
+          <!-- Authentic Dar Al-Ma'rifah Tajweed Color-coded Verse Text -->
+          <div id="tajweedAyahText" class="hidden quran-text text-2xl md:text-3xl font-quran text-slate-900 leading-loose py-2 select-text">
+            <span class="tj-silent" onclick="showTajweedInspector('silent')" title="Hamzatul Wasl (Silent in continuity)">ٱ</span>لَّذِى 
+            <span class="tj-tafkheem" onclick="showTajweedInspector('tafkheem')" title="Heavy Letter (Khaa)">خَ</span>لَ<span class="tj-tafkheem" onclick="showTajweedInspector('tafkheem')" title="Heavy Letter (Qaaf)">قَ</span> 
+            <span class="tj-silent" onclick="showTajweedInspector('silent')" title="Hamzatul Wasl (Silent)">ٱ</span>لْمَوْتَ 
+            وَ<span class="tj-silent" onclick="showTajweedInspector('silent')" title="Hamzatul Wasl (Silent)">ٱ</span>لْحَيَ<span class="tj-madd-tabii" onclick="showTajweedInspector('madd_tabii')" title="Madd Tabii (2 counts)">وٰ</span>ةَ 
+            لِيَ<span class="tj-qalqalah" onclick="showTajweedInspector('qalqalah')" title="Qalqalah Sughra on Baa">بْ</span>لُوَكُمْ 
+            أَيُّكُمْ أَحْسَنُ 
+            عَمَ<span class="tj-ghunnah" onclick="showTajweedInspector('idgham_ghunnah')" title="Idgham with Ghunnah (2 counts)">لًا وَ</span>هُوَ 
+            <span class="tj-silent" onclick="showTajweedInspector('silent')" title="Hamzatul Wasl (Silent)">ٱ</span>لْعَزِيزُ 
+            <span class="tj-silent" onclick="showTajweedInspector('silent')" title="Hamzatul Wasl (Silent)">ٱ</span>لْ<span class="tj-tafkheem" onclick="showTajweedInspector('tafkheem')" title="Heavy Letter (Ghayn)">غَ</span><span class="tj-madd-wajib" onclick="showTajweedInspector('madd_aarid')" title="Madd 'Aarid Lissukoon (2, 4, or 6 counts)">فُو</span>رُ
+          </div>
+
+          <div class="text-slate-600 text-xs italic mt-2 border-t border-sand-100 pt-2">
+            "[He] who created death and life to test you as to which of you is best in deed — and He is the Exalted in Might, the Forgiving."
+          </div>
+
+          <!-- Master Recitation Audio Player -->
+          <div class="mt-4 bg-sand-50 rounded-2xl p-3 border border-sand-200 space-y-2.5">
+            <div class="flex items-center justify-between">
+              <!-- Reciter Selector -->
+              <div class="flex items-center space-x-2">
+                <span class="text-[11px] font-bold text-slate-500 uppercase tracking-wider">Reciter:</span>
+                <select id="reciterSelect" onchange="changeReciter(this.value)" class="text-xs font-bold text-slate-800 bg-white border border-sand-300 rounded-lg px-2 py-1 focus:outline-none">
+                  <option value="Husary_128kbps">Al-Husary (Teacher - المعلم)</option>
+                  <option value="Alafasy_128kbps">Mishary Alafasy</option>
+                  <option value="Minshawy_Murattal_128kbps">Al-Minshawi</option>
+                </select>
+              </div>
+
+              <!-- Speed Selector -->
+              <div class="flex items-center space-x-1 text-xs">
+                <button onclick="setAudioSpeed(0.75)" class="speed-btn px-2 py-0.5 rounded font-bold text-slate-600 hover:bg-sand-200">0.75x</button>
+                <button onclick="setAudioSpeed(1.0)" class="speed-btn px-2 py-0.5 rounded font-bold bg-sage-800 text-gold-400">1x</button>
+                <button onclick="setAudioSpeed(1.25)" class="speed-btn px-2 py-0.5 rounded font-bold text-slate-600 hover:bg-sand-200">1.25x</button>
+              </div>
+            </div>
+
+            <!-- Play / Pause & Scrubber -->
+            <div class="flex items-center space-x-3">
+              <button onclick="toggleRealAudio()" id="realAudioPlayBtn" class="w-10 h-10 rounded-full bg-sage-800 text-gold-400 flex items-center justify-center shadow-md hover:bg-sage-700 transition flex-shrink-0">
+                <svg id="realAudioPlayIcon" class="w-5 h-5 ml-0.5" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M8 5v14l11-7z"/>
+                </svg>
+                <svg id="realAudioPauseIcon" class="w-5 h-5 hidden" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/>
+                </svg>
+              </button>
+
+              <div class="flex-1 space-y-1">
+                <div class="flex justify-between text-[10px] text-slate-500 font-mono">
+                  <span id="audioCurrentTime">0:00</span>
+                  <span id="audioTotalTime">0:09</span>
+                </div>
+                <!-- Progress Scrubber -->
+                <div class="w-full bg-sand-200 h-2 rounded-full overflow-hidden cursor-pointer" onclick="seekAudio(event)">
+                  <div id="audioProgressBar" class="bg-sage-700 h-full w-0 transition-all"></div>
+                </div>
+              </div>
+
+              <!-- Tikrar Looper (Moroccan Repetition Count) -->
+              <button onclick="cycleTikrarLoop()" id="tikrarBtn" class="px-2.5 py-1 rounded-xl bg-white border border-sand-300 text-xs font-bold text-sage-800 shadow-xs flex items-center space-x-1" title="Moroccan Tikrar Looper">
+                <svg class="w-3.5 h-3.5 text-sage-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/>
+                </svg>
+                <span id="tikrarLabel">Loop: 1x</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Linguistic & Thematic Anchors (Tadabbur breakdown) -->
+        <div class="space-y-2.5">
+          <div class="bg-amber-50/70 border border-amber-200/80 rounded-xl p-3 flex items-start space-x-3">
+            <span class="text-xl">💡</span>
+            <div>
+              <h5 class="text-xs font-bold text-amber-900 uppercase tracking-wide">Why did Allah mention "Death" before "Life"?</h5>
+              <p class="text-xs text-amber-900/90 mt-1 leading-relaxed">
+                Notice: <span class="font-bold">خَلَقَ ٱلْمَوْتَ وَٱلْحَيَوٰةَ</span>. Non-existence (*'Adam*) was our original state. Remembering death first awakens urgent intentionality in the heart.
+              </p>
+            </div>
+          </div>
+
+          <div class="bg-emerald-50/70 border border-emerald-200/80 rounded-xl p-3 flex items-start space-x-3">
+            <span class="text-xl">⚖️</span>
+            <div>
+              <h5 class="text-xs font-bold text-emerald-900 uppercase tracking-wide">The Standard: Quality over Quantity</h5>
+              <p class="text-xs text-emerald-900/90 mt-1 leading-relaxed">
+                The verse says <span class="font-bold">أَحْسَنُ عَمَلًا</span> ("best in quality"), not <span class="italic">أَكْثَرُ عَمَلًا</span> ("most in quantity"). Al-Fudayl ibn 'Iyad said: "The best deed is that which is most sincere and most correct according to the Sunnah."
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- STAGE 2: WORD-TILE SCRAMBLE (Ayah Syntax Builder) -->
+      <div id="stage2" class="lesson-stage hidden space-y-4">
+        <div class="inline-flex items-center space-x-2 text-xs font-bold uppercase tracking-wider text-sage-600 bg-sage-50 px-3 py-1 rounded-full border border-sage-200">
+          <span>Phase 2</span>
+          <span>•</span>
+          <span>Word Order & Syntax (تركيب الآية)</span>
+        </div>
+
+        <div>
+          <h3 class="text-lg font-bold text-slate-900">Assemble the beginning of Ayah 2:</h3>
+          <p class="text-xs text-slate-500 mt-0.5">Tap the Arabic tiles in the correct sequence to build the verse.</p>
+        </div>
+
+        <!-- Drop Target Area -->
+        <div id="scrambleDropzone" class="min-h-[85px] bg-sand-100 border-2 border-dashed border-sand-300 rounded-2xl p-4 flex flex-wrap gap-2 items-center justify-center quran-text" dir="rtl">
+          <!-- Placed tiles will appear here -->
+        </div>
+
+        <!-- Tile Source Tray -->
+        <div class="space-y-2">
+          <div class="text-[11px] font-bold text-slate-500 uppercase tracking-wider text-center">Available Words</div>
+          <div id="scrambleWordTray" class="flex flex-wrap gap-2.5 justify-center quran-text" dir="rtl">
+            <!-- Rendered dynamically -->
+          </div>
+        </div>
+
+        <!-- Clue trigger -->
+        <div class="text-center pt-1">
+          <button onclick="toggleScrambleHint()" class="text-xs font-semibold text-sage-700 underline hover:text-sage-900">
+            Need a clue on the Arabic grammar?
+          </button>
+          <div id="scrambleHint" class="hidden text-xs text-slate-600 bg-white p-3 rounded-xl border border-sand-200 mt-2 shadow-xs">
+            Start with the relative pronoun <strong>ٱلَّذِى</strong> ("The One who"), followed by the verb <strong>خَلَقَ</strong> ("created").
+          </div>
+        </div>
+      </div>
+
+      <!-- STAGE 3: FAWĀSIL & MUTASHABIHAT MATCHER -->
+      <div id="stage3" class="lesson-stage hidden space-y-4">
+        <div class="inline-flex items-center space-x-2 text-xs font-bold uppercase tracking-wider text-amber-700 bg-amber-50 px-3 py-1 rounded-full border border-amber-200">
+          <span>Phase 3</span>
+          <span>•</span>
+          <span>Mutashabihat Radar (ضبط المتشابهات وخاتمة الآية)</span>
+        </div>
+
+        <div>
+          <h3 class="text-lg font-bold text-slate-900">Which divine attribute seals this Ayah?</h3>
+          <p class="text-xs text-slate-500 mt-0.5">Use the Tadabbur anchor to choose the exact ending without confusion.</p>
+        </div>
+
+        <!-- The Incomplete Ayah Display -->
+        <div class="bg-white rounded-2xl p-6 border border-sand-200 text-center shadow-xs">
+          <div class="quran-text text-xl md:text-2xl font-quran text-slate-900 leading-relaxed" dir="rtl">
+            ٱلَّذِى خَلَقَ ٱلْمَوْتَ وَٱلْحَيَوٰةَ لِيَبْلُوَكُمْ أَيُّكُمْ أَحْسَنُ عَمَلًا ۚ
+            <span class="inline-block px-3 py-1 bg-amber-100 border border-amber-300 text-amber-800 rounded-lg text-lg mx-1 font-bold">
+              [ ؟؟؟؟؟؟؟ ]
+            </span>
+          </div>
+        </div>
+
+        <!-- Multiple Choice Options -->
+        <div class="space-y-2.5">
+          <button onclick="checkFawasil(this, false)" class="fawasil-btn w-full p-3.5 rounded-xl border-2 border-sand-200 bg-white hover:border-sand-300 active:scale-[0.99] transition flex items-center justify-between text-right">
+            <span class="text-xs text-slate-500">Often in Surah Luqman</span>
+            <span class="quran-text text-lg font-quran font-bold text-slate-800" dir="rtl">وَهُوَ ٱلْعَزِيزُ ٱلْحَكِيمُ</span>
+          </button>
+
+          <button onclick="checkFawasil(this, true)" class="fawasil-btn w-full p-3.5 rounded-xl border-2 border-sand-200 bg-white hover:border-sand-300 active:scale-[0.99] transition flex items-center justify-between text-right">
+            <span class="text-xs text-sage-600 font-medium">Exact Match (Ayah 2)</span>
+            <span class="quran-text text-lg font-quran font-bold text-slate-800" dir="rtl">وَهُوَ ٱلْعَزِيزُ ٱلْغَفُورُ</span>
+          </button>
+
+          <button onclick="checkFawasil(this, false)" class="fawasil-btn w-full p-3.5 rounded-xl border-2 border-sand-200 bg-white hover:border-sand-300 active:scale-[0.99] transition flex items-center justify-between text-right">
+            <span class="text-xs text-slate-500">Often in Surah Al-Baqarah</span>
+            <span class="quran-text text-lg font-quran font-bold text-slate-800" dir="rtl">وَهُوَ ٱلْغَفُورُ ٱلرَّحِيمُ</span>
+          </button>
+        </div>
+
+        <!-- Why explanation card -->
+        <div id="fawasilTadabburCard" class="hidden bg-emerald-50 border border-emerald-200 rounded-xl p-3.5 text-xs text-emerald-900">
+          <strong class="font-bold">The Tadabbur Key:</strong> Notice the pairing of <em>Al-Aziz</em> (All-Powerful to hold accountable in the test) with <em>Al-Ghafur</em> (All-Forgiving to those who slip while striving sincerely).
+        </div>
+      </div>
+
+      <!-- STAGE 4: VOICE RECITATION PRACTICE (Mic Validation & Shadowing) -->
+      <div id="stage4" class="lesson-stage hidden space-y-4">
+        <div class="inline-flex items-center space-x-2 text-xs font-bold uppercase tracking-wider text-sage-600 bg-sage-50 px-3 py-1 rounded-full border border-sage-200">
+          <span>Phase 4</span>
+          <span>•</span>
+          <span>Voice Recitation & Tajweed Check</span>
+        </div>
+
+        <div>
+          <h3 class="text-lg font-bold text-slate-900">Recite Ayah 2 Aloud into the Microphone</h3>
+          <p class="text-xs text-slate-500 mt-0.5">Shadow the Sheikh's rhythm and apply the Qalqalah bounce on <span class="font-bold text-sky-700">لِيَبْلُوَكُمْ</span>.</p>
+        </div>
+
+        <!-- Ayah to Recite -->
+        <div class="bg-white rounded-2xl p-5 border border-sand-200 text-center shadow-xs">
+          <div class="quran-text text-xl md:text-2xl font-quran text-slate-900 leading-loose" dir="rtl">
+            ٱلَّذِى خَلَقَ ٱلْمَوْتَ وَٱلْحَيَوٰةَ <span class="text-sky-700 font-bold">لِيَبْلُوَكُمْ</span> أَيُّكُمْ أَحْسَنُ عَمَلًا ۚ وَهُوَ ٱلْعَزِيزُ ٱلْغَفُورُ
+          </div>
+        </div>
+
+        <!-- Microphone Interactive Recorder Card -->
+        <div class="bg-gradient-to-b from-sage-900 to-sage-800 rounded-2xl p-5 text-white text-center shadow-md space-y-3">
+          <div class="flex items-center justify-center space-x-2 text-xs font-bold text-gold-400">
+            <span class="w-2 h-2 rounded-full bg-red-500 inline-block animate-ping" id="recPing" style="display: none;"></span>
+            <span id="recordingStatusText">Tap to start voice recitation</span>
+          </div>
+
+          <!-- Dynamic Waveform Visualizer Canvas -->
+          <div class="h-16 w-full bg-black/30 rounded-xl overflow-hidden flex items-center justify-center relative">
+            <canvas id="lessonMicCanvas" width="300" height="60" class="w-full h-full"></canvas>
+            <div id="waveformPlaceholder" class="text-xs text-sand-300 font-mono">Microphone Standby</div>
+          </div>
+
+          <!-- Record Action Button -->
+          <div class="flex items-center justify-center space-x-3 pt-1">
+            <button onclick="toggleLessonRecording()" id="lessonRecordBtn" class="px-6 py-3 rounded-full bg-red-500 hover:bg-red-600 text-white font-extrabold text-xs shadow-lg active:scale-95 transition flex items-center space-x-2">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M12 14c1.66 0 3-1.34 3-3V5c0-1.66-1.34-3-3-3S9 3.34 9 5v6c0 1.66 1.34 3 3 3z"/>
+                <path d="M17 11c0 2.76-2.24 5-5 5s-5-2.24-5-5H5c0 3.53 2.61 6.43 6 6.92V21h2v-3.08c3.39-.49 6-3.39 6-6.92h-2z"/>
+              </svg>
+              <span id="lessonRecordBtnText">Start Reciting</span>
+            </button>
+
+            <!-- Playback User Audio Button (Appears after recording) -->
+            <button onclick="playUserRecording()" id="playRecordedAudioBtn" class="hidden px-4 py-3 rounded-full bg-sand-100 hover:bg-sand-200 text-slate-800 font-bold text-xs shadow transition flex items-center space-x-1.5">
+              <span>▶</span>
+              <span>Listen Back</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- AI Tajweed & Recitation Assessment Result -->
+        <div id="recitationFeedbackCard" class="hidden bg-white border border-sand-200 rounded-2xl p-4 shadow-xs space-y-3">
+          <div class="flex items-center justify-between border-b border-sand-100 pb-2">
+            <span class="text-xs font-bold text-slate-800">Recitation Assessment</span>
+            <span class="text-xs font-extrabold bg-emerald-100 text-emerald-800 px-2.5 py-0.5 rounded-full">Score: 96%</span>
+          </div>
+
+          <div class="grid grid-cols-2 gap-2 text-xs">
+            <div class="bg-sand-50 p-2.5 rounded-xl border border-sand-200">
+              <div class="text-[10px] text-slate-500 font-bold uppercase">Makharij & Vowels</div>
+              <div class="font-bold text-emerald-700 mt-0.5">✓ Crisp Pronunciation</div>
+            </div>
+            <div class="bg-sand-50 p-2.5 rounded-xl border border-sand-200">
+              <div class="text-[10px] text-slate-500 font-bold uppercase">Tajweed Rule</div>
+              <div class="font-bold text-sky-700 mt-0.5">✓ Qalqalah Bounce Passed</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- STAGE 5: PRAYER & TADABBUR ACTION ANCHOR -->
+      <div id="stage5" class="lesson-stage hidden space-y-4">
+        <div class="inline-flex items-center space-x-2 text-xs font-bold uppercase tracking-wider text-sage-600 bg-sage-50 px-3 py-1 rounded-full border border-sage-200">
+          <span>Phase 5</span>
+          <span>•</span>
+          <span>The Practical Anchor (العمل والتثبيت في الصلاة)</span>
+        </div>
+
+        <div>
+          <h3 class="text-xl font-extrabold text-slate-900">Anchor this Ayah into your daily worship</h3>
+          <p class="text-xs text-slate-600 mt-0.5">Memorization slips if left unused. Tie this Ayah directly into your upcoming prayer today.</p>
+        </div>
+
+        <!-- Salah Picker Card -->
+        <div class="bg-white rounded-2xl p-4 border border-sand-200 shadow-xs space-y-2.5">
+          <label class="text-xs font-bold text-slate-800 block">Which prayer will you recite this Ayah in today?</label>
+          <div class="grid grid-cols-5 gap-1.5">
+            <button type="button" onclick="selectPrayer(this, 'Fajr')" class="salah-btn py-2 text-xs font-bold rounded-xl border border-sand-200 bg-sand-50 hover:bg-sage-50 hover:border-sage-300 transition">Fajr</button>
+            <button type="button" onclick="selectPrayer(this, 'Dhuhr')" class="salah-btn py-2 text-xs font-bold rounded-xl border border-sand-200 bg-sand-50 hover:bg-sage-50 hover:border-sage-300 transition">Dhuhr</button>
+            <button type="button" onclick="selectPrayer(this, 'Asr')" class="salah-btn py-2 text-xs font-bold rounded-xl border border-sand-200 bg-sand-50 hover:bg-sage-50 hover:border-sage-300 transition">Asr</button>
+            <button type="button" onclick="selectPrayer(this, 'Maghrib')" class="salah-btn py-2 text-xs font-bold rounded-xl border-2 border-sage-600 bg-sage-50 text-sage-800 transition">Maghrib</button>
+            <button type="button" onclick="selectPrayer(this, 'Isha')" class="salah-btn py-2 text-xs font-bold rounded-xl border border-sand-200 bg-sand-50 hover:bg-sage-50 hover:border-sage-300 transition">Isha</button>
+          </div>
+          <p class="text-[11px] text-slate-500 italic text-center">Maghrib will trigger a gentle notification to recite Ayah 2 in your prayer.</p>
+        </div>
+
+        <!-- Personal Tadabbur Prompt -->
+        <div class="bg-white rounded-2xl p-4 border border-sand-200 shadow-xs space-y-2">
+          <div class="flex items-center space-x-2 text-sage-800 font-bold text-xs">
+            <svg class="w-4 h-4 text-gold-500" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M12 2L15 9l7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/>
+            </svg>
+            <span>Daily Tadabbur Reflection Note</span>
+          </div>
+          <p class="text-xs text-slate-700">"What is one routine task you will do today with <span class="font-bold">Ihsān (excellence)</span> knowing Allah creates life to test our quality?"</p>
+          <textarea id="reflectionNote" rows="2" class="w-full text-xs p-3 rounded-xl border border-sand-200 bg-sand-50 focus:outline-none focus:ring-2 focus:ring-sage-600" placeholder="e.g., I will complete my duties with sincerity and treat people with gentle speech..."></textarea>
+        </div>
+      </div>
+
+      <!-- STAGE 6: CELEBRATION & MASTERY SCREEN -->
+      <div id="stage6" class="lesson-stage hidden text-center space-y-5 py-6">
+        <div class="w-24 h-24 mx-auto rounded-3xl bg-gradient-to-tr from-amber-400 to-gold-400 p-1 shadow-lg">
+          <div class="w-full h-full rounded-[22px] bg-sage-800 text-gold-400 flex items-center justify-center">
+            <svg class="w-12 h-12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+            </svg>
+          </div>
+        </div>
+
+        <div>
+          <span class="inline-block px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 font-bold text-xs uppercase tracking-wider mb-2">
+            Alhamdulillah! Ayah Mastered
+          </span>
+          <h2 class="text-2xl font-black text-slate-900">Ayah 2 is firmly planted!</h2>
+          <p class="text-xs text-slate-600 max-w-xs mx-auto mt-1">
+            You mastered its meaning, verified the Qalqalah Tajweed rule with your voice, and anchored it to Maghrib prayer.
+          </p>
+        </div>
+
+        <!-- Reward Badges -->
+        <div class="grid grid-cols-2 gap-3 max-w-xs mx-auto text-left">
+          <div class="bg-white p-3.5 rounded-2xl border border-sand-200 shadow-xs flex items-center space-x-3">
+            <div class="w-10 h-10 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center font-bold text-lg">
+              ✨
+            </div>
+            <div>
+              <div class="text-[10px] text-slate-500 uppercase font-bold">Reward</div>
+              <div class="text-sm font-extrabold text-slate-800">+35 Nūr Points</div>
+            </div>
+          </div>
+
+          <div class="bg-white p-3.5 rounded-2xl border border-sand-200 shadow-xs flex items-center space-x-3">
+            <div class="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center font-bold text-lg">
+              🌿
+            </div>
+            <div>
+              <div class="text-[10px] text-slate-500 uppercase font-bold">Hifz Garden</div>
+              <div class="text-sm font-extrabold text-slate-800">1 Olive Bloomed</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SRS Spaced repetition notice -->
+        <div class="bg-sand-100 rounded-xl p-3 max-w-sm mx-auto text-[11px] text-slate-600">
+          📅 <strong>Next Smart Review:</strong> Our Spaced Repetition engine will test your recall in <strong>48 hours</strong> (Day 2 of forgetting curve).
+        </div>
+      </div>
+
+      <!-- ================= LESSON BOTTOM ACTION DRAWER ================= -->
+      <div id="bottomDrawer" class="fixed bottom-0 left-0 right-0 max-w-xl mx-auto p-4 bg-sand-50/95 backdrop-blur border-t border-sand-200 z-50">
+        <!-- Feedback Banner (Appears on answer check) -->
+        <div id="feedbackBanner" class="hidden mb-3 p-3.5 rounded-xl text-xs font-semibold flex items-center justify-between">
+          <div class="flex items-center space-x-2.5">
+            <span id="feedbackIcon" class="text-lg"></span>
+            <span id="feedbackText"></span>
+          </div>
+        </div>
+
+        <button id="primaryLessonAction" onclick="handlePrimaryAction()" class="w-full py-3.5 px-6 rounded-2xl bg-sage-800 text-gold-400 font-extrabold text-sm shadow-md hover:bg-sage-700 active:scale-[0.99] transition flex items-center justify-center space-x-2 border-b-4 border-sage-900">
+          <span id="actionBtnText">Continue</span>
+          <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- ================= VIEW 3: TAJWEED ACADEMY & COURSES ================= -->
+    <div id="tajweedView" class="hidden space-y-6">
+      <div class="flex items-center justify-between">
+        <div>
+          <h2 class="text-xl font-extrabold text-slate-900">Tajweed Academy</h2>
+          <p class="text-xs text-slate-500 mt-0.5">Master the science of precise Quranic phonetics and recitation.</p>
+        </div>
+        <span class="text-xs bg-amber-100 text-amber-900 font-bold px-2.5 py-1 rounded-full border border-amber-200">
+          Hafs 'an 'Asim
+        </span>
+      </div>
+
+      <!-- Tajweed Color Legend Card -->
+      <div class="bg-white border border-sand-200 rounded-2xl p-4 shadow-xs">
+        <h4 class="text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">Color Coded Guide</h4>
+        <div class="grid grid-cols-2 gap-2 text-xs">
+          <div class="flex items-center space-x-2 bg-sky-50 p-2 rounded-xl border border-sky-200">
+            <span class="w-3 h-3 rounded-full bg-sky-600"></span>
+            <span class="font-bold text-sky-900">Qalqalah (Echo)</span>
+          </div>
+          <div class="flex items-center space-x-2 bg-emerald-50 p-2 rounded-xl border border-emerald-200">
+            <span class="w-3 h-3 rounded-full bg-emerald-600"></span>
+            <span class="font-bold text-emerald-900">Ghunnah (2 Harakah)</span>
+          </div>
+          <div class="flex items-center space-x-2 bg-red-50 p-2 rounded-xl border border-red-200">
+            <span class="w-3 h-3 rounded-full bg-red-600"></span>
+            <span class="font-bold text-red-900">Madd (Prolongation)</span>
+          </div>
+          <div class="flex items-center space-x-2 bg-amber-50 p-2 rounded-xl border border-amber-200">
+            <span class="w-3 h-3 rounded-full bg-amber-600"></span>
+            <span class="font-bold text-amber-900">Ikhfa' (Concealment)</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Course Curriculum List -->
+      <div class="space-y-3.5">
+        <h3 class="text-sm font-extrabold text-slate-800 uppercase tracking-wider">Interactive Courses</h3>
+
+        <!-- Course 1: Qalqalah (Active Demo) -->
+        <div class="bg-white border-2 border-sage-600 rounded-2xl p-4 shadow-sm relative overflow-hidden">
+          <div class="flex items-start justify-between">
+            <div class="flex items-center space-x-3">
+              <div class="w-11 h-11 rounded-xl bg-sky-100 text-sky-700 flex items-center justify-center font-bold text-xl">
+                🌊
+              </div>
+              <div>
+                <span class="text-[10px] font-bold text-sky-600 uppercase tracking-wider">Module 1 • High Impact</span>
+                <h4 class="text-base font-extrabold text-slate-900">The Echo of Qalqalah (القلقلة)</h4>
+                <p class="text-xs text-slate-500 mt-0.5">The 5 letters: <span class="font-bold text-slate-800 font-quran text-sm">ق، ط، ب، ج، د (قُطْبُ جَدّ)</span></p>
+              </div>
+            </div>
+            <span class="px-2.5 py-1 rounded-full bg-sky-100 text-sky-800 text-[10px] font-bold">Interactive</span>
+          </div>
+
+          <!-- Quick Quiz inside module -->
+          <div class="mt-3.5 pt-3 border-t border-sand-100 space-y-2">
+            <div class="text-xs font-bold text-slate-800">Identify the Qalqalah in Ayah 2:</div>
+            <div class="grid grid-cols-3 gap-2 text-xs">
+              <button onclick="testTajweedQuiz(this, true)" class="tj-quiz-btn p-2 rounded-xl border border-sand-200 bg-sand-50 hover:bg-sky-50 font-quran font-bold text-base text-slate-800">
+                لِيَبْلُوَكُمْ (بْ)
+              </button>
+              <button onclick="testTajweedQuiz(this, false)" class="tj-quiz-btn p-2 rounded-xl border border-sand-200 bg-sand-50 hover:bg-red-50 font-quran font-bold text-base text-slate-800">
+                ٱلْمَوْتَ (تَ)
+              </button>
+              <button onclick="testTajweedQuiz(this, false)" class="tj-quiz-btn p-2 rounded-xl border border-sand-200 bg-sand-50 hover:bg-red-50 font-quran font-bold text-base text-slate-800">
+                أَحْسَنُ (سْ)
+              </button>
+            </div>
+            <div id="tjQuizFeedback" class="hidden text-[11px] text-emerald-800 bg-emerald-50 p-2 rounded-lg border border-emerald-200">
+              ✓ Excellent! The letter Baa (بْ) carries a Sukoon in the middle of the word, producing a minor echo (Qalqalah Sughra).
+            </div>
+          </div>
+        </div>
+
+        <!-- Course 2: Noon Sakinah & Tanween -->
+        <div onclick="showTajweedInspector('idgham_ghunnah')" class="bg-white border border-sand-200 hover:border-emerald-500 rounded-2xl p-4 shadow-xs transition cursor-pointer flex items-center justify-between">
+          <div class="flex items-center space-x-3">
+            <div class="w-11 h-11 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center font-bold text-xl">
+              🌿
+            </div>
+            <div>
+              <span class="text-[10px] font-bold text-emerald-700 uppercase tracking-wider">Module 2</span>
+              <h4 class="text-sm font-extrabold text-slate-900">Noon Sakinah & Tanween (أحكام النون الساكنة)</h4>
+              <p class="text-xs text-slate-500">Izhar, Idgham (Ghunnah), Iqlab, and Ikhfa'</p>
+            </div>
+          </div>
+          <span class="text-slate-400 font-bold">›</span>
+        </div>
+
+        <!-- Course 3: Prolongation Meter (Madd) -->
+        <div onclick="showTajweedInspector('madd_lazim')" class="bg-white border border-sand-200 hover:border-red-500 rounded-2xl p-4 shadow-xs transition cursor-pointer flex items-center justify-between">
+          <div class="flex items-center space-x-3">
+            <div class="w-11 h-11 rounded-xl bg-red-100 text-red-700 flex items-center justify-center font-bold text-xl">
+              ⏱️
+            </div>
+            <div>
+              <span class="text-[10px] font-bold text-red-700 uppercase tracking-wider">Module 3</span>
+              <h4 class="text-sm font-extrabold text-slate-900">Madd Prolongation Meter (أحكام المدود)</h4>
+              <p class="text-xs text-slate-500">Measuring 2, 4, 5, and 6 counts with precision</p>
+            </div>
+          </div>
+          <span class="text-slate-400 font-bold">›</span>
+        </div>
+
+        <!-- Course 4: Makharij Al-Huruf -->
+        <div onclick="showTajweedInspector('tafkheem')" class="bg-white border border-sand-200 hover:border-blue-500 rounded-2xl p-4 shadow-xs transition cursor-pointer flex items-center justify-between">
+          <div class="flex items-center space-x-3">
+            <div class="w-11 h-11 rounded-xl bg-blue-100 text-blue-700 flex items-center justify-center font-bold text-xl">
+              🗣️
+            </div>
+            <div>
+              <span class="text-[10px] font-bold text-blue-700 uppercase tracking-wider">Module 4</span>
+              <h4 class="text-sm font-extrabold text-slate-900">Makharij & Sifat (مخارج الحروف وصفاتها)</h4>
+              <p class="text-xs text-slate-500">Anatomy of articulation: throat, tongue, and heavy letters</p>
+            </div>
+          </div>
+          <span class="text-slate-400 font-bold">›</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= VIEW 5: HIFZ GARDEN ================= -->
+    <div id="gardenView" class="hidden space-y-6">
+      <div class="text-center">
+        <h2 class="text-xl font-extrabold text-slate-900">Your Hifz Garden</h2>
+        <p class="text-xs text-slate-500 mt-1">Every mastered Ayah gives life to a branch on your personal Olive Tree.</p>
+      </div>
+
+      <!-- The Garden Canvas / Illustration -->
+      <div class="bg-gradient-to-b from-emerald-950 via-sage-900 to-sage-800 rounded-3xl p-6 text-white text-center relative overflow-hidden shadow-lg min-h-[300px] flex flex-col justify-between items-center">
+        <div class="z-10 bg-white/10 backdrop-blur-md px-3 py-1 rounded-full text-gold-400 text-xs font-bold border border-white/10">
+          Surah Al-Mulk: 2 / 30 Ayahs Mastered
+        </div>
+
+        <!-- Stylized Sacred Tree SVG -->
+        <div class="relative my-4 z-10">
+          <svg class="w-48 h-48 mx-auto" viewBox="0 0 200 200" fill="none">
+            <!-- Trunk -->
+            <path d="M100 190 Q95 140 100 110 Q105 80 100 60" stroke="#8B5A2B" stroke-width="12" stroke-linecap="round"/>
+            <path d="M100 110 Q70 90 50 80" stroke="#8B5A2B" stroke-width="7" stroke-linecap="round"/>
+            <path d="M100 95 Q130 80 150 70" stroke="#8B5A2B" stroke-width="7" stroke-linecap="round"/>
+            <!-- Foliage / Glows -->
+            <circle cx="50" cy="75" r="22" fill="#2d543e" opacity="0.9"/>
+            <circle cx="150" cy="65" r="22" fill="#2d543e" opacity="0.9"/>
+            <circle cx="100" cy="50" r="30" fill="#3c6e51" opacity="0.9"/>
+            <!-- Mastered Ayah Golden Olives (Leaves) -->
+            <!-- Ayah 1 Fruit -->
+            <g class="cursor-pointer" onclick="showAyahDetail(1)">
+              <circle cx="52" cy="72" r="9" fill="#F3C044" stroke="#FFF" stroke-width="2"/>
+              <text x="52" y="75" font-size="8" font-weight="bold" fill="#000" text-anchor="middle">1</text>
+            </g>
+            <!-- Ayah 2 Fruit (Newly Bloomed) -->
+            <g class="cursor-pointer pulse-node" onclick="showAyahDetail(2)">
+              <circle cx="148" cy="62" r="10" fill="#F3C044" stroke="#FFF" stroke-width="2.5"/>
+              <text x="148" y="66" font-size="9" font-weight="bold" fill="#000" text-anchor="middle">2</text>
+            </g>
+            <!-- Ayah 3 Unbloomed Bud -->
+            <circle cx="100" cy="45" r="5" fill="#DDD2BD" stroke="#8B5A2B" stroke-width="1" opacity="0.6"/>
+          </svg>
+        </div>
+
+        <div class="z-10 text-xs text-sand-200">
+          Tap any glowing fruit to review its Tadabbur reflection.
+        </div>
+      </div>
+
+      <!-- Ayah Inspection Card -->
+      <div id="gardenAyahCard" class="bg-white rounded-2xl p-5 border border-sand-200 shadow-xs">
+        <div class="flex items-center justify-between border-b border-sand-100 pb-2">
+          <span class="text-xs font-bold text-sage-700">Currently Inspected: Ayah 2</span>
+          <span class="text-[10px] bg-emerald-100 text-emerald-800 font-bold px-2 py-0.5 rounded-full">Recited in Maghrib</span>
+        </div>
+        <p class="quran-text text-lg font-quran text-slate-800 pt-3 leading-relaxed" dir="rtl">
+          ٱلَّذِى خَلَقَ ٱلْمَوْتَ وَٱلْحَيَوٰةَ لِيَبْلُوَكُمْ أَيُّكُمْ أَحْسَنُ عَمَلًا ۚ وَهُوَ ٱلْعَزِيزُ ٱلْغَفُورُ
+        </p>
+        <div class="mt-3 bg-sand-50 p-3 rounded-xl text-xs text-slate-600">
+          <strong>Your Personal Note:</strong> "Quality over quantity. Strive for sincere intention today in everything."
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= VIEW 6: PEDAGOGY BLUEPRINT ================= -->
+    <div id="pedagogyView" class="hidden space-y-4">
+      <div>
+        <h2 class="text-xl font-extrabold text-slate-900">The 5 Core Pedagogical Pillars</h2>
+        <p class="text-xs text-slate-500 mt-1">Bridging classical Hifz traditions with cognitive science.</p>
+      </div>
+
+      <div class="space-y-3">
+        <div class="p-4 rounded-2xl bg-white border border-sand-200 shadow-xs">
+          <div class="flex items-center space-x-2 text-sage-800 font-bold text-sm mb-1">
+            <span class="w-6 h-6 rounded-lg bg-sage-100 text-sage-700 flex items-center justify-center text-xs">1</span>
+            <h4>Tadabbur Priming (Semantic Anchors)</h4>
+          </div>
+          <p class="text-xs text-slate-600 leading-relaxed">
+            By understanding the purpose and thematic context before memorizing, the brain encodes verses through deep meaning rather than arbitrary sound tokens.
+          </p>
+        </div>
+
+        <div class="p-4 rounded-2xl bg-white border border-sand-200 shadow-xs">
+          <div class="flex items-center space-x-2 text-sage-800 font-bold text-sm mb-1">
+            <span class="w-6 h-6 rounded-lg bg-sage-100 text-sage-700 flex items-center justify-center text-xs">2</span>
+            <h4>Voice Shadowing & Oral Talaqqi (التلقي والمشافهة)</h4>
+          </div>
+          <p class="text-xs text-slate-600 leading-relaxed">
+            The Quran is inherently an oral revelation. Listening to a master reciter (Al-Husary) followed by active microphone recording trains muscle memory in the vocal cords.
+          </p>
+        </div>
+
+        <div class="p-4 rounded-2xl bg-white border border-sand-200 shadow-xs">
+          <div class="flex items-center space-x-2 text-sage-800 font-bold text-sm mb-1">
+            <span class="w-6 h-6 rounded-lg bg-sage-100 text-sage-700 flex items-center justify-center text-xs">3</span>
+            <h4>Integrated Tajweed Rules (علم التجويد العملي)</h4>
+          </div>
+          <p class="text-xs text-slate-600 leading-relaxed">
+            Tajweed is not taught as dry theoretical rules, but embedded into every verse with interactive feedback on Qalqalah, Ghunnah, and prolongation meters.
+          </p>
+        </div>
+
+        <div class="p-4 rounded-2xl bg-white border border-sand-200 shadow-xs">
+          <div class="flex items-center space-x-2 text-sage-800 font-bold text-sm mb-1">
+            <span class="w-6 h-6 rounded-lg bg-sage-100 text-sage-700 flex items-center justify-center text-xs">4</span>
+            <h4>Mutashabihat Radar (Similar Verse Precision)</h4>
+          </div>
+          <p class="text-xs text-slate-600 leading-relaxed">
+            Eliminates confusion across similar verse conclusions (*Fawāsil*) by showing the divine theological reason behind why specific attributes are paired together.
+          </p>
+        </div>
+
+        <div class="p-4 rounded-2xl bg-white border border-sand-200 shadow-xs">
+          <div class="flex items-center space-x-2 text-sage-800 font-bold text-sm mb-1">
+            <span class="w-6 h-6 rounded-lg bg-sage-100 text-sage-700 flex items-center justify-center text-xs">5</span>
+            <h4>The Prayer Anchor (الربط بالمحراب)</h4>
+          </div>
+          <p class="text-xs text-slate-600 leading-relaxed">
+            Every session ends by assigning the memorized Ayah to an actual upcoming prayer (Fajr, Maghrib, Isha), turning knowledge directly into worship.
+          </p>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- ================= TAJWEED INSPECTOR MODAL/DRAWER ================= -->
+  <div id="tajweedModal" class="fixed inset-0 bg-black/40 backdrop-blur-xs z-50 hidden flex items-end sm:items-center justify-center p-4">
+    <div class="bg-white max-w-sm w-full rounded-3xl p-5 shadow-2xl border border-sand-200 space-y-4 animate-in">
+      <div class="flex items-center justify-between border-b border-sand-100 pb-2">
+        <div class="flex items-center space-x-2">
+          <span id="modalTjIcon" class="text-xl">🌊</span>
+          <h3 id="modalTjTitle" class="text-sm font-extrabold text-slate-900">Tajweed Rule</h3>
+        </div>
+        <button onclick="closeTajweedModal()" class="text-slate-400 hover:text-slate-700 p-1">✕</button>
+      </div>
+
+      <div id="modalTjContent" class="text-xs text-slate-600 leading-relaxed space-y-2">
+        <!-- Injected dynamically -->
+      </div>
+
+      <div class="pt-2">
+        <button onclick="closeTajweedModal()" class="w-full py-2.5 rounded-xl bg-sage-800 text-gold-400 font-bold text-xs">
+          Got It, Continue
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= AI ARCHITECTURE EXPLAINER MODAL ================= -->
+  <div id="aiArchModal" class="fixed inset-0 bg-black/50 backdrop-blur-xs z-50 hidden flex items-center justify-center p-4">
+    <div class="bg-white max-w-lg w-full max-h-[85vh] overflow-y-auto rounded-3xl p-6 shadow-2xl border border-sand-200 space-y-4">
+      <div class="flex items-center justify-between border-b border-sand-100 pb-2.5">
+        <div class="flex items-center space-x-2">
+          <span class="text-xl">🎙️</span>
+          <h3 class="text-base font-extrabold text-slate-900">How to Build a Production AI Quran Checker</h3>
+        </div>
+        <button onclick="closeAiArchitectureModal()" class="text-slate-400 hover:text-slate-700 p-1">✕</button>
+      </div>
+
+      <div class="text-xs text-slate-600 space-y-3 leading-relaxed">
+        <div class="bg-amber-50 p-3 rounded-xl border border-amber-200 text-amber-900">
+          <strong>Why generic Speech-to-Text fails:</strong> Standard ASR models (Whisper, Google STT) are trained to predict semantic Arabic words. They autocorrect wrong vowels (e.g. Kasrah to Fatha), ignore Tanween, and completely ignore Ghunnah duration and Qalqalah bounces.
+        </div>
+
+        <h4 class="font-extrabold text-slate-800 text-sm">The 4-Layer Engineering Pipeline:</h4>
+        <ol class="list-decimal pl-4 space-y-2 text-slate-700">
+          <li>
+            <strong>Phonetic Forced Alignment (CTC / Wav2Vec2):</strong>
+            Because the expected text is already known, align audio frames to individual Quranic phonemes rather than guessing the words from scratch.
+          </li>
+          <li>
+            <strong>Goodness of Pronunciation (GOP) Algorithm:</strong>
+            Calculates posterior acoustic probabilities at each phoneme to detect mispronounced letters, substituted vowels, and dropped consonants.
+          </li>
+          <li>
+            <strong>Specialized Acoustic Feature Classifiers:</strong>
+            <ul class="list-disc pl-4 mt-1 space-y-1 text-slate-600">
+              <li><em>Ghunnah & Madd:</em> Frame-duration counters (measuring 2 vs. 4-6 Harakat beats).</li>
+              <li><em>Qalqalah:</em> High-frequency spectral burst detection on release.</li>
+              <li><em>Tafkheem/Tarqeeq:</em> Formant tracking (F2 frequency dips on velarized letters).</li>
+            </ul>
+          </li>
+          <li>
+            <strong>Turnkey Enterprise Solutions:</strong>
+            Consider leveraging specialized Quranic speech APIs such as <em>Tarteel AI API</em> or fine-tuned HuggingFace Wav2Vec2-Quranic checkpoints.
+          </li>
+        </ol>
+      </div>
+
+      <div class="pt-2">
+        <button onclick="closeAiArchitectureModal()" class="w-full py-2.5 rounded-xl bg-sage-800 text-gold-400 font-bold text-xs">
+          Close Technical Architecture
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= BOTTOM NAVIGATION BAR ================= -->
+  <nav class="fixed bottom-0 left-0 right-0 bg-white/95 backdrop-blur-md border-t border-sand-200 z-40 py-2 px-4 shadow-lg">
+    <div class="max-w-xl mx-auto flex items-center justify-around">
+      <!-- Path Tab -->
+      <button onclick="switchTab('path')" id="tabPath" class="nav-tab flex flex-col items-center py-1 text-sage-800 font-bold transition">
+        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+          <path d="M12 2L2 12h3v8h6v-6h2v6h6v-8h3L12 2z"/>
+        </svg>
+        <span class="text-[10px] mt-0.5">Learn</span>
+      </button>
+
+      <!-- Tajweed Tab -->
+      <button onclick="switchTab('tajweed')" id="tabTajweed" class="nav-tab flex flex-col items-center py-1 text-slate-400 hover:text-slate-600 font-medium transition">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
+        </svg>
+        <span class="text-[10px] mt-0.5">Tajweed</span>
+      </button>
+
+      <!-- Practice Button (Center Primary CTA) -->
+      <button onclick="startLesson('active')" id="tabPractice" class="nav-tab flex flex-col items-center py-1 text-slate-500 hover:text-sage-700 transition">
+        <div class="w-8 h-8 rounded-full bg-sage-800 text-gold-400 flex items-center justify-center -mt-3 shadow-md border-2 border-white">
+          <svg class="w-4 h-4 ml-0.5" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M8 5v14l11-7z"/>
+          </svg>
+        </div>
+        <span class="text-[10px] mt-0.5 font-bold text-slate-700">Practice</span>
+      </button>
+
+      <!-- Hifz Garden Tab -->
+      <button onclick="switchTab('garden')" id="tabGarden" class="nav-tab flex flex-col items-center py-1 text-slate-400 hover:text-slate-600 font-medium transition">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/>
+        </svg>
+        <span class="text-[10px] mt-0.5">Garden</span>
+      </button>
+
+      <!-- Pedagogy Info Tab -->
+      <button onclick="switchTab('pedagogy')" id="tabPedagogy" class="nav-tab flex flex-col items-center py-1 text-slate-400 hover:text-slate-600 font-medium transition">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/>
+        </svg>
+        <span class="text-[10px] mt-0.5">Pedagogy</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ================= LOGIC & AUDIO CONTROLLER ================= -->
+  <script>
+    // --- STATE MANAGEMENT ---
+    let currentStage = 1;
+    const totalStages = 5;
+    let audioMuted = false;
+    let currentTab = 'path';
+    let tajweedModeActive = false;
+
+    // Scramble Game Data
+    const targetWords = ["ٱلَّذِى", "خَلَقَ", "ٱلْمَوْتَ", "وَٱلْحَيَوٰةَ"];
+    const scrambledWordsPool = ["وَٱلْحَيَوٰةَ", "ٱلَّذِى", "خَلَقَ", "ٱلْمَوْتَ"];
+    let userPlacedWords = [];
+
+    // --- LESSON NAVIGATION LOGIC ---
+    function startLesson(lessonType = 'active') {
+      initAudio();
+      pauseRealAudio();
+
+      document.getElementById('pathView').classList.add('hidden');
+      document.getElementById('tajweedView').classList.add('hidden');
+      document.getElementById('gardenView').classList.add('hidden');
+      document.getElementById('pedagogyView').classList.add('hidden');
+      document.getElementById('lessonView').classList.remove('hidden');
+
+      currentStage = 1;
+      updateStageView();
+      playChime('tap');
+    }
+
+    function exitLesson() {
+      pauseRealAudio();
+      document.getElementById('lessonView').classList.add('hidden');
+      document.getElementById('pathView').classList.remove('hidden');
+      hideFeedback();
+    }
+
+    function updateStageView() {
+      hideFeedback();
+
+      // Hide all stages
+      for (let i = 1; i <= 6; i++) {
+        const el = document.getElementById(`stage${i}`);
+        if (el) el.classList.add('hidden');
+      }
+
+      // Show current stage
+      const currentEl = document.getElementById(`stage${currentStage}`);
+      if (currentEl) currentEl.classList.remove('hidden');
+
+      // Update progress bar
+      const progressPct = Math.min(100, Math.round((currentStage / totalStages) * 100));
+      const bar = document.getElementById('lessonProgressBar');
+      if (bar) bar.style.width = `${progressPct}%`;
+
+      const counter = document.getElementById('stageCounter');
+      if (counter) counter.innerText = `${Math.min(currentStage, totalStages)}/${totalStages}`;
+
+      const actionBtnText = document.getElementById('actionBtnText');
+      const primaryBtn = document.getElementById('primaryLessonAction');
+      if (primaryBtn) {
+        primaryBtn.disabled = false;
+        primaryBtn.classList.remove('opacity-50', 'cursor-not-allowed');
+      }
+
+      if (currentStage === 1) {
+        if (actionBtnText) actionBtnText.innerText = "Continue to Word Order";
+      } else if (currentStage === 2) {
+        if (actionBtnText) actionBtnText.innerText = "Check Verse Order";
+        initScrambleStage();
+      } else if (currentStage === 3) {
+        if (actionBtnText) actionBtnText.innerText = "Select Ending Attribute";
+        if (primaryBtn) {
+          primaryBtn.disabled = true;
+          primaryBtn.classList.add('opacity-50', 'cursor-not-allowed');
+        }
+      } else if (currentStage === 4) {
+        if (actionBtnText) actionBtnText.innerText = "Continue to Prayer Anchor";
+      } else if (currentStage === 5) {
+        if (actionBtnText) actionBtnText.innerText = "Complete Ayah & Bloom Olive";
+      } else if (currentStage === 6) {
+        if (actionBtnText) actionBtnText.innerText = "View in Hifz Garden 🌿";
+        if (counter) counter.innerText = "Mastered!";
+      }
+    }
+
+    // EveryAyah Quran Audio URLs
+    let currentReciter = 'Husary_128kbps';
+    let currentSpeed = 1.0;
+    let tikrarLoopsRemaining = 1;
+    let tikrarTotalLoops = 1;
+
+    // HTML5 Real Audio Element
+    const realAudio = new Audio();
+    realAudio.preload = "auto";
+    setAyahAudioSource(2);
+
+    function setAyahAudioSource(ayahNum) {
+      const formattedAyah = String(ayahNum).padStart(3, '0');
+      realAudio.src = `https://everyayah.com/data/${currentReciter}/067${formattedAyah}.mp3`;
+      realAudio.playbackRate = currentSpeed;
+    }
+
+    // Tone.js Synth for UI effects
+    let synth = null;
+    let woodSynth = null;
+    let audioInitialized = false;
+
+    function initAudio() {
+      if (audioInitialized) return;
+      try {
+        Tone.start();
+        synth = new Tone.PolySynth(Tone.Synth, {
+          oscillator: { type: "sine" },
+          envelope: { attack: 0.04, decay: 0.3, sustain: 0.1, release: 0.8 }
+        }).toDestination();
+        synth.volume.value = -8;
+
+        woodSynth = new Tone.MembraneSynth({
+          pitchDecay: 0.05,
+          octaves: 2,
+          oscillator: { type: "sine" },
+          envelope: { attack: 0.001, decay: 0.2, sustain: 0.01, release: 0.2 }
+        }).toDestination();
+        woodSynth.volume.value = -12;
+
+        audioInitialized = true;
+      } catch (e) {
+        console.log("Audio couldn't initialize automatically", e);
+      }
+    }
+
+    function playChime(type) {
+      if (audioMuted) return;
+      initAudio();
+      if (!synth) return;
+
+      if (type === 'correct') {
+        const now = Tone.now();
+        synth.triggerAttackRelease("E5", "8n", now);
+        synth.triggerAttackRelease("G#5", "8n", now + 0.1);
+        synth.triggerAttackRelease("B5", "4n", now + 0.2);
+      } else if (type === 'tap') {
+        woodSynth && woodSynth.triggerAttackRelease("C3", "16n");
+      } else if (type === 'complete') {
+        const now = Tone.now();
+        synth.triggerAttackRelease("C5", "8n", now);
+        synth.triggerAttackRelease("E5", "8n", now + 0.15);
+        synth.triggerAttackRelease("G5", "8n", now + 0.3);
+        synth.triggerAttackRelease("C6", "2n", now + 0.45);
+      }
+    }
+
+    function toggleAudio() {
+      audioMuted = !audioMuted;
+      document.getElementById('audioIconOn').classList.toggle('hidden', audioMuted);
+      document.getElementById('audioIconOff').classList.toggle('hidden', !audioMuted);
+    }
+
+    // --- TAB SWITCHING ---
+    function switchTab(tab) {
+      currentTab = tab;
+      pauseRealAudio();
+
+      ['pathView', 'lessonView', 'tajweedView', 'gardenView', 'pedagogyView'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.classList.add('hidden');
+      });
+
+      document.querySelectorAll('.nav-tab').forEach(el => {
+        el.classList.remove('text-sage-800', 'font-bold');
+        el.classList.add('text-slate-400', 'font-medium');
+      });
+
+      if (tab === 'path') {
+        document.getElementById('pathView').classList.remove('hidden');
+        document.getElementById('tabPath').classList.add('text-sage-800', 'font-bold');
+      } else if (tab === 'tajweed') {
+        document.getElementById('tajweedView').classList.remove('hidden');
+        document.getElementById('tabTajweed').classList.add('text-sage-800', 'font-bold');
+      } else if (tab === 'garden') {
+        document.getElementById('gardenView').classList.remove('hidden');
+        document.getElementById('tabGarden').classList.add('text-sage-800', 'font-bold');
+      } else if (tab === 'pedagogy') {
+        document.getElementById('pedagogyView').classList.remove('hidden');
+        document.getElementById('tabPedagogy').classList.add('text-sage-800', 'font-bold');
+      }
+    }
+
+    // --- REAL QURAN AUDIO PLAYER CONTROLLER ---
+    function toggleRealAudio() {
+      if (realAudio.paused) {
+        realAudio.play().then(() => {
+          updateAudioPlayState(true);
+        }).catch(err => {
+          console.log("Audio play error", err);
+        });
+      } else {
+        pauseRealAudio();
+      }
+    }
+
+    function pauseRealAudio() {
+      realAudio.pause();
+      updateAudioPlayState(false);
+    }
+
+    function updateAudioPlayState(isPlaying) {
+      const playIcon = document.getElementById('realAudioPlayIcon');
+      const pauseIcon = document.getElementById('realAudioPauseIcon');
+      if (isPlaying) {
+        playIcon.classList.add('hidden');
+        pauseIcon.classList.remove('hidden');
+      } else {
+        playIcon.classList.remove('hidden');
+        pauseIcon.classList.add('hidden');
+      }
+    }
+
+    function changeReciter(reciterKey) {
+      currentReciter = reciterKey;
+      const wasPlaying = !realAudio.paused;
+      setAyahAudioSource(2);
+      if (wasPlaying) realAudio.play();
+    }
+
+    function setAudioSpeed(speed) {
+      currentSpeed = speed;
+      realAudio.playbackRate = speed;
+      document.querySelectorAll('.speed-btn').forEach(btn => {
+        btn.classList.remove('bg-sage-800', 'text-gold-400');
+        btn.classList.add('text-slate-600');
+      });
+      event.target.classList.add('bg-sage-800', 'text-gold-400');
+      event.target.classList.remove('text-slate-600');
+    }
+
+    function cycleTikrarLoop() {
+      const options = [1, 3, 5, 10];
+      const curIndex = options.indexOf(tikrarTotalLoops);
+      const nextIndex = (curIndex + 1) % options.length;
+      tikrarTotalLoops = options[nextIndex];
+      tikrarLoopsRemaining = tikrarTotalLoops;
+      document.getElementById('tikrarLabel').innerText = `Loop: ${tikrarTotalLoops}x`;
+      playChime('tap');
+    }
+
+    realAudio.ontimeupdate = () => {
+      if (!realAudio.duration) return;
+      const pct = (realAudio.currentTime / realAudio.duration) * 100;
+      document.getElementById('audioProgressBar').style.width = `${pct}%`;
+
+      const curM = Math.floor(realAudio.currentTime / 60);
+      const curS = Math.floor(realAudio.currentTime % 60);
+      document.getElementById('audioCurrentTime').innerText = `${curM}:${curS < 10 ? '0' : ''}${curS}`;
+
+      const durM = Math.floor(realAudio.duration / 60);
+      const durS = Math.floor(realAudio.duration % 60);
+      document.getElementById('audioTotalTime').innerText = `${durM}:${durS < 10 ? '0' : ''}${durS}`;
+    };
+
+    realAudio.onended = () => {
+      if (tikrarLoopsRemaining > 1) {
+        tikrarLoopsRemaining--;
+        document.getElementById('tikrarLabel').innerText = `Loop: ${tikrarLoopsRemaining} left`;
+        realAudio.currentTime = 0;
+        realAudio.play();
+      } else {
+        tikrarLoopsRemaining = tikrarTotalLoops;
+        document.getElementById('tikrarLabel').innerText = `Loop: ${tikrarTotalLoops}x`;
+        updateAudioPlayState(false);
+      }
+    };
+
+    function seekAudio(e) {
+      if (!realAudio.duration) return;
+      const rect = e.currentTarget.getBoundingClientRect();
+      const clickX = e.clientX - rect.left;
+      const pct = clickX / rect.width;
+      realAudio.currentTime = pct * realAudio.duration;
+    }
+
+    // --- TAJWEED COLOR TOGGLE & INSPECTOR ---
+    function toggleLessonTajweed() {
+      tajweedModeActive = !tajweedModeActive;
+      const standard = document.getElementById('standardAyahText');
+      const colored = document.getElementById('tajweedAyahText');
+      const label = document.getElementById('tajweedToggleLabel');
+
+      if (tajweedModeActive) {
+        standard.classList.add('hidden');
+        colored.classList.remove('hidden');
+        label.innerText = "Tajweed Colors: ON";
+      } else {
+        standard.classList.remove('hidden');
+        colored.classList.add('hidden');
+        label.innerText = "Tajweed Colors: OFF";
+      }
+      playChime('tap');
+    }
+
+    /* Comprehensive Dar Al-Ma'rifah Tajweed Pedagogical Rules */
+    const tajweedData = {
+      madd_lazim: {
+        icon: "🔴",
+        title: "Compulsory Madd (المد اللازم) - 6 Counts",
+        body: `
+          <p><strong>Color:</strong> Dark Crimson / Burgundy (#991B1B)</p>
+          <p><strong>Timing:</strong> Exactly 6 Harakat (حركات) - the longest prolongation in Tajweed.</p>
+          <p><strong>Cause:</strong> When an original letter of Madd is followed by an authentic permanent Sukoon (سكون أصلي) or Shaddah in the same word (e.g. <em>الضَّآلِّينَ</em>, <em>الحَآقَّةُ</em>).</p>
+        `
+      },
+      madd_wajib: {
+        icon: "🟥",
+        title: "Obligatory/Permissible Madd (المد الواجب المتصل والمنفصل) - 4 to 5 Counts",
+        body: `
+          <p><strong>Color:</strong> Vivid Red (#DC2626)</p>
+          <p><strong>Timing:</strong> 4 or 5 Harakat (حركات).</p>
+          <p><strong>Rule:</strong> Occurs when a letter of Madd is followed by a Hamzah (همزة), either inside the same word (Madd Muttasil) or across two words (Madd Munfasil).</p>
+        `
+      },
+      madd_aarid: {
+        icon: "🟥",
+        title: "Madd 'Aarid Lissukoon (المد العارض للسكون) - 2, 4, or 6 Counts",
+        body: `
+          <p><strong>Color:</strong> Vivid Red (#DC2626) on the vowel before the final stop</p>
+          <p><strong>Example in Ayah 2:</strong> The end of the verse in <span class="font-bold text-red-700">ٱلْغَفُو<span class="underline">رُ</span></span>.</p>
+          <p><strong>Mechanism:</strong> Stopping at the end of the Ayah turns the last letter into a temporary Sukoon, permitting the reciter to prolong the preceding Waw for 2, 4, or 6 counts.</p>
+        `
+      },
+      madd_tabii: {
+        icon: "🟧",
+        title: "Natural Madd (المد الطبيعي) - 2 Counts",
+        body: `
+          <p><strong>Color:</strong> Orange / Amber (#EA580C)</p>
+          <p><strong>Timing:</strong> Exactly 2 Harakat (the time taken to open and close a finger at moderate tempo).</p>
+          <p><strong>Rule:</strong> Letters of Madd (Alif preceded by Fatha, Waw preceded by Dammah, Yaa preceded by Kasrah) with no subsequent Hamzah or Sukoon.</p>
+        `
+      },
+      idgham_ghunnah: {
+        icon: "🟩",
+        title: "Idgham with Ghunnah (إدغام بغنة) - 2 Counts",
+        body: `
+          <p><strong>Color:</strong> Dark Green (#047857)</p>
+          <p><strong>Example in Ayah 2:</strong> <span class="font-bold text-emerald-800">عَمَلًا وَهُوَ</span> (Tanween followed by Waw).</p>
+          <p><strong>Mechanism:</strong> The 4 letters of Idgham with Ghunnah are <em>ي، ن، م، و (يَنْمُو)</em>. Merge the sound while holding a melodious nasal resonance from the nasal cavity (*Khaishoom*) for 2 complete counts.</p>
+        `
+      },
+      ikhfa: {
+        icon: "🌿",
+        title: "Ikhfa' (الإخفاء الحقيقي والشفوي) - Concealment with Ghunnah",
+        body: `
+          <p><strong>Color:</strong> Light Green (#059669)</p>
+          <p><strong>Mechanism:</strong> Pronouncing the Noon Sakinah or Tanween in an intermediate state between Izhar (clarity) and Idgham (merging), without a Shaddah, while maintaining Ghunnah on the 15 Ikhfa' letters.</p>
+        `
+      },
+      qalqalah: {
+        icon: "🌊",
+        title: "Qalqalah Sughra (قلقلة صغرى) - Echo",
+        body: `
+          <p><strong>Color:</strong> Sky Blue / Cyan (#0284C7)</p>
+          <p><strong>Letters:</strong> <em>ق، ط، ب، ج، د (قُطْبُ جَدّ)</em></p>
+          <p><strong>Example in Ayah 2:</strong> The letter <strong>ب (Baa)</strong> in <span class="font-bold text-sky-700">لِيَبْلُوَكُمْ</span>.</p>
+          <p><strong>Mechanism:</strong> When one of these letters carries a Sukoon in the middle of a word, it must be pronounced with a clean, spring-like acoustic bounce without turning it into a Fatha or Kasrah.</p>
+        `
+      },
+      iqlab: {
+        icon: "🟣",
+        title: "Iqlab (الإقلاب) - Conversion into Meem",
+        body: `
+          <p><strong>Color:</strong> Purple / Violet (#7C3AED)</p>
+          <p><strong>Rule:</strong> When Noon Sakinah or Tanween is followed by the single letter <strong>ب (Baa)</strong>.</p>
+          <p><strong>Mechanism:</strong> The Noon is converted into a hidden Meem with light lip contact and Ghunnah for 2 counts (e.g. <em>مِن بَعْدِ</em> indicated by a miniature Meem <sup>م</sup>).</p>
+        `
+      },
+      tafkheem: {
+        icon: "🔵",
+        title: "Tafkheem (التفخيم) - Heavy / Velarized Letters",
+        body: `
+          <p><strong>Color:</strong> Dark Navy Blue (#1E3A8A)</p>
+          <p><strong>Letters:</strong> The 7 permanent heavy letters: <em>خ، ص، ض، غ، ط، ق، ظ (خُصَّ ضَغْطٍ قِظْ)</em>, plus conditioned Raa (ر) and Lam (ل) in Allah's name.</p>
+          <p><strong>Mechanism:</strong> Elevate the back of the tongue toward the soft palate to fill the mouth with acoustic resonance.</p>
+        `
+      },
+      silent: {
+        icon: "⚪",
+        title: "Silent / Unpronounced Letters (الحروف التي لا تنطق)",
+        body: `
+          <p><strong>Color:</strong> Grey / Silver (#94A3B8)</p>
+          <p><strong>Includes:</strong> Hamzatul Wasl when reciting continuously (همزة الوصل في دَرَج الكلام), solar Lam (اللام الشمسية) before sun letters, and unvocalized letters in Idgham bila Ghunnah (ل، ر).</p>
+          <p><strong>Mechanism:</strong> Passed over in continuous recitation without making an audible sound.</p>
+        `
+      }
+    };
+
+    function showTajweedInspector(ruleKey) {
+      const data = tajweedData[ruleKey];
+      if (!data) return;
+      document.getElementById('modalTjIcon').innerText = data.icon;
+      document.getElementById('modalTjTitle').innerText = data.title;
+      document.getElementById('modalTjContent').innerHTML = data.body;
+      document.getElementById('tajweedModal').classList.remove('hidden');
+      playChime('tap');
+    }
+
+    function closeTajweedModal() {
+      document.getElementById('tajweedModal').classList.add('hidden');
+    }
+
+    function openAiArchitectureModal() {
+      document.getElementById('aiArchModal').classList.remove('hidden');
+      playChime('tap');
+    }
+
+    function closeAiArchitectureModal() {
+      document.getElementById('aiArchModal').classList.add('hidden');
+    }
+
+    function toggleAudioShadowPlay() {
+      toggleRealAudio();
+      const btn = document.getElementById('shadowPlayBtn');
+      if (!realAudio.paused) {
+        btn.innerHTML = `<span>⏸</span> <span>Pause Qari</span>`;
+      } else {
+        btn.innerHTML = `<span>▶</span> <span>Play Qari Reference</span>`;
+      }
+    }
+
+    function handlePrimaryAction() {
+      initAudio();
+      pauseRealAudio();
+      playChime('tap');
+
+      if (currentStage === 1) {
+        currentStage = 2;
+        updateStageView();
+      } else if (currentStage === 2) {
+        validateScramble();
+      } else if (currentStage === 3) {
+        currentStage = 4;
+        updateStageView();
+      } else if (currentStage === 4) {
+        currentStage = 5;
+        updateStageView();
+      } else if (currentStage === 5) {
+        currentStage = 6;
+        playChime('complete');
+        const xp = document.getElementById('xpCount');
+        xp.innerText = parseInt(xp.innerText) + 35;
+        updateStageView();
+      } else if (currentStage === 6) {
+        switchTab('garden');
+      }
+    }
+
+    // --- STAGE 2: SCRAMBLE LOGIC ---
+    function initScrambleStage() {
+      userPlacedWords = [];
+      const dropzone = document.getElementById('scrambleDropzone');
+      dropzone.innerHTML = `<span class="text-xs text-slate-400 italic">Tap words below to arrange them here...</span>`;
+      renderTray();
+    }
+
+    function renderTray() {
+      const tray = document.getElementById('scrambleWordTray');
+      tray.innerHTML = '';
+      scrambledWordsPool.forEach(word => {
+        const isPlaced = userPlacedWords.includes(word);
+        const btn = document.createElement('button');
+        btn.className = `px-3.5 py-2.5 rounded-xl font-quran text-lg font-bold border-2 transition active:scale-95 ${
+          isPlaced 
+            ? 'opacity-25 bg-sand-200 border-sand-300 text-slate-400 cursor-not-allowed' 
+            : 'bg-white border-sand-200 text-slate-800 hover:border-sage-600 shadow-xs'
+        }`;
+        btn.innerText = word;
+        btn.onclick = () => placeWord(word);
+        tray.appendChild(btn);
+      });
+    }
+
+    function placeWord(word) {
+      if (userPlacedWords.includes(word)) return;
+      playChime('tap');
+      userPlacedWords.push(word);
+      renderDropzone();
+      renderTray();
+
+      const btn = document.getElementById('primaryLessonAction');
+      btn.disabled = false;
+      btn.classList.remove('opacity-50', 'cursor-not-allowed');
+    }
+
+    function removeWord(word) {
+      playChime('tap');
+      userPlacedWords = userPlacedWords.filter(w => w !== word);
+      renderDropzone();
+      renderTray();
+
+      const btn = document.getElementById('primaryLessonAction');
+      btn.disabled = userPlacedWords.length === 0;
+      if (btn.disabled) btn.classList.add('opacity-50', 'cursor-not-allowed');
+    }
+
+    function renderDropzone() {
+      const dropzone = document.getElementById('scrambleDropzone');
+      if (userPlacedWords.length === 0) {
+        dropzone.innerHTML = `<span class="text-xs text-slate-400 italic">Tap words below to arrange them here...</span>`;
+        return;
+      }
+      dropzone.innerHTML = '';
+      userPlacedWords.forEach(word => {
+        const span = document.createElement('span');
+        span.className = "inline-flex items-center px-3 py-1.5 rounded-xl bg-sage-800 text-gold-400 font-quran text-lg font-bold shadow-xs cursor-pointer hover:bg-red-800 hover:text-white transition group";
+        span.innerHTML = `${word} <span class="text-xs ml-1 opacity-70 group-hover:opacity-100">✕</span>`;
+        span.onclick = () => removeWord(word);
+        dropzone.appendChild(span);
+      });
+    }
+
+    function toggleScrambleHint() {
+      document.getElementById('scrambleHint').classList.toggle('hidden');
+    }
+
+    function validateScramble() {
+      const isCorrect = userPlacedWords.length === targetWords.length &&
+        userPlacedWords.every((w, i) => w === targetWords[i]);
+
+      if (isCorrect) {
+        playChime('correct');
+        showFeedback(true, "Masha'Allah! Perfect word sequence. Notice how 'Death' precedes 'Life'.");
+        document.getElementById('actionBtnText').innerText = "Continue to Mutashabihat";
+        const btn = document.getElementById('primaryLessonAction');
+        btn.onclick = () => {
+          currentStage = 3;
+          btn.onclick = handlePrimaryAction;
+          updateStageView();
+        };
+      } else {
+        showFeedback(false, "Not quite. Remember: 'The One who created Death and Life' (ٱلَّذِى خَلَقَ ٱلْمَوْتَ...). Tap words in the slot to remove them.");
+      }
+    }
+
+    // --- STAGE 3: FAWĀSIL & MUTASHABIHAT LOGIC ---
+    function checkFawasil(btnEl, isCorrect) {
+      document.querySelectorAll('.fawasil-btn').forEach(b => {
+        b.classList.remove('border-emerald-600', 'bg-emerald-50', 'border-red-500', 'bg-red-50');
+      });
+
+      if (isCorrect) {
+        playChime('correct');
+        btnEl.classList.add('border-emerald-600', 'bg-emerald-50');
+        document.getElementById('fawasilTadabburCard').classList.remove('hidden');
+        showFeedback(true, "Correct! Al-'Aziz (Exalted in Might) & Al-Ghafur (The Forgiving).");
+
+        const actionBtn = document.getElementById('primaryLessonAction');
+        actionBtn.disabled = false;
+        actionBtn.classList.remove('opacity-50', 'cursor-not-allowed');
+        document.getElementById('actionBtnText').innerText = "Continue to Voice Recitation";
+      } else {
+        btnEl.classList.add('border-red-500', 'bg-red-50');
+        showFeedback(false, "Think of the test: Allah is Capable of punishing failure (Aziz), but eager to forgive honest effort (Ghafur).");
+      }
+    }
+
+    // --- STAGE 4: VOICE RECORDING & WAVEFORM SIMULATION ---
+    let isLessonRecording = false;
+    let lessonMediaRecorder = null;
+    let lessonAudioChunks = [];
+    let lessonAudioUrl = null;
+    let waveAnimFrame = null;
+
+    function toggleLessonRecording() {
+      initAudio();
+      const statusText = document.getElementById('recordingStatusText');
+      const ping = document.getElementById('recPing');
+      const btnText = document.getElementById('lessonRecordBtnText');
+      const canvas = document.getElementById('lessonMicCanvas');
+      const ctx = canvas.getContext('2d');
+
+      if (!isLessonRecording) {
+        // Start recording
+        isLessonRecording = true;
+        statusText.innerText = "Listening... Recite the Ayah aloud";
+        ping.style.display = 'inline-block';
+        btnText.innerText = "Stop Recitation";
+        document.getElementById('waveformPlaceholder').classList.add('hidden');
+
+        // Draw active simulated live waveform
+        let t = 0;
+        function renderWave() {
+          if (!isLessonRecording) return;
+          ctx.clearRect(0, 0, canvas.width, canvas.height);
+          ctx.beginPath();
+          ctx.strokeStyle = '#F3C044';
+          ctx.lineWidth = 2.5;
+
+          const width = canvas.width;
+          const height = canvas.height;
+          ctx.moveTo(0, height / 2);
+          for (let x = 0; x < width; x += 4) {
+            const y = height / 2 + Math.sin(x * 0.05 + t) * (15 + Math.sin(x * 0.1) * 10);
+            ctx.lineTo(x, y);
+          }
+          ctx.stroke();
+          t += 0.15;
+          waveAnimFrame = requestAnimationFrame(renderWave);
+        }
+        renderWave();
+
+        // Web Audio / MediaStream if allowed
+        if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+          navigator.mediaDevices.getUserMedia({ audio: true }).then(stream => {
+            lessonMediaRecorder = new MediaRecorder(stream);
+            lessonAudioChunks = [];
+            lessonMediaRecorder.ondataavailable = e => lessonAudioChunks.push(e.data);
+            lessonMediaRecorder.onstop = () => {
+              const blob = new Blob(lessonAudioChunks, { type: 'audio/webm' });
+              lessonAudioUrl = URL.createObjectURL(blob);
+              document.getElementById('playRecordedAudioBtn').classList.remove('hidden');
+            };
+            lessonMediaRecorder.start();
+          }).catch(err => {
+            console.log("Mic access note (using fallback waveform)", err);
+          });
+        }
+      } else {
+        // Stop recording
+        isLessonRecording = false;
+        cancelAnimationFrame(waveAnimFrame);
+        ping.style.display = 'none';
+        btnText.innerText = "Re-record Ayah";
+        statusText.innerText = "Recitation Recorded!";
+
+        if (lessonMediaRecorder && lessonMediaRecorder.state !== 'inactive') {
+          lessonMediaRecorder.stop();
+        } else {
+          document.getElementById('playRecordedAudioBtn').classList.remove('hidden');
+        }
+
+        // Reveal Tajweed Assessment
+        document.getElementById('recitationFeedbackCard').classList.remove('hidden');
+        playChime('correct');
+        showFeedback(true, "Masha'Allah! Beautiful tone and Qalqalah bounce detected on 'Liyabluwakum'.");
+      }
+    }
+
+    function playUserRecording() {
+      if (lessonAudioUrl) {
+        const userAudio = new Audio(lessonAudioUrl);
+        userAudio.play();
+      } else {
+        // Fallback chime preview
+        playChime('tap');
+      }
+    }
+
+    // --- STAGE 5: SALAH PICKER ---
+    function selectPrayer(btn, prayerName) {
+      playChime('tap');
+      document.querySelectorAll('.salah-btn').forEach(b => {
+        b.classList.remove('border-2', 'border-sage-600', 'bg-sage-50', 'text-sage-800');
+        b.classList.add('border', 'border-sand-200', 'bg-sand-50');
+      });
+      btn.classList.add('border-2', 'border-sage-600', 'bg-sage-50', 'text-sage-800');
+      btn.classList.remove('border-sand-200');
+    }
+
+    // --- TAJWEED ACADEMY QUIZ & NOTICES ---
+    function testTajweedQuiz(btn, isCorrect) {
+      document.querySelectorAll('.tj-quiz-btn').forEach(b => {
+        b.classList.remove('border-emerald-600', 'bg-emerald-50', 'border-red-500', 'bg-red-50');
+      });
+
+      if (isCorrect) {
+        playChime('correct');
+        btn.classList.add('border-emerald-600', 'bg-emerald-50');
+        document.getElementById('tjQuizFeedback').classList.remove('hidden');
+      } else {
+        btn.classList.add('border-red-500', 'bg-red-50');
+      }
+    }
+
+    function alertTajweedModule(moduleName) {
+      playChime('tap');
+      document.getElementById('modalTjIcon').innerText = "📖";
+      document.getElementById('modalTjTitle').innerText = `${moduleName} Course`;
+      document.getElementById('modalTjContent').innerHTML = `
+        <p>This module provides interactive voice training and wave spectrum analysis for <strong>${moduleName}</strong>.</p>
+        <p class="mt-2">You can practice these exact phonetic rules right now in the <strong>Recitation Studio</strong> tab!</p>
+      `;
+      document.getElementById('tajweedModal').classList.remove('hidden');
+    }
+
+    // --- VOICE STUDIO CONTROLLER ---
+    let isStudioRecording = false;
+    let studioMasterAudio = new Audio();
+    studioMasterAudio.src = `https://everyayah.com/data/Husary_128kbps/067002.mp3`;
+
+    function loadStudioAyah(ayahNum) {
+      document.querySelectorAll('[id^="studioAyahBtn"]').forEach(b => {
+        b.classList.remove('border-2', 'border-sage-600', 'bg-sage-50', 'text-sage-800');
+        b.classList.add('border', 'border-sand-200', 'bg-sand-50', 'text-slate-600');
+      });
+      document.getElementById(`studioAyahBtn${ayahNum}`).classList.add('border-2', 'border-sage-600', 'bg-sage-50', 'text-sage-800');
+
+      const ayahTexts = {
+        1: "تَبَـٰرَكَ ٱلَّذِى بِيَدِهِ ٱلْمُلْكُ وَهُوَ عَلَىٰ كُلِّ شَىْءٍ قَدِيرٌ",
+        2: "ٱلَّذِى خَلَقَ ٱلْمَوْتَ وَٱلْحَيَوٰةَ لِيَبْلُوَكُمْ أَيُّكُمْ أَحْسَنُ عَمَلًا ۚ وَهُوَ ٱلْعَزِيزُ ٱلْغَفُورُ",
+        3: "ٱلَّذِى خَلَقَ سَبْعَ سَمَـٰوَٰتٍ طِبَاقًا ۖ مَّا تَرَىٰ فِى خَلْقِ ٱلرَّحْمَـٰنِ مِن تَفَـٰوُتٍ"
+      };
+      document.getElementById('studioAyahDisplay').innerText = ayahTexts[ayahNum] || ayahTexts[2];
+
+      const formatted = String(ayahNum).padStart(3, '0');
+      studioMasterAudio.src = `https://everyayah.com/data/Husary_128kbps/067${formatted}.mp3`;
+      playChime('tap');
+    }
+
+    function playStudioMasterAudio() {
+      if (studioMasterAudio.paused) {
+        studioMasterAudio.play();
+        document.getElementById('studioMasterIcon').innerHTML = `<path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/>`;
+      } else {
+        studioMasterAudio.pause();
+        document.getElementById('studioMasterIcon').innerHTML = `<path d="M8 5v14l11-7z"/>`;
+      }
+    }
+    studioMasterAudio.onended = () => {
+      document.getElementById('studioMasterIcon').innerHTML = `<path d="M8 5v14l11-7z"/>`;
+    };
+
+    function toggleStudioRecording() {
+      const recBtn = document.getElementById('studioRecBtn');
+      const recLabel = document.getElementById('userRecLabel');
+      const recStatus = document.getElementById('studioRecStatus');
+
+      if (!isStudioRecording) {
+        isStudioRecording = true;
+        recBtn.classList.replace('bg-red-500', 'bg-red-700');
+        recLabel.innerText = "Recording...";
+        recStatus.innerText = "Speak into microphone";
+        drawStudioActiveSpectrum();
+      } else {
+        isStudioRecording = false;
+        recBtn.classList.replace('bg-red-700', 'bg-red-500');
+        recLabel.innerText = "Recorded (3.8s)";
+        recStatus.innerText = "Tap to re-record";
+        drawStudioIdleWaveform();
+        document.getElementById('studioScoreCard').classList.remove('hidden');
+        playChime('correct');
+      }
+    }
+
+    function drawStudioIdleWaveform() {
+      const canvas = document.getElementById('studioSpectrumCanvas');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      ctx.strokeStyle = '#3c6e51';
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.moveTo(0, canvas.height / 2);
+      ctx.lineTo(canvas.width, canvas.height / 2);
+      ctx.stroke();
+    }
+
+    function drawStudioActiveSpectrum() {
+      const canvas = document.getElementById('studioSpectrumCanvas');
+      if (!canvas || !isStudioRecording) return;
+      const ctx = canvas.getContext('2d');
+
+      function draw() {
+        if (!isStudioRecording) return;
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        const barWidth = 6;
+        const totalBars = Math.floor(canvas.width / (barWidth + 3));
+
+        for (let i = 0; i < totalBars; i++) {
+          const h = Math.random() * (canvas.height - 10) + 5;
+          const x = i * (barWidth + 3);
+          const y = (canvas.height - h) / 2;
+
+          ctx.fillStyle = i % 2 === 0 ? '#F3C044' : '#3c6e51';
+          ctx.fillRect(x, y, barWidth, h);
+        }
+        requestAnimationFrame(draw);
+      }
+      draw();
+    }
+
+    // --- FEEDBACK DRAWER UTILS ---
+    function showFeedback(isSuccess, message) {
+      const banner = document.getElementById('feedbackBanner');
+      const icon = document.getElementById('feedbackIcon');
+      const text = document.getElementById('feedbackText');
+
+      banner.classList.remove('hidden', 'bg-emerald-100', 'text-emerald-900', 'border-emerald-300', 'bg-red-100', 'text-red-900', 'border-red-300');
+      banner.classList.add('border');
+
+      if (isSuccess) {
+        banner.classList.add('bg-emerald-100', 'text-emerald-900', 'border-emerald-300');
+        icon.innerText = "✓";
+      } else {
+        banner.classList.add('bg-red-100', 'text-red-900', 'border-red-300');
+        icon.innerText = "✕";
+      }
+
+      text.innerText = message;
+    }
+
+    function hideFeedback() {
+      const banner = document.getElementById('feedbackBanner');
+      if (banner) banner.classList.add('hidden');
+    }
+
+    // --- GARDEN DETAIL INSPECTOR ---
+    function showAyahDetail(ayahNumber) {
+      playChime('tap');
+      const card = document.getElementById('gardenAyahCard');
+      if (ayahNumber === 1) {
+        card.innerHTML = `
+          <div class="flex items-center justify-between border-b border-sand-100 pb-2">
+            <span class="text-xs font-bold text-sage-700">Currently Inspected: Ayah 1</span>
+            <span class="text-[10px] bg-amber-100 text-amber-800 font-bold px-2 py-0.5 rounded-full">Reviewed Yesterday</span>
+          </div>
+          <p class="quran-text text-lg font-quran text-slate-800 pt-3 leading-relaxed" dir="rtl">
+            تَبَـٰرَكَ ٱلَّذِى بِيَدِهِ ٱلْمُلْكُ وَهُوَ عَلَىٰ كُلِّ شَىْءٍ قَدِيرٌ
+          </p>
+          <div class="mt-3 bg-sand-50 p-3 rounded-xl text-xs text-slate-600">
+            <strong>Tadabbur Key:</strong> 'Tabāraka' signifies overflowing, everlasting blessing. All kingdom and authority reside exclusively in His hands.
+          </div>
+        `;
+      } else {
+        card.innerHTML = `
+          <div class="flex items-center justify-between border-b border-sand-100 pb-2">
+            <span class="text-xs font-bold text-sage-700">Currently Inspected: Ayah 2</span>
+            <span class="text-[10px] bg-emerald-100 text-emerald-800 font-bold px-2 py-0.5 rounded-full">Recited in Maghrib</span>
+          </div>
+          <p class="quran-text text-lg font-quran text-slate-800 pt-3 leading-relaxed" dir="rtl">
+            ٱلَّذِى خَلَقَ ٱلْمَوْتَ وَٱلْحَيَوٰةَ لِيَبْلُوَكُمْ أَيُّكُمْ أَحْسَنُ عَمَلًا ۚ وَهُوَ ٱلْعَزِيزُ ٱلْغَفُورُ
+          </p>
+          <div class="mt-3 bg-sand-50 p-3 rounded-xl text-xs text-slate-600">
+            <strong>Your Personal Note:</strong> "Quality over quantity. Strive for sincere intention and correct practice today."
+          </div>
+        `;
+      }
+    }
+  </script>
+</body>
+</html>

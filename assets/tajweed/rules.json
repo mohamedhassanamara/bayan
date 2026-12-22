@@ -1,0 +1,200 @@
+{
+  "n": {
+    "category": "maddNatural",
+    "name_en": "Natural prolongation (2 counts)",
+    "name_ar": "مد طبيعي",
+    "counts_en": "2 counts",
+    "counts_ar": "حركتان",
+    "mechanism_en": "A long vowel (alif, waw or ya) held steadily for two beats, about two finger movements, with no nasal sound.",
+    "mechanism_ar": "حرف مدّ (ألف أو واو أو ياء) يُمَدّ بثبات مقدار حركتين، دون غنّة.",
+    "mistake_en": "Cutting the vowel short, or stretching it past two counts.",
+    "mistake_ar": "اختصار المدّ، أو إطالته على أكثر من حركتين."
+  },
+  "p": {
+    "category": "maddPermitted",
+    "name_en": "Permissible prolongation (2, 4 or 6 counts)",
+    "name_ar": "مد جائز منفصل / عارض",
+    "counts_en": "2, 4 or 6 counts (choose one and stay consistent)",
+    "counts_ar": "٢ أو ٤ أو ٦ حركات (اختر مقدارًا والتزمه)",
+    "mechanism_en": "A madd letter followed by a hamza in the next word (munfasil), or a madd before a pause on a final letter ('aarid). Length may vary within the permitted range.",
+    "mechanism_ar": "حرف مدّ يليه همز في الكلمة التالية (منفصل)، أو مدّ قبل سكون عارض عند الوقف. يجوز فيه التفاوت ضمن المقدار المسموح.",
+    "mistake_en": "Changing the length from one place to the next within the same recitation.",
+    "mistake_ar": "تغيير المقدار من موضع إلى آخر في التلاوة نفسها."
+  },
+  "o": {
+    "category": "madd45",
+    "name_en": "Obligatory prolongation (4–5 counts)",
+    "name_ar": "مد واجب متصل",
+    "counts_en": "4–5 counts",
+    "counts_ar": "٤–٥ حركات",
+    "mechanism_en": "A madd letter followed by a hamza in the same word (muttasil). It must be longer than a natural madd.",
+    "mechanism_ar": "حرف مدّ يليه همز في الكلمة نفسها (متصل). يجب أن يكون أطول من المدّ الطبيعي.",
+    "mistake_en": "Reading it like a natural madd (2 counts) or varying the length inside one recitation.",
+    "mistake_ar": "قراءته كالمدّ الطبيعي (حركتين) أو تغيير مقداره في التلاوة الواحدة."
+  },
+  "m": {
+    "category": "madd6",
+    "name_en": "Necessary prolongation (6 counts)",
+    "name_ar": "مد لازم",
+    "counts_en": "6 counts",
+    "counts_ar": "٦ حركات",
+    "mechanism_en": "A madd letter followed by a permanent sukun or shaddah in the same word (lazim). Always the full length.",
+    "mechanism_ar": "حرف مدّ يليه سكون أصلي أو حرف مشدّد في الكلمة نفسها (لازم). يُمَدّ دائمًا المقدار الكامل.",
+    "mistake_en": "Shortening it to 2 or 4 counts.",
+    "mistake_ar": "تقصيره إلى حركتين أو أربع."
+  },
+  "g": {
+    "category": "ghunna",
+    "name_en": "Ghunnah",
+    "name_ar": "غنة",
+    "counts_en": "About 2 counts of nasal sound",
+    "counts_ar": "نحو حركتين من الغنّة",
+    "mechanism_en": "A nasal sound from the nose on noon or meem carrying a shaddah. The tongue (noon) or lips (meem) stay closed during the hum.",
+    "mechanism_ar": "صوت يخرج من الخيشوم عند النون أو الميم المشدّدتين، مع إطباق اللسان (للنون) أو الشفتين (للميم) أثناء الغنّة.",
+    "mistake_en": "Skipping the nasal sound, or holding it much longer than two counts.",
+    "mistake_ar": "إهمال الغنّة، أو إطالتها أكثر من حركتين."
+  },
+  "f": {
+    "category": "ghunna",
+    "name_en": "Ikhfa",
+    "name_ar": "إخفاء",
+    "counts_en": "About 2 counts of nasal sound",
+    "counts_ar": "نحو حركتين من الغنّة",
+    "mechanism_en": "Noon sakinah or tanween before one of the fifteen ikhfa letters is hidden: the tongue does not touch the roof of the mouth, and a nasal sound is carried into the next letter.",
+    "mechanism_ar": "النون الساكنة أو التنوين قبل أحد حروف الإخفاء الخمسة عشر تُخفى: لا يلتصق اللسان بالحنك، وتُحمل غنّة إلى الحرف التالي.",
+    "mistake_en": "Pronouncing a clear noon (tongue touching) or merging it completely.",
+    "mistake_ar": "إظهار النون واضحة (التصاق اللسان) أو إدغامها كاملة."
+  },
+  "c": {
+    "category": "ghunna",
+    "name_en": "Ikhfa with meem",
+    "name_ar": "إخفاء شفوي",
+    "counts_en": "About 2 counts of nasal sound",
+    "counts_ar": "نحو حركتين من الغنّة",
+    "mechanism_en": "Meem sakinah before ba: the lips are barely closed while the nasal sound is held, then released into the ba.",
+    "mechanism_ar": "الميم الساكنة قبل الباء: تُطبَق الشفتان إطباقًا خفيفًا مع غنّة، ثم تنطلق الباء.",
+    "mistake_en": "Pressing the lips hard and pronouncing a full clear meem.",
+    "mistake_ar": "ضغط الشفتين بقوة ونطق ميم واضحة تامة."
+  },
+  "a": {
+    "category": "ghunna",
+    "name_en": "Idgham with ghunnah",
+    "name_ar": "إدغام بغنة",
+    "counts_en": "About 2 counts of nasal sound",
+    "counts_ar": "نحو حركتين من الغنّة",
+    "mechanism_en": "Noon sakinah or tanween before ya, noon, meem or waw merges into that letter, carrying a nasal sound.",
+    "mechanism_ar": "النون الساكنة أو التنوين قبل الياء والنون والميم والواو تُدغم في الحرف التالي مع غنّة.",
+    "mistake_en": "Leaving out the nasal sound, or pronouncing the noon separately.",
+    "mistake_ar": "ترك الغنّة أو نطق النون منفصلة."
+  },
+  "w": {
+    "category": "ghunna",
+    "name_en": "Idgham with meem",
+    "name_ar": "إدغام شفوي",
+    "counts_en": "About 2 counts of nasal sound",
+    "counts_ar": "نحو حركتين من الغنّة",
+    "mechanism_en": "Meem sakinah before another meem merges into it with a nasal sound.",
+    "mechanism_ar": "الميم الساكنة قبل ميم أخرى تُدغم فيها مع غنّة.",
+    "mistake_en": "Pronouncing two separate meems without merging.",
+    "mistake_ar": "نطق ميمين منفصلتين دون إدغام."
+  },
+  "i": {
+    "category": "ghunna",
+    "name_en": "Iqlab",
+    "name_ar": "إقلاب",
+    "counts_en": "About 2 counts of nasal sound",
+    "counts_ar": "نحو حركتين من الغنّة",
+    "mechanism_en": "Noon sakinah or tanween before ba turns into a hidden meem with a nasal sound; the lips rest lightly together.",
+    "mechanism_ar": "النون الساكنة أو التنوين قبل الباء يُقلب ميمًا مخفاة مع غنّة؛ وتتلامس الشفتان برفق.",
+    "mistake_en": "Keeping the noon sound instead of changing it.",
+    "mistake_ar": "إبقاء صوت النون دون قلبه."
+  },
+  "u": {
+    "category": "silent",
+    "name_en": "Idgham without ghunnah",
+    "name_ar": "إدغام بغير غنة",
+    "counts_en": "No nasal sound",
+    "counts_ar": "بلا غنّة",
+    "mechanism_en": "Noon sakinah or tanween before lam or raa merges completely into it; the noon is not pronounced and there is no ghunnah.",
+    "mechanism_ar": "النون الساكنة أو التنوين قبل اللام والراء تُدغم كاملة؛ لا تُنطق النون ولا غنّة.",
+    "mistake_en": "Adding a nasal sound, or pronouncing the noon.",
+    "mistake_ar": "إضافة غنّة أو نطق النون."
+  },
+  "d": {
+    "category": "silent",
+    "name_en": "Idgham of letters from the same articulation point (mutajanisayn)",
+    "name_ar": "إدغام متجانسين",
+    "counts_en": "Merged, no extra length",
+    "counts_ar": "إدغام دون زيادة مدّ",
+    "mechanism_en": "A silent letter meets a letter from the same articulation point and merges into it (mutajanisayn).",
+    "mechanism_ar": "حرف ساكن يلقى حرفًا من مخرجه فيُدغم فيه (متجانسان).",
+    "mistake_en": "Pronouncing both letters separately.",
+    "mistake_ar": "نطق الحرفين منفصلين."
+  },
+  "b": {
+    "category": "silent",
+    "name_en": "Idgham of letters with close articulation points (mutaqaribayn)",
+    "name_ar": "إدغام متقاربين",
+    "counts_en": "Merged, no extra length",
+    "counts_ar": "إدغام دون زيادة مدّ",
+    "mechanism_en": "A silent letter meets a letter with a close articulation point and merges into it (mutaqaribayn).",
+    "mechanism_ar": "حرف ساكن يلقى حرفًا قريب المخرج فيُدغم فيه (متقاربان).",
+    "mistake_en": "Pronouncing both letters separately.",
+    "mistake_ar": "نطق الحرفين منفصلين."
+  },
+  "s": {
+    "category": "silent",
+    "name_en": "Silent letter",
+    "name_ar": "حرف لا يُنطق",
+    "counts_en": "Not pronounced",
+    "counts_ar": "لا يُنطق",
+    "mechanism_en": "A letter that is written but not pronounced, for example a silent alif.",
+    "mechanism_ar": "حرف يُكتب ولا يُنطق، مثل الألف الزائدة.",
+    "mistake_en": "Pronouncing the silent letter.",
+    "mistake_ar": "نطق الحرف الذي لا يُنطق."
+  },
+  "l": {
+    "category": "silent",
+    "name_en": "Lam of the definite article before a sun letter",
+    "name_ar": "لام شمسية",
+    "counts_en": "Not pronounced",
+    "counts_ar": "لا يُنطق",
+    "mechanism_en": "The lam of the definite article before a sun letter is not pronounced; the sun letter is doubled instead.",
+    "mechanism_ar": "لام التعريف قبل الحرف الشمسي لا تُنطق، ويُشدَّد الحرف الشمسي.",
+    "mistake_en": "Pronouncing the lam before a sun letter.",
+    "mistake_ar": "نطق اللام قبل الحرف الشمسي."
+  },
+  "h": {
+    "category": "silent",
+    "name_en": "Hamzat al-wasl",
+    "name_ar": "همزة الوصل",
+    "counts_en": "Not pronounced when joining",
+    "counts_ar": "لا تُنطق عند الوصل",
+    "mechanism_en": "Hamzat al-wasl is pronounced only when beginning with it; when joined to the previous word it is dropped.",
+    "mechanism_ar": "همزة الوصل تُنطق عند الابتداء بها فقط، وتسقط عند وصلها بما قبلها.",
+    "mistake_en": "Pronouncing the hamza in the middle of a connected phrase.",
+    "mistake_ar": "نطق الهمزة في وسط الكلام الموصول."
+  },
+  "q": {
+    "category": "qalqalah",
+    "name_en": "Qalqalah",
+    "name_ar": "قلقلة",
+    "counts_en": "A short echo, no added vowel",
+    "counts_ar": "اهتزاز قصير دون حركة",
+    "mechanism_en": "When qaf, ta (emphatic), ba, jim or dal carries a sukun, release it with a light echo or bounce of the sound.",
+    "mechanism_ar": "عند سكون القاف أو الطاء أو الباء أو الجيم أو الدال يُخرج الحرف باهتزاز خفيف في الصوت.",
+    "mistake_en": "Adding a full vowel (a short 'a' or 'e' sound) or not bouncing at all.",
+    "mistake_ar": "إضافة حركة كاملة للحرف أو ترك الاهتزاز."
+  },
+  "r": {
+    "category": "tafkheemRaa",
+    "name_en": "Tafkheem of Raa",
+    "name_ar": "تفخيم الراء",
+    "counts_en": "No added length",
+    "counts_ar": "بلا زيادة مدّ",
+    "mechanism_en": "Raa is pronounced full and heavy (tafkheem) with a raised back of the tongue, depending on its vowel and neighbours.",
+    "mechanism_ar": "تُنطق الراء مفخّمة بارتفاع مؤخر اللسان، بحسب حركتها وما يجاورها.",
+    "mistake_en": "Making a heavy raa thin like a light raa.",
+    "mistake_ar": "ترقيق الراء المفخّمة."
+  }
+}
