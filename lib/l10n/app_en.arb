@@ -356,7 +356,7 @@
  "micDenied": "The microphone is off for Bayan. You can allow it in the phone's settings.",
  "liveTitle": "Take it with you",
  "prayerAnchorTitle": "Recite it in a prayer",
- "prayerAnchorHelp": "We can remind you at that prayer.",
+ "prayerAnchorHelp": "Choose the prayer you will recite it in.",
  "actionsTitle": "One small act",
  "actionDefault1": "Recite this ayah to someone at home",
  "actionDefault2": "Say it slowly once before sleep",
@@ -1070,7 +1070,7 @@
  "tsOwnNote": "Yours only, without a reference",
  "tsHistory": "History",
  "tsHistoryEmpty": "Your finished counts will be here",
- "tsHistoryEmptyBody": "Reach a target, or leave with a count in hand, and it is saved.",
+ "tsHistoryEmptyBody": "Start again or change the dhikr, and what you counted is kept here.",
  "tsTotal": "{n} today",
  "@tsTotal": {
   "placeholders": {
@@ -1083,7 +1083,7 @@
  "tsNoLook": "A light tap each time, a stronger one every 11, and a long one at the target.",
  "adNow": "For now",
  "adDaily": "Every day",
- "adSituations": "For a moment",
+ "adSituations": "When you need it",
  "adFavourites": "Favourites",
  "adFavEmpty": "Nothing here yet",
  "adFavEmptyBody": "Tap the heart on a duaa to keep it close.",
@@ -1334,5 +1334,47 @@
  "wRemLesson": "A short lesson each day",
  "wRemAdhkar": "Morning and evening adhkar",
  "on": "On",
- "off": "Off"
+ "off": "Off",
+ "qbHere": "Kaaba",
+ "adUndo": "Take one back",
+ "adTapCount": "Tap to count",
+ "adRead": "Read",
+ "searchNone": "Nothing found",
+ "nextToday": "Today",
+ "tomorrow": "Tomorrow",
+ "wgNext": "Next prayer",
+ "wgGoal": "Today's goal",
+ "wgNextDesc": "The next prayer and its time",
+ "wgGoalDesc": "Your lessons and reviews today",
+ "wgNoPlace": "Open Bayan and choose your place",
+ "wgDone": "Done for today",
+ "wgGo": "{n} of {m}",
+ "@wgGo": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   },
+   "m": {
+    "type": "int"
+   }
+  }
+ },
+ "wgStreak": "{n, plural, =1{1 day} other{{n} days}}",
+ "@wgStreak": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "rmAnchorAsk": "Remind me at {a}",
+ "@rmAnchorAsk": {
+  "placeholders": {
+   "a": {
+    "type": "String"
+   }
+  }
+ },
+ "prPrevDay": "Previous day",
+ "prNextDay": "Next day"
 }

@@ -14,6 +14,7 @@ import '../../domain/orchard.dart';
 import '../../domain/prayer/times.dart';
 import '../prayer/methods.dart';
 import '../prayer/place.dart';
+import '../reminders/reminders_screen.dart';
 
 /// One sky that brightens from before dawn to full day as the steps go by.
 class OnboardingScreen extends ConsumerStatefulWidget {
@@ -42,7 +43,7 @@ class _OnboardingState extends ConsumerState<OnboardingScreen> {
   @override
   Widget build(BuildContext context) {
     final l = context.l;
-    final steps = [_welcome, _goal, _daily, _place, ...extraSteps(context), _ready];
+    final steps = [_welcome, _goal, _daily, _place, _reminders, _ready];
     final last = steps.length - 1;
     final phase = _phases[(_i * 5 / last).round().clamp(0, 5)];
     final colors = SkyColors.at(phase);
@@ -141,8 +142,7 @@ class _OnboardingState extends ConsumerState<OnboardingScreen> {
 
   late final _slots = slotsFor(1, 7, ref.read(quranProvider).surah(1).units);
 
-  /// The reminder step is added here once the scheduler exists.
-  List<Widget Function(BuildContext)> extraSteps(BuildContext context) => const [];
+  Widget _reminders(BuildContext context) => Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [_head(context.l.wReminders, context.l.wRemindersBody), const ReminderOffers()]);
 
   Widget _head(String title, String body) => Padding(
     padding: const EdgeInsets.only(bottom: 20),

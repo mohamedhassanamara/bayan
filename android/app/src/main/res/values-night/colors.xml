@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="widget_page">#FF172A1F</color>
+    <color name="widget_ink">#FFF5EFDC</color>
+    <color name="widget_soft">#FFBDB7A0</color>
+    <color name="widget_track">#FF2F4A39</color>
+    <color name="widget_progress">#FF5DB585</color>
+    <color name="launch">#FF0F1B14</color>
+</resources>

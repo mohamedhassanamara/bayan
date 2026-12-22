@@ -1130,7 +1130,7 @@ abstract class AppLocalizations {
   /// No description provided for @prayerAnchorHelp.
   ///
   /// In en, this message translates to:
-  /// **'We can remind you at that prayer.'**
+  /// **'Choose the prayer you will recite it in.'**
   String get prayerAnchorHelp;
 
   /// No description provided for @actionsTitle.
@@ -3170,7 +3170,7 @@ abstract class AppLocalizations {
   /// No description provided for @tsHistoryEmptyBody.
   ///
   /// In en, this message translates to:
-  /// **'Reach a target, or leave with a count in hand, and it is saved.'**
+  /// **'Start again or change the dhikr, and what you counted is kept here.'**
   String get tsHistoryEmptyBody;
 
   /// No description provided for @tsTotal.
@@ -3206,7 +3206,7 @@ abstract class AppLocalizations {
   /// No description provided for @adSituations.
   ///
   /// In en, this message translates to:
-  /// **'For a moment'**
+  /// **'When you need it'**
   String get adSituations;
 
   /// No description provided for @adFavourites.
@@ -3868,6 +3868,114 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Off'**
   String get off;
+
+  /// No description provided for @qbHere.
+  ///
+  /// In en, this message translates to:
+  /// **'Kaaba'**
+  String get qbHere;
+
+  /// No description provided for @adUndo.
+  ///
+  /// In en, this message translates to:
+  /// **'Take one back'**
+  String get adUndo;
+
+  /// No description provided for @adTapCount.
+  ///
+  /// In en, this message translates to:
+  /// **'Tap to count'**
+  String get adTapCount;
+
+  /// No description provided for @adRead.
+  ///
+  /// In en, this message translates to:
+  /// **'Read'**
+  String get adRead;
+
+  /// No description provided for @searchNone.
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing found'**
+  String get searchNone;
+
+  /// No description provided for @nextToday.
+  ///
+  /// In en, this message translates to:
+  /// **'Today'**
+  String get nextToday;
+
+  /// No description provided for @tomorrow.
+  ///
+  /// In en, this message translates to:
+  /// **'Tomorrow'**
+  String get tomorrow;
+
+  /// No description provided for @wgNext.
+  ///
+  /// In en, this message translates to:
+  /// **'Next prayer'**
+  String get wgNext;
+
+  /// No description provided for @wgGoal.
+  ///
+  /// In en, this message translates to:
+  /// **'Today\'s goal'**
+  String get wgGoal;
+
+  /// No description provided for @wgNextDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'The next prayer and its time'**
+  String get wgNextDesc;
+
+  /// No description provided for @wgGoalDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'Your lessons and reviews today'**
+  String get wgGoalDesc;
+
+  /// No description provided for @wgNoPlace.
+  ///
+  /// In en, this message translates to:
+  /// **'Open Bayan and choose your place'**
+  String get wgNoPlace;
+
+  /// No description provided for @wgDone.
+  ///
+  /// In en, this message translates to:
+  /// **'Done for today'**
+  String get wgDone;
+
+  /// No description provided for @wgGo.
+  ///
+  /// In en, this message translates to:
+  /// **'{n} of {m}'**
+  String wgGo(int n, int m);
+
+  /// No description provided for @wgStreak.
+  ///
+  /// In en, this message translates to:
+  /// **'{n, plural, =1{1 day} other{{n} days}}'**
+  String wgStreak(int n);
+
+  /// No description provided for @rmAnchorAsk.
+  ///
+  /// In en, this message translates to:
+  /// **'Remind me at {a}'**
+  String rmAnchorAsk(String a);
+
+  /// No description provided for @prPrevDay.
+  ///
+  /// In en, this message translates to:
+  /// **'Previous day'**
+  String get prPrevDay;
+
+  /// No description provided for @prNextDay.
+  ///
+  /// In en, this message translates to:
+  /// **'Next day'**
+  String get prNextDay;
 }
 
 class _AppLocalizationsDelegate

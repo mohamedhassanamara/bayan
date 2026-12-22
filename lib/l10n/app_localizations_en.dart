@@ -609,7 +609,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get prayerAnchorTitle => 'Recite it in a prayer';
 
   @override
-  String get prayerAnchorHelp => 'We can remind you at that prayer.';
+  String get prayerAnchorHelp => 'Choose the prayer you will recite it in.';
 
   @override
   String get actionsTitle => 'One small act';
@@ -1810,7 +1810,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get tsHistoryEmptyBody =>
-      'Reach a target, or leave with a count in hand, and it is saved.';
+      'Start again or change the dhikr, and what you counted is kept here.';
 
   @override
   String tsTotal(int n) {
@@ -1831,7 +1831,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get adDaily => 'Every day';
 
   @override
-  String get adSituations => 'For a moment';
+  String get adSituations => 'When you need it';
 
   @override
   String get adFavourites => 'Favourites';
@@ -2229,4 +2229,70 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get off => 'Off';
+
+  @override
+  String get qbHere => 'Kaaba';
+
+  @override
+  String get adUndo => 'Take one back';
+
+  @override
+  String get adTapCount => 'Tap to count';
+
+  @override
+  String get adRead => 'Read';
+
+  @override
+  String get searchNone => 'Nothing found';
+
+  @override
+  String get nextToday => 'Today';
+
+  @override
+  String get tomorrow => 'Tomorrow';
+
+  @override
+  String get wgNext => 'Next prayer';
+
+  @override
+  String get wgGoal => 'Today\'s goal';
+
+  @override
+  String get wgNextDesc => 'The next prayer and its time';
+
+  @override
+  String get wgGoalDesc => 'Your lessons and reviews today';
+
+  @override
+  String get wgNoPlace => 'Open Bayan and choose your place';
+
+  @override
+  String get wgDone => 'Done for today';
+
+  @override
+  String wgGo(int n, int m) {
+    return '$n of $m';
+  }
+
+  @override
+  String wgStreak(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n days',
+      one: '1 day',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String rmAnchorAsk(String a) {
+    return 'Remind me at $a';
+  }
+
+  @override
+  String get prPrevDay => 'Previous day';
+
+  @override
+  String get prNextDay => 'Next day';
 }

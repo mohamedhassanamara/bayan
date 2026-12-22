@@ -4,14 +4,14 @@ import 'dart:io';
 
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:flutter_timezone/flutter_timezone.dart';
+import 'package:home_widget/home_widget.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:path/path.dart' as p;
 import 'package:path_provider/path_provider.dart';
 import 'package:timezone/data/latest_all.dart' as tzdata;
-import 'package:timezone/timezone.dart' as tz;
 
 import 'app.dart';
+import 'data/clock.dart';
 import 'data/db.dart';
 import 'data/progress.dart';
 import 'data/quran.dart';
@@ -20,7 +20,10 @@ import 'design/widgets.dart';
 import 'features/more/about_screen.dart' show registerLicences;
 import 'router.dart';
 import 'services/audio.dart';
+import 'services/background.dart';
 import 'services/feedback.dart';
+import 'services/home_widgets.dart';
+import 'services/reminders.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -29,18 +32,11 @@ Future<void> main() async {
   tzdata.initializeTimeZones();
   final results = await Future.wait<Object?>([
     loadQuran(), openData(), _audio(),
-    FlutterTimezone.getLocalTimezone().then<Object?>((z) => z.identifier, onError: (_) => null),
+    readPhoneZone(),
   ]);
   final (quran, guide) = results[0]! as (Quran, TajweedGuide);
   final data = results[1]! as OpenedData;
   final audio = results[2] as (BayanAudioHandler, String)?;
-  if (results[3] case final String zone) {
-    try {
-      tz.setLocalLocation(tz.getLocation(zone));
-    } on Exception {
-      // an unknown zone name: device local time still works
-    }
-  }
   runApp(ProviderScope(
     overrides: [
       quranProvider.overrideWithValue(quran),
@@ -101,9 +97,61 @@ class BayanApp extends ConsumerStatefulWidget {
 }
 
 class _BayanAppState extends ConsumerState<BayanApp> {
+  Timer? _widgets;
+  late final AppLifecycleListener _life;
+
+  @override
+  void dispose() {
+    _life.dispose();
+    _widgets?.cancel();
+    super.dispose();
+  }
+
+  /// Tabs are switched to; everything else opens over them, so Back works.
+  void _open(String route) {
+    final r = ref.read(routerProvider);
+    if (!ref.read(settingsProvider)(Prefs.onboarded)) return;
+    const tabs = {'/home', '/learn', '/read', '/garden', '/more'};
+    tabs.contains(route) ? r.go(route) : unawaited(r.push(route));
+  }
+
+  /// Plans again whenever something it depends on changes.
+  void _changed() {
+    ref.read(reminderServiceProvider.notifier).syncSoon();
+    _widgets?.cancel();
+    _widgets = Timer(const Duration(milliseconds: 1500), () => updateHomeWidgets(ref.read));
+  }
+
+  Future<void> _start() async {
+    final route = await ref.read(reminderServiceProvider.notifier).start(_open);
+    if (!mounted) return;
+    if (route != null) _open(route);
+    _changed();
+    unawaited(startBackground());
+    HomeWidget.widgetClicked.listen(_fromWidget, onError: (_) {});
+    try {
+      _fromWidget(await HomeWidget.initiallyLaunchedFromHomeWidget());
+    } on Exception {
+      // not opened from a widget
+    }
+  }
+
+  void _fromWidget(Uri? u) {
+    if (u != null && u.path.length > 1) _open(u.path);
+  }
+
   @override
   void initState() {
     super.initState();
+    _life = AppLifecycleListener(onResume: () async {
+      await readPhoneZone();
+      if (mounted) _changed();
+    });
+    ref
+      ..listenManual(settingsProvider, (_, _) => _changed())
+      ..listenManual(progressProvider, (_, _) => _changed())
+      ..listenManual(todayProvider, (_, _) => _changed());
+    WidgetsBinding.instance.addPostFrameCallback((_) => _start());
     ref.listenManual(settingsProvider, (_, s) {
       Feel.sounds = s(Prefs.sounds);
       Feel.haptics = s(Prefs.haptics);

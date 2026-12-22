@@ -1,4 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">بيان</string>
+    <string name="widget_prayer">الصلاة القادمة</string>
+    <string name="widget_goal">هدف اليوم</string>
+    <string name="widget_prayer_about">الصلاة القادمة ووقتها</string>
+    <string name="widget_goal_about">دروسك ومراجعاتك اليوم</string>
+    <string name="widget_none">افتح بيان واختر مكانك</string>
 </resources>

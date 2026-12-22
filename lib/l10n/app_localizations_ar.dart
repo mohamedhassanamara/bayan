@@ -619,7 +619,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get prayerAnchorTitle => 'اتلُها في صلاة';
 
   @override
-  String get prayerAnchorHelp => 'يمكننا تذكيرك عند تلك الصلاة.';
+  String get prayerAnchorHelp => 'اختر الصلاة التي ستقرؤها فيها.';
 
   @override
   String get actionsTitle => 'عمل صغير';
@@ -1820,7 +1820,8 @@ class AppLocalizationsAr extends AppLocalizations {
   String get tsHistoryEmpty => 'ستظهر هنا الأعداد التي أتممتها';
 
   @override
-  String get tsHistoryEmptyBody => 'أتمم عددا، أو اخرج أثناء العد، فيحفظ هنا.';
+  String get tsHistoryEmptyBody =>
+      'ابدأ من جديد أو غيّر الذكر، فيُحفظ ما عددته هنا.';
 
   @override
   String tsTotal(int n) {
@@ -2245,4 +2246,72 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get off => 'متوقف';
+
+  @override
+  String get qbHere => 'الكعبة';
+
+  @override
+  String get adUndo => 'أنقص واحدة';
+
+  @override
+  String get adTapCount => 'اضغط للعد';
+
+  @override
+  String get adRead => 'قرأته';
+
+  @override
+  String get searchNone => 'لا نتائج';
+
+  @override
+  String get nextToday => 'اليوم';
+
+  @override
+  String get tomorrow => 'غدا';
+
+  @override
+  String get wgNext => 'الصلاة القادمة';
+
+  @override
+  String get wgGoal => 'هدف اليوم';
+
+  @override
+  String get wgNextDesc => 'الصلاة القادمة ووقتها';
+
+  @override
+  String get wgGoalDesc => 'دروسك ومراجعاتك اليوم';
+
+  @override
+  String get wgNoPlace => 'افتح بيان واختر مكانك';
+
+  @override
+  String get wgDone => 'تم هدف اليوم';
+
+  @override
+  String wgGo(int n, int m) {
+    return '$n من $m';
+  }
+
+  @override
+  String wgStreak(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n يوما',
+      few: '$n أيام',
+      two: 'يومان',
+      one: 'يوم واحد',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String rmAnchorAsk(String a) {
+    return 'ذكّرني عند $a';
+  }
+
+  @override
+  String get prPrevDay => 'اليوم السابق';
+
+  @override
+  String get prNextDay => 'اليوم التالي';
 }

@@ -1,4 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Bayan</string>
+    <string name="widget_prayer">Next prayer</string>
+    <string name="widget_goal">Today\'s goal</string>
+    <string name="widget_prayer_about">The next prayer and its time</string>
+    <string name="widget_goal_about">Your lessons and reviews today</string>
+    <string name="widget_none">Open Bayan and choose your place</string>
 </resources>

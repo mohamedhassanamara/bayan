@@ -16,7 +16,7 @@ void main() {
   final p = sampleProgress(toDay(now));
   final screens = <String, Widget Function()>{
     'more': () => const MoreScreen(), 'settings': () => const SettingsScreen(), 'about': () => const AboutScreen(), 'place': () => const PlaceScreen(),
-    for (var i = 0; i < 5; i++) 'welcome$i': () => OnboardingScreen(initial: i),
+    for (var i = 0; i < 6; i++) 'welcome$i': () => OnboardingScreen(initial: i),
   };
   for (final s in screens.entries) {
     for (final l in Look.all) {

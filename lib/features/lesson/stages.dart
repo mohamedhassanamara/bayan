@@ -25,7 +25,10 @@ import '../../domain/srs.dart';
 import '../../domain/tajweed/tajweed.dart';
 import '../../services/audio.dart';
 import '../../services/feedback.dart';
+import '../../domain/reminders.dart';
+import '../../services/reminders.dart';
 import '../home/home_screen.dart' show clockText, prayerName;
+import '../reminders/reminders_screen.dart' show setReminders;
 import 'commentary_view.dart';
 import 'draft.dart';
 import 'word_sheets.dart';
@@ -850,6 +853,15 @@ class _LiveState extends ConsumerState<LiveStage> {
                 },
               ),
           ],
+        ),
+        AnimatedSize(
+          duration: context.motion(Motion.base), curve: Motion.curve, alignment: Alignment.topCenter,
+          child: d.prayer == null || !view.real
+              ? const SizedBox(width: double.infinity)
+              : Padding(
+                  padding: const EdgeInsets.only(top: 14),
+                  child: RowGroup(children: [SwitchRow(title: l.rmAnchorAsk(prayerName(l, PrayerId.values.byName(d.prayer!))), value: ref.watch(reminderConfigProvider).on(ReminderKind.anchor), onChanged: (v) => setReminders(ref, {'anchor.on': v}))]),
+                ),
         ),
         SectionTitle(l.actionsTitle, trailing: card?.action != null ? Text(l.suggestionTag, style: context.t.bodySmall) : null),
         RowGroup(

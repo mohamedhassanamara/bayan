@@ -2,12 +2,14 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
+import 'data/daily.dart';
 import 'data/quran.dart';
 import 'data/settings.dart';
 import 'design/tokens.dart';
 import 'domain/srs.dart';
 import 'domain/tajweed/tajweed.dart';
 import 'features/academy/academy_screen.dart';
+import 'features/adhkar/adhkar_screen.dart';
 import 'features/dev/dev_screen.dart';
 import 'features/dev/gallery.dart';
 import 'features/garden/garden_screen.dart';
@@ -23,10 +25,15 @@ import 'features/not_found.dart';
 import 'features/onboarding/onboarding_screen.dart';
 import 'features/placement/placement_screen.dart';
 import 'features/prayer/place.dart';
+import 'features/prayer/prayer_screen.dart';
+import 'features/prayer/prayer_settings.dart';
+import 'features/prayer/qibla_screen.dart';
 import 'features/reader/read_tab.dart';
 import 'features/reader/reader_screen.dart';
+import 'features/reminders/reminders_screen.dart';
 import 'features/review/review_screen.dart';
 import 'features/shell.dart';
+import 'features/tasbih/tasbih_screen.dart';
 
 final rootKey = GlobalKey<NavigatorState>();
 
@@ -77,6 +84,15 @@ final routerProvider = Provider<GoRouter>((ref) {
       GoRoute(path: '/academy/:c', builder: (_, s) => switch (TajweedCategory.values.asNameMap()[s.pathParameters['c']]) { final c? => CategoryScreen(category: c), _ => const NotFoundScreen() }),
       GoRoute(path: '/welcome', builder: (_, _) => const OnboardingScreen()),
       GoRoute(path: '/prayer/place', builder: (_, _) => const PlaceScreen()),
+      GoRoute(path: '/prayer', builder: (_, _) => const PrayerScreen()),
+      GoRoute(path: '/prayer/month', builder: (_, _) => const MonthScreen()),
+      GoRoute(path: '/prayer/settings', builder: (_, _) => const PrayerSettingsScreen()),
+      GoRoute(path: '/qibla', builder: (_, _) => const QiblaScreen()),
+      GoRoute(path: '/tasbih', pageBuilder: (_, s) => risePage(s, const TasbihScreen())),
+      GoRoute(path: '/adhkar', builder: (_, _) => const AdhkarScreen()),
+      GoRoute(path: '/adhkar/:c', builder: (_, s) => switch (s.pathParameters['c']!) { final c when c == 'favourites' || duaCategories.contains(c) => AdhkarListScreen(category: c), _ => const NotFoundScreen() }),
+      GoRoute(path: '/reminders', builder: (_, _) => const RemindersScreen()),
+      GoRoute(path: '/reminders/test', builder: (_, _) => const ReminderTestScreen()),
       GoRoute(path: '/settings', builder: (_, _) => const SettingsScreen()),
       GoRoute(path: '/about', builder: (_, _) => const AboutScreen()),
       GoRoute(path: '/dev', builder: (_, _) => const DevScreen()),
