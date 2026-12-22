@@ -363,5 +363,25 @@
  "15.vocab2.5bf156e156e3b2cf": {
   "verdict": "supported",
   "id": "B1"
+ },
+ "4.note.68c87bd43c51d22e": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "6.note.-38233d59ff5aaa13": {
+  "verdict": "supported",
+  "id": "K4"
+ },
+ "11.vocab0.5909202ec25b34e7": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "14.reflection.-4301bd50c6947e8d": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "14.vocab2.0bad8028ead870d9": {
+  "verdict": "supported",
+  "id": "B3"
  }
 }

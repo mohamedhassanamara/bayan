@@ -9,8 +9,8 @@
    ]
   },
   "note": {
-   "en": "The verse opens with a word that usually means \"no\", yet it is an oath. One early explanation is that the \"no\" answers those who denied, and then the oath begins.",
-   "ar": "في أول الآية حرف \"لا\" ومعناها مع ذلك القسم. ومما قيل: إن \"لا\" رد على المنكرين، ثم ابتدأ القسم بعدها.",
+   "en": "The verse opens with a word that usually means \"no\", yet it is an oath. One early explanation is that the \"no\" is a reply to them, and then the oath begins.",
+   "ar": "في أول الآية حرف \"لا\" ومعناها مع ذلك القسم. ومما قيل: إن \"لا\" رد عليهم، ثم ابتدأ القسم بعدها.",
    "src": [
     "B2",
     "K3"
@@ -39,7 +39,7 @@
    {
     "w": 3,
     "en": "the city, here Makkah",
-    "ar": "البلد: المراد مكة",
+    "ar": "البلد: المدينة، والمراد هنا مكة",
     "src": [
      "M1",
      "B2"
@@ -49,20 +49,19 @@
  },
  "2": {
   "theme": {
-   "en": "The Prophet is told that what he does in this city is lawful for him. This is explained as permission to fight there when Makkah was opened to him.",
-   "ar": "يخاطب الله نبيه بأن ما يصنعه في هذا البلد حلال له، وفسر ذلك بالإذن له في القتال فيه عند فتح مكة.",
+   "en": "Many explained that what the Prophet does in this city is lawful for him, meaning permission to fight there when Makkah would be opened to him. Another explanation is that he is living in it.",
+   "ar": "فسر كثيرون الآية بأن ما يصنعه النبي في هذا البلد حلال له، أي الإذن له في القتال فيه عند فتح مكة. وقيل: المعنى أنه مقيم فيه.",
    "src": [
-    "M1",
     "K1",
-    "B3"
+    "B3",
+    "N1"
    ]
   },
   "note": {
-   "en": "The permission was for him alone, for a short part of one day. Makkah remains sacred until the Day of Resurrection.",
-   "ar": "كان الإذن له وحده ساعة من نهار، ومكة حرام بحرمة الله إلى يوم القيامة.",
+   "en": "Al-Baghawi explains that swearing by Makkah shows its great worth and its sanctity. Then comes a promise to the Prophet that the city will be opened at his hand.",
+   "ar": "يبين البغوي أن القسم بمكة يدل على عظيم قدرها مع حرمتها، ثم جاء وعد من الله لنبيه بأن يفتحها على يده.",
    "src": [
-    "B2",
-    "K4"
+    "B3"
    ]
   },
   "reflection": {
@@ -73,8 +72,8 @@
   "vocab": [
    {
     "w": 1,
-    "en": "lawful, free to act",
-    "ar": "حل: حلال",
+    "en": "lawful, as explained here",
+    "ar": "حل: حلال، على هذا التفسير",
     "src": [
      "B1",
      "T1"
@@ -137,6 +136,7 @@
    "ar": "جاء القسم على هذا المعنى: خلق الإنسان في تعب ومشقة، يعاني شدائد الدنيا ويعالج أمورها.",
    "src": [
     "M1",
+    "T2",
     "T19"
    ]
   },
@@ -170,8 +170,8 @@
    },
    {
     "w": 4,
-    "en": "hardship, toil",
-    "ar": "كبد: شدة ومشقة",
+    "en": "here hardship, toil",
+    "ar": "كبد: المراد هنا شدة ومشقة",
     "src": [
      "M1",
      "B8"
@@ -182,7 +182,7 @@
  "5": {
   "theme": {
    "en": "Does a person think, in sin or in wealth, that no one has power over him, not even his Lord who created him?",
-   "ar": "أيظن الإنسان، في معصيته أو بما جمع من مال، أن أحدا لا يقدر عليه، ولو كان ربه الذي خلقه؟",
+   "ar": "أيظن الإنسان، في معصيته أو بما جمع من مال، أن أحدا لا يقدر عليه، ولا حتى ربه الذي خلقه؟",
    "src": [
     "M1",
     "N1"
@@ -231,8 +231,8 @@
    ]
   },
   "note": {
-   "en": "His word for spending is \"destroyed\". Al-Sa'di explains that money spent on desires and sins brings no benefit back, while money spent on good for Allah's sake is a trade that multiplies.",
-   "ar": "عبر عن الإنفاق بالإهلاك. ويوضح السعدي أن ما ينفق في الشهوات والمعاصي لا ينتفع به صاحبه، أما ما ينفق في الخير لمرضاة الله فتجارة رابحة مضاعفة.",
+   "en": "The verse calls this spending \"destroying\". Al-Sa'di explains that money spent on desires and sins brings no benefit back, while money spent on good for Allah's sake is a trade that multiplies.",
+   "ar": "عبرت الآية عن الإنفاق بالإهلاك. ويوضح السعدي أن ما ينفق في الشهوات والمعاصي لا ينتفع به صاحبه، أما ما ينفق في الخير لمرضاة الله فتجارة رابحة مضاعفة.",
    "src": [
     "S2"
    ]
@@ -289,11 +289,6 @@
    "en": "Nobody noticed a good thing you did, but Allah saw it. What does that mean to you?",
    "ar": "عملت خيرا لم ينتبه إليه أحد، لكن الله رآه. ماذا يعني لك ذلك؟",
    "from": "note"
-  },
-  "action": {
-   "en": "Look over one recent expense and thank Allah for what it brought you.",
-   "ar": "راجع شيئا أنفقت فيه مالك مؤخرا، واحمد الله على ما جاءك منه من نفع.",
-   "from": "theme"
   },
   "vocab": [
    {
@@ -370,7 +365,7 @@
   },
   "reflection": {
    "en": "Whose kind words have stayed with you for a long time?",
-   "ar": "كلمات من ما زالت طيبة في ذاكرتك منذ زمن؟",
+   "ar": "من الذي بقيت كلماته الطيبة في ذاكرتك زمنا طويلا؟",
    "from": "theme"
   },
   "action": {
@@ -477,11 +472,6 @@
   "reflection": {
    "en": "Which good deed feels like an uphill climb to you, and what would the first step be?",
    "ar": "أي عمل صالح تشعر أنه صعود شاق؟ وما أول خطوة فيه؟",
-   "from": "note"
-  },
-  "action": {
-   "en": "Choose a good deed you find hard, and do only its first small part.",
-   "ar": "اختر عملا صالحا يثقل عليك، وابدأ بجزء صغير منه فقط.",
    "from": "note"
   },
   "vocab": [
@@ -600,8 +590,8 @@
    ]
   },
   "note": {
-   "en": "The timing matters in this verse. Ibrahim an-Nakha'i described it as a day when food is precious, and the food goes to those in greatest need.",
-   "ar": "للوقت شأن في هذه الآية. وصفه إبراهيم النخعي بأنه يوم الطعام فيه عزيز، ويكون الإطعام فيه لأشد الناس حاجة.",
+   "en": "The timing matters in this verse. Ibrahim an-Nakha'i described it as a day when food is scarce and precious, and the food goes to those in greatest need.",
+   "ar": "للوقت شأن في هذه الآية. وصفه إبراهيم النخعي بأنه يوم الطعام فيه عزيز نادر، ويكون الإطعام فيه لأشد الناس حاجة.",
    "src": [
     "K2",
     "S1"
@@ -717,11 +707,11 @@
   "vocab": [
    {
     "w": 1,
-    "en": "a very poor person",
-    "ar": "مسكينا: فقيرا",
+    "en": "a poor person in need",
+    "ar": "مسكينا: فقيرا محتاجا",
     "src": [
      "M1",
-     "K1"
+     "S1"
     ]
    },
    {
@@ -849,8 +839,8 @@
    ]
   },
   "note": {
-   "en": "Al-Sa'di describes them by what was left behind: they did not believe in Allah, did not do good, and did not show mercy to His servants.",
-   "ar": "يصفهم السعدي بما نبذوه: لم يؤمنوا بالله، ولا عملوا صالحا، ولا رحموا عباد الله.",
+   "en": "Al-Sa'di describes them by what they cast behind their backs: they did not believe in Allah, did not do good, and did not show mercy to His servants.",
+   "ar": "يصفهم السعدي بما نبذوه وراء ظهورهم: لم يؤمنوا بالله، ولا عملوا صالحا، ولا رحموا عباد الله.",
    "src": [
     "S1"
    ]
@@ -898,8 +888,8 @@
    ]
   },
   "reflection": {
-   "en": "The surah showed a way up through freeing, feeding and mercy. Which of these is within your reach?",
-   "ar": "دلت السورة على طريق الصعود: العتق والإطعام والرحمة. أيها أقرب إلى يدك؟",
+   "en": "The surah showed a way up: faith, freeing, feeding, patience and mercy. Which of these could you begin with now?",
+   "ar": "دلت السورة على طريق الصعود: الإيمان والعتق والإطعام والصبر والرحمة. بأيها تستطيع أن تبدأ الآن؟",
    "from": "theme"
   },
   "prayer": {
@@ -910,8 +900,8 @@
   "vocab": [
    {
     "w": 1,
-    "en": "fire",
-    "ar": "نار: المراد نار جهنم",
+    "en": "a fire, here Hell",
+    "ar": "نار: لهب محرق، والمراد هنا جهنم",
     "src": [
      "M1",
      "T2"

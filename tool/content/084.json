@@ -45,21 +45,16 @@
    ]
   },
   "note": {
-   "en": "The word used here is from listening. At-Tabari notes that in Arabic, to \"hear\" someone can also mean to obey them.",
+   "en": "The word used here is from listening. Al-Tabari notes that in Arabic, to \"hear\" someone can also mean to obey them.",
    "ar": "أصل \"أذنت\" من الأذن، وهو الاستماع. ويذكر الطبري أن العرب تقول: سمع له، بمعنى أطاعه.",
    "src": [
     "B1",
     "T9"
    ]
   },
-  "reflection": {
-   "en": "Where in your life is there a small gap between hearing what is right and doing it?",
-   "ar": "أين تجد في حياتك مسافة صغيرة بين سماع الحق والعمل به؟",
-   "from": "note"
-  },
   "prayer": {
-   "en": "As you say \"sami'a Allahu liman hamidah\", think of the sky listening to its Lord.",
-   "ar": "حين تقول \"سمع الله لمن حمده\" تذكر السماء وهي تستمع لربها.",
+   "en": "Let your bowing be a moment of willing obedience to your Lord, as the sky obeys Him.",
+   "ar": "اجعل ركوعك لحظة انقياد لربك، كما تنقاد له السماء.",
    "from": "theme"
   },
   "vocab": [
@@ -85,7 +80,7 @@
  },
  "3": {
   "theme": {
-   "en": "The earth will be spread out and widened, and its mountains levelled.",
+   "en": "On that Day the earth will be spread out and widened, and its mountains levelled.",
    "ar": "تبسط الأرض يوم القيامة وتوسع، وتدك جبالها.",
    "src": [
     "N2",
@@ -169,8 +164,9 @@
    "en": "Like the sky, the earth listens to its Lord and yields to His command, as it rightly should.",
    "ar": "كما انقادت السماء، تستمع الأرض لربها وتنقاد لأمره، وحق لها ذلك.",
    "src": [
-    "N2",
-    "T8"
+    "M1",
+    "N1",
+    "N2"
    ]
   },
   "note": {
@@ -297,19 +293,11 @@
    ]
   },
   "note": {
-   "en": "The Prophet, peace be upon him, was asked what the easy reckoning is. He said that a person's record is looked at and he is pardoned.",
-   "ar": "سئل النبي صلى الله عليه وسلم عن الحساب اليسير، فقال: أن ينظر في كتابه فيتجاوز له عنه.",
+   "en": "Ibn Kathir explains \"easy\" as without difficulty: he is not questioned closely about every detail of his deeds. They are shown to him, and he is not taken to task for them.",
+   "ar": "يفسر ابن كثير اليسير بأنه سهل بلا تعسير، فلا يحقق عليه في جميع دقائق أعماله. وإنما تعرض عليه دون مؤاخذة بها.",
    "src": [
-    "T4",
-    "T5",
-    "K5"
-   ]
-  },
-  "similar": {
-   "en": "Al-Sa'di describes Allah reminding the servant of his sins, then telling him that He covered them in this world and covers them for him today.",
-   "ar": "يذكر السعدي أن الله يقرر عبده بذنوبه، ثم يخبره أنه سترها عليه في الدنيا ويسترها له اليوم.",
-   "src": [
-    "S1"
+    "K1",
+    "M1"
    ]
   },
   "reflection": {
@@ -392,7 +380,7 @@
    ]
   },
   "note": {
-   "en": "At-Tabari uses this to explain why the Quran sometimes mentions the left hand and sometimes the back: both describe the same scene.",
+   "en": "Al-Tabari uses this to explain why the Quran sometimes mentions the left hand and sometimes the back: both describe the same scene.",
    "ar": "يوضح الطبري بهذا لماذا يذكر القرآن أحيانا الأخذ بالشمال وأحيانا من وراء الظهر، فكلاهما وصف لحال واحدة.",
    "src": [
     "T1"
@@ -472,8 +460,8 @@
    ]
   },
   "note": {
-   "en": "Another recitation gives the meaning that he is made to enter it, again and again.",
-   "ar": "وفي قراءة أخرى يكون المعنى أنه يدخل فيها إدخالا بعد إدخال.",
+   "en": "Another recitation gives the meaning that Allah makes him enter it, again and again.",
+   "ar": "وفي قراءة أخرى يكون المعنى أن الله يصليه إياها مرة بعد مرة.",
    "src": [
     "T1",
     "B2"
@@ -507,7 +495,7 @@
  },
  "13": {
   "theme": {
-   "en": "In this world he was happy among his people with his disbelief and sins, not thinking of the outcome.",
+   "en": "In this world he was happy among his family with his disbelief and sins, not thinking of the outcome.",
    "ar": "كان في الدنيا فرحا بين أهله بما هو عليه من الكفر والمعاصي، لا يفكر في العواقب.",
    "src": [
     "M1",
@@ -515,8 +503,8 @@
    ]
   },
   "note": {
-   "en": "The same word for joy appears for both groups. His was a short joy followed by long sorrow, while the other's comes after being saved.",
-   "ar": "تكرر لفظ السرور مع الفريقين: فهذا فرح يسير أعقبه حزن طويل، وذاك سرور بعد النجاة.",
+   "en": "The thought of being raised again did not cross his mind. Ibn Kathir says this small joy was followed by long sorrow.",
+   "ar": "لم يكن البعث يخطر على باله. ويقول ابن كثير إن هذا الفرح اليسير أعقبه حزن طويل.",
    "src": [
     "K1",
     "S1"
@@ -538,7 +526,7 @@
    ]
   },
   "note": {
-   "en": "At-Tabari connects this belief to how he lived: he did not hope for reward or fear punishment, so he did not care which sins he committed.",
+   "en": "Al-Tabari connects this belief to how he lived: he did not hope for reward or fear punishment, so he did not care which sins he committed.",
    "ar": "يربط الطبري هذا الظن بحياته: لم يكن يرجو ثوابا ولا يخشى عقابا، فلم يبال بما ارتكب من الآثام.",
    "src": [
     "T1"
@@ -580,8 +568,8 @@
    ]
   },
   "note": {
-   "en": "Allah's sight covered him from the day he was created until he was raised, including what he did and where he would end up.",
-   "ar": "شمله بصر الله من يوم خلقه إلى أن بعثه، بما كان يعمل وبما يصير إليه أمره.",
+   "en": "Allah saw him from the day he was created until he was raised, knowing what he did and where he would end up.",
+   "ar": "كان الله بصيرا به من يوم خلقه إلى أن بعثه، عالما بما كان يعمل وبما يصير إليه أمره.",
    "src": [
     "B1",
     "T4"
@@ -596,10 +584,10 @@
    {
     "w": 5,
     "en": "all-seeing, fully aware",
-    "ar": "بصيرا: عليما خبيرا",
+    "ar": "بصيرا: مبصرا، عليما خبيرا",
     "src": [
      "K1",
-     "E2"
+     "M1"
     ]
    }
   ]
@@ -635,8 +623,8 @@
   "vocab": [
    {
     "w": 2,
-    "en": "the red glow after sunset",
-    "ar": "الشفق: حمرة الأفق بعد الغروب",
+    "en": "by the twilight; here, the red glow after sunset",
+    "ar": "بالشفق: المراد هنا حمرة الأفق بعد الغروب",
     "src": [
      "M1",
      "B3"
@@ -646,8 +634,8 @@
  },
  "17": {
   "theme": {
-   "en": "He swears by the night and all that it gathers in, creatures that were spread out during the day.",
-   "ar": "ويقسم بالليل وما يجمعه من الدواب التي كانت منتشرة في النهار.",
+   "en": "He swears by the night and what it gathers in, such as the creatures that were spread out during the day.",
+   "ar": "ويقسم بالليل وما يجمعه، كالدواب التي كانت منتشرة في النهار.",
    "src": [
     "M1",
     "B2"
@@ -667,7 +655,7 @@
   },
   "action": {
    "en": "Check that someone in your family has all they need before they sleep.",
-   "ar": "اطمئن قبل النوم على أحد أفراد أسرتك.",
+   "ar": "اطمئن قبل النوم على أحد أفراد أسرتك، وأن لديه ما يحتاج إليه.",
    "from": "note"
   },
   "vocab": [
@@ -692,10 +680,11 @@
    ]
   },
   "note": {
-   "en": "The word for the full moon is from the same root as the word in the previous verse, a root about gathering.",
+   "en": "The word used here for the moon becoming full is from the same root as the word in the previous verse, a root about gathering.",
    "ar": "كلمة \"اتسق\" من الوسق، وهو الجمع، فهي من أصل كلمة \"وسق\" في الآية السابقة.",
    "src": [
-    "B2"
+    "B2",
+    "B1"
    ]
   },
   "reflection": {
@@ -717,16 +706,17 @@
  },
  "19": {
   "theme": {
-   "en": "This is what the oaths affirm: people will pass through one state after another, from the first drop to life, death and resurrection.",
-   "ar": "هذا جواب القسم: يمر الناس بحال بعد حال، من النطفة إلى الحياة، ثم الموت، ثم البعث.",
+   "en": "This is what the oaths affirm: people will pass through one state after another. One explanation is from the first drop to life, death and resurrection; another is the changing states of the Day of Judgment.",
+   "ar": "هذا جواب القسم: يمر الناس بحال بعد حال. ومما قيل في ذلك: من النطفة إلى الحياة ثم الموت ثم البعث، وقيل: هي أحوال تتقلب بهم في موقف القيامة.",
    "src": [
+    "S1",
     "M1",
-    "N1"
+    "B5"
    ]
   },
   "note": {
-   "en": "Al-Sa'di sees in these changing stages a sign that Allah alone is the One who directs His servants, with wisdom and mercy.",
-   "ar": "يرى السعدي في تبدل هذه الأحوال دليلا على أن الله وحده يدبر عباده بحكمته ورحمته.",
+   "en": "Al-Sa'di sees in these changing stages a sign that Allah alone is the One to be worshipped, who directs His servants with wisdom and mercy.",
+   "ar": "يرى السعدي في تبدل هذه الأحوال دليلا على أن الله وحده هو المعبود، المدبر لعباده بحكمته ورحمته.",
    "src": [
     "S1"
    ]
@@ -746,7 +736,7 @@
   },
   "action": {
    "en": "Visit or call someone at a very different stage of life from yours.",
-   "ar": "زر أو اتصل بشخص في مرحلة من العمر تختلف كثيرا عن مرحلتك.",
+   "ar": "زر شخصا في مرحلة من العمر تختلف كثيرا عن مرحلتك، أو اتصل به.",
    "from": "theme"
   },
   "vocab": [
@@ -818,13 +808,6 @@
    "src": [
     "T2",
     "B1"
-   ]
-  },
-  "similar": {
-   "en": "A man who prayed behind the Prophet, peace be upon him, reported prostrating with him in this surah, and said he would keep doing so until he met him.",
-   "ar": "نقل عمن صلى خلف النبي صلى الله عليه وسلم أنه سجد بها خلفه، وقال إنه لا يزال يسجد فيها حتى يلقاه.",
-   "src": [
-    "B2"
    ]
   },
   "reflection": {
@@ -946,8 +929,8 @@
    ]
   },
   "prayer": {
-   "en": "Continue to the next verse without stopping long, and ask Allah to make you one of those it describes.",
-   "ar": "انتقل إلى الآية التالية دون وقفة طويلة، واسأل الله أن يجعلك ممن وصفتهم.",
+   "en": "Ask Allah for safety from His punishment, and to be among those the next verse describes.",
+   "ar": "اسأل الله السلامة من عذابه، وأن يجعلك ممن تصفهم الآية التالية.",
    "from": "theme"
   },
   "vocab": [
@@ -981,8 +964,8 @@
    ]
   },
   "note": {
-   "en": "Faith is of the heart and good deeds are of the limbs. At-Tabari includes those among the deniers who repented and believed.",
-   "ar": "الإيمان بالقلوب والعمل الصالح بالجوارح. ويدخل الطبري في الآية من تاب من المكذبين وآمن.",
+   "en": "Ibn Kathir explains: they believed with their hearts and did good deeds with their limbs. Al-Tabari includes those among the deniers who repented and believed.",
+   "ar": "يفسرها ابن كثير: آمنوا بقلوبهم، وعملوا الصالحات بجوارحهم. ويدخل الطبري في الآية من تاب من المكذبين وآمن.",
    "src": [
     "K1",
     "T1"
@@ -991,11 +974,6 @@
   "reflection": {
    "en": "Which good deed would you like to make a lasting habit?",
    "ar": "أي عمل صالح تحب أن يصير عادة دائمة عندك؟",
-   "from": "theme"
-  },
-  "action": {
-   "en": "Pick a small good deed you can keep up, and start with it.",
-   "ar": "اختر عملا صالحا صغيرا تستطيع المداومة عليه، وابدأ به.",
    "from": "theme"
   },
   "vocab": [

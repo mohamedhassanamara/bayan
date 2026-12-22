@@ -715,5 +715,107 @@
  "36.vocab1.-63ab6cd157f4bf1e": {
   "verdict": "supported",
   "id": "B1"
+ },
+ "5.theme.619591ea18039458": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "5.note.0ea79206ca1b9489": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "7.note.382b440db0a7a1bc": {
+  "verdict": "supported",
+  "id": "B8"
+ },
+ "10.theme.-52f15db99d6790ad": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "14.note.-bd658c808d73e9d": {
+  "verdict": "supported",
+  "id": "K4"
+ },
+ "14.reflection.-2bb6c88779da453a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "14.action.-1481d57f53e2bd2e": {
+  "verdict": "misleading",
+  "id": "",
+  "why": "The note is about sin piled upon sin, so the habit will be read as a sin; \"starting small\" and \"شيئا فشيئا\" (gradually) can suggest that a sin may be left bit by bit. The two phrases also differ. Fix: EN \"If a habit weighs on your heart, ask Allah's help to leave it, and take the first step.\" AR \"إن كانت هناك عادة تثقل قلبك، فاستعن بالله على تركها، وابدأ بالخطوة الأولى.\""
+ },
+ "14.prayer.-33c91b2d3e052c51": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "14.vocab7.-4ab2cbfa2bd10bf3": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "15.theme.-54948dc885937c7c": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "15.note.-4f25626573d0e06": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "20.action.5fae1ae43a5f2864": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "21.reflection.-2e3d30b3fe864ccb": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "21.vocab1.07f0ac9fce4908ab": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "22.vocab3.-6e20dd0a21788134": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "26.theme.-38693a83cc496f32": {
+  "verdict": "supported",
+  "id": "B5"
+ },
+ "26.note.-69af58b7612c9ca1": {
+  "verdict": "supported",
+  "id": "B6"
+ },
+ "26.reflection.020aba66a539262c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "30.action.-18cacd812348352c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "33.reflection.4448849f5bd7a4f3": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "35.note.-70edb6bfd4e1144b": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "14.action.-80132b7f22983ed": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "20.theme.-3b85126635b6b613": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "33.note.-716d97ec275889ab": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "35.theme.-2e8e6b0ceeeae8e2": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "Both parts are in M1 and N1, but the object of the looking is disputed and the card gives the bliss as settled. B1 and T1 say they look at the disbelievers in the Fire. Unless another field of this card already says so, attribute it. Fix EN: 'On adorned couches they look. One explanation: at the bliss Allah has given them, and among the greatest of it is looking at His noble Face. Another: at the disbelievers in the Fire.' AR: 'على السرر المزينة ينظرون. قيل: إلى ما أعطاهم الله من النعيم، ومن أعظمه النظر إلى وجهه الكريم. وقيل: إلى الكفار وهم في النار.' Add B1 or T1 to the cites."
  }
 }

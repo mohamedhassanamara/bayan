@@ -9,7 +9,7 @@
    ]
   },
   "note": {
-   "en": "The Prophet is asked, \"Have you not seen?\" One explanation is that this means seeing with the eye of the heart.",
+   "en": "The Prophet, peace be upon him, is asked, \"Have you not seen?\" One explanation is that this means seeing with the eye of the heart.",
    "ar": "السؤال للنبي صلى الله عليه وسلم عن الرؤية، ومما قيل: إن المراد النظر بعين القلب.",
    "src": [
     "T3"
@@ -37,8 +37,8 @@
    },
    {
     "w": 5,
-    "en": "the companions of, the people with",
-    "ar": "أصحاب: أبرهة وجيشه",
+    "en": "the companions of; here, the people who came with the elephant",
+    "ar": "أصحاب: رفقاء، والمراد هنا القوم الذين جاؤوا بالفيل",
     "src": [
      "M1",
      "N1"
@@ -153,8 +153,8 @@
    ]
   },
   "reflection": {
-   "en": "What small thing have you seen make a very large difference?",
-   "ar": "أي شيء صغير رأيت له أثرا كبيرا جدا؟",
+   "en": "What ordinary thing around you reminds you that everything is under Allah's command?",
+   "ar": "أي شيء مألوف حولك يذكرك بأن كل شيء تحت أمر الله؟",
    "from": "theme"
   },
   "vocab": [
@@ -173,7 +173,8 @@
     "ar": "سجيل: طين متحجر، ونقلت فيه أقوال أخرى",
     "src": [
      "M1",
-     "T5"
+     "T5",
+     "T14"
     ]
    }
   ]
@@ -181,15 +182,15 @@
  "5": {
   "theme": {
    "en": "Allah left them like dry crop leaves that animals have eaten and trampled.",
-   "ar": "جعلهم الله كأوراق الزرع التي أكلتها الدواب وداستها.",
+   "ar": "جعلهم الله كأوراق الزرع اليابسة التي أكلتها الدواب وداستها.",
    "src": [
     "M1",
     "N1"
    ]
   },
   "note": {
-   "en": "This happened in the year the Prophet was born, and it became one of the early signs that came before his message.",
-   "ar": "وقع ذلك في السنة التي ولد فيها النبي صلى الله عليه وسلم، فكان من العلامات التي سبقت دعوته.",
+   "en": "One commentator says that this was the year the Prophet, peace be upon him, was born, and counts it among the early signs that came before his message.",
+   "ar": "ذكر بعض المفسرين أن تلك السنة هي التي ولد فيها النبي صلى الله عليه وسلم، وعد ذلك من العلامات التي سبقت دعوته.",
    "src": [
     "S1"
    ]
@@ -207,11 +208,12 @@
   "vocab": [
    {
     "w": 1,
-    "en": "like crop leaves",
-    "ar": "كعصف: كورق الزرع",
+    "en": "here, like crop leaves; also explained as straw or husks",
+    "ar": "كعصف: كورق الزرع هنا، وفسر أيضا بالتبن وبقشر الحب",
     "src": [
      "M1",
-     "K5"
+     "K1",
+     "K4"
     ]
    },
    {

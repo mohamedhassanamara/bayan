@@ -54,11 +54,6 @@
     "S1"
    ]
   },
-  "reflection": {
-   "en": "What became clear to you only after some time had passed?",
-   "ar": "ما الأمر الذي لم يتضح لك إلا بعد مرور الوقت؟",
-   "from": "theme"
-  },
   "action": {
    "en": "Look at one ordinary thing in full daylight for a minute: a leaf, a face, the sky.",
    "ar": "تأمل شيئا مألوفا في ضوء النهار دقيقة: ورقة شجر أو وجها أو السماء.",
@@ -133,8 +128,8 @@
    ]
   },
   "note": {
-   "en": "The oaths were by opposites, night and day, male and female. What they affirm is a pair of opposites too: those who do good and those who do evil.",
-   "ar": "كان القسم بأشياء متقابلة: الليل والنهار، والذكر والأنثى، فجاء المقسم عليه متقابلا أيضا: فاعل خير وفاعل شر.",
+   "en": "The oaths were by opposites, such as night and day. What they affirm is a pair of opposites too: those who do good and those who do evil.",
+   "ar": "كان القسم بأشياء متضادة كالليل والنهار، فجاء المقسم عليه متضادا أيضا: فاعل خير وفاعل شر.",
    "src": [
     "K1"
    ]
@@ -180,7 +175,7 @@
    ]
   },
   "note": {
-   "en": "One passage takes giving broadly: wealth given in zakah and charity, and also worship with the body, such as prayer and fasting.",
+   "en": "One commentary takes giving broadly: wealth given in zakah and charity, and also worship with the body, such as prayer and fasting.",
    "ar": "في أحد التفاسير أن العطاء هنا واسع: يشمل المال في الزكاة والصدقة، ويشمل عبادات البدن كالصلاة والصوم.",
    "src": [
     "S1"
@@ -280,15 +275,6 @@
    "ar": "قال بعض السلف: من ثواب الحسنة الحسنة بعدها. وقيل: المراد باليسرى الجنة.",
    "src": [
     "K2"
-   ]
-  },
-  "similar": {
-   "en": "Asked why anyone should work if all is decreed, the Prophet, peace be upon him, said: \"Work, for each is made ready for what he was created for.\" Then he recited these verses.",
-   "ar": "لما سئل النبي صلى الله عليه وسلم عن فائدة العمل مع أن الأمر مقدر، قال: \"اعملوا فكل ميسر لما خلق له\"، ثم قرأ هذه الآيات.",
-   "src": [
-    "K4",
-    "K6",
-    "K7"
    ]
   },
   "reflection": {
@@ -417,11 +403,11 @@
  },
  "10": {
   "theme": {
-   "en": "For such a person, evil deeds become easy, and doing good becomes hard.",
-   "ar": "من كان كذلك يسهل عليه عمل الشر ويعسر عليه فعل الخير.",
+   "en": "Allah will make evil deeds easy for such a person and doing good hard, as a recompense for intending evil.",
+   "ar": "من كان كذلك ييسر الله له عمل الشر ويعسر عليه فعل الخير، جزاء على قصده الشر.",
    "src": [
     "M1",
-    "S1"
+    "K1"
    ]
   },
   "note": {
@@ -550,8 +536,8 @@
   "vocab": [
    {
     "w": 2,
-    "en": "guidance, making the truth clear",
-    "ar": "الهدى: بيان الحق",
+    "en": "guidance, here making the truth clear",
+    "ar": "الهدى: الإرشاد، والمراد هنا بيان الحق",
     "src": [
      "B1",
      "T2"
@@ -669,8 +655,8 @@
    ]
   },
   "note": {
-   "en": "Ibn Kathir explains this as entering it in such a way that it surrounds a person from every side.",
-   "ar": "فسر ابن كثير ذلك بأنه دخول تحيط فيه النار بصاحبها من جميع جوانبه.",
+   "en": "One explanation is that this means entering it in such a way that it surrounds a person from every side.",
+   "ar": "مما قيل في معناها: المراد دخول تحيط فيه النار بصاحبها من جميع جوانبه.",
    "src": [
     "K1"
    ]
@@ -698,8 +684,9 @@
    {
     "w": 3,
     "en": "the most wretched",
-    "ar": "الأشقى: شديد الشقاء",
+    "ar": "الأشقى: الأشد شقاء",
     "src": [
+     "E1",
      "N1"
     ]
    }
@@ -719,13 +706,6 @@
    "ar": "اجتمع هنا أمران: تكذيب بالقلب، وإعراض عن العمل بالجوارح.",
    "src": [
     "K1"
-   ]
-  },
-  "similar": {
-   "en": "The Prophet, peace be upon him, said that whoever obeys him enters Paradise, and whoever disobeys him has refused.",
-   "ar": "أخبر النبي صلى الله عليه وسلم أن من أطاعه دخل الجنة، ومن عصاه فقد أبى.",
-   "src": [
-    "K3"
    ]
   },
   "reflection": {
@@ -797,11 +777,11 @@
    },
    {
     "w": 1,
-    "en": "the very mindful of Allah",
+    "en": "one deeply mindful of Allah",
     "ar": "الأتقى: شديد التقوى",
     "src": [
      "M1",
-     "B1"
+     "N1"
     ]
    }
   ]
@@ -882,11 +862,6 @@
    "ar": "كيف تشعر حين تساعد من لا يستطيع أن يرد لك الجميل؟",
    "from": "theme"
   },
-  "action": {
-   "en": "Do a favour for someone you owe nothing, and expect nothing from them.",
-   "ar": "أسد معروفا إلى شخص ليس له عليك فضل، ولا تنتظر منه شيئا.",
-   "from": "theme"
-  },
   "vocab": [
    {
     "w": 4,
@@ -918,8 +893,8 @@
    ]
   },
   "note": {
-   "en": "Ibn Kathir explains it as hoping to see Allah in the Hereafter, in the gardens of Paradise.",
-   "ar": "فسرها ابن كثير بالطمع في رؤية الله في الدار الآخرة في روضات الجنات.",
+   "en": "One explanation is hoping to see Allah in the Hereafter, in the gardens of Paradise.",
+   "ar": "مما قيل في معناها: الطمع في رؤية الله في الدار الآخرة في روضات الجنات.",
    "src": [
     "K1"
    ]
@@ -967,14 +942,6 @@
    "ar": "ينال هذا الجزاء إذا لقي ربه، عوضا عما أعطاه في سبيله في الدنيا.",
    "src": [
     "T2"
-   ]
-  },
-  "similar": {
-   "en": "The Prophet, peace be upon him, spoke of Paradise's keepers calling those who give. Abu Bakr asked if anyone would be called by all of them. He said: \"Yes, and I hope you will be one of them.\"",
-   "ar": "ذكر النبي صلى الله عليه وسلم أن خزنة الجنة تدعو المنفقين، فسأله أبو بكر: هل يدعى أحد منها كلها؟ قال: \"نعم وأرجو أن تكون منهم\".",
-   "src": [
-    "K2",
-    "K3"
    ]
   },
   "reflection": {

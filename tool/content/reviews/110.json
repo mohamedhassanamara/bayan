@@ -80,5 +80,18 @@
  "3.vocab6.0d0f4500da160285": {
   "verdict": "supported",
   "id": "N1"
+ },
+ "1.vocab4.514d8e4039e3a77a": {
+  "verdict": "partly",
+  "id": "T3",
+  "why": "The basic meanings differ: English says \"the opening\", Arabic says \"entering the city after victory\", which no cited sentence gives as the sense of the word. Suggested Arabic: \"الفتح: ضد الإغلاق، والمراد هنا فتح مكة\"."
+ },
+ "3.similar.436cb21df6433877": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "1.vocab4.20d7ffe0cd07e316": {
+  "verdict": "supported",
+  "id": "M1"
  }
 }

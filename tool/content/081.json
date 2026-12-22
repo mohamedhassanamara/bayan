@@ -80,7 +80,7 @@
    ]
   },
   "note": {
-   "en": "One tafsir describes stages: they become loose sand, then like fluffed wool, then fine dust, and then they are gone from their places.",
+   "en": "One tafsir describes stages: they become loose sand, then like fluffed wool, then fine dust, and they are removed from their places.",
    "ar": "يصف أحد التفاسير ذلك على مراحل: تصير رملا متفككا، ثم كالصوف المنفوش، ثم غبارا متفرقا، وتزال عن أماكنها.",
    "src": [
     "S1"
@@ -534,11 +534,6 @@
     "K1"
    ]
   },
-  "reflection": {
-   "en": "What would you like to be carrying with you when that moment comes?",
-   "ar": "ما الذي تحب أن يكون معك حين تأتي تلك اللحظة؟",
-   "from": "theme"
-  },
   "action": {
    "en": "Choose one small good deed and give it your full care, from start to finish.",
    "ar": "اختر عملا صالحا صغيرا، وأتقنه من أوله إلى آخره.",
@@ -567,8 +562,8 @@
    ]
   },
   "note": {
-   "en": "Stars are one explanation of this oath. It is also reported that wild cattle which shelter in their dens are meant.",
-   "ar": "تفسيرها بالنجوم أحد الأقوال، وروي أيضا أن المراد بقر الوحش التي تأوي إلى بيوتها.",
+   "en": "It is also reported that the oath is by wild cattle which shelter in their dens.",
+   "ar": "وروي أيضا أن المراد بقر الوحش التي تأوي إلى بيوتها.",
    "src": [
     "T3",
     "T9"
@@ -775,8 +770,8 @@
    ]
   },
   "reflection": {
-   "en": "His strength is described in carrying out what he is asked to do. What would you like to use your own strength for?",
-   "ar": "وصفت قوته بأنها في تنفيذ ما يؤمر به، ففيم تحب أن تستعمل قوتك أنت؟",
+   "en": "Jibril uses his strength to carry out what he is commanded. What would you like to use your own strength for?",
+   "ar": "يستعمل جبريل عليه السلام قوته في تنفيذ ما يؤمر به، ففيم تحب أن تستعمل قوتك أنت؟",
    "from": "theme"
   },
   "action": {
@@ -898,11 +893,6 @@
     "B1"
    ]
   },
-  "reflection": {
-   "en": "How does knowing that the Prophet ﷺ saw the angel of revelation affect the way you listen to the Quran?",
-   "ar": "حين تعلم أن النبي ﷺ رأى ملك الوحي، كيف يؤثر ذلك في استماعك للقرآن؟",
-   "from": "theme"
-  },
   "vocab": [
    {
     "w": 1,
@@ -994,11 +984,6 @@
    "ar": "حين تفتح المصحف، ما الذي يعينك على أن تتذكر كلام من تقرأ؟",
    "from": "theme"
   },
-  "prayer": {
-   "en": "Begin your next recitation with the thought that these are the words of Allah.",
-   "ar": "ابدأ تلاوتك القادمة وأنت تستحضر أن هذا كلام الله.",
-   "from": "theme"
-  },
   "vocab": [
    {
     "w": 4,
@@ -1021,7 +1006,7 @@
    ]
   },
   "note": {
-   "en": "The question can also be put this way: why turn away from the Quran, when healing and clarity are in it?",
+   "en": "The question also means: where are you turning, away from the Quran, when healing and clarity are in it?",
    "ar": "ومعنى السؤال أيضا: إلى أين تنصرفون عن القرآن وفيه الشفاء والبيان؟",
    "src": [
     "B1"

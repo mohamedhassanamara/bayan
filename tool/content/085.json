@@ -9,10 +9,10 @@
    ]
   },
   "note": {
-   "en": "The word \"buruj\" is explained in more than one way: the stations of the sun and moon, the stars, or lofty palaces in the sky.",
+   "en": "The word \"buruj\" is explained in more than one way: the stations of the sun and moon, the stars, or palaces in the sky.",
    "ar": "فسرت البروج بأكثر من معنى: منازل الشمس والقمر، أو النجوم، أو القصور في السماء.",
    "src": [
-    "K2",
+    "K5",
     "T5",
     "T9"
    ]
@@ -49,7 +49,7 @@
    ]
   },
   "note": {
-   "en": "Ibn Kathir says he did not see those early scholars differ about which day this is. Allah's promise of it does not fail.",
+   "en": "Ibn Kathir says he did not see the early scholars he quotes differ about which day this is. Allah's promise of it does not fail.",
    "ar": "يذكر ابن كثير أنه لم ير خلافا بين من نقل عنهم من السلف في المراد بهذا اليوم، والله لا يخلف وعده.",
    "src": [
     "K1",
@@ -105,15 +105,6 @@
      "S1",
      "N1"
     ]
-   },
-   {
-    "w": 1,
-    "en": "what is witnessed",
-    "ar": "مشهود: ما يشهد أو يشهد عليه",
-    "src": [
-     "S1",
-     "N1"
-    ]
    }
   ]
  },
@@ -148,11 +139,12 @@
   "vocab": [
    {
     "w": 0,
-    "en": "here, cursed",
-    "ar": "قتل: المراد هنا لعن",
+    "en": "literally killed; here, cursed",
+    "ar": "قتل: أصله من القتل، والمراد هنا اللعن",
     "src": [
      "M1",
-     "T2"
+     "T2",
+     "T4"
     ]
    },
    {
@@ -216,8 +208,8 @@
    ]
   },
   "reflection": {
-   "en": "When you see someone being hurt, what helps you to act and not only sit and look?",
-   "ar": "حين ترى من يؤذى، ما الذي يعينك على أن تفعل شيئا ولا تكتفي بالنظر؟",
+   "en": "When you see someone being hurt, what helps you to reach out to them?",
+   "ar": "حين ترى من يؤذى، ما الذي يعينك على أن تمد له يد العون؟",
    "from": "theme"
   },
   "vocab": [
@@ -242,8 +234,8 @@
    ]
   },
   "note": {
-   "en": "Al-Sa'di counts this among the greatest forms of tyranny and hardness of heart: they fought the believers, tortured them, and attended it as well.",
-   "ar": "عد السعدي هذا من أعظم التجبر وقسوة القلب، إذ حاربوا المؤمنين وعذبوهم وحضروا ذلك بأنفسهم.",
+   "en": "Al-Sa'di counts this among the greatest forms of tyranny and hardness of heart: they rejected Allah's signs and opposed them, fought the believers, tortured them, and were there to watch.",
+   "ar": "عد السعدي هذا من أعظم التجبر وقسوة القلب، إذ جمعوا بين الكفر بآيات الله ومعاندتها ومحاربة المؤمنين وتعذيبهم وحضور ذلك.",
    "src": [
     "S1"
    ]
@@ -342,11 +334,12 @@
   "vocab": [
    {
     "w": 2,
-    "en": "kingdom, ownership and authority",
-    "ar": "ملك: سلطان وتصرف",
+    "en": "dominion: ownership and authority",
+    "ar": "الملك: الملكية والسلطان",
     "src": [
      "M1",
-     "T1"
+     "T1",
+     "S1"
     ]
    },
    {
@@ -378,8 +371,8 @@
    ]
   },
   "reflection": {
-   "en": "If the door was open even to them, what does that say to you about returning to Allah?",
-   "ar": "إذا كان الباب مفتوحا حتى لهؤلاء، فماذا يقول لك هذا عن الرجوع إلى الله؟",
+   "en": "If the door was open even to them, what does that tell you about returning to Allah?",
+   "ar": "إذا كان الباب مفتوحا حتى لهؤلاء، فماذا تفهم من ذلك عن الرجوع إلى الله؟",
    "from": "note"
   },
   "prayer": {
@@ -418,7 +411,7 @@
    ]
   },
   "note": {
-   "en": "At-Tabari includes here the very people who were burned in the trench, along with all who affirm that Allah is One. After the punishment of the wrongdoers comes the reward of the believers.",
+   "en": "Al-Tabari includes here the very people who were burned in the trench, along with all who affirm that Allah is One. After the punishment of the wrongdoers comes the reward of the believers.",
    "ar": "يدخل الطبري في هؤلاء من أحرقهم أصحاب الأخدود، ومعهم سائر أهل التوحيد. وقد جاء ثواب المؤمنين بعد ذكر عقوبة الظالمين.",
    "src": [
     "T1",
@@ -426,8 +419,8 @@
    ]
   },
   "reflection": {
-   "en": "They seemed to have lost everything, and this verse calls it success. How do you measure success?",
-   "ar": "بدا أنهم خسروا كل شيء، والآية تتحدث عن الفوز. فكيف تقيس أنت النجاح؟",
+   "en": "They seemed to have lost everything, yet this verse speaks of a great success. How do you measure success?",
+   "ar": "بدا أنهم خسروا كل شيء، لكن الآية تتحدث عن فوز كبير. فكيف تقيس أنت النجاح؟",
    "from": "note"
   },
   "action": {
@@ -466,8 +459,8 @@
    ]
   },
   "note": {
-   "en": "At-Tabari hears in this a warning to the Prophet's own people, that they could meet something like what befell the people of the trench.",
-   "ar": "يرى الطبري في هذا تحذيرا لقوم النبي أن يصيبهم نظير ما أصاب أصحاب الأخدود.",
+   "en": "Al-Tabari hears in this a warning to the Prophet's people: for disbelief, denying him and persecuting the believers, they could meet something like what befell those who made the trench.",
+   "ar": "يرى الطبري في هذا تحذيرا لقوم النبي أن يصيبهم، على كفرهم وتكذيبهم رسولهم وفتنتهم المؤمنين، نظير ما أصاب أصحاب الأخدود الذين عذبوا المؤمنين.",
    "src": [
     "T3"
    ]
@@ -512,11 +505,12 @@
    ]
   },
   "note": {
-   "en": "Another explanation is that He begins the punishment and repeats it. At-Tabari preferred this, reading it with the verse before.",
+   "en": "Another explanation is that He begins the punishment and repeats it. Al-Tabari preferred this, reading it with the verse before.",
    "ar": "وفي قول آخر أن المراد أنه يبدئ العذاب ويعيده، ورجحه الطبري لاتصاله بالآية السابقة.",
    "src": [
     "T4",
-    "T7"
+    "T7",
+    "T9"
    ]
   },
   "reflection": {
@@ -656,35 +650,16 @@
     "S1"
    ]
   },
-  "similar": {
-   "en": "It is reported that Abu Bakr, in his final illness, was asked what the physician had said. He answered: \"He told me: I do whatever I will.\"",
-   "ar": "يروى أن أبا بكر الصديق سئل في مرض موته عما قاله له الطبيب، فقال: قال لي إني فعال لما أريد.",
-   "src": [
-    "K1",
-    "K2",
-    "K3"
-   ]
-  },
   "reflection": {
    "en": "Which of your plans needs you to do your part, then leave the rest to Allah?",
    "ar": "أي خططك يحتاج منك أن تقوم بما عليك ثم تترك الباقي لله؟",
    "from": "note"
   },
-  "vocab": [
-   {
-    "w": 0,
-    "en": "One who always does what He wills",
-    "ar": "فعال: يفعل ما أراد، ولا يعجزه شيء",
-    "src": [
-     "S1",
-     "B1"
-    ]
-   }
-  ]
+  "vocab": []
  },
  "17": {
   "theme": {
-   "en": "The Messenger is asked whether he has heard of the armies that gathered against the truth. It is a call to patience with his people's harm.",
+   "en": "The Messenger is asked whether he has heard of the armies that gathered against the truth. It is a call to be patient when his people harm him.",
    "ar": "سؤال للرسول عن خبر الجنود الذين تجمعوا لمحاربة الحق، وفيه دعوة له إلى الصبر على أذى قومه.",
    "src": [
     "M1",
@@ -692,16 +667,11 @@
    ]
   },
   "note": {
-   "en": "At-Tabari explains that earlier messengers bore such harm patiently and were not turned away from delivering their message.",
+   "en": "Al-Tabari explains that earlier messengers bore such harm patiently and were not turned away from delivering their message.",
    "ar": "يبين الطبري أن الرسل السابقين صبروا على مثل هذا الأذى، ولم يصرفهم ذلك عن تبليغ رسالتهم.",
    "src": [
     "T3"
    ]
-  },
-  "reflection": {
-   "en": "Whose story gives you patience when things are difficult?",
-   "ar": "قصة من تمنحك الصبر حين تضيق بك الأمور؟",
-   "from": "note"
   },
   "vocab": [
    {
@@ -734,8 +704,8 @@
    ]
   },
   "note": {
-   "en": "Only Pharaoh is named, though his followers are meant too, because he was the head of his army.",
-   "ar": "ذكر فرعون وحده والمراد هو وقومه، لأنه كان رئيس جنده.",
+   "en": "Pharaoh is named without his people, though they are meant too, because he was the head of his army.",
+   "ar": "ذكر فرعون دون قومه والمراد هو وقومه، لأنه كان رئيس جنده.",
    "src": [
     "T4"
    ]
@@ -761,7 +731,7 @@
    ]
   },
   "note": {
-   "en": "At-Tabari adds that they were following the ways of their forefathers. Al-Sa'di says that signs and counsel do not benefit them.",
+   "en": "Al-Tabari adds that they were following the ways of their forefathers. Al-Sa'di says that signs and counsel do not benefit them.",
    "ar": "يضيف الطبري أنهم اتبعوا سنن آبائهم. ويقول السعدي إن الآيات لا تنفع فيهم ولا تجدي معهم العظات.",
    "src": [
     "T1",
@@ -810,8 +780,8 @@
   "vocab": [
    {
     "w": 3,
-    "en": "surrounding, encompassing",
-    "ar": "محيط: لا يخرج عن علمه وقدرته شيء",
+    "en": "surrounding; here, with His knowledge and power",
+    "ar": "محيط: محدق من كل جانب، والمراد هنا بعلمه وقدرته",
     "src": [
      "S1",
      "N1"
@@ -890,8 +860,8 @@
   "vocab": [
    {
     "w": 1,
-    "en": "a tablet",
-    "ar": "لوح: المراد هنا اللوح المحفوظ",
+    "en": "a tablet; here, the Preserved Tablet",
+    "ar": "لوح: ما يكتب فيه، والمراد هنا اللوح المحفوظ",
     "src": [
      "S1",
      "T2"

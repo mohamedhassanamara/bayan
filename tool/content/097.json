@@ -147,22 +147,10 @@
     "K3"
    ]
   },
-  "similar": {
-   "en": "One passage recalls other times when angels come down: when the Quran is recited. They also surround circles of remembrance.",
-   "ar": "ذكر في تفسيرها أن الملائكة تتنزل كذلك عند تلاوة القرآن، وتحيط بحلق الذكر.",
-   "src": [
-    "K1"
-   ]
-  },
   "reflection": {
    "en": "The year ahead is already known to Allah. Which part of it would you like to entrust to Him?",
    "ar": "العام القادم معلوم عند الله، فأي أمر فيه تحب أن تفوضه إليه؟",
    "from": "theme"
-  },
-  "action": {
-   "en": "Invite someone at home to sit with you for a few minutes of Quran.",
-   "ar": "ادع أحد أهل بيتك إلى أن يجلس معك دقائق مع القرآن.",
-   "from": "similar"
   },
   "vocab": [
    {
@@ -177,10 +165,9 @@
    {
     "w": 4,
     "en": "by permission",
-    "ar": "بإذن: بأمر وسماح",
+    "ar": "بإذن: بسماح",
     "src": [
-     "M1",
-     "T3"
+     "M1"
     ]
    }
   ]
@@ -202,16 +189,9 @@
     "B4"
    ]
   },
-  "similar": {
-   "en": "The Prophet, peace be upon him, used to stay in the mosque in retreat and worship much in the last ten nights of Ramadan, hoping for this night.",
-   "ar": "كان النبي صلى الله عليه وسلم يعتكف ويكثر من العبادة في العشر الأواخر من رمضان رجاء ليلة القدر.",
-   "src": [
-    "S1"
-   ]
-  },
   "reflection": {
    "en": "Where do you find peace at night, and who around you could use some of it?",
-   "ar": "أين تجد السكينة في ليلك؟ ومن حولك يحتاج إلى شيء منها؟",
+   "ar": "أين تجد السكينة في ليلك؟ ومن الذي يحتاج إلى شيء منها ممن حولك؟",
    "from": "theme"
   },
   "action": {

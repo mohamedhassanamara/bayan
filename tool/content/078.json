@@ -778,11 +778,6 @@
     "T2"
    ]
   },
-  "reflection": {
-   "en": "What seems unchangeable to you, and what would you see if it changed?",
-   "ar": "ما الذي يبدو لك ثابتا لا يتغير؟ وماذا لو تغير؟",
-   "from": "note"
-  },
   "vocab": [
    {
     "w": 0,
@@ -863,11 +858,6 @@
     "B1",
     "K2"
    ]
-  },
-  "action": {
-   "en": "Ask Allah for protection from the Fire, for yourself and your family.",
-   "ar": "اسأل الله أن يقيك النار أنت وأهلك.",
-   "from": "theme"
   },
   "vocab": [
    {
@@ -1017,8 +1007,8 @@
    ]
   },
   "action": {
-   "en": "Make a sincere duaa for guidance, for yourself and for someone far from Allah.",
-   "ar": "ادع بصدق بالهداية لنفسك ولمن هو بعيد عن الله.",
+   "en": "Make a sincere duaa for guidance, for yourself and for someone you care about.",
+   "ar": "ادع بصدق بالهداية لنفسك ولشخص يهمك أمره.",
    "from": "theme"
   },
   "vocab": [
@@ -1435,7 +1425,7 @@
  },
  "35": {
   "theme": {
-   "en": "In Paradise they hear no empty talk and no lies, and no one there calls another a liar.",
+   "en": "In Paradise they hear no false talk and no lies, and no one there calls another a liar.",
    "ar": "لا يسمعون في الجنة كلاما باطلا ولا كذبا، ولا يتهم بعضهم بعضا بالكذب.",
    "src": [
     "M1",

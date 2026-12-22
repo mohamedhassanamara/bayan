@@ -1,7 +1,7 @@
 {
  "1": {
   "theme": {
-   "en": "The Prophet is told to address those who disbelieve in Allah, openly and clearly.",
+   "en": "The Prophet, peace be upon him, is told to address those who disbelieve in Allah, openly and clearly.",
    "ar": "أمر النبي صلى الله عليه وسلم أن يخاطب الكافرين بالله خطابا صريحا معلنا.",
    "src": [
     "M1",
@@ -43,7 +43,7 @@
  },
  "2": {
   "theme": {
-   "en": "He does not worship the idols and false gods that they worship, not now and not in the future.",
+   "en": "The Prophet, peace be upon him, does not worship the idols and false gods that they worship, not now and not in the future.",
    "ar": "لا يعبد النبي صلى الله عليه وسلم أصنامهم وآلهتهم الباطلة، لا في الحال ولا في المستقبل.",
    "src": [
     "M1",
@@ -84,7 +84,7 @@
    ]
   },
   "note": {
-   "en": "One explanation is that worship of Allah mixed with worship of others is not called worship of Him, because it is not sincere.",
+   "en": "One explanation is that worship of Allah mixed with worship of others is not called worship, because it is not sincere.",
    "ar": "مما قيل في معناها: إن عبادة الله إذا اقترنت بالشرك لا تسمى عبادة، لأنها خلت من الإخلاص.",
    "src": [
     "S1"
@@ -123,7 +123,7 @@
   },
   "note": {
    "en": "One explanation of the repetition: the first statement says that this worship does not happen, and the second that this has become a lasting quality.",
-   "ar": "مما قيل في سبب التكرار: إن الأول يدل على أن هذا الفعل لم يوجد، والثاني على أنه صار وصفا لازما.",
+   "ar": "مما قيل في سبب التكرار: إن الموضع الأول يدل على أن هذا الفعل لم يوجد، والموضع الثاني على أنه صار وصفا لازما.",
    "src": [
     "S1"
    ]
@@ -156,21 +156,17 @@
    "ar": "ولن يعبدوا الله في المستقبل أيضا، وهذا في مشركين بأعيانهم علم الله أنهم لا يؤمنون أبدا.",
    "src": [
     "N1",
+    "N2",
     "B2"
    ]
   },
   "note": {
-   "en": "The words of verse 3 return here. Many explained this as emphasis, which is part of Arabic style. Another view is that the repetition answers their offer, which kept alternating between years.",
-   "ar": "عادت هنا ألفاظ الآية 3، فقيل: التكرار للتوكيد على عادة العرب في كلامهم، وقيل: تكرر الكلام لتكرر الوقت في عرضهم، عاما بعد عام.",
+   "en": "The words of verse 3 return here. Many explained this as emphasis, which is part of Arabic style. Another view is that the words repeat because their offer named two times, a year for each religion.",
+   "ar": "عادت هنا ألفاظ الآية 3، فقال كثيرون: التكرار للتوكيد على عادة العرب في كلامهم، وقيل: تكرر الكلام لتكرر الوقت في عرضهم، عاما لهذا الدين وعاما لذاك.",
    "src": [
     "B4",
     "B5"
    ]
-  },
-  "reflection": {
-   "en": "Which truth do you find yourself needing to hear more than once?",
-   "ar": "أي حقيقة تحتاج إلى سماعها أكثر من مرة؟",
-   "from": "note"
   },
   "prayer": {
    "en": "When the repeated words come, slow down a little and give each verse its own attention.",
@@ -180,8 +176,8 @@
  },
  "6": {
   "theme": {
-   "en": "You have your religion, which you made up for yourselves and insist on. I have mine, which Allah revealed to me, and I want no other.",
-   "ar": "لكم دينكم الذي ابتدعتموه وأصررتم عليه، ولي ديني الذي أنزله الله علي ولا أبتغي غيره.",
+   "en": "He is to tell them: you have your religion, which you made up for yourselves and insist on. I have mine, which Allah revealed to me, and I want no other.",
+   "ar": "أمر أن يقول لهم: لكم دينكم الذي ابتدعتموه وأصررتم عليه، ولي ديني الذي أنزله الله علي ولا أبتغي غيره.",
    "src": [
     "M1",
     "N1"
@@ -196,7 +192,7 @@
    ]
   },
   "similar": {
-   "en": "The same separation is found in {{ayah:10:41:3-6}}, where the Prophet is told to say that his deeds are his and theirs are theirs.",
+   "en": "The same separation is found in {{ayah:10:41:3-6}}, where the Prophet, peace be upon him, is told to say that his deeds are his and theirs are theirs.",
    "ar": "يشبهها ما جاء في {{ayah:10:41:3-6}}، إذ أمر النبي صلى الله عليه وسلم أن يقول إن له عمله ولهم عملهم.",
    "src": [
     "K1"

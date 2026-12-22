@@ -949,5 +949,74 @@
  "46.vocab6.-4418f0995d050707": {
   "verdict": "supported",
   "id": "T4"
+ },
+ "2.note.-3bf0c6a4ce92cec8": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "3.vocab0.-6b72b27e90a65dc6": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "6.vocab2.7affc656a96cacf9": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "7.reflection.12967569dbe676fa": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "11.theme.296170bceebb276d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "11.note.-74cc2fe600d1de65": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "13.reflection.3e87d2c2f2d62f42": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "13.prayer.-377794594e5d78fb": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "14.note.-1d1661e7da2e7bb5": {
+  "verdict": "supported",
+  "id": "K9"
+ },
+ "17.reflection.-1b087e2dcea4586": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "18.note.7eff449bc511e097": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "25.vocab4.-171fe567d2bcc739": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "27.vocab5.-2e289680dac2082b": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "28.vocab1.-62b355cfce7aeaf1": {
+  "verdict": "partly",
+  "id": "B1",
+  "why": "The sense is disputed but the gloss gives only al-Baghawi's \"roof\" as settled: M1 explains it by height (في جهة العلو رفيعا), S1 as its body and form, T5 and T7 as its structure. Fix: \"its height; also explained as its roof or structure\" / \"سمكها: ارتفاعها، وقيل: سقفها أو بناؤها\", citing M1, B1, T5."
+ },
+ "32.reflection.2bfec48962a07019": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "33.note.25a7da3df571ff03": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "44.similar.2ed438ba83c81d80": {
+  "verdict": "supported",
+  "id": "S1"
  }
 }

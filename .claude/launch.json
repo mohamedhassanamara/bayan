@@ -1,0 +1,2 @@
+{ "version": "0.0.1", "configurations": [
+  { "name": "landing", "runtimeExecutable": "sh", "runtimeArgs": ["-c", "export JAVA_HOME=/opt/homebrew/opt/openjdk@21 PATH=/opt/homebrew/opt/openjdk@21/bin:$PATH; cd landing && exec firebase emulators:start --config firebase.emulator.json --only firestore,hosting --project demo-bayan"], "port": 5055 } ] }

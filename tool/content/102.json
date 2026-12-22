@@ -63,8 +63,8 @@
    ]
   },
   "reflection": {
-   "en": "If life here is only a visit, what do you want to be sure to do during it?",
-   "ar": "إن كانت الحياة زيارة قصيرة، فما الذي تحرص على فعله فيها؟",
+   "en": "If the grave is only a stage on the way, what would you like to carry with you beyond it?",
+   "ar": "إن كان القبر مرحلة في الطريق، فما الذي تحب أن تحمله معك إلى ما بعده؟",
    "from": "note"
   },
   "action": {
@@ -75,11 +75,11 @@
   "vocab": [
    {
     "w": 1,
-    "en": "you visited; here, you entered the graves",
-    "ar": "زرتم: صرتم إلى المقابر",
+    "en": "you visited; here, you died and were buried",
+    "ar": "زرتم: أتيتم زائرين، والمراد هنا متم ودفنتم",
     "src": [
      "M1",
-     "T2"
+     "S2"
     ]
    },
    {
@@ -111,7 +111,7 @@
   },
   "reflection": {
    "en": "Which of your worries from ten years ago still matters today?",
-   "ar": "أي هموم شغلتك قبل 10 سنوات ما زال مهما اليوم؟",
+   "ar": "أي هم شغلك قبل 10 سنوات ما زال مهما اليوم؟",
    "from": "theme"
   },
   "vocab": [
@@ -145,8 +145,8 @@
    ]
   },
   "note": {
-   "en": "The repetition adds emphasis. Arabs would say a phrase twice when they wanted a warning to be stronger.",
-   "ar": "التكرار هنا للتأكيد، فقد كانت العرب تكرر الكلمة مرتين إذا أرادت التشديد في التحذير.",
+   "en": "One explanation is that the repetition adds emphasis. Arabs would say a phrase twice when they wanted a warning to be stronger.",
+   "ar": "مما قيل: إن التكرار هنا للتأكيد، فقد كانت العرب تكرر الكلمة مرتين إذا أرادت التشديد في التحذير.",
    "src": [
     "B1",
     "T2"
@@ -274,8 +274,8 @@
   "vocab": [
    {
     "w": 2,
-    "en": "the eye itself; here, seeing directly",
-    "ar": "عين: المراد هنا المشاهدة بالبصر",
+    "en": "eye; here, seeing directly",
+    "ar": "عين: أداة البصر، والمراد هنا المشاهدة المباشرة",
     "src": [
      "S1",
      "T2"

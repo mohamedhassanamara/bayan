@@ -520,5 +520,33 @@
  "21.vocab1.54a820fee406c09a": {
   "verdict": "supported",
   "id": "M1"
+ },
+ "4.note.5aa5c85a5a1bc59d": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "10.theme.-60d7ca3d59d44d5a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "12.vocab2.71ccd3f87a59bd0f": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "15.note.-30e951c1ab1e0195": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "15.vocab3.3b0f3a01a08e3edb": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "17.vocab1.-14966e706630b75e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "20.note.-3ca02853a6fe2923": {
+  "verdict": "supported",
+  "id": "K1"
  }
 }

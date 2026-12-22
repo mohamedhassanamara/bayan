@@ -219,5 +219,47 @@
  "8.vocab3.-5d9a5b5d1e438ed6": {
   "verdict": "supported",
   "id": "B1"
+ },
+ "1.note.-99dbab187735051": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "2.theme.628708a33da4d3e6": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "3.note.-2f6b79734a017026": {
+  "verdict": "partly",
+  "id": "S2",
+  "why": "States as settled that all the oaths are by sacred places. That the fig and olive stand for a place is disputed (the card on verse 1 gives the fruit explanation too, and K2 credits the three-places reading to \"some imams\"). Attribute it: \"One explanation is that Allah swears by sacred places...\" / \"مما قيل: إن الله أقسم بمواضع مقدسة اختارها...\"."
+ },
+ "4.theme.-54584e93ece92edf": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The first part, that this is what the oaths affirm, is in neither cited sentence (M1, N2). It is stated in K1, S1 and T2. Keep the text and add K1 to the citations; \"This is what the oaths affirm\" would also match the Arabic better than \"lead to\"."
+ },
+ "6.note.4d88e698855f348c": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "7.vocab1.-5b79741592884d85": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "8.action.-120c309b1e3331fd": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "8.vocab2.15bca3c62b83a952": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "3.note.-7c4956505fb27e5a": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "4.theme.23886b5dd3888761": {
+  "verdict": "supported",
+  "id": "M1"
  }
 }

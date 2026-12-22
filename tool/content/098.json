@@ -9,20 +9,11 @@
    ]
   },
   "note": {
-   "en": "This is one explanation. Another is that the People of the Book did not drop the description of Muhammad, peace be upon him, found in their scripture until he was sent, and then they divided over him.",
-   "ar": "هذا أحد القولين في الآية. وقيل: لم يكن أهل الكتاب تاركين صفة محمد صلى الله عليه وسلم في كتابهم حتى بعث، فلما بعث تفرقوا فيه.",
+   "en": "This is one of the explanations. Another is that the People of the Book did not drop the description of Muhammad, peace be upon him, found in their scripture until he was sent, and then they divided over him.",
+   "ar": "هذا أحد الأقوال في الآية. وقيل: لم يكن أهل الكتاب تاركين صفة محمد صلى الله عليه وسلم في كتابهم حتى بعث، فلما بعث تفرقوا فيه.",
    "src": [
     "T4",
     "T11"
-   ]
-  },
-  "similar": {
-   "en": "The Prophet, peace be upon him, told Ubayy that Jibril had commanded him to teach him this surah. Ubayy asked if he had been mentioned there. Told yes, by name and lineage in the highest assembly, he wept.",
-   "ar": "أخبر النبي صلى الله عليه وسلم أبيا أن جبريل أمره أن يقرئه هذه السورة، فسأله: وقد ذكرت هناك؟ قال: نعم، باسمك ونسبك في الملأ الأعلى. فبكى أبي.",
-   "src": [
-    "K1",
-    "K14",
-    "K2"
    ]
   },
   "reflection": {
@@ -79,7 +70,7 @@
    {
     "w": 4,
     "en": "written pages",
-    "ar": "صحفا: كتبا مكتوبة",
+    "ar": "صحفا: صفحات مكتوبة",
     "src": [
      "B1"
     ]
@@ -144,15 +135,15 @@
    ]
   },
   "note": {
-   "en": "The clear proof is something that should have brought them together. Those who denied him did so out of transgression and envy.",
-   "ar": "البينة من شأنها أن تجمع أهلها وتوحدهم. أما من جحد نبوته منهم فقد جحدها بغيا وحسدا.",
+   "en": "The clear proof is something that should have brought them together. Those of the People of the Book who denied Muhammad's prophethood, peace be upon him, did so out of transgression and envy.",
+   "ar": "البينة من شأنها أن تجمع أهلها وتوحدهم. أما من جحد نبوة محمد صلى الله عليه وسلم من أهل الكتاب فقد جحدها بغيا وحسدا.",
    "src": [
     "S1",
     "N1"
    ]
   },
   "similar": {
-   "en": "One passage links this to {{ayah:3:105:0-9}}, a warning not to be like those who divided after clear proofs had come to them.",
+   "en": "One commentary links this to {{ayah:3:105:0-9}}, a warning not to be like those who divided after clear proofs had come to them.",
    "ar": "ربطت هذه الآية بقوله تعالى: {{ayah:3:105:0-9}}، وفيه نهي عن التشبه بمن تفرقوا بعد أن جاءتهم البينات.",
    "src": [
     "K1"
@@ -197,7 +188,7 @@
    ]
   },
   "similar": {
-   "en": "One passage compares this with {{ayah:16:36:0-10}}: every community was sent a messenger with the same call, to worship Allah and keep away from false gods.",
+   "en": "One commentary compares this with {{ayah:16:36:0-10}}: every community was sent a messenger with the same call, to worship Allah and keep away from false gods.",
    "ar": "قرنت هذه الآية بقوله تعالى: {{ayah:16:36:0-10}}، ففي كل أمة رسول يدعو إلى عبادة الله واجتناب الطاغوت.",
    "src": [
     "K2"

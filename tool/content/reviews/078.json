@@ -872,5 +872,58 @@
  "40.vocab8.176f3733a5e07aff": {
   "verdict": "supported",
   "id": "B2"
+ },
+ "9.note.77e1aafb262df11e": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "17.note.07e56dd3ffca588b": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "17.reflection.2b89876f4bd85478": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "21.note.0cc9759a9332b01e": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "22.theme.-3e14adb73f7dcb22": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "29.reflection.-1bce6c8331d101d4": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "30.vocab0.4b434d897762f807": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "33.theme.0a4345566086b016": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "35.theme.34c7e4b0e890ecfa": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The cited sentences and the Arabic say false speech (كلاما باطلا; E1 \"false speech\"), while the English says \"empty talk\", which is the different explanation in S1 and K1 (speech without benefit), not cited. Fix the English: \"they hear no false talk and no lies\", or say \"false or empty talk\" / \"كلاما باطلا ولا لغوا لا فائدة فيه\" and cite S1."
+ },
+ "35.action.-3aa10baaf287364": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "38.note.-da05cdf11731f29": {
+  "verdict": "supported",
+  "id": "K13"
+ },
+ "38.action.063c88f00e7278e8": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "35.theme.52bada7086a52a34": {
+  "verdict": "supported",
+  "id": "B1"
  }
 }

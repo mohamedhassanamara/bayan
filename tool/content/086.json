@@ -137,7 +137,7 @@
    ]
   },
   "reflection": {
-   "en": "Which of your quiet good deeds are you glad has been recorded?",
+   "en": "Which of your quiet good deeds are you glad to know is recorded?",
    "ar": "أي أعمالك الصالحة التي لم يعلم بها أحد يسرك أنه مكتوب؟",
    "from": "theme"
   },
@@ -239,7 +239,7 @@
  },
  "7": {
   "theme": {
-   "en": "This fluid comes from between the backbone and the bones of the chest. Many explain it as the man's backbone and the woman's chest; another view is that both belong to the man.",
+   "en": "This fluid comes from between the backbone and the bones of the chest. It is explained as the man's backbone and the woman's chest; another view is that both belong to the man.",
    "ar": "يخرج هذا الماء من بين الصلب وعظام الصدر. فسر بصلب الرجل وصدر المرأة، وفي قول آخر أن كليهما للرجل.",
    "src": [
     "M1",
@@ -383,7 +383,7 @@
    ]
   },
   "note": {
-   "en": "At-Tabari speaks here of the disbeliever, who in this world could rely on the strength of his clan and on an ally to support him.",
+   "en": "Al-Tabari speaks here of the disbeliever, who in this world could rely on the strength of his clan and on an ally to support him.",
    "ar": "يجعل الطبري الكلام هنا عن الكافر، وكان في الدنيا يلجأ إلى قوة عشيرته وإلى حليف ينصره.",
    "src": [
     "T2"
@@ -472,14 +472,14 @@
   },
   "similar": {
    "en": "One early explanation read this alongside another verse: {{ayah:80:26:0-3}}.",
-   "ar": "قرئت معها في تفسير منقول آية أخرى: {{ayah:80:26:0-3}}.",
+   "ar": "وفي تفسير منقول قرئت معها آية أخرى: {{ayah:80:26:0-3}}.",
    "src": [
     "T11"
    ]
   },
   "action": {
    "en": "Look for a small plant pushing up through soil or a crack in the pavement.",
-   "ar": "ابحث عن نبتة صغيرة تشق التراب أو شقا في الرصيف.",
+   "ar": "ابحث عن نبتة صغيرة تخرج من التراب أو من شق في الرصيف.",
    "from": "theme"
   },
   "vocab": [
@@ -504,8 +504,8 @@
    ]
   },
   "note": {
-   "en": "This is what the second oath affirms. The description is explained as true, and also as a just judgment.",
-   "ar": "هذا ما جاء القسم الثاني لتأكيده. وفسر هذا الوصف بأنه حق، وفسر أيضا بأنه حكم عدل.",
+   "en": "This is what the oath affirms. The description is explained as true, and also as a just judgment.",
+   "ar": "هذا ما جاء القسم لتأكيده. وفسر هذا الوصف بأنه حق، وفسر أيضا بأنه حكم عدل.",
    "src": [
     "K1",
     "K2",

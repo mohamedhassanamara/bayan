@@ -1,7 +1,7 @@
 {
  "1": {
   "theme": {
-   "en": "The Prophet is told of Allah's help coming to him, and of the opening of Makkah.",
+   "en": "The Prophet, peace be upon him, is told of Allah's help coming to him, and of the opening of Makkah.",
    "ar": "تذكر الآية للنبي صلى الله عليه وسلم مجيء نصر الله إليه وفتح مكة.",
    "src": [
     "M1",
@@ -39,10 +39,9 @@
    {
     "w": 4,
     "en": "the opening; here, of Makkah",
-    "ar": "الفتح: المراد هنا فتح مكة",
+    "ar": "الفتح: ضد الإغلاق، والمراد هنا فتح مكة",
     "src": [
-     "B3",
-     "T3"
+     "M1"
     ]
    }
   ]
@@ -95,7 +94,7 @@
    ]
   },
   "note": {
-   "en": "This was also a sign that the Prophet's mission was nearly complete. Ibn Abbas said that he understood from this surah that his death was near.",
+   "en": "This was also a sign that the mission of the Prophet, peace be upon him, was nearly complete. Ibn Abbas said that he understood from this surah that his death was near.",
    "ar": "وفي ذلك علامة على قرب انتهاء مهمة النبي صلى الله عليه وسلم، وقال ابن عباس إنه علم من هذه السورة بقرب وفاته.",
    "src": [
     "M1",
@@ -104,7 +103,7 @@
   },
   "similar": {
    "en": "One reading links this to Allah's promise that those who give thanks will be given more, {{ayah:14:7:3-5}}, since glorifying Him and asking forgiveness are part of thanks.",
-   "ar": "ربط بعض المفسرين هذا بوعد الله للشاكرين بالزيادة {{ayah:14:7:3-5}}، لأن التسبيح والاستغفار من الشكر.",
+   "ar": "مما قيل: إن في هذا إشارة إلى وعد الله للشاكرين بالزيادة {{ayah:14:7:3-5}}، لأن التسبيح والاستغفار من الشكر.",
    "src": [
     "S2"
    ]

@@ -60,7 +60,7 @@
    ]
   },
   "reflection": {
-   "en": "Picture the scene: night, stone and sparks. Which detail stays with you?",
+   "en": "Picture the scene: racing horses, stone and sparks. Which detail stays with you?",
    "ar": "تخيل المشهد: خيل مسرعة وصخر وشرر، فأي تفصيل يبقى في ذهنك؟",
    "from": "theme"
   },
@@ -142,11 +142,6 @@
     "S1"
    ]
   },
-  "reflection": {
-   "en": "Hard work often leaves a mess behind it. When has yours been worth it?",
-   "ar": "كثيرا ما يترك العمل الجاد فوضى خلفه، فمتى كان عملك يستحق ذلك؟",
-   "from": "theme"
-  },
   "prayer": {
    "en": "These opening verses are short and quick. Recite each word clearly, without rushing.",
    "ar": "الآيات الأولى قصيرة متتابعة، فاقرأ كل كلمة بوضوح ومن غير عجلة.",
@@ -213,7 +208,7 @@
    {
     "w": 2,
     "en": "a gathered host; here, of the enemy",
-    "ar": "جمعا: المراد هنا جموع الأعداء",
+    "ar": "جمعا: جماعة كثيرة، والمراد هنا جيش الأعداء",
     "src": [
      "T12",
      "S1"
@@ -231,8 +226,8 @@
    ]
   },
   "note": {
-   "en": "Al-Hasan described such a person as one who counts his troubles and forgets his Lord's blessings. Another explanation says that this is human nature, except for those whom Allah guides.",
-   "ar": "قال الحسن: هو الذي يعد المصائب وينسى نعم ربه، ومما قيل: إن هذا طبع الإنسان إلا من هداه الله.",
+   "en": "Al-Hasan described such a person as one who counts his troubles and forgets his Lord's blessings. Another explanation is that he holds back what he owes Allah, and that this is human nature except for those whom Allah guides.",
+   "ar": "قال الحسن: هو الذي يعد المصائب وينسى نعم ربه، ومما قيل: إنه يمنع ما عليه من حقوق الله، وإن هذا طبع الإنسان إلا من هداه الله.",
    "src": [
     "K3",
     "S1"
@@ -262,25 +257,25 @@
  },
  "7": {
   "theme": {
-   "en": "One explanation is that the human being is himself a witness to this, because it is too plain to deny.",
-   "ar": "مما قيل في معناها: إن الإنسان شاهد على نفسه بذلك، لا يستطيع إنكاره لوضوحه.",
-   "src": [
-    "M1",
-    "B2"
-   ]
-  },
-  "note": {
-   "en": "Another explanation, given by many commentators, is that Allah is the witness to this ingratitude.",
-   "ar": "ومما قاله كثير من المفسرين: إن الله هو الشاهد على هذا الجحود.",
+   "en": "Most commentators explain this as saying that Allah is witness to the human being's ingratitude.",
+   "ar": "قال أكثر المفسرين: المعنى أن الله شاهد على جحود الإنسان.",
    "src": [
     "B1",
     "K1"
    ]
   },
+  "note": {
+   "en": "Another explanation is that the human being is himself a witness to this, because it is too plain to deny.",
+   "ar": "ومما قيل: إن الإنسان شاهد على نفسه بذلك، لا يستطيع إنكاره لوضوحه.",
+   "src": [
+    "M1",
+    "B2"
+   ]
+  },
   "reflection": {
    "en": "What do you know about yourself that nobody needs to tell you?",
    "ar": "ما الذي تعرفه عن نفسك دون أن يخبرك به أحد؟",
-   "from": "theme"
+   "from": "note"
   },
   "vocab": [
    {

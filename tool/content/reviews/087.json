@@ -408,5 +408,74 @@
   "verdict": "partly",
   "id": "M1",
   "why": "Languages differ: 'written pages' is only in English and is not in M1/E1. Fix: English 'scriptures, revealed books', or give the basic meaning in both languages. Keep the same as ayah 18."
+ },
+ "2.vocab2.-39130299510ae77": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "3.note.-347235abbb094a6c": {
+  "verdict": "partly",
+  "id": "T8",
+  "why": "Arabic and English differ: Arabic says making known to people the way of good and of evil (تعريف), while English says \"guiding people to the way of good and of evil\", which can be read as Allah leading people into evil. Fix: EN \"such as showing people the way of good and the way of evil, and guiding animals to their pastures\"."
+ },
+ "8.vocab1.-6a918f71ea89f0b5": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "10.prayer.76fbed2dbf28edcc": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "12.theme.4cd199073a8f4985": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "12.note.-630d2fd8c22a15c5": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "13.theme.-4910960b92c8a822": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "15.reflection.0a2c0d0304ab2367": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "15.vocab0.22b21cac86b35b72": {
+  "verdict": "supported",
+  "id": "T5"
+ },
+ "16.reflection.-443c3fa5fb1886f3": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "16.vocab3.2a9bc7664314455e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "17.theme.5c8cbc2fc3da6550": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "18.vocab3.2e52feab3e88ae27": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "19.vocab0.-369fcb6f83a7bbee": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "3.note.-1fac213320b58a0a": {
+  "verdict": "supported",
+  "id": "T8"
+ },
+ "5.note.12b2c1b25a4a2fc0": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "18.note.-54d89045cf6e2621": {
+  "verdict": "supported",
+  "id": "K2"
  }
 }

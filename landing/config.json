@@ -1,0 +1,8 @@
+{
+  "site": "https://bayan.example",
+  "version": "1.0.0",
+  "iosUrl": "",
+  "androidUrl": "",
+  "firebase": { "project": "", "apiKey": "", "appId": "", "recaptchaKey": "" },
+  "firebaseJs": "12.7.0"
+}

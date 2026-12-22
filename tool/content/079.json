@@ -326,11 +326,6 @@
     "S1"
    ]
   },
-  "reflection": {
-   "en": "What do people who know you well read in your eyes these days?",
-   "ar": "ماذا يقرأ القريبون منك في عينيك هذه الأيام؟",
-   "from": "note"
-  },
   "vocab": [
    {
     "w": 0,
@@ -976,7 +971,7 @@
   },
   "note": {
    "en": "Ibn Kathir holds that \"the last and the first\" means the Hereafter and this world. Others took them as Pharaoh's two statements claiming to be god and lord.",
-   "ar": "صحح ابن كثير أن المراد بالآخرة والأولى الدنيا والآخرة. وقيل: المراد كلمتا فرعون اللتان ادعى فيهما الألوهية والربوبية.",
+   "ar": "صحح ابن كثير أن المراد بالآخرة والأولى: الدار الآخرة والدنيا. وقيل: المراد كلمتا فرعون اللتان ادعى فيهما الألوهية والربوبية.",
    "src": [
     "K1",
     "K2",
@@ -1129,14 +1124,6 @@
   },
   "vocab": [
    {
-    "w": 1,
-    "en": "its roof",
-    "ar": "سمكها: سقفها",
-    "src": [
-     "B1"
-    ]
-   },
-   {
     "w": 2,
     "en": "and made it even",
     "ar": "سواها: جعلها مستوية",
@@ -1282,11 +1269,6 @@
     "K1"
    ]
   },
-  "reflection": {
-   "en": "What keeps you steady when life is unsettled?",
-   "ar": "ما الذي يثبتك حين تضطرب أيامك؟",
-   "from": "theme"
-  },
   "vocab": [
    {
     "w": 1,
@@ -1363,11 +1345,6 @@
     "K1"
    ]
   },
-  "reflection": {
-   "en": "Which of today's troubles would look smaller from that day?",
-   "ar": "أي متاعبك الآن سيبدو أصغر إذا نظرت إليه من ذلك اليوم؟",
-   "from": "note"
-  },
   "vocab": [
    {
     "w": 2,
@@ -1395,11 +1372,6 @@
    "src": [
     "S1"
    ]
-  },
-  "reflection": {
-   "en": "Which moment of this week would you be happy to remember then?",
-   "ar": "أي لحظة من أسبوعك يسرك أن تتذكرها حينها؟",
-   "from": "theme"
   },
   "action": {
    "en": "Do one good deed so small that you would normally skip it.",
@@ -1643,7 +1615,7 @@
   },
   "reflection": {
    "en": "Which joy would you ask for first?",
-   "ar": "أي سرور تتمنى أن تسأل الله إياه أولا؟",
+   "ar": "أي سرور تسأل الله إياه أولا؟",
    "from": "note"
   },
   "prayer": {
@@ -1757,11 +1729,6 @@
    "src": [
     "S1"
    ]
-  },
-  "reflection": {
-   "en": "The time is with Allah. What part of the future could you leave with Him tonight?",
-   "ar": "الموعد عند الله. فأي جزء من الغد يمكنك أن تتركه له الليلة؟",
-   "from": "theme"
   },
   "prayer": {
    "en": "Recite this verse calmly, leaving to Allah what only He knows.",

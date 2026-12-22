@@ -205,5 +205,22 @@
  "8.vocab2.7a920bd3f5b8d97d": {
   "verdict": "supported",
   "id": "B3"
+ },
+ "2.theme.19730cd3770c7683": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "3.theme.-3fcd36169f93370e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "6.note.-12dc6bc304dce154": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "6.vocab1.-2fb00caee78445b6": {
+  "verdict": "partly",
+  "id": "T1",
+  "why": "The direction is reversed. T1 says ease follows hardship, so \"with hardship\" would mean \"after hardship\"; \"followed by\" in place of \"with\" reads as hardship following ease, and the Arabic يتبعه (follows it) says something different from the English \"followed by\". Suggested: \"with; here also explained as after\" / \"مع: للمصاحبة، ومما قيل هنا: بعد\"."
  }
 }

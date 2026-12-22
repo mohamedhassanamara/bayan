@@ -17,8 +17,8 @@
    ]
   },
   "similar": {
-   "en": "One report says the verse came down when the Prophet, peace be upon him, arrived in Madinah, where a man kept two measures, one for giving and one for taking.",
-   "ar": "روي أن الآية نزلت حين قدم النبي صلى الله عليه وسلم المدينة، وكان بها رجل له صاعان، يكيل بأحدهما ويكتال بالآخر.",
+   "en": "One report says the verse came down when the Prophet ﷺ arrived in Madinah, where a man kept two measures, one for giving and one for taking.",
+   "ar": "روي أن الآية نزلت حين قدم النبي ﷺ المدينة، وكان بها رجل له صاعان، يكيل بأحدهما ويكتال بالآخر.",
    "src": [
     "B5"
    ]
@@ -182,14 +182,14 @@
  "5": {
   "theme": {
    "en": "It is for a tremendous day, the Day of Judgment, with its trials and terrors, when people are judged and repaid.",
-   "ar": "ذلك ليوم عظيم، هو يوم القيامة، بما فيه من أهوال وحساب وجزاء.",
+   "ar": "ذلك ليوم عظيم، هو يوم القيامة، بما فيه من محن وأهوال وحساب وجزاء.",
    "src": [
     "M1",
     "B1"
    ]
   },
   "note": {
-   "en": "It is called great because of how serious it is. Small and large deeds alike are reckoned then.",
+   "en": "It is called great because of its weight and its severe terror. Small and large deeds alike are reckoned then.",
    "ar": "وصف بالعظيم لعظم شأنه وشدة هوله، وفيه يكون الحساب على القليل والكثير.",
    "src": [
     "T1",
@@ -270,7 +270,7 @@
    ]
   },
   "note": {
-   "en": "Sijjin is explained as the lowest earth. It is also linked to the Arabic word for prison, with the sense of severe confinement.",
+   "en": "Sijjin is explained as the lowest, seventh earth. It is also linked to the Arabic word for prison, with the sense of severe confinement.",
    "ar": "فسر سجين بالأرض السابعة السفلى، وقيل إنه من السجن، والمعنى حبس وضيق شديد.",
    "src": [
     "T2",
@@ -366,7 +366,7 @@
  },
  "10": {
   "theme": {
-   "en": "On that Day there is ruin and loss for those who denied these signs.",
+   "en": "On that Day there is ruin and loss for those who denied Allah's verses.",
    "ar": "هلاك وخسار في ذلك اليوم للمكذبين بآيات الله.",
    "src": [
     "M1",
@@ -546,26 +546,27 @@
    ]
   },
   "note": {
-   "en": "The Prophet, peace be upon him, explained this covering: a sin leaves a dark spot on the heart. If the person repents, the heart is polished clean. If he adds more, the spot grows.",
-   "ar": "بين النبي صلى الله عليه وسلم هذا الرين: الذنب نكتة سوداء في القلب، فإن تاب العبد منه صقل قلبه، وإن زاد زادت.",
+   "en": "Al-Hasan al-Basri described it as sin upon sin until the heart goes blind and dies. The word itself comes from being overcome, as wine overcomes the mind.",
+   "ar": "وصفه الحسن البصري بأنه الذنب على الذنب حتى يعمى القلب فيموت. وأصل الكلمة من الغلبة، كما تغلب الخمر على العقل.",
    "src": [
-    "K2"
+    "K4",
+    "B2"
    ]
   },
   "reflection": {
-   "en": "A heart can be polished clean again. When have you felt your heart become lighter?",
-   "ar": "القلب يصقل من جديد، فمتى شعرت بأن قلبك صار أخف؟",
-   "from": "note"
+   "en": "When have you felt your heart see something clearly, and what helped it?",
+   "ar": "متى شعرت بأن قلبك أبصر أمرا بوضوح؟ وما الذي أعانه على ذلك؟",
+   "from": "theme"
   },
   "action": {
-   "en": "Choose one habit that clouds your heart, and ask Allah's help to leave it, starting small.",
-   "ar": "اختر عادة تثقل قلبك، واستعن بالله على تركها شيئا فشيئا.",
+   "en": "If a habit weighs on your heart, ask Allah's help to leave it, and take the first step today.",
+   "ar": "إن كانت هناك عادة تثقل قلبك، فاستعن بالله على تركها، وابدأ اليوم بالخطوة الأولى.",
    "from": "note"
   },
   "prayer": {
-   "en": "Between the two prostrations, ask for forgiveness and think of a heart made clean.",
-   "ar": "استغفر بين السجدتين، وتذكر القلب حين يصقل.",
-   "from": "note"
+   "en": "Ask Allah in prostration to forgive you and let your heart see the truth.",
+   "ar": "اسأل الله في سجودك أن يغفر لك وأن يبصر قلبك بالحق.",
+   "from": "theme"
   },
   "vocab": [
    {
@@ -579,7 +580,7 @@
    },
    {
     "w": 7,
-    "en": "they used to earn; here, sins",
+    "en": "they earn; here, the sins they commit",
     "ar": "يكسبون: يعملون، والمراد هنا المعاصي",
     "src": [
      "M1",
@@ -590,16 +591,17 @@
  },
  "15": {
   "theme": {
-   "en": "On the Day of Judgment they will be kept from seeing their Lord.",
-   "ar": "يمنعون يوم القيامة من رؤية ربهم.",
+   "en": "Most commentators explain that on the Day of Judgment they will be kept from seeing their Lord. Others say: from His honour and mercy.",
+   "ar": "قال أكثر المفسرين إنهم يمنعون يوم القيامة من رؤية ربهم، وقال بعضهم: من كرامته ورحمته.",
    "src": [
-    "M1",
-    "K1"
+    "B2",
+    "B1",
+    "T2"
    ]
   },
   "note": {
-   "en": "Al-Shafi'i drew hope for the believers from this verse: if those people are kept from seeing Him, it shows that the believers will see Him.",
-   "ar": "استدل الشافعي بهذه الآية على أن المؤمنين يرون ربهم، إذ حجب عنه أولئك.",
+   "en": "Al-Shafi'i took this verse as evidence that the believers will see their Lord.",
+   "ar": "استدل الشافعي بهذه الآية على أن المؤمنين يرون ربهم.",
    "src": [
     "K2",
     "B6"
@@ -643,14 +645,6 @@
     "B1"
    ]
   },
-  "note": {
-   "en": "One punishment is added to another here: being deprived of seeing the Most Merciful, then entering the Fire.",
-   "ar": "في الآية عقوبة تضاف إلى عقوبة: الحرمان من رؤية الرحمن، ثم دخول النار.",
-   "src": [
-    "K1",
-    "S1"
-   ]
-  },
   "prayer": {
    "en": "Ask Allah for refuge from the Fire, for yourself and for all who are dear to you.",
    "ar": "استعذ بالله من النار، لنفسك ولكل عزيز عليك.",
@@ -692,11 +686,6 @@
    "src": [
     "S3"
    ]
-  },
-  "reflection": {
-   "en": "What regularly brings light back into your heart?",
-   "ar": "ما الذي يعيد النور إلى قلبك كلما احتجت إليه؟",
-   "from": "note"
   },
   "action": {
    "en": "Give your heart a little care: a page of the Quran, a walk with dhikr, or time with good company.",
@@ -750,8 +739,8 @@
  },
  "19": {
   "theme": {
-   "en": "What could tell you what Illiyyun is? The question invites the Messenger to wonder at it.",
-   "ar": "ما الذي يعلمك ما عليون؟ سؤال فيه تعجيب للرسول من شأنها.",
+   "en": "What could tell you what Illiyyun is? The question invites the Messenger ﷺ to wonder at it.",
+   "ar": "ما الذي يعلمك ما عليون؟ سؤال فيه تعجيب للرسول ﷺ من شأنها.",
    "src": [
     "M1",
     "T2"
@@ -778,7 +767,7 @@
  },
  "20": {
   "theme": {
-   "en": "It is a written record that does not fade. At-Tabari says it holds Allah's promise of safety from the Fire and of winning Paradise.",
+   "en": "It is a written record that does not fade. Al-Tabari says it holds Allah's promise of safety from the Fire and of winning Paradise.",
    "ar": "هو كتاب مكتوب لا يزول. ويقول الطبري إن فيه أمانا من الله من النار وفوزا بالجنة.",
    "src": [
     "M1",
@@ -799,7 +788,7 @@
    "from": "theme"
   },
   "action": {
-   "en": "Add one quiet line to your record: help someone at home with a chore.",
+   "en": "Add one good line to your record: help someone at home with a chore.",
    "ar": "أضف إلى كتابك سطرا جميلا: ساعد أحد أهل بيتك في عمل من أعماله.",
    "from": "note"
   }
@@ -821,7 +810,7 @@
    ]
   },
   "reflection": {
-   "en": "A good deed may be unknown on earth and honoured in the heavens. Which deed of yours would you like to keep that way?",
+   "en": "A good deed may be unknown on earth and witnessed in the heavens. Which deed of yours would you like to keep that way?",
    "ar": "قد يخفى العمل الصالح في الأرض ويشهده أهل السماء، فأي عمل تحب أن تبقيه كذلك؟",
    "from": "theme"
   },
@@ -838,7 +827,7 @@
    {
     "w": 1,
     "en": "those brought near to Allah",
-    "ar": "المقربون: القريبون من الله، والمراد هنا الملائكة",
+    "ar": "المقربون: القريبون من الله",
     "src": [
      "M1",
      "E1"
@@ -880,7 +869,7 @@
    {
     "w": 3,
     "en": "delight, bliss",
-    "ar": "نعيم: متعة وسعادة تشمل القلب والبدن",
+    "ar": "نعيم: متعة وسعادة",
     "src": [
      "S1",
      "T2"
@@ -947,8 +936,8 @@
    ]
   },
   "reflection": {
-   "en": "When was your face last bright because your heart was glad?",
-   "ar": "متى أشرق وجهك آخر مرة لأن قلبك كان مسرورا؟",
+   "en": "What gladdens your heart so much that it shows on your face?",
+   "ar": "ما الذي يسر قلبك حتى يظهر أثره على وجهك؟",
    "from": "note"
   },
   "action": {
@@ -1026,7 +1015,7 @@
  },
  "26": {
   "theme": {
-   "en": "Its end carries the scent of musk. For a reward like this, let those who compete race to obey Allah.",
+   "en": "It gives off the scent of musk to its very end. For a reward like this, let those who compete race to obey Allah.",
    "ar": "تفوح منه رائحة المسك إلى آخره، وفي مثل هذا الجزاء فليتسابق المتسابقون إلى طاعة الله.",
    "src": [
     "M1",
@@ -1034,9 +1023,11 @@
    ]
   },
   "note": {
-   "en": "The word for competing comes from something precious, which everyone longs to have for himself.",
-   "ar": "أصل التنافس من الشيء النفيس الذي تحرص عليه النفوس، ويريده كل أحد لنفسه.",
+   "en": "The musk is also explained as the seal on the drink, or its final taste. The word for competing comes from something precious, which everyone longs to have for himself.",
+   "ar": "وقيل أيضا إن المسك ختم هذا الشراب، أو آخر طعمه. وأصل التنافس من الشيء النفيس الذي تحرص عليه النفوس، ويريده كل أحد لنفسه.",
    "src": [
+    "B1",
+    "B2",
     "B6"
    ]
   },
@@ -1049,7 +1040,7 @@
   },
   "reflection": {
    "en": "Which people around you inspire you to do more good, simply by being near them?",
-   "ar": "من حولك يشجعك على الخير لمجرد أنك قريب منه؟",
+   "ar": "أي الناس حولك يشجعك على الخير بمجرد قربك منه؟",
    "from": "theme"
   },
   "action": {
@@ -1233,7 +1224,7 @@
   },
   "action": {
    "en": "If someone is being left out of a conversation, bring them in with a kind look or word.",
-   "ar": "إن رأيت من يهمل في مجلس، فأشركه بنظرة لطيفة أو كلمة طيبة.",
+   "ar": "إن رأيت في مجلس من لا يلتفت إليه أحد، فأشركه بنظرة لطيفة أو كلمة طيبة.",
    "from": "note"
   },
   "vocab": [
@@ -1347,15 +1338,15 @@
    ]
   },
   "note": {
-   "en": "At-Tabari says what they were asked to do: believe in Allah and obey Him, not keep watch over others.",
+   "en": "Al-Tabari says what they were asked to do: believe in Allah and obey Him, not keep watch over others.",
    "ar": "يبين الطبري ما كلفوا به: الإيمان بالله والعمل بطاعته، لا مراقبة غيرهم.",
    "src": [
     "T2"
    ]
   },
   "reflection": {
-   "en": "What would you have more room for if you worried less about other people's business?",
-   "ar": "ما الذي يتسع له وقتك لو خف انشغالك بشؤون غيرك؟",
+   "en": "What helps you keep your attention on your own deeds?",
+   "ar": "ما الذي يعينك على الانشغال بعملك أنت؟",
    "from": "note"
   },
   "action": {
@@ -1424,16 +1415,17 @@
  },
  "35": {
   "theme": {
-   "en": "On adorned couches they look at what Allah has given them, and among the greatest of it is looking at His noble Face.",
-   "ar": "على السرر المزينة ينظرون إلى ما أعطاهم الله من النعيم، ومن أعظمه النظر إلى وجهه الكريم.",
+   "en": "On adorned couches they look. One explanation is that they look at the bliss Allah has given them, and among the greatest of it is looking at His noble Face. Another is that they look at the disbelievers in the Fire.",
+   "ar": "على السرر المزينة ينظرون. قيل: إلى ما أعطاهم الله من النعيم، ومن أعظمه النظر إلى وجهه الكريم. وقيل: إلى الكفار وهم في النار.",
    "src": [
     "M1",
-    "N1"
+    "N1",
+    "T1"
    ]
   },
   "note": {
-   "en": "Ibn Kathir reads this as an answer to those who called them astray: they are Allah's friends, brought near and looking at their Lord.",
-   "ar": "يرى ابن كثير في هذا جوابا لمن زعم أنهم ضالون، فهم أولياء الله المقربون ينظرون إلى ربهم.",
+   "en": "Ibn Kathir reads this as an answer to those who called them astray: they are Allah's friends, looking at their Lord.",
+   "ar": "يرى ابن كثير في هذا جوابا لمن زعم أنهم ضالون، فهم أولياء الله ينظرون إلى ربهم.",
    "src": [
     "K1"
    ]

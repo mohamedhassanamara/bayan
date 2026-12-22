@@ -492,5 +492,98 @@
  "25.vocab8.-59d09ae0b4ab3635": {
   "verdict": "supported",
   "id": "B1"
+ },
+ "2.prayer.-1e88b05f9777190c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "3.theme.27ffc75989bf65be": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "5.theme.-41ea786a47b0357e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "8.note.-12fc9ca32fc240b7": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "12.note.11d91e588f862650": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "13.theme.-65c60f3c95e1acc5": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "13.note.-1dfc753fb7150480": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "15.note.6ee5de70ada10774": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "15.vocab5.-1a62b09f0e3b36a4": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "16.vocab2.-6b5d0f80c541e8e8": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "17.theme.76a3b0df6d166c7b": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "17.action.-1d04e13d9be1a3e5": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "18.note.-4504cc0ffddfc7da": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "19.theme.-1a86302bdea9928": {
+  "verdict": "partly",
+  "id": "B5",
+  "why": "\"This is what the oaths affirm\" / \"هذا جواب القسم\" is not in M1 or B5; it is in S1 (والمقسم عليه قوله: لتركبن), which is not cited. The rest is supported. Fix: add S1 to the citations."
+ },
+ "19.note.1fc421e8916a5d1c": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "19.action.076ecec51511bb82": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "24.prayer.6af99f7603c7facc": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "25.note.-5bf8dbca6b227cfc": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "2.note.58c111a79a66799b": {
+  "verdict": "supported",
+  "id": "T9"
+ },
+ "10.note.3f0c1d1cee581fbe": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "14.note.-3c43d92b1a4ec406": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "19.theme.-5448f380fde452d6": {
+  "verdict": "supported",
+  "id": "B5"
+ },
+ "25.note.-270ada20d75fed4": {
+  "verdict": "supported",
+  "id": "T1"
  }
 }

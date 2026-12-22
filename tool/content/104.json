@@ -9,8 +9,8 @@
    ]
   },
   "note": {
-   "en": "The two words are explained in different ways. One view is that the first is mocking by gesture and the second by speech. Another is that one is behind a person's back and the other to their face.",
-   "ar": "تعددت الأقوال في الفرق بين الكلمتين، فقيل: الأولى العيب بالإشارة والفعل والثانية بالقول، وقيل: الأولى في الغيبة والثانية في الوجه.",
+   "en": "The two words are explained in different ways. One view is that the first is finding fault by gesture and action, and the second by speech. Another is that one is behind a person's back and the other to their face.",
+   "ar": "تعددت الأقوال في الفرق بين الكلمتين، فقيل: الأولى العيب بالإشارة والفعل والثانية بالقول، وقيل: الأولى في غياب الشخص والثانية في وجهه.",
    "src": [
     "S3",
     "B4"
@@ -38,11 +38,12 @@
    },
    {
     "w": 2,
-    "en": "a constant backbiter",
-    "ar": "همزة: كثير الاغتياب للناس",
+    "en": "here, one who backbites often; explained in several ways",
+    "ar": "همزة: كثير الاغتياب هنا، وفسرت بغير ذلك",
     "src": [
-     "N1",
-     "T4"
+     "M1",
+     "B4",
+     "B7"
     ]
    },
    {
@@ -190,7 +191,7 @@
  },
  "5": {
   "theme": {
-   "en": "A question put to the Prophet: what could tell you what this crushing Fire is? It shows how serious and terrifying it is.",
+   "en": "A question put to the Prophet, peace be upon him: what could tell you what this crushing Fire is? It shows how serious and terrifying it is.",
    "ar": "سؤال للنبي صلى الله عليه وسلم عن حقيقة هذه النار التي تحطم ما يلقى فيها، وفيه تعظيم لها وتهويل لشأنها.",
    "src": [
     "M1",
@@ -330,8 +331,8 @@
  },
  "9": {
   "theme": {
-   "en": "It is shut with long, extended columns so that they cannot leave it.",
-   "ar": "تغلق عليهم بأعمدة طويلة ممتدة، فلا يخرجون منها.",
+   "en": "One explanation: the Fire is shut on them with long, extended columns so that they cannot leave it.",
+   "ar": "مما قيل في معناها: إن النار تغلق عليهم بأعمدة طويلة ممتدة، فلا يخرجون منها.",
    "src": [
     "M1",
     "S1"
@@ -349,11 +350,6 @@
   "reflection": {
    "en": "The surah began with how people speak about each other. What will you take from it into your next conversation?",
    "ar": "بدأت السورة بحديث الناس بعضهم عن بعض، فماذا تحمل منها إلى حديثك القادم؟",
-   "from": "theme"
-  },
-  "action": {
-   "en": "Ask Allah for pardon and well-being, for yourself and for someone you once hurt.",
-   "ar": "اسأل الله العفو والعافية لك ولشخص آذيته يوما.",
    "from": "theme"
   },
   "vocab": [

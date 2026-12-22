@@ -9,7 +9,7 @@
    ]
   },
   "note": {
-   "en": "It is one of several names that the Quran gives this day, such as al-Haqqah, at-Tammah, as-Sakhkhah and al-Ghashiyah.",
+   "en": "It is one of several names of this day, such as al-Haqqah, at-Tammah, as-Sakhkhah and al-Ghashiyah.",
    "ar": "لهذا اليوم أسماء عدة، منها الحاقة والطامة والصاخة والغاشية.",
    "src": [
     "K2"
@@ -65,8 +65,8 @@
  },
  "3": {
   "theme": {
-   "en": "The Prophet is asked what could tell him about this Hour. It is the Day of Resurrection.",
-   "ar": "يسأل النبي صلى الله عليه وسلم: ما الذي أعلمك بهذه الساعة؟ وهي يوم القيامة.",
+   "en": "The Prophet, peace be upon him, is asked what could tell him about this Hour. It is the Day of Resurrection.",
+   "ar": "يسأل النبي صلى الله عليه وسلم: وما الذي يعلمك ما هذه الساعة؟ وهي يوم القيامة.",
    "src": [
     "M1",
     "M2",
@@ -74,7 +74,7 @@
    ]
   },
   "note": {
-   "en": "Asking again makes the matter greater still in the listener's mind.",
+   "en": "Asking again shows how great the matter of this Hour is.",
    "ar": "في إعادة السؤال تعظيم لأمر هذه الساعة وتفخيم لشأنها.",
    "src": [
     "S1"
@@ -198,6 +198,7 @@
    "ar": "ثم ينقسم الناس، فيذكر أولا من رجحت حسناته على سيئاته.",
    "src": [
     "M1",
+    "S1",
     "S2"
    ]
   },
@@ -350,7 +351,7 @@
    {
     "w": 0,
     "en": "his mother; here explained as his home",
-    "ar": "فأمه: فسرت هنا بمأواه",
+    "ar": "فأمه: والدته في الأصل، وفسرت هنا بمأواه",
     "src": [
      "M1",
      "T13"
@@ -402,7 +403,7 @@
  },
  "11": {
   "theme": {
-   "en": "It is a fire of intense heat.",
+   "en": "It is a fire of intense heat, with fierce flames.",
    "ar": "هي نار شديدة الحرارة، قوية اللهيب.",
    "src": [
     "M1",
@@ -410,21 +411,22 @@
    ]
   },
   "note": {
-   "en": "It is said to be 70 times hotter than the fire of this world. The comment then ends with a plea for Allah's protection from it.",
-   "ar": "قيل في وصفها: زادت حرارتها على حرارة نار الدنيا بمقدار 70 ضعفا، ثم ختم المفسر كلامه بالاستجارة بالله منها.",
+   "en": "The word for \"hot\" is explained as a fire that has been heated by the fuel burning on it.",
+   "ar": "فسر وصفها بالحامية بأنها نار قد حميت من الوقود عليها.",
    "src": [
-    "S1"
+    "N1",
+    "T1"
    ]
   },
   "reflection": {
    "en": "What would you ask Allah to protect you and your family from?",
    "ar": "مم تحب أن يجيرك الله أنت وأهلك؟",
-   "from": "note"
+   "from": "theme"
   },
   "action": {
    "en": "Make a short du'a for safety from the Fire, and include people beyond your own family.",
    "ar": "ادع دعاء قصيرا بالنجاة من النار، وأشرك فيه غير أهلك من الناس.",
-   "from": "note"
+   "from": "theme"
   },
   "vocab": [
    {

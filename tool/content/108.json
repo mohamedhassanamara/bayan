@@ -1,7 +1,7 @@
 {
  "1": {
   "theme": {
-   "en": "Allah tells the Prophet that He has given him abundant good. Part of it is the river of al-Kawthar in Paradise.",
+   "en": "Allah tells the Prophet, peace be upon him, that He has given him abundant good. Part of it is the river of al-Kawthar in Paradise.",
    "ar": "يخبر الله نبيه صلى الله عليه وسلم أنه أعطاه الخير الكثير، ومنه نهر الكوثر في الجنة.",
    "src": [
     "M1",
@@ -109,7 +109,7 @@
  },
  "3": {
   "theme": {
-   "en": "The one who hates the Prophet, and hates the guidance he brought, is the one cut off from all good.",
+   "en": "The one who hates the Prophet, peace be upon him, and hates the guidance he brought, is the one cut off from all good.",
    "ar": "من يبغض النبي صلى الله عليه وسلم ويبغض ما جاء به من الهدى هو المقطوع من كل خير.",
    "src": [
     "M1",
@@ -117,11 +117,13 @@
    ]
   },
   "note": {
-   "en": "It is reported that al-As ibn Wa'il used to say the Prophet would be forgotten after his death, as he had no descendants. Other people are also named as the occasion.",
-   "ar": "مما روي أن العاص بن وائل كان يقول إن النبي صلى الله عليه وسلم سينقطع ذكره بعد موته لأنه لا عقب له، وذكر غيره أيضا في سبب النزول.",
+   "en": "It is reported that al-As ibn Wa'il used to claim that the Prophet, peace be upon him, had no descendants and would be forgotten after his death. Other people are also named as the occasion.",
+   "ar": "مما روي أن العاص بن وائل كان يزعم أن النبي صلى الله عليه وسلم لا عقب له، وأن ذكره سينقطع بعد موته، وذكر غيره أيضا في سبب النزول.",
    "src": [
     "B4",
-    "K3"
+    "K3",
+    "K5",
+    "K9"
    ]
   },
   "reflection": {
@@ -130,7 +132,7 @@
    "from": "theme"
   },
   "action": {
-   "en": "Read one short story from the Prophet's life and share it with someone at home.",
+   "en": "Read one short story from the life of the Prophet, peace be upon him, and share it with someone at home.",
    "ar": "اقرأ موقفا قصيرا من سيرة النبي صلى الله عليه وسلم، وحدث به أهل بيتك.",
    "from": "theme"
   },

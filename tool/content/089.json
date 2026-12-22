@@ -50,8 +50,8 @@
    ]
   },
   "note": {
-   "en": "Another explanation is the ten nights of Ramadan. Al-Sa'di accepts either one, because both hold days of great merit and acts of worship not found at other times.",
-   "ar": "وقيل: هي عشر رمضان. ويصحح السعدي القولين، لأن في كل منهما أياما فاضلة وعبادات لا تقع في غيرها.",
+   "en": "Another explanation is the last ten nights of Ramadan. Al-Sa'di accepts either one, because both hold days of great merit and acts of worship not found at other times.",
+   "ar": "وقيل: هي العشر الأواخر من رمضان. ويصحح السعدي القولين، لأن في كل منهما أياما فاضلة وعبادات لا تقع في غيرها.",
    "src": [
     "S1",
     "B3"
@@ -232,7 +232,7 @@
    ]
   },
   "note": {
-   "en": "\"Seeing\" here is with the heart and insight. The people of Makkah were being warned through a people who had lived longer and been stronger than they were.",
+   "en": "\"Seeing\" here is with the heart and insight. The verse puts fear into the people of Makkah through a people who had lived longer and been stronger than they were.",
    "ar": "الرؤية هنا بالقلب والبصيرة. وفي الآية تخويف لأهل مكة بقوم كانوا أطول أعمارا وأشد قوة منهم.",
    "src": [
     "S1",
@@ -274,9 +274,10 @@
    ]
   },
   "note": {
-   "en": "Iram is explained as a tribe or the ruling house of Aad, a view Ibn Kathir calls good and strong. Others said it was the name of a town.",
-   "ar": "مما قيل في إرم: إنها قبيلة من عاد وبيت مملكتهم، ووصف ابن كثير هذا القول بأنه حسن قوي. وقال آخرون: هي اسم بلدة.",
+   "en": "Iram is explained as a tribe of Aad, their ruling house, a view Ibn Kathir calls good and strong. Others said it was the name of a town.",
+   "ar": "مما قيل في إرم: إنها قبيلة من عاد، وهي بيت مملكتهم، ووصف ابن كثير هذا القول بأنه حسن قوي. وقال آخرون: هي اسم بلدة.",
    "src": [
+    "T16",
     "K4",
     "T3"
    ]
@@ -309,8 +310,8 @@
  },
  "8": {
   "theme": {
-   "en": "No people like them had been created in the lands, in the size of their bodies and their great strength.",
-   "ar": "لم يخلق مثلهم في البلاد في عظم الأجسام وشدة القوة.",
+   "en": "No people like them had been created in the lands in their time, in the size of their bodies and their great strength.",
+   "ar": "لم يخلق مثلهم في البلاد في زمانهم، في عظم الأجسام وشدة القوة.",
    "src": [
     "M1",
     "N1",
@@ -318,11 +319,10 @@
    ]
   },
   "note": {
-   "en": "Their prophet Hud reminded them that this strength was a blessing from Allah, and guided them to use it in obeying Him.",
-   "ar": "ذكرهم نبيهم هود بأن هذه القوة نعمة من الله، وأرشدهم إلى أن يستعملوها في طاعته.",
+   "en": "Hud reminded Aad that Allah had increased them in stature, and called them to keep His blessings in mind so that they might succeed.",
+   "ar": "ذكر هود قومه عادا بأن الله زادهم بسطة في الخلق، ودعاهم إلى تذكر نعم الله عليهم لعلهم يفلحون.",
    "src": [
-    "S1",
-    "K2"
+    "S1"
    ]
   },
   "reflection": {
@@ -512,8 +512,8 @@
   "vocab": [
    {
     "w": 0,
-    "en": "and they did much of",
-    "ar": "فأكثروا: زادوا وبالغوا",
+    "en": "and they did a great deal",
+    "ar": "فأكثروا: فعلوا الكثير",
     "src": [
      "M1"
     ]
@@ -532,7 +532,7 @@
  "13": {
   "theme": {
    "en": "So Allah sent His severe punishment upon them, because of the corruption they spread and their rebellion against Him.",
-   "ar": "فأنزل الله بهم عذابه الشديد، بسبب إفسادهم في البلاد وطغيانهم.",
+   "ar": "فأنزل الله بهم عذابه الشديد، بسبب إفسادهم في البلاد وطغيانهم عليه.",
    "src": [
     "M1",
     "T1"
@@ -554,8 +554,8 @@
   "vocab": [
    {
     "w": 0,
-    "en": "poured, sent down",
-    "ar": "فصب: أنزل",
+    "en": "poured, here sent down",
+    "ar": "فصب: سكب، والمراد هنا أنزل",
     "src": [
      "K1",
      "T1"
@@ -581,8 +581,8 @@
    ]
   },
   "note": {
-   "en": "Ibn Abbas explained that He sees and hears. Ibn Kathir adds that He judges with justice and is far above any wrong. The one who disobeys may be given a little time first.",
-   "ar": "فسرها ابن عباس بأن الله يسمع ويرى، وزاد ابن كثير أنه يحكم بعدله وهو منزه عن الظلم. ومن يعصيه قد يمهله قليلا.",
+   "en": "Ibn Abbas explained that He sees and hears. Ibn Kathir adds that He judges with justice and is far above any wrong. Al-Sa'di says that the one who disobeys Him is given a little time, then seized with overwhelming might.",
+   "ar": "فسرها ابن عباس بأن الله يسمع ويرى، وزاد ابن كثير أنه يحكم بعدله وهو منزه عن الظلم. وذكر السعدي أن من يعصيه يمهله قليلا، ثم يأخذه بقوته وقدرته.",
    "src": [
     "B1",
     "K1",
@@ -690,8 +690,8 @@
    "from": "note"
   },
   "action": {
-   "en": "Name three things in your body that work well, and thank Allah for them.",
-   "ar": "اذكر ثلاثة أشياء في جسمك تعمل جيدا، واحمد الله عليها.",
+   "en": "Name three blessings you still have today, and thank Allah for them.",
+   "ar": "اذكر ثلاث نعم لا تزال عندك اليوم، واحمد الله عليها.",
    "from": "note"
   },
   "vocab": [
@@ -717,8 +717,8 @@
  },
  "17": {
   "theme": {
-   "en": "No, wealth does not prove Allah's pleasure, nor does hardship prove a person's low worth. The truth is that you do not treat the orphan with honour.",
-   "ar": "كلا، ليست النعمة دليلا على رضا الله، ولا الضيق دليلا على هوان العبد. بل أنتم لا تكرمون اليتيم.",
+   "en": "No, wealth does not prove Allah's pleasure, nor does hardship prove a person's low worth. The truth is that the people rebuked here do not treat the orphan with honour.",
+   "ar": "كلا، ليست النعمة دليلا على رضا الله، ولا الضيق دليلا على هوان العبد. والواقع أن المخاطبين بهذا اللوم لا يكرمون اليتيم.",
    "src": [
     "M1",
     "N1"
@@ -734,7 +734,7 @@
   },
   "reflection": {
    "en": "Do you know someone with little money whose character you deeply respect?",
-   "ar": "هل تعرف شخصا قليل المال تجل أخلاقه كثيرا؟",
+   "ar": "هل تعرف شخصا قليل المال تحترم أخلاقه كثيرا؟",
    "from": "note"
   },
   "action": {
@@ -774,8 +774,8 @@
  },
  "18": {
   "theme": {
-   "en": "Nor do you encourage one another to feed the poor person who cannot find enough to eat.",
-   "ar": "ولا يحث بعضكم بعضا على إطعام المسكين الذي لا يجد ما يأكله.",
+   "en": "Nor do they encourage one another to feed the poor person who cannot find enough to eat.",
+   "ar": "ولا يحث بعضهم بعضا على إطعام المسكين الذي لا يجد ما يأكله.",
    "src": [
     "M1",
     "S1"
@@ -829,8 +829,8 @@
  },
  "19": {
   "theme": {
-   "en": "You devour inheritance greedily, taking the shares of weak people such as women and children, without caring whether it is lawful.",
-   "ar": "وتأكلون الميراث أكلا شديدا، فتأخذون حق الضعفاء من النساء والصغار، ولا تبالون أهو حلال أم حرام.",
+   "en": "They devour inheritance greedily, taking the shares of weak people such as women and children, without caring whether it is lawful.",
+   "ar": "ويأكلون الميراث أكلا شديدا، فيأخذون حق الضعفاء من النساء والصغار، ولا يبالون أهو حلال أم حرام.",
    "src": [
     "M1",
     "B1"
@@ -877,8 +877,8 @@
  },
  "20": {
   "theme": {
-   "en": "And you love wealth with an excessive love, so that you hold back from spending it for Allah's sake.",
-   "ar": "وتحبون المال حبا مفرطا، فتبخلون بإنفاقه في سبيل الله.",
+   "en": "And they love wealth with an excessive love, so that they hold back from spending it for Allah's sake.",
+   "ar": "وحبهم للمال مفرط، فيبخلون بإنفاقه في سبيل الله.",
    "src": [
     "M1",
     "N1"
@@ -925,8 +925,8 @@
  },
  "21": {
   "theme": {
-   "en": "This is not how you should be. A day is coming when the earth will be shaken hard and broken up.",
-   "ar": "ما هكذا ينبغي أن تكونوا، فسيأتي يوم تزلزل فيه الأرض زلزالا شديدا ويكسر بعضها بعضا.",
+   "en": "This is not how people should be. A day is coming when the earth will be shaken hard and broken up.",
+   "ar": "ما هكذا ينبغي أن يكون الناس، فسيأتي يوم تزلزل فيه الأرض زلزالا شديدا ويكسر بعضها بعضا.",
    "src": [
     "N1",
     "N2",
@@ -949,11 +949,12 @@
   "vocab": [
    {
     "w": 2,
-    "en": "is shaken and crushed",
-    "ar": "دكت: زلزلت وحركت بشدة",
+    "en": "is levelled; also explained as broken up, or shaken hard",
+    "ar": "دكت: سويت، وفسرت أيضا بأنها كسرت أو زلزلت بشدة",
     "src": [
-     "M1",
-     "T4"
+     "K1",
+     "N1",
+     "M1"
     ]
    },
    {
@@ -976,7 +977,7 @@
    ]
   },
   "note": {
-   "en": "The angels stand row after row. Al-Sa'di describes these as rows of humility before the King.",
+   "en": "The angels stand row after row. Al-Sa'di describes these as rows of submission and lowliness before the King, the Compeller.",
    "ar": "تأتي الملائكة صفا بعد صف، ويصفها السعدي بأنها صفوف خضوع وذل للملك الجبار.",
    "src": [
     "S1"
@@ -1091,8 +1092,8 @@
   "vocab": [
    {
     "w": 1,
-    "en": "if only I had",
-    "ar": "ليتني: كلمة تمن وندم",
+    "en": "if only I",
+    "ar": "يا ليتني: كلمة تمن وندم",
     "src": [
      "M1",
      "T2"
@@ -1101,7 +1102,7 @@
    {
     "w": 2,
     "en": "I sent ahead",
-    "ar": "قدمت: عملت من قبل",
+    "ar": "قدمت: أرسلت أمامي من العمل",
     "src": [
      "M1",
      "B1"
@@ -1135,11 +1136,6 @@
     "S1"
    ]
   },
-  "reflection": {
-   "en": "What helps you keep the Hereafter in mind during ordinary days?",
-   "ar": "ما الذي يعينك على تذكر الآخرة في أيامك العادية؟",
-   "from": "note"
-  },
   "prayer": {
    "en": "At this verse, ask Allah quietly in your heart for safety on that day.",
    "ar": "عند هذه الآية، اسأل الله في قلبك السلامة في ذلك اليوم.",
@@ -1167,17 +1163,12 @@
    ]
   },
   "note": {
-   "en": "Another recitation of these two verses reads \"no one will be punished\" and \"no one will be bound\". One explanation then takes them to mean a particular disbeliever.",
-   "ar": "في الآيتين قراءة أخرى بفتح الذال والثاء، أي: لا يعذب أحد ولا يوثق أحد كذلك. وقيل حينئذ: المراد كافر بعينه.",
+   "en": "Another recitation of these two verses means that no one is punished as Allah punishes on that day, and no one is bound as He binds. One explanation takes them to be about a particular disbeliever.",
+   "ar": "في الآيتين قراءة أخرى بفتح الذال والثاء، معناها: لا يعذب أحد كعذاب الله يومئذ، ولا يوثق أحد كوثاقه. وقيل: المراد كافر بعينه.",
    "src": [
     "B2",
     "B3"
    ]
-  },
-  "reflection": {
-   "en": "The next verses turn to the soul at peace. What brings your own soul some peace?",
-   "ar": "تنتقل الآيات بعدها إلى النفس المطمئنة. ما الذي يبعث الطمأنينة في نفسك؟",
-   "from": "theme"
   },
   "vocab": [
    {
@@ -1202,8 +1193,8 @@
  },
  "27": {
   "theme": {
-   "en": "The believer's soul is then addressed: you soul at peace, settled in faith in Allah and in remembering Him.",
-   "ar": "ثم تنادى نفس المؤمن: يا أيتها النفس المطمئنة إلى الإيمان بالله وذكره.",
+   "en": "The believer's soul is then addressed, the soul at peace, settled in faith in Allah and in remembering Him.",
+   "ar": "ثم تنادى نفس المؤمن التي اطمأنت إلى الإيمان بالله وذكره.",
    "src": [
     "M1",
     "S1"
@@ -1251,7 +1242,7 @@
  "28": {
   "theme": {
    "en": "The soul is told to return to its Lord, pleased with Him and His reward, while He is pleased with it.",
-   "ar": "يقال للنفس: ارجعي إلى ربك راضية عنه وعن ثوابه، وهو راض عنك.",
+   "ar": "يقال للنفس أن تعود إلى ربها، راضية عنه وعن ثوابه، وهو راض عنها.",
    "src": [
     "M1",
     "S1"
@@ -1362,10 +1353,10 @@
    ]
   },
   "note": {
-   "en": "The two commands go together: enter among My servants, and enter My Paradise. It is also reported that the first means entering into obedience to Allah, or into His mercy.",
-   "ar": "جاء الأمران معا: الدخول في عباد الله، ودخول جنته. ونقل أيضا أن معنى الأول: ادخلي في طاعتي، وقيل: في رحمتي.",
+   "en": "The two commands go together: entering among Allah's righteous servants, and entering His Paradise. It is also reported that the first means entering into obedience to Allah, or into His mercy.",
+   "ar": "جاء الأمران معا: الدخول في عباد الله الصالحين، ودخول جنته. ونقل أيضا أن معنى الأول الدخول في طاعته، وقيل: في رحمته.",
    "src": [
-    "T2",
+    "T1",
     "T6",
     "T7"
    ]

@@ -168,5 +168,31 @@
  "7.vocab1.-291a44309e1ac260": {
   "verdict": "supported",
   "id": "N1"
+ },
+ "1.vocab3.-e2feb9a808e57a0": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "English says the repayment that takes place on Judgement Day; Arabic says the word here means the Day itself. The cited sentences (M1, B5) say requital and reckoning. Suggested Arabic: \"الدين: الجزاء والحساب، والمراد هنا الجزاء يوم القيامة\"."
+ },
+ "2.reflection.-54509c06806de5a5": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "2.vocab2.-3a7c0490c09d1e1a": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "3.similar.-26e2865f92916c76": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "5.note.-5348f2177b8ac1bd": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "1.vocab3.27c6f8ea2d1eeabc": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The languages differ: English means the repayment that happens on Judgement Day, as in M1; the Arabic says the meaning here is the Day itself 'and what is in it of the two', which is also awkward. Fix AR: 'الدين: الجزاء والحساب، والمراد هنا الجزاء يوم القيامة'; EN: 'repayment and reckoning; here, the repayment on Judgement Day'."
  }
 }

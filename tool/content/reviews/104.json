@@ -190,5 +190,21 @@
  "9.vocab2.-47884e16db7e5495": {
   "verdict": "supported",
   "id": "M1"
+ },
+ "1.note.5264477320729f33": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "1.vocab2.5a328ef4f612055c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "9.theme.560fbd20c5b4f5be": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "9.action.76f23587ffe978d7": {
+  "verdict": "follows",
+  "id": ""
  }
 }

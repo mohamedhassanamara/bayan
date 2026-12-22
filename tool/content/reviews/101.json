@@ -231,5 +231,41 @@
  "11.vocab1.-50b3672e1eb6364d": {
   "verdict": "supported",
   "id": "M1"
+ },
+ "1.note.-490d3c4afd4653e": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "3.theme.-15f9133af347f3f5": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "3.note.-3464403c7f01b268": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "6.theme.65b4d14cbc7c41df": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "9.vocab0.3e4ac57d22386020": {
+  "verdict": "supported",
+  "id": "T13"
+ },
+ "11.theme.-18d6074e94b20f65": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "11.note.0c6ed2b4b8e99dbc": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "11.reflection.-32b033c25b105e5c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "11.action.68659b6325538bfb": {
+  "verdict": "follows",
+  "id": ""
  }
 }

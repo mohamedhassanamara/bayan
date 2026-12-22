@@ -9,8 +9,8 @@
    ]
   },
   "note": {
-   "en": "He was eager for people to be guided, and hoped that the wealthy man before him would be. These verses came to him as a gentle reproach.",
-   "ar": "كان ﷺ حريصا على هداية الخلق، ويرجو هداية الغني الذي أمامه، فجاءت الآيات عتابا لطيفا له.",
+   "en": "He was eager for people to be guided, and hoped that the wealthy man he was addressing among them would be. These verses came to him as a gentle reproach.",
+   "ar": "كان ﷺ حريصا على هداية الخلق، ويرجو هداية الغني الذي كان يخاطبه من بينهم، فجاءت الآيات عتابا لطيفا له.",
    "src": [
     "S3"
    ]
@@ -597,11 +597,6 @@
   "reflection": {
    "en": "Which verse would you love people to see in the way you treat them?",
    "ar": "أي آية تتمنى أن يراها الناس في معاملتك لهم؟",
-   "from": "note"
-  },
-  "action": {
-   "en": "Let what you recite shape one conversation: speak gently in it.",
-   "ar": "اجعل لما تتلوه أثرا في حديث واحد، وتكلم فيه بلطف.",
    "from": "note"
   },
   "vocab": [
@@ -1683,8 +1678,8 @@
    ]
   },
   "reflection": {
-   "en": "Where do your heart and your actions agree most beautifully? What would help them agree more often?",
-   "ar": "أين يتفق قلبك وعملك أجمل اتفاق؟ وما الذي يعينهما على مزيد من ذلك؟",
+   "en": "When do you feel that your heart and your actions agree? What would help that happen more often?",
+   "ar": "متى تشعر بأن قلبك وعملك متفقان؟ وما الذي يعينك على مزيد من ذلك؟",
    "from": "note"
   },
   "action": {

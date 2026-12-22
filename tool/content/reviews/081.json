@@ -611,5 +611,79 @@
  "29.vocab1.429d039fbefa13e5": {
   "verdict": "supported",
   "id": "T2"
+ },
+ "1.note.64eeb593e7f79df4": {
+  "verdict": "supported",
+  "id": "B6"
+ },
+ "3.note.-339567420ad87c8d": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "S1 joins the removal with \"and\" (وأزيلت), not as a further stage after the dust. English adds \"and then they are gone\"; Arabic has only \"وتزال\". Fix the English: \"...then fine dust, and they are removed from their places.\""
+ },
+ "3.reflection.5e7edc2e8d970938": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "4.theme.70f03db4c30cdb82": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "13.note.-4ba95e5a7fc8139e": {
+  "verdict": "supported",
+  "id": "T9"
+ },
+ "14.similar.479572ce6f63692b": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "14.vocab3.-1e31d936047a7415": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "15.theme.-511ca7fd367bc628": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "16.theme.687004de414ad6fb": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "16.note.-3979153d325a9367": {
+  "verdict": "supported",
+  "id": "B9"
+ },
+ "18.theme.-4c002306e390aecf": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "22.reflection.-341b39df0df6d095": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "24.vocab3.158af4074888598c": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "26.note.647f1df1f6b1c351": {
+  "verdict": "partly",
+  "id": "B1",
+  "why": "B1 asks WHERE they are turning (أين تعدلون) and the Arabic says \"إلى أين تنصرفون\", but the English asks WHY. Fix the English: \"where are you turning, away from the Quran, when healing and clarity are in it?\""
+ },
+ "28.theme.46aa828c08f84892": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "29.note.-2043a2699b4f37d4": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "3.note.-7666a8a698084121": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "26.note.-798064b174d48978": {
+  "verdict": "supported",
+  "id": "B1"
  }
 }

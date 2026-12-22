@@ -616,5 +616,73 @@
  "26.vocab3.2873317d4a35b365": {
   "verdict": "supported",
   "id": "M1"
+ },
+ "3.note.60ddd4af935a839f": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "3.reflection.562c8cf047fed5d2": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "3.action.-704d680db499b4bb": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "4.theme.4b9dc48b8f2ca831": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "4.vocab0.77f1458a0d8da91f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "5.note.4c613569aa8785d6": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "6.vocab5.-149d65cb263104a9": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "16.note.0befa6e5396156fd": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "17.note.23b463dc03623685": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "18.theme.2377ba264c7aaf65": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "19.theme.43be3527cc804024": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "19.reflection.0b623b864f1ab15a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "20.theme.77a71bd509a62472": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "21.note.25e38d78445fce71": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "23.theme.-14427259e7cbc4de": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "23.vocab3.2f07103ed6eb07f6": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "24.theme.-4a853ac70adc9d81": {
+  "verdict": "supported",
+  "id": "M1"
  }
 }

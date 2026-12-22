@@ -440,5 +440,67 @@
   "verdict": "supported",
   "id": "M1",
   "why": "Optional: AR adds \"من الله بالطاعة\"; \"اقترب: ادن\" is enough and matches EN."
+ },
+ "6.theme.-5de723a558a0f920": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "6.note.-609b7c8c34acf8cd": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "6.vocab0.121a6d2b9379b50d": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "7.vocab2.-711e7c51909c8cd5": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "8.reflection.61f4c3742d8557d7": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "8.action.-1f8545e18d4142df": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "10.similar.3677907242479ebe": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "12.note.239d04f6ffb10417": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "14.reflection.0d6405d177704d1b": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "15.theme.070a5bcccd7d51eb": {
+  "verdict": "supported",
+  "id": "N5"
+ },
+ "15.reflection.-1e84a2287db21b5e": {
+  "verdict": "misleading",
+  "id": "",
+  "why": "The Arabic says في قوله and then puts \"إن لم يكف\" in quotation marks, but the verse reads لئن لم ينته, so a paraphrase is presented as the words of the Quran. Use the verse quote token {96:15:1-3}, or drop قوله and the quotation marks: \"في تعليق الوعيد على عدم الكف مجال للرجوع، فما الذي تحب أن تتركه بعون الله؟\"."
+ },
+ "16.vocab2.-597e502ed45e40e": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "17.similar.42313674cba1ebb8": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "19.vocab3.76f2a21947143dac": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "15.reflection.-59c326da7cde3f40": {
+  "verdict": "misleading",
+  "id": "",
+  "why": "The first sentence follows, but 'What would you like to leave behind' presumes the reader has something to stop, straight after a threat aimed at one who harmed and rejected the Prophet. The rules say reflections never presume a failing. Fix EN: 'Is there anything you would like to leave behind, with Allah's help?' AR: 'فهل هناك شيء تحب أن تتركه بعون الله؟'"
  }
 }

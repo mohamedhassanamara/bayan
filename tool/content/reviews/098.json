@@ -192,5 +192,22 @@
  "8.vocab19.-353e7bfed6afac15": {
   "verdict": "supported",
   "id": "S2"
+ },
+ "1.note.7d0cc7006ee4d9f8": {
+  "verdict": "supported",
+  "id": "T11"
+ },
+ "2.vocab4.-2807be883772c1ac": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "4.note.4ba2edb57b5f0ee9": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "English generalises to everyone who denied his prophethood; N1 says this only of those among the People of the Book, as the Arabic does. Suggested English: \"Those of the People of the Book who denied Muhammad's prophethood, peace be upon him, did so out of transgression and envy.\""
+ },
+ "4.note.-40e5457689893fe1": {
+  "verdict": "supported",
+  "id": "N1"
  }
 }

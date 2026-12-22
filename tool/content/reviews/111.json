@@ -115,5 +115,21 @@
  "5.vocab4.-63c3a665ac15b5ec": {
   "verdict": "supported",
   "id": "K11"
+ },
+ "1.note.-4bcfd7c829a84a28": {
+  "verdict": "supported",
+  "id": "B6"
+ },
+ "2.vocab5.-330e93ee034f2036": {
+  "verdict": "supported",
+  "id": "T6"
+ },
+ "4.note.2d97ce2e18fcbb9d": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "5.theme.-66c88637cd05f1d2": {
+  "verdict": "supported",
+  "id": "M1"
  }
 }

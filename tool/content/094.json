@@ -16,7 +16,7 @@
    ]
   },
   "similar": {
-   "en": "One passage links this to {{ayah:6:125:0-7}}: when Allah wills to guide someone, He opens their heart to Islam.",
+   "en": "One commentary links this to {{ayah:6:125:0-7}}: when Allah wills to guide someone, He opens their heart to Islam.",
    "ar": "ربطت الآية بقوله تعالى: {{ayah:6:125:0-7}}، فمن أراد الله هدايته وسع صدره للإسلام.",
    "src": [
     "K2"
@@ -55,11 +55,12 @@
  },
  "2": {
   "theme": {
-   "en": "Another favour is that Allah lifted a weight from the Prophet, peace be upon him. Many explain this as forgiveness of what had come before.",
-   "ar": "ومن النعم أن الله حط عن نبيه صلى الله عليه وسلم حمله، وفسره عدد من المفسرين بمغفرة ما سلف.",
+   "en": "Another favour is that Allah lifted a weight from the Prophet, peace be upon him. A number of early scholars explain this as forgiveness of his past sins.",
+   "ar": "ومن النعم أن الله حط عن نبيه صلى الله عليه وسلم حمله، وفسره عدد من السلف بمغفرة ما سلف من ذنوبه.",
    "src": [
     "M1",
-    "N1"
+    "N1",
+    "B1"
    ]
   },
   "note": {
@@ -103,7 +104,7 @@
  },
  "3": {
   "theme": {
-   "en": "The weight was so heavy that it wore him out, as if it would break his back.",
+   "en": "The weight was so heavy that it wore him out and almost broke his back.",
    "ar": "كان ذلك الحمل ثقيلا أتعبه حتى كاد يكسر ظهره.",
    "src": [
     "M1",
@@ -256,15 +257,16 @@
    ]
   },
   "note": {
-   "en": "\"Hardship\" is definite both times, so it is one hardship. \"Ease\" is indefinite, so it is more than one. This explains the report that one hardship will never overcome two eases.",
-   "ar": "جاء العسر معرفا في المرتين فهو واحد، وجاء اليسر نكرة فتعدد، وهذا معنى ما روي: لن يغلب عسر يسرين.",
+   "en": "\"Hardship\" is definite both times, so it is one hardship. \"Ease\" is indefinite, so it is more than one. Ibn Masud said that one hardship will never overcome two eases.",
+   "ar": "جاء العسر معرفا في المرتين فهو واحد، وجاء اليسر نكرة فتعدد. وقال ابن مسعود: لن يغلب عسر يسرين.",
    "src": [
     "S1",
-    "K3"
+    "B4",
+    "B3"
    ]
   },
   "similar": {
-   "en": "One passage takes the wording as general: every hardship, however severe it becomes, has ease that comes with it in the end.",
+   "en": "One commentary takes the wording as general: every hardship, however severe it becomes, has ease that comes with it in the end.",
    "ar": "في أحد التفاسير أن اللفظ عام: كل عسر مهما اشتدت صعوبته فإن التيسير ملازم له في آخره.",
    "src": [
     "S2"
@@ -285,16 +287,7 @@
    "ar": "اجعل قراءتك لهذا الوعد في المرة الثانية أبطأ من الأولى.",
    "from": "theme"
   },
-  "vocab": [
-   {
-    "w": 1,
-    "en": "with, here also explained as soon after",
-    "ar": "مع: للمصاحبة، ومما قيل هنا: يتبعه",
-    "src": [
-     "T1"
-    ]
-   }
-  ]
+  "vocab": []
  },
  "7": {
   "theme": {

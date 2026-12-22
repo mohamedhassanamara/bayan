@@ -9,7 +9,7 @@
    ]
   },
   "note": {
-   "en": "Many early scholars said these are simply the fig we eat and the olive we press for oil. Others took them as places, such as two mosques in the Levant.",
+   "en": "A number of early scholars said these are simply the fig we eat and the olive we press for oil. Others took them as places, such as two mosques in the Levant.",
    "ar": "قال عدد من السلف: هما التين الذي يؤكل والزيتون الذي يعصر منه الزيت. وقيل: هما موضعان، كمسجدين بالشام.",
    "src": [
     "S3",
@@ -59,7 +59,7 @@
  "2": {
   "theme": {
    "en": "Allah swears by Mount Sinai, where He spoke to Musa, peace be upon him.",
-   "ar": "يقسم الله بجبل طور سيناء الذي كلم عليه موسى عليه السلام.",
+   "ar": "يقسم الله بجبل طور سيناء الذي كلم الله عليه موسى عليه السلام.",
    "src": [
     "M1",
     "N1"
@@ -114,15 +114,14 @@
    ]
   },
   "note": {
-   "en": "Allah swears by these sacred places because He chose them and sent from them the best of the prophets.",
-   "ar": "أقسم الله بهذه المواضع المقدسة التي اختارها، وبعث منها أفضل الأنبياء.",
+   "en": "Al-Sa'di explains that Allah swears by these sacred places, which He chose and from which He sent the best of the prophets.",
+   "ar": "يبين السعدي أن الله أقسم بهذه المواضع المقدسة التي اختارها، وبعث منها أفضل الأنبياء.",
    "src": [
-    "S1",
     "S2"
    ]
   },
   "similar": {
-   "en": "One passage connects this safety with {{ayah:29:67:0-9}}: Allah made Makkah a safe sanctuary while people all around it were being snatched away.",
+   "en": "One commentary connects this safety with {{ayah:29:67:0-9}}: Allah made Makkah a safe sanctuary while people all around it were being snatched away.",
    "ar": "قرن هذا الأمان بقوله تعالى: {{ayah:29:67:0-9}}، فقد جعل الله مكة حرما آمنا والناس حولها يتخطفون.",
    "src": [
     "T7"
@@ -161,11 +160,12 @@
  },
  "4": {
   "theme": {
-   "en": "This is what the oaths lead to: Allah created the human being in the best form, balanced and upright.",
+   "en": "This is what the oaths affirm: Allah created the human being in the most balanced and best form.",
    "ar": "هذا ما أقسم الله عليه: أنه خلق الإنسان في أعدل خلق وأحسن صورة.",
    "src": [
     "M1",
-    "N2"
+    "N2",
+    "K1"
    ]
   },
   "note": {
@@ -223,7 +223,7 @@
    ]
   },
   "note": {
-   "en": "One passage links this to gratitude: after such great blessings, most people turned away from thanking the One who gave them.",
+   "en": "One commentary links this to gratitude: after such great blessings, most people turned away from thanking the One who gave them.",
    "ar": "ربط بعض المفسرين هذا بالشكر، فبعد هذه النعم العظيمة انحرف أكثر الخلق عن شكر من أنعم بها.",
    "src": [
     "S1"
@@ -269,8 +269,8 @@
    ]
   },
   "note": {
-   "en": "For those who take the previous verse to mean old age, believers who grow frail still have recorded for them what they used to do when young and healthy.",
-   "ar": "على القول بأن المراد في الآية السابقة الهرم، فإن المؤمن إذا ضعف يكتب له مثل ما كان يعمل في شبابه وصحته.",
+   "en": "For those who take the previous verse to mean old age: when people who believed and did good lose their strength and mind, what they used to do when young and healthy is still recorded for them.",
+   "ar": "على القول بأن المراد في الآية السابقة الهرم، فإن من آمن وعمل صالحا يكتب له بعد الهرم والخرف مثل ما كان يعمل في شبابه وصحته.",
    "src": [
     "B2"
    ]
@@ -338,10 +338,11 @@
   "vocab": [
    {
     "w": 1,
-    "en": "makes you deny",
-    "ar": "يكذبك: يحملك على التكذيب",
+    "en": "makes you deny, here in one view",
+    "ar": "يكذبك: يحملك على التكذيب، على أحد الأقوال",
     "src": [
      "M1",
+     "T1",
      "T4"
     ]
    },
@@ -372,13 +373,6 @@
     "K2"
    ]
   },
-  "similar": {
-   "en": "It is reported that when the Prophet, peace be upon him, recited this question, he would answer: \"Yes indeed.\"",
-   "ar": "روي أن النبي صلى الله عليه وسلم كان إذا قرأ هذا السؤال قال: بلى.",
-   "src": [
-    "T3"
-   ]
-  },
   "reflection": {
    "en": "Is there an unfairness you have been carrying that you could leave with the best of judges?",
    "ar": "هل هناك ظلم أثقل قلبك وتود أن تكل أمره إلى أعدل الحاكمين؟",
@@ -386,7 +380,7 @@
   },
   "action": {
    "en": "When you next hear a disagreement, hear both sides before you form a view.",
-   "ar": "إذا سمعت بخلاف بين اثنين، فاستمع إلى الطرفين قبل أن تكون رأيك.",
+   "ar": "إذا سمعت بخلاف بين اثنين، فاستمع إلى الطرفين قبل أن تحكم.",
    "from": "theme"
   },
   "prayer": {
@@ -397,11 +391,10 @@
   "vocab": [
    {
     "w": 2,
-    "en": "the most just and wise in judgement",
-    "ar": "أحكم: أعدل وأتقن حكما",
+    "en": "the most just in judgement",
+    "ar": "أحكم: أعدل حكما",
     "src": [
-     "M1",
-     "T2"
+     "M1"
     ]
    },
    {

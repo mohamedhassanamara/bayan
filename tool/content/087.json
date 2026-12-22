@@ -76,7 +76,7 @@
    {
     "w": 2,
     "en": "proportioned, made balanced",
-    "ar": "سوى: عدل الخلق وأتقنه",
+    "ar": "سوى: عدل الخلق وجعله متناسبا",
     "src": [
      "T2",
      "T3"
@@ -94,9 +94,10 @@
    ]
   },
   "note": {
-   "en": "Examples are reported, such as guiding people to know the way of good and of evil, and animals to their pastures. At-Tabari keeps the guidance general, not limited to one meaning.",
-   "ar": "ذكرت لهذه الهداية أمثلة، كهداية الإنسان لسبيل الخير والشر، وهداية البهائم إلى مراعيها. واختار الطبري أنها عامة لا تخص معنى دون معنى.",
+   "en": "Examples are reported, such as showing people the way of good and the way of evil, and guiding animals to their pastures. Al-Tabari keeps the guidance general, not limited to one meaning.",
+   "ar": "ذكرت لهذه الهداية أمثلة، كتعريف الإنسان سبيل الخير والشر، وهداية البهائم إلى مراعيها. واختار الطبري أنها عامة لا تخص معنى دون معنى.",
    "src": [
+    "B2",
     "T3",
     "T8"
    ]
@@ -183,7 +184,7 @@
    ]
   },
   "note": {
-   "en": "The word for the dry remains is also used for the debris seen on top of a flood. At-Tabari describes it as dried plants that the wind carries away.",
+   "en": "The word for the dry remains is also used for the debris seen on top of a flood. Al-Tabari describes it as dried plants that the wind carries away.",
    "ar": "يقال الغثاء أيضا لما يرى فوق السيل. ووصفه الطبري بأنه ما جف من النبت ويبس فطارت به الريح.",
    "src": [
     "B1",
@@ -358,7 +359,8 @@
     "ar": "اليسرى: من اليسر، والمراد هنا عمل الخير أو الشريعة السهلة",
     "src": [
      "T2",
-     "B2"
+     "B2",
+     "B3"
     ]
    }
   ]
@@ -427,14 +429,9 @@
     "S1"
    ]
   },
-  "reflection": {
-   "en": "What helps your heart stay open when someone gives you advice?",
-   "ar": "ما الذي يعين قلبك على قبول النصيحة؟",
-   "from": "theme"
-  },
   "prayer": {
-   "en": "Ask Allah in your prostration for a heart that responds when it is reminded.",
-   "ar": "اسأل الله في سجودك قلبا يستجيب إذا ذكر.",
+   "en": "Ask Allah in your prostration for a heart that responds to reminders.",
+   "ar": "اسأل الله في سجودك قلبا يستجيب للتذكير.",
    "from": "theme"
   },
   "vocab": [
@@ -504,8 +501,8 @@
  },
  "12": {
   "theme": {
-   "en": "He will enter the great Fire, the Fire of Hell, and suffer its heat forever. It is called great for the severity of its heat and pain.",
-   "ar": "يدخل النار الكبرى، نار جهنم، ويقاسي حرها أبدا. ووصفت بالكبرى لشدة حرها وألمها.",
+   "en": "The most wretched one will enter the great Fire, the Fire of Hell, and suffer its heat forever.",
+   "ar": "يدخل الأشقى النار الكبرى، نار جهنم، ويقاسي حرها أبدا.",
    "src": [
     "M1",
     "T2",
@@ -513,10 +510,11 @@
    ]
   },
   "note": {
-   "en": "It is called \"the greatest\" in comparison with the fire of this world, since its heat is more severe.",
-   "ar": "قيل لها الكبرى لأنها أعظم من نار الدنيا وأشد حرا.",
+   "en": "It is called \"the greatest\" for the severity of its heat and pain, and because its heat is more severe than the fire of this world.",
+   "ar": "قيل لها الكبرى لشدة حرها وألمها، ولأنها أشد حرا من نار الدنيا.",
    "src": [
-    "B1"
+    "B1",
+    "T3"
    ]
   },
   "prayer": {
@@ -547,8 +545,8 @@
  },
  "13": {
   "theme": {
-   "en": "There he neither dies and finds rest, nor lives a life that is of any good to him.",
-   "ar": "لا يموت في النار فيستريح، ولا يحيا حياة تنفعه.",
+   "en": "In the Fire, the most wretched one neither dies and finds rest, nor lives a life that is of any good to him.",
+   "ar": "لا يموت الأشقى في النار فيستريح، ولا يحيا حياة تنفعه.",
    "src": [
     "M1",
     "N1",
@@ -653,8 +651,8 @@
    ]
   },
   "reflection": {
-   "en": "What do you usually carry in your mind into prayer, and what helps you set it down?",
-   "ar": "ما الذي يشغل ذهنك عادة حين تدخل الصلاة؟ وما الذي يعينك على تركه؟",
+   "en": "What helps your heart settle as you enter the prayer?",
+   "ar": "ما الذي يعين قلبك على السكينة حين تدخل الصلاة؟",
    "from": "note"
   },
   "prayer": {
@@ -665,11 +663,10 @@
   "vocab": [
    {
     "w": 0,
-    "en": "and remembered",
-    "ar": "وذكر: من الذكر",
+    "en": "and remembered; here, remembered Allah and called on Him",
+    "ar": "وذكر: استحضر، والمراد هنا ذكر الله ودعاؤه",
     "src": [
-     "T5",
-     "E1"
+     "T5"
     ]
    },
    {
@@ -701,7 +698,7 @@
   },
   "reflection": {
    "en": "When two good uses of your time compete, how do you decide which comes first?",
-   "ar": "حين يتزاحم في وقتك أمران، كيف تختار ما تقدمه؟",
+   "ar": "حين يتزاحم في وقتك أمران كلاهما خير، كيف تختار ما تقدمه؟",
    "from": "theme"
   },
   "action": {
@@ -721,11 +718,11 @@
    },
    {
     "w": 3,
-    "en": "the worldly; here, this present life",
-    "ar": "الدنيا: المراد الحياة الحاضرة قبل الآخرة",
+    "en": "the nearer; here, this present worldly life",
+    "ar": "الدنيا: القريبة، والمراد هنا هذه الحياة الحاضرة",
     "src": [
      "M1",
-     "E1"
+     "K1"
     ]
    }
   ]
@@ -736,7 +733,7 @@
    "ar": "الآخرة خير من الدنيا وما فيها من لذات وأدوم، لأن نعيمها لا ينقطع.",
    "src": [
     "M1",
-    "T3"
+    "S1"
    ]
   },
   "note": {
@@ -788,7 +785,7 @@
    ]
   },
   "note": {
-   "en": "One view is that \"this\" means the verses of the whole surah. At-Tabari chose that it points to the four verses beginning with the success of the one who purifies himself.",
+   "en": "One view is that \"this\" means the verses of the whole surah. Al-Tabari chose that it points to the four verses beginning with the success of the one who purifies himself.",
    "ar": "قيل إن الإشارة بكلمة \"هذا\" إلى آيات السورة كلها. واختار الطبري أنها إلى الآيات الأربع التي تبدأ بفلاح من تزكى.",
    "src": [
     "T2",
@@ -803,7 +800,7 @@
   "vocab": [
    {
     "w": 3,
-    "en": "the scriptures, written pages",
+    "en": "the scriptures, revealed books",
     "ar": "الصحف: الكتب المنزلة",
     "src": [
      "B1",
@@ -857,11 +854,11 @@
   "vocab": [
    {
     "w": 0,
-    "en": "scriptures, written pages",
+    "en": "scriptures, revealed books",
     "ar": "صحف: كتب منزلة",
     "src": [
      "M1",
-     "E1"
+     "B1"
     ]
    }
   ]

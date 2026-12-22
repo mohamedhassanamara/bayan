@@ -399,5 +399,45 @@
   "verdict": "supported",
   "id": "M1",
   "why": "Optional: English has \"command\" and \"the whole matter\", Arabic only the second; \"الأمر: الشأن والحكم\" would match."
+ },
+ "4.action.-6faf0bcbc464518f": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "5.vocab3.-5a7f2e69ea3a427b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "6.note.-3b84bcb749c5e6c4": {
+  "verdict": "supported",
+  "id": "B4"
+ },
+ "8.reflection.4e995743b5d1b6a9": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "9.note.-7e277156a53f0dff": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "10.theme.-7775a787dee32421": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "13.note.-78706d24547cceb9": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "14.theme.4efa16eb0fb00e54": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "14.vocab1.-78f79e607dc77c13": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "18.reflection.3fb214be697a7a4e": {
+  "verdict": "follows",
+  "id": ""
  }
 }

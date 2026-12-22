@@ -97,23 +97,18 @@
    ]
   },
   "note": {
-   "en": "Another explanation is that it speaks of people who worked hard at worship in this world without Islam. Al-Sa'di prefers the first meaning, because the verse is tied to that Day.",
-   "ar": "وقيل: المراد من اجتهدوا في العمل في الدنيا على غير الإسلام. ويرجح السعدي المعنى الأول، لأن الكلام مقيد بيوم القيامة.",
+   "en": "Another explanation is that it speaks of people who worked hard at worship in this world without Islam. Al-Sa'di holds that the first meaning is certainly the right one, because the verse is tied to that Day.",
+   "ar": "وقيل: المراد من اجتهدوا في العبادة والعمل في الدنيا على غير الإسلام. ويقطع السعدي بأن الصواب هو المعنى الأول، لأن الكلام مقيد بيوم القيامة.",
    "src": [
+    "S2",
     "B1",
-    "B4",
     "S3"
    ]
   },
   "reflection": {
    "en": "Which of your efforts would you like to be more purely for Allah?",
    "ar": "أي جهد من جهودك تحب أن يكون أخلص لله؟",
-   "from": "theme"
-  },
-  "action": {
-   "en": "Before one task, take a moment to intend it for Allah.",
-   "ar": "قبل عمل من أعمالك، توقف لحظة واجعل نيتك فيه لله.",
-   "from": "theme"
+   "from": "note"
   },
   "vocab": [
    {
@@ -139,7 +134,7 @@
  "4": {
   "theme": {
    "en": "They will enter a fire of intense heat that surrounds them on every side.",
-   "ar": "تدخل تلك الوجوه نارا شديدة الحر تحيط بهم من كل مكان.",
+   "ar": "تدخل تلك الوجوه نارا شديدة الحر تحيط بها من كل مكان.",
    "src": [
     "M1",
     "S1"
@@ -158,7 +153,7 @@
   "vocab": [
    {
     "w": 0,
-    "en": "enters and feels the heat of",
+    "en": "enters and suffers its heat",
     "ar": "تصلى: تدخل وتقاسي الحر",
     "src": [
      "M1",
@@ -186,7 +181,7 @@
    ]
   },
   "note": {
-   "en": "The word describes heat that has reached its limit. Another explanation reported is that the spring is present and ready.",
+   "en": "The word describes heat that has reached its limit. Another explanation reported is that the spring is present there.",
    "ar": "الكلمة تصف حرا بلغ غايته. ونقل قول آخر: أنها عين حاضرة.",
    "src": [
     "T2",
@@ -249,11 +244,6 @@
     "T17"
    ]
   },
-  "reflection": {
-   "en": "Which food on your table do you feel most thankful for?",
-   "ar": "أي طعام على مائدتك تشعر نحوه بأكبر امتنان؟",
-   "from": "theme"
-  },
   "vocab": [
    {
     "w": 2,
@@ -265,8 +255,8 @@
    },
    {
     "w": 5,
-    "en": "a dry thorny plant",
-    "ar": "ضريع: نبت شائك يابس",
+    "en": "a dry thorny plant, in one explanation",
+    "ar": "ضريع: نبت شائك يابس، في أحد التفسيرات",
     "src": [
      "B1",
      "K5"
@@ -683,11 +673,6 @@
    "ar": "أي عمل يومي تود لو أعفيت منه؟ ومن يقوم به عادة لغيره؟",
    "from": "note"
   },
-  "action": {
-   "en": "Tidy a room for someone so that they can sit down and rest.",
-   "ar": "رتب مكانا لشخص حتى يجلس ويرتاح.",
-   "from": "note"
-  },
   "vocab": [
    {
     "w": 0,
@@ -719,7 +704,7 @@
    ]
   },
   "note": {
-   "en": "These are beautiful carpets that fill their sitting places on every side. Ibn Abbas explained them as rugs with a soft pile.",
+   "en": "These are beautiful carpets that fill their sitting places on every side. Ibn Abbas explained them as rugs with a pile.",
    "ar": "هي بسط حسان تملأ مجالسهم من كل جانب، وفسرها ابن عباس بالطنافس التي لها خمل.",
    "src": [
     "S1",
@@ -762,7 +747,7 @@
    ]
   },
   "note": {
-   "en": "Camels are very strong, yet they kneel for heavy loads and follow a weak guide. The One who made them is able to create all that the surah described of Paradise and the Fire.",
+   "en": "Camels are very strong, yet they yield to heavy loads and follow a weak guide. The One who made them is able to create all that the surah described of Paradise and the Fire.",
    "ar": "الإبل في غاية القوة، ومع ذلك تلين للحمل الثقيل وتنقاد لقائد ضعيف. ومن خلقها قادر على خلق ما وصفته السورة من الجنة والنار.",
    "src": [
     "K1",
@@ -810,8 +795,8 @@
  },
  "18": {
   "theme": {
-   "en": "And at the sky, how Allah raised it so high above them, a protected ceiling that does not fall.",
-   "ar": "وإلى السماء كيف رفعها الله فوقهم رفعا عظيما، سقفا محفوظا لا يسقط عليهم.",
+   "en": "Then to look at the sky, how Allah raised it so high above them, a protected ceiling that does not fall.",
+   "ar": "ثم النظر إلى السماء، وقد رفعها الله فوقهم رفعا عظيما، سقفا محفوظا لا يسقط عليهم.",
    "src": [
     "M1",
     "K1"
@@ -830,11 +815,6 @@
    "src": [
     "K2"
    ]
-  },
-  "reflection": {
-   "en": "How long has it been since you looked at the night sky with nothing else to do?",
-   "ar": "منذ متى لم تنظر إلى السماء ليلا وأنت لا يشغلك شيء؟",
-   "from": "theme"
   },
   "action": {
    "en": "Look up at the sky for two minutes and say SubhanAllah.",
@@ -864,8 +844,8 @@
  },
  "19": {
   "theme": {
-   "en": "And at the mountains, how Allah set them up and made the earth steady with them, so it does not shake with people.",
-   "ar": "وإلى الجبال كيف نصبها الله وثبت بها الأرض، فلا تضطرب بالناس.",
+   "en": "Then to look at the mountains, how Allah set them up and made the earth steady with them, so it does not shake with people.",
+   "ar": "ثم النظر إلى الجبال، وقد نصبها الله وثبت بها الأرض، فلا تضطرب بالناس.",
    "src": [
     "M1",
     "S1"
@@ -881,7 +861,7 @@
   },
   "reflection": {
    "en": "Who or what helps you to stay steady when life shakes?",
-   "ar": "من الذي يعينك على الثبات حين تضطرب بك الحياة؟",
+   "ar": "من أو ما الذي يعينك على الثبات حين تضطرب بك الحياة؟",
    "from": "note"
   },
   "vocab": [
@@ -907,8 +887,8 @@
  },
  "20": {
   "theme": {
-   "en": "And at the earth, how Allah spread it out and made it ready for people to settle on.",
-   "ar": "وإلى الأرض كيف بسطها الله، وجعلها مهيأة لاستقرار الناس عليها.",
+   "en": "Then to look at the earth, how Allah spread it out and made it ready for people to settle on.",
+   "ar": "ثم النظر إلى الأرض، وقد بسطها الله وجعلها مهيأة لاستقرار الناس عليها.",
    "src": [
     "M1",
     "S1"
@@ -962,8 +942,8 @@
    ]
   },
   "note": {
-   "en": "He is told not to grieve when they turn away. Reminding includes telling people of Allah's blessings on them and what they owe Him.",
-   "ar": "قيل له: لا تحزن على إعراضهم. ومن التذكير أن يذكرهم نعم الله عليهم، ويعرفهم ما يلزمهم.",
+   "en": "One explanation adds that he should not grieve when they turn away. Reminding includes telling people of Allah's blessings on them and what they owe Him.",
+   "ar": "ومما جاء في التفسير: ألا يحزن على إعراضهم. ومن التذكير أن يذكرهم نعم الله عليهم، ويعرفهم ما يلزمهم.",
    "src": [
     "N1",
     "T2"
@@ -1041,8 +1021,8 @@
  },
  "23": {
   "theme": {
-   "en": "But the one who turns away from faith and the reminder, and disbelieves in Allah: the next verse tells of his outcome.",
-   "ar": "لكن من أعرض عن الإيمان والتذكير، وكفر بالله، فإن الآية التالية تذكر عاقبته.",
+   "en": "But the one who turns away from faith and the reminder, and disbelieves in Allah and His Messenger: the next verse tells of his outcome.",
+   "ar": "لكن من أعرض عن الإيمان والتذكير، وكفر بالله ورسوله، فإن الآية التالية تذكر عاقبته.",
    "src": [
     "M1",
     "N1"
@@ -1074,7 +1054,7 @@
    {
     "w": 3,
     "en": "and disbelieved",
-    "ar": "وكفر: لم يؤمن بالله ورسوله",
+    "ar": "وكفر: جحد ولم يؤمن",
     "src": [
      "M1"
     ]
@@ -1083,8 +1063,8 @@
  },
  "24": {
   "theme": {
-   "en": "Allah will punish him with the greatest punishment, which is entering Hell and remaining there.",
-   "ar": "يعذبه الله العذاب الأكبر، وهو دخول جهنم والبقاء فيها.",
+   "en": "Allah will punish him with the greatest punishment, which is entering Hell and remaining there forever.",
+   "ar": "ينال من الله أعظم العذاب، وهو دخول جهنم خالدا فيها.",
    "src": [
     "M1",
     "S1"
@@ -1176,8 +1156,8 @@
    ]
   },
   "reflection": {
-   "en": "What would be lighter to carry if you left judging people to Allah?",
-   "ar": "ماذا سيخف عنك لو تركت حساب الناس لله؟",
+   "en": "How does it rest your heart to know that judging people belongs to Allah alone?",
+   "ar": "كيف يريح قلبك أن تعلم أن حساب الناس لله وحده؟",
    "from": "note"
   },
   "action": {

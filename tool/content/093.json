@@ -60,11 +60,12 @@
    "ar": "يقال في اللغة أيضا: بحر ساج، إذا كان ساكنا. ونقلت في الآية أقوال أخرى، كإقبال الليل أو ذهابه.",
    "src": [
     "B4",
-    "T15"
+    "T15",
+    "B1"
    ]
   },
   "similar": {
-   "en": "One passage sees in this day and night a sign of their Creator's power, and recalls {{ayah:6:96:0-4}}: He made the night for rest.",
+   "en": "One commentary sees in this day and night a sign of their Creator's power, and recalls {{ayah:6:96:0-4}}: He made the night for rest.",
    "ar": "في أحد التفاسير أن الليل والنهار دليل على قدرة خالقهما، كما في قوله تعالى: {{ayah:6:96:0-4}}.",
    "src": [
     "K2"
@@ -94,7 +95,7 @@
  },
  "3": {
   "theme": {
-   "en": "Your Lord has not left you, and He has not come to hate you. This is said to the Prophet, peace be upon him, after a pause in revelation.",
+   "en": "Your Lord has not left you, and He does not hate you. This is said to the Prophet, peace be upon him, after a pause in revelation.",
    "ar": "ما تركك ربك وما أبغضك. خوطب بها النبي صلى الله عليه وسلم بعد أن فتر الوحي.",
    "src": [
     "M1",
@@ -160,13 +161,6 @@
     "S1"
    ]
   },
-  "similar": {
-   "en": "The Prophet, peace be upon him, compared himself in this world to a rider who rests in the shade of a tree, then goes on and leaves it.",
-   "ar": "شبه النبي صلى الله عليه وسلم حاله مع الدنيا براكب استظل تحت شجرة، ثم مضى وتركها.",
-   "src": [
-    "K2"
-   ]
-  },
   "reflection": {
    "en": "Which of today's worries would look smaller beside something that never ends?",
    "ar": "أي هموم اليوم يصغر في عينك إذا قورن بما لا ينتهي؟",
@@ -216,22 +210,15 @@
     "B4"
    ]
   },
-  "similar": {
-   "en": "It is reported that the Prophet, peace be upon him, wept for his community. Allah sent Jibril to tell him: We will please you concerning your community.",
-   "ar": "روي أن النبي صلى الله عليه وسلم بكى على أمته، فأرسل الله إليه جبريل يبشره بأنه سيرضيه في أمته.",
-   "src": [
-    "B2"
-   ]
-  },
   "reflection": {
-   "en": "The Prophet, peace be upon him, wept out of care for his community. How does it feel to be part of it?",
-   "ar": "بكى النبي صلى الله عليه وسلم شفقة على أمته، فكيف تشعر وأنت واحد منها؟",
-   "from": "similar"
+   "en": "What good would you most love to see Allah give this community?",
+   "ar": "أي خير تتمنى أن يعطيه الله لهذه الأمة؟",
+   "from": "theme"
   },
   "prayer": {
    "en": "Include the whole Muslim community in one of your duas after prayer.",
    "ar": "اجعل للمسلمين جميعا نصيبا من دعائك بعد الصلاة.",
-   "from": "similar"
+   "from": "theme"
   },
   "vocab": [
    {
@@ -318,7 +305,7 @@
    ]
   },
   "similar": {
-   "en": "One passage explains this verse by another, addressed to the Prophet, peace be upon him: {{ayah:42:52:6-12}}.",
+   "en": "One commentary explains this verse by another, addressed to the Prophet, peace be upon him: {{ayah:42:52:6-12}}.",
    "ar": "فسرت هذه الآية بآية أخرى خوطب بها النبي صلى الله عليه وسلم: {{ayah:42:52:6-12}}.",
    "src": [
     "K1"

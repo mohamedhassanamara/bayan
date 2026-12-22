@@ -127,5 +127,25 @@
  "6.vocab3.-683a7d43c94a4f47": {
   "verdict": "supported",
   "id": "M1"
+ },
+ "3.note.-58679387660e5b7e": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "4.note.6f25da15e483a00e": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "5.theme.4e635b716a288874": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "5.note.-3307c3b0469e8b20": {
+  "verdict": "supported",
+  "id": "B5"
+ },
+ "6.theme.0968337af4dd0e65": {
+  "verdict": "supported",
+  "id": "M1"
  }
 }

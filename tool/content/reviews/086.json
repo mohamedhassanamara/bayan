@@ -322,5 +322,29 @@
  "17.vocab3.-52116fb4f35afc7a": {
   "verdict": "supported",
   "id": "T3"
+ },
+ "4.reflection.-209e81c2f136846a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "7.theme.46c8340250cb9962": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "12.action.56e936ab6b55d231": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "12.similar.347e9decf80c8e94": {
+  "verdict": "supported",
+  "id": "T11"
+ },
+ "13.note.50baae3a5ce9a200": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "10.note.-74c8ff356ffde5b5": {
+  "verdict": "supported",
+  "id": "T2"
  }
 }

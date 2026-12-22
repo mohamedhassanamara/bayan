@@ -32,8 +32,8 @@
    },
    {
     "w": 3,
-    "en": "the repayment of deeds; here, on Judgement Day",
-    "ar": "الدين: الجزاء والحساب",
+    "en": "repayment and reckoning; here, the repayment on Judgement Day",
+    "ar": "الدين: الجزاء والحساب، والمراد هنا الجزاء يوم القيامة",
     "src": [
      "M1",
      "B5"
@@ -59,7 +59,7 @@
   },
   "reflection": {
    "en": "Who around you has lost someone who used to look after them, and what might make their week easier?",
-   "ar": "من حولك ممن فقد من كان يرعاه؟ وما الذي قد يخفف عنه هذا الأسبوع؟",
+   "ar": "هل تعرف حولك شخصا فقد من كان يرعاه؟ وما الذي قد يخفف عنه هذا الأسبوع؟",
    "from": "theme"
   },
   "action": {
@@ -71,7 +71,7 @@
    {
     "w": 2,
     "en": "pushes away roughly",
-    "ar": "يدع: يدفع بعنف وجفوة",
+    "ar": "يدعّ: يدفع بعنف وجفوة",
     "src": [
      "B1",
      "S1"
@@ -105,8 +105,8 @@
    ]
   },
   "similar": {
-   "en": "The same words about urging one another to feed the poor come in {{ayah:89:18:0-4}}, next to a verse about honouring the orphan.",
-   "ar": "يتكرر ذكر الحض على إطعام المسكين في {{ayah:89:18:0-4}}، بعد آية عن إكرام اليتيم.",
+   "en": "A similar rebuke, for not urging one another to feed the poor, comes in {{ayah:89:18:0-4}}, just after one for not honouring the orphan.",
+   "ar": "يأتي لوم قريب من هذا، على ترك الحض على إطعام المسكين، في {{ayah:89:18:0-4}}، بعد اللوم على ترك إكرام اليتيم.",
    "src": [
     "K1"
    ]
@@ -159,8 +159,8 @@
    ]
   },
   "reflection": {
-   "en": "What is prayer like for you when no one else is there?",
-   "ar": "كيف تكون صلاتك حين لا يكون معك أحد؟",
+   "en": "What do you love about prayer when it is only you and your Lord?",
+   "ar": "ما الذي تحبه في الصلاة حين تخلو فيها بربك؟",
    "from": "note"
   },
   "prayer": {
@@ -198,8 +198,8 @@
    ]
   },
   "note": {
-   "en": "The verse says heedless \"of\" their prayer, not \"in\" it. Slips of attention during prayer happen to everyone, and they are not what is blamed here.",
-   "ar": "جاء اللفظ بالسهو \"عن\" الصلاة لا \"في\" الصلاة، فالسهو أثناءها يقع من كل أحد، وليس هو المذموم هنا.",
+   "en": "The verse says heedless \"of\" their prayer, not \"in\" it. One explanation is that the blame is for neglecting the prayer itself, while slips during prayer happen to everyone.",
+   "ar": "جاء اللفظ بالسهو \"عن\" الصلاة لا \"في\" الصلاة، ومما قيل: إن الذم لمن ضيع الصلاة نفسها، أما السهو أثناءها فيقع من كل أحد.",
    "src": [
     "S1",
     "K3"

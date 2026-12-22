@@ -199,6 +199,7 @@ void main() {
     await t.hit(find.text(l.themeLabel));
     await t.ensureVisible(find.byType(TextField).first);
     await t.enterText(find.byType(TextField).first, 'Test report ${DateTime.now().millisecondsSinceEpoch}');
+    await t.run(1500); // the keyboard slides in and the page makes room
     await t.hit(find.text(l.reportSend));
     await t.until(() => find.text(l.reportThanks).evaluate().isNotEmpty, 'the report is saved', seconds: 30);
     final waiting = await container(t).read(reportQueueProvider).waiting();

@@ -1,7 +1,7 @@
 {
  "1": {
   "theme": {
-   "en": "Abu Lahab, the Prophet's own uncle, treated him with hostility and harm. The verse declares his loss and the failure of his efforts.",
+   "en": "Abu Lahab, the uncle of the Prophet, peace be upon him, treated him with hostility and harm. The verse declares his loss and the failure of his efforts.",
    "ar": "كان أبو لهب عم النبي صلى الله عليه وسلم شديد العداوة والأذى له، فأعلنت الآية خسرانه وخيبة سعيه.",
    "src": [
     "M1",
@@ -9,8 +9,8 @@
    ]
   },
   "note": {
-   "en": "Only the hands are named. One explanation is that they stand for the man himself, as Arabs name a part and mean the whole. Another is that his deeds are meant.",
-   "ar": "ذكرت اليدان وحدهما، ومما قيل: إن المراد أبو لهب نفسه، على عادة العرب في ذكر الجزء وإرادة الكل، وقيل: المراد عمله.",
+   "en": "The hands are mentioned first. One explanation is that they stand for the man himself, as Arabs name a part and mean the whole. Another is that his deeds are meant.",
+   "ar": "ذكرت اليدان أولا، ومما قيل: إن المراد أبو لهب نفسه، على عادة العرب في ذكر الجزء وإرادة الكل، وقيل: المراد عمله.",
    "src": [
     "B6",
     "T4"
@@ -86,8 +86,8 @@
    },
    {
     "w": 5,
-    "en": "earned; here explained as his children",
-    "ar": "كسب: ما حصله، وفسر هنا بولده",
+    "en": "earned; what he earned is explained here as his children",
+    "ar": "كسب: حصل ونال، وفسر ما كسبه هنا بولده",
     "src": [
      "T6",
      "B2"
@@ -137,7 +137,7 @@
  },
  "4": {
   "theme": {
-   "en": "His wife will enter the Fire too. She supported him in his disbelief, and she used to throw thorns in the Prophet's path to harm him.",
+   "en": "His wife will enter the Fire too. She supported him in his disbelief, and she used to throw thorns in the path of the Prophet, peace be upon him, to harm him.",
    "ar": "ستدخل زوجته النار معه، فقد كانت عونا له على كفره، وكانت تلقي الشوك في طريق النبي صلى الله عليه وسلم لتؤذيه.",
    "src": [
     "N1",
@@ -145,8 +145,8 @@
    ]
   },
   "note": {
-   "en": "\"Carrier of firewood\" is explained in more than one way. Some said she carried thorns to throw in his path. Others said she spread gossip and stirred up hostility between people.",
-   "ar": "في وصفها بحمل الحطب أكثر من قول: فقيل كانت تحمل الشوك وتطرحه في طريقه، وقيل كانت تمشي بالنميمة وتلقي العداوة بين الناس.",
+   "en": "\"Carrier of firewood\" is explained in more than one way. Some said she carried thorns to throw in the path of the Prophet, peace be upon him. Others said she spread gossip and stirred up hostility between people.",
+   "ar": "في وصفها بحمل الحطب أكثر من قول: فقيل كانت تحمل الشوك وتطرحه في طريق النبي صلى الله عليه وسلم، وقيل كانت تمشي بالنميمة وتلقي العداوة بين الناس.",
    "src": [
     "B1",
     "B2",
@@ -186,11 +186,11 @@
  },
  "5": {
   "theme": {
-   "en": "Around her neck will be a tightly twisted rope, by which she is dragged to the Fire.",
-   "ar": "يكون في عنقها حبل محكم الفتل تساق به إلى النار.",
+   "en": "Around her neck, in her punishment in the Fire, will be a tightly twisted rope.",
+   "ar": "يكون في عنقها حبل محكم الفتل في عذابها بالنار.",
    "src": [
     "M1",
-    "E1"
+    "N1"
    ]
   },
   "note": {

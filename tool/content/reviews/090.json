@@ -477,5 +477,66 @@
  "20.vocab2.-1d6ba23cef026ac3": {
   "verdict": "supported",
   "id": "M1"
+ },
+ "1.note.-791323ffdbfbd9e": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "1.vocab3.64737b7420628101": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "2.theme.30dbcdf1e13d738a": {
+  "verdict": "partly",
+  "id": "K1",
+  "why": "The first sentence gives one reading of the word as settled (\"what he does in this city is lawful for him\"), and the second only attributes the detail. N1 reads it as \"residing\" (مقيم) in the city, S1 also points to his being in it, and B4 reports another sense. Fix: attribute the whole claim. EN \"Many explained that what the Prophet does in this city is lawful for him, meaning permission to fight there when Makkah would be opened to him. Another explanation is that he is living in it.\" AR \"فسر كثيرون الآية بأن ما يصنعه النبي في هذا البلد حلال له، أي الإذن له في القتال فيه عند فتح مكة. وقيل: المعنى أنه مقيم فيه.\" and cite N1."
+ },
+ "2.note.-622b11c29d448ed1": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "2.vocab1.017dd40a3b8e8de4": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "4.theme.-1460fc966c041b20": {
+  "verdict": "supported",
+  "id": "T19"
+ },
+ "4.vocab4.77557d5c785dd060": {
+  "verdict": "supported",
+  "id": "B8"
+ },
+ "6.note.-218707522e426263": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "9.reflection.-42473a29c3cb9466": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "14.note.50a077251cff894b": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "16.vocab1.-7c291979726e1351": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "19.note.252c14adf886aff9": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "20.reflection.701447c7a755071c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "20.vocab1.-116b379c6effc625": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "2.theme.-10259b8289f7b767": {
+  "verdict": "supported",
+  "id": "B3"
  }
 }

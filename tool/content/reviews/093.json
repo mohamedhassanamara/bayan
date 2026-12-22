@@ -291,5 +291,17 @@
  "11.vocab3.53462ff526555201": {
   "verdict": "supported",
   "id": "M1"
+ },
+ "2.note.77cdbae6403f037d": {
+  "verdict": "supported",
+  "id": "B4"
+ },
+ "5.reflection.2180487da1a40c4d": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "5.prayer.-d8eaa656cab9ee3": {
+  "verdict": "follows",
+  "id": ""
  }
 }

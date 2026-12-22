@@ -144,8 +144,8 @@
    ]
   },
   "note": {
-   "en": "Light and darkness, sun and moon take turns in good order, serving people's needs. This is a very great sign that Allah knows everything, has power over everything, and alone is to be worshipped.",
-   "ar": "يتعاقب الضوء والظلام والشمس والقمر بانتظام وإتقان لمصالح العباد، وذلك من أكبر الأدلة على أن الله عليم بكل شيء، قدير على كل شيء، وأنه المعبود وحده.",
+   "en": "Light and darkness, sun and moon take turns in perfect order, serving people's needs. Al-Sa'di calls this the greatest proof that Allah knows everything, has power over everything, and alone is to be worshipped.",
+   "ar": "يتعاقب الضوء والظلام والشمس والقمر بانتظام وإتقان لمصالح العباد. ويعد السعدي ذلك أكبر دليل على أن الله عليم بكل شيء، قدير على كل شيء، وأنه المعبود وحده.",
    "src": [
     "S1"
    ]
@@ -239,7 +239,7 @@
   },
   "note": {
    "en": "\"Spread it out\" is the best known explanation, and the one most commentators hold. It is also reported that the word refers to what was created in the earth, or to its being divided.",
-   "ar": "تفسير الكلمة بالبسط هو الأشهر وعليه أكثر المفسرين، ونقل أيضا أن المراد ما خلق فيها، أو أنه قسمها.",
+   "ar": "تفسير الكلمة بالبسط هو الأشهر وعليه أكثر المفسرين، ونقل أيضا أن المراد ما خلق فيها، أو أن المراد تقسيمها.",
    "src": [
     "K4",
     "K2",
@@ -500,7 +500,7 @@
    {
     "w": 0,
     "en": "denied, rejected",
-    "ar": "كذبت: لم تصدق",
+    "ar": "كذبت: أنكرت ولم تصدق",
     "src": [
      "M1"
     ]
@@ -640,13 +640,8 @@
    ]
   },
   "reflection": {
-   "en": "Whose good work could you support, so that you have a share in it?",
-   "ar": "أي عمل صالح يقوم به غيرك تستطيع أن تسانده فيكون لك فيه نصيب؟",
-   "from": "note"
-  },
-  "action": {
-   "en": "Tell someone who is doing good that you stand with them, and offer a hand.",
-   "ar": "أخبر من يعمل خيرا أنك معه، واعرض عليه مساعدتك.",
+   "en": "Whose good work would you like to stand behind, and how?",
+   "ar": "أي عمل صالح يقوم به غيرك تحب أن تسانده؟ وكيف؟",
    "from": "note"
   },
   "vocab": [
@@ -661,11 +656,11 @@
    },
    {
     "w": 2,
-    "en": "then He destroyed them, leaving none",
-    "ar": "فدمدم: أطبق العذاب وأهلك",
+    "en": "then He brought total destruction",
+    "ar": "فدمدم: أهلك إهلاكا شاملا",
     "src": [
-     "M1",
-     "B3"
+     "B3",
+     "B2"
     ]
    },
    {

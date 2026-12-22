@@ -429,5 +429,86 @@
  "22.vocab2.5f3655f1d7d9f06d": {
   "verdict": "supported",
   "id": "M1"
+ },
+ "1.note.59820196aec83c24": {
+  "verdict": "supported",
+  "id": "K5"
+ },
+ "2.note.-4da23f44491e6abd": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "3.vocab1.-f59edd364f6ce53": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "Arabic gives two senses (what the witness sees and attends, or the one testified about), English only one general phrase. Fix: EN \"what is witnessed: seen and attended, or testified about\", or shorten the Arabic to \"مشهود: ما تقع عليه الشهادة أو الحضور\" and match it."
+ },
+ "4.vocab0.-637401d47f25c165": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "7.note.-63ef2c57dabc9587": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "9.vocab2.-61ac25d5773b8a0e": {
+  "verdict": "partly",
+  "id": "T1",
+  "why": "Arabic and English differ: English says kingdom and ownership, Arabic says only authority and control (سلطان وتصرف) and leaves ownership out. Fix: AR \"ملك: ملكية وسلطان\", or EN \"dominion, authority and control\"."
+ },
+ "10.reflection.-4e088f7c27051532": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "11.reflection.-70ab5e33128ca1a5": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "13.note.-5c13865d02afd46e": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "16.vocab0.-3a52852404ced3dd": {
+  "verdict": "partly",
+  "id": "B1",
+  "why": "Arabic and English differ: \"always does\" is not \"كثير الفعل\" (does much), and \"whom nothing can prevent\" is not \"nothing is beyond Him\". The English is also an incomplete phrase, since \"always does\" has no object. Fix: EN \"Doer, whom nothing can prevent\"; AR \"فعال: يفعل ولا يمنعه شيء\"."
+ },
+ "18.note.1deff0acea038981": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "20.vocab3.-366e4669f76c0ac3": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "22.vocab1.-2268057c9376e445": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "9.vocab2.4c58d01d39892902": {
+  "verdict": "partly",
+  "id": "T1",
+  "why": "The two glosses differ: English has 'kingdom', which the Arabic lacks, and Arabic has 'تصرف' (free disposal), which the English lacks. Fix EN: 'dominion: ownership and authority'; AR: 'الملك: الملكية والسلطان'."
+ },
+ "11.note.-374fa95c4b949591": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "12.note.-257389588505f3b5": {
+  "verdict": "partly",
+  "id": "T3",
+  "why": "T3 ties the warning to disbelief, denying the Messenger and persecuting the believers; both languages drop this, so the threat reads as aimed at the Prophet's people as such. 'What befell the people of the trench' can also be misread as the burned believers. Fix EN: 'Al-Tabari hears in this a warning to the Prophet's people: for disbelief, denying him and persecuting believers, they could meet something like what befell those who made the trench.' AR: 'يرى الطبري في هذا تحذيرا لقوم النبي أن يصيبهم، على كفرهم وتكذيبهم رسولهم وفتنتهم المؤمنين، نظير ما أصاب أصحاب الأخدود الذين عذبوا المؤمنين.'"
+ },
+ "13.note.-74c8af7d1161a8b6": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "17.note.6e8b2bdc5580f1ac": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "19.note.-5c0c94c3a2e1572a": {
+  "verdict": "supported",
+  "id": "S1"
  }
 }

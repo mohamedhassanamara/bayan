@@ -887,5 +887,73 @@
  "42.vocab3.4c442fad7ab2fe4d": {
   "verdict": "supported",
   "id": "K1"
+ },
+ "5.vocab2.7c6c19adceacc5e4": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "6.vocab2.6ae0f7509061d4dd": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "8.theme.40b6d0c4532f8b77": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "10.theme.2ef54a36474a879b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "10.note.3c4a57d19fafc195": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "11.note.6efb53f8d6c30bba": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "15.reflection.-330a42075383ded9": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "17.vocab0.-347e80236a20730e": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "21.action.73821a9cfdc62156": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "23.note.-4f3439a84baab094": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "30.note.04a9c50c54d7b1b1": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "31.note.-44719e889811df72": {
+  "verdict": "supported",
+  "id": "B7"
+ },
+ "31.vocab1.732fc920ba73c414": {
+  "verdict": "supported",
+  "id": "K8"
+ },
+ "32.note.1b4a92fc4e4468e1": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "34.reflection.-19d2790e2db398fa": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "34.action.09fa6003803a484b": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "35.note.-57daa163fe1c5b4d": {
+  "verdict": "supported",
+  "id": "K3"
  }
 }

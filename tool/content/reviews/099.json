@@ -179,5 +179,25 @@
  "8.vocab5.246bb7a23b203727": {
   "verdict": "supported",
   "id": "M1"
+ },
+ "1.reflection.-3fc82f8d044c31da": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "2.vocab2.-339bb202c051852a": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "5.vocab2.-1a8ea9b95263cff7": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "6.note.-569fd926fa85e6ca": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "8.theme.-3d4451ff5f715aeb": {
+  "verdict": "supported",
+  "id": "M1"
  }
 }
