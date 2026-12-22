@@ -3,6 +3,7 @@ import 'dart:io';
 import 'dart:math' as math;
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:go_router/go_router.dart';
 import 'package:just_audio/just_audio.dart' as ja;
 import 'package:material_ui/material_ui.dart';
 import 'package:path_provider/path_provider.dart';
@@ -31,14 +32,18 @@ import '../home/home_screen.dart' show clockText, prayerName;
 import '../reminders/reminders_screen.dart' show setReminders;
 import 'commentary_view.dart';
 import 'draft.dart';
+import '../reader/reader_sheets.dart' show ReciterList;
 import 'word_sheets.dart';
 
 /// Larger ayahs get smaller tiles, so the board fits the screen.
 double boardSize(int words) => words > 24 ? 22 : (words > 12 ? 25 : (words > 8 ? 29 : 34));
 
 class StageTitle extends StatelessWidget {
-  const StageTitle(this.title, this.help, {super.key});
+  const StageTitle(this.title, this.help, {super.key, this.soft});
   final String title, help;
+
+  /// Takes the place of the help line after a wrong tile.
+  final String? soft;
   @override
   Widget build(BuildContext context) => Padding(
     padding: const EdgeInsets.only(bottom: 18),
@@ -46,7 +51,11 @@ class StageTitle extends StatelessWidget {
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         Text(title, style: context.t.titleLarge),
-        Text(help, style: context.t.bodyLarge!.copyWith(color: context.c.inkSoft)),
+        AnimatedSwitcher(
+          duration: context.motion(Motion.base),
+          layoutBuilder: (now, before) => Stack(alignment: AlignmentDirectional.topStart, children: [...before, ?now]),
+          child: Semantics(key: ValueKey(soft ?? help), liveRegion: soft != null, child: Text(soft ?? help, style: context.t.bodyLarge!.copyWith(color: soft == null ? context.c.inkSoft : context.c.goldInk))),
+        ),
       ],
     ),
   );
@@ -104,6 +113,7 @@ class _MeaningState extends ConsumerState<MeaningStage> {
         Text(en ?? '', style: context.t.bodyLarge!.copyWith(fontSize: 17, height: 1.55), textDirection: TextDirection.ltr),
         const SizedBox(height: 14),
         Pill(l.tajweedColours, icon: colour ? Icons.palette_rounded : Icons.palette_outlined, selected: colour, onTap: () => ref.put(Prefs.tajweed, !colour)),
+        if (colour && spans.isNotEmpty) Padding(padding: const EdgeInsets.only(top: 14), child: _Legend(spans)),
         const SizedBox(height: 24),
         CommentaryView(ayah: r),
         SectionTitle(l.wordByWord),
@@ -122,7 +132,8 @@ class _MeaningState extends ConsumerState<MeaningStage> {
                     child: Column(
                       mainAxisSize: MainAxisSize.min,
                       children: [
-                        Text(words[i], style: verseStyle(context, 25, height: 1.8)),
+                        Text(words[i], style: verseStyle(context, 25)),
+                        const SizedBox(height: 4),
                         Text(card?.vocab.where((v) => v.word == i).firstOrNull?.meaning.of(context.isArabic) ?? info?[i].gloss ?? '', textDirection: context.isArabic ? TextDirection.rtl : TextDirection.ltr, textAlign: TextAlign.center, maxLines: 3, overflow: TextOverflow.ellipsis, style: context.t.bodySmall),
                       ],
                     ),
@@ -131,6 +142,36 @@ class _MeaningState extends ConsumerState<MeaningStage> {
             ],
           )),
         ),
+      ],
+    );
+  }
+}
+
+/// The rules coloured in this ayah, the most frequent first.
+class _Legend extends ConsumerWidget {
+  const _Legend(this.spans);
+  final List<TajweedSpan> spans;
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final g = ref.watch(tajweedGuideProvider);
+    return Wrap(
+      spacing: 14,
+      children: [
+        for (final c in tajweedLegend(spans))
+          Pressable(
+            onTap: () => context.push('/academy/${c.name}'),
+            child: ConstrainedBox(
+              constraints: const BoxConstraints(minHeight: 44),
+              child: Row(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  Container(width: 12, height: 12, decoration: BoxDecoration(color: g.colors[c]!.reading(context.isDark), shape: BoxShape.circle)),
+                  const SizedBox(width: 7),
+                  Flexible(child: Text(g.colors[c]!.label(context.isArabic), style: context.t.bodySmall)),
+                ],
+              ),
+            ),
+          ),
       ],
     );
   }
@@ -152,7 +193,7 @@ class _OrderState extends ConsumerState<OrderStage> {
   late final _core = coreWords(ref.read(quranProvider).text(widget.r));
   late final _rounds = planRounds(_words);
   int? _wrong, _hint;
-  var _wrongN = 0;
+  var _wrongN = 0, _soft = false;
   final _clock = Stopwatch()..start();
   Timer? _advance;
 
@@ -179,6 +220,7 @@ class _OrderState extends ConsumerState<OrderStage> {
         if (id != want) _swap(id, want);
         d.placed = [...d.placed, want];
         _hint = null;
+        _soft = false;
       });
       Feel.play(Sfx.tap);
       Feel.light();
@@ -186,6 +228,7 @@ class _OrderState extends ConsumerState<OrderStage> {
     } else {
       setState(() {
         d.slips++;
+        _soft = true;
         _wrong = id;
         _wrongN++;
       });
@@ -229,7 +272,7 @@ class _OrderState extends ConsumerState<OrderStage> {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        StageTitle(l.scrambleTitle, _rounds.length > 1 ? context.d(l.roundOf(d.round + 1, _rounds.length)) : l.scrambleHelp),
+        StageTitle(l.scrambleTitle, _rounds.length > 1 ? context.d(l.roundOf(d.round + 1, _rounds.length)) : l.scrambleHelp, soft: _soft ? l.softWrong : null),
         TileBoard(
           key: ValueKey(d.round),
           size: boardSize(_round.length * 2),
@@ -300,6 +343,9 @@ class MemoryStage extends ConsumerStatefulWidget {
 class _MemoryState extends ConsumerState<MemoryStage> {
   late final _words = splitWords(ref.read(quranProvider).text(widget.r));
   LessonDraft get d => widget.d;
+
+  /// Counts restarts, so repeating a level gets a fresh board.
+  var _try = 0;
   int get _level => fadingLevels[d.level.clamp(0, 3)];
 
   void _finished(Rating rating) {
@@ -314,6 +360,7 @@ class _MemoryState extends ConsumerState<MemoryStage> {
 
   void _to(int level) {
     setState(() {
+      _try++;
       d.level = level;
       d.filled = {};
       d.levelSlips = 0;
@@ -351,7 +398,7 @@ class _MemoryState extends ConsumerState<MemoryStage> {
           child: _level == 100
               ? ReciteCard(key: const ValueKey('recite'), r: widget.r, onRate: _finished)
               : FillBoard(
-                  key: ValueKey('fill$_level'),
+                  key: ValueKey('fill$_level.$_try'),
                   r: widget.r,
                   level: _level,
                   filled: d.filled,
@@ -489,7 +536,7 @@ class _ReciteState extends ConsumerState<ReciteCard> {
         AnimatedSwitcher(
           duration: context.motion(Motion.base),
           child: _shown
-              ? VerseText(text, key: const ValueKey('v'), size: n > 24 ? 26 : 30, ayah: widget.r.ayah)
+              ? VerseText(text, key: const ValueKey('v'), size: n > 24 ? math.min(26, verseSizes[ref.pref(Prefs.verseSize).clamp(0, 3)]) : verseSizes[ref.pref(Prefs.verseSize).clamp(0, 3)], ayah: widget.r.ayah)
               : Directionality(
                   key: const ValueKey('h'),
                   textDirection: TextDirection.rtl,
@@ -599,12 +646,13 @@ class _ListenState extends ConsumerState<ListenStage> {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        StageTitle(_pick == null ? l.listenTitle : (_pick == -1 ? l.loopPickFirst : l.loopPickLast), context.isArabic ? rec.nameAr : rec.nameEn),
+        StageTitle(l.listenTitle, _pick == null ? l.listenHelp : (_pick == -1 ? l.loopPickFirst : l.loopPickLast)),
         VerseText(
           text,
-          size: splitWords(text).length > 24 ? 26 : 32,
+          size: splitWords(text).length > 24 ? math.min(26, verseSizes[ref.pref(Prefs.verseSize).clamp(0, 3)]) : verseSizes[ref.pref(Prefs.verseSize).clamp(0, 3)],
           ayah: r.ayah,
           spans: spans,
+          underline: ref.pref(Prefs.underline),
           highlightWord: _pick != null && _pick! >= 0 ? _pick : (on && p.word >= 0 ? p.word : null),
           highlightRange: on ? p.range : null,
           onWordTap: timed ? _word : null,
@@ -642,7 +690,7 @@ class _ListenState extends ConsumerState<ListenStage> {
             child: AnimatedSwitcher(
               duration: context.motion(Motion.base),
               child: on && p.failed
-                  ? Pill(l.audioFailed, key: const ValueKey('f'), icon: Icons.refresh_rounded, background: c.claySoft, color: c.clay, onTap: _play)
+                  ? Pill(l.audioFailed, key: const ValueKey('f'), icon: Icons.refresh_rounded, background: c.claySoft, color: c.clay, onTap: () => _play(range: p.range))
                   : on && p.range != null
                   ? Pill('${l.loopOn} · ${l.loopStop}', key: const ValueKey('l'), icon: Icons.close_rounded, background: c.goldSoft, color: c.goldInk, onTap: () => ref.read(recitationProvider.notifier).stop())
                   : _pick != null
@@ -660,12 +708,33 @@ class _ListenState extends ConsumerState<ListenStage> {
           ),
         ),
         const SizedBox(height: 18),
+        Center(
+          child: Pill(
+            context.isArabic ? rec.nameAr : rec.nameEn,
+            icon: Icons.person_outline_rounded,
+            onTap: () => showBayanSheet<void>(
+              context,
+              title: l.recitation,
+              builder: (sheet) => Consumer(
+                builder: (sheet, ref, _) => ReciterList(
+                  value: ref.pref(Prefs.reciter),
+                  onPick: (id) {
+                    ref.read(recitationProvider.notifier).stop();
+                    ref.put(Prefs.reciter, id);
+                    Navigator.pop(sheet);
+                  },
+                ),
+              ),
+            ),
+          ),
+        ),
+        const SizedBox(height: 18),
         _Setting(l.repeats, Segmented<int>(values: {for (final x in AudioRules.repeatCounts) x: x == 0 ? '∞' : context.d(x)}, value: ref.pref(Prefs.repeats), onChanged: (v) => ref.put(Prefs.repeats, v))),
         _Setting(l.pauseBetween, Segmented<double>(values: {0.0: l.pauseNone, 1.0: '\u20661×\u2069', 2.0: '\u20662×\u2069', 3.0: '\u20663×\u2069'}, value: ref.pref(Prefs.gap), onChanged: (v) => ref.put(Prefs.gap, v))),
         _Setting(
           l.speed,
           Segmented<double>(
-            values: {for (final x in AudioRules.speeds) x: '\u2066$x×\u2069'},
+            values: {for (final x in AudioRules.speeds) x: speedLabel(x)},
             value: ref.pref(Prefs.speed),
             onChanged: (v) {
               ref.put(Prefs.speed, v);
@@ -717,9 +786,12 @@ class _RecordState extends ConsumerState<RecordPanel> {
   @override
   void dispose() {
     unawaited(_sub?.cancel());
-    unawaited(_rec?.dispose());
+    // also when the page is left while still recording
+    unawaited(() async {
+      await _rec?.dispose();
+      if (_file case final f?) File(f).delete().ignore();
+    }());
     unawaited(_player?.dispose());
-    if (_file case final f?) File(f).delete().ignore();
     super.dispose();
   }
 
@@ -727,7 +799,7 @@ class _RecordState extends ConsumerState<RecordPanel> {
     if (_on) {
       await _sub?.cancel();
       final f = await _rec!.stop();
-      if (mounted) setState(() => (_on = false, _file = f));
+      if (mounted) setState(() => (_on = false, _file = f ?? _file));
       return;
     }
     await ref.read(recitationProvider.notifier).stop();
@@ -737,6 +809,8 @@ class _RecordState extends ConsumerState<RecordPanel> {
       return;
     }
     final path = '${(await getTemporaryDirectory()).path}/recite.m4a';
+    await _player?.stop();
+    _file = path;
     await _rec!.start(const RecordConfig(), path: path);
     _levels.clear();
     _sub = _rec!.onAmplitudeChanged(const Duration(milliseconds: 90)).listen((a) {
@@ -755,6 +829,8 @@ class _RecordState extends ConsumerState<RecordPanel> {
   @override
   Widget build(BuildContext context) {
     final l = context.l, c = context.c;
+    // one voice at a time
+    ref.listen(recitationProvider.select((p) => p.active), (_, on) => on ? unawaited(_player?.pause()) : null);
     return Panel(
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,

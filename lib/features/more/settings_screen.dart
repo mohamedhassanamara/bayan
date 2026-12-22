@@ -45,7 +45,7 @@ class SettingsScreen extends ConsumerWidget {
           SectionTitle(l.recitation),
           ReciterList(value: ref.pref(Prefs.reciter), onPick: (id) => ref.put(Prefs.reciter, id)),
           const SizedBox(height: 16),
-          block(l.speed, Segmented<double>(values: {for (final x in AudioRules.speeds) x: '\u2066$x×\u2069'}, value: ref.pref(Prefs.speed), onChanged: (v) => ref.put(Prefs.speed, v))),
+          block(l.speed, Segmented<double>(values: {for (final x in AudioRules.speeds) x: speedLabel(x)}, value: ref.pref(Prefs.speed), onChanged: (v) => ref.put(Prefs.speed, v))),
           block(l.repeats, Segmented<int>(values: {for (final x in AudioRules.repeatCounts) x: x == 0 ? '∞' : '$x'}, value: ref.pref(Prefs.repeats), onChanged: (v) => ref.put(Prefs.repeats, v))),
           block(l.pauseBetween, Segmented<double>(values: {0.0: l.pauseNone, 1.0: '\u20661×\u2069', 2.0: '\u20662×\u2069', 3.0: '\u20663×\u2069'}, value: ref.pref(Prefs.gap), onChanged: (v) => ref.put(Prefs.gap, v))),
           block(l.textSize, Segmented(values: const {0: 'S', 1: 'M', 2: 'L', 3: 'XL'}, value: ref.pref(Prefs.verseSize), onChanged: (v) => ref.put(Prefs.verseSize, v))),

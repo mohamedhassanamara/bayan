@@ -13,6 +13,7 @@ import '../../design/tree.dart';
 import '../../design/widgets.dart';
 import '../../domain/course.dart';
 import '../../domain/orchard.dart';
+import '../../services/feedback.dart';
 import 'olive_sheet.dart';
 
 /// The tree of one surah with everything it needs from progress.
@@ -37,12 +38,16 @@ class _SurahTreeState extends ConsumerState<SurahTree> {
       for (final x in slots) slotState(x, (a) => ayahs.containsKey((surah: s.n, ayah: a)), (a) => ayahs[(surah: s.n, ayah: a)]?.schedule.isMastered ?? false),
     ];
     if (widget.bloomNew && _blooming == null) {
-      // olives that opened since the last visit bloom once, then are remembered
+      // olives that opened or turned golden since the last visit bloom once,
+      // then are remembered (a golden one as `id*`)
       final seen = ref.read(progressProvider).bloomed;
-      _blooming = {for (var i = 0; i < slots.length; i++) if (states[i].learned > 0 && !seen.contains(slots[i].id)) i};
-      final ids = [for (final i in _blooming!) slots[i].id];
+      _blooming = {for (var i = 0; i < slots.length; i++) if ((states[i].learned > 0 && !seen.contains(slots[i].id)) || (states[i].golden && !seen.contains('${slots[i].id}*'))) i};
+      final ids = [for (final i in _blooming!) ...[slots[i].id, if (states[i].golden) '${slots[i].id}*']];
       final store = ref.read(progressProvider.notifier);
-      if (ids.isNotEmpty) Future.microtask(() => store.markBloomed(ids));
+      if (ids.isNotEmpty) {
+        Future.microtask(() => store.markBloomed(ids));
+        Future.delayed(const Duration(milliseconds: 400), () => mounted ? Feel.play(Sfx.bloom) : null);
+      }
     }
     return TreeView(
       surah: s.n, slots: slots, states: states, night: widget.night, simple: widget.simple, sway: widget.sway, blooming: _blooming ?? const {},

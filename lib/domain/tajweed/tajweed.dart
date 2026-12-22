@@ -90,6 +90,16 @@ List<TextRun> _wordRuns(List<String> cs, int w, List<TajweedSpan> spans) {
   return out;
 }
 
+/// Categories present in an ayah, most frequent first, "silent" last.
+List<TajweedCategory> tajweedLegend(List<TajweedSpan> spans) {
+  final n = <TajweedCategory, int>{};
+  for (final s in spans) {
+    n[s.category] = (n[s.category] ?? 0) + 1;
+  }
+  int rank(TajweedCategory c) => (c == TajweedCategory.silent ? 1000 : 0) - n[c]!;
+  return n.keys.toList()..sort((a, b) => rank(a) != rank(b) ? rank(a) - rank(b) : a.index - b.index);
+}
+
 /// Most frequent category of an ayah. "Silent" is in nearly every ayah, so it
 /// only wins when nothing else is tagged.
 ({TajweedCategory category, String cls, int count})? tajweedFocus(List<TajweedSpan> spans) {

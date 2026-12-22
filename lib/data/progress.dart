@@ -204,7 +204,7 @@ class ProgressStore extends Notifier<Progress> {
     final today = _today;
     final before = state;
     final day = before.days[today] ?? const DayActivity();
-    final points = nur + (day.active ? 0 : Nur.firstActivityOfDay);
+    final points = nur + (day.lessons + day.reviews > 0 ? 0 : Nur.firstActivityOfDay);
     final nextDay = day.add(lessons: lessons, reviews: reviews, nur: points);
     state = before.copyWith(ayahs: {...before.ayahs, ...changed}, days: {...before.days, today: nextDay});
     _write(() => _db.transaction(() async {

@@ -2320,4 +2320,22 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get more => 'أكثر';
+
+  @override
+  String get softWrong => 'ليست هذه بعد. ما الكلمة التالية؟';
+
+  @override
+  String get listenHelp => 'استمع، ثم ردد في الفاصل.';
+
+  @override
+  String get notNow => 'ليس الآن';
+
+  @override
+  String get srcDuas => 'الأدعية والأذكار';
+
+  @override
+  String get srcHadith => 'نصوص الأحاديث وأرقامها';
+
+  @override
+  String get srcMagnet => 'الشمال المغناطيسي للقبلة';
 }

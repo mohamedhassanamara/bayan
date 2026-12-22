@@ -43,7 +43,7 @@ List<double> membrane(String n, double dur, {double gain = -12}) {
   var ph = 0.0;
   for (var i = 0; i < out.length; i++) {
     final t = i / rate;
-    final ff = t < .05 ? f * 4 * math.pow(.25, t / .05) : f; // two octaves down in 0.05 s
+    final ff = t < .05 ? f * 2 * math.pow(.5, t / .05) : f; // Tone starts at note x octaves (2)
     ph += 2 * math.pi * ff / rate;
     out[i] = math.sin(ph) * env(t, dur, .001, .2, .01, .2) * db(gain);
   }

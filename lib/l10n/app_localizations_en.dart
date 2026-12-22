@@ -2301,4 +2301,22 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get more => 'More';
+
+  @override
+  String get softWrong => 'Not that one yet. Which word comes next?';
+
+  @override
+  String get listenHelp => 'Listen, then say it in the pause.';
+
+  @override
+  String get notNow => 'Not now';
+
+  @override
+  String get srcDuas => 'Duaa and adhkar';
+
+  @override
+  String get srcHadith => 'Hadith texts and numbers';
+
+  @override
+  String get srcMagnet => 'Magnetic north for the qibla';
 }

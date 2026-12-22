@@ -30,6 +30,7 @@ class _ReviewState extends ConsumerState<ReviewScreen> {
   late List<AyahRef> _queue;
   late final Recitation _audio;
   var _i = 0, _reciting = false, _nur = 0;
+  int? _level;
   Gain? _gain;
 
   @override
@@ -43,6 +44,7 @@ class _ReviewState extends ConsumerState<ReviewScreen> {
     _queue = ref.read(dueProvider).take(Srs.sessionSize).toList();
     _i = 0;
     _nur = 0;
+    _level = null;
     _prepare();
   }
 
@@ -63,6 +65,7 @@ class _ReviewState extends ConsumerState<ReviewScreen> {
     setState(() {
       _gain = g;
       _nur += g.nur;
+      if (g.leveledUp) _level = g.levelAfter;
     });
   }
 
@@ -173,6 +176,7 @@ class _ReviewState extends ConsumerState<ReviewScreen> {
                         const SizedBox(height: 18),
                         Wrap(spacing: 8, runSpacing: 8, alignment: WrapAlignment.center, children: [
                           Pill('\u2066+$_nur\u2069 ${l.nurGained}', color: context.c.goldInk, background: context.c.goldSoft),
+                          if (_level case final n?) Pill(context.d(l.levelUp(n)), icon: Icons.auto_awesome_rounded, color: context.c.goldInk, background: context.c.goldSoft),
                           if (streak > 0) Pill('${context.d(l.streakDays(streak))} ${l.streakLabel}', icon: Icons.wb_sunny_rounded, color: context.c.goldInk, background: context.c.goldSoft),
                         ]),
                       ],

@@ -14,3 +14,10 @@ Terms marked "to confirm" have not been read by me in this project yet and must 
 | Recitations | everyayah.com | Streamed, user downloads | To confirm | To confirm |
 | Fonts: Amiri Quran, IBM Plex Sans Arabic, Plus Jakarta Sans | Google Fonts | Bundled | SIL OFL 1.1 | Ship the licence text |
 | City list for prayer times | GeoNames cities15000 | Bundled (reduced) | CC BY 4.0 | Credit |
+| Duaa and adhkar | hisnmuslim.com (Hisn al-Muslim), each item compared with the hadith it cites | Bundled | None stated for the text and translation | **Needs permission or a replacement** |
+| Hadith numbers and text used for that comparison | github.com/fawazahmed0/hadith-api | Bundled where a phrase is cut from the hadith | Unlicense for the dataset; rights in the translations unclear | To confirm |
+| Occasions and footnotes | github.com/rn0x/hisn_almuslim_json | Build input | No licence stated | To confirm |
+| Magnetic declination (qibla) | NOAA World Magnetic Model 2025 | Bundled (coefficients) | Public domain | Valid until the end of 2029 |
+| Prayer calculation | adhan_dart (Batoul Apps algorithm) | Bundled | MIT | Ship the licence text |
+
+Prayer times are tested against published timetables for seven cities; each source is named in `test/prayer_timetables_test.dart`. Tunisia's 18°/18° was confirmed from third-party sources only.

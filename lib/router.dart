@@ -54,7 +54,13 @@ final routerProvider = Provider<GoRouter>((ref) {
     return q.isValid(su, a) ? f((surah: su, ayah: a)) : const NotFoundScreen();
   }
 
-  Widget surah(GoRouterState s, Widget Function(int s) f) => n(s, 's') >= 1 && n(s, 's') <= 114 ? f(n(s, 's')) : const NotFoundScreen();
+  Widget surah(GoRouterState s, Widget Function(int s) f) {
+    final x = n(s, 's'), unit = s.uri.queryParameters['unit'];
+    if (x < 1 || x > 114) return const NotFoundScreen();
+    if (unit != null && !ref.read(quranProvider).surah(x).units.any((u) => u.id == unit)) return const NotFoundScreen();
+    return f(x);
+  }
+
   return GoRouter(
     navigatorKey: rootKey,
     initialLocation: '/home',

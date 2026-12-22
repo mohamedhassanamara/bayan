@@ -32,9 +32,12 @@ typedef UnitKey = ({int surah, String unit});
 final cardsProvider = FutureProvider.family<Map<int, CommentaryCard>, UnitKey>((ref, k) async {
   final path = commentaryPath(k.surah, k.unit);
   final pack = ref.watch(packFolderProvider);
-  Map<int, CommentaryCard> parse(String s) => {
-    for (final e in ((jsonDecode(s) as Map<String, dynamic>)['ayahs'] as Map<String, dynamic>).entries) int.parse(e.key): CommentaryCard.fromJson(e.value as Map<String, dynamic>),
-  };
+  Map<int, CommentaryCard> parse(String s) {
+    final j = jsonDecode(s) as Map<String, dynamic>;
+    // a pack made for a newer app is left alone
+    if (j['schema_version'] != 1) throw FormatException('schema ${j['schema_version']}');
+    return {for (final e in (j['ayahs'] as Map<String, dynamic>).entries) int.parse(e.key): CommentaryCard.fromJson(e.value as Map<String, dynamic>)};
+  }
   if (pack.isNotEmpty) {
     try {
       final f = File('$pack/$path');

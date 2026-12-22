@@ -104,7 +104,7 @@ class _LearnState extends ConsumerState<LearnScreen> {
           return PathRow(
             index: k, isFirst: k == 0, isLast: surah == 2, grown: st == SurahStatus.done || surah == active || st == SurahStatus.active, grownNext: st == SurahStatus.done || (surah == active && due > 0),
             node: PathNode(
-              look: look, mark: context.d(surah), title: s.name(ar), subtitle: context.d(n > 0 && n < s.count ? l.learnedOf(n, s.count) : (ar ? l.ayahCount(s.count) : '${s.en} · ${l.ayahCount(s.count)}')),
+              look: look, mark: context.d(surah), title: s.name(ar), subtitle: surah == active ? context.d([l.ayahN(next!.ayah), l.learnedOf(n, s.count)].join(' · ')) : context.d(n > 0 && n < s.count ? l.learnedOf(n, s.count) : (ar ? l.ayahCount(s.count) : '${s.en} · ${l.ayahCount(s.count)}')),
               progress: n / s.count, heroTag: 'surah-$surah',
               semantics: context.d('${s.name(ar)}. ${statusLabel(l, look)}. ${l.learnedOf(n, s.count)}'),
               onTap: () => context.push('/surah/$surah'),
@@ -190,6 +190,7 @@ class _SurahPickerState extends ConsumerState<SurahPicker> {
     final ar = context.isArabic;
     final q = ref.watch(quranProvider);
     final learned = ref.watch(learnedCountsProvider);
+    final mastered = ref.watch(masteredCountsProvider);
     String norm(String s) => s.toLowerCase().replaceAll(RegExp("[^a-z0-9]"), '');
     final f = _q.trim();
     final list = [
@@ -217,6 +218,7 @@ class _SurahPickerState extends ConsumerState<SurahPicker> {
                       ],
                     ),
                   ),
+                  if (widget.courseFirst && learned[n - 1] > 0) Padding(padding: const EdgeInsetsDirectional.only(end: 10), child: Text(learned[n - 1] < q.counts[n - 1] ? l.statusActive : (mastered[n - 1] >= q.counts[n - 1] ? l.statusMastered : l.statusDone), style: context.t.bodySmall!.copyWith(color: context.c.progress))),
                   if (learned[n - 1] > 0) Ring(learned[n - 1] / q.counts[n - 1], size: 28, stroke: 4),
                 ],
               ),

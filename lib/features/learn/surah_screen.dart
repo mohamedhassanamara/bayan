@@ -11,6 +11,7 @@ import '../../design/widgets.dart';
 import '../../domain/course.dart';
 import '../../domain/orchard.dart';
 import '../../domain/units.dart';
+import 'learn_screen.dart' show statusLabel;
 import 'path.dart';
 
 /// A short surah opens straight on its ayahs. A long one first shows its parts.
@@ -102,7 +103,7 @@ class _Parts extends ConsumerWidget {
                         return RowItem(
                           leading: OliveNode(look: look, mark: context.d(i + 1), size: 40, progress: n / u.length),
                           title: context.d(l.ayahRange(u.from, u.to)),
-                          subtitle: context.d([l.learnedOf(n, u.length), if (due > 0) l.reviewNode(due)].join(' · ')),
+                          subtitle: context.d([statusLabel(l, n > 0 && n < u.length ? NodeLook.partial : (n == 0 && isNext ? NodeLook.ready : look)), l.learnedOf(n, u.length), if (due > 0) l.reviewNode(due)].join(' · ')),
                           chevron: true,
                           onTap: () {
                             ref.read(progressProvider.notifier).setKv('lastUnit', {'s': s.n, 'u': u.id});
@@ -218,6 +219,7 @@ class _AyahPathState extends ConsumerState<_AyahPath> {
           BayanButton(l.lockStart, onTap: () => Navigator.pop(context, 'start')),
           const SizedBox(height: 8),
           BayanButton(l.iKnowThis, kind: ButtonKind.soft, onTap: () => Navigator.pop(context, 'test')),
+          BayanButton(l.notNow, kind: ButtonKind.text, onTap: () => Navigator.pop(context)),
         ],
       ),
     );

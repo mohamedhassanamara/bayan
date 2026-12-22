@@ -290,7 +290,7 @@ class _ReminderTestState extends ConsumerState<ReminderTestScreen> {
           if (plan.items.isNotEmpty) Padding(padding: const EdgeInsets.only(top: 4), child: Text(l.rmPlannedUntil(day(plan.items.last.at.toLocal())), style: context.t.bodyMedium)),
           const SizedBox(height: 14),
           if (s.permission != NotifyPermission.unknown) status(s.permission == NotifyPermission.granted, l.rmStatusOk, l.rmAllowBody),
-          if (Platform.isAndroid) Padding(padding: const EdgeInsets.only(top: 6), child: status(s.exact, l.rmStatusExactOk, l.rmExactBody)),
+          if (Platform.isAndroid && s.exact) Padding(padding: const EdgeInsets.only(top: 6), child: status(s.exact, l.rmStatusExactOk, l.rmExactBody)),
           if (s.synced != null && held != plan.items.length)
             Pressable(onTap: service.sync, child: Padding(padding: const EdgeInsets.only(top: 6), child: status(false, '', context.d(l.rmMismatch(held, plan.items.length))))),
           const SizedBox(height: 12),

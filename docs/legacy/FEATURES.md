@@ -22,44 +22,44 @@ Status: `[ ]` open, `[x]` ported (where), `[-]` deliberately dropped (reason). P
 ## B. Course and map
 - [x] B1 Course order: 1, 114, 113, ... 2, one constant. **(lib/domain/course.dart)**
 - [x] B2 Surah status: done (all learned), active (some learned), available (previous in course done, or first), locked (soft). **(lib/domain/course.dart)**
-- [ ] B3 Node kinds: mastered (gold), done, active (label "Ayah n"), in progress (ring), available, locked.
-- [ ] B4 Juz' banner whenever the juz' changes; juz' 30 is named "Juz' 'Amma".
-- [ ] B5 Winding position `sin(k*0.85)*amplitude`; solid connector between done nodes, dotted after.
-- [ ] B6 Review node after the active node when reviews are due, with count.
-- [ ] B7 Soft lock sheet: start anyway, take the test, not now.
-- [ ] B8 Continue = first unfinished ayah in course order.
-- [ ] B9 Course switcher list with status chips; jump to a surah.
-- [ ] B10 Unit list for chunked surahs with more than one unit: state mastered / in progress / ready / later, progress x/y, due count, test link. A chunked surah with one unit skips it.
-- [ ] B11 Ayah path inside one unit: one node per ayah, soft locks, continue, "I know this".
-- [ ] B12 Tajweed focus: most frequent category of the next ayah; "silent" only wins when nothing else is tagged.
-- [ ] B13 Last opened unit is remembered.
-- [ ] B14 Windowed rendering (only visible nodes are built).
-- [ ] B15 Friendly not-found page for a bad surah, unit or ayah.
-- [ ] B16 Suggest a review first when more than 3 weak ayahs are due.
+- [x] B3 Node kinds: mastered (gold), done, active (label "Ayah n"), in progress (ring), available, locked. **(lib/features/learn/path.dart)**
+- [x] B4 Juz' banner whenever the juz' changes; juz' 30 is named "Juz' 'Amma". **(the banner above Al-Fatihah is left out on purpose: it opens the path)**
+- [x] B5 Winding position `sin(k*0.85)*amplitude`; solid connector between done nodes, dotted after. **(same curve, wider swing on larger phones; the branch is solid up to where learning stops, dotted after)**
+- [x] B6 Review node after the active node when reviews are due, with count. **(on the map and first on Home; not repeated inside a surah)**
+- [x] B7 Soft lock sheet: start anyway, take the test, not now. **(asked before a later ayah; opening a later surah or part to look is free)**
+- [x] B8 Continue = first unfinished ayah in course order. **(Home: an unfinished lesson first, then reviews, then the first unfinished ayah, as the mobile brief orders)**
+- [x] B9 Course switcher list with status chips; jump to a surah. **(lib/features/learn/learn_screen.dart)**
+- [x] B10 Unit list for chunked surahs with more than one unit: state mastered / in progress / ready / later, progress x/y, due count, test link. A chunked surah with one unit skips it. **(the test opens from inside each part)**
+- [x] B11 Ayah path inside one unit: one node per ayah, soft locks, continue, "I know this". **(lib/features/learn/surah_screen.dart)**
+- [x] B12 Tajweed focus: most frequent category of the next ayah; "silent" only wins when nothing else is tagged. **(now the legend under the verse, most frequent rule first, `tajweedLegend`)**
+- [-] B13 Last opened unit is remembered. **(dropped: the saved lesson draft and Home's resume button already bring the learner back)**
+- [x] B14 Windowed rendering (only visible nodes are built). **(lib/features/learn/learn_screen.dart)**
+- [x] B15 Friendly not-found page for a bad surah, unit or ayah. **(lib/router.dart)**
+- [-] B16 Suggest a review first when more than 3 weak ayahs are due. **(dropped: Home puts any due review first, which is stronger)**
 
 ## C. Lesson (5 stages, step bar, play button in the header)
-- [ ] C1 Stage 1: verse with tajweed toggle and underline toggle, legend of categories present, translation, commentary fields, vocabulary pager (word, lemma, root, meaning; card vocabulary overrides dataset).
-- [ ] C2 No card: a generic reflection question picked by `(surah*31+ayah) % 4`.
-- [ ] C3 Placeholders `{{ayah:S:A:from-to}}` (0-based, inclusive) resolved from the Quran text at render time.
-- [ ] C4 Text falls back to the other language when one is missing.
-- [ ] C5 Tajweed rule sheet: rule names, counts, colour, example word with only that rule coloured, previous/next occurrence in the ayah, mechanism, common mistake; tapped span stays highlighted.
-- [ ] C6 Stage 2 scramble rounds: up to 8 words is one round; longer splits into ceil(n/8) near-equal parts, cut moved to a waqf sign within one word when both sides keep 4 or more.
+- [x] C1 Stage 1: verse with tajweed toggle and underline toggle, legend of categories present, translation, commentary fields, vocabulary pager (word, lemma, root, meaning; card vocabulary overrides dataset). **(word grid instead of a pager; underline toggle lives in Settings; the surah theme field is replaced by the per-ayah theme)**
+- [x] C2 No card: a generic reflection question picked by `(surah*31+ayah) % 4`. **(questions reworded)**
+- [x] C3 Placeholders `{{ayah:S:A:from-to}}` (0-based, inclusive) resolved from the Quran text at render time. **(lib/domain/commentary.dart, test/content_files_test.dart)**
+- [x] C4 Text falls back to the other language when one is missing. **(lib/domain/commentary.dart, test/content_files_test.dart)**
+- [x] C5 Tajweed rule sheet: rule names, counts, colour, example word with only that rule coloured, previous/next occurrence in the ayah, mechanism, common mistake; tapped span stays highlighted. **(steps through every rule in the ayah)**
+- [x] C6 Stage 2 scramble rounds: up to 8 words is one round; longer splits into ceil(n/8) near-equal parts, cut moved to a waqf sign within one word when both sides keep 4 or more. **(lib/domain/quran/scramble.dart)**
 - [x] C7 Tiles are identified by word index. Shuffle: mulberry32 seeded `surah*100003+ayah*131+round*7+17`, never equal to the answer. **(lib/domain/quran/, test/domain_legacy_parity_test.dart)**
-- [ ] C8 A wrong tile is refused, counts a slip, soft message. Removing a placed tile takes back the tiles after it. Hint highlights the next tile. Clear. Drag and tap.
-- [ ] C9 Records slips and seconds.
+- [x] C8 A wrong tile is refused, counts a slip, soft message. Removing a placed tile takes back the tiles after it. Hint highlights the next tile. Clear. Drag and tap. **(test/lesson_flow_test.dart; equal words are interchangeable)**
+- [x] C9 Records slips and seconds. **(lib/features/lesson/stages.dart)**
 - [x] C10 Stage 3 fading 25/50/75/100%. Masks deterministic per ayah (seed `surah*7919+ayah*104729+12345`), nested, at least one word; hidden count = round(n*level/100). **(lib/domain/quran/, test/domain_legacy_parity_test.dart)**
-- [ ] C11 25-75%: fill blanks from a word bank; identical words are interchangeable; tap a blank to choose it, else first empty. 100%: recite, reveal, self-rate.
-- [ ] C12 Auto rating for a fill level: no mistakes = good, else hesitant. Repeat level, step back.
-- [ ] C13 Stage 4: reciter, speed 0.75/1/1.25, repeats 1/3/5/10/infinite, pause between repeats = clip length / speed x factor (0-3, default 1).
-- [ ] C14 Word follow-along: last word that has started; none before the first word; stays on the last word. Background highlight only, no motion.
-- [ ] C15 Tap a word to play from it.
-- [ ] C16 Loop a phrase: pick first and last word; the range is one repetition.
-- [ ] C17 One shared player; starting something stops the rest. Retry on error.
-- [ ] C18 Record yourself: real level meter, playback, no scoring, no upload, not stored.
-- [ ] C19 Stage 5: choose one of five prayers (optional), tick actions (card actions, else 3 defaults), journal note.
-- [ ] C20 Completion: bloom, Nur gained, streak, daily goal, first review date, level-up, next ayah.
-- [ ] C21 Leave confirmation; the web app saved only on finish.
-- [ ] C22 Repeating a learned ayah keeps its schedule and first learned date.
+- [x] C11 25-75%: fill blanks from a word bank; identical words are interchangeable; tap a blank to choose it, else first empty. 100%: recite, reveal, self-rate. **(long ayahs are filled in sections)**
+- [x] C12 Auto rating for a fill level: no mistakes = good, else hesitant. Repeat level, step back. **(test/lesson_flow_test.dart)**
+- [x] C13 Stage 4: reciter, speed 0.75/1/1.25, repeats 1/3/5/10/infinite, pause between repeats = clip length / speed x factor (0-3, default 1). **(pause is 0, 1, 2 or 3 times; finer steps dropped as noise)**
+- [x] C14 Word follow-along: last word that has started; none before the first word; stays on the last word. Background highlight only, no motion. **(lib/domain/audio/timings.dart)**
+- [x] C15 Tap a word to play from it. **(lib/features/lesson/stages.dart)**
+- [x] C16 Loop a phrase: pick first and last word; the range is one repetition. **(lib/services/audio.dart)**
+- [x] C17 One shared player; starting something stops the rest. Retry on error. **(lib/services/audio.dart)**
+- [x] C18 Record yourself: real level meter, playback, no scoring, no upload, not stored. **(lib/features/lesson/stages.dart, file deleted on leaving)**
+- [x] C19 Stage 5: choose one of five prayers (optional), tick actions (card actions, else 3 defaults), journal note. **(lib/features/lesson/stages.dart)**
+- [x] C20 Completion: bloom, Nur gained, streak, daily goal, first review date, level-up, next ayah. **(first review shown as `in N days`)**
+- [-] C21 Leave confirmation; the web app saved only on finish. **(dropped: every step is saved at once and resumes, so there is nothing to confirm)**
+- [x] C22 Repeating a learned ayah keeps its schedule and first learned date. **(test/lesson_flow_test.dart)**
 
 ## D. Reviews
 - [x] D1 Intervals 2, 7, 14, 30 days, then doubling to a cap of 180. **(lib/domain/srs.dart)**
@@ -68,8 +68,8 @@ Status: `[ ]` open, `[x]` ported (where), `[-]` deliberately dropped (reason). P
 - [x] D4 Mastered: not weak and (stage >= 4 or known by test). **(lib/domain/srs.dart)**
 - [x] D5 Review level: weak 50%, stage 0 50%, stage 1 75%, stage 2+ 100%. **(lib/domain/srs.dart)**
 - [x] D6 Due list: oldest due first, then numeric key. **(lib/domain/srs.dart)**
-- [ ] D7 Session of up to 5, queue fixed at start, always ends in a self-rating, feedback with days until next.
-- [ ] D8 History kept per ayah (last 40 entries).
+- [x] D7 Session of up to 5, queue fixed at start, always ends in a self-rating, feedback with days until next. **(lib/features/review/review_screen.dart)**
+- [x] D8 History kept per ayah (last 40 entries). **(reviews only, without a cap; lessons and tests are stored on their own rows)**
 
 ## E. Placement test
 - [x] E1 Up to 10 questions: all ayahs when 10 or fewer, else evenly spaced including first and last. **(lib/domain/placement.dart)**
@@ -80,52 +80,52 @@ Status: `[ ]` open, `[x]` ported (where), `[-]` deliberately dropped (reason). P
 - [x] E6 Order: 4 consecutive ayahs, never shown already in order; identical texts interchangeable. **(lib/domain/placement.dart)**
 - [x] E7 Exact grading, first attempt only, hint counts as missed. **(lib/domain/placement.dart)**
 - [x] E8 Pass when misses <= floor(10% of questions). **(lib/domain/placement.dart)**
-- [ ] E9 Pass marks every ayah in scope as tested: stage 0, due in 3 days, mastered; next good review lands on 7 days. Ayahs already mastered through lessons are left alone. No Nur, not an active day.
-- [ ] E10 Fail changes nothing except the stored attempt; lists missed ayahs; retake uses new questions.
-- [ ] E11 Skip and mark as known, with confirmation.
-- [ ] E12 Chunked surahs are tested unit by unit, with "test the next unit".
+- [x] E9 Pass marks every ayah in scope as tested: stage 0, due in 3 days, mastered; next good review lands on 7 days. Ayahs already mastered through lessons are left alone. No Nur, not an active day. **(lib/data/progress.dart)**
+- [x] E10 Fail changes nothing except the stored attempt; lists missed ayahs; retake uses new questions. **(lib/features/placement/placement_screen.dart)**
+- [x] E11 Skip and mark as known, with confirmation. **(lib/features/placement/placement_screen.dart)**
+- [x] E12 Chunked surahs are tested unit by unit, with "test the next unit". **(lib/domain/units.dart)**
 - [x] E13 Same seed gives the same questions. **(lib/domain/placement.dart)**
 
 ## F. Points, streak, badges
-- [ ] F1 Nur: lesson 20 plus 3 per fading level; review 10 / 5 / 2; first activity of the day 5.
+- [x] F1 Nur: lesson 20 plus 3 per fading level; review 10 / 5 / 2; first activity of the day 5. **(test/lesson_flow_test.dart)**
 - [x] F2 Levels at 0, 100, 250, 450, 700, 1000, 1400, 1900, 2500, 3200, 4000, 5000, then every 1000. **(lib/domain/)**
-- [ ] F3 Level-up shown once.
-- [ ] F4 Badges: first ayah, first surah, 7-day streak, 30-day streak, 100 ayahs, Juz' 'Amma, first test-out; stamped with the day.
+- [x] F3 Level-up shown once. **(after a lesson or a review session)**
+- [x] F4 Badges: first ayah, first surah, 7-day streak, 30-day streak, 100 ayahs, Juz' 'Amma, first test-out; stamped with the day. **(lib/domain/gamification.dart)**
 - [x] F5 Streak: a missed day is a rest day while fewer than 2 were used in the last 14 days; rest days keep but do not add; today never breaks it. **(lib/domain/)**
 - [x] F6 Days are local `YYYY-MM-DD`, arithmetic in UTC so daylight saving cannot add or lose a day. **(lib/domain/)**
-- [ ] F7 Daily goal counts lessons and reviews (1, 2, 3, 5 or 10); test-outs do not count.
-- [ ] F8 Stats: streak, best, last 7 days (done / rest / open), rest days left, goal, level, mastered, surahs done, badges.
+- [x] F7 Daily goal counts lessons and reviews (1, 2, 3, 5 or 10); test-outs do not count. **(pages read count too, since reading is a goal in the mobile app)**
+- [x] F8 Stats: streak, best, last 7 days (done / rest / open), rest days left, goal, level, mastered, surahs done, badges. **(the week and goal are on Home, the rest on Your journey)**
 
 ## G. Garden
 - [x] G1 One olive tree per surah, deterministic layout (golden-angle spiral), stable as progress changes. **(lib/domain/orchard.dart)**
 - [x] G2 One olive per ayah up to 40 ayahs; above that one per unit when there are at least 4 units, else ten even groups. **(lib/domain/orchard.dart)**
-- [ ] G3 Olive states: empty, learned bud, partly mastered fill (groups), golden when all mastered.
+- [x] G3 Olive states: empty, learned bud, partly mastered fill (groups), golden when all mastered. **(lib/design/tree.dart)**
 - [x] G4 Foliage 4 to 10 clusters, scale 0.62 to 1.0 with mastery. **(lib/domain/orchard.dart)**
-- [ ] G5 Bloom plays once per olive; seen ids are stored.
-- [ ] G6 Tap an olive: ayah card (text, translation, listen, state, last review, journal) or the group's ayahs.
-- [ ] G7 Orchard overview of all 114 in course order using the same tree.
-- [ ] G8 Sway and shimmer, off under reduced motion.
+- [x] G5 Bloom plays once per olive; seen ids are stored. **(when it opens and again when it turns golden)**
+- [x] G6 Tap an olive: ayah card (text, translation, listen, state, last review, journal) or the group's ayahs. **(lib/features/garden/olive_sheet.dart)**
+- [x] G7 Orchard overview of all 114 in course order using the same tree. **(lib/features/garden/garden_screen.dart)**
+- [x] G8 Sway and shimmer, off under reduced motion. **(sway; the shimmer is dropped to keep the grove calm)**
 
 ## H. Tajweed academy
-- [ ] H1 Legend of eight categories with a page each: rules, examples with audio, quiz of up to 5 questions with 4 options.
-- [ ] H2 Qalqalah page: letters, three strengths, how to; yes/no letter quiz, negatives are qalqalah letters with a vowel, no shaddah, not tagged.
-- [ ] H3 Tafkheem page says the source marks no verse with it.
+- [x] H1 Legend of eight categories with a page each: rules, examples with audio, quiz of up to 5 questions with 4 options. **(qalqalah has its own letter quiz instead of the four-option one)**
+- [x] H2 Qalqalah page: letters, three strengths, how to; yes/no letter quiz, negatives are qalqalah letters with a vowel, no shaddah, not tagged. **(lib/features/academy/academy_screen.dart)**
+- [x] H3 Tafkheem page says the source marks no verse with it. **(lib/features/academy/academy_screen.dart)**
 
 ## I. Sounds
-- [ ] I1 PolySynth sine A .04 D .3 S .1 R .8 at -8 dB: correct E5 8n@0 G#5 8n@.1 B5 4n@.2; complete C5 8n@0 E5 8n@.15 G5 8n@.3 C6 2n@.45; stage C5 8n@0 G5 4n@.12; bloom E5 16n@0 G#5 16n@.08 B5 16n@.16 E6 4n@.24; streak C5 16n@0 G5 16n@.1 C6 4n@.2.
-- [ ] I2 MembraneSynth pitchDecay .05, octaves 2, sine, A .001 D .2 S .01 R .2 at -12 dB: tap C3 16n; wrong G2 8n. (16n .125 s, 8n .25 s, 4n .5 s, 2n 1 s)
-- [ ] I3 On/off, volume (default 70%), sound test. The web app only softened sounds during recitation; the new app keeps them silent.
+- [x] I1 PolySynth sine A .04 D .3 S .1 R .8 at -8 dB: correct E5 8n@0 G#5 8n@.1 B5 4n@.2; complete C5 8n@0 E5 8n@.15 G5 8n@.3 C6 2n@.45; stage C5 8n@0 G5 4n@.12; bloom E5 16n@0 G#5 16n@.08 B5 16n@.16 E6 4n@.24; streak C5 16n@0 G5 16n@.1 C6 4n@.2. **(tool/render_sounds.dart)**
+- [x] I2 MembraneSynth pitchDecay .05, octaves 2, sine, A .001 D .2 S .01 R .2 at -12 dB: tap C3 16n; wrong G2 8n. (16n .125 s, 8n .25 s, 4n .5 s, 2n 1 s) **(tool/render_sounds.dart)**
+- [x] I3 On/off, volume (default 70%), sound test. The web app only softened sounds during recitation; the new app keeps them silent. **(plays one sound when the volume changes; the seven-sound test page is dropped)**
 
 ## J. Settings and data
-- [ ] J1 Language EN/AR with RTL; theme light (default) / dark / system.
-- [ ] J2 Default reciter, speed, repeats, pause; tajweed on by default; underline on; reading size S/M/L/XL.
-- [ ] J3 Export and import progress JSON; schema versions 1-4 migrate; newer versions are refused; damaged files are refused with a message and never overwrite.
-- [ ] J4 Reset with confirmation. Damaged local data is backed up before starting clean.
-- [ ] J5 About page: method and sources.
+- [x] J1 Language EN/AR with RTL; theme light (default) / dark / system. **(lib/features/more/settings_screen.dart)**
+- [x] J2 Default reciter, speed, repeats, pause; tajweed on by default; underline on; reading size S/M/L/XL. **(lib/features/more/settings_screen.dart)**
+- [x] J3 Export and import progress JSON; schema versions 1-4 migrate; newer versions are refused; damaged files are refused with a message and never overwrite. **(lib/data/backup.dart, test/backup_test.dart)**
+- [x] J4 Reset with confirmation. Damaged local data is backed up before starting clean. **(settings are kept when learning is erased)**
+- [x] J5 About page: method and sources. **(lib/features/more/about_screen.dart)**
 
 ## K. Content tooling
-- [ ] K1 Storage: `NNN.json` for 78-114; `NNN/manifest.json` plus `rub_NN.json` for 1-77; schema_version 1.
-- [ ] K2 Validation errors: verse-text fields, 5+ consecutive Quran words outside a placeholder (letters only), word_index or ayah out of range, units that do not cover the surah, file or id mismatches, unsupported schema, malformed root. Warnings: root differs from corpus, empty ayahs, unit boundaries differ.
+- [x] K1 Storage: `NNN.json` for 78-114; `NNN/manifest.json` plus `rub_NN.json` for 1-77; schema_version 1. **(same files; manifests dropped because unit bounds come from the bundled Quran index)**
+- [x] K2 Validation errors: verse-text fields, 5+ consecutive Quran words outside a placeholder (letters only), word_index or ayah out of range, units that do not cover the surah, file or id mismatches, unsupported schema, malformed root. Warnings: root differs from corpus, empty ayahs, unit boundaries differ. **(tool/src/content_files.dart, test/content_files_test.dart)**
 - [-] K3 Feed tool: paste an AI reply, extract JSON, match vocabulary, merge, undo; CLI and dev page. **(dropped: replaced by the cited content engine, phase 5)**
 - [-] K4 Grounded-summary benchmark for the earlier model. **(dropped: that model is no longer used; phase 5 checks replace it)**
 - [-] K5 Existing commentary cards for 69-114. **(dropped: the brief says all commentary is regenerated)**

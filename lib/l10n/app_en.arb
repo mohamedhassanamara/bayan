@@ -1378,5 +1378,11 @@
  "prPrevDay": "Previous day",
  "prNextDay": "Next day",
  "less": "Less",
- "more": "More"
+ "more": "More",
+ "softWrong": "Not that one yet. Which word comes next?",
+ "listenHelp": "Listen, then say it in the pause.",
+ "notNow": "Not now",
+ "srcDuas": "Duaa and adhkar",
+ "srcHadith": "Hadith texts and numbers",
+ "srcMagnet": "Magnetic north for the qibla"
 }

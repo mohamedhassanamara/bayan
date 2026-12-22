@@ -85,6 +85,9 @@ Future<(BayanAudioHandler, String)> initAudio() async {
   return (h, dir);
 }
 
+/// "1×", "0.75×", kept left to right inside Arabic.
+String speedLabel(double x) => '\u2066${x == x.roundToDouble() ? x.toInt() : x}×\u2069';
+
 final recitationProvider = NotifierProvider<Recitation, Playback>(Recitation.new);
 
 class Recitation extends Notifier<Playback> {
@@ -151,7 +154,7 @@ class Recitation extends Notifier<Playback> {
     _gap?.cancel();
     _queue = [r];
     _gapFactor = gap;
-    state = Playback(mode: PlayMode.lesson, ref: r, loading: true, repeats: range != null ? 0 : repeats, range: range);
+    state = Playback(mode: PlayMode.lesson, ref: r, loading: true, repeats: repeats, range: range);
     try {
       await _loadTimings(r.surah);
       final x = _player();

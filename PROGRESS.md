@@ -1,6 +1,6 @@
 # Progress
 
-**Next action:** Phase 2, step 2.1 (shell, Home).
+**Next action:** Phase 5, step 5.1 (content tool, checks, ledger). Phase 4 only waits for the owner's yes.
 
 ## Phase 0: migrate
 - [x] 0.1 Audit of the web project
@@ -19,16 +19,20 @@
 - [x] 1.5 Sound render script
 
 ## Phase 2: core features
-- [ ] 2.1 Shell and Home  - [ ] 2.2 Learn map and units  - [ ] 2.3 Five-stage lesson
-- [ ] 2.4 Reviews  - [ ] 2.5 Placement test  - [ ] 2.6 Audio (background, downloads)
-- [ ] 2.7 Read mode  - [ ] 2.8 Garden  - [ ] 2.9 Tajweed academy
-- [ ] 2.10 Settings, export/import  - [ ] 2.11 Onboarding
+- [x] 2.1 Shell and Home  - [x] 2.2 Learn map and units  - [x] 2.3 Five-stage lesson
+- [x] 2.4 Reviews  - [x] 2.5 Placement test  - [x] 2.6 Audio (background, downloads)
+- [x] 2.7 Read mode  - [x] 2.8 Garden  - [x] 2.9 Tajweed academy
+- [x] 2.10 Settings, export/import  - [x] 2.11 Onboarding
+- [ ] The Report button points at `/report`, built with phase 7
 
 ## Phase 3: daily tools
-- [ ] 3.1 Prayer times  - [ ] 3.2 Qibla  - [ ] 3.3 Tasbih  - [ ] 3.4 Duaa  - [ ] 3.5 Reminders  - [ ] 3.6 Widgets
+- [x] 3.1 Prayer times  - [x] 3.2 Qibla  - [x] 3.3 Tasbih  - [x] 3.4 Duaa  - [x] 3.5 Reminders  - [x] 3.6 Widgets
+- [x] Seen on the iOS simulator: notification arrives and opens its page, widget, tasbih, adhkar
+- [x] Seen on the Android emulator (AVD `bayan_test`): onboarding, full lesson, kill and resume, recitation, notification, alarms after a reboot
 
 ## Phase 4: remove `_legacy_web/`
-- [ ] all five conditions checked. Before deleting, raise the contents the brief did not mention (see decisions.md)
+- [x] all five conditions checked (22 Dec 2026)
+- [ ] waiting for the owner's yes: the folder also holds Firebase config for another app, benchmark data and feed backups. Then delete only `_legacy_web/`
 
 ## Phase 5: content engine
 - [ ] 5.1 Tool, checks, ledger  - [ ] 5.2 Pilot (1, 112, 113, 114, 67:1-5)  - [ ] 5.3 Surahs 111 to 78  - [ ] 5.4 Content packs

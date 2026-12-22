@@ -21,6 +21,9 @@ List<(String, String, String)> sources(AppLocalizations l) => [
   (l.srcRoots, 'Quranic Arabic Corpus', 'https://corpus.quran.com'),
   (l.srcTranslation, 'Quran Foundation, Saheeh International', 'https://quran.foundation'),
   (l.srcAudio, 'EveryAyah', 'https://everyayah.com'),
+  (l.srcDuas, 'Hisn al-Muslim, hisnmuslim.com', 'https://www.hisnmuslim.com'),
+  (l.srcHadith, 'hadith-api', 'https://github.com/fawazahmed0/hadith-api'),
+  (l.srcMagnet, 'NOAA, World Magnetic Model', 'https://www.ncei.noaa.gov/products/world-magnetic-model'),
   (l.srcCities, 'GeoNames, CC BY 4.0', 'https://www.geonames.org'),
   (l.srcFonts, 'Amiri, IBM Plex Sans Arabic, Plus Jakarta Sans, SIL OFL', 'https://openfontlicense.org'),
 ];

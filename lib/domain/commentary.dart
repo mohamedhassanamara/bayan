@@ -3,7 +3,15 @@
 /// from the Quran text when shown.
 class Bi {
   const Bi(this.en, this.ar);
-  static Bi? parse(Object? j) => j is Map && j['en'] is String && j['ar'] is String && (j['en'] as String).isNotEmpty ? Bi(j['en'] as String, j['ar'] as String) : null;
+
+  /// Shows the other language when one is missing; nothing when both are.
+  static Bi? parse(Object? j) {
+    if (j is! Map) return null;
+    final en = j['en'], ar = j['ar'];
+    final b = Bi(en is String ? en.trim() : '', ar is String ? ar.trim() : '');
+    return b.en.isEmpty && b.ar.isEmpty ? null : b;
+  }
+
   final String en, ar;
   String of(bool arabic) => arabic ? (ar.isEmpty ? en : ar) : (en.isEmpty ? ar : en);
 }

@@ -40,14 +40,18 @@ class LessonComplete extends ConsumerStatefulWidget {
 }
 
 class _CompleteState extends ConsumerState<LessonComplete> {
+  late final bool _bloom;
   @override
   void initState() {
     super.initState();
     final s = ref.read(quranProvider).surah(widget.r.surah);
     final slot = slotsFor(s.n, s.count, s.units).firstWhere((x) => widget.r.ayah >= x.from && widget.r.ayah <= x.to);
+    // a repeated ayah has bloomed already
+    _bloom = widget.gain.firstTime;
+    if (_bloom) Future.delayed(const Duration(milliseconds: 700), () => mounted ? Feel.play(Sfx.bloom) : null);
     Future.microtask(() => ref.read(progressProvider.notifier).markBloomed([slot.id]));
     if (widget.gain.streak > widget.gain.streakBefore) {
-      Future.delayed(const Duration(milliseconds: 1500), () => mounted ? Feel.play(Sfx.streak) : null);
+      Future.delayed(const Duration(milliseconds: 1700), () => mounted ? Feel.play(Sfx.streak) : null);
     }
   }
 
@@ -74,7 +78,7 @@ class _CompleteState extends ConsumerState<LessonComplete> {
                       height: (MediaQuery.sizeOf(context).height * .38).clamp(180, 360),
                       child: Hero(
                         tag: 'tree-${s.n}',
-                        child: TreeView(surah: s.n, slots: slots, blooming: {mine}, night: context.isDark ? .6 : 0, states: [for (final x in slots) slotState(x, (a) => p.isLearned(s.n, a), (a) => p.isMastered(s.n, a))]),
+                        child: TreeView(surah: s.n, slots: slots, blooming: {if (_bloom) mine}, night: context.isDark ? .6 : 0, states: [for (final x in slots) slotState(x, (a) => p.isLearned(s.n, a), (a) => p.isMastered(s.n, a))]),
                       ),
                     ),
                     const SizedBox(height: 14),

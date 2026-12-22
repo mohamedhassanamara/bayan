@@ -3988,6 +3988,42 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'More'**
   String get more;
+
+  /// No description provided for @softWrong.
+  ///
+  /// In en, this message translates to:
+  /// **'Not that one yet. Which word comes next?'**
+  String get softWrong;
+
+  /// No description provided for @listenHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'Listen, then say it in the pause.'**
+  String get listenHelp;
+
+  /// No description provided for @notNow.
+  ///
+  /// In en, this message translates to:
+  /// **'Not now'**
+  String get notNow;
+
+  /// No description provided for @srcDuas.
+  ///
+  /// In en, this message translates to:
+  /// **'Duaa and adhkar'**
+  String get srcDuas;
+
+  /// No description provided for @srcHadith.
+  ///
+  /// In en, this message translates to:
+  /// **'Hadith texts and numbers'**
+  String get srcHadith;
+
+  /// No description provided for @srcMagnet.
+  ///
+  /// In en, this message translates to:
+  /// **'Magnetic north for the qibla'**
+  String get srcMagnet;
 }
 
 class _AppLocalizationsDelegate
