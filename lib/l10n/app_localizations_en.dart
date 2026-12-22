@@ -1272,4 +1272,310 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get qalNote =>
       'Only echoes marked in the source text are counted as qalqalah here.';
+
+  @override
+  String get moreTitle => 'More';
+
+  @override
+  String get moreWorship => 'Every day';
+
+  @override
+  String get moreLearn => 'Your learning';
+
+  @override
+  String get moreApp => 'The app';
+
+  @override
+  String get settings => 'Settings';
+
+  @override
+  String get aboutBayan => 'About Bayan';
+
+  @override
+  String get reminders => 'Reminders';
+
+  @override
+  String get prayerSettings => 'Prayer times and place';
+
+  @override
+  String get language => 'Language';
+
+  @override
+  String get appearance => 'Appearance';
+
+  @override
+  String get dailyGoalSetting => 'Daily goal';
+
+  @override
+  String get dailyGoalHelp => 'Lessons, reviews or pages read';
+
+  @override
+  String get recitation => 'Recitation';
+
+  @override
+  String get tajweedUnderline => 'Underline as well as colour';
+
+  @override
+  String get soundsTitle => 'Sounds and touch';
+
+  @override
+  String get soundsOn => 'Sounds';
+
+  @override
+  String get soundsNote => 'Always silent while a recitation plays.';
+
+  @override
+  String get volume => 'Volume';
+
+  @override
+  String get hapticsOn => 'Vibration';
+
+  @override
+  String get dataTitle => 'Your data';
+
+  @override
+  String get dataNote => 'Everything stays on this device.';
+
+  @override
+  String get exportData => 'Save a copy';
+
+  @override
+  String get exportNote =>
+      'A file with your progress. Your place is not included.';
+
+  @override
+  String get importData => 'Restore a copy';
+
+  @override
+  String get importNote => 'From this app or the Bayan website.';
+
+  @override
+  String get importTitle => 'Replace what is here?';
+
+  @override
+  String importBody(int n) {
+    return 'The file has $n ayahs. Your current progress on this device will be replaced.';
+  }
+
+  @override
+  String get importAction => 'Replace';
+
+  @override
+  String get importDone => 'Your progress is restored';
+
+  @override
+  String get importNotBayan => 'This is not a Bayan file. Nothing was changed.';
+
+  @override
+  String get importNewer =>
+      'This file comes from a newer version of Bayan. Update the app, then try again. Nothing was changed.';
+
+  @override
+  String get importDamaged => 'This file is damaged. Nothing was changed.';
+
+  @override
+  String get resetData => 'Erase my progress';
+
+  @override
+  String get resetTitle => 'Erase everything you have learned here?';
+
+  @override
+  String get resetBody =>
+      'Lessons, reviews, notes and history are removed from this device. This cannot be undone. Save a copy first if you may want it back.';
+
+  @override
+  String get resetDone => 'Progress erased';
+
+  @override
+  String get damagedNotice =>
+      'Your saved data could not be read. It was set aside safely, and the app started fresh.';
+
+  @override
+  String versionLabel(String v) {
+    return 'Version $v';
+  }
+
+  @override
+  String get aboutIntro =>
+      'Bayan helps you memorize the Quran through meaning, listening and gentle repetition.';
+
+  @override
+  String get aboutMethod => 'The method';
+
+  @override
+  String get aboutStep1 =>
+      'Understand: read the meaning and meet each word with its root.';
+
+  @override
+  String get aboutStep2 => 'Order: rebuild the ayah word by word.';
+
+  @override
+  String get aboutStep3 =>
+      'Remember: recite as more and more of it disappears.';
+
+  @override
+  String get aboutStep4 => 'Listen: repeat after a reciter at your own speed.';
+
+  @override
+  String get aboutStep5 =>
+      'Live it: choose a prayer to recite it in and one small act.';
+
+  @override
+  String get aboutReview =>
+      'An ayah returns after 2, 7, 14 and 30 days, then at longer gaps. You recite and judge yourself; the app never scores your voice.';
+
+  @override
+  String get aboutAiTitle => 'About the commentary';
+
+  @override
+  String get aboutAi =>
+      'Commentary is written with AI from published tafsirs, which each card names. It has not been reviewed by scholars. Take questions of belief and practice to a qualified teacher.';
+
+  @override
+  String get aboutPrivacy => 'Privacy';
+
+  @override
+  String get aboutPrivacyBody =>
+      'No account, no ads, no tracking. Your progress and your location stay on this phone. The app goes online only to play or download recitation, to check for new commentary, and to send a report you write.';
+
+  @override
+  String get aboutSources => 'Sources and thanks';
+
+  @override
+  String get aboutLicences => 'Open source licences';
+
+  @override
+  String get aboutTeacher => 'Ask a qualified teacher to hear your recitation.';
+
+  @override
+  String get srcText => 'Quran text (Uthmani), unmodified';
+
+  @override
+  String get srcTajweed => 'Tajweed marks';
+
+  @override
+  String get srcRoots => 'Roots and base forms';
+
+  @override
+  String get srcTranslation => 'Translation, word meanings, word timings';
+
+  @override
+  String get srcAudio => 'Recitations';
+
+  @override
+  String get srcCities => 'Cities';
+
+  @override
+  String get srcFonts => 'Typefaces';
+
+  @override
+  String get placeTitle => 'Your place';
+
+  @override
+  String get placeWhy =>
+      'Prayer times are worked out on your phone. Your location never leaves it.';
+
+  @override
+  String get placeUse => 'Use my location';
+
+  @override
+  String get placeSearch => 'Search for a city';
+
+  @override
+  String get placeNone => 'No city found. Try a larger one nearby.';
+
+  @override
+  String get placeDenied =>
+      'Location is off for Bayan. You can search for your city instead.';
+
+  @override
+  String get placeOpenSettings => 'Open settings';
+
+  @override
+  String get placeFailed =>
+      'Your location could not be found. Search for your city instead.';
+
+  @override
+  String placeSet(String place) {
+    return 'Prayer times are set for $place';
+  }
+
+  @override
+  String get wMemTitle => 'Assalamu alaikum';
+
+  @override
+  String get wMemBody =>
+      'Bayan is a quiet place to memorize the Quran, understand it and live with it.';
+
+  @override
+  String get wBegin => 'Begin';
+
+  @override
+  String get wGoalTitle => 'What brings you here?';
+
+  @override
+  String get wGoalMem => 'Memorize';
+
+  @override
+  String get wGoalMemBody => 'A few words at a time, kept with gentle reviews';
+
+  @override
+  String get wGoalRead => 'Read';
+
+  @override
+  String get wGoalReadBody => 'A daily portion, at your own pace';
+
+  @override
+  String get wGoalBoth => 'Both';
+
+  @override
+  String get wGoalBothBody => 'Learn a little, read a little';
+
+  @override
+  String get wDailyTitle => 'How much each day?';
+
+  @override
+  String get wDailyBody =>
+      'Small and steady lasts. You can change this at any time.';
+
+  @override
+  String wDailyUnit(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: 'lessons, reviews or pages',
+      one: 'lesson, review or page',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get wPlaceTitle => 'Where do you pray?';
+
+  @override
+  String wMethod(String name) {
+    return 'Method: $name';
+  }
+
+  @override
+  String get wChange => 'Change';
+
+  @override
+  String get wReadyTitle => 'Your grove is ready';
+
+  @override
+  String get wReadyBody =>
+      'Every ayah you learn grows as an olive on its surah\'s tree.';
+
+  @override
+  String get wFirst => 'Start with Al-Fatihah';
+
+  @override
+  String get wLook => 'Look around first';
+
+  @override
+  String get wRead => 'Open the Quran';
+
+  @override
+  String get calcMethod => 'Calculation method';
 }

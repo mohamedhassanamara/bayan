@@ -8,6 +8,7 @@ import 'design/tokens.dart';
 import 'domain/srs.dart';
 import 'domain/tajweed/tajweed.dart';
 import 'features/academy/academy_screen.dart';
+import 'features/dev/dev_screen.dart';
 import 'features/dev/gallery.dart';
 import 'features/garden/garden_screen.dart';
 import 'features/garden/stats_screen.dart';
@@ -15,8 +16,13 @@ import 'features/home/home_screen.dart';
 import 'features/learn/learn_screen.dart';
 import 'features/learn/surah_screen.dart';
 import 'features/lesson/lesson_screen.dart';
+import 'features/more/about_screen.dart';
+import 'features/more/more_screen.dart';
+import 'features/more/settings_screen.dart';
 import 'features/not_found.dart';
+import 'features/onboarding/onboarding_screen.dart';
 import 'features/placement/placement_screen.dart';
+import 'features/prayer/place.dart';
 import 'features/reader/read_tab.dart';
 import 'features/reader/reader_screen.dart';
 import 'features/review/review_screen.dart';
@@ -56,6 +62,7 @@ final routerProvider = Provider<GoRouter>((ref) {
           StatefulShellBranch(routes: [GoRoute(path: '/learn', builder: (_, _) => const LearnScreen())]),
           StatefulShellBranch(routes: [GoRoute(path: '/read', builder: (_, _) => const ReadTab())]),
           StatefulShellBranch(routes: [GoRoute(path: '/garden', builder: (_, _) => const GardenScreen())]),
+          StatefulShellBranch(routes: [GoRoute(path: '/more', builder: (_, _) => const MoreScreen())]),
         ],
       ),
       GoRoute(path: '/surah/:s', builder: (_, s) => surah(s, (x) => SurahScreen(surah: x, unit: s.uri.queryParameters['unit']))),
@@ -68,6 +75,11 @@ final routerProvider = Provider<GoRouter>((ref) {
       GoRoute(path: '/stats', builder: (_, _) => const StatsScreen()),
       GoRoute(path: '/academy', builder: (_, _) => const AcademyScreen()),
       GoRoute(path: '/academy/:c', builder: (_, s) => switch (TajweedCategory.values.asNameMap()[s.pathParameters['c']]) { final c? => CategoryScreen(category: c), _ => const NotFoundScreen() }),
+      GoRoute(path: '/welcome', builder: (_, _) => const OnboardingScreen()),
+      GoRoute(path: '/prayer/place', builder: (_, _) => const PlaceScreen()),
+      GoRoute(path: '/settings', builder: (_, _) => const SettingsScreen()),
+      GoRoute(path: '/about', builder: (_, _) => const AboutScreen()),
+      GoRoute(path: '/dev', builder: (_, _) => const DevScreen()),
       GoRoute(path: '/dev/gallery', builder: (_, _) => const GalleryScreen()),
     ],
   );

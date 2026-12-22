@@ -1293,4 +1293,300 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get qalNote => 'لا تُحسب هنا إلا القلقلة الموسومة في النص المصدر.';
+
+  @override
+  String get moreTitle => 'المزيد';
+
+  @override
+  String get moreWorship => 'كل يوم';
+
+  @override
+  String get moreLearn => 'تعلّمك';
+
+  @override
+  String get moreApp => 'التطبيق';
+
+  @override
+  String get settings => 'الإعدادات';
+
+  @override
+  String get aboutBayan => 'عن بيان';
+
+  @override
+  String get reminders => 'التذكيرات';
+
+  @override
+  String get prayerSettings => 'المواقيت والمكان';
+
+  @override
+  String get language => 'اللغة';
+
+  @override
+  String get appearance => 'المظهر';
+
+  @override
+  String get dailyGoalSetting => 'الهدف اليومي';
+
+  @override
+  String get dailyGoalHelp => 'دروس أو مراجعات أو صفحات مقروءة';
+
+  @override
+  String get recitation => 'التلاوة';
+
+  @override
+  String get tajweedUnderline => 'خط تحت الحرف مع اللون';
+
+  @override
+  String get soundsTitle => 'الأصوات واللمس';
+
+  @override
+  String get soundsOn => 'الأصوات';
+
+  @override
+  String get soundsNote => 'صامتة دائمًا أثناء التلاوة.';
+
+  @override
+  String get volume => 'مستوى الصوت';
+
+  @override
+  String get hapticsOn => 'الاهتزاز';
+
+  @override
+  String get dataTitle => 'بياناتك';
+
+  @override
+  String get dataNote => 'كل شيء يبقى على هذا الجهاز.';
+
+  @override
+  String get exportData => 'حفظ نسخة';
+
+  @override
+  String get exportNote => 'ملف فيه تقدّمك. لا يتضمن مكانك.';
+
+  @override
+  String get importData => 'استعادة نسخة';
+
+  @override
+  String get importNote => 'من هذا التطبيق أو من موقع بيان.';
+
+  @override
+  String get importTitle => 'استبدال ما هنا؟';
+
+  @override
+  String importBody(int n) {
+    return 'في الملف $n آية. سيُستبدل تقدّمك الحالي على هذا الجهاز.';
+  }
+
+  @override
+  String get importAction => 'استبدال';
+
+  @override
+  String get importDone => 'استُعيد تقدّمك';
+
+  @override
+  String get importNotBayan => 'هذا ليس ملف بيان. لم يتغير شيء.';
+
+  @override
+  String get importNewer =>
+      'هذا الملف من إصدار أحدث من بيان. حدّث التطبيق ثم أعد المحاولة. لم يتغير شيء.';
+
+  @override
+  String get importDamaged => 'هذا الملف تالف. لم يتغير شيء.';
+
+  @override
+  String get resetData => 'محو تقدّمي';
+
+  @override
+  String get resetTitle => 'محو كل ما حفظته هنا؟';
+
+  @override
+  String get resetBody =>
+      'تُحذف الدروس والمراجعات والملاحظات والسجل من هذا الجهاز. لا يمكن التراجع. احفظ نسخة أولًا إن كنت قد تحتاجها.';
+
+  @override
+  String get resetDone => 'مُحي التقدّم';
+
+  @override
+  String get damagedNotice =>
+      'تعذرت قراءة بياناتك المحفوظة. حُفظت جانبًا بأمان وبدأ التطبيق من جديد.';
+
+  @override
+  String versionLabel(String v) {
+    return 'الإصدار $v';
+  }
+
+  @override
+  String get aboutIntro =>
+      'يعينك بيان على حفظ القرآن بالفهم والاستماع والتكرار اللطيف.';
+
+  @override
+  String get aboutMethod => 'الطريقة';
+
+  @override
+  String get aboutStep1 => 'افهم: اقرأ المعنى وتعرّف كل كلمة وجذرها.';
+
+  @override
+  String get aboutStep2 => 'رتّب: أعد بناء الآية كلمة كلمة.';
+
+  @override
+  String get aboutStep3 => 'تذكّر: اتلُ والكلمات تختفي شيئًا فشيئًا.';
+
+  @override
+  String get aboutStep4 => 'استمع: ردّد بعد القارئ بسرعتك.';
+
+  @override
+  String get aboutStep5 => 'عِشها: اختر صلاة تتلوها فيها وعملًا صغيرًا.';
+
+  @override
+  String get aboutReview =>
+      'تعود الآية بعد 2 و7 و14 و30 يومًا، ثم على فترات أطول. أنت تتلو وتحكم على نفسك، والتطبيق لا يقيّم صوتك أبدًا.';
+
+  @override
+  String get aboutAiTitle => 'عن التعليق';
+
+  @override
+  String get aboutAi =>
+      'التعليقات مكتوبة بالذكاء الاصطناعي من تفاسير منشورة تذكرها كل بطاقة. لم يراجعها علماء. ارجع في مسائل العقيدة والعبادة إلى معلّم مؤهل.';
+
+  @override
+  String get aboutPrivacy => 'الخصوصية';
+
+  @override
+  String get aboutPrivacyBody =>
+      'لا حساب ولا إعلانات ولا تتبع. يبقى تقدّمك وموقعك على هذا الهاتف. لا يتصل التطبيق بالإنترنت إلا لتشغيل التلاوة أو تنزيلها، ولفحص التعليقات الجديدة، ولإرسال بلاغ تكتبه.';
+
+  @override
+  String get aboutSources => 'المصادر والشكر';
+
+  @override
+  String get aboutLicences => 'تراخيص البرمجيات المفتوحة';
+
+  @override
+  String get aboutTeacher => 'اطلب من معلّم مؤهل أن يستمع إلى تلاوتك.';
+
+  @override
+  String get srcText => 'نص القرآن (الرسم العثماني) دون تعديل';
+
+  @override
+  String get srcTajweed => 'علامات التجويد';
+
+  @override
+  String get srcRoots => 'الجذور والصيغ الأصلية';
+
+  @override
+  String get srcTranslation => 'الترجمة ومعاني الكلمات وتوقيتها';
+
+  @override
+  String get srcAudio => 'التلاوات';
+
+  @override
+  String get srcCities => 'المدن';
+
+  @override
+  String get srcFonts => 'الخطوط';
+
+  @override
+  String get placeTitle => 'مكانك';
+
+  @override
+  String get placeWhy => 'تُحسب المواقيت على هاتفك. موقعك لا يغادره أبدًا.';
+
+  @override
+  String get placeUse => 'استخدم موقعي';
+
+  @override
+  String get placeSearch => 'ابحث عن مدينة';
+
+  @override
+  String get placeNone => 'لم نجد المدينة. جرّب مدينة أكبر قريبة.';
+
+  @override
+  String get placeDenied => 'الموقع غير متاح لبيان. يمكنك البحث عن مدينتك.';
+
+  @override
+  String get placeOpenSettings => 'افتح الإعدادات';
+
+  @override
+  String get placeFailed => 'تعذر تحديد موقعك. ابحث عن مدينتك.';
+
+  @override
+  String placeSet(String place) {
+    return 'ضُبطت المواقيت على $place';
+  }
+
+  @override
+  String get wMemTitle => 'السلام عليكم';
+
+  @override
+  String get wMemBody => 'بيان مكان هادئ لحفظ القرآن وفهمه والعيش معه.';
+
+  @override
+  String get wBegin => 'لنبدأ';
+
+  @override
+  String get wGoalTitle => 'ما الذي أتى بك؟';
+
+  @override
+  String get wGoalMem => 'الحفظ';
+
+  @override
+  String get wGoalMemBody => 'كلمات قليلة كل مرة، تثبّتها مراجعات لطيفة';
+
+  @override
+  String get wGoalRead => 'القراءة';
+
+  @override
+  String get wGoalReadBody => 'ورد يومي على مهلك';
+
+  @override
+  String get wGoalBoth => 'كلاهما';
+
+  @override
+  String get wGoalBothBody => 'تعلّم قليلًا واقرأ قليلًا';
+
+  @override
+  String get wDailyTitle => 'كم في كل يوم؟';
+
+  @override
+  String get wDailyBody => 'القليل الدائم يبقى. يمكنك تغييره متى شئت.';
+
+  @override
+  String wDailyUnit(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: 'دروس أو مراجعات أو صفحات',
+      one: 'درس أو مراجعة أو صفحة',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get wPlaceTitle => 'أين تصلي؟';
+
+  @override
+  String wMethod(String name) {
+    return 'طريقة الحساب: $name';
+  }
+
+  @override
+  String get wChange => 'تغيير';
+
+  @override
+  String get wReadyTitle => 'بستانك جاهز';
+
+  @override
+  String get wReadyBody => 'كل آية تتعلمها تنمو زيتونة على شجرة سورتها.';
+
+  @override
+  String get wFirst => 'ابدأ بالفاتحة';
+
+  @override
+  String get wLook => 'سأتجول أولًا';
+
+  @override
+  String get wRead => 'افتح المصحف';
+
+  @override
+  String get calcMethod => 'طريقة الحساب';
 }

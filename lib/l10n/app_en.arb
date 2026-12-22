@@ -791,5 +791,131 @@
  "qalQuiz": "Does this letter echo?",
  "qalYes": "Yes, it echoes",
  "qalNo": "No, it has a vowel",
- "qalNote": "Only echoes marked in the source text are counted as qalqalah here."
+ "qalNote": "Only echoes marked in the source text are counted as qalqalah here.",
+ "moreTitle": "More",
+ "moreWorship": "Every day",
+ "moreLearn": "Your learning",
+ "moreApp": "The app",
+ "settings": "Settings",
+ "aboutBayan": "About Bayan",
+ "reminders": "Reminders",
+ "prayerSettings": "Prayer times and place",
+ "language": "Language",
+ "appearance": "Appearance",
+ "dailyGoalSetting": "Daily goal",
+ "dailyGoalHelp": "Lessons, reviews or pages read",
+ "recitation": "Recitation",
+ "tajweedUnderline": "Underline as well as colour",
+ "soundsTitle": "Sounds and touch",
+ "soundsOn": "Sounds",
+ "soundsNote": "Always silent while a recitation plays.",
+ "volume": "Volume",
+ "hapticsOn": "Vibration",
+ "dataTitle": "Your data",
+ "dataNote": "Everything stays on this device.",
+ "exportData": "Save a copy",
+ "exportNote": "A file with your progress. Your place is not included.",
+ "importData": "Restore a copy",
+ "importNote": "From this app or the Bayan website.",
+ "importTitle": "Replace what is here?",
+ "importBody": "The file has {n} ayahs. Your current progress on this device will be replaced.",
+ "@importBody": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "importAction": "Replace",
+ "importDone": "Your progress is restored",
+ "importNotBayan": "This is not a Bayan file. Nothing was changed.",
+ "importNewer": "This file comes from a newer version of Bayan. Update the app, then try again. Nothing was changed.",
+ "importDamaged": "This file is damaged. Nothing was changed.",
+ "resetData": "Erase my progress",
+ "resetTitle": "Erase everything you have learned here?",
+ "resetBody": "Lessons, reviews, notes and history are removed from this device. This cannot be undone. Save a copy first if you may want it back.",
+ "resetDone": "Progress erased",
+ "damagedNotice": "Your saved data could not be read. It was set aside safely, and the app started fresh.",
+ "versionLabel": "Version {v}",
+ "@versionLabel": {
+  "placeholders": {
+   "v": {
+    "type": "String"
+   }
+  }
+ },
+ "aboutIntro": "Bayan helps you memorize the Quran through meaning, listening and gentle repetition.",
+ "aboutMethod": "The method",
+ "aboutStep1": "Understand: read the meaning and meet each word with its root.",
+ "aboutStep2": "Order: rebuild the ayah word by word.",
+ "aboutStep3": "Remember: recite as more and more of it disappears.",
+ "aboutStep4": "Listen: repeat after a reciter at your own speed.",
+ "aboutStep5": "Live it: choose a prayer to recite it in and one small act.",
+ "aboutReview": "An ayah returns after 2, 7, 14 and 30 days, then at longer gaps. You recite and judge yourself; the app never scores your voice.",
+ "aboutAiTitle": "About the commentary",
+ "aboutAi": "Commentary is written with AI from published tafsirs, which each card names. It has not been reviewed by scholars. Take questions of belief and practice to a qualified teacher.",
+ "aboutPrivacy": "Privacy",
+ "aboutPrivacyBody": "No account, no ads, no tracking. Your progress and your location stay on this phone. The app goes online only to play or download recitation, to check for new commentary, and to send a report you write.",
+ "aboutSources": "Sources and thanks",
+ "aboutLicences": "Open source licences",
+ "aboutTeacher": "Ask a qualified teacher to hear your recitation.",
+ "srcText": "Quran text (Uthmani), unmodified",
+ "srcTajweed": "Tajweed marks",
+ "srcRoots": "Roots and base forms",
+ "srcTranslation": "Translation, word meanings, word timings",
+ "srcAudio": "Recitations",
+ "srcCities": "Cities",
+ "srcFonts": "Typefaces",
+ "placeTitle": "Your place",
+ "placeWhy": "Prayer times are worked out on your phone. Your location never leaves it.",
+ "placeUse": "Use my location",
+ "placeSearch": "Search for a city",
+ "placeNone": "No city found. Try a larger one nearby.",
+ "placeDenied": "Location is off for Bayan. You can search for your city instead.",
+ "placeOpenSettings": "Open settings",
+ "placeFailed": "Your location could not be found. Search for your city instead.",
+ "placeSet": "Prayer times are set for {place}",
+ "@placeSet": {
+  "placeholders": {
+   "place": {
+    "type": "String"
+   }
+  }
+ },
+ "wMemTitle": "Assalamu alaikum",
+ "wMemBody": "Bayan is a quiet place to memorize the Quran, understand it and live with it.",
+ "wBegin": "Begin",
+ "wGoalTitle": "What brings you here?",
+ "wGoalMem": "Memorize",
+ "wGoalMemBody": "A few words at a time, kept with gentle reviews",
+ "wGoalRead": "Read",
+ "wGoalReadBody": "A daily portion, at your own pace",
+ "wGoalBoth": "Both",
+ "wGoalBothBody": "Learn a little, read a little",
+ "wDailyTitle": "How much each day?",
+ "wDailyBody": "Small and steady lasts. You can change this at any time.",
+ "wDailyUnit": "{n, plural, =1{lesson, review or page} other{lessons, reviews or pages}}",
+ "@wDailyUnit": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "wPlaceTitle": "Where do you pray?",
+ "wMethod": "Method: {name}",
+ "@wMethod": {
+  "placeholders": {
+   "name": {
+    "type": "String"
+   }
+  }
+ },
+ "wChange": "Change",
+ "wReadyTitle": "Your grove is ready",
+ "wReadyBody": "Every ayah you learn grows as an olive on its surah's tree.",
+ "wFirst": "Start with Al-Fatihah",
+ "wLook": "Look around first",
+ "wRead": "Open the Quran",
+ "calcMethod": "Calculation method"
 }

@@ -62,6 +62,7 @@ flutter:
     - assets/sounds/
     - assets/geo/
     - assets/commentary/
+    - assets/fonts/OFL.txt
   fonts:
     - family: Amiri Quran
       fonts: [{asset: assets/fonts/AmiriQuran-Regular.ttf}]

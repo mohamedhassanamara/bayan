@@ -2230,6 +2230,552 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Only echoes marked in the source text are counted as qalqalah here.'**
   String get qalNote;
+
+  /// No description provided for @moreTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'More'**
+  String get moreTitle;
+
+  /// No description provided for @moreWorship.
+  ///
+  /// In en, this message translates to:
+  /// **'Every day'**
+  String get moreWorship;
+
+  /// No description provided for @moreLearn.
+  ///
+  /// In en, this message translates to:
+  /// **'Your learning'**
+  String get moreLearn;
+
+  /// No description provided for @moreApp.
+  ///
+  /// In en, this message translates to:
+  /// **'The app'**
+  String get moreApp;
+
+  /// No description provided for @settings.
+  ///
+  /// In en, this message translates to:
+  /// **'Settings'**
+  String get settings;
+
+  /// No description provided for @aboutBayan.
+  ///
+  /// In en, this message translates to:
+  /// **'About Bayan'**
+  String get aboutBayan;
+
+  /// No description provided for @reminders.
+  ///
+  /// In en, this message translates to:
+  /// **'Reminders'**
+  String get reminders;
+
+  /// No description provided for @prayerSettings.
+  ///
+  /// In en, this message translates to:
+  /// **'Prayer times and place'**
+  String get prayerSettings;
+
+  /// No description provided for @language.
+  ///
+  /// In en, this message translates to:
+  /// **'Language'**
+  String get language;
+
+  /// No description provided for @appearance.
+  ///
+  /// In en, this message translates to:
+  /// **'Appearance'**
+  String get appearance;
+
+  /// No description provided for @dailyGoalSetting.
+  ///
+  /// In en, this message translates to:
+  /// **'Daily goal'**
+  String get dailyGoalSetting;
+
+  /// No description provided for @dailyGoalHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'Lessons, reviews or pages read'**
+  String get dailyGoalHelp;
+
+  /// No description provided for @recitation.
+  ///
+  /// In en, this message translates to:
+  /// **'Recitation'**
+  String get recitation;
+
+  /// No description provided for @tajweedUnderline.
+  ///
+  /// In en, this message translates to:
+  /// **'Underline as well as colour'**
+  String get tajweedUnderline;
+
+  /// No description provided for @soundsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Sounds and touch'**
+  String get soundsTitle;
+
+  /// No description provided for @soundsOn.
+  ///
+  /// In en, this message translates to:
+  /// **'Sounds'**
+  String get soundsOn;
+
+  /// No description provided for @soundsNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Always silent while a recitation plays.'**
+  String get soundsNote;
+
+  /// No description provided for @volume.
+  ///
+  /// In en, this message translates to:
+  /// **'Volume'**
+  String get volume;
+
+  /// No description provided for @hapticsOn.
+  ///
+  /// In en, this message translates to:
+  /// **'Vibration'**
+  String get hapticsOn;
+
+  /// No description provided for @dataTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Your data'**
+  String get dataTitle;
+
+  /// No description provided for @dataNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Everything stays on this device.'**
+  String get dataNote;
+
+  /// No description provided for @exportData.
+  ///
+  /// In en, this message translates to:
+  /// **'Save a copy'**
+  String get exportData;
+
+  /// No description provided for @exportNote.
+  ///
+  /// In en, this message translates to:
+  /// **'A file with your progress. Your place is not included.'**
+  String get exportNote;
+
+  /// No description provided for @importData.
+  ///
+  /// In en, this message translates to:
+  /// **'Restore a copy'**
+  String get importData;
+
+  /// No description provided for @importNote.
+  ///
+  /// In en, this message translates to:
+  /// **'From this app or the Bayan website.'**
+  String get importNote;
+
+  /// No description provided for @importTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Replace what is here?'**
+  String get importTitle;
+
+  /// No description provided for @importBody.
+  ///
+  /// In en, this message translates to:
+  /// **'The file has {n} ayahs. Your current progress on this device will be replaced.'**
+  String importBody(int n);
+
+  /// No description provided for @importAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Replace'**
+  String get importAction;
+
+  /// No description provided for @importDone.
+  ///
+  /// In en, this message translates to:
+  /// **'Your progress is restored'**
+  String get importDone;
+
+  /// No description provided for @importNotBayan.
+  ///
+  /// In en, this message translates to:
+  /// **'This is not a Bayan file. Nothing was changed.'**
+  String get importNotBayan;
+
+  /// No description provided for @importNewer.
+  ///
+  /// In en, this message translates to:
+  /// **'This file comes from a newer version of Bayan. Update the app, then try again. Nothing was changed.'**
+  String get importNewer;
+
+  /// No description provided for @importDamaged.
+  ///
+  /// In en, this message translates to:
+  /// **'This file is damaged. Nothing was changed.'**
+  String get importDamaged;
+
+  /// No description provided for @resetData.
+  ///
+  /// In en, this message translates to:
+  /// **'Erase my progress'**
+  String get resetData;
+
+  /// No description provided for @resetTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Erase everything you have learned here?'**
+  String get resetTitle;
+
+  /// No description provided for @resetBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Lessons, reviews, notes and history are removed from this device. This cannot be undone. Save a copy first if you may want it back.'**
+  String get resetBody;
+
+  /// No description provided for @resetDone.
+  ///
+  /// In en, this message translates to:
+  /// **'Progress erased'**
+  String get resetDone;
+
+  /// No description provided for @damagedNotice.
+  ///
+  /// In en, this message translates to:
+  /// **'Your saved data could not be read. It was set aside safely, and the app started fresh.'**
+  String get damagedNotice;
+
+  /// No description provided for @versionLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Version {v}'**
+  String versionLabel(String v);
+
+  /// No description provided for @aboutIntro.
+  ///
+  /// In en, this message translates to:
+  /// **'Bayan helps you memorize the Quran through meaning, listening and gentle repetition.'**
+  String get aboutIntro;
+
+  /// No description provided for @aboutMethod.
+  ///
+  /// In en, this message translates to:
+  /// **'The method'**
+  String get aboutMethod;
+
+  /// No description provided for @aboutStep1.
+  ///
+  /// In en, this message translates to:
+  /// **'Understand: read the meaning and meet each word with its root.'**
+  String get aboutStep1;
+
+  /// No description provided for @aboutStep2.
+  ///
+  /// In en, this message translates to:
+  /// **'Order: rebuild the ayah word by word.'**
+  String get aboutStep2;
+
+  /// No description provided for @aboutStep3.
+  ///
+  /// In en, this message translates to:
+  /// **'Remember: recite as more and more of it disappears.'**
+  String get aboutStep3;
+
+  /// No description provided for @aboutStep4.
+  ///
+  /// In en, this message translates to:
+  /// **'Listen: repeat after a reciter at your own speed.'**
+  String get aboutStep4;
+
+  /// No description provided for @aboutStep5.
+  ///
+  /// In en, this message translates to:
+  /// **'Live it: choose a prayer to recite it in and one small act.'**
+  String get aboutStep5;
+
+  /// No description provided for @aboutReview.
+  ///
+  /// In en, this message translates to:
+  /// **'An ayah returns after 2, 7, 14 and 30 days, then at longer gaps. You recite and judge yourself; the app never scores your voice.'**
+  String get aboutReview;
+
+  /// No description provided for @aboutAiTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'About the commentary'**
+  String get aboutAiTitle;
+
+  /// No description provided for @aboutAi.
+  ///
+  /// In en, this message translates to:
+  /// **'Commentary is written with AI from published tafsirs, which each card names. It has not been reviewed by scholars. Take questions of belief and practice to a qualified teacher.'**
+  String get aboutAi;
+
+  /// No description provided for @aboutPrivacy.
+  ///
+  /// In en, this message translates to:
+  /// **'Privacy'**
+  String get aboutPrivacy;
+
+  /// No description provided for @aboutPrivacyBody.
+  ///
+  /// In en, this message translates to:
+  /// **'No account, no ads, no tracking. Your progress and your location stay on this phone. The app goes online only to play or download recitation, to check for new commentary, and to send a report you write.'**
+  String get aboutPrivacyBody;
+
+  /// No description provided for @aboutSources.
+  ///
+  /// In en, this message translates to:
+  /// **'Sources and thanks'**
+  String get aboutSources;
+
+  /// No description provided for @aboutLicences.
+  ///
+  /// In en, this message translates to:
+  /// **'Open source licences'**
+  String get aboutLicences;
+
+  /// No description provided for @aboutTeacher.
+  ///
+  /// In en, this message translates to:
+  /// **'Ask a qualified teacher to hear your recitation.'**
+  String get aboutTeacher;
+
+  /// No description provided for @srcText.
+  ///
+  /// In en, this message translates to:
+  /// **'Quran text (Uthmani), unmodified'**
+  String get srcText;
+
+  /// No description provided for @srcTajweed.
+  ///
+  /// In en, this message translates to:
+  /// **'Tajweed marks'**
+  String get srcTajweed;
+
+  /// No description provided for @srcRoots.
+  ///
+  /// In en, this message translates to:
+  /// **'Roots and base forms'**
+  String get srcRoots;
+
+  /// No description provided for @srcTranslation.
+  ///
+  /// In en, this message translates to:
+  /// **'Translation, word meanings, word timings'**
+  String get srcTranslation;
+
+  /// No description provided for @srcAudio.
+  ///
+  /// In en, this message translates to:
+  /// **'Recitations'**
+  String get srcAudio;
+
+  /// No description provided for @srcCities.
+  ///
+  /// In en, this message translates to:
+  /// **'Cities'**
+  String get srcCities;
+
+  /// No description provided for @srcFonts.
+  ///
+  /// In en, this message translates to:
+  /// **'Typefaces'**
+  String get srcFonts;
+
+  /// No description provided for @placeTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Your place'**
+  String get placeTitle;
+
+  /// No description provided for @placeWhy.
+  ///
+  /// In en, this message translates to:
+  /// **'Prayer times are worked out on your phone. Your location never leaves it.'**
+  String get placeWhy;
+
+  /// No description provided for @placeUse.
+  ///
+  /// In en, this message translates to:
+  /// **'Use my location'**
+  String get placeUse;
+
+  /// No description provided for @placeSearch.
+  ///
+  /// In en, this message translates to:
+  /// **'Search for a city'**
+  String get placeSearch;
+
+  /// No description provided for @placeNone.
+  ///
+  /// In en, this message translates to:
+  /// **'No city found. Try a larger one nearby.'**
+  String get placeNone;
+
+  /// No description provided for @placeDenied.
+  ///
+  /// In en, this message translates to:
+  /// **'Location is off for Bayan. You can search for your city instead.'**
+  String get placeDenied;
+
+  /// No description provided for @placeOpenSettings.
+  ///
+  /// In en, this message translates to:
+  /// **'Open settings'**
+  String get placeOpenSettings;
+
+  /// No description provided for @placeFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Your location could not be found. Search for your city instead.'**
+  String get placeFailed;
+
+  /// No description provided for @placeSet.
+  ///
+  /// In en, this message translates to:
+  /// **'Prayer times are set for {place}'**
+  String placeSet(String place);
+
+  /// No description provided for @wMemTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Assalamu alaikum'**
+  String get wMemTitle;
+
+  /// No description provided for @wMemBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Bayan is a quiet place to memorize the Quran, understand it and live with it.'**
+  String get wMemBody;
+
+  /// No description provided for @wBegin.
+  ///
+  /// In en, this message translates to:
+  /// **'Begin'**
+  String get wBegin;
+
+  /// No description provided for @wGoalTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'What brings you here?'**
+  String get wGoalTitle;
+
+  /// No description provided for @wGoalMem.
+  ///
+  /// In en, this message translates to:
+  /// **'Memorize'**
+  String get wGoalMem;
+
+  /// No description provided for @wGoalMemBody.
+  ///
+  /// In en, this message translates to:
+  /// **'A few words at a time, kept with gentle reviews'**
+  String get wGoalMemBody;
+
+  /// No description provided for @wGoalRead.
+  ///
+  /// In en, this message translates to:
+  /// **'Read'**
+  String get wGoalRead;
+
+  /// No description provided for @wGoalReadBody.
+  ///
+  /// In en, this message translates to:
+  /// **'A daily portion, at your own pace'**
+  String get wGoalReadBody;
+
+  /// No description provided for @wGoalBoth.
+  ///
+  /// In en, this message translates to:
+  /// **'Both'**
+  String get wGoalBoth;
+
+  /// No description provided for @wGoalBothBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Learn a little, read a little'**
+  String get wGoalBothBody;
+
+  /// No description provided for @wDailyTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'How much each day?'**
+  String get wDailyTitle;
+
+  /// No description provided for @wDailyBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Small and steady lasts. You can change this at any time.'**
+  String get wDailyBody;
+
+  /// No description provided for @wDailyUnit.
+  ///
+  /// In en, this message translates to:
+  /// **'{n, plural, =1{lesson, review or page} other{lessons, reviews or pages}}'**
+  String wDailyUnit(int n);
+
+  /// No description provided for @wPlaceTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Where do you pray?'**
+  String get wPlaceTitle;
+
+  /// No description provided for @wMethod.
+  ///
+  /// In en, this message translates to:
+  /// **'Method: {name}'**
+  String wMethod(String name);
+
+  /// No description provided for @wChange.
+  ///
+  /// In en, this message translates to:
+  /// **'Change'**
+  String get wChange;
+
+  /// No description provided for @wReadyTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Your grove is ready'**
+  String get wReadyTitle;
+
+  /// No description provided for @wReadyBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Every ayah you learn grows as an olive on its surah\'s tree.'**
+  String get wReadyBody;
+
+  /// No description provided for @wFirst.
+  ///
+  /// In en, this message translates to:
+  /// **'Start with Al-Fatihah'**
+  String get wFirst;
+
+  /// No description provided for @wLook.
+  ///
+  /// In en, this message translates to:
+  /// **'Look around first'**
+  String get wLook;
+
+  /// No description provided for @wRead.
+  ///
+  /// In en, this message translates to:
+  /// **'Open the Quran'**
+  String get wRead;
+
+  /// No description provided for @calcMethod.
+  ///
+  /// In en, this message translates to:
+  /// **'Calculation method'**
+  String get calcMethod;
 }
 
 class _AppLocalizationsDelegate
