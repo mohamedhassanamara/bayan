@@ -238,5 +238,199 @@
    }
   }
  },
- "known": "Known"
+ "known": "Known",
+ "stageMeaning": "Meaning",
+ "stageOrder": "Order",
+ "stageMemory": "Memory",
+ "stageListen": "Listen",
+ "stageLive": "Live it",
+ "stageOf": "Step {n} of {m}: {name}",
+ "@stageOf": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   },
+   "m": {
+    "type": "int"
+   },
+   "name": {
+    "type": "String"
+   }
+  }
+ },
+ "listenAyah": "Listen to this ayah",
+ "stopListening": "Stop",
+ "tajweedColours": "Tajweed colours",
+ "wordByWord": "Word by word",
+ "root": "Root",
+ "lemma": "Base form",
+ "meaningLabel": "Meaning",
+ "noRoot": "No root recorded",
+ "themeLabel": "What this ayah says",
+ "languageNote": "In the language",
+ "similarNote": "Alike elsewhere",
+ "reflectionLabel": "A thought to carry",
+ "suggestionTag": "Suggestion",
+ "aiLabel": "Written with AI from the tafsirs below. Found a mistake?",
+ "aiReport": "Report it",
+ "sourcesLabel": "Sources",
+ "noCardNote": "There is no commentary for this ayah yet. The lesson is complete without it.",
+ "genericQ1": "Which word stays with you, and why?",
+ "genericQ2": "How would you put this ayah in your own words?",
+ "genericQ3": "What does this ayah ask you to notice today?",
+ "genericQ4": "When in your day could you remember this ayah?",
+ "toOrder": "Put it in order",
+ "toMemory": "On to memory",
+ "toListen": "On to listening",
+ "toLive": "Last step",
+ "finishLesson": "Finish the lesson",
+ "scrambleTitle": "Build the ayah",
+ "scrambleHelp": "Tap the words in order, or drag them.",
+ "roundOf": "Section {n} of {m}",
+ "@roundOf": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   },
+   "m": {
+    "type": "int"
+   }
+  }
+ },
+ "hint": "Hint",
+ "clear": "Clear",
+ "notThatOne": "Not that one yet",
+ "wellOrdered": "In order",
+ "nextSection": "Next section",
+ "fadingTitle": "Fill what is missing",
+ "fadingHelp": "Tap a word to fill the marked space.",
+ "fadingAll": "Recite it from memory",
+ "fadingAllHelp": "Say the whole ayah aloud, then look.",
+ "hiddenPercent": "{n}% hidden",
+ "@hiddenPercent": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "showAyah": "Show the ayah",
+ "howWasIt": "How did it go?",
+ "rateGood": "Smooth",
+ "rateHesitant": "Hesitant",
+ "rateMissed": "Not yet",
+ "levelAgain": "Again",
+ "levelNext": "Hide more",
+ "levelBack": "One step back",
+ "listenTitle": "Listen and repeat",
+ "speed": "Speed",
+ "repeats": "Repeats",
+ "pauseBetween": "Pause to repeat after",
+ "pauseNone": "None",
+ "endless": "Endless",
+ "reciter": "Reciter",
+ "loopWords": "Loop some words",
+ "loopPickFirst": "Tap the first word",
+ "loopPickLast": "Now the last word",
+ "loopOn": "Looping",
+ "loopStop": "Stop loop",
+ "noTimings": "This reciter has no word timing here, so words are not followed.",
+ "audioFailed": "The recitation could not load. Check your connection.",
+ "repeatCount": "{n} of {m}",
+ "@repeatCount": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   },
+   "m": {
+    "type": "int"
+   }
+  }
+ },
+ "yourTurn": "Your turn",
+ "recordTitle": "Hear yourself",
+ "recordHelp": "Record, then compare by ear. Nothing is scored or kept.",
+ "recordStart": "Record",
+ "recordStop": "Stop recording",
+ "recordPlay": "Play mine",
+ "micDenied": "The microphone is off for Bayan. You can allow it in the phone's settings.",
+ "liveTitle": "Take it with you",
+ "prayerAnchorTitle": "Recite it in a prayer",
+ "prayerAnchorHelp": "We can remind you at that prayer.",
+ "actionsTitle": "One small act",
+ "actionDefault1": "Recite this ayah to someone at home",
+ "actionDefault2": "Say it slowly once before sleep",
+ "actionDefault3": "Think about one word from it on the way out",
+ "journalTitle": "A note for yourself",
+ "journalHint": "What do you want to remember?",
+ "leaveTitle": "Leave the lesson?",
+ "leaveBody": "Your place is saved. You can pick up right here.",
+ "leaveAction": "Leave",
+ "stay": "Stay",
+ "completeTitle": "Ayah {n} is with you",
+ "@completeTitle": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "completeAgain": "Refreshed",
+ "nurGained": "Nur",
+ "firstReview": "First review {date}",
+ "@firstReview": {
+  "placeholders": {
+   "date": {
+    "type": "String"
+   }
+  }
+ },
+ "nextReview": "Next review {date}",
+ "@nextReview": {
+  "placeholders": {
+   "date": {
+    "type": "String"
+   }
+  }
+ },
+ "inDays": "{n, plural, =0{today} =1{tomorrow} other{in {n} days}}",
+ "@inDays": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   },
+   "today": {
+    "type": "String"
+   },
+   "tomorrow": {
+    "type": "String"
+   }
+  }
+ },
+ "levelUp": "Level {n}",
+ "@levelUp": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "nextAyah": "Next ayah",
+ "backToPath": "Back to the path",
+ "ruleHowTo": "How to say it",
+ "ruleMistake": "Common slip",
+ "ruleLength": "Length",
+ "ruleInAyah": "{n} of {m} in this ayah",
+ "@ruleInAyah": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   },
+   "m": {
+    "type": "int"
+   }
+  }
+ },
+ "ruleMore": "More about this colour",
+ "badgeEarned": "New badge"
 }

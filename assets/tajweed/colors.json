@@ -8,7 +8,7 @@
     "color_en": "Dark red",
     "color_ar": "أحمر داكن",
     "en": "Madd – 6 counts (compulsory)",
-    "ar": "مد لازم (٦ حركات)"
+    "ar": "مد لازم (6 حركات)"
   },
   "madd45": {
     "base": "#f14e3d",
@@ -19,7 +19,7 @@
     "color_en": "Red",
     "color_ar": "أحمر",
     "en": "Madd – 4–5 counts (mandatory)",
-    "ar": "مد واجب (٤–٥ حركات)"
+    "ar": "مد واجب (4–5 حركات)"
   },
   "maddPermitted": {
     "base": "#f38f43",
@@ -30,7 +30,7 @@
     "color_en": "Orange",
     "color_ar": "برتقالي",
     "en": "Madd – 2/4/6 counts (permitted)",
-    "ar": "مد جائز (٢ أو ٤ أو ٦)"
+    "ar": "مد جائز (2 أو 4 أو 6)"
   },
   "maddNatural": {
     "base": "#cea452",

@@ -10,11 +10,8 @@ import 'tokens.dart';
 extension L10nContext on BuildContext {
   AppLocalizations get l => AppLocalizations.of(this);
 
-  /// Digits as the interface language writes them.
-  String d(Object v) {
-    final s = '$v';
-    return isArabic ? s.replaceAllMapped(RegExp('[0-9]'), (m) => String.fromCharCode(0x0660 + int.parse(m[0]!))) : s;
-  }
+  /// Always 0-9, in Arabic too: date formatting may return Arabic-Indic digits.
+  String d(Object v) => '$v'.replaceAllMapped(RegExp('[\u0660-\u0669]'), (m) => '${m[0]!.codeUnitAt(0) - 0x0660}');
 }
 
 /// Anything that can be pressed: dips slightly, springs back.

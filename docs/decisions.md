@@ -10,3 +10,4 @@
 - **Bundle id** `app.bayan.bayan` is a placeholder and can change until the first store upload.
 - **Sounds are silent during recitation** (the web app only softened them).
 - **Timings and translation** were reused from the web project's validated cache instead of being downloaded again.
+- **Normal digits (0-9) in Arabic too**, everywhere, asked for by the owner. The ayah marker is drawn by the app for the same reason: the font's own marker only takes Arabic-Indic digits.

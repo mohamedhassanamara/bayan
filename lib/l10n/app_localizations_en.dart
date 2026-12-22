@@ -362,4 +362,346 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get known => 'Known';
+
+  @override
+  String get stageMeaning => 'Meaning';
+
+  @override
+  String get stageOrder => 'Order';
+
+  @override
+  String get stageMemory => 'Memory';
+
+  @override
+  String get stageListen => 'Listen';
+
+  @override
+  String get stageLive => 'Live it';
+
+  @override
+  String stageOf(int n, int m, String name) {
+    return 'Step $n of $m: $name';
+  }
+
+  @override
+  String get listenAyah => 'Listen to this ayah';
+
+  @override
+  String get stopListening => 'Stop';
+
+  @override
+  String get tajweedColours => 'Tajweed colours';
+
+  @override
+  String get wordByWord => 'Word by word';
+
+  @override
+  String get root => 'Root';
+
+  @override
+  String get lemma => 'Base form';
+
+  @override
+  String get meaningLabel => 'Meaning';
+
+  @override
+  String get noRoot => 'No root recorded';
+
+  @override
+  String get themeLabel => 'What this ayah says';
+
+  @override
+  String get languageNote => 'In the language';
+
+  @override
+  String get similarNote => 'Alike elsewhere';
+
+  @override
+  String get reflectionLabel => 'A thought to carry';
+
+  @override
+  String get suggestionTag => 'Suggestion';
+
+  @override
+  String get aiLabel =>
+      'Written with AI from the tafsirs below. Found a mistake?';
+
+  @override
+  String get aiReport => 'Report it';
+
+  @override
+  String get sourcesLabel => 'Sources';
+
+  @override
+  String get noCardNote =>
+      'There is no commentary for this ayah yet. The lesson is complete without it.';
+
+  @override
+  String get genericQ1 => 'Which word stays with you, and why?';
+
+  @override
+  String get genericQ2 => 'How would you put this ayah in your own words?';
+
+  @override
+  String get genericQ3 => 'What does this ayah ask you to notice today?';
+
+  @override
+  String get genericQ4 => 'When in your day could you remember this ayah?';
+
+  @override
+  String get toOrder => 'Put it in order';
+
+  @override
+  String get toMemory => 'On to memory';
+
+  @override
+  String get toListen => 'On to listening';
+
+  @override
+  String get toLive => 'Last step';
+
+  @override
+  String get finishLesson => 'Finish the lesson';
+
+  @override
+  String get scrambleTitle => 'Build the ayah';
+
+  @override
+  String get scrambleHelp => 'Tap the words in order, or drag them.';
+
+  @override
+  String roundOf(int n, int m) {
+    return 'Section $n of $m';
+  }
+
+  @override
+  String get hint => 'Hint';
+
+  @override
+  String get clear => 'Clear';
+
+  @override
+  String get notThatOne => 'Not that one yet';
+
+  @override
+  String get wellOrdered => 'In order';
+
+  @override
+  String get nextSection => 'Next section';
+
+  @override
+  String get fadingTitle => 'Fill what is missing';
+
+  @override
+  String get fadingHelp => 'Tap a word to fill the marked space.';
+
+  @override
+  String get fadingAll => 'Recite it from memory';
+
+  @override
+  String get fadingAllHelp => 'Say the whole ayah aloud, then look.';
+
+  @override
+  String hiddenPercent(int n) {
+    return '$n% hidden';
+  }
+
+  @override
+  String get showAyah => 'Show the ayah';
+
+  @override
+  String get howWasIt => 'How did it go?';
+
+  @override
+  String get rateGood => 'Smooth';
+
+  @override
+  String get rateHesitant => 'Hesitant';
+
+  @override
+  String get rateMissed => 'Not yet';
+
+  @override
+  String get levelAgain => 'Again';
+
+  @override
+  String get levelNext => 'Hide more';
+
+  @override
+  String get levelBack => 'One step back';
+
+  @override
+  String get listenTitle => 'Listen and repeat';
+
+  @override
+  String get speed => 'Speed';
+
+  @override
+  String get repeats => 'Repeats';
+
+  @override
+  String get pauseBetween => 'Pause to repeat after';
+
+  @override
+  String get pauseNone => 'None';
+
+  @override
+  String get endless => 'Endless';
+
+  @override
+  String get reciter => 'Reciter';
+
+  @override
+  String get loopWords => 'Loop some words';
+
+  @override
+  String get loopPickFirst => 'Tap the first word';
+
+  @override
+  String get loopPickLast => 'Now the last word';
+
+  @override
+  String get loopOn => 'Looping';
+
+  @override
+  String get loopStop => 'Stop loop';
+
+  @override
+  String get noTimings =>
+      'This reciter has no word timing here, so words are not followed.';
+
+  @override
+  String get audioFailed =>
+      'The recitation could not load. Check your connection.';
+
+  @override
+  String repeatCount(int n, int m) {
+    return '$n of $m';
+  }
+
+  @override
+  String get yourTurn => 'Your turn';
+
+  @override
+  String get recordTitle => 'Hear yourself';
+
+  @override
+  String get recordHelp =>
+      'Record, then compare by ear. Nothing is scored or kept.';
+
+  @override
+  String get recordStart => 'Record';
+
+  @override
+  String get recordStop => 'Stop recording';
+
+  @override
+  String get recordPlay => 'Play mine';
+
+  @override
+  String get micDenied =>
+      'The microphone is off for Bayan. You can allow it in the phone\'s settings.';
+
+  @override
+  String get liveTitle => 'Take it with you';
+
+  @override
+  String get prayerAnchorTitle => 'Recite it in a prayer';
+
+  @override
+  String get prayerAnchorHelp => 'We can remind you at that prayer.';
+
+  @override
+  String get actionsTitle => 'One small act';
+
+  @override
+  String get actionDefault1 => 'Recite this ayah to someone at home';
+
+  @override
+  String get actionDefault2 => 'Say it slowly once before sleep';
+
+  @override
+  String get actionDefault3 => 'Think about one word from it on the way out';
+
+  @override
+  String get journalTitle => 'A note for yourself';
+
+  @override
+  String get journalHint => 'What do you want to remember?';
+
+  @override
+  String get leaveTitle => 'Leave the lesson?';
+
+  @override
+  String get leaveBody => 'Your place is saved. You can pick up right here.';
+
+  @override
+  String get leaveAction => 'Leave';
+
+  @override
+  String get stay => 'Stay';
+
+  @override
+  String completeTitle(int n) {
+    return 'Ayah $n is with you';
+  }
+
+  @override
+  String get completeAgain => 'Refreshed';
+
+  @override
+  String get nurGained => 'Nur';
+
+  @override
+  String firstReview(String date) {
+    return 'First review $date';
+  }
+
+  @override
+  String nextReview(String date) {
+    return 'Next review $date';
+  }
+
+  @override
+  String inDays(int n, String today, String tomorrow) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: 'in $n days',
+      one: 'tomorrow',
+      zero: 'today',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String levelUp(int n) {
+    return 'Level $n';
+  }
+
+  @override
+  String get nextAyah => 'Next ayah';
+
+  @override
+  String get backToPath => 'Back to the path';
+
+  @override
+  String get ruleHowTo => 'How to say it';
+
+  @override
+  String get ruleMistake => 'Common slip';
+
+  @override
+  String get ruleLength => 'Length';
+
+  @override
+  String ruleInAyah(int n, int m) {
+    return '$n of $m in this ayah';
+  }
+
+  @override
+  String get ruleMore => 'More about this colour';
+
+  @override
+  String get badgeEarned => 'New badge';
 }

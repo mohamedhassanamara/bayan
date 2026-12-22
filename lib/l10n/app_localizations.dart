@@ -664,6 +664,624 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Known'**
   String get known;
+
+  /// No description provided for @stageMeaning.
+  ///
+  /// In en, this message translates to:
+  /// **'Meaning'**
+  String get stageMeaning;
+
+  /// No description provided for @stageOrder.
+  ///
+  /// In en, this message translates to:
+  /// **'Order'**
+  String get stageOrder;
+
+  /// No description provided for @stageMemory.
+  ///
+  /// In en, this message translates to:
+  /// **'Memory'**
+  String get stageMemory;
+
+  /// No description provided for @stageListen.
+  ///
+  /// In en, this message translates to:
+  /// **'Listen'**
+  String get stageListen;
+
+  /// No description provided for @stageLive.
+  ///
+  /// In en, this message translates to:
+  /// **'Live it'**
+  String get stageLive;
+
+  /// No description provided for @stageOf.
+  ///
+  /// In en, this message translates to:
+  /// **'Step {n} of {m}: {name}'**
+  String stageOf(int n, int m, String name);
+
+  /// No description provided for @listenAyah.
+  ///
+  /// In en, this message translates to:
+  /// **'Listen to this ayah'**
+  String get listenAyah;
+
+  /// No description provided for @stopListening.
+  ///
+  /// In en, this message translates to:
+  /// **'Stop'**
+  String get stopListening;
+
+  /// No description provided for @tajweedColours.
+  ///
+  /// In en, this message translates to:
+  /// **'Tajweed colours'**
+  String get tajweedColours;
+
+  /// No description provided for @wordByWord.
+  ///
+  /// In en, this message translates to:
+  /// **'Word by word'**
+  String get wordByWord;
+
+  /// No description provided for @root.
+  ///
+  /// In en, this message translates to:
+  /// **'Root'**
+  String get root;
+
+  /// No description provided for @lemma.
+  ///
+  /// In en, this message translates to:
+  /// **'Base form'**
+  String get lemma;
+
+  /// No description provided for @meaningLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Meaning'**
+  String get meaningLabel;
+
+  /// No description provided for @noRoot.
+  ///
+  /// In en, this message translates to:
+  /// **'No root recorded'**
+  String get noRoot;
+
+  /// No description provided for @themeLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'What this ayah says'**
+  String get themeLabel;
+
+  /// No description provided for @languageNote.
+  ///
+  /// In en, this message translates to:
+  /// **'In the language'**
+  String get languageNote;
+
+  /// No description provided for @similarNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Alike elsewhere'**
+  String get similarNote;
+
+  /// No description provided for @reflectionLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'A thought to carry'**
+  String get reflectionLabel;
+
+  /// No description provided for @suggestionTag.
+  ///
+  /// In en, this message translates to:
+  /// **'Suggestion'**
+  String get suggestionTag;
+
+  /// No description provided for @aiLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Written with AI from the tafsirs below. Found a mistake?'**
+  String get aiLabel;
+
+  /// No description provided for @aiReport.
+  ///
+  /// In en, this message translates to:
+  /// **'Report it'**
+  String get aiReport;
+
+  /// No description provided for @sourcesLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Sources'**
+  String get sourcesLabel;
+
+  /// No description provided for @noCardNote.
+  ///
+  /// In en, this message translates to:
+  /// **'There is no commentary for this ayah yet. The lesson is complete without it.'**
+  String get noCardNote;
+
+  /// No description provided for @genericQ1.
+  ///
+  /// In en, this message translates to:
+  /// **'Which word stays with you, and why?'**
+  String get genericQ1;
+
+  /// No description provided for @genericQ2.
+  ///
+  /// In en, this message translates to:
+  /// **'How would you put this ayah in your own words?'**
+  String get genericQ2;
+
+  /// No description provided for @genericQ3.
+  ///
+  /// In en, this message translates to:
+  /// **'What does this ayah ask you to notice today?'**
+  String get genericQ3;
+
+  /// No description provided for @genericQ4.
+  ///
+  /// In en, this message translates to:
+  /// **'When in your day could you remember this ayah?'**
+  String get genericQ4;
+
+  /// No description provided for @toOrder.
+  ///
+  /// In en, this message translates to:
+  /// **'Put it in order'**
+  String get toOrder;
+
+  /// No description provided for @toMemory.
+  ///
+  /// In en, this message translates to:
+  /// **'On to memory'**
+  String get toMemory;
+
+  /// No description provided for @toListen.
+  ///
+  /// In en, this message translates to:
+  /// **'On to listening'**
+  String get toListen;
+
+  /// No description provided for @toLive.
+  ///
+  /// In en, this message translates to:
+  /// **'Last step'**
+  String get toLive;
+
+  /// No description provided for @finishLesson.
+  ///
+  /// In en, this message translates to:
+  /// **'Finish the lesson'**
+  String get finishLesson;
+
+  /// No description provided for @scrambleTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Build the ayah'**
+  String get scrambleTitle;
+
+  /// No description provided for @scrambleHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'Tap the words in order, or drag them.'**
+  String get scrambleHelp;
+
+  /// No description provided for @roundOf.
+  ///
+  /// In en, this message translates to:
+  /// **'Section {n} of {m}'**
+  String roundOf(int n, int m);
+
+  /// No description provided for @hint.
+  ///
+  /// In en, this message translates to:
+  /// **'Hint'**
+  String get hint;
+
+  /// No description provided for @clear.
+  ///
+  /// In en, this message translates to:
+  /// **'Clear'**
+  String get clear;
+
+  /// No description provided for @notThatOne.
+  ///
+  /// In en, this message translates to:
+  /// **'Not that one yet'**
+  String get notThatOne;
+
+  /// No description provided for @wellOrdered.
+  ///
+  /// In en, this message translates to:
+  /// **'In order'**
+  String get wellOrdered;
+
+  /// No description provided for @nextSection.
+  ///
+  /// In en, this message translates to:
+  /// **'Next section'**
+  String get nextSection;
+
+  /// No description provided for @fadingTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Fill what is missing'**
+  String get fadingTitle;
+
+  /// No description provided for @fadingHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'Tap a word to fill the marked space.'**
+  String get fadingHelp;
+
+  /// No description provided for @fadingAll.
+  ///
+  /// In en, this message translates to:
+  /// **'Recite it from memory'**
+  String get fadingAll;
+
+  /// No description provided for @fadingAllHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'Say the whole ayah aloud, then look.'**
+  String get fadingAllHelp;
+
+  /// No description provided for @hiddenPercent.
+  ///
+  /// In en, this message translates to:
+  /// **'{n}% hidden'**
+  String hiddenPercent(int n);
+
+  /// No description provided for @showAyah.
+  ///
+  /// In en, this message translates to:
+  /// **'Show the ayah'**
+  String get showAyah;
+
+  /// No description provided for @howWasIt.
+  ///
+  /// In en, this message translates to:
+  /// **'How did it go?'**
+  String get howWasIt;
+
+  /// No description provided for @rateGood.
+  ///
+  /// In en, this message translates to:
+  /// **'Smooth'**
+  String get rateGood;
+
+  /// No description provided for @rateHesitant.
+  ///
+  /// In en, this message translates to:
+  /// **'Hesitant'**
+  String get rateHesitant;
+
+  /// No description provided for @rateMissed.
+  ///
+  /// In en, this message translates to:
+  /// **'Not yet'**
+  String get rateMissed;
+
+  /// No description provided for @levelAgain.
+  ///
+  /// In en, this message translates to:
+  /// **'Again'**
+  String get levelAgain;
+
+  /// No description provided for @levelNext.
+  ///
+  /// In en, this message translates to:
+  /// **'Hide more'**
+  String get levelNext;
+
+  /// No description provided for @levelBack.
+  ///
+  /// In en, this message translates to:
+  /// **'One step back'**
+  String get levelBack;
+
+  /// No description provided for @listenTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Listen and repeat'**
+  String get listenTitle;
+
+  /// No description provided for @speed.
+  ///
+  /// In en, this message translates to:
+  /// **'Speed'**
+  String get speed;
+
+  /// No description provided for @repeats.
+  ///
+  /// In en, this message translates to:
+  /// **'Repeats'**
+  String get repeats;
+
+  /// No description provided for @pauseBetween.
+  ///
+  /// In en, this message translates to:
+  /// **'Pause to repeat after'**
+  String get pauseBetween;
+
+  /// No description provided for @pauseNone.
+  ///
+  /// In en, this message translates to:
+  /// **'None'**
+  String get pauseNone;
+
+  /// No description provided for @endless.
+  ///
+  /// In en, this message translates to:
+  /// **'Endless'**
+  String get endless;
+
+  /// No description provided for @reciter.
+  ///
+  /// In en, this message translates to:
+  /// **'Reciter'**
+  String get reciter;
+
+  /// No description provided for @loopWords.
+  ///
+  /// In en, this message translates to:
+  /// **'Loop some words'**
+  String get loopWords;
+
+  /// No description provided for @loopPickFirst.
+  ///
+  /// In en, this message translates to:
+  /// **'Tap the first word'**
+  String get loopPickFirst;
+
+  /// No description provided for @loopPickLast.
+  ///
+  /// In en, this message translates to:
+  /// **'Now the last word'**
+  String get loopPickLast;
+
+  /// No description provided for @loopOn.
+  ///
+  /// In en, this message translates to:
+  /// **'Looping'**
+  String get loopOn;
+
+  /// No description provided for @loopStop.
+  ///
+  /// In en, this message translates to:
+  /// **'Stop loop'**
+  String get loopStop;
+
+  /// No description provided for @noTimings.
+  ///
+  /// In en, this message translates to:
+  /// **'This reciter has no word timing here, so words are not followed.'**
+  String get noTimings;
+
+  /// No description provided for @audioFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'The recitation could not load. Check your connection.'**
+  String get audioFailed;
+
+  /// No description provided for @repeatCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{n} of {m}'**
+  String repeatCount(int n, int m);
+
+  /// No description provided for @yourTurn.
+  ///
+  /// In en, this message translates to:
+  /// **'Your turn'**
+  String get yourTurn;
+
+  /// No description provided for @recordTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Hear yourself'**
+  String get recordTitle;
+
+  /// No description provided for @recordHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'Record, then compare by ear. Nothing is scored or kept.'**
+  String get recordHelp;
+
+  /// No description provided for @recordStart.
+  ///
+  /// In en, this message translates to:
+  /// **'Record'**
+  String get recordStart;
+
+  /// No description provided for @recordStop.
+  ///
+  /// In en, this message translates to:
+  /// **'Stop recording'**
+  String get recordStop;
+
+  /// No description provided for @recordPlay.
+  ///
+  /// In en, this message translates to:
+  /// **'Play mine'**
+  String get recordPlay;
+
+  /// No description provided for @micDenied.
+  ///
+  /// In en, this message translates to:
+  /// **'The microphone is off for Bayan. You can allow it in the phone\'s settings.'**
+  String get micDenied;
+
+  /// No description provided for @liveTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Take it with you'**
+  String get liveTitle;
+
+  /// No description provided for @prayerAnchorTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Recite it in a prayer'**
+  String get prayerAnchorTitle;
+
+  /// No description provided for @prayerAnchorHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'We can remind you at that prayer.'**
+  String get prayerAnchorHelp;
+
+  /// No description provided for @actionsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'One small act'**
+  String get actionsTitle;
+
+  /// No description provided for @actionDefault1.
+  ///
+  /// In en, this message translates to:
+  /// **'Recite this ayah to someone at home'**
+  String get actionDefault1;
+
+  /// No description provided for @actionDefault2.
+  ///
+  /// In en, this message translates to:
+  /// **'Say it slowly once before sleep'**
+  String get actionDefault2;
+
+  /// No description provided for @actionDefault3.
+  ///
+  /// In en, this message translates to:
+  /// **'Think about one word from it on the way out'**
+  String get actionDefault3;
+
+  /// No description provided for @journalTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'A note for yourself'**
+  String get journalTitle;
+
+  /// No description provided for @journalHint.
+  ///
+  /// In en, this message translates to:
+  /// **'What do you want to remember?'**
+  String get journalHint;
+
+  /// No description provided for @leaveTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Leave the lesson?'**
+  String get leaveTitle;
+
+  /// No description provided for @leaveBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Your place is saved. You can pick up right here.'**
+  String get leaveBody;
+
+  /// No description provided for @leaveAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Leave'**
+  String get leaveAction;
+
+  /// No description provided for @stay.
+  ///
+  /// In en, this message translates to:
+  /// **'Stay'**
+  String get stay;
+
+  /// No description provided for @completeTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Ayah {n} is with you'**
+  String completeTitle(int n);
+
+  /// No description provided for @completeAgain.
+  ///
+  /// In en, this message translates to:
+  /// **'Refreshed'**
+  String get completeAgain;
+
+  /// No description provided for @nurGained.
+  ///
+  /// In en, this message translates to:
+  /// **'Nur'**
+  String get nurGained;
+
+  /// No description provided for @firstReview.
+  ///
+  /// In en, this message translates to:
+  /// **'First review {date}'**
+  String firstReview(String date);
+
+  /// No description provided for @nextReview.
+  ///
+  /// In en, this message translates to:
+  /// **'Next review {date}'**
+  String nextReview(String date);
+
+  /// No description provided for @inDays.
+  ///
+  /// In en, this message translates to:
+  /// **'{n, plural, =0{today} =1{tomorrow} other{in {n} days}}'**
+  String inDays(int n, String today, String tomorrow);
+
+  /// No description provided for @levelUp.
+  ///
+  /// In en, this message translates to:
+  /// **'Level {n}'**
+  String levelUp(int n);
+
+  /// No description provided for @nextAyah.
+  ///
+  /// In en, this message translates to:
+  /// **'Next ayah'**
+  String get nextAyah;
+
+  /// No description provided for @backToPath.
+  ///
+  /// In en, this message translates to:
+  /// **'Back to the path'**
+  String get backToPath;
+
+  /// No description provided for @ruleHowTo.
+  ///
+  /// In en, this message translates to:
+  /// **'How to say it'**
+  String get ruleHowTo;
+
+  /// No description provided for @ruleMistake.
+  ///
+  /// In en, this message translates to:
+  /// **'Common slip'**
+  String get ruleMistake;
+
+  /// No description provided for @ruleLength.
+  ///
+  /// In en, this message translates to:
+  /// **'Length'**
+  String get ruleLength;
+
+  /// No description provided for @ruleInAyah.
+  ///
+  /// In en, this message translates to:
+  /// **'{n} of {m} in this ayah'**
+  String ruleInAyah(int n, int m);
+
+  /// No description provided for @ruleMore.
+  ///
+  /// In en, this message translates to:
+  /// **'More about this colour'**
+  String get ruleMore;
+
+  /// No description provided for @badgeEarned.
+  ///
+  /// In en, this message translates to:
+  /// **'New badge'**
+  String get badgeEarned;
 }
 
 class _AppLocalizationsDelegate

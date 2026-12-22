@@ -22,6 +22,8 @@ Flutter app (iOS, Android) for memorizing and understanding the Quran. Read `PRO
 - All UI strings in ARB files, both languages. Domain dates are local `YYYY-MM-DD` strings.
 - Compare words with `coreWords` (pause signs are attached to words but are not part of them).
 
+- Always normal digits (0-9), in Arabic too, everywhere in the app. Never Arabic-Indic digits.
+
 ## Commands
 - `dart run tool/build_data.dart` rebuild bundled data
 - `dart run build_runner build` Drift code, `flutter gen-l10n` strings

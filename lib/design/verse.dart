@@ -11,8 +11,50 @@ import 'tokens.dart';
 TextStyle verseStyle(BuildContext context, double size, {Color? color, double height = 2.1}) =>
     TextStyle(fontFamily: 'Amiri Quran', fontSize: size, height: height, color: color ?? context.c.ink, leadingDistribution: TextLeadingDistribution.even);
 
-/// The end-of-ayah sign with its number. Decoration, not part of the text.
-String ayahSign(int n) => '\u06DD${'$n'.split('').map((d) => String.fromCharCode(0x0660 + int.parse(d))).join()}';
+/// End-of-ayah marker with its number in normal digits. Decoration, not part
+/// of the text, so it is drawn and never typed into the verse.
+InlineSpan ayahSign(BuildContext context, int n, double size) => WidgetSpan(
+  alignment: PlaceholderAlignment.middle,
+  child: Padding(
+    padding: EdgeInsets.symmetric(horizontal: size * .22),
+    child: ExcludeSemantics(
+      child: CustomPaint(
+        painter: _SignPainter(context.c.gold),
+        child: SizedBox.square(
+          dimension: size * 1.12,
+          child: Center(
+            child: Text('$n', textDirection: TextDirection.ltr, textScaler: TextScaler.noScaling, style: TextStyle(fontFamily: 'Plus Jakarta Sans', fontWeight: FontWeight.w700, height: 1, letterSpacing: 0, fontSize: size * (n > 99 ? .36 : .43), color: context.c.goldInk)),
+          ),
+        ),
+      ),
+    ),
+  ),
+);
+
+class _SignPainter extends CustomPainter {
+  _SignPainter(this.color);
+  final Color color;
+  @override
+  void paint(Canvas canvas, Size size) {
+    final r = Rect.fromCenter(center: size.center(Offset.zero), width: size.width * .74, height: size.width * .74);
+    final p = Paint()
+      ..style = PaintingStyle.stroke
+      ..strokeWidth = size.width * .035
+      ..color = color;
+    // two overlapping rounded squares: the eight-pointed rosette of a mushaf
+    for (final a in [0.0, .7853981633974483]) {
+      canvas
+        ..save()
+        ..translate(r.center.dx, r.center.dy)
+        ..rotate(a)
+        ..drawRRect(RRect.fromRectAndRadius(Rect.fromCenter(center: Offset.zero, width: r.width, height: r.height), Radius.circular(size.width * .1)), p)
+        ..restore();
+    }
+  }
+
+  @override
+  bool shouldRepaint(_SignPainter o) => o.color != color;
+}
 
 /// Quran text exactly as published. Colours and highlights are laid over it
 /// by position; the characters are never touched and never move.
@@ -125,7 +167,7 @@ class _VerseTextState extends State<VerseText> {
         }
       }
     }
-    if (widget.ayah != null) children.add(TextSpan(text: ' ${ayahSign(widget.ayah!)}', style: TextStyle(color: context.c.goldInk)));
+    if (widget.ayah != null) children.add(ayahSign(context, widget.ayah!, widget.size));
     final interactive = widget.onWordTap != null || widget.onSpanTap != null || widget.onWordLongPress != null;
     return Semantics(
       attributedLabel: AttributedString(widget.text, attributes: [LocaleStringAttribute(range: TextRange(start: 0, end: widget.text.length), locale: const Locale('ar'))]),

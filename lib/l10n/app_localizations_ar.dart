@@ -375,4 +375,346 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get known => 'معروفة';
+
+  @override
+  String get stageMeaning => 'المعنى';
+
+  @override
+  String get stageOrder => 'الترتيب';
+
+  @override
+  String get stageMemory => 'الحفظ';
+
+  @override
+  String get stageListen => 'الاستماع';
+
+  @override
+  String get stageLive => 'العمل';
+
+  @override
+  String stageOf(int n, int m, String name) {
+    return 'الخطوة $n من $m: $name';
+  }
+
+  @override
+  String get listenAyah => 'استمع إلى هذه الآية';
+
+  @override
+  String get stopListening => 'إيقاف';
+
+  @override
+  String get tajweedColours => 'ألوان التجويد';
+
+  @override
+  String get wordByWord => 'كلمة بكلمة';
+
+  @override
+  String get root => 'الجذر';
+
+  @override
+  String get lemma => 'الأصل';
+
+  @override
+  String get meaningLabel => 'المعنى';
+
+  @override
+  String get noRoot => 'لا جذر مسجّل';
+
+  @override
+  String get themeLabel => 'ما تقوله الآية';
+
+  @override
+  String get languageNote => 'في اللغة';
+
+  @override
+  String get similarNote => 'ما يشبهها';
+
+  @override
+  String get reflectionLabel => 'فكرة ترافقك';
+
+  @override
+  String get suggestionTag => 'اقتراح';
+
+  @override
+  String get aiLabel => 'كُتب بالذكاء الاصطناعي من التفاسير أدناه. وجدت خطأ؟';
+
+  @override
+  String get aiReport => 'أبلغ عنه';
+
+  @override
+  String get sourcesLabel => 'المصادر';
+
+  @override
+  String get noCardNote =>
+      'لا يوجد تعليق على هذه الآية بعد. الدرس كامل من دونه.';
+
+  @override
+  String get genericQ1 => 'أي كلمة بقيت معك، ولماذا؟';
+
+  @override
+  String get genericQ2 => 'كيف تصوغ معنى هذه الآية بكلماتك؟';
+
+  @override
+  String get genericQ3 => 'إلى ماذا تلفت هذه الآية انتباهك اليوم؟';
+
+  @override
+  String get genericQ4 => 'متى في يومك يمكنك أن تتذكر هذه الآية؟';
+
+  @override
+  String get toOrder => 'رتّب الكلمات';
+
+  @override
+  String get toMemory => 'إلى الحفظ';
+
+  @override
+  String get toListen => 'إلى الاستماع';
+
+  @override
+  String get toLive => 'الخطوة الأخيرة';
+
+  @override
+  String get finishLesson => 'أنهِ الدرس';
+
+  @override
+  String get scrambleTitle => 'ركّب الآية';
+
+  @override
+  String get scrambleHelp => 'اضغط الكلمات بالترتيب أو اسحبها.';
+
+  @override
+  String roundOf(int n, int m) {
+    return 'المقطع $n من $m';
+  }
+
+  @override
+  String get hint => 'تلميح';
+
+  @override
+  String get clear => 'مسح';
+
+  @override
+  String get notThatOne => 'ليست هذه بعد';
+
+  @override
+  String get wellOrdered => 'مرتّبة';
+
+  @override
+  String get nextSection => 'المقطع التالي';
+
+  @override
+  String get fadingTitle => 'أكمل ما غاب';
+
+  @override
+  String get fadingHelp => 'اضغط كلمة لتملأ الفراغ المحدد.';
+
+  @override
+  String get fadingAll => 'اتلُها من حفظك';
+
+  @override
+  String get fadingAllHelp => 'اتلُ الآية كاملة بصوتك، ثم انظر.';
+
+  @override
+  String hiddenPercent(int n) {
+    return '$n% مخفية';
+  }
+
+  @override
+  String get showAyah => 'أظهر الآية';
+
+  @override
+  String get howWasIt => 'كيف كانت؟';
+
+  @override
+  String get rateGood => 'بسلاسة';
+
+  @override
+  String get rateHesitant => 'بتردد';
+
+  @override
+  String get rateMissed => 'ليس بعد';
+
+  @override
+  String get levelAgain => 'مرة أخرى';
+
+  @override
+  String get levelNext => 'أخفِ المزيد';
+
+  @override
+  String get levelBack => 'خطوة إلى الوراء';
+
+  @override
+  String get listenTitle => 'استمع وردّد';
+
+  @override
+  String get speed => 'السرعة';
+
+  @override
+  String get repeats => 'التكرار';
+
+  @override
+  String get pauseBetween => 'سكتة للترديد';
+
+  @override
+  String get pauseNone => 'بلا';
+
+  @override
+  String get endless => 'بلا توقف';
+
+  @override
+  String get reciter => 'القارئ';
+
+  @override
+  String get loopWords => 'كرّر كلمات';
+
+  @override
+  String get loopPickFirst => 'اضغط الكلمة الأولى';
+
+  @override
+  String get loopPickLast => 'والآن الكلمة الأخيرة';
+
+  @override
+  String get loopOn => 'يتكرر';
+
+  @override
+  String get loopStop => 'أوقف التكرار';
+
+  @override
+  String get noTimings =>
+      'لا يتوفر توقيت الكلمات لهذا القارئ هنا، فلن تُتابَع الكلمات.';
+
+  @override
+  String get audioFailed => 'تعذّر تحميل التلاوة. تحقق من الاتصال.';
+
+  @override
+  String repeatCount(int n, int m) {
+    return '$n من $m';
+  }
+
+  @override
+  String get yourTurn => 'دورك';
+
+  @override
+  String get recordTitle => 'اسمع نفسك';
+
+  @override
+  String get recordHelp => 'سجّل ثم قارن بأذنك. لا تقييم ولا حفظ للتسجيل.';
+
+  @override
+  String get recordStart => 'سجّل';
+
+  @override
+  String get recordStop => 'أوقف التسجيل';
+
+  @override
+  String get recordPlay => 'اسمع تسجيلي';
+
+  @override
+  String get micDenied =>
+      'الميكروفون غير مسموح لبيان. يمكنك السماح به من إعدادات الهاتف.';
+
+  @override
+  String get liveTitle => 'خذها معك';
+
+  @override
+  String get prayerAnchorTitle => 'اتلُها في صلاة';
+
+  @override
+  String get prayerAnchorHelp => 'يمكننا تذكيرك عند تلك الصلاة.';
+
+  @override
+  String get actionsTitle => 'عمل صغير';
+
+  @override
+  String get actionDefault1 => 'اتلُ هذه الآية على أحد أهل بيتك';
+
+  @override
+  String get actionDefault2 => 'اقرأها بتأنٍّ مرة قبل النوم';
+
+  @override
+  String get actionDefault3 => 'تأمّل كلمة منها وأنت خارج';
+
+  @override
+  String get journalTitle => 'ملاحظة لنفسك';
+
+  @override
+  String get journalHint => 'ماذا تريد أن تتذكر؟';
+
+  @override
+  String get leaveTitle => 'تغادر الدرس؟';
+
+  @override
+  String get leaveBody => 'مكانك محفوظ. يمكنك المتابعة من هنا.';
+
+  @override
+  String get leaveAction => 'مغادرة';
+
+  @override
+  String get stay => 'البقاء';
+
+  @override
+  String completeTitle(int n) {
+    return 'الآية $n معك الآن';
+  }
+
+  @override
+  String get completeAgain => 'جدّدتها';
+
+  @override
+  String get nurGained => 'نور';
+
+  @override
+  String firstReview(String date) {
+    return 'أول مراجعة $date';
+  }
+
+  @override
+  String nextReview(String date) {
+    return 'المراجعة التالية $date';
+  }
+
+  @override
+  String inDays(int n, String today, String tomorrow) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: 'بعد $n يوم',
+      many: 'بعد $n يومًا',
+      few: 'بعد $n أيام',
+      two: 'بعد يومين',
+      one: 'غدًا',
+      zero: 'اليوم',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String levelUp(int n) {
+    return 'المستوى $n';
+  }
+
+  @override
+  String get nextAyah => 'الآية التالية';
+
+  @override
+  String get backToPath => 'العودة إلى المسار';
+
+  @override
+  String get ruleHowTo => 'كيفية النطق';
+
+  @override
+  String get ruleMistake => 'خطأ شائع';
+
+  @override
+  String get ruleLength => 'المقدار';
+
+  @override
+  String ruleInAyah(int n, int m) {
+    return '$n من $m في هذه الآية';
+  }
+
+  @override
+  String get ruleMore => 'المزيد عن هذا اللون';
+
+  @override
+  String get badgeEarned => 'وسام جديد';
 }
