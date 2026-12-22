@@ -191,5 +191,46 @@
  "7.vocab8.149fa0790a989620": {
   "verdict": "supported",
   "id": "N1"
+ },
+ "1.theme.35030237d44e49f1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "2.note.-35f924d2bfb9fc93": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "2.prayer.1420e911d1cb9bf1": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "2.vocab3.6a6fe13c3442a3f0": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "3.note.-755246da3418cd3f": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "3.reflection.1cc91e9fd5680cf0": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "4.vocab0.-4db91a61a8ef03dc": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "5.vocab3.-2e7cef868715b707": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "6.prayer.-7241db9d6f634641": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "7.vocab5.-678bed92ccd8f568": {
+  "verdict": "supported",
+  "id": "N1",
+  "why": "The Arabic gloss lacks the headword the other glosses have; start with \"المغضوب عليهم:\"."
  }
 }

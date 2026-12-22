@@ -132,5 +132,59 @@
  "6.vocab1.-7cd9ef6d85eef6de": {
   "verdict": "supported",
   "id": "M1"
+ },
+ "2.note.426a21daae5a60c2": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "2.reflection.1a4e234f8906c074": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "2.vocab0.-52c8be886291a2c9": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "3.note.-3dc1c2cb80135b66": {
+  "verdict": "partly",
+  "id": "K1",
+  "why": "English \"serves Him\" says everything actively serves Allah; K1 and the Arabic \"عبد له\" say everything is His servant, in status. Use \"Everything is created by Him and owned by Him, and all are His servants.\""
+ },
+ "3.reflection.-660f259e081d9748": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "3.prayer.2a9ad9d76f8f0c39": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "4.prayer.-4a05593c90e274e2": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "4.vocab3.-5031d9c40da8cae8": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "\"ويختفي\" (hides) is in N1, which is not cited, and the English has only \"draws back\". Cite N1 and add it to the English, or drop \"ويختفي\"."
+ },
+ "5.reflection.-43a74f3c7e4fa90f": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "5.vocab3.-2395001e43d9897a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "6.reflection.03baf3de49e44b16": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "3.note.-2863025aaa461ba5": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "4.vocab3.-d956717ec19e494": {
+  "verdict": "supported",
+  "id": "M1"
  }
 }

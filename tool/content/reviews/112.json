@@ -99,5 +99,29 @@
  "4.vocab3.-7532846165fbac28": {
   "verdict": "supported",
   "id": "T4"
+ },
+ "1.reflection.-4512150947022988": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "2.reflection.706fdd2831ba0be1": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "2.prayer.-49d591609b55a35d": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "3.theme.-739df944777c5aa4": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "3.vocab1.-43f3970c2f9fd65a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "3.vocab3.-1d87a0efac2f7d53": {
+  "verdict": "supported",
+  "id": "M1"
  }
 }

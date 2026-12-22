@@ -62,6 +62,8 @@ flutter:
     - assets/geo/
     - assets/duas/
     - assets/commentary/
+    - assets/commentary/001/
+    - assets/commentary/067/
     - assets/fonts/OFL.txt
   fonts:
     - family: Amiri Quran

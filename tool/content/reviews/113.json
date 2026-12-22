@@ -113,5 +113,45 @@
  "5.vocab2.-3a2d7a4d2f86a279": {
   "verdict": "supported",
   "id": "S1"
+ },
+ "1.note.-5412c6799d0eb089": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "2.note.26f2606ae3ff1843": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "2.action.-172c946ea2a792cc": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "3.note.-24ced093008cf51f": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "3.reflection.08a8bfb88421a0ec": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "4.theme.-7103f4b0cb352c87": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "4.note.4aa2e342a1e52cf7": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "4.reflection.-51b70c8734605db0": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "5.note.-4a51db7eea332355": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "5.reflection.10da8d9f5ccdc30e": {
+  "verdict": "follows",
+  "id": ""
  }
 }
