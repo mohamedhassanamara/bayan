@@ -1,3 +1,4 @@
+import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
@@ -25,14 +26,20 @@ class ShellScreen extends ConsumerWidget {
       body: Stack(
         fit: StackFit.expand,
         children: [
-          for (var i = 0; i < children.length; i++)
+          // The open tab is painted last: a faded-out page keeps its layer, and the topmost one picks the status bar colour.
+          for (final i in [for (var i = 0; i < children.length; i++) if (i != shell.currentIndex) i, shell.currentIndex])
             IgnorePointer(
+              key: ValueKey(i),
               ignoring: i != shell.currentIndex,
               child: ExcludeSemantics(
                 excluding: i != shell.currentIndex,
                 child: TickerMode(
                   enabled: i == shell.currentIndex,
-                  child: AnimatedOpacity(opacity: i == shell.currentIndex ? 1 : 0, duration: context.motion(Motion.quick), child: children[i]),
+                  child: AnimatedOpacity(
+                    opacity: i == shell.currentIndex ? 1 : 0, duration: context.motion(Motion.quick),
+                    // Home and Garden have a sky and choose for themselves.
+                    child: AnnotatedRegion<SystemUiOverlayStyle>(value: context.c.page.computeLuminance() > .4 ? SystemUiOverlayStyle.dark : SystemUiOverlayStyle.light, child: children[i]),
+                  ),
                 ),
               ),
             ),

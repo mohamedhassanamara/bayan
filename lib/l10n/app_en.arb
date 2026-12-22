@@ -134,7 +134,7 @@
   }
  },
  "goalDone": "Goal reached",
- "goalLabel": "today's goal",
+ "goalLabel": "Today's goal",
  "streakDays": "{n, plural, =1{1 day} other{{n} days}}",
  "@streakDays": {
   "placeholders": {

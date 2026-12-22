@@ -428,7 +428,7 @@ abstract class AppLocalizations {
   /// No description provided for @goalLabel.
   ///
   /// In en, this message translates to:
-  /// **'today\'s goal'**
+  /// **'Today\'s goal'**
   String get goalLabel;
 
   /// No description provided for @streakDays.

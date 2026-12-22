@@ -207,7 +207,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get goalDone => 'Goal reached';
 
   @override
-  String get goalLabel => 'today\'s goal';
+  String get goalLabel => 'Today\'s goal';
 
   @override
   String streakDays(int n) {
