@@ -1,0 +1,342 @@
+{
+ "1.theme.050eed91c599f0df": {
+  "verdict": "supported",
+  "id": "K5"
+ },
+ "2.theme.-653a8ed4d72f9aa7": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "2.note.38092e58d58b7b39": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "2.vocab0.0-a8bcfa8757ce9d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "2.vocab1.-3ae22c71fcf991d5": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "3.theme.-645ddb7abae8649e": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "3.note.13eb99999c7cf3b9": {
+  "verdict": "supported",
+  "id": "T8"
+ },
+ "3.action.-2791ae49cf225330": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "3.similar.2d278e5eb3a9d134": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "3.vocab1.78de94fe415d0e01": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "3.vocab4.744d3dc776a15c40": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "3.vocab7.-6c952741abf8f632": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "4.theme.5247e1dba2924e96": {
+  "verdict": "supported",
+  "id": "N4"
+ },
+ "4.note.-3d9a8851f973d443": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "4.prayer.3ee77b2e21be788f": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "4.vocab1.-6ac5698503ff24da": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "4.vocab4.04387f8dbfe83782": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "5.theme.186e98da292426b6": {
+  "verdict": "supported",
+  "id": "N5"
+ },
+ "5.note.30c76ddddc76c62f": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "5.vocab0.-5b10fe969aed5cee": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "5.vocab5.46295f13b972320f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "6.theme.-635637397d35ac99": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "6.note.-13e7e36f8680bd1b": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "6.reflection.-7114f0017f60f17c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "6.vocab0.-1d67c7c978c8e21f": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "6.vocab5.-539ad955744971ef": {
+  "verdict": "supported",
+  "id": "N7"
+ },
+ "6.vocab6.1876cd47d9369d53": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "7.theme.-2c5bbcfc589cd655": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "7.note.251c885bae5a5898": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "7.vocab0.-731726d353ccf9f8": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "7.vocab7.2bc20eb4920c9c41": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "8.theme.-3c014a33ac246523": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "8.note.5a39129c5e6ae0f3": {
+  "verdict": "partly",
+  "id": "S2",
+  "why": "\"Allah raises people\" can be read as raising the dead, right beside a verse on life and death; S2 says He nurtures them (مربيهم), which the Arabic keeps. EN: \"Al-Sa'di describes this lordship: Allah nurtures people with His blessings and wards off afflictions from them.\" AR: \"يصف السعدي هذه الربوبية بأن الله يربي الناس بالنعم ويدفع عنهم النقم.\""
+ },
+ "8.prayer.2253b2e95a2b0f4a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "8.similar.1cf97d2605c38540": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "8.vocab4.4e9ee5456cd93149": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "8.vocab5.-40223d76d527c8f7": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "8.vocab9.637a65e7c45aa515": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "9.theme.0-325257a181b330": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "9.note.25655617643f45a8": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "9.reflection.-6f7da9002a45a0a4": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "9.vocab3.226d54f41adaee0f": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "9.vocab4.-40be4681dbb9e023": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "10.theme.5b910b648d01dbfe": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "10.note.7f510e71dcbd2693": {
+  "verdict": "partly",
+  "id": "K2",
+  "why": "K2 does not say Ibn Mas'ud was asked about the smoke. He was told how a man had explained it, and answered that report; he also quoted a verse before these words, so \"began by\" is inexact. EN: \"When Ibn Mas'ud was told how a man had explained this smoke, he said that it is part of knowledge for a person to say 'Allah knows best' about what they do not know.\" AR: \"لما ذكر لابن مسعود تفسير رجل لهذا الدخان، قال إن من العلم أن يقول المرء لما لا يعلم: الله أعلم.\""
+ },
+ "10.action.6921eb042d1446c9": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "10.vocab0.-4955a90a23d1b713": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "10.vocab4.-1d7ee4e5b9d0cf8c": {
+  "verdict": "partly",
+  "id": "T8",
+  "why": "The Arabic defines it as what rises from burning. No cited sentence says this, T8 speaks of a darkness that only looked like smoke, and the English does not have it. EN: \"with smoke; its meaning here is explained in different ways\" AR: \"بدخان: الدخان معروف، واختلف في المراد به هنا\" SRC: M1,T7,T8"
+ },
+ "10.vocab5.70431a669d22f6de": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "11.theme.6651a1bf3966cd82": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "11.note.75ae1742105796f7": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "11.vocab0.377372f2bc8854b9": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "11.vocab4.5d1eb44a6e318621": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "12.theme.-534197c2d84a4d10": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "12.action.-7e0160f6a3afe343": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "12.similar.6b0baad7f15763bf": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "12.vocab1.-62df5307879967f6": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "12.vocab3.-1d57bb06612e3f9f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "13.theme.-2fd1ee515a3d9b70": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "13.action.-5c5adc9fb0bd953e": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "13.similar.3299193e1d1e7b3b": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "13.vocab0.0-fa1a00918ac3e7": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "13.vocab2.-76fe5f8eb5d5d0da": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "13.vocab6.60b8fdae4f031c72": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "14.theme.06c2d708cf56968e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "14.reflection.7bc75d534195ed45": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "14.vocab1.-765eac70246ba69b": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "14.vocab4.2a1c6073aa28ae35": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "14.vocab5.6d06a5e2efc38e46": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "15.theme.-6bc5a830e3fc9474": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "15.note.-750f0a124343c2da": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "15.reflection.2d0b77d9d1a3f38d": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "15.similar.-70ed4b436982f101": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "15.vocab1.36daf5a5a11b3790": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "15.vocab5.0280e578668fef50": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "16.theme.1792e81843e1d7c9": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "16.vocab1.-4c1d180b45844dcd": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "16.vocab3.-1d42c833ab786a0f": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "16.vocab5.66df3e1307e75497": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "8.note.-11da2997f2f207ea": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "10.note.3fa11311c9f44985": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "10.vocab4.1cd6bc9fc0e1efb2": {
+  "verdict": "partly",
+  "id": "T7",
+  "why": "The difference of views is stated in T6, which is not cited: M1, T7 and T8 give one view only. The Arabic also says \"الدخان معروف\", which no passage says and the English lacks. EN: \"with smoke; its meaning here is explained in different ways\" AR: \"بدخان، واختلف المفسرون في معناه هنا\" SRC: T6,T7,T8"
+ },
+ "11.theme.3e5babc9dd3d8613": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "10.vocab4.577a990a2557b471": {
+  "verdict": "supported",
+  "id": "T7"
+ }
+}
