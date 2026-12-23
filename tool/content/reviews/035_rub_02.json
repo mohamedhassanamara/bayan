@@ -1,0 +1,700 @@
+{
+ "15.theme.-dbd0fb67d6dc4e8": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "15.note.35797d7b30b7448c": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "15.reflection.-58c789ba03141777": {
+  "verdict": "misleading",
+  "id": "",
+  "why": "'Which do you seldom stop to notice' presumes a failing in the reader. EN: \"Which of these gifts would you like to pause over and thank Allah for: your body, your food, relief after hardship, or what you have learned?\" AR: \"أي هذه النعم تود أن تقف عندها وتشكر الله عليها: جسدك، أم طعامك، أم الفرج بعد الشدة، أم ما تعلمته؟\""
+ },
+ "15.vocab3.-5c61f13fbbffe72e": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "15.vocab8.-354b61127e87a169": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "On an attribute of Allah the languages differ: EN 'free of all need', AR only 'does not need anyone'. N1 has عن كل شيء. EN: \"the One free of all need\" AR: \"الغني: الذي لا يحتاج إلى أحد ولا إلى شيء\" SRC: M1,N1"
+ },
+ "15.vocab9.167ffb0df6add4bb": {
+  "verdict": "partly",
+  "id": "T2",
+  "why": "The Arabic says 'praised for His blessings', the English gives only 'the Praiseworthy'. EN: \"the Praiseworthy, praised for His blessings\" AR: \"الحميد: المحمود على نعمه\""
+ },
+ "16.theme.3223ad09ed0b6a3e": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "16.note.22330c7587d36bb0": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "S1 speaks of a threat of destruction (تهديد لهم بالهلاك والإبادة); EN softens it to 'may warn' and both languages leave out the destruction. EN: \"Al-Sa'di mentions two possible meanings. The verse may be a threat that Allah can destroy people and bring others who obey Him more. Or it may speak of the resurrection, when He brings the same people back as a new creation after their death.\" AR: \"يذكر السعدي معنيين محتملين. فقد يكون في الآية تهديد للناس بأن الله قادر على أن يهلكهم ويأتي بغيرهم أطوع له منهم. وقد يكون المراد البعث، حين يعيدهم الله أنفسهم خلقا جديدا بعد موتهم.\""
+ },
+ "16.vocab2.7071a9e9d33113fc": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "16.vocab4.-2103a6f079554cb3": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "'Here, other people' is given as settled although S2 also allows the same people raised again; and مخلوقين has the wrong case. EN: \"a creation; here, in one explanation, other people\" AR: \"خلق: مخلوقات، والمراد هنا في أحد القولين قوم آخرون\" SRC: N1,S1,S2"
+ },
+ "17.theme.3bd9312b08ae1cfb": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "17.note.3d65840d11853d0a": {
+  "verdict": "partly",
+  "id": "T1",
+  "why": "EN turns the warning on the reader ('before He does that to you'), while the Arabic reports a call to people in the third person. EN: \"Al-Tabari draws a call to people from this verse: to fear Allah and obey Him, before He does that to them.\" AR: \"يستخرج الطبري من هذه الآية دعوة إلى الناس: أن يتقوا الله ويطيعوه قبل أن يفعل بهم ذلك.\""
+ },
+ "17.vocab4.7cadd58a613df609": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "18.theme.-433e3ddcd46aec9a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "18.note.08fccb7da7a22fe3": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "18.prayer.-73a1e9bab69b04c2": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "18.vocab1.1e1f2c370c3f9576": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "18.vocab7.-c9ff34133effe01": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "18.vocab27.2e6a1f543eecbc26": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "19.theme.4e0d8d0817e1f6cf": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "19.note.6611aa5c869446a9": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "19.vocab1.-5dd0db781dd5d63b": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "19.vocab2.1244caa95841ed80": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "19.vocab3.-549febd14678c5da": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "20.theme.-56ac07f835e9cc82": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "20.action.439fde656ff289ac": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "20.similar.-5a310ac6ee6f2470": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "20.vocab1.0-8e5de40f70cc7e": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "20.vocab3.-27e6e1c313bd727d": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "21.theme.3310370615c3944b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "21.note.-28b249ebc2d0abaf": {
+  "verdict": "supported",
+  "id": "T8"
+ },
+ "21.vocab1.29c910eec3ebb595": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "21.vocab3.1778527648f8e4e7": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "22.theme.-498e4d8e021a5301": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "22.note.-326bec8799ab4e9d": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "22.vocab2.01e0884bf00c002b": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "22.vocab7.7466c54fffa5e85e": {
+  "verdict": "partly",
+  "id": "K3",
+  "why": "EN 'He makes hear' is not a complete phrase and lacks the object the Arabic has (غيره). EN: \"He makes others hear\" AR: \"يسمع: يجعل غيره يسمع\""
+ },
+ "23.theme.-650f0e7c51d66b1e": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "23.note.44e2466401475885": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "23.vocab3.-4bdd5908d8df0e76": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "24.theme.6bfc962349ebdcf1": {
+  "verdict": "supported",
+  "id": "N3"
+ },
+ "24.note.6cf3bf235a0a1972": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "24.action.75bdcc380521748c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "24.vocab3.-34937e2255c6562e": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "24.vocab9.335280a8df3ae5a8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "25.theme.459ba79f7b8bc305": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "EN says 'deny', but the Arabic opens with the weaker 'did not believe' (لم يصدق); the cited sentences say تكذيب. EN: \"If his people deny the Prophet, peace be upon him, he is not the first messenger to be denied. Earlier nations denied their messengers too, although they came to them with clear proofs, with written books and with the Book that gives light.\" AR: \"إن كان قوم النبي صلى الله عليه وسلم يكذبونه، فليس هو أول رسول يلقى التكذيب. فقد كذبت الأمم السابقة رسلها أيضا، مع أنهم جاؤوها بالحجج الواضحة وبالكتب المكتوبة وبالكتاب المنير.\""
+ },
+ "25.note.432a2d700fd7bccc": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "25.vocab9.31c8c6ee0030ea1f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "25.vocab10.4f290f9bbd3bb419": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "25.vocab12.-9169e4ad9bb51da": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "26.theme.098d231596d20f3e": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "EN merges two things into 'how Allah's rejection came upon them'; N1 and the Arabic have His rejection of their deeds and His punishment coming upon them. EN: \"Those nations still disbelieved, so Allah seized them with punishment and destroyed them. The Prophet, peace be upon him, is told to consider how Allah rejected what they did and how His punishment came upon them.\" AR: \"ومع ذلك كفرت تلك الأمم، فأخذها الله بالعذاب وأهلكها. والنبي صلى الله عليه وسلم مدعو إلى أن يتأمل كيف كان إنكار الله لعملهم وحلول عقوبته بهم.\""
+ },
+ "26.vocab1.7044f4fd58b497be": {
+  "verdict": "partly",
+  "id": "K1",
+  "why": "The languages differ (EN 'seized with punishment', AR 'punished and destroyed'), and unvowelled عاقبت وأهلكت can be read with another subject. EN: \"I seized; here, with punishment and destruction\" AR: \"أخذت: من الأخذ، والمراد هنا العقاب والإهلاك\""
+ },
+ "26.vocab6.-795267a82f72b4c5": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "27.theme.-1463e158266a16b2": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "27.note.-4ae6a29849e76f62": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "27.action.0281b2eae2806933": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "27.vocab15.0ec7ba7b383f2bed": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "27.vocab20.554182088e72cb7a": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "28.theme.49d679367e9d4813": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "EN limits it to those who 'truly' fear Allah (E2, K4 حق خشيته); the Arabic drops this and says that only those who know Him fear Him at all. EN: \"People, animals and livestock also differ in colour. Those who truly fear Allah among His servants are those who know Him, for they know His attributes, His law and the signs of His power. He is Almighty, and He forgives those who repent.\" AR: \"والناس والدواب والأنعام مختلفة الألوان كذلك. وإنما يخشى الله حق خشيته أهل العلم به، لأنهم عرفوا صفاته وشرعه ودلائل قدرته. وهو عزيز لا يغالبه أحد، غفور لمن تاب.\" SRC: M1,N2,K4"
+ },
+ "28.note.-11a3a1158b65593a": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "28.reflection.-2534fa5e54ba6c7f": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "28.similar.6096ee68c7116b81": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "28.vocab3.5f194db9fa9ff91f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "28.vocab8.-a7c7c928b710170": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "28.vocab12.7c38eb72db58d241": {
+  "verdict": "supported",
+  "id": "K4"
+ },
+ "29.theme.52c943b40f06377f": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "29.note.2af2d9d9c98aae0a": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "29.vocab2.3c9b0e363cc97862": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "29.vocab10.-275494bc3f3bf0dd": {
+  "verdict": "supported",
+  "id": "T6"
+ },
+ "29.vocab15.220ea98e0f03ba78": {
+  "verdict": "supported",
+  "id": "T10"
+ },
+ "30.theme.2b8c951c14fc84eb": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "30.note.117223fb91bbbeca": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "30.prayer.-6415b05eabb78a90": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "30.vocab0.-5421d66dcab75c78": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "30.vocab7.54df61e096b467c2": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "31.theme.7ea2e5b54095561c": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "31.note.-2620fa75f1a63547": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "31.vocab1.273ba1def00d17c4": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "31.vocab7.6bba23078f322913": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "32.theme.-1860744393ae26f6": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "32.note.23643c2737d06dc5": {
+  "verdict": "supported",
+  "id": "B6"
+ },
+ "32.reflection.-6aac9d86a282d65b": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "32.vocab4.1e300b0ce571d373": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "32.vocab11.-2fa11dbfab5f2440": {
+  "verdict": "partly",
+  "id": "S2",
+  "why": "EN 'one who keeps to the duties, a middle course' is broken and does not match the Arabic, which gives the middle course first. EN: \"one who keeps a middle course, doing what is required\" AR: \"مقتصد: متوسط يقتصر على ما يجب عليه\""
+ },
+ "32.vocab13.69089d90563a122d": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "33.theme.-66da3469f999c364": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "33.note.657f322b401d0aac": {
+  "verdict": "partly",
+  "id": "T7",
+  "why": "In the Arabic question كلها follows الجنات, so it reads 'all these gardens' instead of 'all three groups'. EN: \"Do all three groups of the previous verse enter these gardens? One view is that all of them do. Another view is that the one who wrongs himself is the hypocrite, who is in the Fire, while the other two groups are in Paradise.\" AR: \"هل يدخل هذه الجنات جميع الأصناف الثلاثة المذكورة في الآية السابقة؟ من الأقوال أنهم جميعا يدخلونها. وفي قول آخر أن الظالم لنفسه هو المنافق، وهو في النار، وأن الصنفين الآخرين في الجنة.\""
+ },
+ "33.vocab1.-2d468556610f9765": {
+  "verdict": "partly",
+  "id": "S2",
+  "why": "EN has 'lasting' (S2 الإقامة والخلود), the Arabic only 'residence'. EN: \"lasting residence\" AR: \"عدن: إقامة دائمة\""
+ },
+ "33.vocab6.-736cd6d1759236fa": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "34.theme.16827d405a359a75": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "34.note.4704c89d9e604971": {
+  "verdict": "supported",
+  "id": "B10"
+ },
+ "34.reflection.-19dce071f3625dad": {
+  "verdict": "misleading",
+  "id": "",
+  "why": "It takes for granted that the reader will enter Paradise, which no one may be promised. EN: \"If Allah admits you to Paradise, what would you love to thank Him for there?\" AR: \"إن أدخلك الله الجنة، فما الذي تحب أن تحمده عليه فيها؟\""
+ },
+ "34.vocab4.-112496fbe7ac757d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "34.vocab6.-2483849f0d089be4": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "35.theme.-3a41f827b352510a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "35.note.-585983dda5f8c9a0": {
+  "verdict": "supported",
+  "id": "K4"
+ },
+ "35.action.-e9fe3e3693248cd": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "35.vocab1.79914bec023cb79c": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "35.vocab9.-6cbc16425e516d55": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "35.vocab13.-2b4d91900a13a24e": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "36.theme.-2b3a73cd75154dca": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "EN 'Death is not decreed for them, so that they might rest' can be read as if rest were the purpose; the meaning is that they are denied the rest death would bring. EN: \"Those who disbelieve in Allah and His Messenger will remain in the fire of Hell forever. They are not given death, which would bring them rest, and nothing of its punishment is lightened. This is how Allah repays everyone who persists in disbelief.\" AR: \"للذين كفروا بالله ورسوله نار جهنم خالدين فيها. لا يقضى عليهم بالموت فيستريحوا، ولا يخفف عنهم شيء من عذابها. وهكذا يجزي الله كل متماد في الكفر مصر عليه.\""
+ },
+ "36.vocab6.2afd091a817e22ce": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "36.vocab10.-12ffcf572129d58": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "36.vocab17.-1b9871a315cc44d9": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "37.theme.-442c1298cf64fcc7": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "37.note.1c9c99da32d33a80": {
+  "verdict": "supported",
+  "id": "B5"
+ },
+ "37.prayer.6a18f36b265329d6": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "37.vocab1.21c75c0d27b77283": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "37.vocab12.4a47c0eeffebcb0e": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "37.vocab24.-5d511fe13606f738": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "38.theme.-71eb222a7417335d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "38.note.-1f9672432d171c13": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "38.action.777698a95076742d": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "38.vocab3.-77ceaa366f2dd9a7": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "38.vocab9.-7af4eee542c7c4f8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "39.theme.46c371fad50a94fc": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "39.note.4fb525b43d0f63c1": {
+  "verdict": "partly",
+  "id": "K2",
+  "why": "EN 'the more his Creator loves him' differs from the Arabic, which says 'and his Creator loves him' (K2 وأحبه خالقه). EN: \"Ibn Kathir sets the believers beside this: the longer a believer lives with good deeds, the higher his rank in Paradise and the greater his reward, and his Creator loves him.\" AR: \"يقارن ابن كثير هذا بحال المؤمنين: فكلما طال عمر المؤمن وحسن عمله، ارتفعت منزلته في الجنة، وزاد أجره، وأحبه خالقه.\""
+ },
+ "39.reflection.-35f4ffa04871fef2": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "39.vocab3.35773bff498abea8": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "39.vocab17.-62c984f8f664de99": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "39.vocab23.-2a9220aa70f90d8c": {
+  "verdict": "supported",
+  "id": "T6"
+ },
+ "40.theme.-4e3ab57fb0cab9e4": {
+  "verdict": "supported",
+  "id": "M6"
+ },
+ "40.note.2a4aa23687c06413": {
+  "verdict": "supported",
+  "id": "S7"
+ },
+ "40.vocab15.01cb48c2944085e7": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "40.vocab23.2f50be0dc613d715": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "40.vocab32.7590ff026f9e6c5d": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "41.theme.1e31f37d1f715333": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "'No one after Him' / من بعده, left unexplained, can suggest something coming after Allah; B1 and T3 explain it as 'no one other than Him'. EN: \"Allah holds the heavens and the earth so that they do not move from their place. If they did, no one other than Him could hold them. He is Forbearing and does not hasten punishment, and He forgives those who repent.\" AR: \"يمسك الله السماوات والأرض حتى لا تزولا عن مكانهما. ولو زالتا لما أمسكهما أحد سواه. وهو حليم لا يعجل بالعقوبة، غفور لمن تاب.\" SRC: M1,N1,B1"
+ },
+ "41.note.-1de82dff90ef9521": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "41.prayer.-aa17e0b3a967925": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "41.vocab2.-4e39357d2a3595c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "41.vocab17.61a735a5e3b2df4e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "42.theme.4f5f19c305be86de": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "42.note.-4dfa9f452f2027fe": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "42.vocab2.464264e8835b3c41": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "42.vocab8.1f3e65bdb61f00aa": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "42.vocab18.71bb62b3ad95910c": {
+  "verdict": "supported",
+  "id": "T7"
+ },
+ "43.theme.-7078b0454b48c4f0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "43.note.161e2bd7c031dffa": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "43.action.-3245b2d16f5951b8": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "43.vocab0.7029f0664536d4e5": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "43.vocab6.360d1879146c6883": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "43.vocab14.-24240e9dd6e284c8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "44.theme.-7629f3c4cfbd6bf0": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "44.note.-51b90a1f006c0129": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "44.vocab7.-427dbca64ac51d97": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "44.vocab18.-5f8da34f5bb4603f": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "45.theme.-5138e1287805d27": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "45.note.2bc6500a71592956": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "45.action.-42bdaec4d69d243d": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "45.vocab1.-8e1cef3cd9542ca": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "45.vocab11.4317ea3969ac295f": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "45.vocab13.72707bf75f58559a": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "15.reflection.12cdb463b695a4a2": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "15.vocab8.1d3af1e1f1936f14": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "15.vocab9.29ce62d98de3ec5c": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "16.note.23a952cfe6153456": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "16.vocab4.-13791939c79a0ac4": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "17.note.6d2315abf6a2c833": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "22.vocab7.-6b055ba1be6cbaff": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "25.theme.-19985b8ea32b0d30": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "26.theme.42868c779ecd234c": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "26.vocab1.45462f487aa111a5": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "28.theme.-70b16bbfddb5a50c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "32.vocab11.6512f4cd06d41044": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "33.note.3b1daeb5bfd7e3af": {
+  "verdict": "supported",
+  "id": "T7"
+ },
+ "33.vocab1.-5d4249720d393486": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "34.reflection.522613feb3d8d4da": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "36.theme.-26defb25d90604c1": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "39.note.-27dc804b7239b9c": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "41.theme.4c633b8e8769623b": {
+  "verdict": "supported",
+  "id": "N1"
+ }
+}
