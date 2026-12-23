@@ -1,0 +1,576 @@
+{
+ "18": {
+  "theme": {
+   "en": "Allah was pleased with the believers when they pledged allegiance to the Prophet under the tree at Hudaybiyah. He knew the faith and sincerity in their hearts, sent calm down on them, and rewarded them with a victory soon to come, the conquest of Khaybar.",
+   "ar": "رضي الله عن المؤمنين حين بايعوا النبي تحت الشجرة في الحديبية. وعلم ما في قلوبهم من الإيمان والصدق، فأنزل الطمأنينة عليهم، وجزاهم نصرا قريبا، وهو فتح خيبر.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di tells how it came about. The Prophet sent Uthman to Makkah to explain that he had come only to visit the House. An untrue report arrived that Uthman had been killed, so he gathered the believers with him and they pledged not to flee.",
+   "ar": "يحكي السعدي سبب البيعة: أرسل النبي صلى الله عليه وسلم عثمان إلى مكة ليبين أنه لم يجئ إلا زائرا للبيت. فجاء خبر غير صادق بأن عثمان قتل، فجمع من معه من المؤمنين فبايعوه على ألا يفروا.",
+   "src": [
+    "S3",
+    "S4"
+   ]
+  },
+  "reflection": {
+   "en": "In which act of worship do you find it easiest to be sincere?",
+   "ar": "في أي عبادة تجد الإخلاص أقرب إلى قلبك؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 6,
+    "en": "they pledge allegiance to you",
+    "ar": "يبايعونك: يعاهدونك ويعطونك البيعة",
+    "src": [
+     "E1",
+     "T2"
+    ]
+   },
+   {
+    "w": 16,
+    "en": "and He rewarded them",
+    "ar": "وأثابهم: وجزاهم",
+    "src": [
+     "M1",
+     "E4"
+    ]
+   }
+  ]
+ },
+ "19": {
+  "theme": {
+   "en": "Allah also gave those who had pledged allegiance under the tree many spoils that they would take from Khaybar. He is Mighty, no one can overcome Him, and Wise in what He creates, decrees and arranges.",
+   "ar": "وأعطى الله الذين بايعوا تحت الشجرة أيضا غنائم كثيرة يأخذونها من خيبر. وهو عزيز لا يغالبه أحد، حكيم في خلقه وتقديره وتدبيره.",
+   "src": [
+    "M1",
+    "T2"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains how these two names meet here. If Allah willed, He would give the believers victory over the disbelievers in every battle, but in His wisdom He tests people through one another.",
+   "ar": "يوضح السعدي اجتماع هذين الاسمين هنا: فلو شاء الله لنصر المؤمنين على الكفار في كل وقعة، ولكنه حكيم يبتلي بعض الناس ببعض.",
+   "src": [
+    "S1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 5,
+    "en": "Mighty, whom no one can overcome",
+    "ar": "عزيز: لا يغالبه أحد",
+    "src": [
+     "M1",
+     "E2"
+    ]
+   }
+  ]
+ },
+ "20": {
+  "theme": {
+   "en": "Allah promised the believers many spoils in times to come, and gave them some early, explained here as those of Khaybar. He held people's hands back from them, so that this would be a sign for the believers, and He guides them to a straight path.",
+   "ar": "وعد الله المؤمنين غنائم كثيرة يأخذونها فيما بعد، وعجل لهم بعضها، وفسر هنا بغنائم خيبر. ومنع أيدي الناس عنهم، ليكون ذلك علامة للمؤمنين، ويرشدهم إلى طريق لا اعوجاج فيه.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi says that while the Prophet was besieging Khaybar, some tribes of Asad and Ghatfan meant to attack the Muslims' families in Madinah, and Allah held them back. It is also said that the people held back were those of Makkah, through the treaty.",
+   "ar": "يذكر البغوي أن النبي صلى الله عليه وسلم لما حاصر أهل خيبر همت قبائل من بني أسد وغطفان بالإغارة على عيال المسلمين بالمدينة، فكفهم الله. وقيل: المراد أهل مكة، كفهم بالصلح.",
+   "src": [
+    "B1"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir says this teaches the believers that good lies in what Allah chooses for them, even when they dislike how it looks, and he recalls {{ayah:2:216:6-12}}.",
+   "ar": "يذكر ابن كثير أن المؤمنين يتعلمون من هذا أن الخير فيما يختاره الله لهم وإن كرهوه في الظاهر، ويستشهد بقوله تعالى: {{ayah:2:216:6-12}}.",
+   "src": [
+    "K2"
+   ]
+  },
+  "reflection": {
+   "en": "From what harm did Allah protect you that you only learned about later?",
+   "ar": "من أي أذى حفظك الله ولم تعلم به إلا بعد حين؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 8,
+    "en": "and He held back",
+    "ar": "وكف: ومنع",
+    "src": [
+     "M1",
+     "E2"
+    ]
+   },
+   {
+    "w": 13,
+    "en": "a sign",
+    "ar": "آية: علامة",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "21": {
+  "theme": {
+   "en": "Allah also promised the believers other gains that were not yet within their power at that time. They are in His knowledge and under His arrangement, and what He promises must come to pass. He is able to do all things.",
+   "ar": "ووعد الله المؤمنين أيضا بمغانم أخرى لم تكن في قدرتهم في ذلك الوقت. وهي في علمه وتحت تدبيره، وما وعد به لا بد من وقوعه. وهو قادر على كل شيء.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi reports different views about what this is: Persia and Byzantium, or Khaybar, or Makkah, or Hunayn.",
+   "ar": "ينقل البغوي أقوالا مختلفة في المراد: فارس والروم، أو خيبر، أو مكة، أو حنين.",
+   "src": [
+    "B2",
+    "B3",
+    "B4",
+    "B5"
+   ]
+  },
+  "reflection": {
+   "en": "Which good aim is beyond you for now, and how could you prepare for it?",
+   "ar": "أي هدف نافع يفوق قدرتك الآن، وكيف يمكنك أن تستعد له؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "and another, here other gains",
+    "ar": "وأخرى: وغيرها، والمراد هنا غنيمة أخرى",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "He has encompassed, here has under His power",
+    "ar": "أحاط: شمل، والمراد هنا أنها تحت قدرته",
+    "src": [
+     "N2",
+     "S1"
+    ]
+   },
+   {
+    "w": 13,
+    "en": "able to do everything",
+    "ar": "قديرا: لا يعجزه شيء",
+    "src": [
+     "M1",
+     "N3"
+    ]
+   }
+  ]
+ },
+ "22": {
+  "theme": {
+   "en": "If the disbelievers had fought the believers then, they would have turned their backs and fled in defeat, and would have found no protector to take up their cause and no helper.",
+   "ar": "لو قاتل الكفار المؤمنين حينئذ لانهزموا وفروا، ثم لا يجدون وليا يتولى أمرهم ولا من ينصرهم.",
+   "src": [
+    "M1",
+    "N4"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di calls this good news from Allah to the believers. Al-Tabari says the disbelievers meant are those in Makkah, while al-Baghawi names Asad, Ghatfan and the people of Khaybar.",
+   "ar": "يصف السعدي هذا بأنه بشارة من الله للمؤمنين. ويذكر الطبري أن المراد الكفار الذين بمكة، بينما يذكر البغوي أسدا وغطفان وأهل خيبر.",
+   "src": [
+    "S1",
+    "T1",
+    "B1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 5,
+    "en": "the backs, here turned in flight",
+    "ar": "الأدبار: الظهور، والمراد هنا الهزيمة",
+    "src": [
+     "N4",
+     "E2"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "a protector who takes charge of someone's affairs",
+    "ar": "وليا: من يتولى الأمر",
+    "src": [
+     "M1",
+     "E3"
+    ]
+   }
+  ]
+ },
+ "23": {
+  "theme": {
+   "en": "This is Allah's established way with the nations that passed before: He helps those who are on His side and defeats His enemies. You will never find any change in the way of Allah.",
+   "ar": "هذه طريقة الله الثابتة في الأمم التي مضت من قبل: ينصر جنده ويهزم أعداءه. ولن تجد لهذه الطريقة تغييرا.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir gives the day of Badr as an example: Allah helped the believers against the idolaters, although the Muslims were few in number and equipment and the idolaters had much of both.",
+   "ar": "يمثل ابن كثير لذلك بيوم بدر: فقد نصر الله المؤمنين على المشركين، مع قلة عدد المسلمين وعدتهم، وكثرة عدد المشركين وعدتهم.",
+   "src": [
+    "K1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "an established way, a custom",
+    "ar": "سنة: طريقة وعادة ثابتة",
+    "src": [
+     "K1",
+     "E1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "passed, went before",
+    "ar": "خلت: مضت",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 11,
+    "en": "a change",
+    "ar": "تبديلا: تغييرا",
+    "src": [
+     "N1",
+     "T9"
+    ]
+   }
+  ]
+ },
+ "24": {
+  "theme": {
+   "en": "Allah held the idolaters back from the Muslims, and the Muslims back from them, near Makkah. A group of idolaters had come to attack them at Hudaybiyah. The Muslims captured them, then let them go without killing them. Allah sees all that people do.",
+   "ar": "منع الله المشركين من المسلمين، ومنع المسلمين منهم، قرب مكة. فقد جاءت جماعة من المشركين تريد الاعتداء عليهم في الحديبية، فأمسكهم المسلمون ثم تركوهم ولم يقتلوهم. والله بصير بأعمال الناس.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir sees a favour to the believers in this: Allah protected both sides, and brought about a peace between them that held good for the believers and a good outcome in this world and the next.",
+   "ar": "يرى ابن كثير في هذا امتنانا على المؤمنين: فقد صان الله كلا من الفريقين، وأوجد بينهم صلحا فيه خير للمؤمنين وعاقبة حسنة لهم في الدنيا والآخرة.",
+   "src": [
+    "K1"
+   ]
+  },
+  "action": {
+   "en": "If you find yourself with the upper hand in a disagreement, choose to be gentle.",
+   "ar": "إذا كنت في موقف الأقوى في خلاف ما، فاختر الرفق.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "held back",
+    "ar": "كف: منع",
+    "src": [
+     "M1",
+     "E1"
+    ]
+   },
+   {
+    "w": 12,
+    "en": "gave you the upper hand",
+    "ar": "أظفركم: مكنكم من خصمكم",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "25": {
+  "theme": {
+   "en": "The disbelievers of Quraysh barred the Muslims from the Sacred Mosque and held back the sacrificial animals. Believers in Makkah unknown to the Muslims might have been killed unknowingly, so Allah did not permit its conquest then. Had they been apart, He would have punished the disbelievers painfully.",
+   "ar": "صد كفار قريش المسلمين عن المسجد الحرام وحبسوا الهدي. وكان في مكة مؤمنون ومؤمنات لا يعرفهم المسلمون، وقد يقتلونهم بغير علم، فلم يأذن الله بفتحها حينئذ. ولو تميزوا عن الكفار لعذب الله الكفار عذابا موجعا.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "These believers were hiding their faith because they feared for themselves. Ibn Kathir adds that the delay was so that the believers could be brought out safely from among them, and so that many of the others would return to Islam.",
+   "ar": "كان هؤلاء المؤمنون يكتمون إيمانهم خوفا على أنفسهم. ويضيف ابن كثير أن التأخير كان ليخلص المؤمنون من بينهم، وليرجع كثير من الآخرين إلى الإسلام.",
+   "src": [
+    "N2",
+    "K3"
+   ]
+  },
+  "reflection": {
+   "en": "Who might be affected by a decision of yours without your noticing it?",
+   "ar": "من الذي قد يتأثر بقرار من قراراتك دون أن تنتبه؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 8,
+    "en": "held back, kept from going on",
+    "ar": "معكوفا: محبوسا",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 11,
+    "en": "its place of sacrifice",
+    "ar": "محله: مكان ذبحه",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 23,
+    "en": "harm, here guilt and compensation owed",
+    "ar": "معرة: مكروه، والمراد هنا إثم وغرامة",
+    "src": [
+     "S2",
+     "K3"
+    ]
+   },
+   {
+    "w": 33,
+    "en": "they were distinct, separate from one another",
+    "ar": "تزيلوا: تميز بعضهم عن بعض",
+    "src": [
+     "M1",
+     "K4"
+    ]
+   }
+  ]
+ },
+ "26": {
+  "theme": {
+   "en": "The disbelievers filled their hearts with the pride of ignorance. Allah sent His calm on His Messenger and the believers, and made them hold to the word of taqwa, for most commentators 'La ilaha illa Allah'. They were more entitled to it than others and worthy of it.",
+   "ar": "ملأ الكفار قلوبهم بأنفة الجاهلية. فأنزل الله طمأنينته على رسوله والمؤمنين، وألزمهم كلمة التقوى، وهي عند أكثر المفسرين «لا إله إلا الله». وكانوا أولى بها من غيرهم وأهلا لها.",
+   "src": [
+    "M1",
+    "M2",
+    "B3"
+   ]
+  },
+  "note": {
+   "en": "This pride showed at Hudaybiyah. They refused to have the basmalah and the words \"Muhammad the Messenger of Allah\" written in the treaty, and refused to let the Muslims enter that year, so that people would not say they had entered Makkah by force.",
+   "ar": "ظهرت هذه الأنفة في الحديبية: فقد أبوا أن تكتب البسملة وعبارة «محمد رسول الله» في الصلح، وأنفوا من دخول المسلمين في تلك السنة، لئلا يقول الناس إنهم دخلوا مكة قاهرين لقريش.",
+   "src": [
+    "N1",
+    "S1"
+   ]
+  },
+  "action": {
+   "en": "Say \"La ilaha illa Allah\" slowly, with your mind on what it means.",
+   "ar": "قل «لا إله إلا الله» على مهل، وقلبك حاضر مع معناها.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 6,
+    "en": "pride mixed with anger",
+    "ar": "الحمية: الأنفة والغضب",
+    "src": [
+     "B1",
+     "M1"
+    ]
+   },
+   {
+    "w": 22,
+    "en": "and worthy of it",
+    "ar": "وأهلها: والمستحقين لها",
+    "src": [
+     "M2",
+     "S3"
+    ]
+   }
+  ]
+ },
+ "27": {
+  "theme": {
+   "en": "Allah made true the dream He showed His Messenger: he and his Companions would enter the Sacred Mosque safely, some with shaved heads, some with trimmed hair. Allah knew what they did not, and before that He granted a near victory, the treaty and then Khaybar.",
+   "ar": "صدق الله رسوله الرؤيا التي أراه إياها: أنه سيدخل هو وأصحابه المسجد الحرام آمنين، منهم من حلق رأسه ومنهم من قصر شعره. وعلم الله ما لم يعلموه، فجعل قبل ذلك نصرا قريبا، وهو الصلح ثم فتح خيبر.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "The Companions had rejoiced at the dream and thought they would enter Makkah that same year, so it was hard for them to turn back. Al-Sa'di explains that the dream had to come true, and that its delay takes nothing away from it.",
+   "ar": "كان الصحابة قد فرحوا بالرؤيا وظنوا أنهم سيدخلون مكة في عامهم ذلك، فشق عليهم الرجوع. ويوضح السعدي أنه لا بد من وقوع الرؤيا وصدقها، ولا يقدح في ذلك تأخرها.",
+   "src": [
+    "B1",
+    "S3"
+   ]
+  },
+  "reflection": {
+   "en": "Which hope of yours was fulfilled later than you had expected?",
+   "ar": "أي أمل من آمالك تحقق بعد وقت أطول مما توقعت؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "the dream, what is seen in sleep",
+    "ar": "الرؤيا: ما يرى في المنام",
+    "src": [
+     "M1",
+     "E1"
+    ]
+   },
+   {
+    "w": 12,
+    "en": "safe, without fear",
+    "ar": "آمنين: لا خوف عليهم",
+    "src": [
+     "N1",
+     "T1"
+    ]
+   },
+   {
+    "w": 15,
+    "en": "and trimming their hair",
+    "ar": "ومقصرين: وآخذين من شعرهم دون حلقه",
+    "src": [
+     "E2",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "28": {
+  "theme": {
+   "en": "Allah sent His Messenger Muhammad with clear guidance and the religion of truth, Islam, to raise it above all other religions. Allah is enough as a witness to this.",
+   "ar": "أرسل الله رسوله محمدا بالبيان الواضح ودين الحق، وهو الإسلام، ليعليه على الأديان كلها. وكفى بالله شاهدا على ذلك.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir explains guidance as useful knowledge and the religion of truth as good deeds, because the law of Islam is made up of two things: knowledge and action.",
+   "ar": "يفسر ابن كثير الهدى بالعلم النافع، ودين الحق بالعمل الصالح، لأن الشريعة تشتمل على شيئين: علم وعمل.",
+   "src": [
+    "K1"
+   ]
+  },
+  "action": {
+   "en": "Learn one useful thing about your religion and put it into practice the same day.",
+   "ar": "تعلم أمرا نافعا من دينك، واعمل به في اليوم نفسه.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "with the guidance, the clear explanation",
+    "ar": "بالهدى: بالبيان الواضح",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "to raise it above",
+    "ar": "ليظهره: ليعليه",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 11,
+    "en": "and is enough",
+    "ar": "وكفى: وحسبك",
+    "src": [
+     "N1",
+     "T5"
+    ]
+   }
+  ]
+ },
+ "29": {
+  "theme": {
+   "en": "Muhammad is Allah's Messenger. His Companions are firm against disbelievers who fight them, merciful among themselves. They bow and prostrate, seeking Allah's grace and pleasure, with the mark of prostration on their faces. Allah promises those of them who believe and do good forgiveness and a great reward.",
+   "ar": "محمد رسول الله، وأصحابه أشداء على الكفار المحاربين، متراحمون فيما بينهم. يركعون ويسجدون طالبين فضل الله ورضاه، وتظهر علامة السجود على وجوههم. وقد وعد الله من آمن منهم وعمل صالحا مغفرة وأجرا عظيما.",
+   "src": [
+    "M1",
+    "M2",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "The Gospel described them as a crop that puts out its shoots, grows strong and thick, and stands on its stalks, delighting those who sowed it. The Companions were like this in how they helped one another, and their strength enrages the disbelievers.",
+   "ar": "وصفهم الإنجيل بأنهم كزرع أخرج فروعه الصغيرة، ثم قوي وغلظ وقام على سيقانه، فأعجب من زرعه. وهكذا كانوا في تعاونهم، وقوتهم تغيظ الكفار.",
+   "src": [
+    "M2",
+    "N2"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir compares this to the description {{ayah:5:54:11-19}}.",
+   "ar": "يقارن ابن كثير هذا بالوصف في قوله تعالى: {{ayah:5:54:11-19}}.",
+   "src": [
+    "K1"
+   ]
+  },
+  "action": {
+   "en": "Show mercy to a fellow Muslim in a small way: a visit, a kind word or a helping hand.",
+   "ar": "أظهر رحمتك بأخ لك في الإسلام بشيء يسير: زيارة أو كلمة طيبة أو مساعدة.",
+   "from": "theme"
+  },
+  "prayer": {
+   "en": "As you bow and prostrate, seek Allah's grace and His pleasure.",
+   "ar": "وأنت تركع وتسجد، اطلب فضل الله ورضاه.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 18,
+    "en": "their mark, their sign",
+    "ar": "سيماهم: علامتهم",
+    "src": [
+     "M1",
+     "T8"
+    ]
+   },
+   {
+    "w": 33,
+    "en": "its shoots",
+    "ar": "شطأه: فروعه الصغيرة",
+    "src": [
+     "M2",
+     "N2"
+    ]
+   },
+   {
+    "w": 34,
+    "en": "and strengthened it",
+    "ar": "فآزره: فشده وقواه",
+    "src": [
+     "N2",
+     "M2"
+    ]
+   }
+  ]
+ }
+}

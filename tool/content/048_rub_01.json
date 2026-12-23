@@ -1,0 +1,791 @@
+{
+ "1": {
+  "theme": {
+   "en": "Allah tells His Messenger that He has given him a clear victory. Most commentators say it is the Treaty of Hudaybiyah, through which people felt safe from one another, the call to Allah's religion spread, and people entered it in crowds.",
+   "ar": "يخبر الله رسوله بأنه منحه نصرا ظاهرا. والأكثرون على أنه صلح الحديبية، فبه أمن الناس بعضهم بعضا، واتسعت الدعوة إلى دين الله، ودخله الناس جماعات كثيرة.",
+   "src": [
+    "B7",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi explains the word: it means opening what is closed, and peace with the idolaters had been out of reach until Allah opened the way to it. He also reports other views, that this victory is the conquest of Makkah or of Khaybar.",
+   "ar": "يوضح البغوي أصل الكلمة: فالفتح فتح المنغلق، وكان الصلح مع المشركين متعذرا حتى فتحه الله. وينقل أيضا قولين آخرين: أن المراد فتح مكة، أو فتح خيبر.",
+   "src": [
+    "B6",
+    "B8"
+   ]
+  },
+  "reflection": {
+   "en": "When did an agreement open a door for you that an argument had kept closed?",
+   "ar": "متى فتح لك الاتفاق بابا كان الخلاف قد أغلقه؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "an opening, a victory",
+    "ar": "فتحا: ضد الإغلاق، والمراد هنا نصر",
+    "src": [
+     "B8",
+     "E1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "clear, plain to see",
+    "ar": "مبينا: ظاهرا جليا",
+    "src": [
+     "N1",
+     "S4"
+    ]
+   }
+  ]
+ },
+ "2": {
+  "theme": {
+   "en": "Through this victory Allah forgives His Messenger his sins, those before it and those after it, completes His favour on him by supporting his religion, and guides him to a straight path, the path of Islam.",
+   "ar": "بهذا الفتح يغفر الله لرسوله ذنوبه، ما كان منها قبله وما كان بعده، ويكمل نعمته عليه بنصر دينه، ويهديه إلى طريق لا اعوجاج فيه، وهو طريق الإسلام.",
+   "src": [
+    "M1",
+    "E1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir says this forgiveness is special to the Prophet, peace be upon him, and shared by no one else. It is a great honour for him, and in all his affairs he was obedient, good and upright to a degree no other human reached.",
+   "ar": "يذكر ابن كثير أن هذه المغفرة من خصائص النبي صلى الله عليه وسلم التي لا يشاركه فيها غيره. وفيها تشريف عظيم له، وقد كان في جميع أموره على طاعة وبر واستقامة لم يبلغها بشر سواه.",
+   "src": [
+    "K1"
+   ]
+  },
+  "action": {
+   "en": "Read a short, reliable account of what happened at Hudaybiyah.",
+   "ar": "اقرأ عرضا قصيرا موثوقا لما جرى في الحديبية.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 9,
+    "en": "and He completes",
+    "ar": "ويتم: ويكمل",
+    "src": [
+     "M1",
+     "E1"
+    ]
+   },
+   {
+    "w": 13,
+    "en": "a path, a road",
+    "ar": "صراطا: طريقا",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 14,
+    "en": "straight, without any crookedness",
+    "ar": "مستقيما: لا اعوجاج فيه",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "3": {
+  "theme": {
+   "en": "Allah will help His Messenger against his enemies with a mighty help that no one can overcome or push back.",
+   "ar": "ينصر الله رسوله على أعدائه نصرا قويا لا يغلبه أحد ولا يدفعه دافع.",
+   "src": [
+    "M1",
+    "T2"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir says that this help is in this world and the next, and that Allah raises His Messenger and helps him because he humbly submits to Allah's command.",
+   "ar": "يذكر ابن كثير أن هذا النصر في الدنيا والآخرة، وأن الله يرفع رسوله وينصره بسبب خضوعه لأمره.",
+   "src": [
+    "K1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "and He helps you",
+    "ar": "وينصرك: ويعينك على عدوك",
+    "src": [
+     "M1",
+     "E1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "mighty, here a help that nothing defeats",
+    "ar": "عزيزا: قويا، والمراد هنا نصر لا يغلب",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   }
+  ]
+ },
+ "4": {
+  "theme": {
+   "en": "On the day of Hudaybiyah Allah sent firmness and calm into the hearts of the believers, so that they would grow in faith on top of their faith. The forces of the heavens and the earth are His alone, and He is Knowing and Wise.",
+   "ar": "أنزل الله يوم الحديبية الثبات والطمأنينة في قلوب المؤمنين، ليزيد إيمانهم على ما كان عندهم منه. وله وحده جنود السماوات والأرض، وهو عليم حكيم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di describes what the Companions faced: the treaty had terms that on the surface seemed to slight them and lower their standing, which people can hardly bear. When they were patient and accepted them, their faith increased.",
+   "ar": "يصف السعدي ما واجهه الصحابة: ففي الصلح شروط ظاهرها الانتقاص منهم والحط من قدرهم، ولا تكاد النفوس تصبر على مثلها. فلما صبروا عليها ووطنوا أنفسهم لها زاد إيمانهم.",
+   "src": [
+    "S3"
+   ]
+  },
+  "reflection": {
+   "en": "What helps your heart settle when things do not turn out as you had hoped?",
+   "ar": "ما الذي يعينك على هدوء القلب حين لا تأتي الأمور كما رجوت؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "the calm, the tranquillity and composure",
+    "ar": "السكينة: الطمأنينة والوقار",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 18,
+    "en": "All-Wise in what He ordains and does",
+    "ar": "حكيم: ذو حكمة في تدبيره وصنعه",
+    "src": [
+     "M1",
+     "N3"
+    ]
+   }
+  ]
+ },
+ "5": {
+  "theme": {
+   "en": "Allah will admit the believing men and women to gardens with rivers flowing beneath, where they stay forever. He wipes away their bad deeds and does not hold them to account for them. With Allah that is a great success.",
+   "ar": "يدخل الله المؤمنين والمؤمنات جنات تجري الأنهار من تحتها، يقيمون فيها أبدا. ويمحو عنهم سيئاتهم فلا يؤاخذهم بها. وذلك فوز عظيم عند الله.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "It is reported from Anas that when the forgiveness granted to the Prophet was revealed, the Companions congratulated him and asked what there was for them. Then this verse came down.",
+   "ar": "روي عن أنس أنه لما نزلت الآية في المغفرة للنبي صلى الله عليه وسلم، هنأه الصحابة وسألوا عما لهم هم. فنزلت هذه الآية.",
+   "src": [
+    "B1",
+    "K1",
+    "K2"
+   ]
+  },
+  "prayer": {
+   "en": "In your duaa, ask Allah for Paradise and forgiveness for yourself and for all believing men and women.",
+   "ar": "اسأل الله في دعائك الجنة والمغفرة لنفسك ولجميع المؤمنين والمؤمنات.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 8,
+    "en": "staying forever",
+    "ar": "خالدين: ماكثين أبدا",
+    "src": [
+     "N1",
+     "K2"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "and He wipes away",
+    "ar": "ويكفر: ويمحو",
+    "src": [
+     "M1",
+     "E1"
+    ]
+   },
+   {
+    "w": 17,
+    "en": "a success, winning what one hoped for",
+    "ar": "فوزا: ظفرا بالمطلوب",
+    "src": [
+     "N1",
+     "T3"
+    ]
+   }
+  ]
+ },
+ "6": {
+  "theme": {
+   "en": "Allah punishes the hypocrites and the idolaters, men and women, who thought ill of Him, that He would not support His religion. The turn of punishment is upon them. Allah is angry with them, has driven them from His mercy and prepared Hell for them, an evil destination.",
+   "ar": "يعذب الله المنافقين والمشركين، رجالا ونساء، الذين ظنوا به ظنا سيئا، وهو أنه لا ينصر دينه. فعليهم تدور دائرة العذاب، وقد غضب الله عليهم وطردهم من رحمته وأعد لهم جهنم، وساءت منزلا يصيرون إليه.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi says these are the hypocrites in Madinah and the idolaters in Makkah. Ibn Kathir adds that they thought the Messenger and his Companions would be killed and disappear altogether.",
+   "ar": "يذكر البغوي أن المراد أهل النفاق بالمدينة وأهل الشرك بمكة. ويضيف ابن كثير أنهم ظنوا أن الرسول وأصحابه سيقتلون ويذهبون بالكلية.",
+   "src": [
+    "B1",
+    "K1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 10,
+    "en": "a turn, here punishment that comes round on them",
+    "ar": "دائرة: ما يدور على المرء، والمراد هنا العذاب",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 15,
+    "en": "and He drove them from His mercy",
+    "ar": "ولعنهم: وطردهم من رحمته",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 20,
+    "en": "a destination, a place one ends up in",
+    "ar": "مصيرا: مكانا يرجع إليه",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "7": {
+  "theme": {
+   "en": "The forces of the heavens and the earth belong to Allah, and He supports with them whichever of His servants He wills. He is Mighty and no one can overcome Him, and He is Wise in what He creates, decrees and arranges.",
+   "ar": "جنود السماوات والأرض ملك لله، يؤيد بها من عباده من شاء. وهو عزيز لا يغالبه أحد، حكيم في خلقه وتقديره وتدبيره.",
+   "src": [
+    "M1",
+    "E2"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains why this statement is repeated: so that people know that Allah is the One who gives honour and who humbles, and that He will help the soldiers who are His.",
+   "ar": "يبين السعدي سبب تكرار هذا الخبر: ليعلم العباد أن الله هو المعز المذل، وأنه سينصر جنوده المنسوبة إليه.",
+   "src": [
+    "S1"
+   ]
+  },
+  "similar": {
+   "en": "Al-Sa'di recalls here the words of Allah: {{ayah:37:173:0-3}}.",
+   "ar": "يستشهد السعدي هنا بقوله تعالى: {{ayah:37:173:0-3}}.",
+   "src": [
+    "S1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "forces, soldiers",
+    "ar": "جنود: قوات وعساكر",
+    "src": [
+     "T2",
+     "E1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "Mighty, whom no one overcomes",
+    "ar": "عزيز: لا يغلبه غالب",
+    "src": [
+     "M1",
+     "T3"
+    ]
+   }
+  ]
+ },
+ "8": {
+  "theme": {
+   "en": "Allah sent His Messenger as a witness over his community, as a bearer of good news to the believers who obey him, and as a warner to those who disbelieve and disobey.",
+   "ar": "أرسل الله رسوله شاهدا على أمته، ومبشرا للمؤمنين الذين يطيعونه، ومنذرا لمن كفر وعصى.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di adds that good news and warning are only complete when the deeds and qualities they concern are explained. So the Messenger is the one who makes clear good and evil, happiness and misery, truth and falsehood.",
+   "ar": "يضيف السعدي أن من تمام البشارة والنذارة بيان الأعمال والأخلاق التي يبشر بها وينذر. فالرسول هو المبين للخير والشر، والسعادة والشقاوة، والحق والباطل.",
+   "src": [
+    "S1"
+   ]
+  },
+  "action": {
+   "en": "Share with someone one piece of good news that the Quran gives to the believers.",
+   "ar": "أخبر أحدا ببشارة واحدة يبشر القرآن بها المؤمنين.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "a witness, one who gives testimony",
+    "ar": "شاهدا: من يدلي بالشهادة",
+    "src": [
+     "M1",
+     "E1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "and a bearer of good news",
+    "ar": "ومبشرا: وحاملا للخبر السار",
+    "src": [
+     "E1",
+     "M1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "and a warner",
+    "ar": "ونذيرا: ومخوفا من العاقبة",
+    "src": [
+     "M1",
+     "E2"
+    ]
+   }
+  ]
+ },
+ "9": {
+  "theme": {
+   "en": "The Messenger was sent so that people would believe in Allah and in him, and glorify Allah at the beginning and end of the day. The honour and reverence named here are explained as due to the Messenger; another explanation refers them to Allah.",
+   "ar": "أرسل الرسول ليؤمن الناس بالله وبه، ويسبحوا الله أول النهار وآخره. وفسر التعظيم والتوقير المذكوران هنا بأنهما للرسول، وفي تفسير آخر أنهما لله.",
+   "src": [
+    "M1",
+    "S1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di points out three rights in this verse. Faith is due to both Allah and His Messenger. Honour and reverence, as named here, are for the Messenger. Glorification, in prayer or outside it, is for Allah alone.",
+   "ar": "ينبه السعدي إلى 3 حقوق في هذه الآية: فالإيمان حق مشترك بين الله ورسوله، والتعزير والتوقير المذكوران هنا للرسول، والتسبيح في الصلاة أو غيرها مختص بالله.",
+   "src": [
+    "S2"
+   ]
+  },
+  "action": {
+   "en": "Set aside a minute in the morning and a minute in the evening to glorify Allah.",
+   "ar": "خصص دقيقة في الصباح ودقيقة في المساء لتسبيح الله.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "and honour him; also explained as: and support him",
+    "ar": "وتعزروه: وتعظموه، وفسر أيضا بمعنى: وتنصروه",
+    "src": [
+     "K1",
+     "B1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "and revere him",
+    "ar": "وتوقروه: وتجلوه وتحترموه",
+    "src": [
+     "K1",
+     "B1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "in the early part of the day",
+    "ar": "بكرة: أول النهار",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "and at the end of the day",
+    "ar": "وأصيلا: وآخر النهار",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   }
+  ]
+ },
+ "10": {
+  "theme": {
+   "en": "Those who pledged allegiance to the Messenger at Hudaybiyah were in fact pledging it to Allah. The hand of Allah is over their hands. Whoever breaks the pledge harms only himself, and whoever keeps his promise to Allah will receive a great reward, Paradise.",
+   "ar": "الذين بايعوا الرسول في الحديبية إنما بايعوا الله، ويد الله فوق أيديهم. فمن نقض بيعته عاد ضرر ذلك على نفسه، ومن وفى بعهده مع الله نال جزاء عظيما، وهو الجنة.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di says this is the pledge known as Bay'at ar-Ridwan. In it the Companions pledged to the Messenger that they would not flee and leave him, even if only a few of them remained.",
+   "ar": "يذكر السعدي أن هذه هي بيعة الرضوان، وفيها بايع الصحابة رسول الله صلى الله عليه وسلم على ألا يفروا عنه، ولو لم يبق منهم إلا القليل.",
+   "src": [
+    "S1"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir compares this to {{ayah:4:80:0-5}}.",
+   "ar": "يقارن ابن كثير هذا بقوله تعالى: {{ayah:4:80:0-5}}.",
+   "src": [
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "What helps you stay true to a commitment when it becomes harder than you expected?",
+   "ar": "ما الذي يعينك على الوفاء بالتزام صار أصعب مما توقعت؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 11,
+    "en": "broke a pledge",
+    "ar": "نكث: نقض العهد",
+    "src": [
+     "M1",
+     "B8"
+    ]
+   },
+   {
+    "w": 17,
+    "en": "kept fully, stayed true",
+    "ar": "أوفى: ثبت على العهد وأداه كاملا",
+    "src": [
+     "B8",
+     "S2"
+    ]
+   }
+  ]
+ },
+ "11": {
+  "theme": {
+   "en": "The desert Arabs who stayed behind in the year of Hudaybiyah will tell the Prophet that property and family kept them busy, and ask him to seek forgiveness for them. Their hearts do not mean it. No one can avail them against Allah, who knows their deeds.",
+   "ar": "سيقول الأعراب الذين تخلفوا عام الحديبية للنبي إن أموالهم وأهليهم شغلتهم، ويطلبون منه أن يستغفر لهم، وقلوبهم لا تقصد ذلك. ولا أحد يملك لهم من الله شيئا، وهو عليم بأعمالهم.",
+   "src": [
+    "M1",
+    "M2",
+    "B1"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi tells what happened. The Prophet set out for umrah and called on the people around Madinah to go with him, wary that Quraysh might fight him or bar him. He entered ihram and took sacrificial animals, so that people would know he did not want war.",
+   "ar": "يحكي البغوي ما جرى: أراد النبي صلى الله عليه وسلم العمرة، فدعا من حول المدينة إلى الخروج معه حذرا من أن تحاربه قريش أو تصده. وأحرم وساق الهدي ليعلم الناس أنه لا يريد حربا.",
+   "src": [
+    "B1"
+   ]
+  },
+  "action": {
+   "en": "When you need to decline an invitation or a request, give your real reason, kindly.",
+   "ar": "إذا احتجت إلى الاعتذار عن دعوة أو طلب، فاذكر سببك الحقيقي بلطف.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "those left behind, who stayed with their families",
+    "ar": "المخلفون: الذين بقوا في أهليهم ولم يخرجوا",
+    "src": [
+     "T1",
+     "K1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "the desert Arabs",
+    "ar": "الأعراب: أهل البادية من العرب",
+    "src": [
+     "B1",
+     "E1"
+    ]
+   },
+   {
+    "w": 36,
+    "en": "fully aware",
+    "ar": "خبير: لا يخفى عليه شيء",
+    "src": [
+     "M2",
+     "N2"
+    ]
+   }
+  ]
+ },
+ "12": {
+  "theme": {
+   "en": "The desert Arabs who stayed behind thought the Messenger and the believers would never return home. That was the real reason. Satan made this look good in their hearts, and they thought ill of Allah, that He would not help His Prophet. They were a ruined people.",
+   "ar": "ظن الأعراب المتخلفون أن الرسول والمؤمنين لن يعودوا أبدا، وهذا هو السبب الحقيقي لتخلفهم. وزين الشيطان ذلك في قلوبهم، وظنوا بالله ظنا سيئا، وهو أنه لن ينصر نبيه. وكانوا قوما هالكين.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi reports what they used to say: that Muhammad and his Companions would not return, so where would you go with them? Wait and see what becomes of them.",
+   "ar": "ينقل البغوي ما كانوا يقولونه: إن محمدا وأصحابه لن يرجعوا، فإلى أين تذهبون معهم؟ انتظروا ما يصير إليه أمرهم.",
+   "src": [
+    "B1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "returns",
+    "ar": "ينقلب: يرجع",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "and was made to look good",
+    "ar": "وزين: وأظهر في صورة حسنة",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 19,
+    "en": "ruined, lost",
+    "ar": "بورا: هلكى",
+    "src": [
+     "M1",
+     "B2"
+    ]
+   }
+  ]
+ },
+ "13": {
+  "theme": {
+   "en": "Whoever does not believe in Allah and His Messenger is a disbeliever, and Allah has prepared a blazing fire for the disbelievers.",
+   "ar": "من لم يؤمن بالله ورسوله فهو كافر، وقد أعد الله للكافرين نارا مشتعلة.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Tabari says these words are addressed to the hypocrites among those desert Arabs, and that they cover them and others alike. To believe, he explains, is to hold true what the Messenger told and to accept the truth he brought from his Lord.",
+   "ar": "يذكر الطبري أن الخطاب للمنافقين من أولئك الأعراب، وأن الحكم يشملهم ويشمل غيرهم. ويوضح أن الإيمان هو تصديق الرسول فيما أخبر به، والإقرار بما جاء به من الحق من عند ربه.",
+   "src": [
+    "T1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 6,
+    "en": "We have prepared",
+    "ar": "أعتدنا: أعددنا وهيأنا",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "a blazing fire",
+    "ar": "سعيرا: نارا موقدة",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   }
+  ]
+ },
+ "14": {
+  "theme": {
+   "en": "The dominion of the heavens and the earth is Allah's alone. He forgives whom He wills of His servants and, in His justice, punishes whom He wills. He is forgiving and merciful to those who turn to Him in repentance.",
+   "ar": "ملك السماوات والأرض لله وحده. يغفر لمن يشاء من عباده، ويعذب بعدله من يشاء. وهو غفور رحيم بمن تاب إليه.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Tabari sees here an encouragement to the desert Arabs who had stayed behind from the Messenger: hurry to repent of it and return to Allah's command, for Allah forgives those who repent.",
+   "ar": "يرى الطبري في هذا حثا للأعراب الذين تخلفوا عن رسول الله صلى الله عليه وسلم: أن يبادروا بالتوبة من تخلفهم ويعودوا إلى أمر الله، فإن الله يغفر للتائبين.",
+   "src": [
+    "T3",
+    "T4"
+   ]
+  },
+  "prayer": {
+   "en": "As you recite this, ask Allah for forgiveness with a hopeful heart.",
+   "ar": "وأنت تتلو هذه الآية، اسأل الله المغفرة بقلب يملؤه الرجاء.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "dominion, sovereignty",
+    "ar": "ملك: سلطان وتصرف",
+    "src": [
+     "T2",
+     "E1"
+    ]
+   },
+   {
+    "w": 12,
+    "en": "Most Forgiving",
+    "ar": "غفور: كثير المغفرة للذنوب",
+    "src": [
+     "S1",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "15": {
+  "theme": {
+   "en": "Those who stayed behind from Hudaybiyah will ask to join when the believers set out for the spoils of Khaybar, though Allah promised these to those present at Hudaybiyah. Refused, they will say: you envy us. In truth they understand only little of Allah's commands and prohibitions.",
+   "ar": "سيطلب المتخلفون عن الحديبية مرافقة المؤمنين إذا انطلقوا إلى غنائم خيبر، مع أن الله وعد بها من شهد الحديبية. فإذا منعوا قالوا: أنتم تحسدوننا. والحق أنهم لا يفهمون من أوامر الله ونواهيه إلا قليلا.",
+   "src": [
+    "M1",
+    "M2",
+    "M3"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir says the refusal was a punishment of the same kind as their sin: they had stayed away when it was time to face the enemy and be patient, and then asked to come along for the spoils.",
+   "ar": "يذكر ابن كثير أن منعهم كان عقوبة من جنس ذنبهم: فقد تخلفوا وقت مواجهة الأعداء والصبر، ثم سألوا أن يخرجوا إلى المغنم.",
+   "src": [
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "Which good work would you gladly join even if you gained nothing from it?",
+   "ar": "أي عمل صالح يسعدك أن تشارك فيه ولو لم تكسب منه شيئا؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 5,
+    "en": "spoils of war",
+    "ar": "مغانم: غنائم الحرب",
+    "src": [
+     "M1",
+     "E1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "let us, leave us",
+    "ar": "ذرونا: اتركونا",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 28,
+    "en": "understand",
+    "ar": "يفقهون: يفهمون",
+    "src": [
+     "S3",
+     "E5"
+    ]
+   }
+  ]
+ },
+ "16": {
+  "theme": {
+   "en": "The desert Arabs who stayed behind are told: you will be called to fight a mighty people, unless they accept Islam without a fight. If you obey, Allah gives you a good reward. If you turn away as before, He punishes you painfully.",
+   "ar": "يقال للأعراب المتخلفين: ستدعون إلى قتال قوم ذوي بأس شديد، إلا أن يدخلوا في الإسلام من غير قتال. فإن أطعتم أعطاكم الله أجرا حسنا، وإن أعرضتم كما فعلتم من قبل عذبكم عذابا موجعا.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Commentators differ about who this mighty people was. Among the views reported are Hawazin, Thaqif, Banu Hanifah, the Persians and the Byzantines. Al-Tabari's choice was to leave them unnamed.",
+   "ar": "اختلف المفسرون في هؤلاء القوم. ومما نقل من الأقوال: هوازن، وثقيف، وبنو حنيفة، وفارس، والروم. واختار الطبري عدم تعيينهم.",
+   "src": [
+    "K1",
+    "K2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 8,
+    "en": "might, strength in fighting",
+    "ar": "بأس: قوة في القتال",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 20,
+    "en": "you turn away",
+    "ar": "تتولوا: تعرضوا",
+    "src": [
+     "B6",
+     "E4"
+    ]
+   }
+  ]
+ },
+ "17": {
+  "theme": {
+   "en": "There is no sin on the blind, the lame or the sick if they stay behind from fighting, since they are not able to go. Allah admits those who obey Him and His Messenger to gardens with rivers beneath, and punishes painfully those who turn away.",
+   "ar": "لا إثم على الأعمى ولا الأعرج ولا المريض إذا تخلفوا عن القتال، لأنهم لا يستطيعونه. ومن أطاع الله ورسوله أدخله جنات تجري الأنهار من تحتها، ومن أعرض عذبه عذابا موجعا.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir notes two kinds of excuse here. Some are lasting, like blindness and permanent lameness. Others pass, like an illness that lasts some days, and the sick person is counted with the excused until he recovers.",
+   "ar": "ينبه ابن كثير إلى نوعين من الأعذار هنا: عذر لازم كالعمى والعرج المستمر، وعذر عارض كمرض يبقى أياما ثم يزول، فالمريض ملحق بأصحاب الأعذار حتى يبرأ.",
+   "src": [
+    "K1",
+    "K2"
+   ]
+  },
+  "action": {
+   "en": "Make it easier for someone who is ill or has a disability to take part in something they enjoy.",
+   "ar": "يسر لمريض أو لشخص ذي إعاقة أن يشارك في شيء يحبه.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "sin, blame",
+    "ar": "حرج: إثم",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 23,
+    "en": "turns away",
+    "ar": "يتول: يعرض",
+    "src": [
+     "M1",
+     "E2"
+    ]
+   }
+  ]
+ }
+}

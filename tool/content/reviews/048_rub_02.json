@@ -1,0 +1,294 @@
+{
+ "18.theme.15b85c83b2befe50": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "18.note.-48a699c682538963": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "18.reflection.-2292fbed01c3e83b": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "18.vocab6.1580b980ce36fe6f": {
+  "verdict": "partly",
+  "id": "T2",
+  "why": "The Arabic says \"they pledge to you obedience and support\", which is not in E1 or T2 (T2: a pledge to fight Quraysh and not to flee) and is missing from the English. EN: \"they pledge allegiance to you\" AR: \"يبايعونك: يعاهدونك ويعطونك البيعة\""
+ },
+ "18.vocab16.6801b89d7fe7b2c6": {
+  "verdict": "supported",
+  "id": "E4"
+ },
+ "19.theme.-6bc85eec6b899f9": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "19.note.685ef7739030f36d": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "19.vocab5.-4599d0cb09660db8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "20.theme.1651cbbee928370b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "20.note.-34457e35e17b66ee": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "20.reflection.526add31abddd3ec": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "20.similar.4eb187b4a6f81c1a": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "20.vocab8.1ed9cfe24ce23d7f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "20.vocab13.-36894b914061ee93": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "21.theme.2cf496b19b79db84": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "21.note.-279895ee2d9447bb": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "21.reflection.207602b5fb43929d": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "21.vocab0.53d22be32fab43de": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "21.vocab5.-65f087217a1de977": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "21.vocab13.-f459128a8078adb": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "22.theme.-20dbf747217db995": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "22.note.-34ab673250bded13": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "22.vocab5.-cbd8ac359bc6880": {
+  "verdict": "supported",
+  "id": "E2"
+ },
+ "22.vocab9.-54893d0325bbf903": {
+  "verdict": "supported",
+  "id": "E3"
+ },
+ "23.theme.5e60f88b0461505b": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "23.note.-263d892e2bab8f1b": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "23.vocab0.37f18fafefb48f3a": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "23.vocab4.-7052fb3cf7bcd5dc": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "23.vocab11.-13e328fdcb08a0b7": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "24.theme.-5fa006f069a5e5bc": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "24.note.-4f48e8bf89ce1d80": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "24.action.-7ae0b69cf6ec9f29": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "24.vocab2.27a771a3a8f2621a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "24.vocab12.-7b0db6584387c459": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "25.theme.404a894dd617fb09": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "25.note.-70db860384a4e57a": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "25.reflection.4387f03513e7a956": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "25.vocab8.-5accb851751804ec": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "25.vocab11.-406fbd6aa373100c": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "25.vocab23.5f8b211ff180fefa": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "25.vocab33.-7f1ada0da83a609b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "26.theme.77860828b6b15199": {
+  "verdict": "partly",
+  "id": "B3",
+  "why": "The last sentence (they were more entitled to it and worthy of it) is not in M1 or B3; it is in M2, which is not cited. The English \"most entitled\" should also be \"more entitled than others\", as in the Arabic and M2. EN: \"The disbelievers filled their hearts with the pride of ignorance. Allah sent His calm on His Messenger and the believers, and made them hold to the word of taqwa, for most commentators 'La ilaha illa Allah'. They were more entitled to it than others and worthy of it.\" AR: \"ملأ الكفار قلوبهم بأنفة الجاهلية. فأنزل الله طمأنينته على رسوله والمؤمنين، وألزمهم كلمة التقوى، وهي عند أكثر المفسرين «لا إله إلا الله». وكانوا أولى بها من غيرهم وأهلا لها.\" SRC: M1,M2,B3"
+ },
+ "26.note.-28e85237784eb55e": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "26.action.-78f95dcce9a810ce": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "26.vocab6.0-1b3bddbfd412fe": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "26.vocab22.5bbe683426ac2819": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "27.theme.-5f65c7f81de778d6": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "27.note.-5893c8eb7e52ac13": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "27.reflection.-55c8fa9a903cca90": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "27.vocab4.1671760018266088": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "27.vocab12.-3ba507b2438ee5c3": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "27.vocab15.-61d398909c1507b3": {
+  "verdict": "supported",
+  "id": "E2"
+ },
+ "28.theme.7b432a490e4024ba": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "28.note.-585bc270002ee729": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "28.action.2f113b3ca07d5a53": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "28.vocab4.-24464a64f2e02844": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "28.vocab7.7d52b5bd1bd0456b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "28.vocab11.-2573ddefcd2cc523": {
+  "verdict": "supported",
+  "id": "T5"
+ },
+ "29.theme.-7e0a01e6a7b04332": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The promise of forgiveness and reward is in M2, not in the cited M1 or N1, and M2 ties it to those who believed and did righteous deeds, a condition the card drops. EN: \"Muhammad is Allah's Messenger. His Companions are firm against disbelievers who fight them and merciful to each other. They bow and prostrate, seeking Allah's grace and pleasure, its mark on their faces. Allah promises those of them who believe and do good forgiveness and a great reward.\" AR: \"محمد رسول الله، وأصحابه أشداء على الكفار المحاربين، متراحمون فيما بينهم. يركعون ويسجدون طالبين فضل الله ورضاه، ويظهر أثر ذلك على وجوههم. وقد وعد الله من آمن منهم وعمل صالحا مغفرة وأجرا عظيما.\" SRC: M1,M2,N1"
+ },
+ "29.note.047b6d54e9238c63": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "29.action.-5618c1be73e60b75": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "29.prayer.4b3c49280b712a4a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "29.similar.-5d970665f93378ef": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "29.vocab18.-7da7883403951eed": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "29.vocab33.4c37393b72b3e6ae": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "29.vocab34.3dc3d198c34a4691": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "18.vocab6.-7612bf485c1230eb": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "25.theme.16bccf6df4346488": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "26.theme.2fa0e72e3b9b0eef": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "29.theme.508e31448b18ca67": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "In English \"its mark\" has no clear referent: it reads as the mark of Allah's grace and pleasure. The Arabic \"أثر ذلك\" is also vague (bowing, prostrating or seeking). M1 and N1 tie the mark to prostration. EN: \"Muhammad is Allah's Messenger. His Companions are firm against disbelievers who fight them, merciful among themselves. They bow and prostrate, seeking Allah's grace and pleasure, with the mark of prostration on their faces. Allah promises those of them who believe and do good forgiveness and a great reward.\" AR: \"محمد رسول الله، وأصحابه أشداء على الكفار المحاربين، متراحمون فيما بينهم. يركعون ويسجدون طالبين فضل الله ورضاه، وتظهر علامة السجود على وجوههم. وقد وعد الله من آمن منهم وعمل صالحا مغفرة وأجرا عظيما.\""
+ },
+ "29.note.-474f1eb9830dfffb": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "29.theme.-3f51d804615e0e1f": {
+  "verdict": "supported",
+  "id": "M1"
+ }
+}
