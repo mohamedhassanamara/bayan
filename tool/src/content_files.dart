@@ -69,7 +69,7 @@ class QuranFacts {
       if (a > 0 && _negations.contains(bareLetters(w[a - 1]))) return '${m[0]} starts after "${w[a - 1]}"';
       if (_negations.contains(bareLetters(w[b]))) return '${m[0]} ends on "${w[b]}"';
     }
-    return text.replaceAll(placeholder, '').contains(RegExp(r'\{\{|\}\}')) ? 'malformed {{ }}' : null;
+    return text.replaceAll(placeholder, '').contains(RegExp('[{}]')) ? 'malformed { }' : null;
   }
 }
 

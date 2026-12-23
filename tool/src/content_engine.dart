@@ -87,7 +87,7 @@ class Unit {
         draft.putIfAbsent('$a', () => <String, dynamic>{});
         continue;
       }
-      final p = line.replaceAllMapped(RegExp(r'\{(\d+:\d+:\d+-\d+)\}'), (m) => '{{ayah:${m[1]}}}').split('|').map((x) => x.trim()).toList();
+      final p = line.replaceAllMapped(RegExp(r'\{(?:S:)?(\d+:\d+:\d+-\d+)\}'), (m) => '{{ayah:${m[1]}}}').split('|').map((x) => x.trim()).toList();
       final head = p[0].split(RegExp(r'[\s,]+')).where((x) => x.isNotEmpty).toList(), f = head[0];
       if (a == null) {
         bad.add('line ${i + 1}: no @ayah before it');
