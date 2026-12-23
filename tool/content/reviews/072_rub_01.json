@@ -746,5 +746,9 @@
  "28.theme.-444b69fc4a673948": {
   "verdict": "supported",
   "id": "M1"
+ },
+ "26.similar.-41ac6a628e567ccc": {
+  "verdict": "supported",
+  "id": "K1"
  }
 }
