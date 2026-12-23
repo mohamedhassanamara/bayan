@@ -1,0 +1,404 @@
+{
+ "1.theme.6ac1bb7ff131a385": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "In unvowelled Arabic \"ولا تخرج المطلقات\" is naturally read as \"do not go out\", which repeats the next clause and loses the ban on husbands turning them out that the English and N1 state. EN: \"Divorce, when intended, is issued in a time of purity without intimacy, or in a clear pregnancy, and the waiting period is counted. Until it ends, divorced wives are not turned out and do not leave, except for clear indecency. Whoever crosses Allah's limits wrongs himself.\" AR: \"من أراد الطلاق فليطلق في طهر لا جماع فيه أو في حمل ظاهر، وتحفظ العدة. ولا يجوز إخراج المطلقات من بيوتهن ولا خروجهن منها حتى تنتهي، إلا إذا أتين بفاحشة ظاهرة. ومن يتجاوز ما حده الله يظلم نفسه.\""
+ },
+ "1.note.785b140a80dc1772": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "1.reflection.0c3fc521ba38b6a4": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "1.vocab6.-58e9fc5c306f4344": {
+  "verdict": "partly",
+  "id": "S3",
+  "why": "The Arabic adds \"time\" (لوقت عدتهن), which the English lacks and which can be read as divorcing during the waiting period; S3 explains it as لأجل عدتهن. EN: \"for their waiting period\" AR: \"لعدتهن: لأجل عدتهن\" SRC: S3"
+ },
+ "1.vocab7.-4fce4f9503da97ec": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "1.vocab21.-518892e00c00e3c2": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "1.vocab24.1789d7428289d968": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "2.theme.3a080e3fe70b1782": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "2.note.1fd629d0fa9c2a13": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "2.reflection.0b946641d3bbb14f": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "2.action.-30ce4cfeb9453295": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "2.similar.239acb41843d6a28": {
+  "verdict": "supported",
+  "id": "B6"
+ },
+ "2.vocab2.265d374c5c251bde": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "2.vocab3.-5086f48ba9812baf": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "2.vocab29.5c56c1f9566defe8": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "3.theme.-1c822f78c6aea334": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "3.note.-705201975c3a1182": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "3.reflection.-1f72555cd40c9a8e": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "3.action.7512540a2fd4cbfb": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "3.vocab4.-630c23a72aff5c51": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "3.vocab6.2362d7cb20be9a8c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "3.vocab10.731de9f164bf4656": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "3.vocab20.-a828344063b8da8": {
+  "verdict": "supported",
+  "id": "N4"
+ },
+ "4.theme.3754c7d47f9fcb3d": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "4.note.-3f3307e953eff3f4": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "4.reflection.6fa2687930489787": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "4.action.-ed317889332b156": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "4.similar.14403ac58b8c97d3": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "4.vocab1.-1a269d65e3608360": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "4.vocab7.57754e50300b95f5": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "4.vocab16.-3c5c2cb04767c201": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "4.vocab27.-1bdb9f0e66ab1010": {
+  "verdict": "supported",
+  "id": "S4"
+ },
+ "5.theme.-718ab10149d0b21f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "5.note.74c803c7b43fae28": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "5.reflection.0d80eff9f5acb0cf": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "5.prayer.6387fad38b4db109": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "5.vocab1.-128596b58859cc1c": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "5.vocab8.-6675566cd5f71736": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "5.vocab11.72ccf2cf33db7c03": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "6.theme.-577ea9bc3df69ddb": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "6.note.-14f70e96407a788b": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "6.reflection.-6cba56fe01c3f3fb": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "6.action.-5f2d80a5dbecd6cc": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "6.vocab5.04d8d2604ae75a88": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "6.vocab7.-6cc9eb06f8f926dc": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "6.vocab23.-5c7078698f508e4c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "6.vocab28.-32807b12dfbc8436": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "7.theme.7643728a7628c1b8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "7.note.-5c92c01a4e4e423c": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "7.reflection.-52bbbe204779bd66": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "7.action.-4a950cdc798c2ba3": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "7.similar.-1c834dbc41cd6880": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "7.vocab2.3ac36af822141925": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "7.vocab6.-4fdf4b6b6f556642": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "7.vocab23.332e3a6219cf74dc": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "8.theme.-447070d74f3de0a3": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "8.note.-19a10fba5ce13173": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "8.reflection.-466a51eca6efce76": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "8.vocab3.-2974c607987a5513": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "8.vocab10.404f7d03771dd640": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "8.vocab13.-3a53f84f77b02187": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "9.theme.-5b7519154a08e449": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "9.note.-702b9c103e3557e0": {
+  "verdict": "supported",
+  "id": "T12"
+ },
+ "9.reflection.-1cb4dd688d66fdc6": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "9.action.-6d86ca7a35e1a7fa": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "9.vocab1.-7cd6f31abf105d8": {
+  "verdict": "supported",
+  "id": "T6"
+ },
+ "9.vocab4.5efb0968b9017a99": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "9.vocab6.2eb70730f311c082": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "10.theme.-9cf8ef8962c6f24": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "10.note.-c23348bcab92af6": {
+  "verdict": "supported",
+  "id": "T9"
+ },
+ "10.reflection.-221463b6990dbf5b": {
+  "verdict": "misleading",
+  "id": "",
+  "why": "The Arabic \"ما أكثر ما يذكرك بالله\" reads as an exclamation (how many things remind you), not as the English question. EN: \"What reminds you of Allah most on a busy day?\" AR: \"أي شيء يذكرك بالله أكثر من غيره في يوم مزدحم؟\""
+ },
+ "10.action.-773bd0618ea5788d": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "10.similar.3553cc7d5ba50fd0": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "10.vocab0.4eac17b3520b4d0c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "10.vocab8.-3a44e4d57dd4ca20": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "10.vocab15.-3bb67ea7c24ef529": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "11.theme.-1f735f552e23056e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "11.note.28942bb442c90a97": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "11.reflection.208817a3505fd4ee": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "11.prayer.16507d133f664cbd": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "11.similar.2a02ffc6855e1518": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "11.vocab5.105de9c259d3b08c": {
+  "verdict": "partly",
+  "id": "K2",
+  "why": "The printed word (with kasra) means making clear. The English gives both senses, the Arabic only \"clear\"; N3 has موضحات. EN: \"making clear; clear in themselves\" AR: \"مبينات: موضحات للحق، لا لبس فيها\" SRC: N3,M1"
+ },
+ "11.vocab12.-27c4a0f71f8a1073": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "11.vocab26.3e4e78c9d0359996": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "12.theme.570bad4cafa05b70": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "12.note.2a1b9e5f64ffd600": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "12.reflection.57c99a31548f890c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "12.action.5c14c4f699e5cba8": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "12.similar.0a2b1fa59c2fde79": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "12.vocab8.75398da28785748a": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "12.vocab17.-3c30030c9666d5b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "12.vocab21.4ea17d389c261a5c": {
+  "verdict": "supported",
+  "id": "B4"
+ },
+ "1.theme.28af8d24c12f2d29": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "Strength differs: Arabic says it is not permissible (N1: لا يجوز) to turn them out or for them to leave, while English only describes (\"are not turned out and do not leave\") and does not say from where (their homes). EN: \"Divorce, when intended, must be issued in a time of purity without intimacy, or in clear pregnancy, and the waiting period counted. Until it ends, divorced wives may not be sent out of their homes or leave them, except for clear indecency. Whoever crosses Allah's limits wrongs himself.\" AR: \"من أراد الطلاق فليطلق في طهر لا جماع فيه أو في حمل ظاهر، وتحفظ العدة. ولا يجوز إخراج المطلقات من بيوتهن ولا خروجهن منها حتى تنتهي، إلا إذا أتين بفاحشة ظاهرة. ومن يتجاوز ما حده الله يظلم نفسه.\""
+ },
+ "1.vocab6.-4c4381cd2fa3b8cd": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "10.reflection.-2c6f1b9ff96c3f7e": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "11.vocab5.-7c8b758d7d9f22cb": {
+  "verdict": "supported",
+  "id": "N3"
+ },
+ "11.vocab12.-464334eabb88b1c3": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "\"Layers\" is in no passage and is missing from the Arabic, which only says it is the plural of ظلمة. The cited S1 also explains the word as ignorance, disbelief and disobedience, not misguidance alone. EN: \"darkness, in the plural; here misguidance, such as disbelief and ignorance\" AR: \"الظلمات: جمع ظلمة، والمراد هنا الضلال كالكفر والجهل\""
+ },
+ "1.theme.-6a0b29d18847025b": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "11.vocab12.-5f4363abfcbcdae7": {
+  "verdict": "supported",
+  "id": "S1"
+ }
+}

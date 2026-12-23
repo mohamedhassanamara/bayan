@@ -1,0 +1,753 @@
+{
+ "1": {
+  "theme": {
+   "en": "Divorce, when intended, must be issued in a time of purity without intimacy, or in clear pregnancy, and the waiting period counted. Until it ends, divorced wives may not be sent out of their homes or leave them, except for clear indecency. Whoever crosses Allah's limits wrongs himself.",
+   "ar": "من أراد الطلاق فليطلق في طهر لا جماع فيه أو في حمل ظاهر، وتحفظ العدة. ولا يجوز إخراج المطلقات من بيوتهن ولا خروجهن منها حتى تنتهي، إلا إذا أتين بفاحشة ظاهرة. ومن يتجاوز ما حده الله يظلم نفسه.",
+   "src": [
+    "N1",
+    "M1",
+    "E5"
+   ]
+  },
+  "note": {
+   "en": "The verse ends with a hope: Allah may bring about something unexpected after the divorce, so that the husband takes her back. Al-Sa'di reads the opening as a call not to rush into divorce as soon as a cause appears, without regard for Allah's command.",
+   "ar": "تختم الآية بأمل: لعل الله يحدث بعد الطلاق أمرا غير متوقع فيراجعها زوجها. ويرى السعدي في أولها دعوة إلى عدم المبادرة بالطلاق فور وجود سببه دون مراعاة أمر الله.",
+   "src": [
+    "N2",
+    "S3"
+   ]
+  },
+  "reflection": {
+   "en": "When did waiting before a decision show you something you had not expected?",
+   "ar": "متى كشف لك التمهل قبل قرار ما شيئا لم تكن تتوقعه؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 6,
+    "en": "for their waiting period",
+    "ar": "لعدتهن: لأجل عدتهن",
+    "src": [
+     "S3"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "and keep count of",
+    "ar": "وأحصوا: واحفظوا العدد",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 21,
+    "en": "an indecent act",
+    "ar": "بفاحشة: بفعلة منكرة",
+    "src": [
+     "N1",
+     "M1"
+    ]
+   },
+   {
+    "w": 24,
+    "en": "limits, set rulings",
+    "ar": "حدود: أحكام مشروعة",
+    "src": [
+     "N1",
+     "E5"
+    ]
+   }
+  ]
+ },
+ "2": {
+  "theme": {
+   "en": "As the waiting period nears its end, take them back with good treatment or part, giving them their rights. Two just witnesses testify for Allah. This counsels those who believe in Allah and the Last Day. Allah makes a way out for whoever is mindful of Him.",
+   "ar": "إذا قاربت العدة نهايتها، فإما مراجعة مع حسن معاشرة، وإما فراق مع إيفاء الحقوق. ويشهد على ذلك عدلان لوجه الله. بهذا يوعظ المؤمنون بالله واليوم الآخر، ومن اتقى الله جعل له فرجا.",
+   "src": [
+    "N1",
+    "N2",
+    "M1"
+   ]
+  },
+  "note": {
+   "en": "What does parting in a good way mean? The commentators mention no insults, no quarrelling, no harshness and no forcing her to give up any of her wealth.",
+   "ar": "ما معنى الفراق بالمعروف؟ يذكر المفسرون أنه بلا تشاتم ولا تخاصم ولا تعنيف ولا قهر لها على أخذ شيء من مالها.",
+   "src": [
+    "S1",
+    "K1"
+   ]
+  },
+  "similar": {
+   "en": "Al-Baghawi says most commentators say the promise of a way out was revealed about Awf ibn Malik al-Ashja'i. The idolaters had captured his son, he complained of it to the Prophet, and later his son came home to him.",
+   "ar": "يذكر البغوي أن أكثر المفسرين قالوا إن الوعد بالمخرج نزل في عوف بن مالك الأشجعي. أسر المشركون ابنه فشكا ذلك إلى النبي، ثم عاد إليه ابنه.",
+   "src": [
+    "B6"
+   ]
+  },
+  "reflection": {
+   "en": "What helps people stay kind to each other when their ways part?",
+   "ar": "ما الذي يعين الناس على حفظ المعروف بينهم حين يفترقون؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "When you are asked what happened, tell it exactly as it was, for the sake of Allah.",
+   "ar": "إذا سئلت عما حدث، فاذكره كما وقع تماما ابتغاء وجه الله.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "their term, the end of their waiting period",
+    "ar": "أجلهن: نهاية عدتهن",
+    "src": [
+     "N1",
+     "K1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "keep them, take them back",
+    "ar": "فأمسكوهن: فراجعوهن",
+    "src": [
+     "N1",
+     "B1"
+    ]
+   },
+   {
+    "w": 29,
+    "en": "a way out",
+    "ar": "مخرجا: فرجا",
+    "src": [
+     "S3",
+     "E6"
+    ]
+   }
+  ]
+ },
+ "3": {
+  "theme": {
+   "en": "Allah provides for the one who is mindful of Him from where he does not expect. Whoever relies on Allah, He is enough for him. Allah carries out His command, and He has set a measure for everything.",
+   "ar": "يرزق الله من يتقيه من حيث لا يخطر على باله. ومن اعتمد على الله كفاه. والله منفذ أمره، وقد جعل لكل شيء قدرا ينتهي إليه.",
+   "src": [
+    "M1",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains reliance: to depend on Allah to bring what benefits you and keep away what harms you, trusting Him to make it easy. Hardship has its measure and so does ease, and neither lasts forever for a person.",
+   "ar": "يشرح السعدي التوكل بأنه الاعتماد على الله في جلب ما ينفع ودفع ما يضر، مع الثقة به في تسهيل ذلك. وللشدة قدر وللرخاء قدر، فلا يدوم أحدهما على الإنسان.",
+   "src": [
+    "S1",
+    "M1"
+   ]
+  },
+  "reflection": {
+   "en": "Which matter would feel lighter if you entrusted it to Allah?",
+   "ar": "أي أمر سيخف عليك حمله إذا فوضته إلى الله؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Do your part well in one task, then leave its outcome to Allah.",
+   "ar": "أتقن ما عليك في عمل واحد، ثم اترك نتيجته لله.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "expects, reckons on",
+    "ar": "يحتسب: يتوقع ويخطر بباله",
+    "src": [
+     "M1",
+     "N2"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "relies",
+    "ar": "يتوكل: يعتمد",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "enough for him",
+    "ar": "حسبه: كافيه",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 20,
+    "en": "a measure, a set limit",
+    "ar": "قدرا: تقديرا وحدا ينتهي إليه",
+    "src": [
+     "M1",
+     "N4"
+    ]
+   }
+  ]
+ },
+ "4": {
+  "theme": {
+   "en": "In divorce, the waiting period is three months for women who no longer hope to menstruate, if there is doubt, and for those who have not menstruated. For pregnant women it lasts until they give birth. Whoever is mindful of Allah, He makes his affairs easy.",
+   "ar": "عدة المطلقات اللاتي انقطع رجاؤهن في الحيض ثلاثة أشهر إن وقع شك، وكذلك اللاتي لم يأتهن الحيض. أما الحوامل فعدتهن حتى يلدن. ومن اتقى الله يسر له أموره.",
+   "src": [
+    "N1",
+    "N2",
+    "N3",
+    "S2",
+    "S4"
+   ]
+  },
+  "note": {
+   "en": "The words about doubt have more than one explanation: being unsure what the ruling is for these women, or being unsure whether bleeding at an older age is menstruation or not.",
+   "ar": "لذكر الشك هنا أكثر من تفسير: فقيل هو الشك في حكم عدتهن، وقيل الشك في الدم الذي يظهر مع كبر السن، أهو حيض أم لا.",
+   "src": [
+    "B1",
+    "T2"
+   ]
+  },
+  "similar": {
+   "en": "For women who do menstruate, al-Sa'di and Ibn Kathir refer to the verse in Surah Al-Baqarah: {{ayah:2:228:0-4}}.",
+   "ar": "أما اللاتي يحضن، فيحيل السعدي وابن كثير إلى آية سورة البقرة: {{ayah:2:228:0-4}}.",
+   "src": [
+    "S2",
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "Whom do you turn to when you are unsure about something in your religion?",
+   "ar": "إلى من ترجع حين تشك في أمر من أمور دينك؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Make the day easier for an expectant mother or an older woman you know.",
+   "ar": "يسر يوم امرأة حامل أو امرأة كبيرة في السن تعرفها.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "have lost hope",
+    "ar": "يئسن: انقطع رجاؤهن",
+    "src": [
+     "T1",
+     "B1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "you are in doubt",
+    "ar": "ارتبتم: شككتم",
+    "src": [
+     "B1",
+     "N1"
+    ]
+   },
+   {
+    "w": 16,
+    "en": "their term; here: their waiting period",
+    "ar": "أجلهن: عدتهن هنا",
+    "src": [
+     "S3",
+     "N3"
+    ]
+   },
+   {
+    "w": 27,
+    "en": "ease",
+    "ar": "يسرا: تيسيرا وسهولة",
+    "src": [
+     "S4"
+    ]
+   }
+  ]
+ },
+ "5": {
+  "theme": {
+   "en": "These rulings on divorce, taking back and the waiting period are Allah's command, sent down for the believers to act upon. Whoever is mindful of Him, He erases his bad deeds and gives him a great reward in the Hereafter.",
+   "ar": "هذه الأحكام في الطلاق والرجعة والعدة هي حكم الله، أنزلها إلى المؤمنين ليعملوا بها. ومن اتقاه محا عنه سيئاته وأعطاه ثوابا عظيما في الآخرة.",
+   "src": [
+    "M1",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir explains the great reward: Allah gives a generous reward for a small deed.",
+   "ar": "يبين ابن كثير عظم الأجر بأن الله يجزل الثواب على العمل اليسير.",
+   "src": [
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "How does knowing that a rule comes from Allah change the way you carry it out?",
+   "ar": "كيف يغير علمك بأن الحكم من عند الله طريقة عملك به؟",
+   "from": "theme"
+  },
+  "prayer": {
+   "en": "In sujud, ask Allah to erase your bad deeds and make your reward great.",
+   "ar": "في سجودك، اسأل الله أن يمحو سيئاتك ويعظم أجرك.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "the command",
+    "ar": "أمر: حكم",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "erases",
+    "ar": "يكفر: يمحو",
+    "src": [
+     "M1",
+     "N2"
+    ]
+   },
+   {
+    "w": 11,
+    "en": "and makes great",
+    "ar": "ويعظم: ويجزل ويكثر",
+    "src": [
+     "T4",
+     "K1"
+    ]
+   }
+  ]
+ },
+ "6": {
+  "theme": {
+   "en": "House divorced wives during their waiting period as you live, within your means, and do not harm them to make things tight. Spend on the pregnant until they give birth. If they nurse your children, pay them and settle it kindly. If you disagree, another woman will nurse.",
+   "ar": "أسكنوا المطلقات في عدتهن مثل سكناكم على قدر طاقتكم، ولا تضروهن للتضييق عليهن. وأنفقوا على الحوامل حتى يلدن. وإن أرضعن أولادكم فأعطوهن الأجر وتفاهموا فيه بالمعروف، فإن لم تتفقوا أرضعت الولد امرأة أخرى.",
+   "src": [
+    "N1",
+    "M1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di says the harm may be in words or actions, done so that they grow weary and leave before the waiting period ends. He describes the good that each side should encourage as all that brings benefit in this world and the next.",
+   "ar": "يقول السعدي إن الضرر قد يكون بالقول أو الفعل، ليمللن فيخرجن قبل تمام العدة. ويصف المعروف الذي يأمر به كل طرف الآخر بأنه كل ما فيه منفعة ومصلحة في الدنيا والآخرة.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  "reflection": {
+   "en": "Which words of yours make a home feel safe for the people in it?",
+   "ar": "أي كلماتك تجعل البيت مكانا آمنا لمن فيه؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Pay someone what you owe them for their work, promptly and with thanks.",
+   "ar": "أعط من عمل لك أجره دون تأخير، مع كلمة شكر.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 5,
+    "en": "your means",
+    "ar": "وجدكم: سعتكم وطاقتكم",
+    "src": [
+     "B1",
+     "N1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "harm them",
+    "ar": "تضاروهن: تلحقوا بهن ضررا",
+    "src": [
+     "N1",
+     "B1"
+    ]
+   },
+   {
+    "w": 23,
+    "en": "their wages",
+    "ar": "أجورهن: أجر عملهن",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 28,
+    "en": "you make it hard for each other, cannot agree",
+    "ar": "تعاسرتم: لم تتفقوا وتشدد كل منكم",
+    "src": [
+     "N1",
+     "E5"
+    ]
+   }
+  ]
+ },
+ "7": {
+  "theme": {
+   "en": "A man of means should spend from his plenty on his divorced wife and his child, and one whose provision is tight spends from what Allah has given him. Allah asks of a soul only what He has given it. After hardship, Allah will bring ease.",
+   "ar": "لينفق الغني من سعته على مطلقته وولده، ومن ضاق رزقه فلينفق مما أعطاه الله. لا يلزم الله أحدا إلا بقدر ما أعطاه، وسيجعل الله بعد الضيق سعة.",
+   "src": [
+    "N1",
+    "M1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di finds wisdom and mercy in this: each person is asked according to his situation, and the one in difficulty has a lighter duty. The ending is good news for people in hardship that Allah will remove it from them.",
+   "ar": "يجد السعدي في هذا حكمة ورحمة، فكل يطالب بحسب حاله، ويخفف عن المعسر. وختام الآية بشارة للمعسرين بأن الله سيزيل عنهم الشدة.",
+   "src": [
+    "S2"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir calls this a true promise that Allah does not break, and compares it with: {{ayah:94:5:0-3}}.",
+   "ar": "يقول ابن كثير إن هذا وعد حق لا يخلفه الله، ويشبهه بقوله: {{ayah:94:5:0-3}}.",
+   "src": [
+    "K2"
+   ]
+  },
+  "reflection": {
+   "en": "What ease do you remember that came after a tight time?",
+   "ar": "أي يسر تتذكره جاءك بعد وقت ضيق؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Give something that fits your means, however small it is.",
+   "ar": "أعط شيئا يناسب قدرتك مهما كان قليلا.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "plenty, wealth",
+    "ar": "سعة: غنى",
+    "src": [
+     "S1",
+     "T2"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "was made tight, restricted",
+    "ar": "قدر: ضيق",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 23,
+    "en": "hardship",
+    "ar": "عسر: ضيق وشدة",
+    "src": [
+     "B1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "8": {
+  "theme": {
+   "en": "Many towns defied the command of their Lord and His messengers, so Allah called them to a severe account and punished them with a terrible punishment.",
+   "ar": "كثير من القرى عصى أهلها أمر ربهم وأمر رسله، فحاسبهم الله حسابا عسيرا، وعذبهم عذابا فظيعا.",
+   "src": [
+    "N1",
+    "M1"
+   ]
+  },
+  "note": {
+   "en": "After a set of commands, the surah warns against turning away from them. Al-Sa'di notes that the great number and strength of those nations did not help them at all when the reckoning came.",
+   "ar": "بعد جملة من الأوامر تحذر السورة من الإعراض عنها. ويذكر السعدي أن كثرة تلك الأمم وقوتها لم تنفعها شيئا حين جاءها الحساب.",
+   "src": [
+    "E1",
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "Which lesson from the history of earlier nations has stayed with you?",
+   "ar": "أي درس من تاريخ الأمم السابقة بقي في ذاكرتك؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "defied, rebelled",
+    "ar": "عتت: تمردت وطغت",
+    "src": [
+     "K1",
+     "B1"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "severe",
+    "ar": "شديدا: عسيرا",
+    "src": [
+     "M1"
+    ]
+   },
+   {
+    "w": 13,
+    "en": "terrible",
+    "ar": "نكرا: منكرا فظيعا",
+    "src": [
+     "K1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "9": {
+  "theme": {
+   "en": "They tasted the result of their evil deeds, and their end was loss in this world and in the Hereafter.",
+   "ar": "ذاقوا عاقبة أعمالهم السيئة، وكانت نهايتهم خسارة في الدنيا والآخرة.",
+   "src": [
+    "M1",
+    "T2"
+   ]
+  },
+  "note": {
+   "en": "Al-Tabari gives the reason for this loss: they sold the bliss of the Hereafter for a little of this world, and put following their desires before following Allah's command.",
+   "ar": "يبين الطبري سبب هذه الخسارة: باعوا نعيم الآخرة بشيء قليل من الدنيا، وقدموا اتباع أهوائهم على اتباع أمر الله.",
+   "src": [
+    "T12"
+   ]
+  },
+  "reflection": {
+   "en": "How do you weigh something quick and pleasant against something that lasts?",
+   "ar": "كيف توازن بين متعة سريعة وخير يبقى؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Give a few minutes of your free time to a deed that you hope will last.",
+   "ar": "خصص دقائق من وقت فراغك لعمل ترجو أن يبقى أثره.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "the evil result",
+    "ar": "وبال: عاقبة السوء والجزاء",
+    "src": [
+     "T6",
+     "T8"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "the end, the outcome",
+    "ar": "عاقبة: نهاية",
+    "src": [
+     "M1",
+     "T11"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "loss",
+    "ar": "خسرا: خسرانا",
+    "src": [
+     "B1",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "10": {
+  "theme": {
+   "en": "Allah has prepared a severe punishment for them. So be mindful of Allah, you people of sound minds who believe, so that what struck them does not strike you. Allah has sent down to you a reminder.",
+   "ar": "هيأ الله لهم عذابا بالغ الشدة، فاتقوا الله يا أصحاب العقول المستقيمة الذين آمنوا، حتى لا يصيبكم ما أصابهم. وقد أنزل الله إليكم ما يذكركم.",
+   "src": [
+    "M1",
+    "N1",
+    "K2"
+   ]
+  },
+  "note": {
+   "en": "What is this reminder? One explanation is that it is the Quran. Another is that it is the Messenger who recites Allah's verses.",
+   "ar": "ما هذا الذكر؟ قيل هو القرآن، وقيل هو الرسول الذي يقرأ آيات الله.",
+   "src": [
+    "T9",
+    "B1",
+    "N3"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir takes the reminder to be the Quran and compares it with: {{ayah:15:9:0-6}}.",
+   "ar": "يفسر ابن كثير الذكر بالقرآن، ويستشهد بقوله: {{ayah:15:9:0-6}}.",
+   "src": [
+    "K2"
+   ]
+  },
+  "reflection": {
+   "en": "What reminds you of Allah most on a busy day?",
+   "ar": "أي شيء يذكرك بالله أكثر من غيره في يوم مزدحم؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Put your copy of the Quran where you will see it, and read a few verses.",
+   "ar": "ضع مصحفك في مكان تراه فيه، واقرأ منه بضع آيات.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "has prepared",
+    "ar": "أعد: هيأ",
+    "src": [
+     "M1"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "minds, sound understanding",
+    "ar": "الألباب: العقول",
+    "src": [
+     "N1",
+     "S1"
+    ]
+   },
+   {
+    "w": 15,
+    "en": "a reminder",
+    "ar": "ذكرا: تذكيرا",
+    "src": [
+     "M1",
+     "E2"
+    ]
+   }
+  ]
+ },
+ "11": {
+  "theme": {
+   "en": "A messenger recites to you the clear verses of Allah, to bring those who believe and do good out of darkness into light. Whoever believes in Allah and does good, He admits to Gardens with rivers flowing beneath, to stay there forever, with an excellent provision.",
+   "ar": "رسول يقرأ عليكم آيات الله الواضحة، ليخرج المؤمنين العاملين بالصالحات من الظلام إلى النور. ومن آمن بالله وعمل صالحا أدخله الله جنات تجري الأنهار من تحتها، يبقى فيها أبدا، وله فيها رزق حسن.",
+   "src": [
+    "N3",
+    "M1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di describes the darkness as ignorance, disbelief and disobedience, and the light as knowledge, faith and obedience.",
+   "ar": "يصف السعدي الظلمات بأنها الجهل والكفر والمعصية، والنور بأنه العلم والإيمان والطاعة.",
+   "src": [
+    "S1"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir compares it with the verse that says why the Book was sent down: {{ayah:14:1:1-9}}.",
+   "ar": "يشبهها ابن كثير بالآية التي تبين لماذا أنزل الكتاب: {{ayah:14:1:1-9}}.",
+   "src": [
+    "K2"
+   ]
+  },
+  "reflection": {
+   "en": "What piece of knowledge has brought light to a part of your life?",
+   "ar": "أي علم أنار لك جانبا من حياتك؟",
+   "from": "note"
+  },
+  "prayer": {
+   "en": "In your duaa, ask Allah to bring you and those you love into the light.",
+   "ar": "في دعائك، اسأل الله أن يخرجك ومن تحب إلى النور.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 5,
+    "en": "making clear; clear in themselves",
+    "ar": "مبينات: موضحات للحق، لا لبس فيها",
+    "src": [
+     "N3",
+     "M1"
+    ]
+   },
+   {
+    "w": 12,
+    "en": "darkness; here misguidance, such as disbelief and ignorance",
+    "ar": "الظلمات: الظلام، والمراد هنا الضلال كالكفر والجهل",
+    "src": [
+     "S1",
+     "M1"
+    ]
+   },
+   {
+    "w": 26,
+    "en": "staying forever",
+    "ar": "خالدين: ماكثين دائما",
+    "src": [
+     "M1",
+     "T8"
+    ]
+   }
+  ]
+ },
+ "12": {
+  "theme": {
+   "en": "Allah alone created seven heavens and seven earths like them. His command comes down among them, so that you know that Allah has power over everything and that His knowledge encompasses everything.",
+   "ar": "الله وحده خلق سبع سماوات وسبع أرضين مثلهن، ينزل أمره بينهن، لتعلموا أن الله قادر على كل شيء، وأن علمه محيط بكل شيء.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di says the command includes the laws revealed to the messengers and the decrees by which Allah runs creation. The aim is that people know Him by His beautiful names and attributes, and so worship Him and love Him.",
+   "ar": "يقول السعدي إن الأمر يشمل الشرائع الموحاة إلى الرسل والأوامر التي يدبر الله بها الخلق. والغاية أن يعرف الناس ربهم بأسمائه الحسنى وصفاته، فيعبدوه ويحبوه.",
+   "src": [
+    "S1"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir recalls the words of Nuh to his people: {{ayah:71:15:0-7}}.",
+   "ar": "يستشهد ابن كثير بما قاله نوح لقومه: {{ayah:71:15:0-7}}.",
+   "src": [
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "What comfort do you find in knowing that nothing is outside Allah's knowledge?",
+   "ar": "ما الطمأنينة التي تجدها في أن علم الله لا يخرج عنه شيء؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Look at the sky for a few quiet minutes and think about the One who made it.",
+   "ar": "انظر إلى السماء دقائق هادئة، وتفكر فيمن خلقها.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 8,
+    "en": "comes down",
+    "ar": "يتنزل: ينزل",
+    "src": [
+     "N1",
+     "S1"
+    ]
+   },
+   {
+    "w": 17,
+    "en": "fully able",
+    "ar": "قدير: لا يعجزه شيء",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 21,
+    "en": "has encompassed",
+    "ar": "أحاط: شمل فلا يخفى عليه شيء",
+    "src": [
+     "M1",
+     "B4"
+    ]
+   }
+  ]
+ }
+}
