@@ -1,0 +1,394 @@
+{
+ "106.theme.42c219561d945d78": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "106.note.69e7b782141b9e4e": {
+  "verdict": "supported",
+  "id": "T5"
+ },
+ "106.vocab1.393eb8e779ab98bb": {
+  "verdict": "partly",
+  "id": "T3",
+  "why": "The gloss covers only replacing a ruling, as if settled. The tafsirs also explain the word as lifting the ruling or the wording (M1), and the card theme itself says so. EN: \"we abrogate: replace or lift a ruling, or lift the words\" AR: \"ننسخ: نبدل الحكم أو نرفعه، أو نرفع اللفظ\" SRC: M1,T3"
+ },
+ "106.vocab5.569adcfc7c7c0be6": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "107.theme.-4fc16f3ed8fec39c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "107.note.427ec583c6253d6f": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "107.reflection.-4ee4880a6193aac": {
+  "verdict": "follows"
+ },
+ "107.vocab14.34bf5fd95645f277": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "107.vocab16.-6382c46fad0a7b56": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "108.theme.-136a1ecf978cbdd4": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "English \"a warning\" is weaker than Arabic \"نهي\" and than S1, which says Allah forbids it. EN: \"The verse forbids questioning the Messenger out of stubbornness and objection, as the people of Musa questioned him before. Whoever takes disbelief in exchange for faith has strayed from the straight path.\" AR: \"في هذا نهي عن سؤال الرسول سؤال عناد واعتراض، كما سأل قوم موسى نبيهم من قبل. ومن ترك الإيمان وأخذ الكفر بدلا منه فقد خرج عن الصراط المستقيم.\""
+ },
+ "108.note.-237bfbccf82adf8e": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "108.reflection.-2f86c7f42117af1f": {
+  "verdict": "follows"
+ },
+ "108.similar.66f9395427ddfd30": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "108.vocab11.-61be9b6466469054": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "108.vocab16.-22191dfcce36fd38": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "109.theme.3eebb643d35513fb": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "109.note.2304949a181a0b55": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "109.reflection.5255c51d1b4228bc": {
+  "verdict": "follows"
+ },
+ "109.vocab18.-252c7498386f03e3": {
+  "verdict": "supported",
+  "id": "K5"
+ },
+ "109.vocab22.2bf40d947e562c81": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "110.theme.11a653d72f076933": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "110.note.-2127770c2201f068": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "110.action.3dfb277ee0779693": {
+  "verdict": "follows"
+ },
+ "110.vocab5.-3e7995d3d68205ca": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The two languages differ: the Arabic leaves out the basic meaning \"send ahead\" and adds \"as a store for what comes after\", which the English lacks. EN: \"you send ahead, by doing it before death\" AR: \"تقدموا: ترسلون أمامكم، أي تعملون قبل الموت\""
+ },
+ "111.theme.6416715a5b50da23": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "English \"mere wishing\" softens the cited \"false wishes\", which the Arabic keeps (أمنيات باطلة). EN: \"The Jews said that only a Jew would enter Paradise, and the Christians said that only a Christian would. Allah calls these false wishes, and tells the Prophet to ask them for their proof if they are truthful.\" AR: \"قال اليهود إن الجنة لا يدخلها إلا يهودي، وقال النصارى إنها لا يدخلها إلا نصراني. فبين الله أن هذه أمنيات باطلة، وأمر النبي أن يطالبهم بالدليل إن كانوا صادقين.\""
+ },
+ "111.note.23402502b8519944": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "111.reflection.-3d2537e0a2369762": {
+  "verdict": "follows"
+ },
+ "111.vocab11.22bd81dd4c962d7d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "111.vocab14.0da4830e1c5c248c": {
+  "verdict": "supported",
+  "id": "K5"
+ },
+ "112.theme.-68fde2efc5ea33bb": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "112.note.-3a1e30b59ad8d13d": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "112.prayer.7545bf3983da1d40": {
+  "verdict": "follows"
+ },
+ "112.vocab2.-5862d09d323a6d85": {
+  "verdict": "supported",
+  "id": "T10"
+ },
+ "112.vocab16.3f07d0b07d3bf5b3": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "113.theme.-4a1695758a0c18ec": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "113.note.-78aae137fd34d0cc": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "113.action.4ccbe212d73bd630": {
+  "verdict": "follows"
+ },
+ "113.vocab13.-308bfddc47eb5d2b": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "113.vocab23.6cd5ce0fbfa8fb35": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "114.theme.-2cceb1eca5c25b07": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "114.note.06350c968b1b43ae": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "114.action.619fac38137b3717": {
+  "verdict": "follows"
+ },
+ "114.vocab12.-5033658cf3b1fe86": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "114.vocab24.-48a5277c566fd2d1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "115.theme.-4acbf74469fdcefd": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "115.note.21ebc58aa3d9692b": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "115.action.03832d12b62de377": {
+  "verdict": "follows"
+ },
+ "115.vocab4.40d3430fa99e813c": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "115.vocab10.3349854b1d9364c5": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "116.theme.-73c51d8545b539d2": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "116.note.-1d600e0a2c108ea2": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "116.prayer.7713389d7ead67d2": {
+  "verdict": "follows"
+ },
+ "116.vocab4.-46fce343f86db623": {
+  "verdict": "partly",
+  "id": "M2",
+  "why": "The cited sentences say He is above this one claim; \"all that does not befit Him\" is in S1, which is not cited. The basic sense of the word, glorifying Him, is also missing. EN: \"glory be to Him, far above what does not befit Him\" AR: \"سبحانه: تنزه وتقدس عما لا يليق به\" SRC: S1,M2"
+ },
+ "116.vocab13.-512a5ba1c1f3b510": {
+  "verdict": "partly",
+  "id": "M2",
+  "why": "\"Obedient\" is not in M2 or N1; it is one of several explanations in B2 (obedient, admitting servitude, standing), so the sense is disputed and is given as settled. EN: \"here, humbly submitting to Him\" AR: \"قانتون: المراد هنا خاضعون له\" SRC: M2,N1"
+ },
+ "117.theme.-47fcbbc6f88e6889": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "117.note.-4a6763a451ac8628": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "117.action.-78aae559e786b7a": {
+  "verdict": "follows"
+ },
+ "117.vocab0.-70b528ec63ec8e0c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "117.vocab4.-70e5c3cbc1ccf87f": {
+  "verdict": "partly",
+  "id": "B1",
+  "why": "The languages differ: the Arabic says \"decreed and willed\", the English only \"decreed\". Willing is an addition of M1, not the meaning of the word. EN: \"He decreed\" AR: \"قضى: قدر\" SRC: B1,M1"
+ },
+ "118.theme.20ed0e72bea436e0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "118.note.-3a1758a2a1578b0b": {
+  "verdict": "supported",
+  "id": "S4"
+ },
+ "118.vocab17.-4644b496f047460a": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "118.vocab23.160d7f9c49663d64": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "119.theme.-45de88ccea1d3b61": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "119.note.3563fffa399c6da9": {
+  "verdict": "partly",
+  "id": "S5",
+  "why": "S5 makes an exception for a remnant of the People of the Book who had died out shortly before; the card drops it and so says disbelief covered all people. EN: \"Al-Sa'di sees Allah's wisdom and mercy in this sending. Except for a remnant of the People of the Book, people were in a darkness of disbelief, worshipping idols and fire. Allah did not leave them neglected, but sent this Messenger, calling them to worship Him alone.\" AR: \"يرى السعدي في هذا الإرسال حكمة الله ورحمته. فقد كان الناس، إلا بقايا من أهل الكتاب، في ظلمة من الكفر يعبدون الأوثان والنيران، فلم يتركهم الله هملا، بل أرسل إليهم هذا الرسول يدعوهم إلى عبادته وحده.\""
+ },
+ "119.action.54592d6e78b0f76d": {
+  "verdict": "follows"
+ },
+ "119.similar.-6b02e4a2983cbf78": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "119.vocab3.565c9f0566c789a5": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "119.vocab4.-52d42818b5839257": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "120.theme.400a661fed6ec52f": {
+  "verdict": "partly",
+  "id": "N3",
+  "why": "The cited sentences address the warning to the Prophet; \"whoever\" widens it without a cited sentence. N4 says it is directed to the whole community and must be cited, and the card should say who is warned. EN: \"The Jews and Christians would never be pleased with the Prophet unless he left his religion for theirs. He must answer that Allah's guidance is the true guidance. He and his community are warned: following their desires after the truth came brings no protector or helper from Allah.\" AR: \"لن يرضى اليهود ولا النصارى عن النبي إلا إذا ترك دينه واتبع دينهم. وأمره الله أن يجيب بأن هداه هو الهدى الحق. وفي هذا تحذير له ولأمته: من اتبع رغباتهم بعد أن أتاه الحق فلن يجد من يتولاه أو يعينه من الله.\" SRC: M1,N1,N3,N4"
+ },
+ "120.note.109c2ac368340c04": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "120.prayer.5591d982850f62dc": {
+  "verdict": "follows"
+ },
+ "120.vocab8.4bfec2db32cb88e2": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "120.vocab17.-22e8fa00da938dff": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "121.theme.355b6b8ff60899e8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "121.note.1a49532269a51a78": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "121.action.7e08d0661f5295fd": {
+  "verdict": "follows"
+ },
+ "121.vocab3.-6a9a09d8888d162a": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "\"Here meaning they follow it\" gives one view as settled. B2 says they differed on the meaning: reading it as revealed, describing the Prophet truly, or following it. The note on this card also gives another view. EN: \"they recite it; one explanation: they follow it\" AR: \"يتلونه: يقرؤونه، ومما قيل في معناه: يتبعونه\" SRC: S1,M1,B2"
+ },
+ "122.theme.24e1f9957e92616d": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "122.note.5836552e73131c16": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "122.action.6a2549910998da27": {
+  "verdict": "follows"
+ },
+ "122.vocab10.-228cc733df4ce843": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "123.theme.2ef3bcaddeee201a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "123.note.5bb16a88e67f6cf5": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "123.vocab3.3c54dd602ac7b5ab": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "123.vocab11.4bf477ed06ed05cf": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "106.vocab1.43fe4f174d7b1073": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "108.theme.52ca9891ec13f785": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "110.vocab5.-28a402c426683f5": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "111.theme.34557bfdde209405": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "116.vocab4.-26ff28fcc57162a1": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "116.vocab13.-2f43c44262fee111": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "117.vocab4.5a8b3a7127b0e860": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The Arabic gloss is the single unvowelled word قدر, which can also be read as \"was able\" or as a noun; English says only \"He decreed\". Give the verb an object so it reads one way. EN: \"He willed and decreed\" AR: \"قضى: أراد الأمر وقدره\""
+ },
+ "119.note.-5d7e23fc01eeb70f": {
+  "verdict": "supported",
+  "id": "S6"
+ },
+ "120.theme.148962ed183e1716": {
+  "verdict": "supported",
+  "id": "N3"
+ },
+ "121.vocab3.57a8bd00acd71e52": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "110.theme.-7898d37a057d2a01": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "110.note.10e697f56a1e6b6c": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "117.vocab4.-fa5be518035973f": {
+  "verdict": "supported",
+  "id": "M1"
+ }
+}

@@ -1,0 +1,318 @@
+{
+ "189.theme.-37590236de161343": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "189.note.-ffc5ec4a84757c3": {
+  "verdict": "partly",
+  "id": "S2",
+  "why": "The languages differ: English says Al-Sa'di sees 'a kindness', Arabic says 'a benefit for everyone'. The cited S2 speaks of people's needs and easy counting, not of a kindness. EN: \"Al-Sa'di sees a benefit for everyone in counting by the moon: young and old, learned and unlearned can all follow it. If the count went by the solar year, he says, only a rare few would know it.\" AR: \"يرى السعدي في الحساب بالأهلة نفعا للجميع: يعرفه الصغير والكبير والعالم والجاهل. ويقول إن الحساب لو كان بالسنة الشمسية لم يعرفه إلا القليل النادر.\""
+ },
+ "189.action.3173a04c4e453da9": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "189.vocab2.-4afda86a9e39e2b4": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "189.vocab5.7f470b36ab62221a": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "190.theme.-1288954b0a580c0c": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "The ruling is given as a bare order to the reader ('Fight...'), without saying whom it addresses. N1 names the believers as the ones addressed. Told as a command on a card, it can be taken as advice for the reader's own case. EN: \"The believers are told to fight, in support of Allah's religion, the disbelievers who fight them to turn them from it. They must not pass Allah's limits by killing women, children or the old, or mutilating the dead. Allah does not love those who pass His limits.\" AR: \"يؤمر المؤمنون بأن يقاتلوا، نصرة لدين الله، من يقاتلهم من الكفار ليصدهم عنه، وألا يتجاوزوا حدود الله بقتل النساء أو الصبيان أو الشيوخ أو بالتمثيل بالقتلى. فالله لا يحب من يتجاوز حدوده.\""
+ },
+ "190.note.224d7b30815936eb": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "190.reflection.033896c21f05279c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "190.vocab7.5a2786b651bceffc": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "191.theme.-714e711c05cd65f2": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "The card gives the reader a direct order to kill, without saying whom the verse addresses. T2 names the believers as the ones addressed, against the idolaters fighting them. Report the ruling with both groups named. EN: \"Believers are told to kill the idolaters who fight them wherever they meet them, and drive them from Makkah, as they were driven out. Turning believers from their religion is worse than killing. At the Sacred Mosque they fight only if attacked there: such is the disbelievers' recompense.\" AR: \"يؤمر المؤمنون بقتل المشركين الذين يقاتلونهم أينما لقوهم، وبإخراجهم من مكة كما أخرجهم المشركون منها. وصد المؤمنين عن دينهم أعظم من القتل. ولا يقاتلونهم في المسجد الحرام إلا إذا بدأهم المشركون بالقتال هناك، فهذا جزاء أهل الكفر.\" SRC: M1,M2,N1,T2"
+ },
+ "191.note.7bda1f8a94b501dc": {
+  "verdict": "supported",
+  "id": "T7"
+ },
+ "191.vocab2.-721b05d5d864c38": {
+  "verdict": "supported",
+  "id": "T6"
+ },
+ "191.vocab7.0fc8e38831d073e7": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "192.theme.-63d547e6ff09a8d4": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "192.note.252b27662f55511a": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "192.prayer.-5a74fedb4b89c9d2": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "192.vocab1.-6e32ce5c1c9f09db": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "193.theme.4b08944e392f228b": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "As in the two verses before it, the ruling is a bare order to the reader. N1 addresses it to the believers, about the idolaters who attack them. Name both groups instead of commanding the reader. EN: \"Believers are told to fight the idolaters who attack them until there is no shirk, no disbelief and no barring people from Allah's path, and the religion is Allah's. If these stop disbelieving and fighting, fighting them stops. Punishment is only for those who persist in both.\" AR: \"يؤمر المؤمنون بقتال المشركين المعتدين عليهم حتى لا يبقى شرك ولا كفر ولا صد للناس عن سبيل الله، ويخلص الدين لله. فإن كف هؤلاء عن الكفر والقتال توقف قتالهم، فالعقوبة لا تكون إلا على من يستمر في الأمرين.\""
+ },
+ "193.note.-5ebd5080b0d86ce4": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "193.vocab6.-67994c1017330c01": {
+  "verdict": "supported",
+  "id": "T9"
+ },
+ "193.vocab11.1fbc75f2c7064d40": {
+  "verdict": "supported",
+  "id": "K6"
+ },
+ "194.theme.-159cca34cdf6214f": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "'If anyone attacks you there, answer in kind' reads as advice to the reader about any place. In M1 the ruling concerns violations of sacred things (the land, the month, ihram) against the believers. The English 'there' also differs from the Arabic 'في ذلك'. EN: \"The believers' entry for Umrah in the sacred month makes up for the one when the idolaters barred them. Violating what is sacred is answered equally: whoever attacks them in this is treated as he acted, and no more. Fear Allah: He is with those who fear Him.\" AR: \"دخول المؤمنين الحرم للعمرة في الشهر الحرام عوض عن الشهر الذي منعهم فيه المشركون. وانتهاك ما له حرمة يقابل بمثله، فمن اعتدى عليهم في ذلك عومل بمثل فعله دون زيادة. وخافوا الله، فهو مع من يتقيه.\""
+ },
+ "194.note.4af6ac0d85a05180": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "194.reflection.366a88f617c223a0": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "194.vocab4.26461e5b363f5427": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "194.vocab5.-7957a7e85a83b146": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "195.theme.-44e6291bf312c844": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "195.note.-6e95fcba1ca70755": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "195.action.-1d8a466963a20ba": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "195.vocab8.-574289b085178117": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "195.vocab9.6941b50e43070406": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "196.theme.-75624219cb323902": {
+  "verdict": "partly",
+  "id": "M4",
+  "why": "English 'sacrifice what is easy' does not say that an animal is meant. The sacrifice for Umrah followed by Hajj is stated without its conditions in M3 and M4: Umrah in the months of Hajj, Hajj in the same year, and a person who does not live in or near the Haram. EN: \"Complete Hajj and Umrah for Allah. If prevented, sacrifice an available animal, not shaving until it reaches its place. Shaving for illness or head trouble requires ransom. In safety, a visitor performing Umrah, then Hajj that season, sacrifices, or if unable fasts ten days. Fear Allah's severe punishment.\" AR: \"أدوا الحج والعمرة تامين لله. ومن منع من إتمامهما فليذبح ما تيسر من الأنعام، ولا يحلق قبل أن يبلغ الهدي موضعه. ومن حلق لمرض أو أذى في رأسه فعليه فدية. وفي حال الأمن، من جاء من خارج الحرم فأدى العمرة ثم الحج في الموسم نفسه فعليه هدي، فإن عجز صام 10 أيام. واتقوا عقاب الله الشديد.\""
+ },
+ "196.note.692e7e89d1a0d29b": {
+  "verdict": "supported",
+  "id": "M3"
+ },
+ "196.reflection.0e7bbf6cdccc26b2": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "196.vocab5.2c3d951992600835": {
+  "verdict": "supported",
+  "id": "S7"
+ },
+ "196.vocab9.-684b4e395d1cc33a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "197.theme.-518da9dff5a5a098": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "197.note.-7fbf50f458005ee7": {
+  "verdict": "supported",
+  "id": "N4"
+ },
+ "197.action.-66fecf23c7fc0251": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "197.vocab8.-2034313487207d22": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "197.vocab21.0b64112be5da0f0f": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "198.theme.-7cdb1fe42927bb04": {
+  "verdict": "partly",
+  "id": "N2",
+  "why": "The wording is accurate, but 'you were astray and did not know the truth' is in neither cited sentence: M1 says only that they were unaware of His law, and N1 is about trade. It is in N2, which must be cited. EN: \"There is no sin in seeking lawful provision through trade during Hajj. When you leave Arafat for Muzdalifah, remember Allah there at the sacred place. Remember Him for guiding you, for before this you were astray and did not know the truth.\" AR: \"لا إثم على الحاج في طلب الرزق الحلال بالتجارة. وحين تنصرفون من عرفات إلى مزدلفة فاذكروا الله هناك في الموضع الحرام، واذكروه لأنه أرشدكم، وقد كنتم قبل ذلك في ضلال لا تعرفون الحق.\" SRC: M1,N2"
+ },
+ "198.note.-19240e19203b743c": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "198.reflection.4d2fd4df16be93dd": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "198.vocab5.2213923ad9826c7f": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "198.vocab9.021666bd652ed282": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "199.theme.-13444bb81a2109be": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "199.note.-17c378e8bf807128": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "199.action.-69dff6372e368161": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "199.vocab6.7c7bf1d6a6a8a90f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "200.theme.422cedb90625031e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "200.note.-5d3becd7da8756d": {
+  "verdict": "partly",
+  "id": "B1",
+  "why": "English says Allah ordered them to remember Him 'instead'. B1 only says that He ordered them to remember Him, and the Arabic has no such word. EN: \"Al-Baghawi relates that after Hajj the Arabs used to stand by the House and recount the proud deeds of their fathers. Allah ordered them to remember Him, for He is the One who was good to them and to their fathers.\" AR: \"يروي البغوي أن العرب كانت إذا فرغت من الحج وقفت عند البيت تذكر مفاخر آبائها، فأمرهم الله بذكره، فهو الذي أحسن إليهم وإلى آبائهم.\""
+ },
+ "200.action.7fcbd8ebe1f75f85": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "200.vocab2.059d380c3b2265de": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "200.vocab23.-768098a004d6c5e1": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "201.theme.3e0ca994d4fdba4d": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "201.note.76ecc014f67ae984": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "201.prayer.5caefc6140131fb6": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "201.vocab7.5c01023037ad1183": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "201.vocab11.3c41b3ec398fbe15": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "The English gloss 'and protect us from' is not a complete phrase and takes in the neighbouring word: the printed word means only 'and protect us'. EN: \"and protect us\" AR: \"وقنا: واحمنا\""
+ },
+ "202.theme.36c739e563c85548": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "202.note.33a23b6441fc3021": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "202.vocab4.-2f5d96a4b995e682": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "189.note.-4e69387ec702a239": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "190.theme.-4c73cc2e2e19b0c1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "191.theme.-4443363814670f7a": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "193.theme.-23b61ca2f9a16ef": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "194.theme.-4570a69290e71122": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The first sentence is given as settled. S1 says the words may mean either the Umrah or fighting in the sacred month, and N1 takes them as fighting; it must be attributed as one explanation in both languages. EN: \"One explanation: the believers' Umrah in the sacred month makes up for the month when the idolaters barred them. Violating what is sacred is answered equally: whoever attacks them in this is treated as he acted, and no more. Fear Allah: He is with those who fear Him.\" AR: \"مما قيل في معناها: عمرة المؤمنين في الشهر الحرام عوض عن الشهر الذي منعهم فيه المشركون. وانتهاك ما له حرمة يقابل بمثله، فمن اعتدى عليهم في ذلك عومل بمثل فعله دون زيادة. وخافوا الله، فهو مع من يتقيه.\" SRC: M1,S1"
+ },
+ "196.theme.02fe0f4b02b06203": {
+  "verdict": "partly",
+  "id": "M4",
+  "why": "The persons are not exact: \"من جاء من خارج الحرم\" also takes in those living near the Haram, whom M4 excludes, and \"visitor\" is not the same. Leaving ihram between Umrah and Hajj, the point of the ruling in M3, is missing in both languages. EN: \"Complete Hajj and Umrah for Allah. If prevented, sacrifice an available animal, not shaving until it reaches its place. Shaving for illness or head trouble requires ransom. When safe, non-locals who leave ihram between Umrah and that year's Hajj sacrifice, or if unable fast ten days. Fear Allah.\" AR: \"أدوا الحج والعمرة تامين لله. ومن منع من إتمامهما فليذبح ما تيسر من الأنعام، ولا يحلق قبل أن يبلغ الهدي موضعه. ومن حلق لمرض أو أذى في رأسه فعليه فدية. وفي حال الأمن، من لم يكن من أهل الحرم ولا من المقيمين قربه، وتحلل من إحرامه بين العمرة وحج السنة نفسها، فعليه هدي، فإن عجز صام 10 أيام. واتقوا الله.\""
+ },
+ "198.theme.-742addc9ede6efed": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "200.note.-6581025012887b9b": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "201.vocab11.26810f7060c4c48e": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "202.vocab2.-6d6365cfbc62db3": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "194.theme.-2ca84f8639c90cc2": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "196.theme.6168cd80f28609ed": {
+  "verdict": "partly",
+  "id": "M3",
+  "why": "The sacrifice for one who leaves ihram between Umrah and Hajj is given without its condition that the Umrah is in the months of Hajj (M3). As written, in both languages, it would also bind someone who did Umrah earlier in the year. EN: \"Complete Hajj and Umrah for Allah. If prevented, sacrifice an available animal, not shaving until it reaches its place. Shaving for illness or head trouble requires ransom. When safe, non-locals who leave ihram between Hajj-season Umrah and that year's Hajj sacrifice or, if unable, fast ten days.\" AR: \"أدوا الحج والعمرة تامين لله. ومن منع من إتمامهما فليذبح ما تيسر من الأنعام، ولا يحلق قبل أن يبلغ الهدي موضعه. ومن حلق لمرض أو أذى في رأسه فعليه فدية. وفي حال الأمن، من لم يكن من أهل الحرم ولا من المقيمين قربه، وتحلل من إحرامه بين عمرة أداها في أشهر الحج وحج السنة نفسها، فعليه هدي، فإن عجز صام 10 أيام.\""
+ },
+ "197.note.-19fd117a195a6d98": {
+  "verdict": "supported",
+  "id": "N4"
+ }
+}

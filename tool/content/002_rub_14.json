@@ -1,0 +1,591 @@
+{
+ "219": {
+  "theme": {
+   "en": "The Companions ask about wine and gambling. In both is great sin and some benefit for people, but the sin is greater. They also ask how much to give: what is beyond their needs. So Allah makes His ayahs clear, that you may reflect.",
+   "ar": "يسأل الصحابة عن الخمر والقمار. فيهما إثم عظيم وبعض المنافع للناس، لكن الإثم أكبر. ويسألون أيضا عن مقدار ما ينفقون، والجواب: ما زاد على حاجتهم. وهكذا يوضح الله آياته لكي تتفكروا.",
+   "src": [
+    "M1",
+    "M4",
+    "N1",
+    "N4",
+    "N5"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains that people were used to wine and gambling, and an outright command to stop would have been hard at first. So this ayah came as a step towards the prohibition, out of Allah's gentleness, mercy and wisdom.",
+   "ar": "يوضح السعدي أن الناس كانوا قد ألفوا الخمر والقمار، وكان الإلزام بتركهما أول الأمر صعبا. فجاءت هذه الآية تمهيدا للتحريم، وهذا من لطف الله ورحمته وحكمته.",
+   "src": [
+    "S2",
+    "S3",
+    "S4"
+   ]
+  },
+  "similar": {
+   "en": "The prohibition itself came later: {{ayah:5:90:3-14}}. When Umar heard it recited, he said: we have stopped, we have stopped.",
+   "ar": "ثم نزل التحريم نفسه: {{ayah:5:90:3-14}}. ولما سمعه عمر قال: انتهينا انتهينا.",
+   "src": [
+    "S4",
+    "K1"
+   ]
+  },
+  "action": {
+   "en": "Find one thing beyond your needs, and pass it on to someone who can use it.",
+   "ar": "ابحث عن شيء يزيد عن حاجتك، وأعطه لمن ينتفع به.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "and gambling",
+    "ar": "والميسر: والقمار",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 18,
+    "en": "here: what is beyond one's needs",
+    "ar": "العفو: ما زاد عن الحاجة هنا",
+    "src": [
+     "M4",
+     "N4"
+    ]
+   }
+  ]
+ },
+ "220": {
+  "theme": {
+   "en": "So that you reflect on this world and the Hereafter. They ask about orphans: improving their affairs is better with Allah; sharing a living is allowed, as they are your brothers. Allah knows who intends harm or good. Had He willed, He would have made it hard.",
+   "ar": "لكي تتفكروا في أمر الدنيا وأمر الآخرة. ويسألون عن اليتامى: إصلاح أحوالهم أفضل عند الله، ومشاركتهم المعيشة جائزة، فهم إخوة لكم. والله يعلم من ينوي الإفساد ومن ينوي الإصلاح. ولو أراد لجعل الأمر شاقا عليكم.",
+   "src": [
+    "M1",
+    "M2",
+    "M4",
+    "M5"
+   ]
+  },
+  "note": {
+   "en": "After the warning against wrongly consuming orphans' property came down, those caring for orphans kept the orphans' food apart, and any left over was held for the orphan until he ate it or it spoiled. This became hard, so they asked the Prophet, peace be upon him, and this ayah came.",
+   "ar": "لما نزل الوعيد على أكل أموال اليتامى ظلما، عزل من يرعونهم طعام اليتيم عن طعامهم، فكان ما يزيد منه يحفظ له حتى يأكله أو يفسد. فشق ذلك عليهم وسألوا النبي صلى الله عليه وسلم، فنزلت هذه الآية.",
+   "src": [
+    "S2",
+    "K6"
+   ]
+  },
+  "action": {
+   "en": "Do something kind for an orphan: a visit, a shared meal, or help with study.",
+   "ar": "اصنع معروفا ليتيم: زيارة، أو وجبة تشاركه فيها، أو مساعدة في الدراسة.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 11,
+    "en": "you mix with them, share your living",
+    "ar": "تخالطوهم: تشاركوهم في المعيشة",
+    "src": [
+     "M4",
+     "N2"
+    ]
+   },
+   {
+    "w": 21,
+    "en": "He would have made it hard for you",
+    "ar": "لأعنتكم: لشق عليكم",
+    "src": [
+     "M5",
+     "N5"
+    ]
+   }
+  ]
+ },
+ "221": {
+  "theme": {
+   "en": "Believers may not marry women who associate partners with Allah, nor may Muslim women be married to such men, until they believe. A believing slave is better, however pleasing the other may be. Such people call to what leads to the Fire; Allah calls towards Paradise.",
+   "ar": "لا يجوز للمؤمنين الزواج من المشركات، ولا تزويج المسلمات من المشركين، حتى يدخلوا في الإيمان. والمملوك المؤمن خير من المشرك وإن نال إعجابكم. فأولئك يدعون إلى ما يقود إلى النار. أما الله فدعوته إلى الجنة.",
+   "src": [
+    "M1",
+    "M2"
+   ]
+  },
+  "similar": {
+   "en": "A number of early commentators say Allah made an exception for the women of the People of the Book: {{ayah:5:5:16-22}}. It is also said that this ayah meant only idol worshippers from the start.",
+   "ar": "يقول عدد من المفسرين الأوائل إن الله استثنى من ذلك نساء أهل الكتاب: {{ayah:5:5:16-22}}. وقيل إن المقصود بهذه الآية عبدة الأوثان وحدهم من الأصل.",
+   "src": [
+    "K2",
+    "K3",
+    "K4",
+    "S1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "you marry",
+    "ar": "تنكحوا: تتزوجوا",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "and surely a slave woman",
+    "ar": "ولأمة: ولامرأة مملوكة",
+    "src": [
+     "M1",
+     "N2"
+    ]
+   }
+  ]
+ },
+ "222": {
+  "theme": {
+   "en": "They ask about menstruation. It is something harmful, so husbands are to refrain from intercourse until the bleeding ends and their wives have bathed. Then it is lawful in the way Allah has permitted. Allah loves those who often repent and those who keep themselves pure.",
+   "ar": "يسأل الصحابة عن الحيض. هو أذى، فعلى الأزواج ترك الجماع حتى ينقطع الدم وتغتسل الزوجات، ثم يباح على الوجه الذي أحله الله. والله يحب من يكثرون من التوبة، ويحب من يحرصون على الطهارة.",
+   "src": [
+    "M1",
+    "N1",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi explains that what husbands are told to leave is intercourse, while touching and lying beside one's wife remain allowed. Ibn Kathir adds that sharing a bed and meals with her is lawful without any disagreement.",
+   "ar": "يوضح البغوي أن المطلوب من الأزواج تركه هو الجماع، أما الملامسة والنوم بجانب الزوجة فجائزان. ويذكر ابن كثير أن مشاركتها الفراش والطعام حلال بلا خلاف.",
+   "src": [
+    "B2",
+    "K7"
+   ]
+  },
+  "action": {
+   "en": "Make wudu slowly, and let asking for forgiveness go with it.",
+   "ar": "توضأ على مهل، واستغفر الله مع وضوئك.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 5,
+    "en": "something harmful or disliked",
+    "ar": "أذى: ما يكره ويؤذي",
+    "src": [
+     "B2",
+     "M1"
+    ]
+   },
+   {
+    "w": 24,
+    "en": "those who repent often",
+    "ar": "التوابين: المكثرين من التوبة",
+    "src": [
+     "M1",
+     "N2"
+    ]
+   }
+  ]
+ },
+ "223": {
+  "theme": {
+   "en": "Allah likens wives to tilled land, for children come from them. Husbands may approach them in any manner, but only in the place children come from. Send good deeds ahead, be mindful of Allah, and know you will meet Him. O Prophet, give the believers good news.",
+   "ar": "يشبه الله الزوجات بأرض الزرع، لأن الأولاد يأتون منهن. وللأزواج أن يأتوهن بأي كيفية، ولكن في موضع الولد وحده. وقدموا الأعمال الصالحة، واتقوا الله، واعلموا أنكم ستلقونه. وبشر المؤمنين أيها النبي.",
+   "src": [
+    "M1",
+    "M2",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "The ayah does not say what the good news is. Al-Sa'di explains that this leaves it general: the believers have good news in this life and in the Hereafter, and every good that comes from faith is part of it.",
+   "ar": "لم تذكر الآية ما هي البشرى. ويوضح السعدي أن ذلك يجعلها عامة: فللمؤمنين البشرى في الدنيا والآخرة، وكل خير يترتب على الإيمان داخل فيها.",
+   "src": [
+    "S3"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "a place of sowing",
+    "ar": "حرث: موضع زرع",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 13,
+    "en": "going to meet Him",
+    "ar": "ملاقوه: ستلقونه",
+    "src": [
+     "M1"
+    ]
+   }
+  ]
+ },
+ "224": {
+  "theme": {
+   "en": "Do not make an oath by Allah a reason to hold back from goodness, piety and making peace between people. If you have sworn to leave a good act, do it and make expiation for your oath. Allah hears your words and knows your deeds.",
+   "ar": "لا تتخذوا القسم بالله حجة لترك البر والتقوى والإصلاح بين الناس. ومن حلف على ترك خير فليفعله وليكفر عن يمينه. فالله يسمع أقوالكم ويعلم أفعالكم.",
+   "src": [
+    "M1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di takes a rule from this ayah: when two goods compete, the more important comes first. Fulfilling an oath is a good, but obeying Allah's commands in these matters is a greater one, so it is put first.",
+   "ar": "يأخذ السعدي من هذه الآية قاعدة: إذا تزاحمت المصالح قدم أهمها. فإتمام اليمين مصلحة، لكن امتثال أوامر الله في هذه الأمور مصلحة أكبر، ولذلك قدمت.",
+   "src": [
+    "S4"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "here: a barrier, a hindrance",
+    "ar": "عرضة: مانعا وحائلا هنا",
+    "src": [
+     "S2",
+     "B2"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "you do good",
+    "ar": "تبروا: تفعلوا الخير",
+    "src": [
+     "S2"
+    ]
+   }
+  ]
+ },
+ "225": {
+  "theme": {
+   "en": "Allah does not hold you to account for oaths that slip off the tongue without intent, but for those your hearts intended. Allah forgives the sins of His servants, and He is Forbearing and does not hasten their punishment.",
+   "ar": "لا يحاسبكم الله على الأيمان التي تجري على اللسان بلا قصد، ولكن يحاسبكم على ما قصدته القلوب منها. والله يغفر ذنوب عباده، وهو حليم لا يعجل لهم العقوبة.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Scholars differ about which oaths are meant. Some say words like \"no, by Allah\" that slip out in talk without intent. Others say it is swearing to something one believes to be true, and then it turns out otherwise. Other views are reported too.",
+   "ar": "اختلف العلماء في الأيمان المقصودة. فقال بعضهم: هي مثل قول \"لا والله\" حين يسبق إلى اللسان في الكلام بلا قصد. وقال آخرون: أن يحلف الإنسان على شيء يظنه صحيحا ثم يتبين خلافه. وهناك أقوال أخرى.",
+   "src": [
+    "B1",
+    "B2"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir compares this to the wording in another surah, about the oaths one firmly binds: {{ayah:5:89:6-10}}.",
+   "ar": "يقارن ابن كثير هذا بما جاء في سورة أخرى عن الأيمان التي يؤكدها صاحبها: {{ayah:5:89:6-10}}.",
+   "src": [
+    "K2"
+   ]
+  },
+  "action": {
+   "en": "Before giving your word, pause and check that your heart means it.",
+   "ar": "قبل أن تعطي كلمتك، توقف وتأكد أن قلبك يقصدها.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "for idle words that do not count",
+    "ar": "باللغو: بالكلام الذي لا يعتد به",
+    "src": [
+     "B1"
+    ]
+   },
+   {
+    "w": 13,
+    "en": "Forbearing, not hastening punishment",
+    "ar": "حليم: لا يعجل بالعقوبة",
+    "src": [
+     "M1",
+     "N2"
+    ]
+   }
+  ]
+ },
+ "226": {
+  "theme": {
+   "en": "Husbands who swear not to be intimate with their wives have a wait of no more than four months, counted from the oath. If they return to their wives within it, Allah is Forgiving and Merciful to them.",
+   "ar": "الأزواج الذين يحلفون على ترك جماع زوجاتهم لهم مهلة لا تزيد عن 4 أشهر تبدأ من الحلف. فإن رجعوا إليهن خلالها، فالله يغفر لهم ويرحمهم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Sa'id ibn al-Musayyab explained that before Islam a man who did not love his wife, and did not want another to marry her, would swear never to approach her. She was left neither unmarried nor with a husband. Allah set a limit to this in Islam.",
+   "ar": "ذكر سعيد بن المسيب أن الرجل قبل الإسلام كان إذا لم يحب زوجته، ولم يرد أن يتزوجها غيره، حلف ألا يقربها أبدا. فتبقى لا هي بلا زوج ولا هي ذات زوج. فجعل الله لذلك أجلا في الإسلام.",
+   "src": [
+    "B1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "they swear an oath",
+    "ar": "يؤلون: يحلفون",
+    "src": [
+     "B1",
+     "T2"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "waiting",
+    "ar": "تربص: انتظار",
+    "src": [
+     "T13",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "227": {
+  "theme": {
+   "en": "If the men who swore that oath are set on divorce, keeping to their oath and not returning to their wives, then Allah hears what they say and knows what they intend, and He will recompense them for it.",
+   "ar": "إذا قصد أصحاب ذلك الحلف الطلاق، فاستمروا في يمينهم ولم يرجعوا إلى زوجاتهم، فالله يسمع أقوالهم ويعلم مقاصدهم، وسيجازيهم عليها.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di finds in the ending a warning to whoever swears this oath meaning to harm his wife. Scholars differ on what follows the four months: some say there is no divorce until the husband pronounces it, others that it takes place once they pass.",
+   "ar": "يرى السعدي في ختام الآية وعيدا لمن يحلف هذا الحلف قاصدا الإضرار بزوجته. واختلف العلماء فيما يكون بعد 4 أشهر: فقال بعضهم لا يقع الطلاق حتى ينطق به الزوج، وقال آخرون يقع بمرورها.",
+   "src": [
+    "S1",
+    "B1",
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "How does remembering that Allah hears you change the way you speak?",
+   "ar": "كيف يغير تذكرك أن الله يسمعك طريقة كلامك؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "they intended, they resolved",
+    "ar": "عزموا: قصدوا وصمموا",
+    "src": [
+     "N1",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "228": {
+  "theme": {
+   "en": "Women divorced after consummation who menstruate wait three cycles before remarrying and may not hide what Allah created in their wombs. Meanwhile their husbands have more right to recall them, if they intend reconciliation. Wives have fair rights like those they owe; men have a degree over them.",
+   "ar": "تنتظر المطلقات المدخول بهن من ذوات الحيض 3 قروء قبل الزواج، ولا يجوز لهن إخفاء ما خلقه الله في الأرحام. وفي هذه المدة يكون الأزواج أحق بمراجعتهن إن قصدوا الإصلاح. وللزوجات حقوق كالتي عليهن وفق المعروف، وللرجال منزلة زائدة عليهن.",
+   "src": [
+    "M1",
+    "N1",
+    "N4",
+    "K1"
+   ]
+  },
+  "note": {
+   "en": "Scholars differ on whether the three cycles are menstrual periods or the times of purity between them. Al-Muyassar explains the men's degree as good companionship, living kindly with their wives, responsibility for the home, and holding the right of divorce.",
+   "ar": "اختلف العلماء في القروء الثلاثة: هل هي الحيضات أم أوقات الطهر بينها. ويفسر التفسير الميسر منزلة الرجال بحسن الصحبة، والعشرة بالمعروف، والقوامة على البيت، وملك الطلاق.",
+   "src": [
+    "B1",
+    "B2",
+    "B3",
+    "N6"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "they wait",
+    "ar": "يتربصن: ينتظرن",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 21,
+    "en": "and their husbands",
+    "ar": "وبعولتهن: وأزواجهن",
+    "src": [
+     "M1",
+     "N4"
+    ]
+   }
+  ]
+ },
+ "229": {
+  "theme": {
+   "en": "Divorce that allows a return is twice; then a wife is kept kindly or released well. He may take back none of her dowry. If the couple, and then their guardians, fear marital duties will fail, she may pay for her release. Whoever crosses Allah's limits does wrong.",
+   "ar": "الطلاق الذي تجوز بعده الرجعة مرتان، ثم إما إبقاء الزوجة بمعاشرة حسنة أو فراقها مع الإحسان إليها. ولا يحل للزوج أخذ شيء من مهرها. فإن خشي الزوجان ثم الأولياء التقصير في الحقوق الزوجية، فلها أن تدفع مالا مقابل الفراق. ومن تجاوز حدود الله فهو ظالم.",
+   "src": [
+    "M1",
+    "M2",
+    "M3",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "Before this there was no limit to divorce. A man could divorce his wife, take her back just before her waiting ended, then divorce her again, over and over, meaning to harm her. This ayah put an end to that.",
+   "ar": "لم يكن للطلاق حد قبل ذلك. فكان الرجل يطلق زوجته، ثم يراجعها قبيل انتهاء عدتها، ثم يطلقها مرة بعد مرة، يريد الإضرار بها. فجاءت هذه الآية وأنهت ذلك.",
+   "src": [
+    "S1",
+    "B1",
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "How would you describe a good parting, between friends or colleagues for example?",
+   "ar": "كيف تصف الفراق الحسن، بين الأصدقاء أو زملاء العمل مثلا؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 5,
+    "en": "a release, letting go",
+    "ar": "تسريح: تخلية سبيل",
+    "src": [
+     "N1",
+     "B2"
+    ]
+   },
+   {
+    "w": 32,
+    "en": "she paid in return for her release",
+    "ar": "افتدت: دفعت مالا مقابل فراقها",
+    "src": [
+     "M2",
+     "N2"
+    ]
+   }
+  ]
+ },
+ "230": {
+  "theme": {
+   "en": "After a third divorce a wife is no longer lawful to that husband until she has married another man, in a valid and consummated marriage. If the second then divorces her, she and the first may remarry, if both think they will keep the rulings Allah has set.",
+   "ar": "بعد الطلقة الثالثة لا تحل المرأة لزوجها الأول حتى تتزوج رجلا آخر زواجا صحيحا يدخل بها فيه. فإن طلقها الثاني، فلا إثم أن تعود هي والأول إلى الزواج، إن غلب على ظنهما أنهما سيلتزمان بأحكام الله.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains that the second marriage must be truly wanted and consummated. If meant to make her lawful to the first husband, it does not do so. If it ends and her waiting period is over, she and the first may remarry by a new contract, both consenting and expecting to keep Allah's limits.",
+   "ar": "يوضح السعدي أن الزواج الثاني يجب أن يكون عن رغبة وأن يتم فيه الدخول. فإن قصد به تحليلها للزوج الأول لم تحل به. وإذا انتهى وانقضت عدتها، جاز لها وللأول أن يعودا بعقد جديد، برضا الاثنين، إن ظنا أنهما سيلتزمان حدود الله.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 17,
+    "en": "they return to each other by a new contract",
+    "ar": "يتراجعا: يعودا بعقد جديد",
+    "src": [
+     "S2",
+     "M1"
+    ]
+   },
+   {
+    "w": 19,
+    "en": "both think it likely",
+    "ar": "ظنا: غلب على ظنهما",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "231": {
+  "theme": {
+   "en": "Husbands whose wives, divorced once or twice, near the end of their waiting must take them back or let go, honourably. Whoever holds them to harm them wrongs himself. They must not take Allah's ayahs in jest, but remember His favour, the Book and wisdom, and fear Him.",
+   "ar": "إذا اقتربت المطلقات طلقة أو طلقتين من نهاية عدتهن، فعلى الأزواج أن يراجعوهن بالحسنى أو يتركوهن بالحسنى. ومن أبقاهن ليضر بهن فقد أوقع الظلم على نفسه. ونهاهم الله عن التلاعب بآياته، وأمرهم أن يذكروا نعمته وما أنزله من كتاب وحكمة، وأن يخافوه.",
+   "src": [
+    "M1",
+    "N1",
+    "N5",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains what taking Allah's ayahs in jest means here: being bold against them and not doing what they require, such as causing harm in keeping a wife or in parting from her.",
+   "ar": "يوضح السعدي معنى اللعب بآيات الله هنا: التجرؤ عليها وعدم العمل بما توجبه، مثل الإضرار بالزوجة في إبقائها أو في فراقها.",
+   "src": [
+    "S2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 12,
+    "en": "to cause harm",
+    "ar": "ضرارا: بقصد الإضرار",
+    "src": [
+     "S1",
+     "M1"
+    ]
+   },
+   {
+    "w": 34,
+    "en": "and the wisdom, here meaning the Sunnah",
+    "ar": "والحكمة: السنة هنا",
+    "src": [
+     "M1",
+     "N5"
+    ]
+   }
+  ]
+ },
+ "232": {
+  "theme": {
+   "en": "When women divorced fewer than three times complete their waiting period, their guardians must not prevent them from remarrying their former husbands, if both agree honourably. This is an admonition for those who believe in Allah and the Last Day. It is better and purer for you.",
+   "ar": "إذا أتمت المطلقات دون الثلاث عدتهن، فلا يجوز لأوليائهن منعهن من العودة إلى أزواجهن بعقد جديد، متى تراضى الطرفان على وجه حسن. بهذا يعظ الله من يؤمن به وباليوم الآخر، وهو أنفع لكم وأطهر.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "It is reported that this came about Ma'qil ibn Yasar. His sister's husband divorced her, and after her waiting period he asked to marry her again. She wished it, but Ma'qil swore to refuse. When the ayah came, he made expiation for his oath and gave her to him in marriage.",
+   "ar": "يروى أنها نزلت في معقل بن يسار. كانت أخته قد طلقها زوجها، ثم خطبها بعد انتهاء عدتها، وكانت راغبة فيه، فحلف معقل ألا يزوجها له. فلما نزلت الآية كفر عن يمينه وزوجها إياه.",
+   "src": [
+    "T2",
+    "T3",
+    "T6",
+    "T8",
+    "B1",
+    "B2"
+   ]
+  },
+  "reflection": {
+   "en": "How do you show respect for a choice that belongs to someone else?",
+   "ar": "كيف تظهر احترامك لقرار هو من حق غيرك؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 6,
+    "en": "you prevent them",
+    "ar": "تعضلوهن: تمنعوهن",
+    "src": [
+     "B3",
+     "M1"
+    ]
+   },
+   {
+    "w": 25,
+    "en": "bringing more growth in good",
+    "ar": "أزكى: أكثر نماء للخير",
+    "src": [
+     "M1",
+     "N3"
+    ]
+   }
+  ]
+ }
+}

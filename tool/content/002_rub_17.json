@@ -1,0 +1,448 @@
+{
+ "253": {
+  "theme": {
+   "en": "Allah favoured some messengers over others: to some He spoke, and some He raised in rank. He gave Isa, son of Maryam, clear miracles. Had He willed, those after them would not have fought, but they differed: some believed and some disbelieved. Allah does what He wills.",
+   "ar": "فضل الله بعض الرسل على بعض، فمنهم من كلمه ومنهم من رفع منزلته، وأعطى عيسى ابن مريم معجزات واضحة. ولو شاء ما تقاتل من جاؤوا بعدهم، لكنهم اختلفوا، فآمن بعضهم وكفر بعضهم، والله يفعل ما يشاء.",
+   "src": [
+    "M1",
+    "M2"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir links this verse to another that says the same about the prophets: {{ayah:17:55:6-14}}",
+   "ar": "يربط ابن كثير هذه الآية بآية أخرى في المعنى نفسه عن الأنبياء: {{ayah:17:55:6-14}}",
+   "src": [
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "Which of the messengers named in this surah would you like to know better?",
+   "ar": "أي الرسل المذكورين في هذه السورة تود أن تعرف عنه أكثر؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 17,
+    "en": "the clear proofs, here miracles",
+    "ar": "البينات: الأدلة الواضحة، وهي هنا المعجزات",
+    "src": [
+     "M1",
+     "N2"
+    ]
+   },
+   {
+    "w": 18,
+    "en": "and We supported and strengthened him",
+    "ar": "وأيدناه: وقويناه",
+    "src": [
+     "M1",
+     "S2"
+    ]
+   }
+  ]
+ },
+ "254": {
+  "theme": {
+   "en": "Believers, spend from what Allah has provided you before the Day of Resurrection comes. On it there is no buying or selling, no friendship to help, and no intercession except by Allah's leave. The disbelievers are the wrongdoers.",
+   "ar": "يا أيها المؤمنون، أنفقوا مما أعطاكم الله قبل مجيء يوم القيامة، حين لا ينفع بيع ولا صداقة، ولا شفاعة إلا بإذن الله. والكافرون هم الظالمون.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di notes that Allah reminds them that He is the One who provided for them, and that He did not command them to give away all they have, only a part of it.",
+   "ar": "يلاحظ السعدي أن الله يذكرهم بأنه هو الذي رزقهم، وأنه لم يأمرهم بإخراج جميع ما في أيديهم، بل بجزء منه.",
+   "src": [
+    "S1"
+   ]
+  },
+  "action": {
+   "en": "Choose one kindness or gift you have been planning, and give it while you have the chance.",
+   "ar": "اختر معروفا أو عطاء كنت تنوي تقديمه، وقدمه ما دامت الفرصة أمامك.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 15,
+    "en": "friendship",
+    "ar": "خلة: صداقة",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 17,
+    "en": "intercession, speaking on another's behalf",
+    "ar": "شفاعة: وساطة لنفع الغير",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "255": {
+  "theme": {
+   "en": "Allah: none is rightly worshipped but Him, the Ever-Living, the self-subsisting Sustainer. Neither drowsiness nor sleep takes Him. All is His. None intercedes without His permission, nor knows of His knowledge except what He wills. His Kursi encompasses the heavens and earth; preserving them never burdens Him.",
+   "ar": "الله لا معبود بحق سواه، الحي، القائم بنفسه المقيم لخلقه. لا يأخذه نعاس ولا نوم. له كل شيء. لا يشفع عنده أحد بغير إذنه، ولا يعرف أحد من علمه إلا ما شاء. كرسيه يحيط بالسماوات والأرض، ولا يثقله حفظهما أبدا.",
+   "src": [
+    "M1",
+    "M2"
+   ]
+  },
+  "note": {
+   "en": "Al-Mukhtasar and al-Muyassar explain that the Kursi is the place of the Lord's two feet. Al-Muyassar adds that none but Allah, glory be to Him, knows how it is.",
+   "ar": "في المختصر والميسر أن الكرسي هو موضع قدمي الرب، ويضيف الميسر أنه لا يعلم كيفيته إلا الله سبحانه.",
+   "src": [
+    "M2",
+    "N3"
+   ]
+  },
+  "prayer": {
+   "en": "When you recite this verse, pause after each part of it and think about what it tells you of Allah.",
+   "ar": "حين تقرأ هذه الآية، قف بعد كل جزء منها، وتأمل ما تخبرك به عن الله.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 6,
+    "en": "who exists by Himself and sustains all creation",
+    "ar": "القيوم: القائم بنفسه، المقيم لجميع خلقه",
+    "src": [
+     "M1",
+     "S2"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "drowsiness",
+    "ar": "سنة: نعاس",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 45,
+    "en": "it weighs on Him, burdens Him",
+    "ar": "يؤوده: يثقله ويشق عليه",
+    "src": [
+     "M2",
+     "N3"
+    ]
+   },
+   {
+    "w": 48,
+    "en": "the Most High, in His essence and attributes, above all His creation",
+    "ar": "العلي: العالي بذاته وصفاته على جميع مخلوقاته",
+    "src": [
+     "N3",
+     "E12"
+    ]
+   }
+  ]
+ },
+ "256": {
+  "theme": {
+   "en": "No one is to be forced to enter Islam, for right guidance has become distinct from error. Whoever rejects all that is worshipped besides Allah and believes in Allah has taken hold of the strongest handhold, which never breaks.",
+   "ar": "لا يجبر أحد على الدخول في الإسلام، فقد تميز طريق الهدى من طريق الضلال. فمن كفر بكل ما يعبد من دون الله، وآمن بالله، فقد تمسك بأقوى سبب لا ينقطع.",
+   "src": [
+    "M1",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "It is reported that this came down about people of the Ansar who had children who were Jews or Christians and wanted to force them into Islam, and Allah forbade them. Ibn Kathir adds that the ruling is general.",
+   "ar": "روي أنها نزلت في قوم من الأنصار كان لهم أولاد من اليهود أو النصارى، فأرادوا إجبارهم على الإسلام، فنهاهم الله عن ذلك. ويضيف ابن كثير أن حكمها عام.",
+   "src": [
+    "K1",
+    "T2"
+   ]
+  },
+  "action": {
+   "en": "If faith comes up in conversation, explain gently and clearly, and leave the other person room to think.",
+   "ar": "إذا جاء الحديث عن الإيمان، فاشرح بلطف ووضوح، واترك لمن أمامك مساحة ليفكر.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 11,
+    "en": "taghut: whatever is worshipped besides Allah",
+    "ar": "بالطاغوت: بكل ما يعبد من دون الله",
+    "src": [
+     "M1",
+     "N2"
+    ]
+   },
+   {
+    "w": 17,
+    "en": "the firmest, the strongest",
+    "ar": "الوثقى: الأقوى والأمتن",
+    "src": [
+     "M1",
+     "N2"
+    ]
+   }
+  ]
+ },
+ "257": {
+  "theme": {
+   "en": "Allah is the guardian of those who believe: He brings them out of the darkness of disbelief into the light of faith. The patrons of the disbelievers are false gods and idols, who take them from light into darkness. They are people of the Fire, there forever.",
+   "ar": "الله يتولى المؤمنين، فينقلهم من ظلمات الكفر إلى نور الإيمان. أما الكافرون فأولياؤهم الأنداد والأوثان، ينقلونهم من النور إلى الظلمات. وهؤلاء أهل النار الباقون فيها أبدا.",
+   "src": [
+    "M1",
+    "N1",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir explains why light is singular here and darkness is plural: the truth is one, while disbelief is of many kinds, all of them false.",
+   "ar": "يبين ابن كثير لماذا جاء النور مفردا والظلمات جمعا: فالحق واحد، والكفر أجناس كثيرة كلها باطلة.",
+   "src": [
+    "K1"
+   ]
+  },
+  "prayer": {
+   "en": "As you recite this, ask Allah to be your guardian and to keep your heart in the light of faith.",
+   "ar": "حين تقرأ هذه الآية، اسأل الله أن يتولاك وأن يبقي قلبك في نور الإيمان.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "supporter and helper",
+    "ar": "ولي: ناصر ومعين",
+    "src": [
+     "B1",
+     "T2"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "darkness, here meaning disbelief",
+    "ar": "الظلمات: جمع ظلمة، وهي هنا الكفر",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "258": {
+  "theme": {
+   "en": "Allah had given a man kingship, so he transgressed and argued with Ibrahim about his Lord. Ibrahim said his Lord gives life and causes death, and the man claimed the same. So Ibrahim asked him to bring the sun from the west, and the disbeliever had no answer.",
+   "ar": "أعطى الله رجلا الملك فطغى وجادل إبراهيم في ربه. قال إبراهيم إن ربه يحيي الخلق ويميتهم، فادعى الرجل ذلك لنفسه. فطلب منه إبراهيم أن يأتي بالشمس من جهة الغرب، فعجز الكافر عن الجواب.",
+   "src": [
+    "M1",
+    "M2"
+   ]
+  },
+  "note": {
+   "en": "By his claim to give life and cause death, the man meant that he could kill whomever he wished and spare whomever he wished. Ibrahim then moved to an argument he could not answer.",
+   "ar": "قصد الرجل بادعائه الإحياء والإماتة أنه يقتل من يريد ويعفو عمن يريد، فانتقل إبراهيم إلى حجة لم يستطع الرد عليها.",
+   "src": [
+    "M1",
+    "N2"
+   ]
+  },
+  "action": {
+   "en": "If someone disagrees with you on something that matters, look for a clear example they can see for themselves.",
+   "ar": "إذا خالفك أحد في أمر مهم، فابحث عن مثال واضح يمكنه أن يراه بنفسه.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "argued, disputed",
+    "ar": "حاج: جادل وخاصم",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 35,
+    "en": "was confounded, left without an answer",
+    "ar": "فبهت: تحير وانقطعت حجته",
+    "src": [
+     "M2",
+     "N2"
+    ]
+   }
+  ]
+ },
+ "259": {
+  "theme": {
+   "en": "A man passed a ruined town and wondered how Allah would give it life after its death. Allah made him die for a hundred years, then revived him. His food and drink had not changed, and he saw the bones of his donkey raised and clothed with flesh.",
+   "ar": "مر رجل على قرية مهدمة فتعجب كيف يحييها الله بعد موتها. فأماته الله 100 سنة ثم أحياه، فوجد طعامه وشرابه لم يتغيرا، ورأى عظام حماره ترتفع وتكسى باللحم.",
+   "src": [
+    "M1",
+    "M2",
+    "M4"
+   ]
+  },
+  "note": {
+   "en": "Commentators differ about who this man was and which town he passed. Al-Sa'di counts what happened to him as a great proof, seen in this world, of the resurrection and the recompense.",
+   "ar": "اختلف المفسرون في هذا الرجل من هو، وفي القرية التي مر بها. ويعد السعدي ما جرى له دليلا عظيما محسوسا في الدنيا على البعث والجزاء.",
+   "src": [
+    "B2",
+    "S2"
+   ]
+  },
+  "reflection": {
+   "en": "Where have you seen Allah bring back something that seemed to be over?",
+   "ar": "أين رأيت الله يعيد الحياة إلى شيء كان يبدو أنه انتهى؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 6,
+    "en": "fallen in, ruined",
+    "ar": "خاوية: ساقطة متهدمة",
+    "src": [
+     "N1",
+     "M1"
+    ]
+   },
+   {
+    "w": 52,
+    "en": "We raise them and join them together",
+    "ar": "ننشزها: نرفعها ونضم بعضها إلى بعض",
+    "src": [
+     "M4",
+     "N4"
+    ]
+   }
+  ]
+ },
+ "260": {
+  "theme": {
+   "en": "Ibrahim asked his Lord to show him how He gives life to the dead. He already believed, but wanted his heart more at rest. Allah told him to take four birds, cut them up, place parts on the hills and call them: they would come swiftly.",
+   "ar": "سأل إبراهيم ربه أن يريه كيف يحيي الأموات، وكان مؤمنا بذلك، لكنه أراد زيادة في طمأنينة قلبه. فأمره الله أن يأخذ 4 طيور ويقطعها، ويضع أجزاءها على الجبال، ثم يناديها فتأتيه مسرعة.",
+   "src": [
+    "M1",
+    "M3"
+   ]
+  },
+  "note": {
+   "en": "Reports name different birds. Ibn Kathir says there is no use in fixing which they were, and al-Sa'di says the sign is achieved with any kind.",
+   "ar": "تعددت الروايات في أنواع هذه الطيور. ويقول ابن كثير إنه لا فائدة من تعيينها، ويقول السعدي إن الآية تحصل بأي نوع منها.",
+   "src": [
+    "K2",
+    "S1"
+   ]
+  },
+  "action": {
+   "en": "Write down a question of faith you want to understand better, and take it to someone of knowledge.",
+   "ar": "اكتب سؤالا عن الإيمان تريد أن تفهمه أكثر، واعرضه على أحد أهل العلم.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 14,
+    "en": "so that it may be at rest",
+    "ar": "ليطمئن: ليسكن ويهدأ",
+    "src": [
+     "M3",
+     "B2"
+    ]
+   },
+   {
+    "w": 21,
+    "en": "here: draw them close, also explained as: cut them up",
+    "ar": "فصرهن: هنا اضممهن، وفسرت أيضا بمعنى قطعهن",
+    "src": [
+     "M3",
+     "K3"
+    ]
+   }
+  ]
+ },
+ "261": {
+  "theme": {
+   "en": "Those who spend their wealth in Allah's cause are like a seed planted in good soil that grows seven ears, each with a hundred grains. Allah multiplies the reward for whom He wills. His favour is vast, and He knows who deserves it.",
+   "ar": "من يبذل ماله في سبيل الله تشبه حاله حبة زرعت في أرض طيبة، فأخرجت 7 سنابل، في كل واحدة منها 100 حبة. ويزيد الله الثواب لمن يشاء، وفضله واسع، وهو عليم بمن يستحقه.",
+   "src": [
+    "M1",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains that the increase depends on the faith and sincerity in the giver's heart, and on the fruits of the gift, since some giving leads to a chain of benefits.",
+   "ar": "يبين السعدي أن المضاعفة بحسب ما في قلب المنفق من إيمان وإخلاص، وبحسب ثمرات نفقته، فبعض طرق الخير تترتب عليها منافع متسلسلة.",
+   "src": [
+    "S2"
+   ]
+  },
+  "action": {
+   "en": "Support something whose benefit carries on, such as a book, a lesson or a tree.",
+   "ar": "ساهم في شيء يستمر نفعه، مثل كتاب أو درس أو شجرة.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 11,
+    "en": "ears of grain",
+    "ar": "سنابل: جمع سنبلة، وهي موضع الحب من الزرع",
+    "src": [
+     "B1",
+     "N2"
+    ]
+   },
+   {
+    "w": 18,
+    "en": "multiplies",
+    "ar": "يضاعف: يزيد أضعافا",
+    "src": [
+     "M1",
+     "B2"
+    ]
+   }
+  ]
+ },
+ "262": {
+  "theme": {
+   "en": "Those who spend their wealth in Allah's cause, and then do not follow it with reminders of the favour or with hurt, have their reward with their Lord. They will have no fear for what lies ahead, and they will not grieve.",
+   "ar": "الذين يبذلون المال في سبيل الله، ولا يذكرون من أعطوه بفضلهم عليه ولا يؤذونه بعد ذلك، ثوابهم محفوظ عند ربهم، ولا يخافون مما يستقبلهم، ولا يحزنون.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Reminding people of a favour can be done by words or by actions. Al-Tabari explains it as making it plain to them that you have done them a kindness.",
+   "ar": "قد يكون المن بالقول أو بالفعل. ويفسره الطبري بأن يظهر المعطي لمن أعطاه أنه صنع إليه معروفا.",
+   "src": [
+    "T2",
+    "K1"
+   ]
+  },
+  "action": {
+   "en": "The next time you help someone, let the favour go unmentioned.",
+   "ar": "حين تساعد أحدا في المرة القادمة، لا تذكره بما صنعت له.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 11,
+    "en": "reminding someone of a favour done to them",
+    "ar": "منا: تذكيرا بالمعروف على وجه التفضل",
+    "src": [
+     "K1",
+     "T2"
+    ]
+   },
+   {
+    "w": 13,
+    "en": "hurt, harm",
+    "ar": "أذى: إساءة ومكروها",
+    "src": [
+     "N1",
+     "K2"
+    ]
+   }
+  ]
+ }
+}

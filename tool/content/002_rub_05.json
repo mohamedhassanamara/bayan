@@ -1,0 +1,714 @@
+{
+ "75": {
+  "theme": {
+   "en": "Allah asks the Prophet, peace be upon him, and the believers: do you hope that these Jews will believe you, when a group of their scholars used to hear Allah's words in the Torah, then change them after understanding them, knowing what they did?",
+   "ar": "يسأل الله النبي صلى الله عليه وسلم والمؤمنين: هل ترجون أن يصدقكم هؤلاء اليهود، وقد كان جماعة من علمائهم يسمعون كلام الله في التوراة، ثم يغيرونه بعد أن فهموه، وهم على علم بما يفعلون؟",
+   "src": [
+    "M1",
+    "M2",
+    "B2"
+   ]
+  },
+  "note": {
+   "en": "It is also reported that the group meant here is from the seventy men Musa chose: some of them heard Allah's words, then reported them differently to their people.",
+   "ar": "وروي أيضا أن المقصودين هنا من السبعين رجلا الذين اختارهم موسى، سمع بعضهم كلام الله ثم نقلوه إلى قومهم على غير وجهه.",
+   "src": [
+    "B2",
+    "B3"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir compares this to another verse about them: {{ayah:5:13:7-10}}.",
+   "ar": "يشبه ابن كثير هذا بآية أخرى فيهم: {{ayah:5:13:7-10}}.",
+   "src": [
+    "K3"
+   ]
+  },
+  "action": {
+   "en": "Before you pass on the meaning of an ayah, look it up in a trusted tafsir.",
+   "ar": "قبل أن تنقل معنى آية إلى غيرك، راجعه في تفسير موثوق.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "do you then hope",
+    "ar": "أفتطمعون: أفترجون",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 12,
+    "en": "they change or distort it",
+    "ar": "يحرفونه: يغيرونه عن حقيقته",
+    "src": [
+     "M2",
+     "N2"
+    ]
+   }
+  ]
+ },
+ "76": {
+  "theme": {
+   "en": "When some of these Jews met the believers, they professed faith with their tongues. Alone together, they blamed one another: why tell them what Allah made clear to you about Muhammad in the Torah, so that they use it as proof against you before your Lord?",
+   "ar": "كان بعض هؤلاء اليهود إذا لقوا المؤمنين أظهروا الإيمان بألسنتهم. فإذا انفردوا تلاوموا: لماذا تخبرونهم بما بينه الله لكم في التوراة من أمر محمد، فيكون حجة لهم عليكم عند ربكم؟",
+   "src": [
+    "M1",
+    "S1",
+    "N1"
+   ]
+  },
+  "reflection": {
+   "en": "Whom do you know who speaks the same way in every company, and what do you learn from them?",
+   "ar": "من تعرف ممن يكون كلامه واحدا في كل مجلس، وماذا تتعلم منه؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 7,
+    "en": "he was alone with someone",
+    "ar": "خلا: انفرد",
+    "src": [
+     "N1",
+     "S1"
+    ]
+   },
+   {
+    "w": 17,
+    "en": "so that they argue against you with proof",
+    "ar": "ليحاجوكم: ليخاصموكم ويحتجوا عليكم",
+    "src": [
+     "B3",
+     "S2"
+    ]
+   }
+  ]
+ },
+ "77": {
+  "theme": {
+   "en": "These Jews acted as though they were unaware that Allah knows what they hide and what they show, whether words or deeds.",
+   "ar": "تصرف هؤلاء اليهود وكأنهم يغفلون عن أن الله يعلم ما يخفونه وما يظهرونه من أقوالهم وأفعالهم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "They thought that if they kept their belief secret among themselves, the believers would have no proof against them. Al-Sa'di calls this a great mistake, since Allah knows their secrets and makes plain to His servants what they are upon.",
+   "ar": "ظنوا أنهم إذا كتموا ما يعتقدونه فيما بينهم فلن تكون للمؤمنين حجة عليهم. ويصف السعدي هذا بأنه غلط كبير، فالله يعلم سرهم، ويظهر لعباده ما هم عليه.",
+   "src": [
+    "S1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 6,
+    "en": "they hide, keep secret",
+    "ar": "يسرون: يخفون",
+    "src": [
+     "B1",
+     "M1"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "they show openly",
+    "ar": "يعلنون: يظهرون",
+    "src": [
+     "B1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "78": {
+  "theme": {
+   "en": "Among these Jews was a group who did not read or write and did not know what is in the Torah. All they had were lies taken from their leaders, and they supposed these to be the Torah that Allah sent down.",
+   "ar": "كان من هؤلاء اليهود جماعة لا تعرف القراءة والكتابة، ولا تعلم ما في التوراة. وليس عندهم إلا أكاذيب أخذوها من كبرائهم، يظنونها التوراة التي أنزلها الله.",
+   "src": [
+    "N1",
+    "M1"
+   ]
+  },
+  "note": {
+   "en": "One word here, \"amaniyy\", is explained in different ways: some say it means recitation only, without more knowledge of the Book, and others say lies and false guesses.",
+   "ar": "في الآية كلمة \"أماني\"، ولها أكثر من تفسير: فمما قيل إنها التلاوة فقط دون علم بالكتاب، ومما قيل إنها الأكاذيب والظنون الفاسدة.",
+   "src": [
+    "B2",
+    "S1",
+    "N1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "people who do not read or write",
+    "ar": "أميون: لا يقرؤون ولا يكتبون",
+    "src": [
+     "B1",
+     "T5"
+    ]
+   }
+  ]
+ },
+ "79": {
+  "theme": {
+   "en": "Ruin and severe punishment are for those corrupt scholars among the Jews who wrote the Book with their own hands, then falsely said it was from Allah, for a small worldly gain such as wealth or position. Ruin to them for what they wrote and what they earned.",
+   "ar": "هلاك وعذاب شديد لعلماء السوء من اليهود الذين كتبوا الكتاب بأيديهم هم، ثم نسبوه كذبا إلى الله، ليأخذوا مقابلا زهيدا من الدنيا كالمال والرئاسة. فالهلاك لهم على ما كتبوه، وعلى ما كسبوه من ورائه.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di says they wronged people in two ways: by confusing their religion for them, and by taking their wealth without right. That is why the threat is repeated for each.",
+   "ar": "يقول السعدي إنهم ظلموا الناس من وجهين: لبسوا عليهم دينهم، وأخذوا أموالهم بغير حق، ولذلك جاء الوعيد على كل واحد من الأمرين.",
+   "src": [
+    "S2"
+   ]
+  },
+  "action": {
+   "en": "Read one message again before you send it, and make sure every word in it is true.",
+   "ar": "أعد قراءة رسالة قبل إرسالها، وتأكد من صدق كل كلمة فيها.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "so ruin and severe punishment",
+    "ar": "فويل: فهلاك وعذاب شديد",
+    "src": [
+     "M1",
+     "S2"
+    ]
+   },
+   {
+    "w": 13,
+    "en": "a price, something taken in exchange",
+    "ar": "ثمنا: عوضا يؤخذ مقابل الشيء",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "80": {
+  "theme": {
+   "en": "These Jews claimed that the Fire would touch them for only a few days. The Prophet, peace be upon him, is told to ask: did you take a promise from Allah, who never breaks His promise, or do you say about Him what you do not know?",
+   "ar": "زعم هؤلاء اليهود أن النار لن تصيبهم إلا أياما قليلة. فأمر الله النبي صلى الله عليه وسلم أن يسألهم: هل أخذتم من الله وعدا بذلك، وهو لا يخلف وعده، أم تنسبون إليه ما لا علم لكم به؟",
+   "src": [
+    "B1",
+    "M1",
+    "M2"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di adds that speaking about Allah without knowledge is among the gravest of forbidden things.",
+   "ar": "يضيف السعدي أن القول على الله بلا علم من أعظم المحرمات.",
+   "src": [
+    "S4"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 6,
+    "en": "few, easily counted",
+    "ar": "معدودة: قليلة يسهل عدها",
+    "src": [
+     "S1",
+     "N1"
+    ]
+   },
+   {
+    "w": 11,
+    "en": "a promise, a firm pledge",
+    "ar": "عهدا: وعدا مؤكدا",
+    "src": [
+     "M1",
+     "B2"
+    ]
+   }
+  ]
+ },
+ "81": {
+  "theme": {
+   "en": "It is not as they imagine. Whoever earns the evil of disbelief, and is surrounded by his sins from every side, will be among the people of the Fire and remain in it forever.",
+   "ar": "ليس الأمر كما يتوهمون. فمن كسب سيئة الكفر، وأحاطت به ذنوبه من كل جانب، فهو من أهل النار، يمكث فيها أبدا.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains that the evil meant here is shirk, associating others with Allah, because sin does not surround a person who has faith.",
+   "ar": "يبين السعدي أن المراد بالسيئة هنا الشرك، لأن من معه الإيمان لا تحيط به خطيئته.",
+   "src": [
+    "S2"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir compares this passage to {{ayah:4:123:0-5}}.",
+   "ar": "يرى ابن كثير أن هذا المقام شبيه بقوله تعالى: {{ayah:4:123:0-5}}.",
+   "src": [
+    "K3"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "no, on the contrary; it corrects their claim",
+    "ar": "بلى: ليس الأمر كما قالوا، وهي رد لقولهم",
+    "src": [
+     "S1",
+     "M1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "and it surrounded from every side",
+    "ar": "وأحاطت: وأحدقت من كل جانب",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "82": {
+  "theme": {
+   "en": "Those who believe in Allah and His Messenger and do righteous deeds are the people of Paradise, and they will remain in it forever.",
+   "ar": "من آمن بالله ورسوله وعمل الأعمال الصالحة فهو من أهل الجنة، يقيم فيها أبدا لا يخرج منها.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di mentions two conditions for a deed to be righteous: that it is done sincerely for Allah alone, and that it follows the way of His Messenger.",
+   "ar": "يذكر السعدي شرطين ليكون العمل صالحا: أن يكون خالصا لله، وأن يكون متبعا فيه سنة رسوله.",
+   "src": [
+    "S1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "the good deeds that agree with Allah's law",
+    "ar": "الصالحات: الأعمال الموافقة لشرع الله",
+    "src": [
+     "N1",
+     "T3"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "staying forever",
+    "ar": "خالدون: مقيمون أبدا",
+    "src": [
+     "T5",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "83": {
+  "theme": {
+   "en": "Allah took a covenant from the Children of Israel: worship Him alone, be good to parents, relatives, orphans and the poor, speak kindly to people, establish prayer and give zakah. Then, except for a few of them, they turned away from it.",
+   "ar": "أخذ الله العهد على بني إسرائيل أن يعبدوه وحده، وأن يحسنوا إلى الوالدين والأقارب واليتامى والمحتاجين، وأن يكلموا الناس بالكلام الطيب، وأن يؤدوا الصلاة والزكاة. ثم أعرضوا عن ذلك إلا قليلا منهم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Several meanings are given for speaking good to people: telling the truth about Muhammad, peace be upon him, calling to good and forbidding wrong, or gentle speech and good character.",
+   "ar": "في معنى القول الحسن أكثر من تفسير: فمما قيل إنه الصدق في شأن محمد صلى الله عليه وسلم، ومما قيل إنه الأمر بالمعروف والنهي عن المنكر، ومما قيل إنه لين الكلام وحسن الخلق.",
+   "src": [
+    "B2"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir notes that Allah joins His right with the right of parents, as in {{ayah:17:23:0-7}}.",
+   "ar": "يذكر ابن كثير أن الله يقرن بين حقه وحق الوالدين، كما في قوله: {{ayah:17:23:0-7}}.",
+   "src": [
+    "K2"
+   ]
+  },
+  "action": {
+   "en": "Contact a relative you have not heard from for a while, and say something kind.",
+   "ar": "تواصل مع قريب لم تسمع صوته منذ مدة، وقل له كلمة طيبة.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 13,
+    "en": "and the orphans, children whose father has died",
+    "ar": "واليتامى: والأطفال الذين مات آباؤهم",
+    "src": [
+     "B2",
+     "N1"
+    ]
+   },
+   {
+    "w": 17,
+    "en": "good, kind (speech)",
+    "ar": "حسنا: كلاما طيبا",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "84": {
+  "theme": {
+   "en": "Allah reminds the Children of Israel of a firm covenant in the Torah: that they would not shed one another's blood and would not drive one another out of their homes. They acknowledged it and bore witness that it was true.",
+   "ar": "يذكر الله بني إسرائيل بعهد مؤكد أخذه عليهم في التوراة: ألا يسفك بعضهم دم بعض، وألا يخرج بعضهم بعضا من بيوتهم. وقد أقروا به وشهدوا على صحته.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "The tafsirs relate this to the Jews who lived in Madinah at the time of the Prophet, peace be upon him: Banu Qaynuqa, Banu an-Nadir and Banu Qurayzah. Each allied with Aws or Khazraj, and when those two fought, each helped its ally.",
+   "ar": "تربط التفاسير هذا باليهود الذين كانوا بالمدينة في زمن النبي صلى الله عليه وسلم: بني قينقاع وبني النضير وبني قريظة. فقد حالف كل منهم الأوس أو الخزرج، وكانوا إذا وقعت الحرب بين الأوس والخزرج أعان كل فريق حليفه.",
+   "src": [
+    "S1",
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "How could you help a neighbour feel safe and at home where they live?",
+   "ar": "كيف يمكنك أن تجعل جارا لك يشعر بالأمان والراحة في مسكنه؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "you shed, spill",
+    "ar": "تسفكون: تريقون",
+    "src": [
+     "B1",
+     "T4"
+    ]
+   },
+   {
+    "w": 12,
+    "en": "you acknowledged, admitted",
+    "ar": "أقررتم: اعترفتم",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "85": {
+  "theme": {
+   "en": "Yet the Jewish tribes allied with Aws and Khazraj killed and expelled one another, then ransomed those taken captive. They believed in part of the Book and rejected part. The recompense is disgrace in this world and the severest punishment on the Day of Resurrection.",
+   "ar": "ومع ذلك كانت القبائل اليهودية المحالفة للأوس والخزرج يقتل بعضها بعضا ويخرج بعضها بعضا، ثم يفدون من وقع منهم في الأسر. فآمنوا ببعض ما في كتابهم وكفروا ببعضه. وجزاؤهم الذل في الدنيا وأعظم العذاب يوم القيامة.",
+   "src": [
+    "M1",
+    "M2",
+    "K6"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di takes from this that faith calls for doing what Allah commands and keeping away from what He forbids, and that the deeds He commands are part of faith.",
+   "ar": "يستدل السعدي بهذا على أن الإيمان يقتضي فعل ما أمر الله به واجتناب ما نهى عنه، وأن الأعمال المأمور بها من الإيمان.",
+   "src": [
+    "S1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 10,
+    "en": "you help one another",
+    "ar": "تظاهرون: تتعاونون",
+    "src": [
+     "B1",
+     "T5"
+    ]
+   },
+   {
+    "w": 34,
+    "en": "disgrace, humiliation",
+    "ar": "خزي: ذل ومهانة",
+    "src": [
+     "M2",
+     "N4"
+    ]
+   }
+  ]
+ },
+ "86": {
+  "theme": {
+   "en": "Those who believed in part of the Book and rejected part preferred the life of this world to the Hereafter, choosing what passes over what lasts. Their punishment will not be lightened, and no one will help them against it.",
+   "ar": "هؤلاء الذين آمنوا ببعض كتابهم وكفروا ببعضه فضلوا الدنيا على الآخرة، فاختاروا ما يفنى على ما يبقى. فلن يخفف عذابهم، ولن يجدوا من ينصرهم منه.",
+   "src": [
+    "T1",
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains what led them there: they imagined that they would be shamed if they did not help their allies.",
+   "ar": "يبين السعدي ما دفعهم إلى ذلك: فقد توهموا أن عارا سيلحقهم إن لم يعينوا حلفاءهم.",
+   "src": [
+    "S2"
+   ]
+  },
+  "action": {
+   "en": "Set aside ten minutes for something whose good will last, away from your phone.",
+   "ar": "خصص 10 دقائق لعمل يبقى نفعه، بعيدا عن هاتفك.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "they took in exchange",
+    "ar": "اشتروا: استبدلوا",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "it is made lighter",
+    "ar": "يخفف: يهون ويقلل",
+    "src": [
+     "B1",
+     "K1"
+    ]
+   }
+  ]
+ },
+ "87": {
+  "theme": {
+   "en": "Allah gave Musa the Torah, sent messengers after him, gave Isa son of Maryam clear signs and strengthened him with Jibril. Yet whenever a messenger brought the Children of Israel what they did not desire, they grew arrogant, denying some and killing others.",
+   "ar": "آتى الله موسى التوراة، وأرسل بعده رسلا، وأعطى عيسى ابن مريم آيات واضحة وقواه بجبريل. ومع ذلك كان بنو إسرائيل كلما جاءهم رسول بما يخالف أهواءهم تكبروا، فكذبوا فريقا من الرسل وقتلوا فريقا.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di mentions that most commentators take the Holy Spirit here to be Jibril, while another explanation is the faith with which Allah supports His servants.",
+   "ar": "يذكر السعدي أن أكثر المفسرين على أن روح القدس هنا هو جبريل، ومما قيل إنه الإيمان الذي يؤيد الله به عباده.",
+   "src": [
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "When did advice you did not want to hear turn out to be good for you?",
+   "ar": "متى تبين لك أن نصيحة لم تكن تود سماعها كانت خيرا لك؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "and We sent one after another",
+    "ar": "وقفينا: وأتبعنا بعضهم خلف بعض",
+    "src": [
+     "T6",
+     "B1"
+    ]
+   },
+   {
+    "w": 13,
+    "en": "and We strengthened him",
+    "ar": "وأيدناه: وقويناه",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "88": {
+  "theme": {
+   "en": "These Jews told the Prophet, peace be upon him, that their hearts were covered and his words did not reach them. It was not so: Allah cursed them and drove them from His mercy because of their disbelief.",
+   "ar": "قال هؤلاء اليهود للنبي صلى الله عليه وسلم إن قلوبهم مغطاة لا يصل إليها قوله. وليس الأمر كما زعموا، بل لعنهم الله وطردهم من رحمته بسبب كفرهم.",
+   "src": [
+    "M1",
+    "N1",
+    "N2",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "The closing words can be understood in two ways, Al-Sa'di says: few of them are believers, or the faith they have is little while their disbelief is much.",
+   "ar": "يذكر السعدي لخاتمة الآية معنيين: أن المؤمن منهم قليل، أو أن إيمانهم قليل وكفرهم هو الكثير.",
+   "src": [
+    "S1"
+   ]
+  },
+  "similar": {
+   "en": "Qatadah compared their words to those in {{ayah:41:5:0-6}}.",
+   "ar": "شبه قتادة قولهم بما جاء في قوله تعالى: {{ayah:41:5:0-6}}.",
+   "src": [
+    "K7"
+   ]
+  },
+  "action": {
+   "en": "Listen to a page of Quran with nothing else in your hands.",
+   "ar": "استمع إلى صفحة من القرآن دون أن يشغل يديك شيء آخر.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "wrapped, covered",
+    "ar": "غلف: عليها غطاء",
+    "src": [
+     "B1",
+     "T4"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "He cursed them, drove them from His mercy",
+    "ar": "لعنهم: طردهم من رحمته",
+    "src": [
+     "B2",
+     "N2"
+    ]
+   }
+  ]
+ },
+ "89": {
+  "theme": {
+   "en": "The Quran came to these Jews from Allah, confirming their Torah. Before that they used to seek victory over the idolaters through the prophet to come. Yet when what they recognised came to them, they disbelieved in it. Allah's curse is on the disbelievers.",
+   "ar": "جاء القرآن إلى هؤلاء اليهود من عند الله مصدقا لتوراتهم. وكانوا قبل ذلك يستنصرون على المشركين بالنبي المنتظر، فلما جاءهم الحق الذي عرفوه كفروا به. فلعنة الله على الكافرين.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Men of the Ansar told how their Jewish neighbours used to say that a prophet was about to be sent and that they would follow him. When Allah sent His Messenger from Quraysh, the Ansar followed him and those neighbours disbelieved.",
+   "ar": "حكى رجال من الأنصار أن جيرانهم من اليهود كانوا يقولون إن نبيا اقترب زمانه وسيتبعونه. فلما بعث الله رسوله من قريش اتبعه الأنصار وكفر به أولئك الجيران.",
+   "src": [
+    "K2",
+    "K3",
+    "K4"
+   ]
+  },
+  "reflection": {
+   "en": "What do you know of the Prophet, peace be upon him, that draws your heart to follow him?",
+   "ar": "ماذا تعرف عن النبي صلى الله عليه وسلم مما يحبب إلى قلبك اتباعه؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 6,
+    "en": "confirming, agreeing with",
+    "ar": "مصدق: موافق ومؤيد",
+    "src": [
+     "B1",
+     "M1"
+    ]
+   },
+   {
+    "w": 12,
+    "en": "they ask for victory",
+    "ar": "يستفتحون: يطلبون النصر",
+    "src": [
+     "B1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "90": {
+  "theme": {
+   "en": "How bad is what these Jews took in exchange for faith: they rejected what Allah sent down, out of envy that He gave prophethood and the Quran to Muhammad, peace be upon him. So they earned anger upon anger, and the disbelievers will have a humiliating punishment.",
+   "ar": "بئس ما أخذه هؤلاء اليهود بدلا من الإيمان: فقد كفروا بما أنزل الله حسدا لأنه خص محمدا صلى الله عليه وسلم بالنبوة والقرآن. فاستحقوا غضبا فوق غضب، وللكافرين عذاب يذلهم.",
+   "src": [
+    "M1",
+    "M2"
+   ]
+  },
+  "note": {
+   "en": "The double anger is explained in more than one way. Ibn Abbas: for what they neglected of the Torah, then for rejecting this Prophet. Abu al-Aliyah: for rejecting Isa and the Gospel, then Muhammad and the Quran.",
+   "ar": "في معنى الغضبين أكثر من قول. فعن ابن عباس أن الأول لما ضيعوه من التوراة والثاني لكفرهم بهذا النبي. وعن أبي العالية أن الأول لكفرهم بعيسى والإنجيل والثاني لكفرهم بمحمد والقرآن.",
+   "src": [
+    "K5",
+    "K7"
+   ]
+  },
+  "action": {
+   "en": "When you hear of a blessing someone has received, ask Allah to bless them in it.",
+   "ar": "حين تسمع بنعمة نالها أحد، ادع الله أن يبارك له فيها.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 9,
+    "en": "out of envy and injustice",
+    "ar": "بغيا: حسدا وظلما",
+    "src": [
+     "M1",
+     "B2"
+    ]
+   },
+   {
+    "w": 26,
+    "en": "humiliating",
+    "ar": "مهين: مذل",
+    "src": [
+     "M2",
+     "N2"
+    ]
+   }
+  ]
+ },
+ "91": {
+  "theme": {
+   "en": "When told to believe in what Allah revealed to His Messenger, these Jews said they believed in what came to their own prophets, and rejected the rest, though the Quran is the truth agreeing with what they have. Why then were prophets killed before, if they truly believed?",
+   "ar": "إذا قيل لهؤلاء اليهود أن يؤمنوا بما أنزل الله على رسوله، قالوا إنهم يؤمنون بما أنزل على أنبيائهم، ويكفرون بغيره، مع أن القرآن هو الحق الموافق لما عندهم. فلماذا قتل الأنبياء من قبل إن كانوا مؤمنين حقا؟",
+   "src": [
+    "M1",
+    "M2"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di says that the faith which benefits is faith in all that Allah sent down to all His messengers, whether it was sent to one's own people or to others.",
+   "ar": "يقول السعدي إن الإيمان النافع هو الإيمان بكل ما أنزله الله على جميع رسله، سواء أنزل على قوم المرء أم على غيرهم.",
+   "src": [
+    "S1"
+   ]
+  },
+  "similar": {
+   "en": "Al-Sa'di recalls the verse about those who say: {{ayah:4:150:12-15}}.",
+   "ar": "يستشهد السعدي بآية فيمن يقولون: {{ayah:4:150:12-15}}.",
+   "src": [
+    "S2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 14,
+    "en": "what is other than it, besides it",
+    "ar": "وراءه: سواه وغيره",
+    "src": [
+     "B1",
+     "T5"
+    ]
+   },
+   {
+    "w": 17,
+    "en": "confirming, agreeing with",
+    "ar": "مصدقا: موافقا ومؤيدا",
+    "src": [
+     "M1",
+     "K2"
+    ]
+   }
+  ]
+ }
+}

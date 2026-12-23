@@ -1,0 +1,236 @@
+{
+ "233.theme.1aee6a05678223f8": {
+  "verdict": "partly",
+  "id": "M2",
+  "why": "The condition for early weaning is cut short: M2 and N2 require consultation as well as mutual consent, for the good of the child. The card names consent only, in both languages. EN: \"Mothers nurse two full years, for those wishing to complete it, and the father provides fairly for them. None is burdened beyond capacity; neither parent may harm the other through the child. Weaning earlier after consultation and mutual consent, or a wet nurse paid fairly, is no sin.\" AR: \"ترضع الأمهات أولادهن سنتين تامتين لمن قصد إتمام الرضاعة، وعلى الأب نفقتهن ولباسهن وفق المعروف. ولا يكلف الله أحدا فوق طاقته، ولا يجوز لأحد الأبوين الإضرار بالآخر بسبب الولد. ولا إثم في الفطام المبكر بعد التشاور والتراضي بينهما، ولا في استئجار مرضعة بأجر عادل.\" SRC: M1,M2"
+ },
+ "233.note.6311c2142f060f50": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "233.action.3ba07dde029a9617": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "233.vocab3.038df7c033b5ead5": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "233.vocab35.2f6eb5a9d1eb6c57": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "234.theme.047c8270d18ffd4f": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The person concerned is lost: M1 and N1 say there is no sin on the guardians for what the widow does after her waiting period. The card says only that there is no sin, in both languages. EN: \"A widow who is not pregnant must wait four months and ten days, staying in her husband's home, without adornment or remarriage. When that time is complete, her guardians bear no sin for what she then does honourably. Allah is fully aware of what you do.\" AR: \"على الأرملة غير الحامل أن تنتظر 4 أشهر و10 أيام، تبقى فيها في بيت زوجها، وتترك الزينة والزواج. فإذا انتهت هذه المدة فلا إثم على أوليائها فيما تفعله بعدها على الوجه الحسن. والله عليم بكل أعمالكم.\" SRC: M1,N1,N2"
+ },
+ "234.note.70a1e20254325f6c": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "234.vocab1.6033581e741ddc65": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "234.vocab3.73a92998911b659c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "235.theme.3c3dcc756910588b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "235.note.403c023a9454aeb6": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "235.reflection.-654f0ad4a0c3dd87": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "235.vocab4.641a4f5d743a3b09": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "235.vocab10.3c10266ad026df71": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "236.theme.-4f108090ea515347": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "236.note.-666d4b47ef646784": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "236.action.-665ffa5138afe868": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "236.vocab15.029c8b03276c57f0": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "236.vocab18.489adb40ddbae39f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "237.theme.59f92768909cb523": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "Two faults in both languages. The condition on the wife's waiver is dropped: M1 says if they are of sound judgement, S2 if her waiver is valid. And \"forgoes his share\" / \"يتنازل عن حقه\" already decides that the holder of the marriage tie is the husband, which the note presents as disputed. EN: \"If you divorce wives before consummation but after setting a dowry, half is theirs, unless they waive it, being of sound judgement, or the one holding the marriage tie forgoes. Forgoing is closer to fearing Allah. Do not forget generosity between you; Allah sees what you do.\" AR: \"إذا كان الطلاق قبل الدخول وبعد تحديد المهر، فللزوجة نصفه، إلا أن تسامح به وهي رشيدة، أو يتسامح من يملك عقد الزواج. والتسامح أقرب إلى خشية الله. فلا تتركوا الإحسان فيما بينكم، فالله يرى أعمالكم.\" SRC: M1,S2"
+ },
+ "237.note.-2e3075cae92b2839": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "237.reflection.171148ce5ac390d3": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "237.vocab15.5e162618ee1a6a4b": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "237.vocab28.38c47a0d365d24d2": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "238.theme.-26fe1d56f84c37a1": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "238.note.-95b4d08c376fd82": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "238.action.-2b55916b0e9689b3": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "238.prayer.2211a44e35a21aa5": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "238.vocab0.56f898466e8b820d": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "238.vocab7.-1fda564d25671951": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "239.theme.-54628d5ba521a3b8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "239.note.-1f862350e29cbb6f": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "239.action.-18d6cebb1a601091": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "239.vocab2.46148b55772856f9": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "239.vocab4.298388b43f4f72a8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "240.theme.-14277d6ee07cc480": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "240.note.-3ca78438a0a64cc1": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "240.action.31a7dad505f51de2": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "240.vocab7.1e75831a538c8d95": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "240.vocab9.-48120d22ac8005c0": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "241.theme.10ef0a9911272699": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "241.note.-114e442b257fcf1d": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "241.vocab1.-394be5ce71de0d63": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "241.vocab5.39c4801ed6d7ddeb": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "242.theme.3d860c0ff471dd4b": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "242.note.13a861318547b543": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "242.action.2a8d58fb048993a8": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "242.vocab1.2fdf3cf7630272cd": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "242.vocab6.-46ea565a286205a": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "233.theme.-57721c3bbfe0159e": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "M1 puts the father's duty of maintenance and clothing here on divorced nursing mothers; both languages widen it to all mothers, and the English \"for them\" does not even say who is meant. EN: \"Mothers nurse two full years, for those wishing to complete it. The father provides fairly for divorced nursing mothers. None is burdened beyond capacity; neither parent may harm the other through the child. Earlier weaning by consultation and consent, or a fairly paid wet nurse, is no sin.\" AR: \"ترضع الأمهات أولادهن سنتين تامتين لمن قصد إتمام الرضاعة. وعلى الأب نفقة المرضعات المطلقات ولباسهن وفق المعروف. ولا يكلف الله أحدا فوق طاقته، ولا يجوز لأحد الأبوين الإضرار بالآخر بسبب الولد. ولا إثم في الفطام المبكر بعد التشاور والتراضي بينهما، ولا في استئجار مرضعة بأجر عادل.\""
+ },
+ "234.theme.-2198504f81b134f0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "237.theme.3119420ba8a3fa15": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "233.theme.77d2c2718833ec39": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "237.theme.-431da68c973d9628": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "239.note.4b0347a51c093f1f": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "The ruling has lost its condition. In S1 \"هذه الحال\" is praying on foot or mounted because of fear, and M1 limits it to those who cannot offer the prayer in full. In the card \"such a state\" is any fear, even of losing something, so a learner could think that fear alone lifts the duty to face the qibla. EN: \"The ayah does not say what is feared. Al-Sa'di explains that this lets it cover an enemy, a wild animal, or losing something whose loss would bring harm. Those whom such fear keeps from praying in full, and who pray walking or riding, are not required to face the qibla.\" AR: \"لم تذكر الآية الشيء المخوف. ويوضح السعدي أن ذلك يجعلها تشمل الخوف من العدو والسبع ومن فوات ما يتضرر الإنسان بفواته. ومن منعه هذا الخوف من أداء الصلاة تامة فصلى ماشيا أو راكبا، لا يلزمه استقبال القبلة.\" SRC: S1,M1,K1"
+ },
+ "239.note.-1f1657c1f02c1209": {
+  "verdict": "partly",
+  "id": "K1",
+  "why": "The wide scope (wild animal, harmful loss) is al-Sa'di's explanation, but the last sentence, in both languages, turns it into an unattributed general ruling: \"such fear\" lifts the qibla requirement even for fear of a loss. The cited K1 explains the verse of battle, and M1 speaks only of an enemy and the like, so the scope is not settled and the ruling needs its attribution. EN: \"The ayah does not say what is feared. Al-Sa'di takes this to include an enemy, a wild animal, or a harmful loss, while Ibn Kathir speaks of battle. Al-Sa'di adds that someone praying while walking or riding in this state need not face the qibla. This is when the prayer cannot be offered completely.\" AR: \"لم تذكر الآية الشيء المخوف. ويرى السعدي أن ذلك يشمل الخوف من العدو والسبع ومن فوات ما يتضرر الإنسان بفواته، أما ابن كثير فيذكر حال القتال. ويضيف السعدي أن من صلى ماشيا أو راكبا في هذه الحال لا يلزمه استقبال القبلة. وهذا عند عدم القدرة على أداء الصلاة تامة.\" SRC: S1,M1,K1"
+ },
+ "239.note.-272798553d12a1c5": {
+  "verdict": "supported",
+  "id": "S1"
+ }
+}

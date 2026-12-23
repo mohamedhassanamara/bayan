@@ -1,0 +1,356 @@
+{
+ "124.theme.7eb5e8652dc832c5": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "124.note.-7cf3b24a195c0fa7": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "124.action.-15df4c7bf25e0eef": {
+  "verdict": "follows"
+ },
+ "124.vocab1.-5576c2d44ba2f4c8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "124.vocab10.-31f88b7b408c769c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "125.theme.3e58503ceb1a90fe": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "125.note.29f2e12fa9e0aaa4": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "125.reflection.7a07f1c3e5d8161f": {
+  "verdict": "follows"
+ },
+ "125.vocab3.-1b3ed07a9ad54243": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "125.vocab19.1ca2cdae42de536a": {
+  "verdict": "supported",
+  "id": "M3"
+ },
+ "126.theme.41ea3307ba2b959e": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "126.note.1e8986388a4ddd22": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "126.action.-5f9791c3b6afde39": {
+  "verdict": "follows"
+ },
+ "126.vocab7.5e9867ba3a9948fa": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "126.vocab24.-209dd0d24675116b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "127.theme.044c5451b0a729e6": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "127.note.5b25fa128fec5d57": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "127.prayer.-53eebba2c0686861": {
+  "verdict": "follows"
+ },
+ "127.similar.-754e935cd64d1351": {
+  "verdict": "supported",
+  "id": "K4"
+ },
+ "127.vocab3.-7e33c5419eed795c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "128.theme.-3102b84758747f52": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "128.note.10909bf65f268c72": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "128.prayer.2f7ea658995727f8": {
+  "verdict": "follows"
+ },
+ "128.vocab2.-29bb0364caef8d6f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "128.vocab10.-4d1a53d9286abd53": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "S1 leaves two meanings open, the acts of Hajj or all worship; the card gives only the second. The Arabic also lacks \"rites\", which the English has. EN: \"our rites: all our worship, or the acts of Hajj\" AR: \"مناسكنا: شعائرنا، أي عبادتنا كلها، أو أعمال الحج\" SRC: M1,S1"
+ },
+ "129.theme.627c30cedf7b2eb6": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "\"The Sunnah\" is given as the settled meaning of hikmah, but T11 in the packet says the commentators differed and that this is the view of some. EN: \"Ibrahim and Ismail asked Allah to send their descendants a messenger from among them, to recite His verses to them, teach them the Quran and wisdom, explained as the Sunnah, and purify them from shirk and bad character. He is Mighty, and Wise in all He does.\" AR: \"سأل إبراهيم وإسماعيل الله أن يرسل في ذريتهما رسولا منهم، يقرأ عليهم ما أنزل، ويعلمهم القرآن والحكمة، وفسرت بالسنة، ويطهرهم من الشرك وسوء الأخلاق. فهو القوي الغالب، الحكيم في كل أفعاله.\" SRC: M1,N1,T11"
+ },
+ "129.note.-21e4e922cb7710c6": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "129.action.-482c546c8a52486a": {
+  "verdict": "follows"
+ },
+ "129.vocab11.-572646b3495410ba": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "129.vocab14.-70f052b96c03e6b9": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "130.theme.-364ce6bf5bd05b46": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "130.note.3759f80c818fb7f1": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "130.reflection.-73945eb3b3c39cc5": {
+  "verdict": "follows"
+ },
+ "130.vocab3.-7fd9ea02d82453e": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "130.vocab10.717c9226bd2b9ed9": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "131.theme.-13d53084912c03c1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "131.note.-6416a4bce9c93916": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "131.prayer.13b7e08dc19542cb": {
+  "verdict": "follows"
+ },
+ "131.vocab4.-1cd6393f3d6950f7": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "132.theme.223480468fd0523e": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "132.note.-1db1cc76f6fd44f0": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "132.reflection.-7374018baea0e320": {
+  "verdict": "follows"
+ },
+ "132.vocab0.6b6b1fff0b82f10f": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "133.theme.1cdcfcc6312a4096": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "133.note.3c5b3618bbff57e3": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "133.action.-207428353d296aa1": {
+  "verdict": "follows"
+ },
+ "133.vocab2.22b824f3d8fbad00": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "134.theme.664019df6484ff32": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "134.note.-523a2424740e5cf": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "134.action.125b5d1a29923f5c": {
+  "verdict": "follows"
+ },
+ "134.vocab3.-5c5b0abc56a07aa4": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "135.theme.71a1d80d857c1de8": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "135.note.-57e8d4b7b2dec38f": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "135.reflection.40ac917454be2f9f": {
+  "verdict": "follows"
+ },
+ "135.vocab5.-68fbe29b26702a9a": {
+  "verdict": "supported",
+  "id": "T6"
+ },
+ "135.vocab10.49e5c604c2fa98df": {
+  "verdict": "partly",
+  "id": "M2",
+  "why": "The packet gives many explanations of the word (upright, sincere, following, going on Hajj, K2 to K10); one is given as the plain meaning without \"here\". EN: \"here, turning from falsehood to the truth; also explained as upright\" AR: \"حنيفا: هنا مائلا عن الباطل إلى الحق، وفسر أيضا بالمستقيم\" SRC: M2,N2,K2"
+ },
+ "136.theme.128f83525fc8f7b2": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "136.note.-74559b0b0d18c843": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "136.action.-4d83fbab0262ea8b": {
+  "verdict": "follows"
+ },
+ "136.vocab13.-18152bfe6370aca5": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "N1 explains the word as the prophets of Yaqub's line, and the theme on this card follows that, but the gloss gives only the tribes, as settled. EN: \"and the tribes, here explained as the prophets descended from Yaqub\" AR: \"والأسباط: والقبائل، وفسروا هنا بالأنبياء من ولد يعقوب\" SRC: N1,B1"
+ },
+ "136.vocab24.-5fc10fd15bda3f10": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The Arabic leaves out the basic meaning \"make a distinction\" that the English gives first, and keeps only the explanation. EN: \"we make a distinction, believing in some and not others\" AR: \"نفرق: نميز بينهم، فنؤمن ببعضهم ونكفر ببعضهم\""
+ },
+ "137.theme.-1f36ed9e2b1d2fa8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "137.note.3373ef1f78cff085": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "137.prayer.69b0211213259354": {
+  "verdict": "follows"
+ },
+ "137.vocab13.-5ad1594c34ab1622": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "137.vocab14.-7ddefb0f0d925fa": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "138.theme.30ab97f600cdb372": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "138.note.18a63e26bf6664a9": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "138.reflection.17361206779c04cc": {
+  "verdict": "follows"
+ },
+ "138.vocab0.5ba2030f95e1a31b": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "138.vocab9.-2aec6e4c7cdfef7e": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "The Arabic leaves out the basic meaning \"worshippers\" that the English gives first. EN: \"worshippers, humbly obeying\" AR: \"عابدون: مؤدون للعبادة، خاضعون مطيعون\""
+ },
+ "139.theme.6d068f41b51c04a2": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "139.note.0728be2e5e1e57c7": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "139.vocab1.-192549a3f14a3bde": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "139.vocab13.71fe032252f70c65": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "140.theme.1acd744bfef9bbe9": {
+  "verdict": "partly",
+  "id": "M4",
+  "why": "The English \"hiding a testimony from Allah\" can be read as hiding something from Allah, which is false belief. The source means a testimony that came to him from Allah, as the Arabic says. EN: \"Allah asks the People of the Book: were Ibrahim, his sons, Yaqub and prophets of his line Jews or Christians, as you claim? Do you know better, or He? None is more unjust than one concealing a testimony Allah gave him. Allah is never unaware of your deeds.\" AR: \"يسأل الله أهل الكتاب: هل كان إبراهيم وابناه ويعقوب والأنبياء من ولده على اليهودية أو النصرانية كما تزعمون؟ أأنتم أعلم أم هو؟ ولا أحد أشد ظلما ممن أخفى شهادة عنده من الله، والله لا يغفل عن أعمالكم.\""
+ },
+ "140.note.24f5e7a2929250ca": {
+  "verdict": "supported",
+  "id": "M3"
+ },
+ "140.action.-527b1b0d0e75b037": {
+  "verdict": "follows"
+ },
+ "140.similar.6347f278eb299efb": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "140.vocab20.69a8fcba89b00150": {
+  "verdict": "supported",
+  "id": "N4"
+ },
+ "141.theme.5e5920468d8bca59": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "141.note.6bf5e1b8af3268c4": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "141.reflection.3acae0c0070b41ed": {
+  "verdict": "follows"
+ },
+ "141.vocab6.-703868e0cb7eca63": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "128.vocab10.3ebba00393682abe": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "129.theme.076b0099c408f686": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "135.vocab10.-6cfa439bcb7aae64": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "136.vocab13.-7d9150c5c38d827d": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "136.vocab24.-2bae88964d45f3c8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "138.vocab9.-5e73ced9ee3ffbb3": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "140.theme.-141c9998225e7179": {
+  "verdict": "supported",
+  "id": "M4"
+ }
+}

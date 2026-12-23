@@ -1,0 +1,229 @@
+{
+ "243.theme.-223edca4c01fce3": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "The languages differ: English says Allah told them to die and they died, while the Arabic only says He caused their death. The command is in M1 and N1. EN: \"Have you not heard of those who left their homes in great numbers, fearing death? Allah told them to die, so they died, and then He gave them life again. Allah is full of favour to people, but most people do not give thanks.\" AR: \"ألم تعلم بخبر قوم تركوا بيوتهم وهم خلق كثير خوفا من الموت؟ أمرهم الله أن يموتوا فماتوا، ثم أعادهم أحياء. وفضل الله على الناس عظيم، لكن أكثرهم لا يشكرونه.\""
+ },
+ "243.note.2818245fb6faa7ce": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "243.reflection.335a73e56de1dee5": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "243.vocab9.16c2fcfe53be04ed": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "243.vocab20.-7c69f89566a9d83a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "244.theme.1f7c061385fb2936": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "244.note.-4f08022df6dc2235": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "244.action.-3155cd71d9912709": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "244.similar.-5fbf8d05826255cd": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "244.vocab7.-3c1a36eaa3d5615c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "244.vocab8.0d23c6c5b2a3f24f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "245.theme.-7403b4c0c1a7fd60": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "245.note.09141c1a58a68691": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "245.prayer.-1dfdddfd6ab2b26": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "245.similar.-4c9f52e39140f9bc": {
+  "verdict": "supported",
+  "id": "K10"
+ },
+ "245.vocab3.-3e077dfe67a67883": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "245.vocab12.-292bca778b03166e": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "246.theme.4fb26b10312dee53": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "246.note.35a769f1d30ed063": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "246.reflection.-608d019d67038728": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "246.vocab3.023f9c76b76365ba": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "246.vocab47.-59aa2129e8e947b8": {
+  "verdict": "supported",
+  "id": "M3"
+ },
+ "247.theme.-734b0cbeaba3c421": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The objection is given to the Children of Israel as a whole. M1 says it was their nobles who objected. EN: \"Their prophet told the Children of Israel that Allah had appointed Talut king. Their nobles claimed more right to rule and said he had little wealth. The prophet answered that Allah had chosen him, increased him in knowledge and bodily strength, and gives authority to whom He wills.\" AR: \"أخبر بني إسرائيل نبيهم أن الله أقام طالوت ملكا عليهم، فزعم أشرافهم أنهم أولى بالحكم منه وقالوا إنه قليل المال. فأجابهم النبي بأن الله اختاره وزاده علما وقوة في الجسم، وأنه يعطي ملكه لمن يشاء.\""
+ },
+ "247.note.-23b3e3a952566062": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "247.reflection.-17b4fe145ce36b43": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "247.vocab28.-3f1682bcb6091957": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "247.vocab31.582b4e5f50b92c99": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "248.theme.-15537cb14cac324d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "248.note.-4c0fd8f3960b36c": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "248.prayer.33368f6006f3ae1c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "248.vocab8.-409361a1d653f8ab": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "248.vocab13.-4c99bb9ad9e09deb": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "249.theme.03f2414e4809bef9": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "249.note.31ba62ba957684af": {
+  "verdict": "partly",
+  "id": "S3",
+  "why": "English says they \"felt\" they had no strength, Arabic says they \"said\" it. S3 says that if the speakers were those who held back, the words were an excuse, not a feeling. EN: \"Al-Sa'di says those who said they had no strength may have been the ones who held back, or some who had crossed with Talut. People of complete faith gave them courage to stand firm.\" AR: \"يذكر السعدي أن الذين قالوا إنه لا طاقة لهم ربما كانوا المتخلفين، أو بعض من عبروا مع طالوت، وأن أهل الإيمان الكامل شجعوهم على الثبات.\""
+ },
+ "249.action.20b86a30e1fa5f3f": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "249.vocab7.0242e3b24a023cad": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "249.vocab50.17c655f01556bec3": {
+  "verdict": "supported",
+  "id": "N3"
+ },
+ "250.theme.0f69e4905447d5e9": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "250.note.24fe7e9e8f9c4438": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "250.prayer.-6d0d4c7ba960b641": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "250.vocab1.-669ef303d29c313d": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "250.vocab6.-474d82d180559ad1": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "251.theme.468052e90c610ad2": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "251.note.0446b9adabfc6548": {
+  "verdict": "supported",
+  "id": "T5"
+ },
+ "251.reflection.744b05789c10c1a5": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "251.similar.581b9535b6856949": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "251.vocab9.-22a732c9c75cdc68": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "251.vocab14.-5dfc9e8d4874220c": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "252.theme.0be0d19675d9ef97": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "252.note.772ea12de7991e36": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "252.action.-63198b73fba4f57c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "252.vocab3.-6844fd776b923364": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "252.vocab5.-18119ea30957d33b": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "243.theme.633e56ea929755ec": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "247.theme.-145a8f20907bdce0": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "249.note.407f58d174381587": {
+  "verdict": "supported",
+  "id": "S3"
+ }
+}

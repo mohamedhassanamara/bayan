@@ -1,0 +1,841 @@
+{
+ "26": {
+  "theme": {
+   "en": "Allah does not shy away from giving any example, even a gnat. Believers know there is wisdom in it, while disbelievers ask mockingly what He meant. By it He leads many astray and guides many, and He leads astray only those who disobey Him.",
+   "ar": "لا يستحيي الله من ضرب أي مثل، ولو كان ببعوضة. فالمؤمنون يعلمون أن وراءه حكمة، والكفار يسألون ساخرين عن مراد الله منه. ويضل الله به كثيرين ويهدي به كثيرين، ولا يضل به سوى الخارجين عن طاعته.",
+   "src": [
+    "M1",
+    "M2",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "Among the reports about the occasion: hypocrites objected to the examples of the fire and the rain, or people of misguidance asked why Allah would mention the fly and the spider.",
+   "ar": "مما روي في سبب نزولها أن منافقين اعترضوا على مثلي النار والمطر، وروي أيضا أن أهل ضلالة تساءلوا عما أراده الله من ذكر الذباب والعنكبوت.",
+   "src": [
+    "K1",
+    "K2",
+    "K5",
+    "K6"
+   ]
+  },
+  "similar": {
+   "en": "Al-Baghawi mentions one of these examples, the spider: {{ayah:29:41:0-10}}.",
+   "ar": "يذكر البغوي واحدا من هذه الأمثال، وهو مثل العنكبوت: {{ayah:29:41:0-10}}.",
+   "src": [
+    "B1"
+   ]
+  },
+  "reflection": {
+   "en": "Which small creature has ever made you stop and think?",
+   "ar": "أي مخلوق صغير جعلك تتوقف وتتأمل؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 8,
+    "en": "a gnat, a very small insect",
+    "ar": "بعوضة: حشرة صغيرة جدا",
+    "src": [
+     "N1",
+     "M1"
+    ]
+   },
+   {
+    "w": 38,
+    "en": "those who go beyond obedience to Allah",
+    "ar": "الفاسقين: الخارجين عن طاعة الله",
+    "src": [
+     "M2",
+     "N4"
+    ]
+   }
+  ]
+ },
+ "27": {
+  "theme": {
+   "en": "The defiantly disobedient break Allah's covenant, to worship Him alone and obey Him, after it was confirmed. They cut what Allah commanded to be joined, such as family ties, and spread corruption on earth by sins. They are the losers in this life and the next.",
+   "ar": "الفاسقون هم الذين ينكثون عهد الله عليهم بأن يعبدوه وحده ويطيعوه، بعد أن أكده. ويقطعون ما أمر بوصله كالأرحام، وينشرون الفساد في الأرض بالمعاصي. فهؤلاء خاسرون في الدنيا والآخرة.",
+   "src": [
+    "S1",
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains that what should be joined is wide. It includes our bond with Allah through faith and worship, with His Messenger, with parents, relatives and friends, and with all people, by giving them their rights.",
+   "ar": "يبين السعدي أن ما أمر الله بوصله واسع: يشمل ما بيننا وبين الله بالإيمان والعبودية، وما بيننا وبين رسوله، وما بيننا وبين الوالدين والأقارب والأصحاب وسائر الناس بالقيام بحقوقهم.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir contrasts these qualities with those of the believers: {{ayah:13:20:0-6}}.",
+   "ar": "يقابل ابن كثير بين هذه الصفات وصفات المؤمنين: {{ayah:13:20:0-6}}.",
+   "src": [
+    "K5",
+    "K6"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "they break, go back on",
+    "ar": "ينقضون: ينكثون",
+    "src": [
+     "N1",
+     "B1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "its being confirmed and made binding",
+    "ar": "ميثاقه: توكيده",
+    "src": [
+     "B1"
+    ]
+   }
+  ]
+ },
+ "28": {
+  "theme": {
+   "en": "How can the idolaters deny that Allah is One, when the proof is in their own selves? They were nothing, and He gave them life. Then He will make them die, then bring them back to life, and then they will return to Him for the reckoning.",
+   "ar": "كيف ينكر المشركون وحدانية الله والبرهان عليها في أنفسهم؟ فقد كانوا عدما فأوجدهم ووهبهم الحياة، ثم يميتهم، ثم يعيدهم أحياء، ثم يرجعون إليه ليحاسبهم.",
+   "src": [
+    "M2",
+    "N1",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains that the question carries wonder, rebuke and rejection. What fits people who live by Allah's kindness is to be mindful of Him, thank Him and believe in Him.",
+   "ar": "يوضح السعدي أن في السؤال تعجبا وتوبيخا وإنكارا. واللائق بمن يعيش في نعم الله وإحسانه أن يتقيه ويشكره ويؤمن به.",
+   "src": [
+    "S2",
+    "S4"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Mas'ud connected this verse to the words {{ayah:40:11:0-5}}.",
+   "ar": "ربط ابن مسعود هذه الآية بقوله تعالى: {{ayah:40:11:0-5}}.",
+   "src": [
+    "K3"
+   ]
+  },
+  "reflection": {
+   "en": "What do you notice in your own body that points you to the One who gave you life?",
+   "ar": "ما الذي تلاحظه في جسدك ويدلك على من وهبك الحياة؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "dead, here not yet existing",
+    "ar": "أمواتا: بلا حياة، والمراد هنا عدما قبل الخلق",
+    "src": [
+     "M2",
+     "K2"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "and He gave you life",
+    "ar": "فأحياكم: فنفخ فيكم الحياة",
+    "src": [
+     "M2",
+     "N2"
+    ]
+   }
+  ]
+ },
+ "29": {
+  "theme": {
+   "en": "Allah alone created for you everything on earth, its rivers, trees and countless other blessings that you benefit from. He made the heavens seven, well-formed, and His knowledge encompasses all that He created.",
+   "ar": "الله وحده هو الذي خلق من أجلكم كل ما على الأرض من أنهار وأشجار ونعم لا تحصى تنتفعون بها. وجعل السماوات سبعا مستويات، وعلمه محيط بكل ما خلق.",
+   "src": [
+    "M1",
+    "N1",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di says Allah created all of this out of kindness and mercy towards us, for us to benefit from, enjoy and learn from.",
+   "ar": "يقول السعدي إن الله خلق لنا هذا كله برا بنا ورحمة، لننتفع به ونستمتع ونعتبر.",
+   "src": [
+    "S1"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir links the end of the verse to the question {{ayah:67:14:0-3}}.",
+   "ar": "يربط ابن كثير ختام الآية بقوله تعالى: {{ayah:67:14:0-3}}.",
+   "src": [
+    "K3"
+   ]
+  },
+  "action": {
+   "en": "Thank Allah for one thing from the earth by using it without waste.",
+   "ar": "اشكر الله على شيء واحد مما في الأرض بأن تستعمله دون إسراف.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 12,
+    "en": "and He formed them, even and without flaw",
+    "ar": "فسواهن: فخلقهن مستويات بلا خلل",
+    "src": [
+     "M1",
+     "B3"
+    ]
+   },
+   {
+    "w": 18,
+    "en": "All-Knowing",
+    "ar": "عليم: محيط علمه بكل شيء",
+    "src": [
+     "M1",
+     "N2"
+    ]
+   }
+  ]
+ },
+ "30": {
+  "theme": {
+   "en": "Allah told the angels that He would place on earth human beings who succeed one another. They asked about the wisdom, since people would spread corruption and shed blood, while the angels glorify and praise Him. He answered that He knows what they do not know.",
+   "ar": "أخبر الله الملائكة أنه سيجعل في الأرض بشرا يخلف بعضهم بعضا. فسألوه عن الحكمة، مع أن البشر سيفسدون فيها ويريقون الدماء، والملائكة ينزهون الله ويحمدونه. فأجابهم بأنه يعلم من حكمة خلقهم ما لا يعلمون.",
+   "src": [
+    "M1",
+    "N2",
+    "N3"
+   ]
+  },
+  "note": {
+   "en": "The angels were asking in order to learn and be guided: what is the wisdom in creating these people?",
+   "ar": "كان سؤال الملائكة طلبا للعلم والإرشاد: ما الحكمة من خلق هؤلاء؟",
+   "src": [
+    "M1",
+    "N2"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir understands the word \"khalifah\" here as people who succeed one another, generation after generation, and quotes {{ayah:6:165:0-4}}.",
+   "ar": "يفسر ابن كثير الخليفة هنا بقوم يخلف بعضهم بعضا، جيلا بعد جيل، ويستشهد بقوله تعالى: {{ayah:6:165:0-4}}.",
+   "src": [
+    "K5"
+   ]
+  },
+  "reflection": {
+   "en": "What in your life do you entrust to Allah's knowledge, even though its wisdom is hidden from you?",
+   "ar": "ما الأمر الذي تكله إلى علم الله في حياتك وإن خفيت عليك حكمته؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 8,
+    "en": "a successor, here people who follow one another",
+    "ar": "خليفة: من يخلف غيره، والمراد هنا قوم يخلف بعضهم بعضا",
+    "src": [
+     "N1",
+     "K5"
+    ]
+   },
+   {
+    "w": 18,
+    "en": "we declare You free of every imperfection",
+    "ar": "نسبح: ننزه الله عن كل نقص",
+    "src": [
+     "S2",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "31": {
+  "theme": {
+   "en": "To show the rank of Adam, Allah taught him the names of all things. Then He presented those things to the angels and told them to name them, if they were right in thinking they were better than this new creation.",
+   "ar": "لبيان منزلة آدم علمه الله أسماء الأشياء كلها. ثم عرض تلك الأشياء على الملائكة وأمرهم أن يخبروه بأسمائها، إن كانوا على صواب في أنهم أفضل من هذا المخلوق.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir says that Allah shows here the honour of Adam over the angels through the knowledge He gave him and not them.",
+   "ar": "يقول ابن كثير إن الله يبين هنا شرف آدم على الملائكة، بما خصه به من العلم دونهم.",
+   "src": [
+    "K1",
+    "K2"
+   ]
+  },
+  "action": {
+   "en": "Learn the name of something you do not know yet: a tree, a bird or a tool.",
+   "ar": "تعلم اسم شيء لا تعرفه بعد: شجرة أو طائر أو أداة.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 5,
+    "en": "He presented them",
+    "ar": "عرضهم: أظهرهم وقدمهم",
+    "src": [
+     "S1",
+     "M1"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "tell Me, inform Me",
+    "ar": "أنبئوني: أخبروني",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "32": {
+  "theme": {
+   "en": "The angels admitted their limits and gave the credit to Allah. They declared Him free of all imperfection and said that they know only what He has taught them. He alone is the All-Knowing, the Wise.",
+   "ar": "اعترفت الملائكة بنقصها وردت الفضل إلى الله. فنزهته، وقالت إنها لا تعلم شيئا سوى ما علمها إياه، وإنه وحده العليم الحكيم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains the name the Wise: Allah creates nothing and commands nothing except for a wisdom, and wisdom is putting each thing in the place that suits it.",
+   "ar": "يشرح السعدي اسم الله الحكيم: فما خلق الله شيئا ولا أمر بشيء إلا لحكمة، والحكمة وضع كل شيء في الموضع اللائق به.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "action": {
+   "en": "When you are asked about something you are not sure of, say calmly: \"I don't know.\"",
+   "ar": "إذا سئلت عن شيء لست متأكدا منه، فقل بهدوء: لا أعلم.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "You are free of all imperfection",
+    "ar": "سبحانك: تنزيها لك",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 11,
+    "en": "the Wise, who puts all things in their right place",
+    "ar": "الحكيم: الذي يضع الأمور في مواضعها",
+    "src": [
+     "M1",
+     "S2"
+    ]
+   }
+  ]
+ },
+ "33": {
+  "theme": {
+   "en": "Allah told Adam to tell the angels the names, and he did as his Lord had taught him. Then Allah reminded them that He knows what is hidden in the heavens and the earth, and all that they show and conceal.",
+   "ar": "أمر الله آدم أن يخبر الملائكة بالأسماء، فأخبرهم بها كما علمه ربه. عندئذ ذكرهم الله بأنه يعلم ما خفي في السماوات والأرض، وما يظهرونه وما يخفونه.",
+   "src": [
+    "M1",
+    "N1",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di draws a conclusion: if Allah knows the unseen, which we have not witnessed, then He knows all the more what is seen.",
+   "ar": "يستنتج السعدي أن الله إذا كان عالما بالغيب، وهو ما غاب عنا فلم نشاهده، فعلمه بالشهادة من باب أولى.",
+   "src": [
+    "S1"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir recalls the verse {{ayah:20:7:0-6}}.",
+   "ar": "يذكر ابن كثير قوله تعالى: {{ayah:20:7:0-6}}.",
+   "src": [
+    "K5"
+   ]
+  },
+  "reflection": {
+   "en": "What do you know that someone near you would be glad to learn from you?",
+   "ar": "ما الذي تعرفه ويسعد شخص قريب منك أن يتعلمه منك؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 13,
+    "en": "the unseen, what is hidden",
+    "ar": "غيب: ما غاب وخفي",
+    "src": [
+     "S1",
+     "M1"
+    ]
+   },
+   {
+    "w": 21,
+    "en": "you hide",
+    "ar": "تكتمون: تخفون",
+    "src": [
+     "N2",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "34": {
+  "theme": {
+   "en": "Allah told the angels to prostrate to Adam to honour him, and they obeyed at once. Only Iblis refused, out of pride towards Adam, and so he became one of the disbelievers.",
+   "ar": "أمر الله الملائكة بالسجود لآدم تكريما له، فبادروا إلى الطاعة. وامتنع إبليس وحده تكبرا على آدم، فصار بذلك كافرا بالله.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "The sounder view, according to al-Baghawi, is that this was a prostration of honour and greeting to Adam, not of worship, and an act of obedience to Allah.",
+   "ar": "الأصح عند البغوي أن هذا السجود كان لآدم سجود تعظيم وتحية لا سجود عبادة، وفيه طاعة لله بامتثال أمره.",
+   "src": [
+    "B2"
+   ]
+  },
+  "similar": {
+   "en": "Al-Sa'di shows the pride of Iblis through his own words: {{ayah:17:61:8-12}}.",
+   "ar": "يبين السعدي استكبار إبليس من قوله: {{ayah:17:61:8-12}}.",
+   "src": [
+    "S1"
+   ]
+  },
+  "action": {
+   "en": "Tell someone sincerely what they know or do better than you.",
+   "ar": "أخبر شخصا بصدق عما يعرفه أو يتقنه أكثر منك.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 8,
+    "en": "he refused",
+    "ar": "أبى: امتنع",
+    "src": [
+     "S1",
+     "N1"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "and he was too proud",
+    "ar": "واستكبر: وتكبر",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "35": {
+  "theme": {
+   "en": "Allah told Adam to live in the Garden with his wife Hawwa. They could eat freely and with ease wherever they wished, but they were not to go near one tree, or they would be among the wrongdoers.",
+   "ar": "أسكن الله آدم وزوجه حواء الجنة، وأباح لهما أن يأكلا منها أكلا هنيئا واسعا في أي مكان أرادا، ونهاهما عن الاقتراب من شجرة معينة، وإلا كانا من الظالمين بمعصيتهما.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di says of the tree only that it was one of the kinds of trees in the Garden, and Allah knows best which. It was forbidden as a test, or for a wisdom not known to us.",
+   "ar": "يكتفي السعدي في شأن الشجرة بأنها نوع من أنواع شجر الجنة، الله أعلم بها، وأن النهي عنها كان امتحانا أو لحكمة غير معلومة لنا.",
+   "src": [
+    "S1"
+   ]
+  },
+  "similar": {
+   "en": "Al-Sa'di connects this ease to what Allah told Adam: {{ayah:20:118:0-6}}.",
+   "ar": "يربط السعدي هذا النعيم بما قاله الله لآدم: {{ayah:20:118:0-6}}.",
+   "src": [
+    "S1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 8,
+    "en": "plentifully and with ease",
+    "ar": "رغدا: هنيئا واسعا",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 12,
+    "en": "you two go near, here to eat from it",
+    "ar": "تقربا: تدنوا، والمراد هنا الأكل",
+    "src": [
+     "N1",
+     "B2"
+    ]
+   }
+  ]
+ },
+ "36": {
+  "theme": {
+   "en": "Satan whispered to them until they slipped and ate from the tree, and so left the Garden and its delights. Allah told them all to go down to the earth, enemies of one another, to live there and benefit from it until their set time.",
+   "ar": "وسوس الشيطان لهما حتى زلا وأكلا من الشجرة، فخرجا من الجنة ونعيمها. وأمرهم الله جميعا بالنزول إلى الأرض، يعادي بعضهم بعضا، ليقيموا فيها وينتفعوا بخيراتها إلى انتهاء آجالهم.",
+   "src": [
+    "M1",
+    "N1",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di learns from this that life here is temporary. It is not our real home but a crossing, where we gather provision for the next.",
+   "ar": "يستفيد السعدي من هذا أن الحياة الدنيا مؤقتة، فليست مسكنا حقيقيا، وإنما هي معبر نتزود منه للدار الآخرة.",
+   "src": [
+    "S2"
+   ]
+  },
+  "similar": {
+   "en": "Al-Sa'di hears a warning to the children of Adam in this enmity, and quotes {{ayah:35:6:0-5}}.",
+   "ar": "يرى السعدي في هذه العداوة تحذيرا لبني آدم من الشيطان، ويستشهد بقوله تعالى: {{ayah:35:6:0-5}}.",
+   "src": [
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "If this life is a crossing, what would you like to carry with you from it?",
+   "ar": "إذا كانت هذه الحياة معبرا، فما الذي تود أن تحمله معك منها؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "and he made them both slip",
+    "ar": "فأزلهما: فأوقعهما في الزلل",
+    "src": [
+     "M1",
+     "T3"
+    ]
+   },
+   {
+    "w": 16,
+    "en": "and enjoyment, benefit",
+    "ar": "ومتاع: وانتفاع وتمتع",
+    "src": [
+     "M1",
+     "N2"
+    ]
+   }
+  ]
+ },
+ "37": {
+  "theme": {
+   "en": "Adam received words from his Lord, who inspired him to repent and ask forgiveness with them. Allah accepted his repentance and forgave him, for He accepts repentance again and again and is merciful to His servants.",
+   "ar": "تلقى آدم بالقبول كلمات ألهمه الله أن يتوب ويستغفر بها. فقبل الله توبته وغفر له، لأنه كثير قبول التوبة من عباده، رحيم بهم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di says that Allah turns to His servant in two ways: first He enables him to repent, and then He accepts the repentance when its conditions are met.",
+   "ar": "يذكر السعدي أن توبة الله على عبده نوعان: توفيقه للتوبة أولا، ثم قبولها منه إذا اجتمعت شروطها.",
+   "src": [
+    "S4",
+    "S5"
+   ]
+  },
+  "similar": {
+   "en": "A number of early commentators said that these words are: {{ayah:7:23:1-11}}.",
+   "ar": "قال عدد من المفسرين الأوائل إن هذه الكلمات هي: {{ayah:7:23:1-11}}.",
+   "src": [
+    "K1"
+   ]
+  },
+  "action": {
+   "en": "Ask Allah's forgiveness slowly, in a quiet moment, with words of repentance from the Quran.",
+   "ar": "استغفر الله متمهلا في لحظة هدوء، بكلمات توبة من القرآن.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "then he received, took and accepted",
+    "ar": "فتلقى: فأخذ وقبل",
+    "src": [
+     "B1",
+     "T3"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "the One who accepts repentance again and again",
+    "ar": "التواب: كثير القبول لتوبة عباده",
+    "src": [
+     "M1",
+     "S3"
+    ]
+   }
+  ]
+ },
+ "38": {
+  "theme": {
+   "en": "Allah told them all to go down from the Garden, and that guidance would come to them and their descendants. Those who follow it will have no fear about the Hereafter, and will not grieve over what they missed of this world.",
+   "ar": "أمرهم الله جميعا بالنزول من الجنة، وأخبرهم أن هدايته ستأتيهم وتأتي ذرياتهم. فمن اتبعها فلا يخاف مما يستقبله في الآخرة، ولا يحزن على ما فاته من الدنيا.",
+   "src": [
+    "M1",
+    "N1",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains the difference: grief is for something unwelcome that has passed, and fear is for something awaited. When both are lifted, what remains is complete safety.",
+   "ar": "يوضح السعدي الفرق بينهما: فالحزن على مكروه مضى، والخوف من مكروه منتظر. فإذا انتفيا حصل الأمن التام.",
+   "src": [
+    "S3"
+   ]
+  },
+  "similar": {
+   "en": "Al-Sa'di places beside it another verse on following guidance: {{ayah:20:123:11-17}}.",
+   "ar": "يذكر السعدي معها آية أخرى في اتباع الهدى: {{ayah:20:123:11-17}}.",
+   "src": [
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "Which worry or sorrow of yours would you like to place beside this promise?",
+   "ar": "أي هم أو حزن في قلبك تود أن تضعه أمام هذا الوعد؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "go down",
+    "ar": "اهبطوا: انزلوا",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 16,
+    "en": "they grieve, here over what they missed",
+    "ar": "يحزنون: يأسفون، والمراد هنا على ما فاتهم",
+    "src": [
+     "S3",
+     "N2"
+    ]
+   }
+  ]
+ },
+ "39": {
+  "theme": {
+   "en": "As for those who disbelieve and deny Allah's revealed verses and the proofs of His Oneness, they are the people of the Fire. They will stay in it forever and never leave it.",
+   "ar": "أما من جحدوا وكذبوا بآيات الله المتلوة ودلائل توحيده، فهم أهل النار، يلازمونها أبدا ولا يخرجون منها.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di notes that these verses divide both jinn and humans into people of happiness and people of misery, and give the qualities of each group and the deeds that lead there.",
+   "ar": "يلاحظ السعدي أن في هذه الآيات انقسام الجن والإنس إلى أهل سعادة وأهل شقاوة، وفيها صفات الفريقين والأعمال التي توجب ذلك.",
+   "src": [
+    "S3"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "Our signs: the verses and proofs of Allah",
+    "ar": "بآياتنا: بآيات الله وأدلته",
+    "src": [
+     "N1",
+     "T3"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "staying forever",
+    "ar": "خالدون: باقون لا يخرجون",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "40": {
+  "theme": {
+   "en": "Allah tells the descendants of Yaqub to remember His many favours and give thanks. If they keep His covenant, by believing in Him and His messengers and living by His laws, He will keep His promise to them. They are to fear Him alone.",
+   "ar": "يأمر الله ذرية يعقوب أن يتذكروا نعمه الكثيرة ويشكروها. فإن وفوا بعهده، بالإيمان به وبرسله والعمل بشرائعه، وفى لهم بما وعدهم. ويأمرهم أن يخافوه وحده.",
+   "src": [
+    "M1",
+    "N1",
+    "N3"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains that remembering a favour is done with the heart by recognising it, with the tongue by praising Allah, and with the body by using it in what He loves.",
+   "ar": "يبين السعدي أن ذكر النعمة يكون بالقلب اعترافا، وباللسان ثناء، وبالجوارح باستعمالها فيما يحبه الله ويرضيه.",
+   "src": [
+    "S2"
+   ]
+  },
+  "similar": {
+   "en": "Al-Sa'di explains this covenant through another verse about the Children of Israel: {{ayah:5:12:11-21}}.",
+   "ar": "يفسر السعدي هذا العهد بآية أخرى في بني إسرائيل: {{ayah:5:12:11-21}}.",
+   "src": [
+    "S3"
+   ]
+  },
+  "action": {
+   "en": "Choose one ability Allah has given you, and use it for something He loves.",
+   "ar": "اختر قدرة واحدة وهبك الله إياها، واستعملها في شيء يحبه.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 7,
+    "en": "and fulfil, keep completely",
+    "ar": "وأوفوا: وأتموا والتزموا",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 12,
+    "en": "so fear Me",
+    "ar": "فارهبون: فخافوني",
+    "src": [
+     "M1",
+     "N3"
+    ]
+   }
+  ]
+ },
+ "41": {
+  "theme": {
+   "en": "The Children of Israel are told to believe in the Quran, which agrees with the sound Torah, not to be the first People of the Book to reject it, not to trade Allah's verses for a small worldly gain, and to be mindful of Him alone.",
+   "ar": "يؤمر بنو إسرائيل بالإيمان بالقرآن الموافق لما صح في التوراة، وينهون عن أن يكونوا أول فريق من أهل الكتاب يكفر به، وعن أن يستبدلوا بآيات الله عرضا يسيرا من الدنيا. ويؤمرون بتقوى الله وحده.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Tabari explains that believing in the Quran is also believing in the Torah that was with them, since both call for accepting the prophethood of Muhammad, peace be upon him.",
+   "ar": "يوضح الطبري أن تصديقهم بالقرآن تصديق للتوراة التي معهم، لأن في كليهما الأمر بالإقرار بنبوة محمد صلى الله عليه وسلم.",
+   "src": [
+    "T5"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "confirming, agreeing with",
+    "ar": "مصدقا: موافقا",
+    "src": [
+     "S2",
+     "B1"
+    ]
+   },
+   {
+    "w": 12,
+    "en": "you buy, here take in exchange",
+    "ar": "تشتروا: تأخذوا بالثمن، والمراد هنا تستبدلوا",
+    "src": [
+     "M1",
+     "B2"
+    ]
+   }
+  ]
+ },
+ "42": {
+  "theme": {
+   "en": "The Children of Israel are told not to mix the truth Allah made clear with falsehood they invented, and not to hide what their books say about the Prophet Muhammad, peace be upon him, when they know it.",
+   "ar": "ينهى الله بني إسرائيل عن خلط الحق الذي بينه لهم بالباطل الذي افتروه، وعن كتمان ما في كتبهم من صفة النبي محمد صلى الله عليه وسلم، وهم على علم به.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di notes that two things are forbidden here: mixing and hiding. People of knowledge are meant to tell truth apart and show it, so that those who seek guidance find it.",
+   "ar": "يلاحظ السعدي أن النهي هنا عن شيئين: خلط الحق بالباطل وكتمان الحق. فالمقصود من أهل العلم أن يميزوا الحق ويظهروه، ليهتدي به المهتدون.",
+   "src": [
+    "S1"
+   ]
+  },
+  "action": {
+   "en": "When you retell something, include the part that matters, even if it does not suit you.",
+   "ar": "إذا نقلت خبرا، فاذكر الجزء المهم منه ولو لم يكن في صالحك.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "you mix, confuse",
+    "ar": "تلبسوا: تخلطوا",
+    "src": [
+     "S1",
+     "T2"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "and you hide, keep back",
+    "ar": "وتكتموا: وتخفوا",
+    "src": [
+     "N1",
+     "B4"
+    ]
+   }
+  ]
+ },
+ "43": {
+  "theme": {
+   "en": "The Children of Israel are told to perform the prayer completely and properly, to give the zakah that is due on their wealth, and to bow humbly to Allah along with those of the nation of Muhammad, peace be upon him, who bow.",
+   "ar": "يؤمر بنو إسرائيل بأداء الصلاة تامة على وجهها الصحيح، وإخراج زكاة أموالهم المفروضة، والخضوع لله مع الراكعين من أمة محمد صلى الله عليه وسلم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi traces the word zakah to two meanings, growth and purification, and says that zakah has both: it purifies wealth and makes it grow.",
+   "ar": "يرد البغوي لفظ الزكاة إلى معنيين: النماء والتطهر، ويقول إن كليهما موجود في الزكاة، ففيها تطهير للمال وتنمية له.",
+   "src": [
+    "B2",
+    "B3"
+   ]
+  },
+  "action": {
+   "en": "If you are able, pray one of your prayers together with others.",
+   "ar": "إن تيسر لك، فصل إحدى صلواتك مع جماعة.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "and give, pay",
+    "ar": "وآتوا: وأدوا وأخرجوا",
+    "src": [
+     "B1",
+     "M1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "and bow, here meaning pray",
+    "ar": "واركعوا: من الركوع، والمراد هنا وصلوا",
+    "src": [
+     "B3",
+     "S1"
+    ]
+   }
+  ]
+ }
+}

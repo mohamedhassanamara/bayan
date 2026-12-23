@@ -1,0 +1,423 @@
+{
+ "158.theme.787545c2ec6fef4f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "158.note.66ed926f8f2b8d3b": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "158.action.-579e49a1d40fea0d": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "158.similar.30784e79304d2703": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "158.vocab4.052c6d7468c98e5f": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "158.vocab22.6a82e0c3bf4ffb97": {
+  "verdict": "supported",
+  "id": "M3"
+ },
+ "159.theme.-7a5115bab92ccf49": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "159.note.692cd74b40138305": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "159.reflection.-482470b43fa4340b": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "159.vocab2.6fab8be971d49923": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "159.vocab16.13e6f268f3b8fc17": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "160.theme.62a398119e900d47": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "160.note.255cc08037fe1959": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "160.action.7ec4db0ae5af8e0d": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "160.vocab3.117df11add537cfc": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "160.vocab9.7e930d7c91b24f44": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "161.theme.6c447c8e1b096140": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "161.prayer.-291324e62fe2751d": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "161.vocab8.3c437f91a873e7bd": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "162.theme.-4080d9d47dfaba1a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "162.note.-2906b14745393a50": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "162.vocab3.-4dd43946b026314a": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "162.vocab8.7ef35bcf4744025e": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "163.theme.-5aec2420fad5178a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "163.note.-8719b95d63500b3": {
+  "verdict": "partly",
+  "id": "S2",
+  "why": "In S2 the messengers and books are tied to His showing people all they need; He made Himself known by His attributes and favours. The card skips the middle part and says He made Himself known through messengers and books. EN: \"Al-Sa'di ties the two names of mercy to the call to worship Him alone: by His mercy creatures came to exist, by it harm is kept from them, and by it He made Himself known to them and showed them what they need by sending messengers and books.\" AR: \"يربط السعدي بين اسمي الرحمة وإفراد الله بالعبادة: فبرحمته وجدت المخلوقات، وبها اندفع عنها الضر، وبها عرف عباده بنفسه وبين لهم ما يحتاجون إليه بإرسال الرسل وإنزال الكتب.\""
+ },
+ "163.prayer.6d192992dc7c0f22": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "163.vocab0.2306bf09016adce0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "164.theme.-3bf0378f8d05a1f9": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "164.note.-37e7af080dc2191b": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "164.action.0ac328affe128e02": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "164.similar.37e4579afd7202a9": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "164.vocab8.35e8cd35eed1ea85": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "164.vocab36.-1f511465e969aaec": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "165.theme.6ec919ade65cfb99": {
+  "verdict": "partly",
+  "id": "M2",
+  "why": "The wording is accurate, but the last sentence (they would know that all power is Allah's and that His punishment is severe) is in neither cited sentence, M1 or N1. It is in M2, which must be cited. EN: \"Some people take others besides Allah as His equals and love them as they love Allah. The believers love Allah more. If those who did wrong by shirk could see themselves facing the punishment, they would know that all power is Allah's and that His punishment is severe.\" AR: \"من الناس من يجعل لله نظراء يحبهم كما يحب الله، والمؤمنون أعظم حبا لله. ولو يرى الظالمون بشركهم حالهم حين يشاهدون العذاب لعلموا أن الله وحده صاحب القوة كلها، وأن عذابه شديد.\" SRC: M1,M2,N1"
+ },
+ "165.note.70f5081e60b1321d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "165.reflection.21ac51d8267519ca": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "165.similar.-4775ac73a75a19c7": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "165.vocab7.308ef43d64a60c1b": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "166.theme.61dc189f47d305f5": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "166.note.1613776eedbd9cce": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "166.reflection.7c9f013373d342b5": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "166.similar.605c7969a6951784": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "166.vocab1.24311fb8d421e87d": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "166.vocab11.0d603d3ede366179": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "167.theme.17bb2b2887f388b3": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "167.action.-7a97fce4739fcc8f": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "167.similar.20ca230d3772c90b": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "167.vocab6.6d59738cc0e0a9d8": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "167.vocab16.712bafad9aaee73c": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "168.theme.135bbef59496c0a0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "168.note.4bd127b02e3dc4ee": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "168.action.-35c50d4d48d1c19e": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "168.similar.-29d3cd435f97af68": {
+  "verdict": "supported",
+  "id": "K4"
+ },
+ "168.vocab7.-f3686e457873d9f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "168.vocab10.-2ffc8ae99f748d7b": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "169.theme.-17ff9415606470d6": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "169.note.-2a690a555cdb66d8": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "169.action.-3e01926d2e7f6c6": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "169.vocab2.-db91d5f6d9513e5": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "169.vocab3.22d535695758b937": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "170.theme.4ff9b05875d72688": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "170.note.7d0b71961378bf11": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "170.reflection.513f504d904d1bcf": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "170.vocab11.66e4ecc3fceb1d70": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "171.theme.613720364e141508": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "171.note.1633d6c543a529e7": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "171.prayer.-1bc5376a59647c7e": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "171.vocab5.-904d6cbb21c5077": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "172.theme.-53196aa3a2af5780": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "172.note.7e12594b1e3a887c": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "172.action.65f05f0be2ca3230": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "172.similar.-30da2194f64a3a9b": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "172.vocab5.7551fed151afdb75": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "172.vocab8.0ad50be67d9d1048": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "173.theme.0-79cd4647c1aefc": {
+  "verdict": "supported",
+  "id": "N3"
+ },
+ "173.note.6619523562caf539": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "173.reflection.-4be7ce5ea21546b2": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "173.similar.24bb5166205201bb": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "173.vocab8.-59d8089747bcefe6": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "173.vocab13.-2c8a280518152048": {
+  "verdict": "supported",
+  "id": "N3"
+ },
+ "174.theme.-3cbc81bd536acf0b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "174.note.-746ae38bc8d54464": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "174.reflection.-31783e80d164cf74": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "174.vocab10.-6ec52ba977cddd7c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "174.vocab25.-5aae31bba8e18bc2": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "175.theme.26c90cf92e728ad6": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "175.note.6998c2effaacfd1f": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "175.prayer.6299625c67fc83fd": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "175.vocab2.56001aef9fb2d290": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "175.vocab6.-f7483e05753ee29": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "176.theme.-1119f47d8f565490": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "176.note.-7f5ff247e12d21b7": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "176.action.3e450fcddbb4d0df": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "176.vocab12.31ea3d7bc8bc4c27": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "163.note.-72fede67718a3b5e": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "165.theme.-87c02e4aafc0702": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The Arabic \"يحبهم كما يحب الله\" is unvowelled and can be read \"as Allah loves them\" instead of \"as they love Allah\"; the English and M1 allow only the second. The plural removes the double reading. EN: \"Some people take others besides Allah as His equals and love them as they love Allah. The believers love Allah more. If those who did wrong by shirk could see themselves facing the punishment, they would know that all power is Allah's and that His punishment is severe.\" AR: \"من الناس من يجعلون لله نظراء يحبونهم كما يحبون الله، والمؤمنون أعظم حبا لله. ولو يرى الظالمون بشركهم حالهم حين يشاهدون العذاب لعلموا أن الله وحده صاحب القوة كلها، وأن عذابه شديد.\""
+ },
+ "165.theme.68312bde016b4ef0": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "158.theme.6de9466674262a4d": {
+  "verdict": "partly",
+  "id": "M3",
+  "why": "The last part promises that Allah accepts and rewards any extra good done willingly. M3 makes this depend on sincerity (\"مخلصا\"), and without that condition the promise of acceptance is too wide, in both languages. EN: \"Safa and Marwah, two hills near the Kaaba, are among the landmarks of Allah's law. Whoever comes to the House for Hajj or Umrah bears no sin in walking between them. Whoever sincerely does extra good, Allah accepts it and rewards it, and He knows it.\" AR: \"الصفا والمروة جبلان قرب الكعبة، وهما من معالم شريعة الله. ومن قصد الكعبة للحج أو العمرة فلا إثم عليه في السعي بينهما. ومن زاد من الطاعات متطوعا مخلصا فإن الله يقبلها منه ويثيبه عليها، وهو عليم به.\""
+ },
+ "167.similar.7832d053292814f6": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "168.theme.-404a9a0b22083d9b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "168.vocab10.43215b0036be127a": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "169.theme.-957d363adb5afe7": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "158.theme.-30b88f7d8d1b74ed": {
+  "verdict": "partly",
+  "id": "M2",
+  "why": "The words match M1 and M3, but in both languages \"no sin in walking between them\" stands without its reason, so it reads as if the walk were merely allowed. M2 says the phrase reassures Muslims who avoided it as a practice of the time of ignorance, and that it is a rite of Hajj; S3 says it does not mean the walk is not required, and N2 calls it obligatory. This could mislead a learner about practice. EN: \"Safa and Marwah, hills near the Kaaba, are landmarks of Allah's law. Some Muslims feared walking between them was pagan; the verse assures Hajj and Umrah pilgrims there is no sin, for it is a rite of Hajj. Allah accepts and rewards sincere voluntary good, and knows it.\" AR: \"الصفا والمروة جبلان قرب الكعبة، وهما من معالم شريعة الله. وقد خشي بعض المسلمين أن يكون السعي بينهما من أمر الجاهلية، فطمأنت الآية الحجاج والمعتمرين بأنه لا إثم فيه، فهو من مناسك الحج. والله يقبل الطاعات التي يتطوع بها المخلص ويثيب عليها، وهو عليم بها.\" SRC: M1,M2,M3,S3"
+ },
+ "158.theme.5e093efac686367f": {
+  "verdict": "supported",
+  "id": "M2"
+ }
+}

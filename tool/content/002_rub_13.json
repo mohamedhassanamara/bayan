@@ -1,0 +1,678 @@
+{
+ "203": {
+  "theme": {
+   "en": "Allah commands His remembrance in the few days of tashriq, 11 to 13 Dhul-Hijjah. A pilgrim mindful of Allah may leave Mina on the 12th, after stoning and before sunset, or stay for the 13th, without sin. Be mindful of Allah: to Him alone you return.",
+   "ar": "يأمر الله بذكره في أيام التشريق القلائل، من 11 إلى 13 من ذي الحجة. والحاج الذي يتقي الله له أن يخرج من منى في يوم 12 بعد الرمي وقبل غروب الشمس، أو يبقى إلى يوم 13، ولا ذنب عليه في الحالين. فاتقوا الله، فإليه وحده ترجعون.",
+   "src": [
+    "M1",
+    "M2",
+    "N1",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains that allowing both is an easing from Allah for His servants. Staying for the third day is still better, because it holds more worship.",
+   "ar": "يوضح السعدي أن إباحة الأمرين تخفيف من الله على عباده، وأن البقاء إلى اليوم الثالث أفضل مع ذلك، لأن فيه عبادة أكثر.",
+   "src": [
+    "S2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "few and counted",
+    "ar": "معدودات: قليلة محصاة",
+    "src": [
+     "B2",
+     "T2"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "hurried, leaving Mina early",
+    "ar": "تعجل: أسرع بالخروج من منى",
+    "src": [
+     "M1",
+     "N2"
+    ]
+   }
+  ]
+ },
+ "204": {
+  "theme": {
+   "en": "Among people is a hypocrite whose words in this worldly life impress you, O Prophet. He calls Allah to witness the faith and good in his heart, while he is lying, and he is severe in his hostility to the Muslims.",
+   "ar": "من الناس منافق يعجبك كلامه في هذه الدنيا أيها النبي. وهو يستشهد بالله على ما في قلبه من إيمان وخير، مع أنه كاذب، وهو شديد العداوة للمسلمين.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Some say this ayah was revealed about one man, al-Akhnas ibn Shariq. Others say it is general and covers all the hypocrites, and Ibn Kathir holds that this is the correct view.",
+   "ar": "قال بعضهم إن هذه الآية نزلت في رجل واحد هو الأخنس بن شريق. وقال آخرون إنها عامة في المنافقين كلهم، ويرى ابن كثير أن هذا هو الصحيح.",
+   "src": [
+    "K1",
+    "K3",
+    "T3"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "pleases you and seems great to you",
+    "ar": "يعجبك: تستحسنه ويعظم عندك",
+    "src": [
+     "B2"
+    ]
+   },
+   {
+    "w": 15,
+    "en": "very fierce, hard and stubborn",
+    "ar": "ألد: شديد صعب عنيد",
+    "src": [
+     "B2",
+     "S2"
+    ]
+   }
+  ]
+ },
+ "205": {
+  "theme": {
+   "en": "When that hypocrite leaves you, O Prophet, he strives through the land to spread corruption in it, ruining crops and killing livestock. Allah does not love corruption.",
+   "ar": "إذا انصرف ذلك المنافق عنك أيها النبي، اجتهد في نشر الفساد في الأرض، فأتلف الزروع وقتل المواشي. والله لا يحب الفساد.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di draws a lesson from this: the words people speak do not prove truthfulness or lying, goodness or wickedness, until there are deeds that confirm them.",
+   "ar": "يستخرج السعدي من هذا درسا: أقوال الناس ليست دليلا على صدق ولا كذب، ولا على بر ولا فجور، حتى يوجد من العمل ما يؤيدها.",
+   "src": [
+    "S2"
+   ]
+  },
+  "action": {
+   "en": "Care for a plant or an animal near you, or repair something that was spoiled.",
+   "ar": "اعتن بنبتة أو حيوان قريب منك، أو أصلح شيئا أصابه التلف.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 8,
+    "en": "the crops",
+    "ar": "الحرث: الزروع",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "and the offspring of animals, the livestock",
+    "ar": "والنسل: ونتاج الحيوانات، أي المواشي",
+    "src": [
+     "K2",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "206": {
+  "theme": {
+   "en": "When that corrupter is advised to fear Allah, pride keeps him from returning to the truth, and he goes on in sin. Hell is enough for him as punishment, and what a terrible place to rest it is.",
+   "ar": "إذا نصح أحد ذلك المفسد بأن يتقي الله، منعه الكبر من الرجوع إلى الحق، وتمادى في الإثم. فجهنم تكفيه عذابا، وما أسوأها من مستقر.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "It is reported that Umar ibn al-Khattab was told: fear Allah. He placed his cheek on the ground in humility before Allah.",
+   "ar": "يروى أن عمر بن الخطاب قيل له: اتق الله، فوضع خده على الأرض تواضعا لله.",
+   "src": [
+    "B3"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir likens this to an ayah about disbelievers when the clear ayahs are recited to them: {{ayah:22:72:5-10}}. They almost attack those who recite.",
+   "ar": "يشبه ابن كثير هذا بآية في حال الكافرين حين تتلى عليهم الآيات الواضحة: {{ayah:22:72:5-10}}. وهم يكادون يبطشون بمن يتلوها.",
+   "src": [
+    "K2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 6,
+    "en": "here: pride and refusal to yield",
+    "ar": "العزة: التكبر والامتناع هنا",
+    "src": [
+     "B1"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "so enough for him",
+    "ar": "فحسبه: فيكفيه",
+    "src": [
+     "B2",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "207": {
+  "theme": {
+   "en": "Among people is a believer who gives himself up in obedience to his Lord and in striving in His path, seeking His pleasure. Allah is vast in mercy to His servants.",
+   "ar": "من الناس مؤمن يبذل نفسه طاعة لربه وجهادا في سبيله، طالبا رضاه. والله واسع الرحمة بعباده.",
+   "src": [
+    "M1",
+    "N1",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "Several early commentators said this was revealed about Suhayb. The people of Makkah would not let him emigrate with his wealth, so he handed it to them and left for Madinah. Another report links the ayah to the companions sent to al-Raji'.",
+   "ar": "قال عدد من المفسرين الأوائل إنها نزلت في صهيب. فقد منعه أهل مكة أن يهاجر بماله، فأعطاهم إياه وخرج إلى المدينة. وتربط رواية أخرى الآية بالصحابة الذين أرسلوا إلى الرجيع.",
+   "src": [
+    "K1",
+    "K5",
+    "B1"
+   ]
+  },
+  "similar": {
+   "en": "Al-Sa'di and al-Tabari link this giving to Allah's promise: {{ayah:9:111:0-9}}.",
+   "ar": "يربط السعدي والطبري هذا البذل بالوعد الإلهي: {{ayah:9:111:0-9}}.",
+   "src": [
+    "S1",
+    "T2"
+   ]
+  },
+  "reflection": {
+   "en": "What would you gladly give up for the sake of Allah's pleasure?",
+   "ar": "ما الذي تتخلى عنه راضيا في سبيل رضا الله؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "sells, that is, gives up",
+    "ar": "يشري: يبيع، أي يبذل",
+    "src": [
+     "T3",
+     "M1"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "very compassionate, vast in mercy",
+    "ar": "رءوف: واسع الرحمة",
+    "src": [
+     "M1",
+     "N2"
+    ]
+   }
+  ]
+ },
+ "208": {
+  "theme": {
+   "en": "You who believe, enter into the whole of Islam: act by all its rulings and leave none of them out. Do not follow the paths of Satan, for he is your open enemy.",
+   "ar": "يا من آمنتم، ادخلوا في الإسلام كله، واعملوا بجميع أحكامه، ولا تتركوا شيئا منها. ولا تسلكوا طرق الشيطان، فإن عداوته لكم ظاهرة.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "It is reported that this came about some People of the Book who had accepted Islam. They wished to go on honouring the Sabbath and reciting the Torah in prayer at night.",
+   "ar": "مما روي أنها نزلت في بعض من أسلم من أهل الكتاب، إذ أرادوا أن يستمروا في تعظيم السبت وفي قراءة التوراة في صلاة الليل.",
+   "src": [
+    "B2",
+    "K5"
+   ]
+  },
+  "action": {
+   "en": "Choose one teaching of Islam you know little about, and read about it.",
+   "ar": "اختر جانبا من تعاليم الإسلام لا تعرف عنه الكثير، واقرأ عنه.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 5,
+    "en": "here: Islam; also explained as obedience",
+    "ar": "السلم: الإسلام هنا، وقيل: الطاعة",
+    "src": [
+     "T2",
+     "T9",
+     "K1",
+     "K2"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "all together, entirely",
+    "ar": "كافة: جميعا",
+    "src": [
+     "B2",
+     "K4"
+    ]
+   }
+  ]
+ },
+ "209": {
+  "theme": {
+   "en": "If you slip from the way of truth after the clear proofs have come to you, know that Allah is Mighty, and nothing escapes Him, and that He is Wise in His commands and prohibitions.",
+   "ar": "إذا ملتم عن طريق الحق بعد أن وصلتكم الدلائل الواضحة، فاعلموا أن الله عزيز لا يفوته شيء، وأنه حكيم في أوامره ونواهيه.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di finds a severe warning in these two names: the Mighty, the Wise overpowers whoever disobeys Him, and punishes him as His wisdom requires. A number of commentators said the clear proofs are Muhammad, peace be upon him, and the Quran.",
+   "ar": "يرى السعدي في هذين الاسمين وعيدا شديدا: فالعزيز الحكيم يقهر من عصاه بقوته، ويعذبه بمقتضى حكمته. وقال عدد من المفسرين إن البينات هي محمد صلى الله عليه وسلم والقرآن.",
+   "src": [
+    "S2",
+    "T2"
+   ]
+  },
+  "reflection": {
+   "en": "Which clear proof of the truth is closest to your heart?",
+   "ar": "أي دليل من دلائل الحق أقرب إلى قلبك؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "you slipped, you strayed from the truth",
+    "ar": "زللتم: ضللتم عن الحق",
+    "src": [
+     "B1",
+     "T1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "the clear proofs",
+    "ar": "البينات: الدلائل الواضحة",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "210": {
+  "theme": {
+   "en": "Those who turn from the truth await only that Allah should come to them on the Day of Resurrection, in a way that befits His majesty, in canopies of clouds, and the angels too. Then Allah decides the matter concerning them, and to Him alone all matters return.",
+   "ar": "لا ينتظر المائلون عن الحق إلا أن يأتيهم الله يوم القيامة إتيانا يليق بجلاله في ظلل من السحاب، وأن تأتي الملائكة. وحينئذ يقضي الله أمره فيهم، وإليه وحده مرجع الأمور كلها.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi says the best course with this ayah, and those like it, is to believe in its apparent wording, leave the knowledge of it to Allah, and hold that He is far above the marks of created things. This, he says, was the way of the leading early scholars.",
+   "ar": "يقول البغوي إن الأولى في هذه الآية وما يشبهها أن يؤمن الإنسان بظاهرها، ويترك علمها إلى الله، ويعتقد أن الله منزه عن سمات المخلوقات. ويذكر أن أئمة السلف مضوا على ذلك.",
+   "src": [
+    "B2"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir places beside it another ayah about that Day: {{ayah:89:22:0-4}}.",
+   "ar": "يذكر ابن كثير معها آية أخرى عن ذلك اليوم: {{ayah:89:22:0-4}}.",
+   "src": [
+    "K2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 9,
+    "en": "the clouds",
+    "ar": "الغمام: السحاب",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "211": {
+  "theme": {
+   "en": "The Prophet is told to ask the Children of Israel, in reproach, how many clear signs Allah gave them; yet many of them turned away. Whoever changes Allah's blessing into disbelief after knowing it, Allah is severe in punishment.",
+   "ar": "يأمر الله النبي أن يسأل بني إسرائيل سؤال توبيخ: كم من علامة واضحة أعطاهم الله! ومع ذلك أعرض كثير منهم. ومن يجعل الكفر مكان نعمة الله بعد معرفتها، فعقاب الله شديد.",
+   "src": [
+    "M1",
+    "M2",
+    "K1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir recalls the signs they witnessed with Musa: his hand and his staff, the parting of the sea, his striking of the rock, the shade of the clouds in the heat, and the manna and quails.",
+   "ar": "يذكر ابن كثير الآيات التي شاهدوها مع موسى: يده وعصاه، وفلق البحر، وضربه الحجر، وتظليل الغمام لهم في شدة الحر، وإنزال المن والسلوى.",
+   "src": [
+    "K1"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir compares this with what Allah said about the disbelievers of Quraysh: {{ayah:14:28:0-7}}.",
+   "ar": "يقارن ابن كثير هذا بما قاله الله عن كفار قريش: {{ayah:14:28:0-7}}.",
+   "src": [
+    "K2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 7,
+    "en": "clear, evident",
+    "ar": "بينة: واضحة",
+    "src": [
+     "B1",
+     "N1"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "changes, alters",
+    "ar": "يبدل: يغير",
+    "src": [
+     "B4"
+    ]
+   }
+  ]
+ },
+ "212": {
+  "theme": {
+   "en": "The life of this world is made attractive to those who disbelieve, and they mock the believers. But those who are mindful of Allah will be above them on the Day of Resurrection. Allah provides for whom He wills without limit.",
+   "ar": "صارت الحياة الدنيا جميلة في أعين الكافرين، وهم يستهزئون بالمؤمنين. لكن المتقين أعلى منهم منزلة يوم القيامة. والله يعطي من يشاء من خلقه بلا حد.",
+   "src": [
+    "M1",
+    "N1",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi explains the mockery as aimed at the poor among the believers. Ibn Abbas named some of those meant: Abdullah ibn Mas'ud, Ammar, Suhayb, Bilal and Khabbab.",
+   "ar": "يفسر البغوي السخرية هنا بأنها استهزاء بالفقراء من المؤمنين. وسمى ابن عباس بعض المقصودين: عبد الله بن مسعود وعمارا وصهيبا وبلالا وخبابا.",
+   "src": [
+    "B1",
+    "B2"
+   ]
+  },
+  "reflection": {
+   "en": "What do you respect in someone who owns little?",
+   "ar": "ما الذي تقدره في إنسان لا يملك إلا القليل؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "was made to look beautiful",
+    "ar": "زين: جعل يبدو حسنا",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "and they mock",
+    "ar": "ويسخرون: ويستهزئون",
+    "src": [
+     "N1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "213": {
+  "theme": {
+   "en": "People were one community, then differed. So Allah sent prophets with good news and warning, and with them the Book in truth, to judge their differences. Those given it differed over it only out of wrongdoing. By His permission, Allah guided the believers to the truth.",
+   "ar": "كان الناس جماعة واحدة ثم اختلفوا، فأرسل الله الأنبياء بالبشارة والإنذار، وأنزل معهم كتبه بالحق لتفصل في خلافهم. ثم اختلف في الكتاب من أعطاهم الله علمه، وما دفعهم إلى ذلك إلا الظلم. ووفق الله المؤمنين إلى الحق بإذنه.",
+   "src": [
+    "M1",
+    "M2",
+    "K4"
+   ]
+  },
+  "note": {
+   "en": "What were they united upon? One view says true guidance, from Adam until Nuh. Another says disbelief. Both are reported from Ibn Abbas, and Ibn Kathir holds the first to be sounder in chain and in meaning.",
+   "ar": "على أي شيء اجتمعوا؟ قيل على الهدى، من آدم إلى نوح، وقيل على الكفر. والقولان مرويان عن ابن عباس، ويرى ابن كثير أن الأول أصح سندا ومعنى.",
+   "src": [
+    "K2",
+    "K3",
+    "T2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 8,
+    "en": "and warners",
+    "ar": "ومنذرين: ومحذرين",
+    "src": [
+     "N1"
+    ]
+   },
+   {
+    "w": 30,
+    "en": "out of wrongdoing",
+    "ar": "بغيا: ظلما",
+    "src": [
+     "M2",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "214": {
+  "theme": {
+   "en": "Do you believers think you will enter Paradise without being tried as those before you were? Poverty and illness struck them, and fears shook them, until the messenger and the believers with him said: when will Allah's help come? Allah's help is near to the believers.",
+   "ar": "هل ظننتم أيها المؤمنون أن دخول الجنة يكون بلا ابتلاء كابتلاء السابقين؟ أصابهم الفقر والمرض، وهزتهم المخاوف، حتى سأل الرسول والمؤمنون معه عن وقت مجيء النصر. ونصر الله قريب من المؤمنين.",
+   "src": [
+    "M1",
+    "M2"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains that they felt Allah's help was slow in coming while they were certain of it. They spoke this way because of how severe and tight their situation had become.",
+   "ar": "يوضح السعدي أنهم استبطؤوا نصر الله مع يقينهم به، وإنما قالوا ذلك لشدة الأمر وضيقه.",
+   "src": [
+    "S2"
+   ]
+  },
+  "prayer": {
+   "en": "In sujud, ask Allah to bring His help soon to someone going through hardship.",
+   "ar": "في سجودك، ادع الله أن يعجل بالفرج لإنسان يمر بشدة.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 13,
+    "en": "severe poverty and need",
+    "ar": "البأساء: شدة الفقر والحاجة",
+    "src": [
+     "M1",
+     "T5"
+    ]
+   },
+   {
+    "w": 14,
+    "en": "and illness",
+    "ar": "والضراء: والمرض",
+    "src": [
+     "K3",
+     "T5"
+    ]
+   }
+  ]
+ },
+ "215": {
+  "theme": {
+   "en": "The Companions ask the Prophet what to spend and where. Any lawful, good wealth they spend is for parents, close relatives, orphans, the needy and the stranded traveller. Whatever good they do, little or much, Allah knows it.",
+   "ar": "يسأل الصحابة النبي عما ينفقون وأين يضعونه. والجواب أن ما ينفقونه من مال حلال طيب يكون للوالدين والأقارب واليتامى والمحتاجين والمسافر المنقطع. وكل خير يفعلونه، قليلا كان أو كثيرا، يعلمه الله.",
+   "src": [
+    "M1",
+    "M2"
+   ]
+  },
+  "note": {
+   "en": "Muqatil ibn Hayyan said this ayah is about voluntary spending. Others said it came before zakah was made obligatory and was abrogated by it, a view Ibn Kathir questions.",
+   "ar": "قال مقاتل بن حيان إن هذه الآية في نفقة التطوع. وقال آخرون إنها كانت قبل فرض الزكاة ثم نسختها الزكاة، وعند ابن كثير في هذا القول نظر.",
+   "src": [
+    "K1",
+    "B2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 7,
+    "en": "here: wealth",
+    "ar": "خير: مال هنا",
+    "src": [
+     "B2",
+     "S1"
+    ]
+   },
+   {
+    "w": 11,
+    "en": "and the needy",
+    "ar": "والمساكين: والمحتاجين",
+    "src": [
+     "N2"
+    ]
+   }
+  ],
+  "reflection": {
+   "en": "Which of your relatives would be gladdened by a little help from you?",
+   "ar": "أي قريب من أقاربك تسعده مساعدة صغيرة منك؟",
+   "from": "theme"
+  }
+ },
+ "216": {
+  "theme": {
+   "en": "Fighting in Allah's path was made an obligation on the believers, though it is disliked by human nature. You may dislike something that is good for you, and love something that is bad for you. Allah knows what is good for you, and you do not know.",
+   "ar": "أوجب الله على المؤمنين القتال في سبيله، وهو مكروه للنفس بطبعها. وربما كرهتم أمرا فيه خير لكم، وربما أحببتم أمرا فيه شر لكم. فالله يعلم ما هو خير لكم، وأنتم تجهلون ذلك.",
+   "src": [
+    "M1",
+    "N1",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains that the believers had first been commanded to refrain from fighting, as they were weak; it was prescribed after they grew strong in Madinah. Scholars differ on its scope. The majority say it is a collective duty: when some undertake it, the rest are excused.",
+   "ar": "يوضح السعدي أن المؤمنين كانوا مأمورين أولا بترك القتال لضعفهم، ثم أمرهم الله به بعد أن قووا في المدينة. واختلف العلماء في حكمه، والجمهور على أنه فرض كفاية: إذا قام به البعض سقط عن الباقين.",
+   "src": [
+    "S1",
+    "B3"
+   ]
+  },
+  "reflection": {
+   "en": "What did you once dislike that later turned out to be good for you?",
+   "ar": "ما الأمر الذي كرهته يوما ثم تبين لك أنه كان خيرا؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "disliked and hard",
+    "ar": "كره: مكروه وشاق",
+    "src": [
+     "M1",
+     "K4"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "and perhaps",
+    "ar": "وعسى: ولعل",
+    "src": [
+     "M1"
+    ]
+   }
+  ]
+ },
+ "217": {
+  "theme": {
+   "en": "Fighting in a sacred month is grave. Graver with Allah is what the idolaters did: disbelieving in Him, barring people from His path and the Sacred Mosque, and expelling its people. Whoever leaves his religion and dies disbelieving loses his deeds and stays in the Fire forever.",
+   "ar": "القتال في الأشهر الحرم أمر عظيم. وأعظم منه عند الله ما فعله المشركون من الكفر به، والمنع من دينه ومن المسجد الحرام، وإخراج أهل المسجد. ومن ترك دينه ومات على الكفر بطلت أعماله، وبقي في النار أبدا.",
+   "src": [
+    "M1",
+    "M2",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "It came after a Muslim expedition killed a man, not knowing whether that day fell in Rajab or Jumada, and the idolaters reproached the Muslims for it. Most scholars hold that the ban on fighting in the sacred months was later abrogated; others say it was not.",
+   "ar": "نزلت بعد أن قتلت سرية من المسلمين رجلا، وهم لا يدرون هل كان اليوم من رجب أو من جمادى، فعاب المشركون ذلك على المسلمين. ويرى جمهور العلماء أن تحريم القتال في الأشهر الحرم منسوخ، وقال غيرهم إنه لم ينسخ.",
+   "src": [
+    "K1",
+    "K2",
+    "S2",
+    "S3"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 24,
+    "en": "here: associating partners with Allah",
+    "ar": "والفتنة: والشرك بالله هنا",
+    "src": [
+     "M1",
+     "N3"
+    ]
+   },
+   {
+    "w": 46,
+    "en": "became void",
+    "ar": "حبطت: بطلت",
+    "src": [
+     "M2"
+    ]
+   }
+  ]
+ },
+ "218": {
+  "theme": {
+   "en": "Those who believed, and those who left their homes for Allah and His Messenger and fought in Allah's path, hope for His mercy. Allah forgives the sins of His servants and is merciful to them.",
+   "ar": "الذين آمنوا، والذين تركوا ديارهم إلى الله ورسوله وقاتلوا في سبيله، يطمعون في رحمته. والله يغفر ذنوب عباده ويرحمهم.",
+   "src": [
+    "M1",
+    "N1",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi tells that the men of an expedition asked the Prophet, peace be upon him, whether they would be rewarded for setting out, and whether they could hope it would count as a campaign. This ayah came and counted it as jihad.",
+   "ar": "يذكر البغوي أن رجال إحدى السرايا سألوا النبي صلى الله عليه وسلم: هل يؤجرون على خروجهم، وهل لهم أن يطمعوا في أن يحسب غزوا؟ فنزلت هذه الآية وجعلته جهادا.",
+   "src": [
+    "B1",
+    "B2"
+   ]
+  },
+  "prayer": {
+   "en": "Before you end your prayer, ask Allah for His mercy with real hope.",
+   "ar": "قبل أن تختم صلاتك، اسأل الله رحمته وأنت ترجوها حقا.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "emigrated, left their homes",
+    "ar": "هاجروا: تركوا أوطانهم",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "they hope for",
+    "ar": "يرجون: يطمعون في",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ }
+}
