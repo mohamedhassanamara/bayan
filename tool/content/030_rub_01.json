@@ -1,0 +1,1411 @@
+{
+ "1": {
+  "theme": {
+   "en": "Alif Lam Mim are separate letters. The commentators refer here to what they said about such letters at the beginning of Surah al-Baqarah, and al-Tabari says that he has already mentioned the explanations given for them.",
+   "ar": "ألف لام ميم حروف مقطعة. ويحيل المفسرون هنا إلى ما ذكروه عن هذه الحروف في أول سورة البقرة، ويذكر الطبري أنه عرض من قبل ما قيل في تفسيرها.",
+   "src": [
+    "M1",
+    "N1",
+    "T4"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi says that this surah is Makkan. Ibn Kathir says that these verses came down when Sabur, king of the Persians, had overcome al-Sham, the lands next to it and the far parts of the Roman lands.",
+   "ar": "يذكر البغوي أن هذه السورة مكية. ويذكر ابن كثير أن هذه الآيات نزلت حين تغلب سابور ملك الفرس على بلاد الشام وما جاورها وعلى أقاصي بلاد الروم.",
+   "src": [
+    "B1",
+    "K1"
+   ]
+  },
+  "action": {
+   "en": "Listen to how a reciter pronounces these letters, then say them the same way.",
+   "ar": "استمع إلى نطق أحد القراء لهذه الحروف، ثم انطقها مثله.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "Alif Lam Mim, separate letters",
+    "ar": "الم: حروف مقطعة",
+    "src": [
+     "N1",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "2": {
+  "theme": {
+   "en": "The Persians won a victory over the Romans. At that time the two were among the strongest states on earth, and there used to be wars between them.",
+   "ar": "انتصر الفرس على الروم. وكانت الدولتان في ذلك الوقت من أقوى دول الأرض، وكانت تقع بينهما حروب.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "The commentators relate that the Muslims wished for a Roman victory because the Romans were people of the Book, while the idolaters wished for a Persian one. So the idolaters of Makkah were glad at this defeat, and the Muslims were sad.",
+   "ar": "يروي المفسرون أن المسلمين كانوا يحبون انتصار الروم لأنهم أهل كتاب، وكان المشركون يحبون انتصار الفرس. ففرح مشركو مكة بهذه الهزيمة، وحزن المسلمون.",
+   "src": [
+    "S1",
+    "S2",
+    "B1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "were defeated",
+    "ar": "غلبت: وقعت عليها الهزيمة",
+    "src": [
+     "T2",
+     "M1"
+    ]
+   },
+   {
+    "w": 1,
+    "en": "the Romans, a people of the Book at that time",
+    "ar": "الروم: أمة كانت من أهل الكتاب في ذلك الوقت",
+    "src": [
+     "S1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "3": {
+  "theme": {
+   "en": "The defeat took place in the part of al-Sham nearest to the land of the Persians. Yet after being defeated, the Romans will win a victory over the Persians.",
+   "ar": "وقعت الهزيمة في أقرب أرض الشام إلى بلاد فارس. لكن الروم بعد هزيمتهم سينتصرون على الفرس.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Reports differ about the exact place. Among those mentioned are Adhri'at and Kaskar, the land of al-Jazirah, and Jordan and Palestine.",
+   "ar": "تختلف الروايات في تحديد المكان. ومما ذكر فيه: أذرعات وكسكر، وأرض الجزيرة، والأردن وفلسطين.",
+   "src": [
+    "B1",
+    "B2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "the nearest",
+    "ar": "أدنى: أقرب",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "their defeat",
+    "ar": "غلبهم: هزيمتهم",
+    "src": [
+     "B3",
+     "M1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "they will win, be victorious",
+    "ar": "سيغلبون: سينتصرون",
+    "src": [
+     "B3",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "4": {
+  "theme": {
+   "en": "The Romans will win within a few years, not fewer than three and not more than ten. The whole matter belongs to Allah, before their victory and after it. On that day the believers will be glad.",
+   "ar": "سينتصر الروم خلال مدة لا تقل عن ثلاث سنوات ولا تزيد على عشر سنوات. والأمر كله لله، قبل انتصارهم وبعده. وفي يوم انتصارهم يبتهج المؤمنون.",
+   "src": [
+    "M1",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "This came true, and al-Tafsir al-Muyassar says it was after seven years. Scholars differ on the time: some place the Roman victory at the battle of Badr, and others in the year of al-Hudaybiyah.",
+   "ar": "وقد تحقق ذلك، ويذكر التفسير الميسر أنه كان بعد سبع سنين. ويختلف العلماء في وقته: فمنهم من جعل انتصار الروم يوم وقعة بدر، ومنهم من جعله عام الحديبية.",
+   "src": [
+    "N4",
+    "K2",
+    "K3"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "a few, between three and ten",
+    "ar": "بضع: عدد قليل بين الثلاثة والعشرة",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "the command, the decree",
+    "ar": "الأمر: الحكم والقضاء",
+    "src": [
+     "B6",
+     "E2"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "and on that day",
+    "ar": "ويومئذ: وفي ذلك اليوم",
+    "src": [
+     "S2",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "5": {
+  "theme": {
+   "en": "The believers will be glad that Allah helps the Romans, because they are people of the Book. Allah helps whom He wills. He is the Almighty, whom no one can overcome, and the Merciful to His believing servants.",
+   "ar": "يبتهج المؤمنون بأن الله ينصر الروم لأنهم أهل كتاب. والله ينصر من أراد نصره، وهو العزيز الذي لا يغلبه أحد، الرحيم بعباده المؤمنين.",
+   "src": [
+    "M1",
+    "B1"
+   ]
+  },
+  "note": {
+   "en": "Al-Suddi connects this joy with two victories: that of the Prophet, peace be upon him, and the believers over the idolaters at Badr, and that of the people of the Book over the people of shirk.",
+   "ar": "يربط السدي هذا الفرح بانتصارين: انتصار النبي صلى الله عليه وسلم والمؤمنين على المشركين يوم بدر، وانتصار أهل الكتاب على أهل الشرك.",
+   "src": [
+    "B2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "He helps, gives victory",
+    "ar": "ينصر: يعين ويؤيد",
+    "src": [
+     "M1",
+     "N3"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "the Almighty, whom no one can overcome",
+    "ar": "العزيز: الذي لا يغلبه أحد",
+    "src": [
+     "M1",
+     "N3"
+    ]
+   }
+  ]
+ },
+ "6": {
+  "theme": {
+   "en": "This victory was a promise from Allah, and Allah does not break His promise. But most people do not know that what Allah promises is true.",
+   "ar": "كان هذا النصر وعدا من الله تعالى، والله لا يترك الوفاء بما وعد به. لكن أكثر الناس لا يدركون أن ما وعد الله به حق.",
+   "src": [
+    "M1",
+    "S5"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di points out that this was a matter of the unseen. Allah told of it before it happened, and it came about in the time of the very people, Muslims and idolaters, whom He had told.",
+   "ar": "يلفت السعدي النظر إلى أن هذا من أمور الغيب، فقد أخبر الله به قبل أن يقع، ثم وقع في زمان الذين أخبرهم به من المسلمين والمشركين.",
+   "src": [
+    "S4",
+    "S3"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "a promise; here, one that does not fail",
+    "ar": "وعد: عهد بأمر آت، والمراد هنا عهد لا يتخلف",
+    "src": [
+     "N1",
+     "T3"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "He fails to keep a promise",
+    "ar": "يخلف: يترك الوفاء بالعهد",
+    "src": [
+     "T3",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "7": {
+  "theme": {
+   "en": "Those who deny what Allah has told know only the outward side of worldly life, such as earning a living. But they are heedless of the Hereafter and give it no thought.",
+   "ar": "هؤلاء المكذبون بخبر الله لا يعلمون إلا الجانب الظاهر من حياة الدنيا، مثل كسب المعاش. أما الآخرة فهم في غفلة عنها ولا يفكرون فيها.",
+   "src": [
+    "T1",
+    "M1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains that they look at causes and stop there, without looking to the One who brings the causes about and controls them.",
+   "ar": "يوضح السعدي أنهم ينظرون إلى الأسباب ويقفون عندها، ولا ينظرون إلى مسببها المتصرف فيها.",
+   "src": [
+    "S1"
+   ]
+  },
+  "action": {
+   "en": "When you plan your week, write down one thing for the Hereafter beside your other tasks.",
+   "ar": "حين تخطط لأسبوعك، اكتب عملا واحدا للآخرة إلى جانب مهامك الأخرى.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "an outward side, not what lies within",
+    "ar": "ظاهرا: ما يبدو من الأمور دون بواطنها",
+    "src": [
+     "S1",
+     "M1"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "heedless, not giving thought",
+    "ar": "غافلون: ساهون لا يفكرون",
+    "src": [
+     "B1",
+     "T1"
+    ]
+   }
+  ]
+ },
+ "8": {
+  "theme": {
+   "en": "Have the idolaters who deny not thought about themselves and how Allah created them? He created the heavens, the earth and what is between them with truth, not in vain, and set them a fixed term. Yet many people deny the meeting with their Lord.",
+   "ar": "ألم يفكر المشركون المكذبون في خلق الله لهم؟ لقد أوجد السماوات والأرض وكل ما بينهما بالحق لا عبثا، وجعل لبقائها مدة محددة. ومع ذلك ينكر كثير من الناس لقاء ربهم.",
+   "src": [
+    "M1",
+    "M2"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di sees signs within the human being. The One who brought people out of nothing will bring them back, and it does not befit the One who took them from stage to stage, up to old age, to leave them without purpose.",
+   "ar": "يرى السعدي في الإنسان نفسه آيات: فالذي أوجد الناس من العدم سيعيدهم، ولا يليق بمن نقلهم من طور إلى طور حتى الهرم أن يتركهم سدى.",
+   "src": [
+    "S1"
+   ]
+  },
+  "action": {
+   "en": "Sit for five minutes without your phone and think about how Allah created you.",
+   "ar": "اجلس خمس دقائق بعيدا عن هاتفك، وتأمل كيف خلقك الله.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "they reflect, think carefully",
+    "ar": "يتفكروا: يتأملوا ويتدبروا",
+    "src": [
+     "K1",
+     "N1"
+    ]
+   },
+   {
+    "w": 12,
+    "en": "with truth, not in vain",
+    "ar": "بالحق: لا باطلا ولا عبثا",
+    "src": [
+     "K1",
+     "M2"
+    ]
+   },
+   {
+    "w": 14,
+    "en": "fixed, set",
+    "ar": "مسمى: محدد",
+    "src": [
+     "M2",
+     "T3"
+    ]
+   }
+  ]
+ },
+ "9": {
+  "theme": {
+   "en": "Have those of Quraysh who deny not travelled and seen how earlier peoples ended? Those were stronger, and farmed and built up the land more. Their messengers brought clear proofs, but they denied them. Allah did not wrong them. They wronged themselves by disbelief.",
+   "ar": "ألم يسافر المكذبون من قريش فيروا نهاية الأمم السابقة؟ كانت تلك الأمم أقوى منهم، وزرعت الأرض وعمرتها أكثر منهم. وأتتهم رسلهم بحجج واضحة فلم يصدقوهم. وما ظلمهم الله، بل ظلموا أنفسهم بكفرهم.",
+   "src": [
+    "M1",
+    "T1",
+    "T2"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir explains that this travelling is done with the understanding and the mind, by looking, and by hearing the accounts of people of the past.",
+   "ar": "يوضح ابن كثير أن هذا السير يكون بالفهم والعقل، وبالنظر وسماع أخبار الماضين.",
+   "src": [
+    "K1"
+   ]
+  },
+  "action": {
+   "en": "Visit a museum or an old site, or read about one, and think about the people who lived there.",
+   "ar": "زر متحفا أو موقعا أثريا، أو اقرأ عنه، وتأمل في حال من عاشوا فيه.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 7,
+    "en": "the end, the outcome",
+    "ar": "عاقبة: نهاية",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   },
+   {
+    "w": 15,
+    "en": "and they ploughed, turned over",
+    "ar": "وأثاروا: وحرثوا وقلبوا",
+    "src": [
+     "B1",
+     "M1"
+    ]
+   },
+   {
+    "w": 23,
+    "en": "with the clear proofs",
+    "ar": "بالبينات: بالحجج الواضحة",
+    "src": [
+     "M1",
+     "N2"
+    ]
+   }
+  ]
+ },
+ "10": {
+  "theme": {
+   "en": "Those who did evil, by shirk and bad deeds, came to the worst of ends, because they denied the signs of Allah and used to mock them.",
+   "ar": "انتهى أمر أهل السوء، الذين أشركوا وعملوا السيئات، إلى أقبح نهاية، لأنهم أنكروا آيات الله وكانوا يسخرون منها.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Another explanation is that the denial was itself the end they came to: their bad deeds led them to deny the signs of Allah.",
+   "ar": "في معنى الآية قول آخر: أن التكذيب نفسه هو العاقبة التي انتهوا إليها، فقد حملتهم سيئاتهم على أن يكذبوا بآيات الله.",
+   "src": [
+    "B2"
+   ]
+  },
+  "similar": {
+   "en": "For the explanation that their evil deeds led them to deny, Ibn Kathir compares the words of Allah: {{ayah:61:5:13-17}}.",
+   "ar": "على القول بأن سيئاتهم جرتهم إلى التكذيب، يستشهد ابن كثير بقوله تعالى: {{ayah:61:5:13-17}}.",
+   "src": [
+    "K1",
+    "B2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "they did evil",
+    "ar": "أساءوا: عملوا الشر",
+    "src": [
+     "B1",
+     "M1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "the worst; here, the worst end",
+    "ar": "السوأى: الأشد قبحا، والمراد هنا أقبح العواقب",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 12,
+    "en": "they mock",
+    "ar": "يستهزئون: يسخرون",
+    "src": [
+     "M1",
+     "T9"
+    ]
+   }
+  ]
+ },
+ "11": {
+  "theme": {
+   "en": "Allah begins creation without any earlier model. He makes it perish and then brings it back. Then to Him alone you will return, for the reckoning and the recompense on the Day of Resurrection.",
+   "ar": "الله ينشئ المخلوقات على غير مثال سابق، ثم يفنيها، ثم يعيدها. ثم يكون رجوعكم إليه وحده للحساب والجزاء يوم القيامة.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir explains the connection: just as Allah is able to begin creation, He is able to bring it back.",
+   "ar": "يوضح ابن كثير الصلة بين الأمرين: كما أن الله قادر على بدء الخلق، فهو قادر على إعادته.",
+   "src": [
+    "K1"
+   ]
+  },
+  "similar": {
+   "en": "In explaining this return, al-Tabari quotes other words of Allah: {{ayah:53:31:7-15}}.",
+   "ar": "يستشهد الطبري في بيان هذا الرجوع بقوله تعالى: {{ayah:53:31:7-15}}.",
+   "src": [
+    "T3"
+   ]
+  },
+  "prayer": {
+   "en": "As you rise from sujud, remember that Allah will bring His creation back to life.",
+   "ar": "حين ترفع من السجود، تذكر أن الله سيعيد خلقه إلى الحياة.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "He creates for the first time, begins",
+    "ar": "يبدأ: ينشئ أول مرة",
+    "src": [
+     "B1",
+     "T2"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "He brings it back as it was; here, alive after death",
+    "ar": "يعيده: يرده كما كان، والمراد حيا بعد الموت",
+    "src": [
+     "B1",
+     "T2"
+    ]
+   }
+  ]
+ },
+ "12": {
+  "theme": {
+   "en": "On the day the Hour comes, the guilty will despair of the mercy of Allah. They will have no argument left for their disbelief in Him.",
+   "ar": "حين تأتي القيامة يفقد المجرمون الأمل في رحمة الله، ولا تبقى لهم حجة على كفرهم به.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains why: they sent ahead for that day nothing but sins, such as disbelief, shirk and disobedience, and they did not mix with them any of the causes of reward.",
+   "ar": "يبين السعدي السبب: أنهم لم يقدموا لذلك اليوم إلا الذنوب من كفر وشرك ومعاص، ولم يخلطوا بها شيئا من أسباب الثواب.",
+   "src": [
+    "S1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "the Hour, meaning the Day of Resurrection",
+    "ar": "الساعة: المراد بها يوم القيامة",
+    "src": [
+     "T1",
+     "M1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "despairs, loses hope",
+    "ar": "يبلس: ييأس وينقطع أمله",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "the guilty; here, those who associated others with Allah",
+    "ar": "المجرمون: أصحاب الجرم، والمراد هنا من أشركوا بالله",
+    "src": [
+     "T2",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "13": {
+  "theme": {
+   "en": "None of those whom the idolaters worshipped besides Allah will intercede to save them from the punishment. The idolaters will deny those partners, who let them down when they were in need of them.",
+   "ar": "لن يشفع للمشركين أحد ممن عبدوهم من دون الله لينقذهم من العذاب. وسينكر المشركون أولئك الشركاء الذين خذلوهم وقت حاجتهم إليهم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "The disowning goes both ways: the idolaters will disown those they associated with Allah, and those who were worshipped will disown the idolaters.",
+   "ar": "التبرؤ يقع من الجانبين: فالمشركون يتبرؤون ممن أشركوهم مع الله، والمعبودون يتبرؤون من المشركين.",
+   "src": [
+    "S1",
+    "N1"
+   ]
+  },
+  "similar": {
+   "en": "Al-Tabari points to a scene in Surah al-Baqarah where leaders and followers part: {{ayah:2:166:0-8}}.",
+   "ar": "يشير الطبري إلى مشهد في سورة البقرة يفترق فيه المتبوعون والأتباع: {{ayah:2:166:0-8}}.",
+   "src": [
+    "T2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "their partners; here, those they worshipped with Allah",
+    "ar": "شركائهم: المراد هنا من عبدوهم مع الله",
+    "src": [
+     "S1",
+     "M1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "those who intercede for others",
+    "ar": "شفعاء: من يتوسطون لغيرهم",
+    "src": [
+     "M1",
+     "E1"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "denying, disowning",
+    "ar": "كافرين: جاحدين متبرئين",
+    "src": [
+     "B1"
+    ]
+   }
+  ]
+ },
+ "14": {
+  "theme": {
+   "en": "On the day the Hour comes, people will be parted in their recompense according to their deeds in this world. Some will be raised to the highest ranks and others brought down to the lowest.",
+   "ar": "حين تأتي القيامة يفترق الناس في الجزاء بحسب أعمالهم في الدنيا، فمنهم من يرتفع إلى أعلى المنازل، ومنهم من ينزل إلى أسفلها.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "Muqatil says that after the reckoning they part, to Paradise and to the Fire, and never come together again.",
+   "ar": "يقول مقاتل إنهم يفترقون بعد الحساب إلى الجنة والنار، ثم لا يجتمعون أبدا.",
+   "src": [
+    "B2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "they part, separate from one another",
+    "ar": "يتفرقون: ينفصل بعضهم عن بعض",
+    "src": [
+     "S1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "15": {
+  "theme": {
+   "en": "Those who believed in Allah and did righteous deeds that please Him will be in Paradise, glad with lasting bliss that never ends.",
+   "ar": "الذين آمنوا بالله وعملوا أعمالا صالحة يرضاها، يكونون في الجنة مسرورين بنعيم دائم لا ينقطع أبدا.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "Al-Tabari says that Allah mentioned a garden here because people had nothing more beautiful to look at, or sweeter in scent, than gardens.",
+   "ar": "يذكر الطبري أن الله خص الروضة بالذكر هنا لأنه لم يكن عند الناس شيء أحسن منظرا ولا أطيب رائحة من الرياض.",
+   "src": [
+    "T4"
+   ]
+  },
+  "reflection": {
+   "en": "Which garden or green place has stayed in your memory, and what made it beautiful?",
+   "ar": "أي حديقة أو مكان أخضر بقي في ذاكرتك، وما الذي جعله جميلا؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 7,
+    "en": "a garden, very fresh and green",
+    "ar": "روضة: بستان في غاية النضارة",
+    "src": [
+     "B1"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "they are filled with joy; also: honoured",
+    "ar": "يحبرون: يغمرهم السرور، وقيل يكرمهم الله",
+    "src": [
+     "B3",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "16": {
+  "theme": {
+   "en": "Those who disbelieved in Allah, denied His verses, and denied the resurrection and the reckoning, will be brought to the punishment and remain in it.",
+   "ar": "الذين كفروا بالله، وكذبوا بآياته، وكذبوا بالبعث والحساب، يؤتى بهم إلى العذاب ويبقون فيه.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "and they denied",
+    "ar": "وكذبوا: وأنكروا",
+    "src": [
+     "N1",
+     "T1"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "brought there and gathered",
+    "ar": "محضرون: مأتي بهم مجموعون",
+    "src": [
+     "T1",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "17": {
+  "theme": {
+   "en": "Glorify Allah when you enter the evening, the time of the Maghrib and Isha prayers, and when you enter the morning, the time of the Fajr prayer.",
+   "ar": "سبحوا الله حين يدخل عليكم المساء، وهو وقت صلاتي المغرب والعشاء، وحين يدخل عليكم الصباح، وهو وقت صلاة الفجر.",
+   "src": [
+    "M1",
+    "B1"
+   ]
+  },
+  "note": {
+   "en": "Al-Tabari explains that glorifying Allah here means praying to Him, and he takes the evening prayer meant here to be Maghrib.",
+   "ar": "يوضح الطبري أن التسبيح هنا معناه الصلاة لله، ويرى أن الصلاة المقصودة بالمساء هي صلاة المغرب.",
+   "src": [
+    "T1"
+   ]
+  },
+  "prayer": {
+   "en": "When you pray Maghrib or Fajr, notice that you are glorifying Allah just as the day changes.",
+   "ar": "حين تصلي المغرب أو الفجر، انتبه إلى أنك تسبح الله والنهار يتبدل من حولك.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "so glory; declaring free of every flaw",
+    "ar": "فسبحان: فتنزيها عن كل نقص",
+    "src": [
+     "S1",
+     "N1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "you enter the evening",
+    "ar": "تمسون: تدخلون في المساء",
+    "src": [
+     "B1",
+     "M1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "you enter the morning",
+    "ar": "تصبحون: تدخلون في الصباح",
+    "src": [
+     "B1",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "18": {
+  "theme": {
+   "en": "All praise belongs to Allah alone: His angels praise Him in the heavens and His creatures praise Him on the earth. Glorify Him also in the late afternoon, the time of the Asr prayer, and at midday, the time of Dhuhr.",
+   "ar": "لله وحده الثناء، تحمده الملائكة في السماوات وتحمده المخلوقات على الأرض. وسبحوه كذلك آخر النهار، وهو وقت صلاة العصر، وفي وقت الظهيرة، وهو وقت صلاة الظهر.",
+   "src": [
+    "M1",
+    "B1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di says that these five times are the times of the five prayers. The glorification commanded in them includes what is obligatory, as in these prayers, and what is recommended, such as the remembrance of the morning and the evening.",
+   "ar": "يذكر السعدي أن هذه الأوقات الخمسة هي أوقات الصلوات الخمس. ويدخل في التسبيح المأمور به فيها ما هو واجب، كالذي في هذه الصلوات، وما هو مستحب، كأذكار الصباح والمساء.",
+   "src": [
+    "S1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "the praise",
+    "ar": "الحمد: الثناء",
+    "src": [
+     "M1",
+     "N2"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "and in the late afternoon; here, the time of Asr",
+    "ar": "وعشيا: وفي آخر النهار، والمراد وقت العصر",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "you enter the time of midday",
+    "ar": "تظهرون: تدخلون في وقت الظهيرة",
+    "src": [
+     "B1",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "19": {
+  "theme": {
+   "en": "Allah brings the living out of the dead, like a chick from an egg, and the dead out of the living, like an egg from a hen. He revives the earth after it dries up. In the same way you will come out of your graves.",
+   "ar": "الله يخرج الحي من الميت كالفرخ من البيضة، والميت من الحي كالبيضة من الدجاجة، ويحيي الأرض بعد جفافها. وبمثل ذلك يكون خروجكم من قبوركم.",
+   "src": [
+    "M1",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di gives further examples of the living from the dead: plants from dead earth, an ear of grain from a seed, a tree from a fruit stone, and a believer from a disbeliever.",
+   "ar": "يضيف السعدي أمثلة أخرى لخروج الحي من الميت: النبات من الأرض الميتة، والسنبلة من الحبة، والشجرة من النواة، والمؤمن من الكافر.",
+   "src": [
+    "S1"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir links the reviving of the earth to the words of Allah: {{ayah:36:33:0-9}}.",
+   "ar": "يربط ابن كثير إحياء الأرض بقوله تعالى: {{ayah:36:33:0-9}}.",
+   "src": [
+    "K2"
+   ]
+  },
+  "action": {
+   "en": "Plant a seed in a small pot, and watch from day to day what Allah brings out of it.",
+   "ar": "ازرع بذرة في وعاء صغير، وراقب يوما بعد يوم ما يخرجه الله منها.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 8,
+    "en": "and He gives life",
+    "ar": "ويحي: ويبعث الحياة",
+    "src": [
+     "S4",
+     "T2"
+    ]
+   },
+   {
+    "w": 11,
+    "en": "its death; here, its dryness",
+    "ar": "موتها: ذهاب حياتها، والمراد جفافها",
+    "src": [
+     "M1",
+     "N2"
+    ]
+   },
+   {
+    "w": 13,
+    "en": "you will be brought out; here, from the graves",
+    "ar": "تخرجون: يخرجكم الله، والمراد من القبور",
+    "src": [
+     "T2",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "20": {
+  "theme": {
+   "en": "Among the great signs of the power of Allah is that He created you from dust, when He created your father Adam from it. Then you became human beings who multiply and spread over the earth.",
+   "ar": "من آيات الله العظيمة الدالة على قدرته أنه خلقكم من التراب حين خلق أباكم آدم منه. ثم صرتم بشرا تتكاثرون وتتوزعون في الأرض.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir follows this path of growth: a person comes out of the mother's womb small and weak, then grows in strength until he builds cities and fortresses and travels through the lands.",
+   "ar": "يتتبع ابن كثير هذا النمو: يخرج الإنسان من بطن أمه صغيرا ضعيفا، ثم تكتمل قواه حتى يبني المدن والحصون ويسافر في أقطار الأرض.",
+   "src": [
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "When you meet someone from a far country, what do you find that you have in common?",
+   "ar": "حين تلتقي بشخص من بلد بعيد، ما الذي تجده مشتركا بينكما؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "His signs, the proofs of His power",
+    "ar": "آياته: دلائل قدرته",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "you spread out",
+    "ar": "تنتشرون: تنبسطون وتتوزعون",
+    "src": [
+     "B1",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "21": {
+  "theme": {
+   "en": "Among the signs of Allah is that He created spouses for you, by one explanation from your own kind, so that your hearts find rest with them. He placed love and compassion between husband and wife. In this are signs for people who reflect.",
+   "ar": "من آيات الله أنه خلق لكم أزواجا، ومما قيل إنهم من جنسكم، لتطمئن قلوبكم معهم، وجعل بين الزوجين محبة وشفقة. وفي ذلك دلائل لمن يتأمل ويتدبر.",
+   "src": [
+    "N1",
+    "S1",
+    "B1"
+   ]
+  },
+  "note": {
+   "en": "Al-Tabari explains the love and compassion through the ties that marriage creates: because of them people love one another, keep in touch and are kind to one another.",
+   "ar": "يفسر الطبري المودة والرحمة بما ينشأ عن المصاهرة من صلات، فبسببها يتواد الناس ويتواصلون ويعطف بعضهم على بعض.",
+   "src": [
+    "T4"
+   ]
+  },
+  "action": {
+   "en": "Tell someone whose company brings you calm that you are glad to have them near.",
+   "ar": "أخبر شخصا تجد السكينة في صحبته أنك سعيد بقربه.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 8,
+    "en": "so that you find rest",
+    "ar": "لتسكنوا: لتطمئن نفوسكم",
+    "src": [
+     "N1",
+     "M1"
+    ]
+   },
+   {
+    "w": 12,
+    "en": "love",
+    "ar": "مودة: محبة",
+    "src": [
+     "K2",
+     "M1"
+    ]
+   },
+   {
+    "w": 13,
+    "en": "and compassion",
+    "ar": "ورحمة: وشفقة",
+    "src": [
+     "M1",
+     "K2"
+    ]
+   }
+  ]
+ },
+ "22": {
+  "theme": {
+   "en": "Among the great signs of Allah are the creation of the heavens and the earth, and the differences in your languages and your colours. In this are signs for people of knowledge and insight.",
+   "ar": "من آيات الله العظيمة أنه خلق السماوات وخلق الأرض، ومنها تنوع لغاتكم وتباين ألوانكم. وفي ذلك دلائل لأهل العلم والبصيرة.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi recalls that people, with all these differences, are the children of one man and one woman. Ibn Kathir says that no person is exactly like another, and that every face has a form of its own.",
+   "ar": "يذكر البغوي بأن الناس مع هذا الاختلاف أبناء رجل واحد وامرأة واحدة. ويقول ابن كثير إنه لا يشبه إنسان إنسانا آخر تماما، وإن لكل وجه هيئته الخاصة.",
+   "src": [
+    "B1",
+    "K3"
+   ]
+  },
+  "action": {
+   "en": "Learn a greeting or a kind word in the language of someone you know.",
+   "ar": "تعلم تحية أو كلمة طيبة بلغة شخص تعرفه.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 5,
+    "en": "and the difference, the variety",
+    "ar": "واختلاف: وتباين وتنوع",
+    "src": [
+     "N1",
+     "M1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "your tongues; here, your languages",
+    "ar": "ألسنتكم: جمع لسان، والمراد هنا لغاتكم",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 12,
+    "en": "for people who have knowledge",
+    "ar": "للعالمين: لأصحاب العلم",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "23": {
+  "theme": {
+   "en": "Among the signs of Allah is your sleep by night and by day, in which you rest from your tiredness, and your going out by day to seek your provision from Him. In this are signs for people who listen and reflect.",
+   "ar": "من آيات الله نومكم في الليل وفي النهار لتستريحوا من التعب، وانتشاركم في النهار لطلب الرزق منه. وفي ذلك دلائل لمن يسمع سماع تدبر.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi understands it this way: your sleep is by night, and your seeking of His bounty, in earning a living, is by day.",
+   "ar": "يفهمها البغوي على هذا النحو: نومكم يكون بالليل، وابتغاؤكم من فضله، أي طلب المعيشة، يكون بالنهار.",
+   "src": [
+    "B1"
+   ]
+  },
+  "similar": {
+   "en": "Al-Sa'di sees here a proof of the mercy of Allah, and quotes: {{ayah:28:73:0-12}}.",
+   "ar": "يرى السعدي في هذا دليلا على رحمة الله، ويستشهد بالآية: {{ayah:28:73:0-12}}.",
+   "src": [
+    "S1"
+   ]
+  },
+  "action": {
+   "en": "Go to bed in good time tonight, and thank Allah for sleep before you close your eyes.",
+   "ar": "نم الليلة في وقت مناسب، واشكر الله على نعمة النوم قبل أن تغمض عينيك.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "your sleep",
+    "ar": "منامكم: نومكم",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "and your seeking",
+    "ar": "وابتغاؤكم: وطلبكم",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "His bounty; here, His provision",
+    "ar": "فضله: عطائه، والمراد رزقه",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   }
+  ]
+ },
+ "24": {
+  "theme": {
+   "en": "Among the signs of Allah is that He shows you lightning, which brings both fear of thunderbolts and hope of rain. He sends down rain and with it gives life to the earth after it dried up. In this are signs for people who use reason.",
+   "ar": "من آيات الله أن يريكم البرق، فتخافون من الصواعق وتطمعون في الغيث. وينزل المطر فيحيي به الأرض بعد جفافها. وفي ذلك دلائل لأصحاب العقول.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "One explanation is that the fear is for the traveller, whom the thunderbolts or the rain may harm, and the hope is for the one at home, who hopes for rain.",
+   "ar": "مما قيل في ذلك: أن الخوف للمسافر الذي قد تؤذيه الصواعق أو المطر، والطمع للمقيم الذي يرجو المطر.",
+   "src": [
+    "B1",
+    "T1"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir describes the earth when the water reaches it with words from another verse: {{ayah:22:5:62-68}}.",
+   "ar": "يصف ابن كثير حال الأرض حين يصلها الماء بكلمات من آية أخرى: {{ayah:22:5:62-68}}.",
+   "src": [
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "What do you feel when you see lightning, and what do you say?",
+   "ar": "بم تشعر حين ترى البرق، وماذا تقول؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "in fear",
+    "ar": "خوفا: خشية",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "and in hope",
+    "ar": "وطمعا: ورجاء",
+    "src": [
+     "K1",
+     "E1"
+    ]
+   },
+   {
+    "w": 20,
+    "en": "they use their minds, understand",
+    "ar": "يعقلون: يستعملون عقولهم ويفهمون",
+    "src": [
+     "S2",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "25": {
+  "theme": {
+   "en": "Among the signs of Allah is that the sky and the earth stand firm by His command: the sky does not fall and the earth does not collapse. Then, when He calls you to the resurrection, you will hurry out of your graves.",
+   "ar": "من آيات الله ثبات السماء والأرض بأمره، فلا تسقط السماء ولا تنهدم الأرض. ثم إذا ناداكم إلى البعث يوم القيامة أسرعتم خارجين من قبوركم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains that the great power by which Allah holds the heavens and the earth in place is the power by which creatures will come out when He calls them.",
+   "ar": "يوضح السعدي أن القدرة العظيمة التي أمسك الله بها السماوات والأرض هي التي يخرج بها الخلق حين يدعوهم.",
+   "src": [
+    "S1"
+   ]
+  },
+  "similar": {
+   "en": "Another verse that Ibn Kathir mentions here speaks of the same holding in place: {{ayah:35:41:0-6}}.",
+   "ar": "وفي آية أخرى يوردها ابن كثير هنا ذكر لهذا الإمساك: {{ayah:35:41:0-6}}.",
+   "src": [
+    "K1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "stands firm",
+    "ar": "تقوم: تثبت وتستقر",
+    "src": [
+     "N1",
+     "K2"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "by His command and control",
+    "ar": "بأمره: بحكمه وتسخيره",
+    "src": [
+     "K2",
+     "M1"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "a call",
+    "ar": "دعوة: نداء",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   }
+  ]
+ },
+ "26": {
+  "theme": {
+   "en": "To Allah alone belong all who are in the heavens and all who are on the earth. He created them and He owns them, and all of them submit to His command.",
+   "ar": "لله وحده كل من في السماوات وكل من في الأرض، فهو خالقهم ومالكهم، وجميعهم منقادون لأمره.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "How are all obedient when some disobey? One explanation is that all obey Him in life, death and resurrection, even if they disobey in worship. Another is that the words are only about those of them who obey Him.",
+   "ar": "كيف يكون الجميع مطيعين وفيهم من يعصي؟ مما قيل: إنهم جميعا مطيعون له في الحياة والموت والبعث وإن عصوا في العبادة. وقيل: إن هذا خاص بمن كان منهم مطيعا.",
+   "src": [
+    "B1",
+    "B2"
+   ]
+  },
+  "prayer": {
+   "en": "As you bow, remember that everything in the heavens and the earth submits to the command of Allah.",
+   "ar": "حين تركع، تذكر أن كل ما في السماوات والأرض منقاد لأمر الله.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 7,
+    "en": "obedient, submitting",
+    "ar": "قانتون: مطيعون خاضعون",
+    "src": [
+     "B1",
+     "K1"
+    ]
+   }
+  ]
+ },
+ "27": {
+  "theme": {
+   "en": "Allah begins creation, then brings it back after it has perished, and both are easy for Him. The highest description is His in all that He is described with. He is the Almighty, whom no one can overcome, and the Wise.",
+   "ar": "الله ينشئ المخلوقات ثم يعيدها بعد فنائها، وكلا الأمرين سهل عليه. وله الوصف الأعلى في كل ما يوصف به، وهو العزيز الذي لا يغلبه أحد، الحكيم.",
+   "src": [
+    "M1",
+    "N1",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "Commentators differ about \"easier\". Some say it means simply that this is easy for Him. Others say it means easier, put in the way people's minds see it: to them, bringing something back is easier than starting it.",
+   "ar": "اختلف المفسرون في معنى \"أهون\". فمنهم من قال: المعنى أنه هين عليه. ومنهم من قال: المعنى أيسر، على ما يقع في عقول الناس، فهم يرون الإعادة أهون من الابتداء.",
+   "src": [
+    "B1",
+    "B6"
+   ]
+  },
+  "similar": {
+   "en": "From Ibn Abbas it is reported that the highest description is like the words of Allah: {{ayah:42:11:13-15}}.",
+   "ar": "نقل عن ابن عباس أن المثل الأعلى كقوله تعالى: {{ayah:42:11:13-15}}.",
+   "src": [
+    "K5"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 7,
+    "en": "easier; also explained as easy",
+    "ar": "أهون: أيسر، وقيل هين",
+    "src": [
+     "B6",
+     "B1"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "here, the description",
+    "ar": "المثل: المراد به هنا الوصف",
+    "src": [
+     "M1",
+     "N2"
+    ]
+   },
+   {
+    "w": 17,
+    "en": "the Wise in His creation and His ordering of it",
+    "ar": "الحكيم: ذو الحكمة في خلقه وتدبيره",
+    "src": [
+     "M1"
+    ]
+   }
+  ]
+ },
+ "28": {
+  "theme": {
+   "en": "Allah gives the idolaters an example from their own lives. Would they accept their slaves as equal partners in their wealth, fearing them as they fear one another? They would not. So how can they accept that Allah be given partners from His creation?",
+   "ar": "يذكر الله للمشركين مثلا من واقعهم: هل يقبلون أن يشاركهم عبيدهم في أموالهم بالتساوي، فيخافوهم كما يخاف بعضهم بعضا؟ إنهم لا يرضون بذلك، فكيف يرضون أن يجعلوا لله شريكا من خلقه؟",
+   "src": [
+    "M1",
+    "M3",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir points out that the idolaters themselves admitted that the partners they gave to Allah were His servants and belonged to Him, as they used to say in their talbiyah.",
+   "ar": "ينبه ابن كثير إلى أن المشركين أنفسهم كانوا يعترفون بأن من جعلوهم شركاء لله عبيد له ومملوكون له، كما كانوا يقولون في تلبيتهم.",
+   "src": [
+    "K1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "He set forth, made clear",
+    "ar": "ضرب: ذكر وبين",
+    "src": [
+     "B1",
+     "M3"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "an example, a comparison",
+    "ar": "مثلا: شبها يوضح الأمر",
+    "src": [
+     "B1",
+     "M1"
+    ]
+   },
+   {
+    "w": 23,
+    "en": "We explain, make clear",
+    "ar": "نفصل: نبين ونوضح",
+    "src": [
+     "M3",
+     "S6"
+    ]
+   }
+  ]
+ },
+ "29": {
+  "theme": {
+   "en": "The idolaters followed their desires without knowledge, imitating their fathers. No one can guide those whom Allah has led astray, and they have no helpers to keep the punishment of Allah away from them.",
+   "ar": "اتبع المشركون ما تهواه نفوسهم عن جهل، وقلدوا آباءهم. ولا أحد يقدر على هداية من أضله الله، وليس لهم أنصار يدفعون عنهم عذاب الله.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains that Allah led them astray because of their own wrongdoing. Al-Tafsir al-Muyassar says it was because they persisted in disbelief and stubbornness.",
+   "ar": "يوضح السعدي أن الله أضلهم بسبب ظلمهم. ويذكر التفسير الميسر أن ذلك بسبب تماديهم في الكفر والعناد.",
+   "src": [
+    "S2",
+    "N1"
+   ]
+  },
+  "reflection": {
+   "en": "When you make a choice, how do you tell what you know from what you only wish were so?",
+   "ar": "حين تختار أمرا، كيف تميز بين ما تعلمه وما تتمناه فقط؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "they did wrong; here, by shirk",
+    "ar": "ظلموا: جاروا، والمراد أنهم أشركوا بالله",
+    "src": [
+     "B1",
+     "K1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "their desires",
+    "ar": "أهواءهم: رغبات نفوسهم",
+    "src": [
+     "S2",
+     "M1"
+    ]
+   },
+   {
+    "w": 15,
+    "en": "helpers who protect",
+    "ar": "ناصرين: أعوان يمنعون الأذى",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "30": {
+  "theme": {
+   "en": "Turn, O Messenger, with those who are with you, to the religion of Islam and away from all other religions. One explanation is that it is the religion on which Allah created people. It is the upright religion, but most people do not know that.",
+   "ar": "توجه أيها الرسول أنت ومن معك إلى دين الإسلام، مائلا عن جميع الأديان غيره. ومما قيل إنه الدين الذي خلق الله الناس عليه. وهو الدين المستقيم، لكن معظم الناس لا يعرفون ذلك.",
+   "src": [
+    "M1",
+    "N1",
+    "B2"
+   ]
+  },
+  "note": {
+   "en": "\"No changing\" has several explanations. One is a command: do not turn people away from the nature Allah gave them. Another is a statement: Allah made all people equal in this upright nature, and everyone is born with it. Ibn Abbas and others explained it as no changing the religion of Allah.",
+   "ar": "لنفي التبديل هنا أكثر من تفسير. قيل إنه أمر، أي لا تغيروا الناس عن فطرتهم التي خلقهم الله عليها. وقيل إنه خبر، أي أن الله ساوى بين الناس كلهم في هذه الفطرة المستقيمة، فكل إنسان يولد عليها. وفسره ابن عباس وغيره بأنه لا تبديل لدين الله.",
+   "src": [
+    "K5",
+    "K6",
+    "K7"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir says that Allah created people to know Him and His oneness, and recalls the words: {{ayah:7:172:9-15}}.",
+   "ar": "يذكر ابن كثير أن الله فطر خلقه على معرفته وتوحيده، ويستشهد بقوله تعالى: {{ayah:7:172:9-15}}.",
+   "src": [
+    "K1",
+    "K2"
+   ]
+  },
+  "reflection": {
+   "en": "When do you feel most clearly that your heart leans by nature towards Allah?",
+   "ar": "متى تشعر بوضوح أن قلبك يميل بفطرته إلى الله؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "turning to Allah, away from all else",
+    "ar": "حنيفا: مقبلا على الله معرضا عما سواه",
+    "src": [
+     "S2",
+     "M1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "the nature given at creation; one view: Islam",
+    "ar": "فطرت: الخلقة الأولى، ومما قيل إنها دين الإسلام",
+    "src": [
+     "T3",
+     "B2"
+    ]
+   },
+   {
+    "w": 16,
+    "en": "the upright, with no crookedness",
+    "ar": "القيم: المستقيم الذي لا اعوجاج فيه",
+    "src": [
+     "M1"
+    ]
+   }
+  ]
+ }
+}
