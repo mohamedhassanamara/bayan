@@ -287,8 +287,8 @@ class Unit {
         if (passed(a, 'vocab${(v as Map)['w']}'))
           {'w': v['w'], 'root': ?_root(a, v['w'] as int), 'en': v['en'], 'ar': v['ar']},
     ];
-    // little left: the generic lesson serves better
-    if (out['theme'] == null || out.length < 2) return null;
+    // a theme alone is too little: the generic lesson serves better
+    if (out['theme'] == null || (out.length < 2 && vocab.isEmpty)) return null;
     if (vocab.isNotEmpty) {
       out['vocab'] = vocab;
       for (final v in c['vocab'] as List) {

@@ -36,4 +36,4 @@
 
 ## Release builds
 - **Android signing** reads `android/key.properties` (gitignored). Without it the APK is signed with the debug key and must not be published.
-
+- **A card may be a theme and vocabulary only.** Some short ayahs support no honest note or suggestion. What is there has passed review, so it ships; a theme alone does not.
