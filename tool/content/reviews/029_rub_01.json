@@ -1,0 +1,632 @@
+{
+ "1.theme.62403435157f24ec": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "1.note.-6a0e68fe678ec949": {
+  "verdict": "supported",
+  "id": "K7"
+ },
+ "1.vocab0.-7348de78c62c15e3": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "2.theme.-4fb61f71998f4293": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "2.note.5c8fea43472ee17a": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "2.similar.-19cba1606c19964a": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "2.vocab0.-6a43f63382184050": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "Unvowelled \"أظن\" reads as \"I think\", so the Arabic does not match \"did they think\". EN: \"did they think, suppose\" AR: \"أحسب: هل توهموا واعتقدوا\""
+ },
+ "2.vocab3.-6c3a6bf19cf510ab": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "2.vocab9.2531d30bfb2b50da": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "3.theme.-8cca2f86ebbeddf": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "3.note.-5284d7cfd2d717ff": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "3.prayer.-59129f12345163f4": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "3.vocab1.52cbcd7e44c715a5": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "3.vocab8.-49368ae9fc7c8f54": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "3.vocab10.695483dd04620ed8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "4.theme.55ac9345d503cf64": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "4.note.-5fe1dbe7e4a49acb": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "4.vocab4.6a980a3422af70fe": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "4.vocab6.-27795bc5d265e90f": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "4.vocab7.-179904dca9381f50": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "5.theme.198f180634be4fff": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "5.note.-282989b8a0f92981": {
+  "verdict": "supported",
+  "id": "B5"
+ },
+ "5.prayer.5b42edc1645b4bcc": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "5.similar.-7ed9e3fe1c0fc931": {
+  "verdict": "supported",
+  "id": "B5"
+ },
+ "5.vocab2.12b2cd6197d64d6a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "5.vocab6.6db3f7c015e3118e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "5.vocab8.3f37470881b88798": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "6.theme.-245422bce4221fe6": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "6.note.08acf320966f2b68": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "6.action.-1793bd702ba802f2": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "6.vocab1.69854648ecf65069": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "6.vocab7.76e757eab7666301": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "6.vocab9.-5d5833a43e51657d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "7.theme.49e983fbce59d79a": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The languages differ: English says rewarded \"for the best\" of their deeds, Arabic (with M1, N1) says rewarded with the best of them. EN: \"Those who believe, bear with patience the tests of Allah and do good deeds will have their sins wiped away by those deeds. In the Hereafter Allah will reward them according to the best of what they used to do.\" AR: \"الذين آمنوا وصبروا على اختبار الله لهم وعملوا الصالحات، يمحو الله ذنوبهم بما عملوه من الخير. ويثيبهم في الآخرة بحسب أحسن ما عملوه.\""
+ },
+ "7.note.0e0b8a164416c25e": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "7.action.58827a2fad49eec2": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "7.vocab4.2a2707fc5bf2113c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "7.vocab6.-40843bb1c96f1940": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "7.vocab7.-540779b31905b3eb": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "8.theme.-54aeac069ac498e3": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "8.note.7d83470561805985": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "8.action.611550da8432500e": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "8.vocab0.-5461c6c61f975ab": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "8.vocab3.-41df861e07f97c8b": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "8.vocab5.2ca30fe0359cfc15": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "8.vocab14.-1f6fce4f0c1f514f": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "9.theme.4537ad95935710b8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "9.note.5bede78d8cb82ba5": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "9.prayer.78929b740f066c5f": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "9.vocab3.1a9081069d0d9261": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "9.vocab4.-53ca271527b29db9": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "10.theme.-2a56b97e8554fef6": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "10.note.-207cca14ea1614f9": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "10.similar.-282b9bb78a7d58be": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "10.vocab7.04f1703d5208dc56": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "10.vocab11.44f8e3754feea060": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "10.vocab17.-6af37ce484e21d8b": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "11.theme.47967f1de00da8b6": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "11.note.-c4b06169dfbf438": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "11.vocab0.-6bd71ca1142b52db": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "11.vocab5.284bdac05ba85e20": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "12.theme.-2509cf028c168aad": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "12.note.03627218c5838a41": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "12.similar.-22825469f1c51638": {
+  "verdict": "partly",
+  "id": "K2",
+  "why": "Arabic says the soul is burdened with sins, English only says burdened, and K2 alone does not name the load. EN: \"Ibn Kathir recalls a verse about a soul weighed down by its sins that calls for help with its load: {{ayah:35:18:5-17}}.\" AR: \"يستشهد ابن كثير بآية عن نفس مثقلة بذنوبها تدعو من يحمل عنها: {{ayah:35:18:5-17}}.\" (SRC: K1,K2)"
+ },
+ "12.vocab6.-42f58e500daa1927": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "12.vocab8.-d1ce01d42005622": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "12.vocab17.-245fe07397f984e6": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "13.theme.41dce9ce24d1f400": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "13.note.-45735a42be604d60": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "13.reflection.4142ca61086668fa": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "13.similar.-40e8fa298b2671be": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "13.vocab1.2126887ef26fdbc8": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "13.vocab5.-18d0c49cf7fb3f5f": {
+  "verdict": "partly",
+  "id": "B3",
+  "why": "The Arabic gloss \"وليحاسبن\" (be held to account) is not the printed word, which means only being asked, as the English says; B3 speaks of a rebuking question. EN: \"and they will surely be asked\" AR: \"وليسألن: سيوجه إليهم السؤال حتما\""
+ },
+ "13.vocab10.7de6336e4b0f54d5": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "14.theme.2b4e7dbb96f6362a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "14.note.3cb6bc74da76e372": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "14.reflection.-7e72d849e057b60c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "14.vocab5.-1a0c06a92c3701d0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "14.vocab13.-2d31d4942e76b8ce": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "14.vocab15.602cc4562dcbd31a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "15.theme.5d61aa2b1c8d46f8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "15.note.-13af05cc252b76e7": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "T7 only opens the condition; the sentence where al-Tabari allows this reading (\"كان وجها من التأويل\") is T9, which is not cited. The wording may stay. EN: \"What was made a sign is explained in different ways: the ship itself, ships in general, or the story of Nuh. Al-Tabari also allows that it is the punishment of his people. Al-Sa'di sees in ships the mercy of Allah, who made them carry people from place to place.\" AR: \"فيما جعله الله آية أقوال: السفينة نفسها، أو جنس السفن، أو قصة نوح. ويجيز الطبري أن يكون المراد عقوبة قومه. ويرى السعدي في السفن رحمة الله الذي جعلها تحمل الناس من مكان إلى مكان.\" (SRC: S1,T7,T9,K2)"
+ },
+ "15.action.-4e02ef5237e8cca9": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "15.vocab0.-147bbe7dfaa14d81": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "15.vocab2.-28ddb57a0990ab37": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "15.vocab4.3347140e9b51e25a": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "16.theme.50c880672ed6f494": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "English \"if only they know\" is a wish; the sources and the Arabic have a plain condition (\"إن كنتم تعلمون\"). EN: \"Ibrahim told his people to worship Allah alone and to guard themselves from His punishment by doing what He commands and leaving what He forbids. That is better for them, if they know what is good for them.\" AR: \"دعا إبراهيم قومه إلى أن يعبدوا الله وحده، وأن يتقوا عقابه بفعل ما أمر به وترك ما نهى عنه. فذلك خير لهم إن كانوا يعلمون ما هو خير لهم.\""
+ },
+ "16.note.7b82c00ceb95fc3d": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "16.vocab4.-10e9f31b542942d": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The Arabic defines worship as \"obey with humility\", which is neither in the English nor in M1 or S1. EN: \"worship, here Allah alone\" AR: \"اعبدوا: أدوا العبادة، والمراد هنا إفراد الله بها\""
+ },
+ "16.vocab6.-4d9eaf952db9adf0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "17.theme.-453df69a99e6a0f1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "17.note.-1b30ad8eef8e17e2": {
+  "verdict": "partly",
+  "id": "T9",
+  "why": "T9 says only that they carved a lie; that this means carving idols is stated in K2, which is not cited. The wording may stay. EN: \"The words about the lie are explained in different ways: that they produced a lie, that they spoke a lie, or that they carved their idols, which were a lie.\" AR: \"في بيان الكلام عن الكذب هنا أقوال: أنهم يصنعون كذبا، أو أنهم يقولون كذبا، أو أنهم ينحتون أصنامهم وهي كذب.\" (SRC: T2,T5,T9,K2)"
+ },
+ "17.action.129704268da0bf6f": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "17.vocab5.-288a20200c83e24a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "17.vocab7.-1ba5efcb285bce8c": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "17.vocab18.09625a7cf103270a": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "18.theme.35e351fbb057f503": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "It settles a disputed point: it takes the verse as addressed to those who rejected Muhammad, peace be upon him, while K3 (and the note) hold that Ibrahim is still speaking to his people. Keep the theme neutral. EN: \"If those addressed here reject the message, communities before them also rejected their messengers. The task of the Messenger is only to convey the message clearly.\" AR: \"إن كذب المخاطبون هنا بالرسالة، فقد سبقتهم أمم كذبت رسلها. وواجب الرسول هو تبليغ الرسالة بوضوح فحسب.\" (SRC: M1,N1,K3)"
+ },
+ "18.note.-5d8cfc3af5df633": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "18.vocab4.31338bb9f98d81f3": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "18.vocab11.2aa8f541abb71132": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "18.vocab12.-15d3f293aed135c9": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "19.theme.-51aa134cdf59f954": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The languages differ: English says \"those who reject the resurrection\", Arabic only \"المكذبون\". The denial of the resurrection is in K1, which is not cited. EN: \"Do those who reject the resurrection not see how Allah brings creation into being from nothing, and then brings it back after it has perished? That is easy for Him.\" AR: \"ألم ير المكذبون بالبعث كيف ينشئ الله المخلوقات من العدم، ثم يعيدها بعد فنائها؟ إن ذلك سهل عليه.\" (SRC: M1,M2,N1,K1)"
+ },
+ "19.note.-169efe49eda74a4a": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "19.action.63fea6c97b35c122": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "19.similar.076081dc20ff41dc": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "19.vocab3.0f3654c2fe3b0502": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "19.vocab7.-49a205d6fe6b4004": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "19.vocab12.-41545e01b0316661": {
+  "verdict": "supported",
+  "id": "T5"
+ },
+ "20.theme.584c813b7a2f8369": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "20.note.1e0c179efb11e800": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "20.action.-7a1c3be75dad595a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "20.similar.4b4bf940679b914f": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "20.vocab1.10dccd5192ada338": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "20.vocab10.-306b2fa8c243324b": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "20.vocab18.78cac59262a53d59": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "21.theme.-d0ae33c81863d4d": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "21.note.-338da9ea100a693e": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "21.vocab7.78543a0a0b93b777": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "22.theme.22181e970863b65f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "22.note.5d81f135c505641c": {
+  "verdict": "supported",
+  "id": "B4"
+ },
+ "22.vocab2.02c4bebce137b78a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "22.vocab14.2d406a604f9dd944": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "22.vocab16.-41a46381b231bafc": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "23.theme.34bfeb7db8cfe96c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "23.note.-1f3eafba0cc83dc6": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "23.prayer.6d6cc8599574fc0a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "23.vocab4.3a1354b276c90785": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The Arabic gives \"standing before Him\", an interpretation not in M1 or N1 and different from the English \"meeting\". EN: \"and the meeting with Him on the Day of Resurrection\" AR: \"ولقائه: وملاقاته يوم القيامة\""
+ },
+ "23.vocab6.388c9e0d8e95c7e2": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "23.vocab12.-60306990e12cc789": {
+  "verdict": "supported",
+  "id": "S4"
+ },
+ "24.theme.07a14073e808cd2f": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "24.note.-39c3ad47e599d98c": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "24.vocab2.-10fac24848250aba": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "24.vocab9.-79f05e445bcec102": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "The Arabic leaves out burning, and unvowelled \"ألقوه\" also reads as past tense, \"they threw him\". EN: \"burn him with fire\" AR: \"حرقوه: أمر بإحراقه بالنار\""
+ },
+ "24.vocab10.-6a825fe4608be99d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "25.theme.11e447fb4a5ae87c": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "25.reflection.-66c379cd25ad5971": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "25.similar.-4f80ec3d7f8f1ba6": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "25.vocab7.-52399c041cd4e2e7": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "25.vocab15.0aaef3cf71e3dc0b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "25.vocab21.40d886485ef28a08": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "2.vocab0.4c0324b4f90baa9b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "7.theme.-a0fd2e1962aa2c8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "12.similar.-6eaaccc3e8c4b261": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "13.vocab5.-7f0ce2ba6bdff6fa": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "15.note.4d0152353b4099a5": {
+  "verdict": "partly",
+  "id": "T7",
+  "why": "\"his people\" / \"قومه\" comes right after al-Tabari, so it can be read as the people of al-Tabari; the owner must be named. EN: \"What was made a sign is explained in different ways: the ship itself, ships in general, or the story of Nuh. Al-Tabari also allows that it is the punishment of the people of Nuh. Al-Sa'di sees in ships the mercy of Allah, who made them carry people from place to place.\" AR: \"فيما جعله الله آية أقوال: السفينة نفسها، أو جنس السفن، أو قصة نوح. ويجيز الطبري أن يكون المراد عقوبة قوم نوح. ويرى السعدي في السفن رحمة الله الذي جعلها تحمل الناس من مكان إلى مكان.\""
+ },
+ "16.theme.-523cc803ff51e7b5": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "16.vocab4.0fee2981aeca3f74": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "17.note.-2dfd9a9c5c3ebb23": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "18.theme.7e66540ec8add01f": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "19.theme.78871a11d54f9746": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "23.vocab4.-34a35ea6b0bbcb5b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "24.vocab9.6369fa5a71f8b619": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "Unvowelled \"أمر بإحراقه\" reads naturally as a past verb, \"he ordered that he be burned\", instead of \"a command to burn him\"; the word is an imperative. EN: \"burn him with fire (a command)\" AR: \"حرقوه: فعل أمر بمعنى أحرقوه بالنار\""
+ },
+ "15.note.-76a77f64f0007d3b": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "24.vocab9.14adddd9c8928272": {
+  "verdict": "supported",
+  "id": "N1"
+ }
+}

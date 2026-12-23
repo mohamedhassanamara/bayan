@@ -1,0 +1,567 @@
+{
+ "46.theme.-41731003f9d0d89a": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "46.note.4ccbffe28f6b87fc": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "46.action.-7fd850a2de751683": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "46.similar.05ffc59af9ac113a": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "46.vocab1.-5876f411cf238e6e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "46.vocab7.6ac03bc881e87859": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "46.vocab24.-58ece1622e8da6cf": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "47.theme.-4f836f1d49da2208": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "47.note.1408e476c59b01b6": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "47.vocab5.-40b3eb55825123ef": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "47.vocab15.176944d91cf22acd": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "48.theme.3a299a28ef7a2715": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "48.note.-b679a7036cfc10d": {
+  "verdict": "partly",
+  "id": "K1",
+  "why": "\"He\" and \"أنه\" follow the name Ibn Kathir, so the text reads as if Ibn Kathir lived among his people and did not read or write. Name the Prophet. EN: \"Ibn Kathir says that the Prophet, peace be upon him, had lived a long time among his people, and they all knew that he did not read or write. Al-Muyassar counts this among his clear miracles.\" AR: \"يذكر ابن كثير أن النبي صلى الله عليه وسلم عاش بين قومه زمنا طويلا، وكانوا جميعا يعرفون أنه لا يقرأ ولا يكتب. ويعد التفسير الميسر ذلك من معجزاته البينة.\""
+ },
+ "48.vocab2.-12805763cff8ccc0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "48.vocab8.-467eff4f422eaa6d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "48.vocab11.54f62ec5c25e99d0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "49.theme.-540948bc6b4f2d7a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "49.note.-e55dda371f5a6d1": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "49.action.2f22ccde7ca0b93f": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "49.similar.6a1731f58967a531": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "49.vocab3.-a9c5ac5594898bb": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "49.vocab5.119c59f4968cc7ed": {
+  "verdict": "supported",
+  "id": "E1"
+ },
+ "50.theme.61921b07e4909af7": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "In the Arabic, \"وأنه منذر\" comes right after \"بيد الله، ينزلها متى شاء\", so it reads as if Allah were the warner. It also drops \"only\" (إنما), which the English has. EN: \"The idolaters asked why no miracles were sent down to Muhammad, peace be upon him, like those of earlier messengers. He was told to answer that miracles are with Allah, who sends them when He wills, and that the Messenger is only a clear warner.\" AR: \"قال المشركون: لماذا لم تنزل على محمد صلى الله عليه وسلم معجزات مثل التي جاء بها الرسل من قبله؟ فأمره الله أن يجيبهم بأن المعجزات بيد الله، ينزلها متى شاء، وأن الرسول ليس إلا منذرا واضح الإنذار.\""
+ },
+ "50.note.-6a2b54bfc4b70be6": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "50.vocab4.-15568578ab3ac3ed": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "50.vocab14.15fb74afe5d28233": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The Arabic adds the punishment of Allah, which the English leaves out. EN: \"a warner, who warns of the punishment of Allah\" AR: \"نذير: منذر يحذر من عقاب الله\""
+ },
+ "51.theme.0b477a6dcefe82b4": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "51.note.6fd6edcd388fcefe": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "51.reflection.672f26f473dea1c3": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "51.similar.09c60aea2109f7d7": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "51.vocab1.-671e0148b98ffb5f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "51.vocab6.3e109e3d8790a33c": {
+  "verdict": "partly",
+  "id": "T3",
+  "why": "\"Its verses\" is not in the printed word, which means only \"it is recited\". EN: \"it is recited, read out\" AR: \"يتلى: تتم قراءته\""
+ },
+ "51.vocab12.3cbb89df4cd2749b": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "52.theme.4a6c9828e56d782c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "52.note.35bac1591d105072": {
+  "verdict": "partly",
+  "id": "K2",
+  "why": "In the Arabic, \"له\" and \"كان كاذبا\" have no named owner and follow the name of Allah, so the one who might have lied is unclear. Name the Prophet. EN: \"Al-Sa'di and Ibn Kathir explain how Allah bore witness for the Prophet, peace be upon him: if the Prophet had lied about Him, Allah would have punished him. Instead Allah supported him with clear miracles.\" AR: \"يوضح السعدي وابن كثير كيف شهد الله لنبيه صلى الله عليه وسلم: فلو كذب النبي على الله لعاقبه الله، لكن الله أيده بالمعجزات الواضحات.\""
+ },
+ "52.vocab5.178de0a5eb7c636e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "52.vocab13.0722e7fd885d7dde": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "52.vocab18.-18465272d75dcb9d": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "53.theme.-6aab55bc05ee18ca": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "In the Arabic, \"حدد له\" and \"لجاءهم\" can point to the Prophet instead of the punishment, and \"وسيأتيهم\" is weaker than \"will surely come\". EN: \"The idolaters mockingly asked the Prophet, peace be upon him, to bring on the punishment quickly. If Allah had not set a time for it, it would have come to them. It will surely come upon them suddenly, when they do not expect it.\" AR: \"طلب المشركون من النبي صلى الله عليه وسلم، وهم يستهزئون، أن يعجل لهم العذاب. ولولا أن الله حدد لعذابهم وقتا لنزل بهم العذاب. ولا بد أن يأتيهم هذا العذاب فجأة وهم لا يتوقعونه.\""
+ },
+ "53.note.2388f09cca3564f1": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "53.similar.-3696b9d0fed4b0ae": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "53.vocab3.5e05c512a6b97b27": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "53.vocab8.-5a35f9b72e88b3f8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "53.vocab11.-145605ef23ad93cf": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "54.theme.-1d35a9683accfeca": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "54.note.0746dba650810785": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "54.vocab0.-15b7f56a88c23241": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "54.vocab4.-151c53fb3e03e0bd": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "55.theme.-611b8c98a0d90b05": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "55.similar.43d078c23b1c0b11": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "55.vocab1.-54b181707a2d39e5": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "55.vocab9.4bd11bebee27d855": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "56.theme.-5e62ef04f091ff7a": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The condition differs: English says they \"cannot\" worship Him there (M1), Arabic only that it has become hard (\"ضاقت\"). A ruling needs the same condition in both. EN: \"Allah tells His believing servants that His earth is wide. If they cannot worship Him in one land, they should move to another where they can, and worship Him alone.\" AR: \"يخبر الله عباده المؤمنين بأن أرضه واسعة. فإن لم يتمكنوا من عبادته في أرض، فليهاجروا إلى أرض أخرى يتمكنون فيها من ذلك، وليعبدوه وحده.\""
+ },
+ "56.note.-47e39debf67250dd": {
+  "verdict": "partly",
+  "id": "B1",
+  "why": "English says they \"could not\" show their faith; B1 and the Arabic say it was hard for them (\"في ضيق\"). EN: \"It is reported that this came down about the weak among the Muslims of Makkah, for whom it was hard to show their faith there. Some explained the wide earth as wide provision.\" AR: \"نقل أن الآية نزلت في ضعفاء المسلمين بمكة الذين ضاق عليهم إظهار إيمانهم فيها. وفسر بعضهم سعة الأرض بسعة الرزق.\""
+ },
+ "56.action.-22706feddc593945": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "56.vocab0.-7fe72dd9ce85969a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "56.vocab5.-26048b64670b4833": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "57.theme.-56d594263412be7e": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "57.note.6ff455e2666500e1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "57.vocab2.-14ff7b77281997ab": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "57.vocab6.-100583597c6607c0": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "58.theme.19975ecbf77b5c2f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "58.prayer.-246a4b10f82405a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "58.vocab4.-a28b63cc6532e26": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "58.vocab7.0b71efff3f43e4c0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "58.vocab14.6b9bc24efdd8cc6e": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "59.theme.-7989180af7128ef1": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "59.note.2dfdad4dcf7517bc": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "59.action.522a498d7981e8a6": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "59.vocab1.4b229b123a4c9c4b": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "59.vocab4.51bb586af566ac99": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "60.theme.229bcaf35476ecb1": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "60.note.-66e7c64eb8604382": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "60.action.-68600b0476722c5d": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "60.similar.39f62c0e0067338a": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "60.vocab2.-3980fcb2cc599d1": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "60.vocab5.-4ecdb0c7803cf228": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "61.theme.-1d693ff810cf7773": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "61.note.668fa306559ca216": {
+  "verdict": "partly",
+  "id": "K1",
+  "why": "Unvowelled \"فلماذا يعبد غيره\" after the name of Allah can be read \"why does He worship another\". EN: \"Ibn Kathir explains the argument: they admit that Allah alone creates and directs everything, so why do they worship anyone else? As He is One in His dominion, let Him be One in being worshipped.\" AR: \"يوضح ابن كثير هذه الحجة: فهم يعترفون بأن الله وحده هو الخالق المدبر، فلماذا يعبدون غيره؟ وكما أن الله هو الواحد في ملكه، فليكن الواحد في عبادته.\""
+ },
+ "61.vocab6.-2820e70188beaa77": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "61.vocab12.-575934fc366a1b00": {
+  "verdict": "supported",
+  "id": "M4"
+ },
+ "62.theme.39168e9fcef97663": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "62.note.7a00fa51f9cc79d3": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "62.vocab1.13a2541ece10728e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "62.vocab7.653e63887129d006": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "63.theme.-17ed3bf4d4f85dec": {
+  "verdict": "partly",
+  "id": "M2",
+  "why": "In the Arabic, \"أن يحمده\" follows both Allah and the Prophet, so the one praised rests on a pronoun, and \"أكثرهم\" is far from the idolaters. Name both; the English only needs \"the idolaters\". EN: \"If the idolaters are asked who sends down rain and brings dry land to life with it, they will say that it is Allah. The Prophet, peace be upon him, was told to praise Allah. Yet most of the idolaters do not use their reason.\" AR: \"لو سئل المشركون عمن ينزل المطر فينبت به الأرض بعد جفافها، لقالوا إنه الله. وأمر النبي صلى الله عليه وسلم بأن يحمد الله، لكن أكثر المشركين لا يعقلون.\""
+ },
+ "63.note.-6f38153f20cacb3d": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "63.prayer.426ff478ef353299": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "63.vocab7.24f287089addf818": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "63.vocab12.-58eff84787288c73": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "63.vocab21.-31f1acf6e3a5818": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "64.theme.-17262dc15f00fb46": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "64.note.07f3ed0c5269b05d": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "64.reflection.-511d2e41fbeadcee": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "64.vocab5.-14b8e698a9d242c4": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "64.vocab11.-282f2b377a2ac061": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "65.theme.-2ab067b1ee95f164": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "65.note.1e5b7eb179103d31": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "65.prayer.63262ef4bfe427b6": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "65.similar.2d3df93a0f6d89b1": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "65.vocab3.-60d7bef3cffbc595": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "65.vocab6.-655178eb455b373b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "65.vocab10.0be3e35df8ec90ae": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "66.theme.4acafbf5b7031581": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "66.note.-5f42aaecb9957c55": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "66.vocab2.6ed8b7311126d192": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "66.vocab3.20e7869c5a7c6588": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "67.theme.-5b4cec1743161161": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "67.note.23cba0e6dd7a0941": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "67.reflection.-38e6a48fc96fbf8f": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "67.similar.-3860c02dc0a1c635": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "67.vocab4.-63fc740926c6d187": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "67.vocab5.-74995c41c01f9ead": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "67.vocab6.-7b46150a436553ad": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "68.theme.-308bda9e658c5264": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "68.note.689e576b9501eea2": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "68.vocab3.-52355b9c1acc164b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "68.vocab15.7d1e0a8d9d7b4cca": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "69.theme.-47eca1f7640d7ed": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "69.note.5e7b1f143e2a32c4": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "69.reflection.-50c76c36e9ad6fcf": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "69.similar.-3dfc450e6aa2d3e3": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "69.vocab1.28e2aad733b8196e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "69.vocab4.6ab2d2d3ed05db3b": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "69.vocab8.6c4c892f929d0736": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "48.note.668d1f016d48841f": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "50.theme.1549f90c1486ad4b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "50.vocab14.0e78bcbad60b8719": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "51.vocab6.765625d02682a8d2": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "52.note.338e1ad77aa907f0": {
+  "verdict": "partly",
+  "id": "K2",
+  "why": "The support by clear miracles is credited to both scholars, but only Ibn Kathir (K2) mentions miracles; al-Sa'di (S1) speaks only of support, victory and ease. EN: \"Al-Sa'di and Ibn Kathir explain how Allah bore witness for the Prophet, peace be upon him: if the Prophet had lied about Him, Allah would have punished him, but Allah supported him. Ibn Kathir adds that this support was with clear miracles.\" AR: \"يوضح السعدي وابن كثير كيف شهد الله لنبيه صلى الله عليه وسلم: فلو كذب النبي على الله لعاقبه الله، لكن الله أيده. ويضيف ابن كثير أن هذا التأييد كان بالمعجزات الواضحات.\""
+ },
+ "53.theme.6cb955a71bf60fbd": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "56.theme.1967b6624eff7bcb": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "56.note.00665a7aa098d945": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "61.note.660dc46af67b3865": {
+  "verdict": "partly",
+  "id": "K1",
+  "why": "\"they admit\" / \"فهم يعترفون\" has no owner in the note: only Ibn Kathir has been named. K1 names the idolaters. EN: \"Ibn Kathir explains the argument: the idolaters admit that Allah alone creates and directs everything, so why do they worship anyone else? As He is One in His dominion, let Him be One in being worshipped.\" AR: \"يوضح ابن كثير هذه الحجة: فالمشركون يعترفون بأن الله وحده هو الخالق المدبر لكل شيء، فلماذا يعبدون غيره؟ وكما أن الله هو الواحد في ملكه، فليكن الواحد في عبادته.\""
+ },
+ "63.theme.-7b912ad071c43ce1": {
+  "verdict": "partly",
+  "id": "M2",
+  "why": "Unvowelled \"وأمر النبي ... بأن يحمد الله\" also reads \"the Prophet ordered that Allah be praised\"; the meaning is that he was the one commanded. EN: \"If the idolaters are asked who sends down rain and brings dry land to life with it, they will say that it is Allah. Allah told the Prophet, peace be upon him, to praise Him. Yet most of the idolaters do not use their reason.\" AR: \"لو سئل المشركون عمن ينزل المطر فينبت به الأرض بعد جفافها، لقالوا إنه الله. وقد أمر الله نبيه صلى الله عليه وسلم أن يحمده، لكن أكثر المشركين لا يعقلون.\""
+ },
+ "52.note.-1d2e46c43446e295": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "61.note.16d680ca158f06ba": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "63.theme.-41269acfe568a09c": {
+  "verdict": "supported",
+  "id": "N2"
+ }
+}

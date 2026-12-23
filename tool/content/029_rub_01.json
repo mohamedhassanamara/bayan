@@ -1,0 +1,1248 @@
+{
+ "1": {
+  "theme": {
+   "en": "Alif Lam Mim are separate letters, spoken of at the start of Surah al-Baqarah. Commentators differed about them. Some said that Allah alone knows what they mean and did not explain them, while others explained them.",
+   "ar": "ألف لام ميم من الحروف المقطعة التي سبق الكلام عليها في أول سورة البقرة. وقد اختلف المفسرون فيها، فمنهم من قال إن علمها عند الله وحده ولم يفسرها، ومنهم من فسرها.",
+   "src": [
+    "K4",
+    "K5",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Two of the explanations reported for such letters are that they are names of the surahs, and that they are openings with which Allah began the Quran.",
+   "ar": "مما نقل في تفسير هذه الحروف قولان: أنها أسماء للسور، وأنها فواتح افتتح الله بها القرآن.",
+   "src": [
+    "K5",
+    "K7"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "Alif Lam Mim, separate letters at the opening of the surah",
+    "ar": "ألف لام ميم: حروف مقطعة في أول السورة",
+    "src": [
+     "N1"
+    ]
+   }
+  ]
+ },
+ "2": {
+  "theme": {
+   "en": "Do people think that because they say they believe in Allah, they will be left without a test that shows whether their words are true? The matter is not as they thought.",
+   "ar": "هل ظن الناس أن قولهم إنهم مؤمنون بالله يكفي ليبقوا بلا امتحان تظهر به حقيقة ما قالوا؟ ليس الأمر كما ظنوا.",
+   "src": [
+    "M1",
+    "M2"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains that this has always been the way of Allah with earlier peoples and with this one. He tests them with joy and hardship, difficulty and ease, wealth and poverty.",
+   "ar": "يبين السعدي أن هذه سنة الله في الأولين وفي هذه الأمة، فهو يختبرهم بالسراء والضراء، وبالعسر واليسر، وبالغنى والفقر.",
+   "src": [
+    "S2"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir compares this verse to another one that begins with a question of the same kind: {{ayah:3:142:0-4}}.",
+   "ar": "يشبه ابن كثير هذه الآية بآية أخرى تبدأ بسؤال من النوع نفسه: {{ayah:3:142:0-4}}.",
+   "src": [
+    "K2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "did they think, suppose",
+    "ar": "أحسب: هل توهموا واعتقدوا",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "they will be left",
+    "ar": "يتركوا: يخلى سبيلهم",
+    "src": [
+     "N1",
+     "T2"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "they are tested",
+    "ar": "يفتنون: يختبرون ويبتلون",
+    "src": [
+     "B1",
+     "T2"
+    ]
+   }
+  ]
+ },
+ "3": {
+  "theme": {
+   "en": "Allah tested the earlier communities to whom He sent His messengers. He will surely make plain to people the truth of those who are true in their faith, and the lie of those who lie about it.",
+   "ar": "اختبر الله الأمم السابقة التي أرسل إليها رسله. وسيظهر الله للخلق صدق الصادقين في إيمانهم، ويكشف كذب الكاذبين فيه.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Allah already knew them before the test. Al-Tabari explains that the meaning here is that He makes their truth or their lie appear. Ibn Kathir says that Allah knows what was and what will be.",
+   "ar": "كان الله عالما بهم قبل الاختبار. ويوضح الطبري أن المعنى هنا أن الله يظهر صدق الصادق وكذب الكاذب. ويذكر ابن كثير أن الله يعلم ما كان وما يكون.",
+   "src": [
+    "T2",
+    "K1"
+   ]
+  },
+  "prayer": {
+   "en": "In your duaa, ask Allah to keep your heart firm and true in faith.",
+   "ar": "اسأل الله في دعائك أن يثبت قلبك على الإيمان وأن يرزقك الصدق فيه.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "We tested",
+    "ar": "فتنا: اختبرنا",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "they were truthful, here in their faith",
+    "ar": "صدقوا: قالوا الصدق، والمراد هنا الصدق في الإيمان",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "the liars, here those who lie about having faith",
+    "ar": "الكاذبين: الذين يقولون غير الحق، والمراد هنا الكذب في دعوى الإيمان",
+    "src": [
+     "M1",
+     "T3"
+    ]
+   }
+  ]
+ },
+ "4": {
+  "theme": {
+   "en": "Do those who commit sins, shirk and others, think that they can escape Allah and be safe from His punishment? How bad is their judgement. They cannot escape Him, nor will they be saved from His punishment if they die in disbelief.",
+   "ar": "هل ظن الذين يرتكبون المعاصي، من الشرك وغيره، أنهم يفلتون من الله وينجون من عقابه؟ ما أقبح هذا الحكم. فهم لا يفلتون منه، ولا ينجون من عقابه إن ماتوا على الكفر.",
+   "src": [
+    "M1",
+    "M2"
+   ]
+  },
+  "note": {
+   "en": "Al-Tabari says that those meant here are the ones who worship others beside Allah. Al-Sa'di adds that their judgement is unjust, because it denies the power and wisdom of Allah.",
+   "ar": "يذكر الطبري أن المقصودين هنا هم الذين يعبدون مع الله غيره. ويضيف السعدي أن حكمهم جائر لأنه يتضمن إنكار قدرة الله وحكمته.",
+   "src": [
+    "T1",
+    "S2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "the evil deeds, sins",
+    "ar": "السيئات: المعاصي والذنوب",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "they outrun Us, escape Us",
+    "ar": "يسبقونا: يفوتونا ويفلتوا منا",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "how bad, how evil",
+    "ar": "ساء: قبح وبئس",
+    "src": [
+     "M2",
+     "N2"
+    ]
+   }
+  ]
+ },
+ "5": {
+  "theme": {
+   "en": "Whoever hopes to meet Allah and to receive His reward should know that the time Allah has set for that is coming soon. He hears what His servants say and knows what they do.",
+   "ar": "من كان يأمل أن يلقى الله وينال ثوابه، فليعلم أن الموعد الذي حدده الله لذلك قريب آت. وهو السميع لأقوال عباده، العليم بأفعالهم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "The word for hoping is explained here in two ways: longing for the reward of Allah, or fearing the resurrection and the reckoning. Al-Baghawi joins them: whoever fears Allah or hopes in Him should prepare and work for that day.",
+   "ar": "للرجاء هنا تفسيران: الطمع في ثواب الله، أو الخوف من البعث والحساب. ويجمع البغوي بينهما: من كان يخشى الله أو يأمله فليستعد لذلك اليوم وليعمل له.",
+   "src": [
+    "B1",
+    "B2",
+    "B3",
+    "B5"
+   ]
+  },
+  "similar": {
+   "en": "Al-Baghawi recalls another verse about hoping to meet Allah: {{ayah:18:110:11-18}}.",
+   "ar": "يستشهد البغوي بآية أخرى في رجاء لقاء الله: {{ayah:18:110:11-18}}.",
+   "src": [
+    "B5"
+   ]
+  },
+  "prayer": {
+   "en": "In sujud, tell Allah what you hope for in your own words. He hears you.",
+   "ar": "حدث ربك في سجودك بما ترجوه، بكلماتك أنت، فهو يسمعك.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "he hopes; here also explained as he fears",
+    "ar": "يرجو: يأمل، وقيل هنا: يخاف",
+    "src": [
+     "M1",
+     "B1",
+     "B3"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "an appointed time",
+    "ar": "أجل: وقت محدد",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "surely coming",
+    "ar": "لآت: قادم لا محالة",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "6": {
+  "theme": {
+   "en": "Whoever strives, holding himself to obedience, keeping away from sin, and struggling in the way of Allah, strives for his own good, because the benefit returns to him. Allah has no need of any of His creatures.",
+   "ar": "من جاهد نفسه على الطاعة وترك المعصية، وجاهد في سبيل الله، فهو يعمل لنفسه، لأن نفع ذلك يعود إليه. والله لا يحتاج إلى أحد من خلقه.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains why effort is needed: the self by its nature feels heavy towards good, the devil forbids it, and a disbelieving enemy may prevent the practice of the religion. All this calls for hard striving.",
+   "ar": "يوضح السعدي سبب الحاجة إلى المجاهدة: فالنفس تتثاقل بطبعها عن الخير، والشيطان ينهى عنه، والعدو الكافر قد يمنع من إقامة الدين. وكل هذا يحتاج إلى سعي شديد.",
+   "src": [
+    "S2"
+   ]
+  },
+  "action": {
+   "en": "Pick one good habit that takes effort, and give it five minutes.",
+   "ar": "اختر عادة طيبة تحتاج إلى جهد، وخصص لها خمس دقائق.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "he strove, bore hardship with patience",
+    "ar": "جاهد: بذل جهده وصبر على الشدة",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "free of need, not needing anyone",
+    "ar": "غني: لا يحتاج إلى أحد",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "the worlds, all creatures",
+    "ar": "العالمين: المخلوقات كلها",
+    "src": [
+     "M1",
+     "N2"
+    ]
+   }
+  ]
+ },
+ "7": {
+  "theme": {
+   "en": "Those who believe, bear with patience the tests of Allah and do good deeds will have their sins wiped away by those deeds. In the Hereafter Allah will reward them according to the best of what they used to do.",
+   "ar": "الذين آمنوا وصبروا على اختبار الله لهم وعملوا الصالحات، يمحو الله ذنوبهم بما عملوه من الخير. ويثيبهم في الآخرة بحسب أحسن ما عملوه.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi describes how the sins are wiped away: they become as if they had never been done. It is also said that the reward means Allah gives them more and better than what they did.",
+   "ar": "يصف البغوي محو السيئات بأنها تصير كأنها لم تعمل. وقيل في الجزاء: يعطيهم الله أكثر مما عملوا وأحسن منه.",
+   "src": [
+    "B1"
+   ]
+  },
+  "action": {
+   "en": "When a mistake weighs on you, follow it with a good deed, however small.",
+   "ar": "حين يثقل عليك خطأ وقعت فيه، أتبعه بعمل صالح ولو كان صغيرا.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "We will surely wipe away",
+    "ar": "لنكفرن: لنمحون ونزيلن",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "their sins, bad deeds",
+    "ar": "سيئاتهم: ذنوبهم وخطاياهم",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "and We will surely reward them",
+    "ar": "ولنجزينهم: ولنثيبنهم",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "8": {
+  "theme": {
+   "en": "Allah instructed people to be good and kind to their parents. If parents press their child to associate others with Allah, the child must not obey them in that. All return to Allah, and He will tell them what they did.",
+   "ar": "أوصى الله الإنسان بالبر بوالديه والإحسان إليهما. فإن ضغطا عليه ليشرك بالله فلا يطعهما في ذلك. وإلى الله رجوع الجميع، فيخبرهم بما عملوا.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "This happened to Sa'd ibn Abi Waqqas with his mother. Al-Sa'di explains that kindness is shown in words and deeds, and that obeying parents comes before all else except obeying Allah and His Messenger.",
+   "ar": "وقع هذا لسعد بن أبي وقاص رضي الله عنه مع أمه. ويوضح السعدي أن البر يكون بالقول والعمل، وأن طاعة الوالدين مقدمة إلا على طاعة الله ورسوله.",
+   "src": [
+    "M1",
+    "S1",
+    "S2"
+   ]
+  },
+  "action": {
+   "en": "If you have your mother or father with you, put everything aside and listen when they next talk to you.",
+   "ar": "إن كانت أمك أو أبوك معك، فاترك ما بيدك وأصغ إليهما حين يحدثانك في المرة القادمة.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "and We instructed, commanded",
+    "ar": "ووصينا: وأمرنا وعهدنا",
+    "src": [
+     "S1",
+     "T1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "goodness, kind treatment",
+    "ar": "حسنا: برا وإحسانا",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "they both press you hard",
+    "ar": "جاهداك: بذلا جهدهما في الضغط عليك",
+    "src": [
+     "E2",
+     "N1"
+    ]
+   },
+   {
+    "w": 14,
+    "en": "obey the two of them",
+    "ar": "تطعهما: تمتثل أمرهما",
+    "src": [
+     "N1",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "9": {
+  "theme": {
+   "en": "Those who believe and do good deeds will be admitted by Allah among the righteous on the Day of Resurrection. They will be gathered with them, and enter Paradise in their company.",
+   "ar": "الذين آمنوا وعملوا الصالحات يجعلهم الله يوم القيامة في جملة الصالحين، فيحشرهم معهم ويدخلهم الجنة في صحبتهم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di says who the righteous servants are: the prophets, the truthful, the martyrs and the righteous, each according to their rank with Allah.",
+   "ar": "يبين السعدي من هم عباد الله الصالحون: النبيون والصديقون والشهداء والصالحون، كل على حسب منزلته عند الله.",
+   "src": [
+    "S1"
+   ]
+  },
+  "prayer": {
+   "en": "In the tashahhud, when you ask for peace upon the righteous servants of Allah, remember this verse.",
+   "ar": "حين تسلم في التشهد على عباد الله الصالحين، تذكر هذه الآية.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "the good, righteous deeds",
+    "ar": "الصالحات: أعمال الخير والطاعة",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "We will surely admit them",
+    "ar": "لندخلنهم: لنجعلنهم يدخلون",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "10": {
+  "theme": {
+   "en": "Some people say that they believe in Allah, but when disbelievers harm them for it, they treat that harm like the punishment of Allah and leave the faith. If victory comes, they claim to have been with the believers. Allah knows best what is in every heart.",
+   "ar": "من الناس من يقول إنه مؤمن بالله، فإذا آذاه الكفار على إيمانه جعل أذاهم كعذاب الله فترك الإيمان. وإذا جاء النصر ادعى أنه كان مع المؤمنين. والله أعلم بما في صدور الخلق جميعا.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir explains that this verse speaks of people who claimed faith with their tongues while it had not become firm in their hearts.",
+   "ar": "يوضح ابن كثير أن الآية تتحدث عن قوم ادعوا الإيمان بألسنتهم ولم يثبت في قلوبهم.",
+   "src": [
+    "K1"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir and al-Sa'di connect this with a verse about someone whose worship depends on how things go: {{ayah:22:11:0-17}}.",
+   "ar": "يربط ابن كثير والسعدي هذا بآية فيمن تتوقف عبادته على ما يصيبه: {{ayah:22:11:0-17}}.",
+   "src": [
+    "K2",
+    "S3"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 7,
+    "en": "he was harmed",
+    "ar": "أوذي: أصابه الأذى",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 11,
+    "en": "trial, here the harm done by people",
+    "ar": "فتنة: محنة، والمراد هنا أذى الناس",
+    "src": [
+     "B1",
+     "T1"
+    ]
+   },
+   {
+    "w": 17,
+    "en": "help, victory",
+    "ar": "نصر: عون وغلبة على العدو",
+    "src": [
+     "B2",
+     "K3"
+    ]
+   }
+  ]
+ },
+ "11": {
+  "theme": {
+   "en": "Allah will surely make plain to people those who truly believe in Him, and the hypocrites, who show faith and hide disbelief, so that each group is known from the other.",
+   "ar": "سيظهر الله للخلق الذين آمنوا به حقا، ويظهر المنافقين الذين يبدون الإيمان ويخفون الكفر، حتى يتميز كل فريق من الآخر.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains that Allah decreed trials so that what He knows of people appears. He repays them for what has become visible from them, not for His knowledge alone, since they might argue that they would have stood firm if tested.",
+   "ar": "يوضح السعدي أن الله قدر المحن ليظهر علمه في الناس. فهو يجازيهم بما ظهر منهم، لا بعلمه وحده، لأنهم قد يحتجون بأنهم لو اختبروا لثبتوا.",
+   "src": [
+    "S1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "He will surely make known, make plain",
+    "ar": "وليعلمن: وليظهرن ويكشفن",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "the hypocrites, who show faith and hide disbelief",
+    "ar": "المنافقين: من يظهرون الإيمان ويخفون الكفر",
+    "src": [
+     "M1"
+    ]
+   }
+  ]
+ },
+ "12": {
+  "theme": {
+   "en": "Disbelievers of Quraysh told the believers to follow their religion, promising to carry their sins for them. But they will not carry any of those sins. They are lying in what they say.",
+   "ar": "قال كفار قريش للمؤمنين: اتبعوا ديننا ونحن نتحمل عنكم ذنوبكم. لكنهم لن يحملوا من تلك الذنوب شيئا، وهم كاذبون فيما قالوا.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains that this matter is not in their hands. Even if someone agreed to carry the sin of another, it would be of no use, for Allah has judged that no one bears the burden of another.",
+   "ar": "يوضح السعدي أن هذا الأمر ليس بأيديهم. فلو رضي أحد بأن يتحمل ذنب غيره لم ينفع ذلك، لأن حكم الله أن لا يحمل أحد ذنب غيره.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir recalls a verse about a soul weighed down by its sins that calls for help with its load: {{ayah:35:18:5-17}}.",
+   "ar": "يستشهد ابن كثير بآية عن نفس مثقلة بذنوبها تدعو من يحمل عنها: {{ayah:35:18:5-17}}.",
+   "src": [
+    "K1",
+    "K2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 6,
+    "en": "our way, here meaning our religion",
+    "ar": "سبيلنا: طريقنا، والمراد هنا ديننا",
+    "src": [
+     "M1",
+     "B2"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "your sins, your errors",
+    "ar": "خطاياكم: ذنوبكم",
+    "src": [
+     "M1",
+     "B2"
+    ]
+   },
+   {
+    "w": 17,
+    "en": "liars, saying what is not true",
+    "ar": "لكاذبون: يقولون غير الحق",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "13": {
+  "theme": {
+   "en": "Those who called others to their falsehood will carry their own sins, and also the sins of those they led astray, without the followers' sins becoming any less. On the Day of Resurrection they will be asked about the lies they made up.",
+   "ar": "يحمل الداعون إلى باطلهم ذنوبهم، ويحملون معها ذنوب من أضلوهم، دون أن ينقص من ذنوب التابعين شيء. ويسألون يوم القيامة عما كانوا يختلقونه من الأكاذيب.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains that a follower and the one who called him each have a share in the sin: one did it, and the other caused it and invited to it. In the same way, both have a reward when the deed is good.",
+   "ar": "يوضح السعدي أن للتابع ولمن دعاه نصيبا من الذنب، فالأول فعله، والثاني تسبب فيه ودعا إليه. وكذلك الحسنة، ينال كل منهما أجرا عليها.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir and al-Baghawi connect this with another verse about carrying the burdens of those who were misled: {{ayah:16:25:0-10}}.",
+   "ar": "يربط ابن كثير والبغوي هذا بآية أخرى في حمل ذنوب من وقع عليهم الإضلال: {{ayah:16:25:0-10}}.",
+   "src": [
+    "K1",
+    "B2"
+   ]
+  },
+  "reflection": {
+   "en": "What good thing did someone once teach you that you could now pass on?",
+   "ar": "ما الخير الذي علمك إياه أحد يوما، وتستطيع الآن أن تعلمه غيرك؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "their loads, here the burdens of their sins",
+    "ar": "أثقالهم: أحمالهم، والمراد هنا أوزار ذنوبهم",
+    "src": [
+     "B1",
+     "S1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "and they will surely be asked",
+    "ar": "وليسألن: سيوجه إليهم السؤال حتما",
+    "src": [
+     "M1",
+     "B3"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "they make up lies",
+    "ar": "يفترون: يختلقون الكذب",
+    "src": [
+     "M1",
+     "K4"
+    ]
+   }
+  ]
+ },
+ "14": {
+  "theme": {
+   "en": "Allah sent Nuh to his people, and he stayed among them for nine hundred and fifty years, calling them to worship Allah alone. They rejected him and kept to their disbelief, so the flood took them while they were wrongdoers.",
+   "ar": "أرسل الله نوحا إلى قومه، فبقي بينهم تسعمائة وخمسين سنة يدعوهم إلى توحيد الله. فكذبوه واستمروا على كفرهم، فأهلكهم الطوفان وهم ظالمون.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir says that Allah tells this to comfort His Messenger Muhammad, peace be upon him. Al-Sa'di describes how Nuh did not tire of advising his people, by night and by day, in private and in public.",
+   "ar": "يذكر ابن كثير أن في هذا تسلية من الله لرسوله محمد صلى الله عليه وسلم. ويصف السعدي كيف لم يفتر نوح عن نصح قومه ليلا ونهارا، سرا وجهرا.",
+   "src": [
+    "K1",
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "Who has been patient in wishing good for you, year after year?",
+   "ar": "من الذي صبر على نصحك وحب الخير لك عاما بعد عام؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 5,
+    "en": "he stayed, remained",
+    "ar": "فلبث: فمكث وبقي",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 13,
+    "en": "the flood, water in great abundance",
+    "ar": "الطوفان: الماء الكثير الغامر",
+    "src": [
+     "S2",
+     "T5"
+    ]
+   },
+   {
+    "w": 15,
+    "en": "wrongdoers, here by their disbelief",
+    "ar": "ظالمون: معتدون، والمراد هنا بكفرهم",
+    "src": [
+     "M1",
+     "S2"
+    ]
+   }
+  ]
+ },
+ "15": {
+  "theme": {
+   "en": "Allah saved Nuh and the believers who were with him in the ship from drowning. He made this a sign and a lesson for people.",
+   "ar": "نجى الله نوحا والمؤمنين الذين كانوا معه في السفينة من الغرق، وجعل ذلك عبرة وعظة للناس.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "What was made a sign is explained in different ways: the ship itself, ships in general, or the story of Nuh. Al-Tabari also allows that it is the punishment of the people of Nuh. Al-Sa'di sees in ships the mercy of Allah, who made them carry people from place to place.",
+   "ar": "فيما جعله الله آية أقوال: السفينة نفسها، أو جنس السفن، أو قصة نوح. ويجيز الطبري أن يكون المراد عقوبة قوم نوح. ويرى السعدي في السفن رحمة الله الذي جعلها تحمل الناس من مكان إلى مكان.",
+   "src": [
+    "S1",
+    "T7",
+    "T8",
+    "K2"
+   ]
+  },
+  "action": {
+   "en": "The next time a boat, a car or a train carries you somewhere, thank Allah for making the way easy.",
+   "ar": "حين تحملك سفينة أو سيارة أو قطار إلى مكان ما، اشكر الله على تيسير الطريق.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "so We saved him",
+    "ar": "فأنجيناه: فأنقذناه من الهلاك",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "the ship",
+    "ar": "السفينة: المركب الذي يسير في الماء",
+    "src": [
+     "S1",
+     "T3"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "a sign, here a lesson",
+    "ar": "آية: علامة، والمراد هنا عبرة وعظة",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "16": {
+  "theme": {
+   "en": "Ibrahim told his people to worship Allah alone and to guard themselves from His punishment by doing what He commands and leaving what He forbids. That is better for them, if they know what is good for them.",
+   "ar": "دعا إبراهيم قومه إلى أن يعبدوا الله وحده، وأن يتقوا عقابه بفعل ما أمر به وترك ما نهى عنه. فذلك خير لهم إن كانوا يعلمون ما هو خير لهم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di says that all the good found in this world and the next is one of the effects of worshipping Allah and being mindful of Him.",
+   "ar": "يذكر السعدي أن كل خير يوجد في الدنيا والآخرة هو من آثار عبادة الله وتقواه.",
+   "src": [
+    "S2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "worship, here Allah alone",
+    "ar": "اعبدوا: أدوا العبادة، والمراد هنا إفراد الله بها",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "and guard yourselves from His anger and punishment",
+    "ar": "واتقوه: واحذروا سخطه وعقابه",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   }
+  ]
+ },
+ "17": {
+  "theme": {
+   "en": "Ibrahim told his people that they were only worshipping idols and making up a lie. What they worshipped could provide nothing for them. They should seek provision from Allah, worship Him alone and thank Him, for they will return to Him.",
+   "ar": "قال إبراهيم لقومه إنهم لا يعبدون إلا أصناما ويختلقون الكذب، وإن ما يعبدونه لا يقدر أن يرزقهم شيئا. فعليهم أن يطلبوا الرزق من الله، ويعبدوه وحده، ويشكروه، فإليه يرجعون.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "The words about the lie are explained in different ways: that they produced a lie, that they spoke a lie, or that they carved their idols, which were a lie.",
+   "ar": "في بيان الكلام عن الكذب هنا أقوال: أنهم يصنعون كذبا، أو أنهم يقولون كذبا، أو أنهم ينحتون أصنامهم وهي كذب.",
+   "src": [
+    "T2",
+    "T5",
+    "T9",
+    "K2"
+   ]
+  },
+  "action": {
+   "en": "At your next meal, choose one food on your plate and thank Allah for it.",
+   "ar": "في وجبتك القادمة، اختر طعاما واحدا مما أمامك واشكر الله عليه.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 5,
+    "en": "idols",
+    "ar": "أوثانا: أصناما",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "a lie, falsehood",
+    "ar": "إفكا: كذبا وباطلا",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 18,
+    "en": "so seek, ask for",
+    "ar": "فابتغوا: فاطلبوا",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "18": {
+  "theme": {
+   "en": "If those addressed here reject the message, communities before them also rejected their messengers. The task of the Messenger is only to convey the message clearly.",
+   "ar": "إن كذب المخاطبون هنا بالرسالة، فقد سبقتهم أمم كذبت رسلها. وواجب الرسول هو تبليغ الرسالة بوضوح فحسب.",
+   "src": [
+    "M1",
+    "N1",
+    "K3"
+   ]
+  },
+  "note": {
+   "en": "Commentators differ about who is addressed. Al-Tabari takes it as speech to those who rejected Muhammad, peace be upon him. Ibn Kathir finds it more apparent from the context that Ibrahim is still speaking to his people.",
+   "ar": "اختلف المفسرون في المخاطبين هنا. فالطبري يرى أن الكلام موجه إلى من كذب محمدا صلى الله عليه وسلم. ويرى ابن كثير أن الظاهر من السياق أنه من كلام إبراهيم لقومه.",
+   "src": [
+    "K2",
+    "K3",
+    "T1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "communities, nations",
+    "ar": "أمم: جماعات من الناس",
+    "src": [
+     "N1",
+     "T1"
+    ]
+   },
+   {
+    "w": 11,
+    "en": "the conveying, delivering of a message",
+    "ar": "البلاغ: إيصال الرسالة",
+    "src": [
+     "N1",
+     "T2"
+    ]
+   },
+   {
+    "w": 12,
+    "en": "clear, plain to the one who hears it",
+    "ar": "المبين: الواضح لمن يسمعه",
+    "src": [
+     "M1",
+     "T3"
+    ]
+   }
+  ]
+ },
+ "19": {
+  "theme": {
+   "en": "Do those who reject the resurrection not see how Allah brings creation into being from nothing, and then brings it back after it has perished? That is easy for Him.",
+   "ar": "ألم ير المكذبون بالبعث كيف ينشئ الله المخلوقات من العدم، ثم يعيدها بعد فنائها؟ إن ذلك سهل عليه.",
+   "src": [
+    "M1",
+    "M2",
+    "N1",
+    "K1"
+   ]
+  },
+  "note": {
+   "en": "Al-Tabari sees the beginning of creation in the stages of a human life: a small child, then a growing boy, then a grown man, then one in middle age.",
+   "ar": "يرى الطبري بدء الخلق في مراحل عمر الإنسان: طفل صغير، ثم غلام يكبر، ثم رجل مكتمل، ثم كهل.",
+   "src": [
+    "T1"
+   ]
+  },
+  "similar": {
+   "en": "The same meaning is found in {{ayah:30:27:0-8}}, which both Ibn Kathir and al-Sa'di quote here.",
+   "ar": "المعنى نفسه في قوله تعالى: {{ayah:30:27:0-8}}، وقد ذكره ابن كثير والسعدي هنا.",
+   "src": [
+    "K2",
+    "S2"
+   ]
+  },
+  "action": {
+   "en": "Look at a photo of yourself as a child, and think about how Allah has brought you from stage to stage.",
+   "ar": "انظر إلى صورة لك وأنت طفل، وتأمل كيف نقلك الله من مرحلة إلى مرحلة.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "He begins, brings into being first",
+    "ar": "يبدئ: ينشئ أول مرة",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "He brings it back, repeats it",
+    "ar": "يعيده: يرجعه كما كان",
+    "src": [
+     "N1",
+     "T5"
+    ]
+   },
+   {
+    "w": 12,
+    "en": "easy",
+    "ar": "يسير: سهل",
+    "src": [
+     "M2",
+     "T5"
+    ]
+   }
+  ]
+ },
+ "20": {
+  "theme": {
+   "en": "The Prophet, peace be upon him, was told to invite those who deny the resurrection to travel the earth and look at how Allah began creation. Then Allah will bring people to life a second time. He is able to do all things.",
+   "ar": "أمر الله النبي صلى الله عليه وسلم أن يدعو منكري البعث إلى السير في الأرض وتأمل كيف بدأ الله الخلق. ثم يحيي الله الناس حياة ثانية، فهو قادر على كل شيء.",
+   "src": [
+    "M1",
+    "M2",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di finds this beginning and return all around us: living beings, plants, clouds and winds keep being renewed. People too fall asleep at night as if they had died, and rise again when morning comes.",
+   "ar": "يرى السعدي هذا البدء والإعادة من حولنا: فالكائنات الحية والنبات والسحاب والرياح في تجدد مستمر. والناس ينامون بالليل كأنهم موتى، ثم يقومون حين يطلع الصباح.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir finds this close to a verse about the signs of Allah in the world and in people themselves: {{ayah:41:53:0-10}}.",
+   "ar": "يشبه ابن كثير هذا بآية عن آيات الله في الكون وفي الناس أنفسهم: {{ayah:41:53:0-10}}.",
+   "src": [
+    "K1"
+   ]
+  },
+  "action": {
+   "en": "When you wake tomorrow, let the first minute remind you that Allah will raise the dead.",
+   "ar": "حين تستيقظ غدا، اجعل أول دقيقة تذكرك بأن الله يبعث الموتى.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "travel, go about",
+    "ar": "سيروا: امشوا وتنقلوا",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "He brings into being, creates",
+    "ar": "ينشئ: يوجد ويخلق",
+    "src": [
+     "N2",
+     "B1"
+    ]
+   },
+   {
+    "w": 18,
+    "en": "able, not weak before anything",
+    "ar": "قدير: قادر لا يعجزه شيء",
+    "src": [
+     "M2",
+     "T9"
+    ]
+   }
+  ]
+ },
+ "21": {
+  "theme": {
+   "en": "Allah punishes whom He wills of His creatures with justice, for the wrong they did. He has mercy by His grace on whom He wills, those who repented, believed and did good. To Him people will be returned.",
+   "ar": "يعذب الله من يشاء من خلقه بعدله على ما ارتكبوه من جرم، ويرحم من يشاء بفضله ممن تاب وآمن وعمل صالحا. وإليه يرجع الناس.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir says that whatever Allah does is just, because He is the Owner of all who does not wrong anyone by even the weight of an atom.",
+   "ar": "يذكر ابن كثير أن كل ما يفعله الله عدل، لأنه المالك الذي لا يظلم أحدا مثقال ذرة.",
+   "src": [
+    "K1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 7,
+    "en": "you will be returned",
+    "ar": "تقلبون: ترجعون",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "22": {
+  "theme": {
+   "en": "People cannot escape Allah on the earth or in the sky if they disobey Him. Besides Him they have no protector to take charge of their affairs, and no helper to keep His punishment from them.",
+   "ar": "لا يفلت الناس من الله إن عصوه، لا في أرض ولا في سماء. وليس لهم من دونه ولي يتولى أمورهم، وليس لهم ناصر يدفع عنهم عذابه.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Two explanations are given for the words about the sky. One is that those on earth cannot escape Him, and neither can those in the heavens. The other is that people could not escape Him even if they were in the sky.",
+   "ar": "في ذكر السماء هنا تفسيران: الأول أن أهل الأرض لا يفلتون من الله، ولا يفلت منه أهل السماء. والثاني أن الناس لا يفلتون منه ولو كانوا في السماء.",
+   "src": [
+    "B4",
+    "B5"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "able to escape, outrun",
+    "ar": "بمعجزين: بفائتين هاربين",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 14,
+    "en": "a protector, one who takes charge of affairs",
+    "ar": "ولي: من يتولى الأمور",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 16,
+    "en": "a helper",
+    "ar": "نصير: ناصر ومعين",
+    "src": [
+     "M1",
+     "S3"
+    ]
+   }
+  ]
+ },
+ "23": {
+  "theme": {
+   "en": "Those who reject the signs of Allah and deny that they will meet Him on the Day of Resurrection have despaired of His mercy. A painful punishment awaits them in the Hereafter.",
+   "ar": "الذين جحدوا آيات الله وأنكروا لقاءه يوم القيامة قد يئسوا من رحمته، وينتظرهم في الآخرة عذاب موجع.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains that they did nothing by which mercy is gained. If they had hoped for it, they would have worked for it. He says that despairing of the mercy of Allah is among the most serious things to beware of.",
+   "ar": "يوضح السعدي أنهم لم يعملوا شيئا تنال به الرحمة، ولو طمعوا فيها لعملوا لها. ويذكر أن اليأس من رحمة الله من أعظم ما يجب الحذر منه.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "prayer": {
+   "en": "When you recite the names al-Rahman and al-Rahim in al-Fatihah, let them raise your hope in Allah.",
+   "ar": "حين تقرأ اسمي الرحمن الرحيم في الفاتحة، اجعلهما يزيدان رجاءك في الله.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "and the meeting with Him on the Day of Resurrection",
+    "ar": "ولقائه: وملاقاته يوم القيامة",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "they despaired, lost hope",
+    "ar": "يئسوا: انقطع أملهم",
+    "src": [
+     "M1"
+    ]
+   },
+   {
+    "w": 12,
+    "en": "painful",
+    "ar": "أليم: موجع مؤلم",
+    "src": [
+     "M1",
+     "S4"
+    ]
+   }
+  ]
+ },
+ "24": {
+  "theme": {
+   "en": "The people of Ibrahim answered him only by saying: kill him or burn him. They threw him into the fire, but Allah saved him from it. In this are signs for people who believe.",
+   "ar": "لم يكن رد قوم إبراهيم عليه إلا أن طلبوا قتله أو إحراقه. فألقوه في النار فأنجاه الله منها، وفي ذلك عبر لأهل الإيمان.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Tabari explains that Allah did not give the fire power over Ibrahim. He made it coolness and safety for him.",
+   "ar": "يوضح الطبري أن الله لم يسلط النار على إبراهيم، بل جعلها عليه بردا وسلاما.",
+   "src": [
+    "T3",
+    "N1",
+    "B1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "the answer, reply",
+    "ar": "جواب: رد",
+    "src": [
+     "N1",
+     "S1"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "burn him with fire (a command)",
+    "ar": "حرقوه: فعل أمر بمعنى أحرقوه بالنار",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "so He saved him",
+    "ar": "فأنجاه: فسلمه وأنقذه",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "25": {
+  "theme": {
+   "en": "Ibrahim told his people that they had taken idols only as a bond of affection between them in this life. On the Day of Resurrection they will disown and curse each other. The Fire will be their home, with no one to help them.",
+   "ar": "بين إبراهيم لقومه أنهم إنما عبدوا الأصنام مودة بينهم في الدنيا. أما يوم القيامة فيتبرأ بعضهم من بعض ويلعن بعضهم بعضا، ومصيرهم النار ولا ناصر لهم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir recalls the verse that says which friendships will remain: {{ayah:43:67:0-6}}.",
+   "ar": "يستشهد ابن كثير بالآية التي تبين أي الصداقات تبقى: {{ayah:43:67:0-6}}.",
+   "src": [
+    "K2"
+   ]
+  },
+  "reflection": {
+   "en": "Which friend of yours helps you to stay close to Allah?",
+   "ar": "أي أصدقائك يعينك على القرب من الله؟",
+   "from": "similar"
+  },
+  "vocab": [
+   {
+    "w": 7,
+    "en": "affection, fondness",
+    "ar": "مودة: محبة وألفة",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   },
+   {
+    "w": 15,
+    "en": "he denies, here disowns",
+    "ar": "يكفر: ينكر، والمراد هنا يتبرأ",
+    "src": [
+     "M1",
+     "K2"
+    ]
+   },
+   {
+    "w": 21,
+    "en": "and your dwelling place",
+    "ar": "ومأواكم: ومقركم ومصيركم",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ }
+}

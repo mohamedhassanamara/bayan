@@ -1,0 +1,920 @@
+{
+ "26": {
+  "theme": {
+   "en": "Lut believed in Ibrahim and followed his way. Ibrahim said that he was leaving the home of his people and emigrating to his Lord, to the blessed land of al-Sham. Allah is the Almighty, whom none can overcome, and the Wise in all that He plans.",
+   "ar": "آمن لوط بإبراهيم واتبع ملته. وقال إبراهيم إنه تارك دار قومه ومهاجر إلى ربه، متجها إلى أرض الشام المباركة. والله هو العزيز الذي لا يغلبه أحد، والحكيم في كل تدبيره.",
+   "src": [
+    "M1",
+    "N1",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi says that Lut was the son of Ibrahim's brother and the first to believe him. Ibn Kathir mentions that the words about leaving could be those of Lut or those of Ibrahim.",
+   "ar": "يذكر البغوي أن لوطا كان ابن أخي إبراهيم وأول من صدقه. ويذكر ابن كثير أن الكلام عن الهجرة يحتمل أن يكون قول لوط أو قول إبراهيم.",
+   "src": [
+    "B1",
+    "K3",
+    "K4"
+   ]
+  },
+  "reflection": {
+   "en": "Has leaving something familiar ever opened a door to good for you?",
+   "ar": "هل فتح لك ترك شيء اعتدت عليه بابا من الخير؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "so he believed",
+    "ar": "فآمن: فصدق",
+    "src": [
+     "N1",
+     "B1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "leaving one's home, emigrating",
+    "ar": "مهاجر: تارك بلده إلى بلد آخر",
+    "src": [
+     "N2",
+     "T2"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "the Almighty, whom none can overcome",
+    "ar": "العزيز: القوي الذي لا يغلبه أحد",
+    "src": [
+     "M1",
+     "N2"
+    ]
+   }
+  ]
+ },
+ "27": {
+  "theme": {
+   "en": "Allah gave Ibrahim his son Ishaq and his grandson Yaqub, and placed prophethood and the revealed books among his descendants. He gave him his reward in this world, and in the Hereafter he is among the righteous.",
+   "ar": "رزق الله إبراهيم ابنه إسحاق وحفيده يعقوب، وجعل في نسله الأنبياء والكتب المنزلة. وأعطاه ثوابه في هذه الحياة، وهو في الآخرة من الصالحين.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "The reward in this world is said to be the good words people speak of him and righteous children. Al-Tabari explains that what he received here takes nothing away from his share in the Hereafter.",
+   "ar": "قيل إن أجره في الدنيا هو الثناء الحسن والولد الصالح. ويوضح الطبري أن ما أعطي في الدنيا لا ينقص شيئا من حظه في الآخرة.",
+   "src": [
+    "T8",
+    "T7"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir recalls the verse that tells how this gift came after Ibrahim had left his people: {{ayah:19:49:0-13}}.",
+   "ar": "يستشهد ابن كثير بالآية التي تذكر أن هذه الهبة كانت بعد أن فارق إبراهيم قومه: {{ayah:19:49:0-13}}.",
+   "src": [
+    "K1"
+   ]
+  },
+  "action": {
+   "en": "Say something good about someone while they are not there to hear it.",
+   "ar": "اذكر شخصا بخير وهو غائب لا يسمعك.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "and We gave as a gift",
+    "ar": "ووهبنا: وأعطينا ورزقنا",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "his offspring, descendants",
+    "ar": "ذريته: أولاده ونسله",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "his reward",
+    "ar": "أجره: ثوابه",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "28": {
+  "theme": {
+   "en": "Lut told his people that they were committing a grave sin, men approaching men, which no one in the world had done before them.",
+   "ar": "أنكر لوط على قومه ارتكابهم ذنبا قبيحا، وهو إتيان الذكور، لم يفعله أحد من الناس قبلهم.",
+   "src": [
+    "M1",
+    "T1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 6,
+    "en": "the grave and shameful deed",
+    "ar": "الفاحشة: الفعلة القبيحة",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "he went before you, did it before you",
+    "ar": "سبقكم: تقدمكم",
+    "src": [
+     "N1",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "29": {
+  "theme": {
+   "en": "Lut spoke against their approaching men, cutting off the road for travellers, and doing wrong in their gatherings. Their only answer was to tell him to bring the punishment of Allah, if he was truthful.",
+   "ar": "أنكر لوط على قومه إتيان الذكور، وقطع الطريق على المسافرين، وفعل المنكرات في مجالسهم. فلم يكن ردهم إلا أن طلبوا منه أن يأتيهم بعذاب الله إن كان صادقا.",
+   "src": [
+    "M1",
+    "M2",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Different things are reported about the wrong they did in their gatherings. Among them is that they threw things at those who passed by and mocked them.",
+   "ar": "نقلت أقوال مختلفة في المنكر الذي كانوا يفعلونه في مجالسهم، ومنها أنهم كانوا يرمون المارة ويسخرون منهم.",
+   "src": [
+    "T8",
+    "T12",
+    "T14",
+    "N1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "the road, the way",
+    "ar": "السبيل: الطريق",
+    "src": [
+     "T5",
+     "M1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "your gathering, meeting place",
+    "ar": "ناديكم: مجلسكم الذي تجتمعون فيه",
+    "src": [
+     "B2",
+     "M1"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "what is wrong and unacceptable",
+    "ar": "المنكر: ما لا يليق من الأقوال والأفعال",
+    "src": [
+     "N1",
+     "K1"
+    ]
+   }
+  ]
+ },
+ "30": {
+  "theme": {
+   "en": "Lut prayed to his Lord to help him against his people, who were spreading corruption through disbelief and shameful sins. Allah answered his prayer.",
+   "ar": "دعا لوط ربه أن ينصره على قومه الذين كانوا يفسدون في الأرض بنشر الكفر والمعاصي القبيحة، فاستجاب الله دعاءه.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains that Lut asked this when he had lost hope in his people and was distressed by how strongly they rejected him.",
+   "ar": "يوضح السعدي أن لوطا دعا بذلك بعد أن يئس من قومه واشتد عليه تكذيبهم له.",
+   "src": [
+    "S1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "help me",
+    "ar": "انصرني: أعني",
+    "src": [
+     "M1",
+     "E2"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "those who spread corruption",
+    "ar": "المفسدين: الذين ينشرون الفساد",
+    "src": [
+     "M1",
+     "E2"
+    ]
+   }
+  ]
+ },
+ "31": {
+  "theme": {
+   "en": "The angels came to Ibrahim with the good news of Ishaq, and of Yaqub after him. They told him that they were going to destroy the people of Sodom, the town of the people of Lut, because its people were wrongdoers.",
+   "ar": "جاءت الملائكة إبراهيم تبشره بإسحاق، ومن بعده يعقوب. وأخبروه أنهم سيهلكون أهل سدوم، وهي قرية قوم لوط، لأن أهلها كانوا ظالمين.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Tabari explains that they had wronged themselves by disobeying Allah and rejecting His messenger.",
+   "ar": "يوضح الطبري أنهم ظلموا أنفسهم بمعصيتهم الله وتكذيبهم رسوله.",
+   "src": [
+    "T3"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "Our messengers, here the angels",
+    "ar": "رسلنا: من أرسلناهم، والمراد هنا الملائكة",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "the good news",
+    "ar": "البشرى: الخبر السار",
+    "src": [
+     "N1"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "the town, here Sodom",
+    "ar": "القرية: البلدة، والمراد هنا سدوم",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "32": {
+  "theme": {
+   "en": "Ibrahim told the angels that Lut was in that town, and he was not one of the wrongdoers. They said that they knew best who was there. They would save him and his family, except his wife, who would be among those destroyed.",
+   "ar": "قال إبراهيم للملائكة إن لوطا في تلك القرية، وليس هو من الظالمين. فقالوا إنهم أعلم بمن فيها، وإنهم سينقذونه وأهله إلا امرأته، فهي من الهالكين.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir explains why she was not saved: she supported her people in their disbelief and wrongdoing.",
+   "ar": "يبين ابن كثير سبب هلاكها، وهو أنها كانت تعين قومها على كفرهم وبغيهم.",
+   "src": [
+    "K1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 9,
+    "en": "we, the angels, will surely save him",
+    "ar": "لننجينه: لننقذنه، والمتكلمون هم الملائكة",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 15,
+    "en": "those who stayed behind, here in the punishment",
+    "ar": "الغابرين: الباقين، والمراد هنا الباقون في العذاب",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "33": {
+  "theme": {
+   "en": "When the angels came to Lut he was distressed, fearing for them because of what his people did. They told him not to fear and not to grieve. They would save him and his family, except his wife, who would be destroyed with her people.",
+   "ar": "لما جاءت الملائكة لوطا ساءه مجيئهم وحزن خوفا عليهم من فعل قومه. فقالوا له ألا يخاف وألا يحزن، فهم سينقذونه وأهله إلا امرأته، فإنها تهلك مع قومها.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Lut did not know at first that they were angels. He thought they were human guests, until they told him that they were messengers of Allah.",
+   "ar": "لم يعرف لوط في البداية أنهم ملائكة، بل ظنهم ضيوفا من البشر، حتى أخبروه أنهم رسل الله.",
+   "src": [
+    "N1",
+    "S1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 5,
+    "en": "he was troubled, distressed",
+    "ar": "سيء: ساءه الأمر وأحزنه",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 14,
+    "en": "grieve, be sad",
+    "ar": "تحزن: تغتم",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 16,
+    "en": "we, the angels, are going to save you",
+    "ar": "منجوك: منقذوك، والمتكلمون هم الملائكة",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "34": {
+  "theme": {
+   "en": "The angels told Lut that they were bringing down a punishment from the sky upon the people of his town, Sodom, because they disobeyed Allah and committed that shameful sin.",
+   "ar": "أخبرت الملائكة لوطا أنهم سينزلون عذابا من السماء على أهل قريته سدوم، بسبب معصيتهم لله وارتكابهم الفاحشة.",
+   "src": [
+    "M1",
+    "T1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "The punishment was stones of baked clay. Al-Sa'di says that their homes were also turned upside down, and that they became a lesson for others.",
+   "ar": "كان العذاب حجارة من سجيل، وهو الطين المشوي. ويذكر السعدي أن ديارهم قلبت أيضا فصار أعلاها أسفلها، وأنهم صاروا عبرة لغيرهم.",
+   "src": [
+    "E1",
+    "M1",
+    "S1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 6,
+    "en": "a punishment",
+    "ar": "رجزا: عذابا",
+    "src": [
+     "N1",
+     "T2"
+    ]
+   },
+   {
+    "w": 11,
+    "en": "they disobey, go out of obedience to Allah",
+    "ar": "يفسقون: يخرجون عن طاعة الله",
+    "src": [
+     "M1",
+     "T5"
+    ]
+   }
+  ]
+ },
+ "35": {
+  "theme": {
+   "en": "Allah left behind a clear sign from the town of the people of Lut, for those who use their reason. They are the ones who learn from such signs and benefit from them.",
+   "ar": "أبقى الله من قرية قوم لوط علامة واضحة لمن يستعملون عقولهم، فهم الذين يعتبرون بالآيات وينتفعون بها.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "What the clear sign was is explained in different ways: the remains of their ruined homes, the stones by which they were destroyed, or black water that appeared on the ground.",
+   "ar": "في بيان هذه العلامة أقوال: آثار بيوتهم الخربة، أو الحجارة التي أهلكوا بها، أو ماء أسود ظهر على وجه الأرض.",
+   "src": [
+    "B1",
+    "B2",
+    "B3"
+   ]
+  },
+  "similar": {
+   "en": "Al-Sa'di and Ibn Kathir recall what was said to people who used to pass by those places: {{ayah:37:137:0-3}} {{ayah:37:138:0-2}}.",
+   "ar": "يستشهد السعدي وابن كثير بما قيل لمن كانوا يمرون بتلك الديار: {{ayah:37:137:0-3}} {{ayah:37:138:0-2}}.",
+   "src": [
+    "S2",
+    "S3",
+    "K4"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "We left behind",
+    "ar": "تركنا: أبقينا",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "clear, evident",
+    "ar": "بينة: واضحة ظاهرة",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "they use their reason, reflect",
+    "ar": "يعقلون: يفهمون ويتدبرون",
+    "src": [
+     "B1"
+    ]
+   }
+  ]
+ },
+ "36": {
+  "theme": {
+   "en": "Allah sent Shuayb to Madyan, his own people. He told them to worship Allah alone, to hope for the reward of the Last Day through their worship, and not to spread corruption on the earth.",
+   "ar": "أرسل الله شعيبا إلى قومه أهل مدين. فدعاهم إلى عبادة الله وحده، وإلى رجاء جزاء يوم القيامة بعبادتهم له، ونهاهم عن نشر الفساد في الأرض.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di says that their corruption included cheating in measures and weights and robbing on the roads. Some explained hoping for the Last Day as fearing it, but other scholars of Arabic rejected that.",
+   "ar": "يذكر السعدي أن من فسادهم نقص المكاييل والموازين وقطع الطرق. وقال بعضهم إن رجاء اليوم الآخر هنا بمعنى الخوف منه، وأنكر ذلك علماء آخرون بالعربية.",
+   "src": [
+    "S1",
+    "B1",
+    "T5"
+   ]
+  },
+  "action": {
+   "en": "In one task you do for someone this week, give the full measure of care you would want for yourself.",
+   "ar": "في عمل تؤديه لغيرك هذا الأسبوع، أعطه حقه كاملا من العناية كما تحب لنفسك.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 8,
+    "en": "and hope for",
+    "ar": "وارجوا: وأملوا",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 12,
+    "en": "spread corruption widely",
+    "ar": "تعثوا: تكثروا الفساد",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "37": {
+  "theme": {
+   "en": "The people of Madyan rejected Shuayb and the message he brought from Allah. A severe earthquake seized them, and by morning they lay dead in their homes, without movement.",
+   "ar": "كذب أهل مدين شعيبا فيما جاءهم به من عند الله. فأصابتهم زلزلة شديدة، فأصبحوا في ديارهم هالكين لا حراك بهم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "the violent shaking, earthquake",
+    "ar": "الرجفة: الزلزلة الشديدة",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "fallen down motionless, dead",
+    "ar": "جاثمين: ساقطين بلا حراك، ميتين",
+    "src": [
+     "M1",
+     "K4"
+    ]
+   }
+  ]
+ },
+ "38": {
+  "theme": {
+   "en": "Allah destroyed Ad and Thamud, and the people of Makkah could see this from their empty homes. The devil made their deeds look good to them and turned them away from the right path.",
+   "ar": "أهلك الله عادا وثمود، وكان ذلك ظاهرا لأهل مكة من مساكنهم الخالية. وقد حسن لهم الشيطان أعمالهم فصرفهم عن الطريق المستقيم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "The last words are explained in two ways. One is that they could tell truth from error, as their messengers had taught them, but chose their desires. The other is that they admired their own error and thought they were rightly guided.",
+   "ar": "في بيان آخر الآية قولان: الأول أنهم كانوا يميزون الحق من الضلال بما علمتهم رسلهم، لكنهم اختاروا اتباع الهوى. والثاني أنهم كانوا معجبين بضلالهم يحسبون أنهم على هدى.",
+   "src": [
+    "M1",
+    "B1",
+    "T4"
+   ]
+  },
+  "reflection": {
+   "en": "Whom do you ask when you are not sure whether something is right?",
+   "ar": "من تسأل حين لا تكون متأكدا من صواب أمر ما؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 6,
+    "en": "their homes, dwellings",
+    "ar": "مساكنهم: منازلهم",
+    "src": [
+     "B1",
+     "M1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "he made attractive, look good",
+    "ar": "وزين: وحسن",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 11,
+    "en": "so he turned them away",
+    "ar": "فصدهم: فصرفهم",
+    "src": [
+     "M1",
+     "T3"
+    ]
+   }
+  ]
+ },
+ "39": {
+  "theme": {
+   "en": "Allah also destroyed Qarun, Pharaoh and Haman. Musa had come to them with clear proofs, but they were arrogant in the land, and they could not escape the punishment of Allah.",
+   "ar": "وأهلك الله كذلك قارون وفرعون وهامان. فقد جاءهم موسى بالأدلة الواضحة، لكنهم تكبروا في الأرض، ولم يكن لهم أن يفلتوا من عذاب الله.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains that they were arrogant towards the servants of Allah, whom they humiliated, and towards the truth, which they rejected.",
+   "ar": "يوضح السعدي أنهم استكبروا على عباد الله فأذلوهم، واستكبروا على الحق فردوه ولم يقبلوه.",
+   "src": [
+    "S1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 6,
+    "en": "the clear proofs",
+    "ar": "البينات: الأدلة الواضحة",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "but they were arrogant, too proud to believe",
+    "ar": "فاستكبروا: فتعاظموا وامتنعوا عن الإيمان",
+    "src": [
+     "N1",
+     "M1"
+    ]
+   },
+   {
+    "w": 12,
+    "en": "able to escape, get away",
+    "ar": "سابقين: فائتين ناجين",
+    "src": [
+     "N1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "40": {
+  "theme": {
+   "en": "Allah seized each of the peoples and leaders mentioned, for their sin. Some were struck by a violent wind carrying stones, some were taken by the blast, Qarun was swallowed by the earth, and others were drowned. Allah did not wrong them. They wronged themselves.",
+   "ar": "عاقب الله كل من ذكروا من أقوام وزعماء بذنوبهم: فمنهم من رمتهم ريح شديدة بالحجارة، ومنهم من أهلكتهم الصيحة، ومنهم قارون الذي ابتلعته الأرض، ومنهم من غرقوا. ولم يظلمهم الله، بل ظلموا أنفسهم.",
+   "src": [
+    "N1",
+    "M1"
+   ]
+  },
+  "note": {
+   "en": "Commentators differ about who was struck by the storm of stones. Some say the people of Lut, and others say Ad.",
+   "ar": "اختلف المفسرون فيمن أصابتهم الريح بالحجارة، فمنهم من قال إنهم قوم لوط، ومنهم من قال إنهم عاد.",
+   "src": [
+    "S1",
+    "N1",
+    "K1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 7,
+    "en": "a wind that carries small stones",
+    "ar": "حاصبا: ريحا تحمل الحصى الصغار",
+    "src": [
+     "B1",
+     "T3"
+    ]
+   },
+   {
+    "w": 11,
+    "en": "the mighty blast, the cry",
+    "ar": "الصيحة: الصوت الشديد المهلك",
+    "src": [
+     "M1",
+     "E3"
+    ]
+   },
+   {
+    "w": 14,
+    "en": "We made the earth swallow",
+    "ar": "خسفنا: جعلنا الأرض تبتلع",
+    "src": [
+     "M1",
+     "E4"
+    ]
+   }
+  ]
+ },
+ "41": {
+  "theme": {
+   "en": "Those who worship idols besides Allah, hoping for their help, are like a spider that makes a house to protect itself. The weakest of houses is the spider's house, and idols can neither help nor harm. Had they known this, they would not have worshipped them.",
+   "ar": "الذين يعبدون الأصنام من دون الله ويرجون نصرها يشبهون العنكبوت حين تصنع لنفسها بيتا يحميها. وأضعف البيوت بيتها، وكذلك الأصنام لا تنفع ولا تضر. ولو علموا ذلك لما عبدوها.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains that relying on such protectors only adds weakness to weakness. But whoever takes Allah as Protector and relies on Him, Allah is enough for him in his religion and his worldly life.",
+   "ar": "يوضح السعدي أن الاعتماد على هؤلاء الأولياء يزيد الضعيف ضعفا. أما من اتخذ الله وليا وتوكل عليه، فإن الله يكفيه أمر دينه ودنياه.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  "action": {
+   "en": "If you come across a spider's web, look at it closely and recall this comparison.",
+   "ar": "إذا مررت ببيت عنكبوت، فتأمله عن قرب وتذكر هذا المثل.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 6,
+    "en": "protectors, here the idols whose help they hope for",
+    "ar": "أولياء: نصراء، والمراد هنا أصنام يرجون نصرها",
+    "src": [
+     "N1",
+     "B1"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "the spider, a weak creature with a frail house",
+    "ar": "العنكبوت: حيوان ضعيف بيته واه",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "w": 12,
+    "en": "the weakest, frailest",
+    "ar": "أوهن: أضعف",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "42": {
+  "theme": {
+   "en": "Allah knows what the idolaters call upon besides Him, and nothing of it is hidden from Him. Those idols are in truth nothing, only names that people gave them. He is the Almighty, whom none can overcome, and the Wise in how He directs all things.",
+   "ar": "يعلم الله ما يعبده المشركون من دونه، ولا يخفى عليه منه شيء. وتلك الأصنام ليست شيئا في الحقيقة، بل أسماء أطلقها الناس عليها. وهو العزيز الذي لا يغالب، الحكيم في تدبيره لكل شيء.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di sees here a step beyond the comparison with the spider: first the idols were shown to be extremely weak, and now to be nothing at all.",
+   "ar": "يرى السعدي هنا انتقالا إلى ما هو أبلغ من مثل العنكبوت: فقد تبين أولا أن الأصنام في غاية الضعف، ثم تبين أنها ليست بشيء.",
+   "src": [
+    "S1"
+   ]
+  },
+  "similar": {
+   "en": "Al-Sa'di recalls another verse that calls the idols mere names: {{ayah:53:23:0-12}}.",
+   "ar": "يستشهد السعدي بآية أخرى في أن الأصنام مجرد أسماء: {{ayah:53:23:0-12}}.",
+   "src": [
+    "S1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "they call upon, worship",
+    "ar": "يدعون: ينادون ويعبدون",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 11,
+    "en": "the Wise, who puts things in their right places",
+    "ar": "الحكيم: الذي يضع الأشياء في مواضعها",
+    "src": [
+     "M1",
+     "S4"
+    ]
+   }
+  ]
+ },
+ "43": {
+  "theme": {
+   "en": "Allah gives people these comparisons so that they learn and benefit, and so that they see the truth. Only those who have knowledge of Allah, His signs and His law truly understand them.",
+   "ar": "يضرب الله هذه الأمثال للناس لينتفعوا بها ويتعلموا منها ويبصروا الحق. ولا يفهمها حق الفهم إلا من عندهم علم بالله وآياته وشرعه.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains that comparisons make ideas clear by bringing them close to things we can sense. He also reads the verse as encouragement to think them over and understand them.",
+   "ar": "يوضح السعدي أن الأمثال تبين المعاني لأنها تقربها بالأمور المحسوسة. ويرى في الآية حثا على تدبر الأمثال وتعقلها.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  "action": {
+   "en": "Choose one comparison in the Quran, and read about it in a book of tafsir.",
+   "ar": "اختر مثلا واحدا من أمثال القرآن، واقرأ بيانه في أحد كتب التفسير.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "the comparisons, examples",
+    "ar": "الأمثال: الأشباه والنظائر",
+    "src": [
+     "B1",
+     "T2"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "he understands them",
+    "ar": "يعقلها: يفهمها ويتدبرها",
+    "src": [
+     "K1",
+     "S2"
+    ]
+   }
+  ]
+ },
+ "44": {
+  "theme": {
+   "en": "Allah created the heavens and the earth in truth, not falsely and not in vain. In their creation is a clear proof of His power for the believers, because they are the ones who benefit from it.",
+   "ar": "ما خلق الله الكون باطلا ولا عبثا، بل خلق سماواته وأرضه بالحق. وفي خلقها دلالة واضحة على قدرته لأهل الإيمان، لأنهم هم الذين ينتفعون بذلك.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di mentions the sun, moon and stars, the mountains, seas and trees. Allah created all this so that His command and law are upheld, His blessing on His servants is completed, and they see that He alone is to be worshipped.",
+   "ar": "يذكر السعدي الشمس والقمر والكواكب، والجبال والبحار والأشجار. وقد خلق الله ذلك ليقوم أمره وشرعه، ولتتم نعمته على عباده، وليروا ما يدلهم على أنه وحده المعبود.",
+   "src": [
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "Mountains, sea or trees: where do you find it easiest to think of the One who made them?",
+   "ar": "الجبال أم البحر أم الأشجار: أين يسهل عليك أن تتفكر في خالقها؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "in truth, not in vain",
+    "ar": "بالحق: بلا باطل ولا عبث",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "surely a sign, a proof",
+    "ar": "لآية: لدلالة واضحة",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "45": {
+  "theme": {
+   "en": "The Prophet, peace be upon him, was told to recite the Quran revealed to him and to establish the prayer. Prayer performed fully keeps a person from sins and wrong. The remembrance of Allah is greater, and Allah knows all that people do.",
+   "ar": "أمر الله النبي صلى الله عليه وسلم أن يقرأ القرآن الذي أوحاه الله إليه وأن يقيم الصلاة. والصلاة التي تؤدى على وجهها الكامل تنهى صاحبها عن المعاصي والمنكرات. وذكر الله أكبر، والله يعلم كل ما يعمله الناس.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "One explanation is that remembering Allah, in prayer and outside it, is greater than everything. Ibn Kathir explains that prayer holds both things: keeping to it leads to leaving wrong, and it holds the remembrance of Allah, which is the greater aim.",
+   "ar": "من الأقوال أن ذكر الله في الصلاة وغيرها أعظم من كل شيء. ويوضح ابن كثير أن في الصلاة الأمرين معا: فالمواظبة عليها تحمل على ترك المنكرات، وفيها ذكر الله وهو المطلوب الأكبر.",
+   "src": [
+    "N1",
+    "K1",
+    "K7"
+   ]
+  },
+  "prayer": {
+   "en": "After the salam, sit for a moment and choose one good thing to carry from this prayer into your day.",
+   "ar": "بعد السلام، اجلس لحظة واختر خيرا واحدا تحمله من هذه الصلاة إلى يومك.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "recite, read out",
+    "ar": "اتل: اقرأ",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "it restrains, holds back",
+    "ar": "تنهى: تمنع وتزجر",
+    "src": [
+     "B2",
+     "M1"
+    ]
+   },
+   {
+    "w": 12,
+    "en": "shameful deeds, grave sins",
+    "ar": "الفحشاء: ما قبح من الأعمال والمعاصي",
+    "src": [
+     "S2",
+     "B1"
+    ]
+   },
+   {
+    "w": 16,
+    "en": "greater",
+    "ar": "أكبر: أعظم",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ }
+}

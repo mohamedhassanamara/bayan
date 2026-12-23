@@ -1,0 +1,461 @@
+{
+ "26.theme.485575292b18bbe0": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "Unvowelled \"صدق لوط إبراهيم\" does not show who believed whom and can be read as \"told the truth\". Also English \"leaving his people\" differs from \"دار قومه\", the home of his people. EN: \"Lut believed in Ibrahim and followed his way. Ibrahim said that he was leaving the home of his people and emigrating to his Lord, to the blessed land of al-Sham. Allah is the Almighty, whom none can overcome, and the Wise in all that He plans.\" AR: \"آمن لوط بإبراهيم واتبع ملته. وقال إبراهيم إنه تارك دار قومه، ومهاجر إلى ربه في أرض الشام المباركة. والله هو العزيز الذي لا يغلبه أحد، والحكيم في كل تدبيره.\""
+ },
+ "26.note.2c99d6253cf2b14c": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "26.reflection.-27189bef24581fae": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "26.vocab0.037cf3e184cbf869": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "26.vocab5.-7e37df38802b7228": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "26.vocab10.2d0e5ed279b48dd1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "27.theme.-132794c2f0c279c2": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "27.note.-2bc61585d45cf245": {
+  "verdict": "supported",
+  "id": "T8"
+ },
+ "27.action.-7ce6d120dbcd980a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "27.similar.-4251b74a07123edf": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "27.vocab0.59139098ec6adfe0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "27.vocab6.67f55adf8ea2a784": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "27.vocab10.01ed6d616c5ace06": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "28.theme.0b7099d9f5400406": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "28.vocab6.-fbf3aa7b2b8994d": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "28.vocab8.-7d3dce252cc700c0": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "29.theme.-647a9a447142c65e": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "\"Openly\" is in English only and is not in M1, M2 or N1. EN: \"Lut spoke against their approaching men, cutting off the road for travellers, and doing wrong in their gatherings. Their only answer was to tell him to bring the punishment of Allah, if he was truthful.\" AR: \"أنكر لوط على قومه إتيان الذكور، وقطع الطريق على المسافرين، وفعل المنكرات في مجالسهم. فلم يكن ردهم إلا أن طلبوا منه أن يأتيهم بعذاب الله إن كان صادقا.\""
+ },
+ "29.note.-65ff2abbf6258dc7": {
+  "verdict": "supported",
+  "id": "T8"
+ },
+ "29.vocab4.-efd0bc1dd489761": {
+  "verdict": "supported",
+  "id": "T5"
+ },
+ "29.vocab7.689a986dacdc9f88": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "29.vocab8.58ba341f0fa9d3a2": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "30.theme.4bbd2c90c1cb98e1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "30.note.6a46cc8cb5e82344": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "30.vocab2.664217cb6b8e6118": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "30.vocab5.141c819c31d8d9fb": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "31.theme.3eefc3ce4cdcce49": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "31.note.-39bfbf8d9f9f4106": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "31.vocab2.-7e71f4f7639ba421": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "31.vocab4.-645f69702457fb0f": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "31.vocab10.-5d963fee6620dae3": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "32.theme.-35ca04902f92aedd": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "32.note.4f7e76a92d70ee75": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "32.vocab9.-13ff2e7c711311d3": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The angels say this word (M1, N1), but \"We\" with a capital, as in the glosses where Allah speaks, makes it the speech of Allah. EN: \"we, the angels, will surely save him\" AR: \"لننجينه: لننقذنه، والكلام للملائكة\""
+ },
+ "32.vocab15.7a9cface1d429b82": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "33.theme.2864c0b7310373e6": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "33.note.-78c44fec5f86a2ae": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "33.vocab5.564fd93918f5ec74": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "33.vocab14.-5571a99c0c0f1cc3": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "33.vocab16.1e4816513067aab9": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The angels say this word (M1, N1), but \"We\" with a capital, as in the glosses where Allah speaks, makes it the speech of Allah. EN: \"we, the angels, are going to save you\" AR: \"منجوك: منقذوك، والكلام للملائكة\""
+ },
+ "34.theme.-1777921814b5494b": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "34.note.-3823948de32612f9": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "34.vocab6.7c0d2c983578fd64": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "34.vocab11.-1fd3a8e89b9ccd1": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "English \"they were disobeying\" takes in the neighbouring word كانوا; the printed word and the Arabic gloss are present tense. EN: \"they disobey, go out of obedience to Allah\" AR: \"يفسقون: يخرجون عن طاعة الله\""
+ },
+ "35.theme.01ea1e40eb338eed": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "35.note.0ac0e8944391f557": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "35.similar.-7c52226cf0668530": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "35.vocab1.65cc45a2f47443ed": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "35.vocab4.-51193567d3f2b839": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "35.vocab6.0477406fa3329660": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "36.theme.4e788b401c2818f5": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "36.note.1d3573d00ee4147f": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "36.action.0c9d46bf0d7b4161": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "36.vocab8.-5b88f13e35a4bbcc": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "36.vocab12.5eab7a560368a8e7": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "37.theme.-3b12353265d45662": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "37.vocab2.-755d63721fa1157c": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "37.vocab6.-aca31e29c4596ac": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "38.theme.-6d3626f9acc3af39": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "38.note.35c71a2534f36e9a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "38.reflection.-775c349b2f5eac69": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "38.vocab6.-7cfcc76b136be2c4": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "38.vocab7.-21bdf1efad4e9c0d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "38.vocab11.25459cea7a90aeaa": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "39.theme.-4a0ca10e326a2c74": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "39.note.2e3b9d0d32f51ce0": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "39.vocab6.-3c4f57f1f0b00a33": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "39.vocab7.-41f5eb1e083bbf22": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "39.vocab12.5f11b94360b8ed63": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "40.theme.-4c6f1a059a53a86f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "40.note.6fcb8b0f9f870a28": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "40.vocab7.7fc0177c3e96c9fc": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "40.vocab11.-5ca608e2d4a03b16": {
+  "verdict": "supported",
+  "id": "E3"
+ },
+ "40.vocab14.57da6b6e1d130620": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "41.theme.-5b107e29d43bf562": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The end is turned into a wish (\"If only\", \"ليتهم\"). M1 and N1 give a condition: had they known, they would not have taken them. EN: \"Those who worship idols besides Allah, hoping for their help, are like a spider that makes a house to protect itself. The weakest of houses is the spider's house, and idols can neither help nor harm. Had they known this, they would not have worshipped them.\" AR: \"الذين يعبدون الأصنام من دون الله ويرجون نصرها يشبهون العنكبوت حين تصنع لنفسها بيتا يحميها. وأضعف البيوت بيتها، وكذلك الأصنام لا تنفع ولا تضر. ولو علموا ذلك لما عبدوها.\""
+ },
+ "41.note.-36aa135f37720b20": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "41.action.-5742a43544b99b3f": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "41.vocab6.-7f421d560bb5ffe": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "41.vocab8.-7e8dd2c74b0093a2": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "41.vocab12.663947740aebb9e1": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "42.theme.-15ca12825d948e44": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "42.note.2e2b33b4d8adaedc": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "42.similar.12d9f3ad2d41f8aa": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "42.vocab4.-21ee74b879d9ae75": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "42.vocab11.2eb5f9723a9c5154": {
+  "verdict": "supported",
+  "id": "S4"
+ },
+ "43.theme.-21ccf0a5154b7721": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "43.note.-6e92905fca2e8a2e": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "43.action.33a50d9d5a436ab1": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "43.vocab1.6451d634c464b070": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "43.vocab5.3250328fd402d3c8": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "44.theme.1d497ab216a193f5": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "44.note.-33745f3636fd11db": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "44.reflection.2284168bc1afd6a9": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "44.vocab4.-4762f9cbcda47b1a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "44.vocab8.11bf92ba21a15a2d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "45.theme.-4cffe3c0a3c1f78a": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "In the Arabic, \"أوحاه إليه\" follows both Allah and the Prophet, so who revealed and to whom rests on pronouns alone. Name Allah again; the English is sound. EN: \"The Prophet, peace be upon him, was told to recite the Quran revealed to him and to establish the prayer. Prayer performed fully keeps a person from sins and wrong. The remembrance of Allah is greater, and Allah knows all that people do.\" AR: \"أمر الله النبي صلى الله عليه وسلم أن يقرأ القرآن الذي أوحاه الله إليه وأن يقيم الصلاة. والصلاة التي تؤدى على وجهها الكامل تنهى صاحبها عن المعاصي والمنكرات. وذكر الله أكبر، والله يعلم كل ما يعمله الناس.\""
+ },
+ "45.note.772fa2f6dc2813a5": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "That prayer leads to leaving wrong is in K1, which is not cited. English \"leads to leaving wrong\" also differs from Arabic, where leaving wrong is itself inside the prayer. EN: \"One explanation is that remembering Allah, in prayer and outside it, is greater than everything. Ibn Kathir explains that prayer holds both things: keeping to it leads to leaving wrong, and it holds the remembrance of Allah, which is the greater aim.\" AR: \"من الأقوال أن ذكر الله في الصلاة وغيرها أعظم من كل شيء. ويوضح ابن كثير أن في الصلاة الأمرين معا: فالمواظبة عليها تحمل على ترك المنكرات، وفيها ذكر الله وهو المطلوب الأكبر.\" (SRC: N1,K1,K7)"
+ },
+ "45.prayer.16012c9dc69d7963": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "45.vocab0.6cc365eef8e4d04e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "45.vocab10.6261c60ef91a56a1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "45.vocab12.484146b8058d7e1f": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "45.vocab16.-35dc7180f0cc4dc2": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "26.theme.12c3e78edc5073c3": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The Arabic \"مهاجر إلى ربه في أرض الشام\" can be read as \"to his Lord, who is in al-Sham\", which misleads about belief; M1 and the English say \"to his Lord, to the land\". EN: \"Lut believed in Ibrahim and followed his way. Ibrahim said that he was leaving the home of his people and emigrating to his Lord, to the blessed land of al-Sham. Allah is the Almighty, whom none can overcome, and the Wise in all that He plans.\" AR: \"آمن لوط بإبراهيم واتبع ملته. وقال إبراهيم إنه تارك دار قومه ومهاجر إلى ربه، متجها إلى أرض الشام المباركة. والله هو العزيز الذي لا يغلبه أحد، والحكيم في كل تدبيره.\""
+ },
+ "29.theme.0badf0ea2af53d33": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "32.vocab9.508f5644c5016e06": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "\"والكلام للملائكة\" can also mean that the words are addressed to the angels, which is easy to assume here because Ibrahim is speaking to them; the English says the angels are the speakers. EN: \"we, the angels, will surely save him\" AR: \"لننجينه: لننقذنه، والمتكلمون هم الملائكة\""
+ },
+ "33.vocab16.-36e79330a6997441": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "\"والكلام للملائكة\" can also mean that the words are addressed to the angels; the English says the angels are the speakers. EN: \"we, the angels, are going to save you\" AR: \"منجوك: منقذوك، والمتكلمون هم الملائكة\""
+ },
+ "34.vocab11.5e29d2a2d5426dbc": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "41.theme.-15714e21f2e6253a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "45.theme.-4ae5759b2eb34435": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "45.note.-a60187eb78a1f2a": {
+  "verdict": "supported",
+  "id": "K7"
+ },
+ "26.theme.-64a024f256432f0d": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "32.vocab9.-4bb1b1074213b45b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "33.vocab16.-73dd2541d2d3428e": {
+  "verdict": "supported",
+  "id": "M1"
+ }
+}
