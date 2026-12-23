@@ -52,4 +52,5 @@
 ## Phase 8: remaining content (77 back to 2)
 Per unit (`dart run tool/content.dart next`): write from passages, `check` clean, `packet`, a fresh reviewer writes `tool/cache/review/<unit>.json`, `record`, fix at most twice or `drop`, whole-surah reading, `finish`, commit. New long surahs need their folder under `assets:` in `pubspec.yaml`. Then `dart run tool/build_pack.dart --bump` and rebuild the site.
 - [x] 67 to 77 (416 ayahs), reviewed, read whole, shipped in content pack 3
-- [ ] 66 back to 2
+- Process, briefs and helpers: `tool/review/README.md`. Drafts of a batch in progress stay uncommitted in `tool/content/` until the surah ships
+- [ ] 66 back to 2: see `dart run tool/content.dart status`
