@@ -649,5 +649,9 @@
   "verdict": "partly",
   "id": "M1",
   "why": "The Arabic adds a general definition (news of coming good or recompense) that is not in the cited sentences and is missing from the English, so the two languages differ. EN: \"promise, here that people will be raised and repaid\" AR: \"وعد: ما وعد الله به عباده، والمراد هنا البعث والجزاء\""
+ },
+ "19.note.-22d6921f1a78b56e": {
+  "verdict": "supported",
+  "id": "S2"
  }
 }
