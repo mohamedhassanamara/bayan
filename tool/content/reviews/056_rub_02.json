@@ -1,0 +1,533 @@
+{
+ "75.theme.11f142aff8a3ebb3": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "75.note.-627a97a9b8c6adb1": {
+  "verdict": "supported",
+  "id": "B4"
+ },
+ "75.action.7bed783948d6181d": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "75.vocab1.-840f480aaff0b6f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "75.vocab2.-5ced79e49af35d83": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The Arabic gives only the setting places, while the English and M1 give positions first. The setting is one of several explanations (B4 to B7), so the Arabic narrows a disputed word. EN: \"by the positions, or the setting places\" AR: \"بمواقع: بأماكن، أو بمواضع الغروب\""
+ },
+ "75.vocab3.0bfaf264299e1000": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "76.theme.779d0edc46d45359": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "76.note.71e9107bc4d083f6": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "76.reflection.3ea707fa0abb3db9": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "76.vocab1.2bb5fb77233d7303": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "76.vocab3.-d01aaeafbb04553": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "76.vocab4.-4fced57612f3a2c8": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "77.theme.-355e4cdfac82587e": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "77.note.-3b316b84bcdd358c": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "77.reflection.7e7c5ac2db9e1592": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "77.vocab1.-13f5d035fbe6071b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "77.vocab2.-3a6a68a97853b175": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "78.theme.22e283576d3f802d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "78.note.-70f1863739dd58e7": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "78.action.1298a4030fe50cd9": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "78.vocab1.615e44a502d60c39": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "78.vocab2.1c0aee6154cb1d68": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "79.theme.-54cd81267cc3d0cf": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "79.note.-3429e0084690105d": {
+  "verdict": "partly",
+  "id": "B5",
+  "why": "A ruling without who it is about: \"a person without ritual purity\" merges the cases B5 names (major impurity, menstruation, minor impurity), and the scholars who permit it, and for whom (B6), are left out. EN: \"Al-Baghawi reports that scholars differ. Malik, al-Shafi'i and others do not permit someone in major or minor ritual impurity, or a menstruating woman, to carry or touch the mushaf. Abu Hanifa and others permit it for someone in major or minor impurity. He says the first is the view of most jurists.\" AR: \"ينقل البغوي أن العلماء اختلفوا، فمالك والشافعي وغيرهما لا يجيزون للجنب ولا للحائض ولا للمحدث حمل المصحف ولا مسه، وأجازه أبو حنيفة وغيره للمحدث والجنب. ويذكر أن الأول قول أكثر الفقهاء.\""
+ },
+ "79.reflection.-1d80f3f71e6f682c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "79.similar.-5dc9b1202793926": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "79.vocab1.-2c5e7b1c8f5be0ea": {
+  "verdict": "supported",
+  "id": "T9"
+ },
+ "79.vocab3.-55e98d9319495a1e": {
+  "verdict": "supported",
+  "id": "T9"
+ },
+ "80.theme.-7429e96f451444fa": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "80.note.-6e7eb66c8c596eb8": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "80.prayer.7d031b4691280875": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "80.vocab0.7bb9af15f9930451": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "80.vocab2.-3fd9abb7f90e1eef": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "The Arabic adds \"المالك\" (the Owner), which is neither in S1 nor in the English. EN: \"Lord, the One who nurtures with blessings\" AR: \"رب: الذي يربي عباده بنعمه\""
+ },
+ "80.vocab3.-3991c49ad07c71d8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "81.theme.-2e6e2c4bb57524eb": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "81.note.28d995e44b61db7d": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "81.reflection.-23f1fcfb52484766": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "81.similar.58e54fa913249157": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "81.vocab1.-53a748b9ff2c6a49": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "81.vocab3.2718877fa241790d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "82.theme.5c6e6d2cde00687b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "82.note.-5b6dc4a397e7849f": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "82.action.-547d455fbb78c6fc": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "82.vocab0.-140c543fe7a6c6b1": {
+  "verdict": "partly",
+  "id": "T2",
+  "why": "Unvowelled \"وتصيرون\" is naturally read as \"and you become\", which is not the meaning of the word and not the English. EN: \"and you make\" AR: \"وتجعلون: وتتخذون\""
+ },
+ "82.vocab1.-40e9cbff99762811": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "82.vocab3.-3ed7473d429b5f3": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "83.theme.5f0877bd32eb0430": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "83.action.522f051691c5778c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "83.vocab2.4ad8c347f1b51b2f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "83.vocab3.-1f5050609097b863": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "84.theme.-1e1134c12e4d4682": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "84.note.-77f73541fc878e95": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "84.action.2617da5134aa3322": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "84.vocab1.188a4c4d2e38d4e3": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "84.vocab2.-3757e3ab02c98e63": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "85.theme.-4726b51e9f78bd09": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "85.note.39ac3c387c14bd7e": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "85.reflection.-386c328e5d8d82af": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "85.similar.45a3b64213dece8c": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "85.vocab1.0fa8dd4bb42ce472": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "85.vocab6.-5ab715163328cb2f": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "86.theme.-6a1e77a1f10c36f4": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "86.note.-1d8fb3933a7c3387": {
+  "verdict": "supported",
+  "id": "T13"
+ },
+ "86.reflection.79d5f31f765ecbc4": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "86.similar.-848522c5c395462": {
+  "verdict": "supported",
+  "id": "T14"
+ },
+ "86.vocab3.7d193146e0e66e81": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "86.vocab4.-1185ef7b9247c132": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "87.theme.-71425c5d7802d856": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "87.note.-2cc14bfa9c36f39f": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "87.reflection.-791d6531a2ed96d1": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "87.vocab0.0101de1a27979274": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "87.vocab3.2a84ad31f8fa5edc": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "88.theme.10216a78de0ec06a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "88.note.-5ccacafb830db15": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "88.action.066bf9b3a7f88a93": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "88.vocab4.-1e71d7b3a463f22a": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "89.theme.07c9fccd22194022": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "89.note.-66152d17fee18713": {
+  "verdict": "supported",
+  "id": "K7"
+ },
+ "89.prayer.-1469d1995c2b9dad": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "89.similar.-c09c0342d9412bd": {
+  "verdict": "supported",
+  "id": "S4"
+ },
+ "89.vocab0.1e0c195b4950e1ea": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "89.vocab1.-6177cd6c0ee78752": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "89.vocab2.7987148d87fdfb16": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "89.vocab3.-5377909e5f3d738b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "90.theme.405a0ee020668092": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "90.note.5ed551f245751172": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "90.reflection.0b78c14f681e8893": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "90.vocab4.-397856194a6fec57": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "90.vocab5.3312d614c929cdfa": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "91.theme.67eb66d71e91014a": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "91.note.6bbf79ef14075869": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "91.action.-5122121746016ebf": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "91.similar.-1dceccf22142d342": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "91.vocab0.-2c46b75b25a61010": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "91.vocab1.0109177bd7d4aad2": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "92.theme.-3221801b0881c307": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "92.note.20b6793eeec8d05a": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "92.prayer.014d3def1023eda4": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "92.vocab4.576d612d5ab67707": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "92.vocab5.1c063448f63e2b6d": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "93.theme.-1dae76ec946eb452": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "93.note.-59e427b2f18c00d6": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "93.vocab0.-1ab81363bab0d034": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "93.vocab2.4f08dc1089e583b7": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "94.theme.3f4f1bd2506f0840": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "94.note.1ac7f3f1c7a68c8c": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "94.prayer.-3d8fe5aa58d2f783": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "94.similar.684f4fc33a7ca8f5": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "94.vocab0.-48827f93db0c1f12": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "94.vocab1.-44e3bc99d4cd4d4f": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "95.theme.3bce25da38a61964": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "95.note.-3cda17e9b00287ef": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "95.reflection.-35ae595d5082cd9f": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "95.vocab3.303f85ab52873f37": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "The languages differ: English gives \"truth\", Arabic gives only \"established, certain to happen\" and never says truth. EN: \"established truth\" AR: \"حق: صدق ثابت\""
+ },
+ "95.vocab4.2717eeb6cf2e081d": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "96.theme.-573f01ba76ad4c32": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "96.note.-74d7b327d2d6c92d": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "96.prayer.-8b622c5d3f7cafb": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "96.vocab0.-514d6c937ef6bbf": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "96.vocab1.565d339d746d4eb6": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The languages differ: English \"the name\" leaves out the attached preposition, Arabic says \"by mentioning His name\". B1 gives both ways of taking the preposition, and M1 supports only the first. EN: \"the name, or by mentioning the name\" AR: \"باسم: الاسم، أو بذكر الاسم\" SRC: M1,B1,T2"
+ },
+ "96.vocab2.-53eacdb1ba4078cf": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The Arabic \"خالقك ومالكك\" (your Creator and Owner) is not in M1 or any passage of this ayah, and the English says only \"your Lord\". DROP"
+ },
+ "96.vocab3.7f074540c0c866ba": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "75.vocab2.217c647510a566a4": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "77.theme.348157c15cff054c": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "80.vocab2.4a02a7106c608d82": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "81.note.51f1694f4d0380d4": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "82.action.-789c922c769fb323": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "82.vocab0.69034d0efadbe484": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "94.theme.-2ca3ca16d3d29e0b": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "95.vocab3.-71df564d735549ca": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "96.vocab1.-455ba026328e5fa9": {
+  "verdict": "supported",
+  "id": "M1"
+ }
+}

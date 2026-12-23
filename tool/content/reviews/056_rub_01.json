@@ -1,0 +1,1250 @@
+{
+ "1.theme.-16e510e05c968e54": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "1.note.1aeb766a589c5952": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "1.reflection.-5a93c2d36690e2f0": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "1.vocab1.-35da845b62a38a58": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "1.vocab2.-71c5c380d59edd8e": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "2.theme.-1031bf7bf02fcfc3": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "2.note.1226f1d3c081bbe2": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "2.similar.-6d27dfc8b23caa4b": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "2.vocab1.6453ab9cc5f64766": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "2.vocab2.-39711650c2279d2b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "3.theme.4988f05854f8356e": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "3.note.0e815c49db615a42": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "3.reflection.3fbb49c2be33ddb2": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "3.vocab0.10bf7080e99d81d1": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "3.vocab1.-37ec77b2c3326c5c": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "4.theme.680b9923af31fb88": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "4.similar.-7a1972749fbd146b": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "4.vocab1.-3d5cf168d862cd8f": {
+  "verdict": "partly",
+  "id": "B2",
+  "why": "The Arabic says \"shaken strongly\", the English only \"it is shaken\"; the word itself means moving (B2), and the strength belongs to the next words. EN: \"it is shaken\" AR: \"رجت: حركت\""
+ },
+ "5.theme.-f08980a1bc30545": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "5.note.-1ff6d76ea372cbd4": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "5.similar.-6e1abaffba33cba8": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "5.vocab0.13af2cc940265ded": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "6.theme.73a6b8f53884640d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "6.note.344c4705cb05e548": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "6.reflection.38f7f366d620f2bd": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "6.vocab1.74d35b761587b191": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "6.vocab2.74ec24b59bbd3bb4": {
+  "verdict": "supported",
+  "id": "T18"
+ },
+ "7.theme.5ff1f5d2c6207e61": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "7.similar.24952c5e882733fd": {
+  "verdict": "partly",
+  "id": "K3",
+  "why": "Ibn Kathir adds in K4 that this link holds on only one of two views about the one who wrongs himself; the card leaves that out, so a learner may take those three groups as simply the same three. EN: \"Ibn Kathir compares it with another verse that names three groups, and says this follows one of two views about the first of them: {{ayah:35:32:7-16}}.\" AR: \"يقارنها ابن كثير بآية أخرى فيها ثلاثة أصناف، ويذكر أن ذلك على أحد قولين في الصنف الأول منها: {{ayah:35:32:7-16}}.\" SRC: K3,K4"
+ },
+ "7.vocab1.7bcd743a34241f96": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "8.theme.-361a0d7b43a71620": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "8.note.506dbc073721e10e": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "8.vocab1.676b46e90295e3e7": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "9.theme.1f5bf35a01df3118": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "9.note.-313ae70e16223d51": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "9.vocab1.-78c54d70c26803ea": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "10.theme.4ba524c8ab00fd21": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "10.note.0d29a4baab37b035": {
+  "verdict": "supported",
+  "id": "B9"
+ },
+ "10.action.-2dc669a0834a443c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "10.similar.54e3381cc0dd61de": {
+  "verdict": "supported",
+  "id": "B9"
+ },
+ "10.vocab0.6bd22dec76dbf97c": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "11.theme.-70649543345c2286": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "11.note.72519ae2e4a8f956": {
+  "verdict": "partly",
+  "id": "K8",
+  "why": "K8 says all these views are correct, and the Arabic says so; the English weakens it to \"can all be correct\" and calls the views \"reports\". EN: \"Ibn Kathir holds that the views about who the foremost are are all correct, because the meaning is those who hurry to do good as they were commanded.\" AR: \"يرى ابن كثير أن الأقوال في بيان السابقين صحيحة كلها، لأن المراد بهم المبادرون إلى فعل الخيرات كما أمروا.\""
+ },
+ "11.prayer.4cbe8b8a80e861c0": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "11.vocab1.-19d6ab1bce916394": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "12.theme.386390bb35d56db6": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "12.note.4d1ca437265ed4c8": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "12.vocab1.-5365ed58dbe26f3f": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "12.vocab2.1c89ca261d2be4ef": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "13.theme.-1e1e43b5ae9659bb": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "13.action.316697eeca1bcc36": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "13.vocab0.109cfbf3a3a84ffc": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "14.theme.-661d1f16f8f2fbd8": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "14.reflection.05a56b3d2eb8804e": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "14.vocab2.-24c6f627a23e194": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "15.theme.555bd14e37f8f2b2": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "15.note.-1e058f50544ead65": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "15.vocab2.17ef5982310e5581": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "16.theme.6f5343d505eb7374": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "16.note.-8063c9647948b98": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "16.action.6284952bab6c4780": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "16.vocab0.1380e3d6d979c6fd": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "The English gives the basic meaning (reclining, leaning), but the Arabic only says sitting at ease and never says leaning. EN: \"reclining, leaning at ease\" AR: \"متكئين: مستندين في راحة واستقرار\""
+ },
+ "16.vocab2.-6831e6209575b58": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "17.theme.0842d958da2d4a7b": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "17.note.4705a1faaa2d6ee6": {
+  "verdict": "supported",
+  "id": "T6"
+ },
+ "17.vocab0.-310e44905eb9ebf1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "17.vocab3.-44225b892e6d6457": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "18.theme.3eee28abba3267d9": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "18.vocab0.3ac4b32656f3df87": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "18.vocab1.-455444342a5ddad": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "18.vocab4.35c4646ee42689df": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "19.theme.-34840aa2ce256762": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "19.note.0802fbde869e1cc1": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "19.reflection.2442ac60bdbdaa6c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "19.similar.-71ac000eb8909cce": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "19.vocab1.-7cf153d110a390ef": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "19.vocab4.31d157859d898625": {
+  "verdict": "partly",
+  "id": "T11",
+  "why": "The printed word has a kasra on the zay. T11 and B1 give that reading the meaning that their drink does not run out, and tie \"lose their minds\" to the reading with fatha, so the card puts the other reading's sense first. EN: \"here: run out of drink; also explained as lose their minds\" AR: \"ينزفون: ينفد شرابهم هنا، وقيل: تذهب عقولهم\" SRC: T11,K3"
+ },
+ "20.theme.5017f02fbcee93dd": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "20.action.-6473c50673f7f75": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "20.vocab2.65acbaef208ae96e": {
+  "verdict": "partly",
+  "id": "B1",
+  "why": "The Arabic adds \"what they desire\", which the English lacks and which goes beyond the printed word. EN: \"they choose\" AR: \"يتخيرون: يختارون\""
+ },
+ "21.theme.7278a9b5c39a386c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "21.vocab3.-79bae5276fe2a7a2": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "22.theme.-47a4f26bb6c96727": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "22.vocab1.68a64d3808a11a6a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "23.theme.-7858ac5280a8289f": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "23.vocab1.-75124fdafe898f47": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "23.vocab2.-79e5363273ac977f": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "24.theme.-ae2876c38d6caeb": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "24.reflection.-60eb4549968801fb": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "24.vocab0.-642aedcc3cc3f40": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "25.theme.7bd37053a7e6e100": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "25.action.-6d3a58aa1fe3b87b": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "25.similar.36629505bfb78232": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "25.vocab3.-58c1453dfa48bf67": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "25.vocab5.0853cf5bba550035": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "26.theme.-13d2eaa094f45c2c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "26.action.49926e12e2950e26": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "26.similar.-7b0fd73fbd8311dd": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "26.vocab1.3a8b19d44cf22919": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "26.vocab2.-819dbae9c4c00af": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "27.theme.-19a59c0a1f0cdff5": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "27.note.-78e1617bb80bc6d1": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "27.vocab1.-2530f96c2d77ccf9": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "28.theme.-eabc995a09ace7a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "28.note.42778721b6978a72": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "28.action.603fbf5370aeee42": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "28.similar.4548f415a2e40b9b": {
+  "verdict": "supported",
+  "id": "B6"
+ },
+ "28.vocab1.328936f56392db90": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "28.vocab2.72cfd831e537491e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "29.theme.-477457b5bf30bed8": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "29.vocab0.-5e4daa49206462c5": {
+  "verdict": "partly",
+  "id": "B2",
+  "why": "The English says \"a large shade tree\", the Arabic only a tree with shade; \"large\" is not in B1 or B2. The English also says trees where the Arabic says bananas. EN: \"here: and bananas; also explained as a tree with cool shade\" AR: \"وطلح: وموز هنا، وقيل: شجر له ظل بارد\""
+ },
+ "29.vocab1.-43c0360132eea4b2": {
+  "verdict": "supported",
+  "id": "T19"
+ },
+ "30.theme.-56f4e6b1e1cd656": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "30.action.-1c32d3602100ec29": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "30.vocab0.079db389a91200dd": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "30.vocab1.-110d21e7f71a288b": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "31.theme.5f4e94c441655f6c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "31.note.-43484cc1e423ff3f": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "31.vocab1.-6033a28eb20e720c": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "32.theme.78cfdc930eb121f3": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "32.similar.-4da90aec830d375": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "32.vocab1.-774b1c75e8dc136b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "33.theme.-5ea8133fe6e48ff3": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "33.note.-7ec65e2d2d3e066b": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "33.reflection.5721a03a2f8ac283": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "33.vocab1.5d747596de272a64": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "33.vocab3.-903ddc9d7f09bb1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "34.theme.-5e57b7f380f533cc": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "34.note.-3569c2b3f0e19dd": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "34.vocab0.64e497d284a147a9": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "34.vocab1.-e0f3708ecdee1e2": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "35.theme.-1ae5cb3644540a18": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "35.note.23022e8f3cea4c22": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "35.vocab1.-3de0edaf099c4d18": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "36.theme.-5610bd1c9d6d102c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "36.vocab1.32133e3c64fea242": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "37.theme.66ee4d8ba278a4e9": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "37.action.43d2689ab4ca1fc6": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "37.vocab0.-3a583e44b13feb18": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "37.vocab1.11774a26bba1ea6c": {
+  "verdict": "supported",
+  "id": "B7"
+ },
+ "38.theme.07528d35ddd7affd": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "38.vocab0.6c22d9f3471929bd": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "39.theme.-54d90fe351e1da60": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "39.vocab2.76746e2ffea26ae9": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "40.theme.595f416dcbb1f8c9": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "40.reflection.2597143baf76929a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "40.vocab0.-278b08ac0405bc2d": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "41.theme.-c795423fb0dc75f": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "41.vocab1.-22e8b45ad10ecee9": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "42.theme.46da6a2dcef95ffb": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "42.prayer.408114fab6e1f24f": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "42.vocab1.56ddd2d6ef09e3b5": {
+  "verdict": "partly",
+  "id": "B1",
+  "why": "Different strength: \"scorching\" in English, only \"hot\" in Arabic and in the cited sentences. EN: \"extremely hot wind\" AR: \"سموم: ريح شديدة الحرارة\" SRC: M1,B1"
+ },
+ "42.vocab2.-7cff12cb3fb67a4d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "43.theme.17b528145c34eb01": {
+  "verdict": "partly",
+  "id": "N2",
+  "why": "\"Thick\" is not in the passages; they and the Arabic speak of intense blackness. EN: \"Their shade is of intensely black smoke.\" AR: \"وظلهم من دخان شديد السواد.\""
+ },
+ "43.similar.-4bfc243b4977f982": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "43.vocab2.4a7672b58d19d081": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "44.theme.014a604bd51c3d27": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "44.note.-565985d24c4a8133": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "44.vocab1.-2f8fd80cf37dde67": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "44.vocab3.3434d318f3049853": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "45.theme.-57a7258d718ce40f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "45.note.4fff16dc7f54d17c": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "45.reflection.7b242896d2584a16": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "45.vocab4.5e985914b5f7a741": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "46.theme.1c1a20924976f652": {
+  "verdict": "supported",
+  "id": "T7"
+ },
+ "46.note.-560f3a4faa6dfefc": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "46.action.4b84211320088f79": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "46.vocab1.53d92befe1b3ec23": {
+  "verdict": "supported",
+  "id": "T6"
+ },
+ "46.vocab3.04a79f3fd523a852": {
+  "verdict": "supported",
+  "id": "T7"
+ },
+ "47.theme.50d1d37128c0284d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "47.vocab5.1e678f9cd31e3ba8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "47.vocab6.-75335610d427c4bd": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "47.vocab8.-769dd17c2243d4ad": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "48.theme.252d1dbeeae923d7": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "48.note.6d6f50dac3db9882": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "48.vocab1.7b318970cf95a963": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "49.theme.-17bb34b8cd31c846": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "49.action.22760759171b2c1c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "49.similar.-22e9a9acb0c0fbdc": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "49.vocab2.7a9f5ae123803da2": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "49.vocab3.4b782ed7dc68c960": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "50.theme.56bc817da8b6a416": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "50.note.-7ff950b32e8ce2db": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "50.action.-436a7c7040f87ba": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "50.vocab0.7d8a21a3f62ab121": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "50.vocab2.24bc6ef704820509": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "51.theme.48ac377694acf348": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "51.prayer.7e5b23afb90cccd2": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "51.vocab3.-257616c4c140d235": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "51.vocab4.6abf0ae4e69cd90c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "52.theme.121d593780c7685f": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "52.vocab0.2268b63582aba9c4": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The English has \"surely\", the Arabic gives a plain future without it. EN: \"will surely eat\" AR: \"لآكلون: سيأكلون حتما\""
+ },
+ "52.vocab4.-6add2fe823256f1e": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "53.theme.4793c8affcd95b98": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "53.vocab2.599acb2a9b0b80fb": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "54.theme.-129af93ad8502047": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "54.vocab0.31e178e31a0afede": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "54.vocab3.09e02e4181cabbf0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "55.theme.57e55607c3f91004": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "55.note.-5dce4da2f8af7261": {
+  "verdict": "supported",
+  "id": "B4"
+ },
+ "55.vocab2.-7de36e546292a50f": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "56.theme.-6ab1dc09132558b8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "56.note.533965b96c36ba14": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "56.similar.-1db4a1ff3ff4c36d": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "56.vocab1.45634dba96b1a263": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "56.vocab3.57c13477d7893f2d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "57.theme.40feeaa3bae390ce": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "57.note.2c9adcf6569588f6": {
+  "verdict": "partly",
+  "id": "K3",
+  "why": "The Arabic says Allah is \"more able\" to repeat creation than to begin it, which grades His power and could mislead. K3 only argues that the One able to begin is, all the more, able to repeat. EN: \"Ibn Kathir explains the argument: the One who was able to begin creation is, with all the more reason, able to bring it back.\" AR: \"يبين ابن كثير وجه الدليل: من قدر على بدء الخلق فهو قادر على إعادته من باب أولى.\""
+ },
+ "57.reflection.-8ef938feaf57c36": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "57.similar.-15848112c0643d20": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "57.vocab3.7c628b7ebbad6e95": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "58.theme.-2ae166357c909ae3": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "58.vocab0.-3ba8e6b4b362bab4": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "58.vocab2.-4f427573b7327b6e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "59.theme.-2416394d6388fa7c": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "59.note.-5ff7d261b38a681e": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "59.action.16f70b4d4fb4b192": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "59.vocab1.-5d5cba9f889d9854": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "59.vocab4.112aaab4670b31c5": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "60.theme.1777d54db69c9dd6": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The languages differ: the English limits it to \"not incapable of anything here\", the Arabic says without limit that He is not incapable. EN: \"Allah has decreed death among people. Each has a set time that does not come early or late, and Allah is not incapable.\" AR: \"قدر الله الموت بين الناس، فلكل واحد أجل لا يتقدم ولا يتأخر، والله ليس بعاجز.\""
+ },
+ "60.note.01ad9fce5cc68c89": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "60.reflection.0a880427d5c64201": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "60.vocab1.2a2606fbdf4d31de": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "60.vocab6.-418b190b44eb9a2c": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "61.theme.5281b22294963288": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "61.vocab2.01ab630a0caa2f08": {
+  "verdict": "partly",
+  "id": "K1",
+  "why": "The English gives two senses, change and replace; the Arabic gives only change. Replace rests on B1, which is not cited. EN: \"We change; also explained as We replace\" AR: \"نبدل: نغير، وقيل: نأتي ببدل\" SRC: K1,B1"
+ },
+ "61.vocab4.597757102e290f38": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "62.theme.330f7565165fbf6d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "62.note.5d9151d9c85010f4": {
+  "verdict": "supported",
+  "id": "T5"
+ },
+ "62.action.-570109e34d73e6c8": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "62.similar.-69add42da60d2523": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "62.vocab2.1ebac9d345b94977": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "62.vocab5.5632b5eef75866a9": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "63.theme.349a1bc5a5eb7b53": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "63.note.0329f09e89d95e5c": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "63.action.-242fb8170f7f6b65": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "63.vocab2.-7819293c7a546798": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "64.theme.66ffad0da92a4284": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "64.note.-6427d950cbceb0d0": {
+  "verdict": "supported",
+  "id": "S4"
+ },
+ "64.reflection.-7925047264330c50": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "64.vocab1.18a67610cdb7b318": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "64.vocab4.12df83b7ea0d34fa": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "65.theme.416c8488f150b248": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "65.note.-5d8186966a6f2f67": {
+  "verdict": "supported",
+  "id": "T6"
+ },
+ "65.similar.1c832f765140607a": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "65.vocab3.75d738ecd8a2f64b": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "65.vocab5.29ec4d2447ea86d8": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "66.theme.36f9c8ef5e239adb": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "66.note.442b86304d2909fc": {
+  "verdict": "supported",
+  "id": "T11"
+ },
+ "66.vocab1.37c8c8304b66d407": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The second sense differs: \"burdened with loss\" in English, \"losing our money\" in Arabic, and the cited M1 and B4 do not give it as a separate explanation; it is in B5. EN: \"here: punished; also explained as having lost our money\" AR: \"لمغرمون: لمعذبون هنا، وقيل: خسرنا أموالنا\" SRC: M1,B4,B5"
+ },
+ "67.theme.-206191c99e794cfe": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "67.note.-1ab31a71c844cc85": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "67.action.-6295d36bef6db7ae": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "67.vocab2.1b4b6a6c51abb0d7": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "68.theme.11a956668c84653e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "68.note.-7b4714eb29e4abae": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "68.action.-5384e3a841280414": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "68.vocab3.5c2f40242d8de70b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "69.theme.0458614cbbd959f5": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "69.note.31c5f2f877c9b0b5": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "69.reflection.-4e680da4aaa8a358": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "69.vocab3.55bb2eafc6d3281f": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "70.theme.0d10c4f5af82dd29": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "70.action.-378b857ab57691dc": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "70.similar.-62cee6b72ab45991": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "70.vocab3.370e785ed2ba4bd9": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "70.vocab5.341390d27248d9f0": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "71.theme.-5184ecc2b8bc6880": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "71.note.-7a8ff99b7bb25001": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "71.reflection.2d1d9d125d207cf5": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "71.vocab3.-19608c2baa1a2e6d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "72.theme.-124b4f2d7c453624": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "72.note.0e723fa2212d22a6": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "72.vocab1.-3b4eb8f18f3169af": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "72.vocab2.-12cbc5cc014785dd": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "73.theme.-3f740908c4c831a7": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "73.note.6b9da92575387a58": {
+  "verdict": "supported",
+  "id": "B5"
+ },
+ "73.action.-23458347f6a79949": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "73.vocab2.57f488f168072641": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "73.vocab3.341f89c1ad8bf875": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "73.vocab4.-36d902ba4888e91b": {
+  "verdict": "supported",
+  "id": "B6"
+ },
+ "74.theme.-27c5790045e26925": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "74.note.10921f7094aa4f74": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "74.prayer.1cd67191f287fe7e": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "74.vocab3.-2935182741bd1a8a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "4.vocab1.66a5e9c5accba79b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "7.similar.-6cee743a87088479": {
+  "verdict": "supported",
+  "id": "K4"
+ },
+ "11.note.-6a852a082e110400": {
+  "verdict": "supported",
+  "id": "K8"
+ },
+ "15.vocab1.2f86be7596705861": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "16.vocab0.3842c505038a516f": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "19.vocab4.0c7dcd6282333721": {
+  "verdict": "supported",
+  "id": "T11"
+ },
+ "20.vocab2.-706dd1f9f8baa454": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "29.vocab0.397978f6bd4ea4b7": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "42.vocab1.66a377d59f68f316": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "43.theme.-3c342f41e68a15f3": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "50.action.-27b7d3f9e142c94f": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "52.vocab0.-b66179c3a8d6194": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The Arabic gloss is third person (\"they will surely eat\"), but the cited sentence addresses \"you\" (إنكم), and the English names no person, so the two languages differ and the Arabic does not fit the word in its verse. EN: \"you will surely eat\" AR: \"لآكلون: ستأكلون حتما\""
+ },
+ "57.note.2c3f8e4382eea56d": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "60.theme.491e0a241caa8901": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "61.vocab2.-da9a2abd5ec71e0": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "65.theme.-2d453a32f1c02f1a": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "Astonishment is given as the settled meaning, but the passages report open disagreement (T3, T6, T10, T12; B2 to B5), and al-Sa'di (S1) explains it as regret. The crop part is supported. EN: \"Had Allah willed, He could have made that crop dry and broken, useless as food, and you would be left astonished at what struck it, or, in another explanation, regretting what you spent.\" AR: \"لو شاء الله لجعل ذلك الزرع حطاما لا ينتفع به في طعام، فتبقون متعجبين مما أصابه، وقيل: نادمين على ما أنفقتم.\" SRC: M1,T1,B3"
+ },
+ "65.vocab5.-3010d246e79a8c3f": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "66.vocab1.-35d1a14c5983ef1d": {
+  "verdict": "supported",
+  "id": "B5"
+ },
+ "67.action.-1d546331a7d613ce": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "74.vocab0.1db3d5fbbbf8725d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "52.vocab0.6989151d07711902": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "57.vocab2.-3efe4c3305f4be9": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "65.theme.-7e3ed369deba468e": {
+  "verdict": "supported",
+  "id": "M1"
+ }
+}
