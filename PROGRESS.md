@@ -1,6 +1,6 @@
 # Progress
 
-**Next action:** Phase 8 is paused by the user after surah 25: do not start surah 24 or below until they ask. When they do, carry on down to surah 2 (`dart run tool/content.dart next`, process in `tool/review/README.md`).
+**Next action:** surah 2 is done. The user now goes upwards from surah 2, one surah at a time: wait until they name the next one (3). `tool/content.dart next` still counts down from 24, so choose the units yourself (`3/rub_01` ...); process in `tool/review/README.md`.
 
 ## Phase 0: migrate
 - [x] 0.1 Audit of the web project
@@ -65,7 +65,8 @@ Per unit (`dart run tool/content.dart next`): write from passages, `check` clean
 - [x] 29, 28 (157 ayahs), reviewed, read whole, shipped in content pack 12
 - [x] 27, 26 (318 of 320 ayahs), reviewed, read whole, shipped in content pack 13. 27:42 and 26:198 show the general lesson: their theme was turned down three times and dropped
 - [x] 25 (77 ayahs), drafts from another model, reviewed again in full (84 of 479 fields corrected), shipped in content pack 14
-- [ ] 24 back to 2 (2848 ayahs), paused by the user
+- [x] 2 (284 of 286 ayahs), content pack 15. 107 of 1434 fields corrected after the first review, then rechecked; read whole once. 2:184 and 2:196 left out: their main text was turned down three times (conditions of long rulings)
+- [ ] 3 to 24 (2562 ayahs), one surah at a time when the user asks
 
 ## Reading with commentary
 - [x] Reader opens ayah by ayah with commentary, suggestions and word meanings; pages and scroll stay in the reading options

@@ -1,4 +1,5 @@
 import 'dart:convert';
+import 'dart:io';
 
 import 'package:bayan/data/backup.dart';
 import 'package:bayan/data/db.dart';
@@ -112,7 +113,15 @@ void main() {
   });
 
   testWidgets('an ayah without commentary says it is coming soon', (t) async {
-    await pumpLook(t, Look.light, () => const ReaderScreen(start: (surah: 2, ayah: 2)));
+    // the first ayah that has no shipped card at the moment
+    final shipped = {
+      for (final f in Directory('assets/commentary').listSync(recursive: true).whereType<File>().where((f) => RegExp(r'/\d{3}/rub_\d+\.json$').hasMatch(f.path)))
+        for (final Map<String, dynamic> j in [jsonDecode(f.readAsStringSync())])
+          for (final a in (j['ayahs'] as Map).keys) (surah: j['surah'] as int, ayah: int.parse(a as String)),
+    };
+    final open = [for (var s = 1; s <= 114; s++) for (var a = 1; a <= quran.surah(s).count; a++) if (!shipped.contains((surah: s, ayah: a))) (surah: s, ayah: a)];
+    if (open.isEmpty) return;
+    await pumpLook(t, Look.light, () => ReaderScreen(start: open.first));
     expect(find.text('Commentary for this ayah is coming soon.'), findsOneWidget);
     await t.pumpWidget(const SizedBox());
     await t.pump(const Duration(seconds: 1));
