@@ -1,0 +1,512 @@
+{
+ "1": {
+  "theme": {
+   "en": "Ha Mim are among the separate letters found at the opening of some surahs. Commentators differed about them. Some said that the knowledge of them belongs to Allah and did not explain them. Others explained them, one saying that they are names of the surahs.",
+   "ar": "حا ميم من الحروف المقطعة التي في أوائل بعض السور. وقد اختلف المفسرون فيها، فمنهم من رد علمها إلى الله ولم يفسرها، ومنهم من فسرها، كمن قال إنها أسماء السور.",
+   "src": [
+    "N1",
+    "K2",
+    "K3"
+   ]
+  }
+ },
+ "2": {
+  "theme": {
+   "en": "Ayn, Sin and Qaf are also separate letters, like those that open other surahs. The tafsirs speak about them at the beginning of Surah al-Baqarah.",
+   "ar": "عين وسين وقاف من الحروف المقطعة أيضا، كالتي افتتحت بها سور أخرى. وقد تكلم المفسرون عليها في بداية سورة البقرة.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi reports one explanation of why this opening is divided into two ayahs: the surah belongs with the others that begin with Ha Mim, so it follows their pattern.",
+   "ar": "ينقل البغوي تعليلا لانقسام هذه الفاتحة إلى آيتين: أن السورة من السور التي أوائلها حا ميم، فجرت مجرى نظائرها.",
+   "src": [
+    "B1",
+    "B2"
+   ]
+  }
+ },
+ "3": {
+  "theme": {
+   "en": "Just as Allah revealed this Quran to Muhammad, He sent revelation to the prophets before him. He is the Mighty in His retribution, the Wise in what He says and does.",
+   "ar": "كما أوحى الله هذا القرآن إلى محمد، أوحى إلى الأنبياء من قبله. وهو العزيز في انتقامه، الحكيم في أقواله وأفعاله.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains that Muhammad, peace be upon him, was not something new among the messengers. His way is the way of those before him, and what he brought resembles what they brought, because all of it is truth.",
+   "ar": "يبين السعدي أن محمدا صلى الله عليه وسلم ليس ببدع من الرسل، فطريقته طريقة من قبله، وما جاء به يشابه ما جاؤوا به، لأن الجميع حق.",
+   "src": [
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "What does it add to your reading that the Quran resembles what earlier prophets brought?",
+   "ar": "ماذا يضيف إلى قراءتك أن القرآن يشابه ما جاء به الأنبياء من قبل؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "He reveals, sends down to His prophets",
+    "ar": "يوحي: ينزل على أنبيائه",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "the Mighty, here in His retribution",
+    "ar": "العزيز: الغالب، والمراد هنا في انتقامه",
+    "src": [
+     "E4",
+     "N1"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "the Wise in His words and actions",
+    "ar": "الحكيم: ذو الحكمة في أقواله وأفعاله",
+    "src": [
+     "N1",
+     "K2"
+    ]
+   }
+  ]
+ },
+ "4": {
+  "theme": {
+   "en": "Everything in the heavens and the earth belongs to Allah alone. He created it, owns it and manages it. He is the Most High in His essence, His rank and His dominance, and the Magnificent, to whom greatness and majesty belong.",
+   "ar": "كل ما في السماوات والأرض لله وحده، خلقا وملكا وتدبيرا. وهو العلي بذاته وقدره وقهره، العظيم الذي له العظمة والكبرياء.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Tabari explains that Allah is high above everything and all things are beneath Him, because they are under His authority. His power runs over them and His will is carried out in them.",
+   "ar": "يوضح الطبري أن الله ذو علو على كل شيء، وأن الأشياء كلها دونه، لأنها في سلطانه، تجري عليها قدرته وتمضي فيها مشيئته.",
+   "src": [
+    "T2"
+   ]
+  },
+  "prayer": {
+   "en": "When you glorify your Lord the Magnificent in your bowing, call this verse to mind.",
+   "ar": "حين تسبح ربك العظيم في ركوعك، استحضر معنى هذه الآية.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 8,
+    "en": "the Most High, above everything",
+    "ar": "العلي: ذو العلو على كل شيء",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "the Magnificent, to whom greatness and majesty belong",
+    "ar": "العظيم: ذو العظمة والكبرياء",
+    "src": [
+     "N1",
+     "T2"
+    ]
+   }
+  ]
+ },
+ "5": {
+  "theme": {
+   "en": "The heavens nearly split apart from the majesty of Allah. The angels glorify their Lord with praise and ask Him to forgive the believers on earth. Allah is the Forgiving, the Merciful.",
+   "ar": "تكاد السماوات تتشقق من عظمة الله. والملائكة ينزهون ربهم حامدين له، ويسألونه المغفرة لأهل الإيمان في الأرض. والله هو الغفور الرحيم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "similar": {
+   "en": "Al-Baghawi gives another reason why the heavens nearly split: the idolaters' claim that Allah has taken a son. He compares it to a verse in Surah Maryam: {{ayah:19:90:0-3}}.",
+   "ar": "يذكر البغوي سببا آخر لتشقق السماوات: قول المشركين إن الله اتخذ ولدا. ويجعل نظيره في سورة مريم: {{ayah:19:90:0-3}}.",
+   "src": [
+    "B1"
+   ]
+  },
+  "action": {
+   "en": "Ask Allah to forgive a believer who comes to your mind now, and mention them by name.",
+   "ar": "استغفر الله لمؤمن يخطر ببالك الآن، واذكره باسمه.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "they split, crack apart",
+    "ar": "يتفطرن: يتشققن",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "they declare Him free of all that does not befit Him",
+    "ar": "يسبحون: ينزهون الله عما لا يليق به",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "and they ask for forgiveness",
+    "ar": "ويستغفرون: ويطلبون المغفرة",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "6": {
+  "theme": {
+   "en": "Some people take others besides Allah as protectors and worship them. Allah records their deeds and will repay them for them. The Messenger is not charged with keeping account of their deeds. His task is to convey the message.",
+   "ar": "من الناس من اتخذ غير الله أولياء يعبدونهم. والله يحفظ عليهم أعمالهم وسيجازيهم بها. وليس الرسول موكلا بحفظ أعمالهم، وإنما عليه البلاغ.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains that they gave these others worship and obedience, as Allah is worshipped and obeyed, though they are not protectors in reality.",
+   "ar": "يوضح السعدي أنهم صرفوا لهؤلاء العبادة والطاعة كما يعبد الله ويطاع، مع أنهم ليسوا أولياء على الحقيقة.",
+   "src": [
+    "S1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "protectors, those they turn to and worship",
+    "ar": "أولياء: من يوالونهم ويعبدونهم",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "watching over, here recording their deeds",
+    "ar": "حفيظ: رقيب، والمراد هنا أنه يحصي أعمالهم",
+    "src": [
+     "S2",
+     "K1"
+    ]
+   },
+   {
+    "w": 11,
+    "en": "one placed in charge",
+    "ar": "بوكيل: بمن فوض إليه أمرهم",
+    "src": [
+     "N1",
+     "B1",
+     "E3"
+    ]
+   }
+  ]
+ },
+ "7": {
+  "theme": {
+   "en": "Allah revealed an Arabic Quran to the Prophet to warn Makkah and those around it, and to warn of the Day of Gathering, about which there is no doubt. People will then be two groups: the believers in Paradise and the disbelievers in the Fire.",
+   "ar": "أوحى الله إلى النبي قرآنا عربيا لينذر مكة ومن حولها، وينذر بيوم القيامة الذي يجمع فيه الناس، ولا شك في وقوعه. والناس فيه فريقان: المؤمنون في الجنة، والكفار في النار.",
+   "src": [
+    "M1",
+    "N1",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "Al-Tabari explains that it came in Arabic because the people the Prophet was sent to were Arabs, so that they would understand it. Al-Sa'di adds that the warning then spreads to all people.",
+   "ar": "يوضح الطبري أنه نزل بلسان العرب لأن من أرسل إليهم النبي قوم عرب، ليفهموا ما فيه. ويضيف السعدي أن هذا الإنذار يسري بعد ذلك إلى سائر الخلق.",
+   "src": [
+    "T1",
+    "S1"
+   ]
+  },
+  "action": {
+   "en": "Read the meaning of one short verse in a tafsir you trust, then share it with a child or a friend in simple words.",
+   "ar": "اقرأ معنى آية قصيرة في تفسير تثق به، ثم انقله إلى طفل أو صديق بكلمات بسيطة.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 12,
+    "en": "the gathering, here of the first and last people",
+    "ar": "الجمع: الحشد، والمراد هنا جمع الأولين والآخرين",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 14,
+    "en": "doubt",
+    "ar": "ريب: شك",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 21,
+    "en": "the blazing Fire",
+    "ar": "السعير: النار المستعرة",
+    "src": [
+     "N2",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "8": {
+  "theme": {
+   "en": "Had Allah willed, He would have made all people one community upon guidance. But in His wisdom He admits whom He wills into His mercy. Those who wrong themselves by disbelief and sins have no protector and no helper to save them from Allah's punishment.",
+   "ar": "لو شاء الله لجعل الناس كلهم جماعة واحدة على الهدى، ولكنه بحكمته يدخل في رحمته من يشاء. والظالمون لأنفسهم بالكفر والمعاصي ليس لهم ولي يتولاهم، ولا نصير ينقذهم من عذاب الله.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Tabari explains that Allah brings a person into His mercy by helping him to enter the religion that He sent Muhammad with, peace be upon him.",
+   "ar": "يوضح الطبري أن الله يدخل العبد في رحمته بتوفيقه للدخول في الدين الذي بعث به محمدا صلى الله عليه وسلم.",
+   "src": [
+    "T4"
+   ]
+  },
+  "similar": {
+   "en": "Al-Baghawi reports that Muqatil compared this to the words {{ayah:6:35:18-23}}.",
+   "ar": "ينقل البغوي أن مقاتلا جعل هذا كقوله تعالى: {{ayah:6:35:18-23}}.",
+   "src": [
+    "B2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "a community, here of one religion",
+    "ar": "أمة: جماعة، والمراد هنا على دين واحد",
+    "src": [
+     "T2",
+     "B1"
+    ]
+   },
+   {
+    "w": 18,
+    "en": "a helper, here one who saves from punishment",
+    "ar": "نصير: معين، والمراد هنا من ينقذ من العذاب",
+    "src": [
+     "M1",
+     "N2"
+    ]
+   }
+  ]
+ },
+ "9": {
+  "theme": {
+   "en": "The idolaters took protectors besides Allah, but Allah alone is the true Protector. He gives life to the dead when He raises them for the reckoning, and nothing is beyond His power.",
+   "ar": "اتخذ المشركون أولياء من دون الله، والله وحده هو الولي الحق. وهو يحيي الموتى حين يبعثهم للحساب، ولا يعجزه شيء.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains that a servant takes Allah as his Protector through worship and obedience. And Allah takes care of the believers by bringing them out of darkness into light and helping them in all their affairs.",
+   "ar": "يوضح السعدي أن العبد يتولى الله بالعبادة والطاعة، وأن الله يتولى المؤمنين بإخراجهم من الظلمات إلى النور وإعانتهم في جميع أمورهم.",
+   "src": [
+    "S1",
+    "N1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 7,
+    "en": "the Protector, who manages His servants' affairs and helps the believers",
+    "ar": "الولي: من يتولى عباده بتدبيره ويعين المؤمنين",
+    "src": [
+     "N1",
+     "S1"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "He gives life",
+    "ar": "يحيي: يهب الحياة",
+    "src": [
+     "M1",
+     "T3"
+    ]
+   },
+   {
+    "w": 15,
+    "en": "able, whom nothing can defeat",
+    "ar": "قدير: لا يعجزه شيء",
+    "src": [
+     "M1",
+     "T4"
+    ]
+   }
+  ]
+ },
+ "10": {
+  "theme": {
+   "en": "Whatever you differ about in your religion, the judgement belongs to Allah, and is sought in His Book and the Sunnah of His Messenger. The Prophet is told to say that this is Allah, his Lord, on whom he relies and to whom he turns back.",
+   "ar": "ما اختلفتم فيه من أمور دينكم فالحكم فيه لله، ويرجع فيه إلى كتابه وسنة رسوله. ويؤمر النبي أن يقول إن هذا هو الله ربه، عليه يعتمد وإليه يرجع.",
+   "src": [
+    "M1",
+    "N1",
+    "T7"
+   ]
+  },
+  "similar": {
+   "en": "Al-Sa'di notes that relying on Allah and turning to Him are often mentioned together in the Quran, as in {{ayah:1:5:0-3}}. A servant's perfection comes from both together, and is missed if either is missing.",
+   "ar": "يلاحظ السعدي أن القرآن كثيرا ما يذكر التوكل على الله والإنابة إليه معا، كقوله تعالى: {{ayah:1:5:0-3}}. وباجتماعهما يحصل كمال العبد، ويفوته بفوات أحدهما.",
+   "src": [
+    "S4"
+   ]
+  },
+  "action": {
+   "en": "When a talk about a religious matter turns into a dispute, look up together what a trusted source says.",
+   "ar": "إذا تحول حديث في مسألة دينية إلى خلاف، فارجعوا معا إلى مصدر موثوق.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "you differed, disagreed",
+    "ar": "اختلفتم: تنازعتم ولم تتفقوا",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 12,
+    "en": "I rely, place my trust",
+    "ar": "توكلت: اعتمدت واثقا",
+    "src": [
+     "M1",
+     "S4"
+    ]
+   },
+   {
+    "w": 14,
+    "en": "I turn back",
+    "ar": "أنيب: أرجع",
+    "src": [
+     "M1",
+     "N2"
+    ]
+   }
+  ]
+ },
+ "11": {
+  "theme": {
+   "en": "Allah created the heavens and the earth. He made for you spouses of your own kind, and made the cattle male and female, so that you and your herds multiply. Nothing is like Him, and He is the All-Hearing, the All-Seeing.",
+   "ar": "الله خالق السماوات والأرض. جعل لكم أزواجا من جنسكم، وجعل الأنعام ذكورا وإناثا، فتتكاثرون وتتكاثر مواشيكم. لا يماثله شيء، وهو السميع البصير.",
+   "src": [
+    "N1",
+    "K1",
+    "S2"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di and al-Muyassar explain that nothing Allah created resembles Him, not in His essence, nor in His names, nor in His attributes, nor in His actions. All His names are most beautiful, and His attributes are attributes of perfection and greatness.",
+   "ar": "يوضح السعدي والتفسير الميسر أنه لا يشبه الله شيء من مخلوقاته، لا في ذاته ولا في أسمائه ولا في صفاته ولا في أفعاله. فأسماؤه كلها حسنى، وصفاته صفات كمال وعظمة.",
+   "src": [
+    "S3",
+    "N1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "the Creator, who began it without an earlier model",
+    "ar": "فاطر: خالق على غير مثال سابق",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 11,
+    "en": "He multiplies you; also explained as He creates you",
+    "ar": "يذرؤكم: يكثركم، وقيل يخلقكم",
+    "src": [
+     "N1",
+     "S2",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "12": {
+  "theme": {
+   "en": "To Allah alone belong the keys to the treasures of the heavens and the earth. He widens provision for whom He wills and narrows it for whom He wills. He knows everything, and nothing that is good for His servants is hidden from Him.",
+   "ar": "لله وحده مفاتيح خزائن السماوات والأرض. يوسع الرزق لمن يشاء ويضيقه على من يشاء. وهو عليم بكل شيء، لا يخفى عليه شيء مما فيه مصالح عباده.",
+   "src": [
+    "M1",
+    "M2",
+    "M3"
+   ]
+  },
+  "note": {
+   "en": "Al-Mukhtasar explains both as a test: plenty, to see whether a person gives thanks, and scarcity, to see whether he is patient. Al-Sa'di adds that all of this follows Allah's knowledge and wisdom.",
+   "ar": "يبين المختصر أن كليهما ابتلاء: السعة ليظهر أيشكر العبد، والضيق ليظهر أيصبر. ويضيف السعدي أن كل هذا تابع لعلم الله وحكمته.",
+   "src": [
+    "M1",
+    "M2",
+    "S2"
+   ]
+  },
+  "action": {
+   "en": "Make duaa for someone who is struggling to earn a living, that Allah may open a door for them.",
+   "ar": "ادع لشخص يتعب في طلب رزقه أن يفتح الله له بابا.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "keys",
+    "ar": "مقاليد: مفاتيح",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "He widens, gives plentifully",
+    "ar": "يبسط: يوسع",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "and He narrows",
+    "ar": "ويقدر: ويضيق",
+    "src": [
+     "M2",
+     "S2"
+    ]
+   }
+  ]
+ }
+}
