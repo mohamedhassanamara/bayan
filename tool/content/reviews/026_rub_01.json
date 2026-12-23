@@ -1,0 +1,1163 @@
+{
+ "1.theme.5d5e80486a8c0c65": {
+  "verdict": "supported",
+  "id": "K5"
+ },
+ "1.note.021a64667aead4d0": {
+  "verdict": "supported",
+  "id": "B7"
+ },
+ "1.vocab0.171a96289343f170": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "2.theme.3f2b53bdd0302cd5": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "2.note.-78c4c3dee63c4ce9": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "2.reflection.43e8a3cde7760cb0": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "2.vocab1.46f121f179281a46": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "2.vocab3.55be68c07c5dc01e": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "3.theme.16c5185d8f640a53": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "3.note.-1b26cd6522673d4a": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "3.reflection.-57e1a3f30b93b734": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "3.similar.-f7a965b23d180b5": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "3.vocab1.-394120c22e91428b": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "3.vocab5.77379737515b2b14": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "4.theme.-689fa66bab4a25fd": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "4.similar.-496fc77513fe8ea0": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "4.vocab6.2acc3052bd6382fa": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "4.vocab8.35128b98cd2f5d91": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "4.vocab10.-6a87fc3cfdee2f68": {
+  "verdict": "supported",
+  "id": "T7"
+ },
+ "5.theme.24a7ba4d489d78e5": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "5.note.7489fb44b9aeb01c": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "5.action.-1fee4af9f4eec12a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "5.vocab3.-39f09d8c3d30e63": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "5.vocab6.62086f3364c96104": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "5.vocab10.06abba0859660590": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "6.theme.738fb9cc3c82d3a9": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "6.note.-5510b4ed177d8035": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "6.vocab3.4632468479d8ca3f": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "6.vocab7.6559816c54cca40c": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "7.theme.216ff10c2ac2a4cb": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The Arabic says they persist \"in their disbelief\"; the English leaves out what they persist in. EN: \"Do the deniers persist in their disbelief, and have they not looked at the earth? Allah has made every kind of plant grow in it, beautiful and useful, and only the Lord of the worlds can do that.\" AR: \"أيصر المكذبون على كفرهم ولم ينظروا إلى الأرض؟ فقد أنبت الله فيها من أصناف النبات كل حسن نافع، ولا يقدر على ذلك إلا رب العالمين.\""
+ },
+ "7.note.-128280f76f8759dc": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "7.vocab5.70b5540cec422931": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "7.vocab9.-7e549d69643d5f37": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "7.vocab10.-56332aae587e8d60": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "The Arabic gives only the sense meant here, without the basic meaning; the English gives both. EN: \"good and generous in yield; here, beautiful and useful\" AR: \"كريم: طيب كثير الخير، والمراد هنا حسن المنظر كثير النفع\""
+ },
+ "8.theme.-5abb2c7df5cd592": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "8.similar.-22ddbd7c5c103cbd": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "8.vocab3.-26061c2bbd1aabeb": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "8.vocab6.-542bcbb3680fb838": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "9.theme.159602f7ee00e88b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "9.note.48376bfff972df66": {
+  "verdict": "partly",
+  "id": "K1",
+  "why": "Softened: K1 goes on to say that He then seizes the disobedient with might, and the card stops at the delay. The Arabic \"يفسرها\" also has no clear owner. EN: \"Ibn Kathir explains the name the Merciful: He does not hurry to punish those who disobey Him but gives them time, and then He seizes them with might. Sa'id ibn Jubayr explains it as merciful to whoever repents and turns back to Him.\" AR: \"يفسر ابن كثير اسم الرحيم بأن الله لا يعجل بعقوبة من عصاه، بل يمهله، ثم يأخذه أخذ قوي مقتدر. ويفسره سعيد بن جبير بأنه رحيم بمن تاب إليه ورجع.\""
+ },
+ "9.reflection.3459ab485802a335": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "9.vocab3.-614bdf4b07335595": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "9.vocab4.-e7b386d8454423f": {
+  "verdict": "supported",
+  "id": "N3"
+ },
+ "10.theme.3563e7cd93ffdbe8": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "10.note.-7d87e3a4c164429": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "10.vocab1.2b697258162606e9": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The Arabic adds \"with an audible voice\", a statement about Allah's call that is not in M1 or N1 and not in the English. EN: \"He called\" AR: \"نادى: دعا\""
+ },
+ "10.vocab5.-34bb53e921ac279e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "10.vocab7.1974afc684aff99a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "11.theme.600049fced6fda48": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "11.note.-240f965ec60130f4": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "11.vocab0.3eb992bcea244907": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "11.vocab3.-58e437b462629203": {
+  "verdict": "partly",
+  "id": "T5",
+  "why": "English says they fear Allah, Arabic says they fear His punishment; N1 and T5 speak of the punishment. EN: \"they fear and guard against Allah's punishment\" AR: \"يتقون: يخافون عقاب الله ويحذرونه\""
+ },
+ "12.theme.-1ad0d180ef39eaa0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "12.note.-4d9117ae75058260": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "12.vocab3.-7816c27fb24a51dc": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "12.vocab5.34a8ce2a6c5e63e7": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "13.theme.7960f545bb3c82e3": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "13.note.-105e9e0652031cd1": {
+  "verdict": "supported",
+  "id": "S5"
+ },
+ "13.action.-2bfc73da8cadf9a1": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "13.similar.026d10f879404686": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "13.vocab0.0cd243b0b2bdc707": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "13.vocab3.39d073d1bbb7e58b": {
+  "verdict": "supported",
+  "id": "T5"
+ },
+ "13.vocab4.-60a5855d0266bff9": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "14.theme.0cfa4cd932335e74": {
+  "verdict": "partly",
+  "id": "B1",
+  "why": "Unvowelled \"يدعون عليه\" also reads as \"they pray against him\". EN: \"Musa says that Pharaoh's people hold a charge against him, because he had killed a man of theirs, a Copt. He fears that they may kill him for it.\" AR: \"يذكر موسى أن لقوم فرعون دعوى عليه، لأنه قتل رجلا منهم هو القبطي، ويخشى أن يقتلوه به.\""
+ },
+ "14.note.3d0d91d5ccf277ee": {
+  "verdict": "partly",
+  "id": "K1",
+  "why": "K1 and the Arabic say the killing of the man; the English softens it to his death. EN: \"Ibn Kathir recalls that the killing of this man was the reason Musa had left Egypt.\" AR: \"يذكر ابن كثير أن قتل هذا الرجل كان سبب خروج موسى من بلاد مصر.\""
+ },
+ "14.vocab2.-74893c88bd47692b": {
+  "verdict": "partly",
+  "id": "B1",
+  "why": "Unvowelled \"يدعونه عليه\" reads two ways (they call him / they claim it). EN: \"an offence; here, one they charge him with\" AR: \"ذنب: إثم، والمراد هنا دعوى ذنب ينسبونه إليه\""
+ },
+ "14.vocab5.-18d11e6ed869ac5d": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "15.theme.417dcd80b5b1039b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "15.reflection.5a288176adcc499d": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "15.similar.526a04d345267b67": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "15.vocab1.513b06b42077a3e2": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "15.vocab3.6e6c60df9df74dd4": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "15.vocab6.-4457e09ca62d30f": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "16.theme.2fcc2fbbb49a27db": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "16.note.-2d0e908f7aa9fc43": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "16.similar.-3e2bd22a2064b3c6": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "16.vocab0.-6018ef57ca8884d3": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "16.vocab6.753f2ffad4ebb1c1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "17.theme.-20916b578fcdabc4": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "17.note.746a51e8bc91b3cc": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "17.vocab1.1c0e213ca0cfb0d2": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "17.vocab2.787a141c2bc72b62": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "18.theme.-5f79d7c29943bbe0": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "The narrator himself calls Pharaoh's acts favours, though this is Pharaoh's boast (N1). The Arabic \"ألم تترب\" also drops Pharaoh as the one who raised him, unlike the English. EN: \"Pharaoh answered Musa by boasting of what he counted as his own favour: did we not raise you among us as a child, and did you not stay with us for years of your life?\" AR: \"رد فرعون على موسى متباهيا بما عده فضلا منه: ألم نرعك عندنا وأنت صغير، ومكثت بيننا سنوات من حياتك؟\""
+ },
+ "18.note.-55efe6b70d6b5118": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "18.vocab2.126e9a1e0337bca2": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "Unvowelled \"نقم على\" also reads as \"he resented\". EN: \"we raise you, bring you up\" AR: \"نربك: نرعاك وننشئك منذ صغرك\""
+ },
+ "18.vocab5.-1e3cd85544660510": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "19.theme.6dd501b241826e20": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "19.note.02777bcbda62903a": {
+  "verdict": "partly",
+  "id": "B1",
+  "why": "\"Their religion\" / \"دينهم\" points to al-Hasan and al-Suddi, the last people named. B1 means the religion of Pharaoh and his people. EN: \"Al-Baghawi says most commentators understand Pharaoh to mean ingratitude for being raised by him. Al-Hasan and al-Suddi understood Pharaoh to claim that Musa had once followed the religion of Pharaoh's people.\" AR: \"يذكر البغوي أن أكثر المفسرين على أن فرعون أراد جحود نعمة التربية. وقال الحسن والسدي إن فرعون زعم أن موسى كان من قبل على دين قوم فرعون.\""
+ },
+ "19.vocab1.79c74fd31b21b370": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "19.vocab6.-13b8e9b6229c8197": {
+  "verdict": "partly",
+  "id": "B2",
+  "why": "The basic meaning of the word is missing in both languages, and the disputed sense is given without saying whose it is (B1, B2). EN: \"disbelievers, or deniers; here, for most commentators, those who deny a favour\" AR: \"الكافرين: غير المؤمنين أو الجاحدين، وعند أكثر المفسرين المراد هنا الجاحدون للنعمة\" SRC: B1,B2"
+ },
+ "20.theme.-7f7bc896e82cf41c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "20.note.-2095045752c8b194": {
+  "verdict": "partly",
+  "id": "B1",
+  "why": "The English opens with \"The word can mean those astray\", which the Arabic does not say, and speaks of a \"blow\" that B1 does not mention. EN: \"Several explanations are given for the word \"al-dallin\" here: that no revelation had yet reached him, that he did not know his act would lead to the man's death, that he missed what was right without intending it, or that he made a mistake.\" AR: \"لكلمة \"الضالين\" هنا أكثر من تفسير: أن الوحي لم يكن قد جاء موسى، أو أنه كان يجهل أن فعله يؤدي إلى موت الرجل، أو أنه أخطأ طريق الصواب من غير تعمد، أو أنه من المخطئين.\""
+ },
+ "20.vocab1.-6f7fcc313625a5f1": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "20.vocab2.209745d47a1a1005": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "20.vocab5.-70f5bf3c126afcc0": {
+  "verdict": "partly",
+  "id": "B1",
+  "why": "The English gives the basic meaning first; the Arabic leaves it out. EN: \"those who lost the way; here explained as those who did not know\" AR: \"الضالين: الذين ضلوا الطريق، وفسرت هنا بالجاهلين، أي من لم يكن عندهم علم\" SRC: B1,K2,T4"
+ },
+ "21.theme.0e41285daae02744": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "21.note.325a10b5a98ca43f": {
+  "verdict": "partly",
+  "id": "S2",
+  "why": "S2 says no one is barred from Allah's grace. The card says something else: that no one can hold it back from the person He gives it to. EN: \"Al-Sa'di explains that this answers Pharaoh's objection, which treated the killing as a bar to being a messenger. Musa had not intended to kill, and no one is barred from the grace of Allah.\" AR: \"يوضح السعدي أن في هذا ردا على اعتراض فرعون، إذ جعل ما جرى من القتل مانعا من الرسالة. فموسى لم يقصد القتل، وفضل الله غير ممنوع عن أحد.\""
+ },
+ "21.vocab0.508cd8257b443c09": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "21.vocab4.-2113b86c086aab0": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "21.vocab7.3f4a164bf11ac46d": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "22.theme.-565ebbd2cc5008fb": {
+  "verdict": "partly",
+  "id": "N2",
+  "why": "The narrator calls it a favour as a settled fact, while N2 says Pharaoh counts it one and B1 reports a dispute. \"بيته\" also has no clear owner. EN: \"Pharaoh saw his raising of Musa in his house as a favour from him. Musa answered by pointing to what Pharaoh had done to the Children of Israel, whom he had made slaves.\" AR: \"كان فرعون يرى أن تربيته لموسى في بيته نعمة منه عليه. فرد موسى بذكر ما فعله فرعون ببني إسرائيل، إذ جعلهم عبيدا.\""
+ },
+ "22.note.7df9684c70c07807": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "22.action.47b9e960ad95a986": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "22.vocab1.069c825af799c2ac": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "22.vocab2.5be20b81d538ff0e": {
+  "verdict": "supported",
+  "id": "B12"
+ },
+ "22.vocab5.1428db29464d65a8": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "23.theme.-7de9a937f0c22ba9": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "23.note.48b5a1efb582d9ad": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "23.similar.13be882340ca435b": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "23.vocab3.-2bc4d36449331c4f": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The Arabic \"Creator, Owner, Director\" is not in M1 or K1 as the meaning of the word, and the English has only \"the Lord\". EN: \"the Lord, the God who made all things\" AR: \"رب: الإله الذي خلق كل شيء\""
+ },
+ "23.vocab4.3ba4070ac3dfe02f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "24.theme.-5ec63b24c6ba3f24": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "24.note.-526fbf76f487b4c6": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "24.action.-6fd2bcb3aee03b67": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "24.vocab1.-7c068eaded1f2f5d": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "24.vocab8.2e3756393c339897": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "25.theme.11d53381c0f44d03": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "25.note.03179501271d917f": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "25.vocab2.15959de789fe226f": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The printed word means only \"around him\"; \"those\" belongs to the word before it. EN: \"around him\" AR: \"حوله: قريبا منه من كل جهة\""
+ },
+ "25.vocab4.-4b4e49ff97c061bc": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "26.theme.-2b67ef3dcfd2db5e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "26.note.-54b2aebc0281e427": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "26.action.6016e5b45f8a7cdc": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "26.vocab3.-617deb41d16a2666": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "26.vocab4.0ca92c88be0eb801": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "27.theme.-7cf4eca6a80c7f53": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "27.note.2e273deff25a0734": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "27.vocab2.-43b748f87edf64c5": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "27.vocab6.-252a3b341278f692": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "28.theme.591b07b6ee60adf7": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "28.note.-53349d68be4e10d8": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "28.prayer.7efe6f96b1c0250f": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "28.similar.-90523828260391f": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "28.vocab2.679b828c3cfe9a1f": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "28.vocab3.7b3c202da23db1b4": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "28.vocab8.-5654ebc090d83cb2": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "29.theme.665cdf5e5392f06f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "29.note.507d6f67e4a92e44": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "29.vocab2.-2daca13f9795b3fb": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "29.vocab3.-4eee38f490f6aa34": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "29.vocab7.7c4283f352d343fd": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "30.theme.-7514a4e96d718a4a": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "30.note.0bbd00ac723b4f0b": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "30.reflection.-6e65f9efb6946897": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "30.vocab3.-3036f554640e54cc": {
+  "verdict": "partly",
+  "id": "K2",
+  "why": "The Arabic leaves out the basic meaning \"a thing\", which the English gives. EN: \"with a thing; here, a proof\" AR: \"بشيء: بأمر ما، والمراد هنا حجة وبرهان\""
+ },
+ "30.vocab4.4d123ee23ac62f1e": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "31.theme.088224a5ab05f010": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "31.note.2820e4e0e0994d4f": {
+  "verdict": "partly",
+  "id": "B1",
+  "why": "The English \"he meant\" has no owner and could be read as Musa; the Arabic names Pharaoh. EN: \"Al-Baghawi and al-Tabari explain that Pharaoh meant: in that case we will not put you in prison.\" AR: \"يوضح البغوي والطبري أن مراد فرعون: فإننا لن نسجنك حينئذ.\""
+ },
+ "31.vocab1.-71b6b486fdecef11": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "31.vocab6.-3313d3f0ffb98ee5": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "32.theme.-43b687f461c9c181": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "32.note.-46f9b16a2b56c271": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "32.vocab1.1fc9b4d70ac6310e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "32.vocab4.-3c2abb26232564b": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "32.vocab5.2cc42c01925ca946": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "33.theme.-5d08e2ebb33f3b55": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "33.note.-14e7e01d9147148f": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "33.vocab0.5518f4406173f843": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "33.vocab4.-15d66c7a3ba10d44": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "33.vocab5.-3b44d33660e78ccc": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "34.theme.02dc7c1394ee19d2": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "34.note.-10a3d6619ee30471": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "34.vocab1.2a3605c674268e8c": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "34.vocab5.-477daf927e448c6f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "34.vocab6.-a4b179c2e37f5de": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "35.theme.-2885450beef3fbc3": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The English \"told\" is weaker than the Arabic \"زعم\", and \"by his magic\" then reads as a fact about Musa. EN: \"Pharaoh claimed to his nobles that Musa wanted to use magic to drive them out of their land, and asked them: what do you advise me to do about him?\" AR: \"زعم فرعون لأشراف قومه أن موسى يريد إخراجهم من بلادهم بالسحر، وسألهم: بماذا تشيرون علي في شأنه؟\""
+ },
+ "35.note.01d8fb4bb74627d7": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "35.vocab2.-5aada094f61e2da8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "35.vocab5.6362614da0a442cb": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The Arabic says this is what Pharaoh ascribes to him; the English gives it as plain fact. EN: \"by his magic; this is what Pharaoh claims about Musa\" AR: \"بسحره: بالسحر الذي ينسبه فرعون إلى موسى\""
+ },
+ "35.vocab7.-478c7e73a5a100de": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "The basic meaning of the word, to command, is missing in both languages. EN: \"you command; here, you advise\" AR: \"تأمرون: تطلبون الفعل، والمراد هنا تشيرون\""
+ },
+ "36.theme.-7744aa355dfa5bd7": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "36.note.0ed96b19d86853e4": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "36.vocab1.3d487f6eca183ce5": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "36.vocab5.663be4fed4e1032c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "36.vocab6.0eacc2b968ade11d": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "37.theme.-15ce712260ec5ee8": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "Unvowelled \"سيحضر لك هؤلاء الرجال\" first reads as \"these men will be present\", which makes the men the magicians. EN: \"Pharaoh's nobles continue: these men will bring you every magician who is skilled in magic and knows it best.\" AR: \"يتابع أشراف قوم فرعون: سيأتيك هؤلاء الرجال بكل من أتقن السحر وتفوق في معرفته.\""
+ },
+ "37.note.-91476d78d3818c6": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "37.vocab0.-27b7cdd989e4c1c0": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "The Arabic says they come to you, the English says they bring to you. The bringing comes from the next word. EN: \"they come to you; here, with the magicians\" AR: \"يأتوك: يجيئوا إليك، والمراد هنا ومعهم السحرة\""
+ },
+ "37.vocab2.1f64e8c758d7d0c4": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "38.theme.-21c96871d9c8ac9f": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "38.note.-1e8faa28ff309953": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "38.vocab1.-2fb2ff3b05c42627": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "38.vocab2.-60b6840d8628e768": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "38.vocab4.327b31150d1669f3": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "39.theme.35ffa9cf5e518b0a": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "39.note.5456b3fb50c46479": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "39.vocab1.6aa613ec5a577ee5": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "39.vocab4.-314dda7b2b165600": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "40.theme.29959378221f3cd4": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "40.note.232f843978f217c6": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "40.vocab1.0-9a56a2c287fca2": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The Arabic adds \"them\" and \"their religion\", which are not in the printed word or the English. EN: \"we follow\" AR: \"نتبع: نسير وراء غيرنا ونقتدي به\""
+ },
+ "40.vocab6.402d9f9cf5a2762c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "41.theme.-7725caec5e937621": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "41.vocab7.4e109d1284d2775d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "41.vocab11.-7c6c661644e41f45": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "42.theme.-126f1dd238f62fb1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "42.note.32c98a1421b7f450": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "In the English \"he\" points to al-Sa'di and \"them both\" reads as two people; the Arabic names Pharaoh. EN: \"Al-Sa'di explains why Pharaoh promised the magicians both a reward and a place near him: so that they would be more eager and do all they could to oppose what Musa had brought.\" AR: \"يبين السعدي لماذا وعد فرعون السحرة بالأجر وبالقرب منه: ليزداد نشاطهم ويبذلوا كل ما يقدرون عليه في معارضة ما جاء به موسى.\""
+ },
+ "42.vocab5.2fb9e90a6205caf9": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "43.theme.-1405291d6f266971": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "43.note.-38da8cab373b67d0": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "43.action.3f487aaf89c1b5c2": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "43.vocab3.-155a4d6cf218fd49": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "44.theme.39cb64d4bc127cd0": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "The oath is given as settled although S2 also allows a plea for help. \"They swore\" / \"وأقسموا\" can also be read of the people, the last group named. EN: \"The magicians threw down their ropes and staffs, and it seemed to the people that they were moving snakes. The magicians said that, by the might of Pharaoh, they would surely win.\" AR: \"رمى السحرة حبالهم وعصيهم، فخيل للناس أنها حيات تتحرك. وقال السحرة إنهم بعزة فرعون سينتصرون حتما.\""
+ },
+ "44.note.7681a45d112f77ef": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "44.similar.176f00e4d67ad9d0": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "44.vocab1.-5f77d0d91bee7ed8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "44.vocab2.7bee4bb8b49cb8eb": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "44.vocab4.4aba10474f0a682e": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "45.theme.61145686c3ac56c3": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The English \"they\" has no owner, and \"shown\" is weaker than the Arabic \"deceived\" (M1 يموهون). EN: \"Musa threw his staff, and it became a great snake, swallowing up all the false magic with which the magicians had deceived the people.\" AR: \"رمى موسى عصاه فصارت حية عظيمة، وابتلعت كل ما خدع به السحرة الناس من سحر وتزوير.\""
+ },
+ "45.note.-27052b32aa320221": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "45.similar.46dd06fb3ae2f4ad": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "45.vocab5.-a99400be867ea8b": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "45.vocab7.-1c4aceee38cf63be": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "46.theme.7da1f733674f0e43": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "46.note.-54e328d9777727b7": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "46.prayer.-28066046650becef": {
+  "verdict": "misleading",
+  "id": "",
+  "why": "It turns the mind in sujud to the magicians instead of to Allah, and the English leaves out that they prostrated to Allah. EN: \"The magicians went down in sujud to Allah as soon as they knew the truth. In your next sujud, stay a moment longer and remember that you are before Allah.\" AR: \"سجد السحرة لله فور أن عرفوا الحق. في سجودك القادم، أطل قليلا وتذكر أنك بين يدي الله.\""
+ },
+ "46.vocab0.-7b2d0adbe5b1f4e": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The printed verb is passive, \"were cast down\"; both glosses give an active verb, and the Arabic is singular while the English is plural. EN: \"then they were cast down; here, they fell to the ground\" AR: \"فألقي: فرمي، والمراد هنا أن السحرة سقطوا على الأرض\""
+ },
+ "46.vocab2.-768e59d60929d1f0": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "47.theme.1d517fe789c4001f": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "47.note.-240da6ceba958faa": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "47.reflection.7c0db30285070a0f": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "47.vocab1.1b8a0406e9d4b697": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The Arabic adds \"with our hearts, and we affirmed\", which is not in M1 or T1 or in the English. EN: \"we believe\" AR: \"آمنا: صدقنا\""
+ },
+ "47.vocab3.-23be15e4c9876256": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "48.theme.1f0d57beeab902f7": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "48.note.0581058e5c74eee4": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "48.vocab0.308781e5a26e8aa5": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The Arabic \"Creator, Owner, Director\" is not in the cited sentences, and the English has only \"the Lord\". EN: \"Lord, God; here, Allah, the Lord of the worlds\" AR: \"رب: الإله، والمراد هنا الله رب العالمين\" SRC: N1,K1"
+ },
+ "49.theme.-6fd311fd2bed9199": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "49.note.-4a5180ea4138ff45": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "49.vocab5.226e914e19e02192": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "49.vocab8.4adb9313da78bc06": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "49.vocab18.-6ea9936f921e575c": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "49.vocab19.-223cbd0f166b42a5": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "50.theme.-1e32b3127eea4c00": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "50.note.-40c80bbec712c566": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "50.reflection.-c0c236495144dd6": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "50.vocab2.427ed1d295b25e23": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "50.vocab6.79b3435728df1be7": {
+  "verdict": "supported",
+  "id": "T9"
+ },
+ "51.theme.1c6a47abf2edc396": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "Whose \"first\" they were is reported differently: Pharaoh's people (N2), these soldiers (S1), the people of their time (B1, T3). The card gives one as settled. EN: \"They said: we hope that our Lord will forgive our past sins, such as disbelief and magic, because we were the first to believe in Musa.\" AR: \"وقالوا: نرجو أن يصفح ربنا عن ذنوبنا السابقة، كالكفر والسحر، لأننا كنا أول من آمن بموسى.\" SRC: M1,S1"
+ },
+ "51.note.38c4b6ffc9c2da9f": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "51.prayer.-5106f42edbbf7d98": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "51.vocab1.72ac4199c6267da2": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "51.vocab3.6bf3379e2b2b64a4": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "51.vocab6.-29c34e6bcff693ab": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "7.theme.-6d37295a9681742d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "7.vocab10.744363843c602978": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "9.note.1413d56a293998d4": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "10.vocab1.-65cff3fe3d06fa5a": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "11.vocab3.5ff0037561bb57a3": {
+  "verdict": "supported",
+  "id": "T5"
+ },
+ "14.theme.-6f9d70dfbea66617": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "14.note.0baa903caf5be408": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "14.vocab2.-1287ffd9c9c335ca": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "18.theme.2c4c1fbdd02744ac": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "18.vocab2.-1eed5dfa743aa7b3": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "18.vocab4.-16d408b6b2f6034d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "19.note.-7e9a00fedc7c7d66": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "19.vocab6.2892e6c2355b7aed": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "20.note.-7d94f743e57d9cc9": {
+  "verdict": "partly",
+  "id": "B1",
+  "why": "The English never names Musa, so \"him\" and \"he\" have no owner beside \"the man\"; the Arabic does name him. EN: \"Several explanations are given for the word \"al-dallin\" here: that no revelation had yet reached Musa, that he did not know his act would lead to the man's death, that he missed what was right without intending it, or that he made a mistake.\" AR: \"لكلمة \"الضالين\" هنا أكثر من تفسير: أن الوحي لم يكن قد جاء موسى، أو أنه كان يجهل أن فعله يؤدي إلى موت الرجل، أو أنه أخطأ طريق الصواب من غير تعمد، أو أنه من المخطئين.\""
+ },
+ "20.vocab5.544efbddb5b10ee6": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "21.note.-2c4980bcd8b7bebd": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "22.theme.32e7c0ada6c1ac06": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "23.vocab3.656f4d4cd59fd802": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "25.vocab2.31d360ed8ec43c7d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "30.vocab3.-1f5226fbb12ac108": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "31.note.-39b7784115d961d3": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "35.theme.46f24a2222248205": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "35.vocab5.-13009d3c9c24f105": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "35.vocab7.04b5bc5b5f95deb6": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "37.theme.261b46c3f33baf99": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "The cited sentences say \"his people\" (قومه), not nobles, and \"these men\" / \"هؤلاء الرجال\" has no owner in the field and can be taken for the speakers; N1 says they are soldiers sent out to gather the magicians. EN: \"Pharaoh's people continue: the soldiers you send to the cities will bring you everyone who has mastered magic and excels in knowing it.\" AR: \"يتابع قوم فرعون: سيأتيك الجنود الذين ترسلهم إلى المدن بكل من أتقن السحر وتفوق في معرفته.\""
+ },
+ "37.vocab0.02f1ba324df36ceb": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "40.vocab1.2e88e383d9c72025": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "42.note.636430fa2f972550": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "44.theme.-33503f7891c20c10": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "45.theme.4965abd06b95479b": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "46.prayer.-2bd543d5f8c18d05": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "46.vocab0.-6499a003cc024ad6": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "47.vocab1.-751bf2864bf9cbf7": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "Unvowelled \"صدقنا\" reads two ways: \"we believed\" or \"we told the truth\". EN: \"we believe; we have become believers\" AR: \"آمنا: صرنا مؤمنين\" SRC: M1,N1"
+ },
+ "48.vocab0.3ac974a17ce9c05a": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "51.theme.4c2a589c3091b3e5": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "20.note.-33c1076a9557b329": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "37.theme.-47ab76108b1c271a": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "47.vocab1.-2e9049d21f718dd4": {
+  "verdict": "supported",
+  "id": "M1"
+ }
+}

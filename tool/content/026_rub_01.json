@@ -1,0 +1,2208 @@
+{
+ "1": {
+  "theme": {
+   "en": "The surah opens with separate letters. Some scholars leave their meaning to Allah's knowledge and do not explain them. Others explained them, and one of their views is that such letters are names of surahs.",
+   "ar": "تبدأ السورة بحروف مقطعة. من العلماء من يرد علم معناها إلى الله ولا يفسرها، ومنهم من فسرها، ومما قيل إنها أسماء للسور.",
+   "src": [
+    "K5",
+    "K6"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi reports several early views on these three letters: that they are an oath and one of the names of Allah, that they are one of the names of the Quran, or that they are a name of this surah.",
+   "ar": "ينقل البغوي في هذه الحروف الثلاثة أقوالا عن السلف: أنها قسم وهي من أسماء الله، أو أنها اسم من أسماء القرآن، أو أنها اسم للسورة.",
+   "src": [
+    "B7",
+    "B8"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "the separate letters Ta, Sin, Mim",
+    "ar": "طسم: ثلاثة حروف مقطعة، هي الطاء والسين والميم",
+    "src": [
+     "E1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "2": {
+  "theme": {
+   "en": "These are verses of the Quran, which makes things clear and separates truth from falsehood and guidance from error.",
+   "ar": "هذه آيات من القرآن الذي يوضح الأمور، ويفصل بين الحق والباطل وبين الهدى والضلال.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di notes that the way the verse points to them shows their greatness. The Book is so clear that whoever looks into it is left with no doubt about what it tells or what it rules.",
+   "ar": "يذكر السعدي أن الإشارة إلى الآيات هنا تدل على تعظيمها، وأن الكتاب من وضوحه لا يترك عند الناظر فيه شكا فيما أخبر به أو حكم به.",
+   "src": [
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "Which verse has made something clear to you that you used to wonder about?",
+   "ar": "أي آية أوضحت لك أمرا كنت تتساءل عنه؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "verses",
+    "ar": "آيات: جمع آية، والمراد هنا آيات القرآن",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "clear, and making clear",
+    "ar": "المبين: الواضح الذي يبين الحق من الباطل",
+    "src": [
+     "K1",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "3": {
+  "theme": {
+   "en": "The Prophet longed for people to be guided, and it was hard for him when the people of Makkah denied him. Allah tells him, in effect: you may destroy yourself because they do not believe, so do not do that.",
+   "ar": "كان النبي شديد الحرص على هداية الناس، وشق عليه تكذيب أهل مكة له. فقال الله له ما معناه: لعلك تهلك نفسك لأنهم لم يصدقوا بك، فلا تفعل ذلك.",
+   "src": [
+    "N1",
+    "B1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir calls this a comfort from Allah to His Messenger. Al-Sa'di adds the reason: guidance is in Allah's hand, and the Prophet has already done his duty of conveying the message.",
+   "ar": "يصف ابن كثير هذه الآية بأنها تسلية من الله لرسوله. ويبين السعدي السبب: فالهداية بيد الله، وقد أدى النبي ما عليه من التبليغ.",
+   "src": [
+    "K1",
+    "S1"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir recalls the same comfort in another surah: {{ayah:35:8:15-19}}.",
+   "ar": "يستشهد ابن كثير بالتسلية نفسها في سورة أخرى: {{ayah:35:8:15-19}}.",
+   "src": [
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "When you care deeply about someone's choices, what does it ease in you to remember that guidance is in Allah's hand?",
+   "ar": "حين يشغلك أمر شخص عزيز عليك، ما الذي يخف عنك إذا تذكرت أن الهداية بيد الله؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "destroying, killing",
+    "ar": "باخع: مهلك وقاتل",
+    "src": [
+     "K1",
+     "T3"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "believers",
+    "ar": "مؤمنين: مصدقين",
+    "src": [
+     "N1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "4": {
+  "theme": {
+   "en": "If Allah willed, He could send down to the deniers a sign from the sky that would force them to believe, and their necks would bow to it in humility. He did not will that. The faith that benefits is belief in the unseen by choice.",
+   "ar": "لو شاء الله لأنزل على المكذبين من السماء آية تضطرهم إلى الإيمان، فتنقاد لها أعناقهم ذليلة. لكنه لم يشأ ذلك، فالإيمان النافع هو الإيمان بالغيب اختيارا.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir explains that Allah wants only the faith that people choose, and recalls the verse {{ayah:10:99:0-8}}.",
+   "ar": "يوضح ابن كثير أن الله لا يريد من أحد إلا الإيمان الاختياري، ويستشهد بقوله تعالى: {{ayah:10:99:0-8}}.",
+   "src": [
+    "K1",
+    "K2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 6,
+    "en": "a sign, a miracle",
+    "ar": "آية: علامة ومعجزة",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "their necks",
+    "ar": "أعناقهم: رقابهم",
+    "src": [
+     "S1",
+     "T1"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "bowed low, humbled",
+    "ar": "خاضعين: منقادين أذلاء",
+    "src": [
+     "M1",
+     "T7"
+    ]
+   }
+  ]
+ },
+ "5": {
+  "theme": {
+   "en": "Whenever a new reminder reaches these idolaters from the Most Merciful, commanding, forbidding and reminding them of the true religion, they turn away from it and do not accept it.",
+   "ar": "كلما جاء هؤلاء المشركين تذكير جديد من الرحمن، فيه أمر ونهي وتذكير بالدين الحق، أعرضوا عنه ولم يقبلوه.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "\"New\" here refers to its being sent down. Al-Kalbi explains that whenever one part of the Quran came down after another, it was newer than the one before.",
+   "ar": "المراد بالجديد هنا حداثة نزوله. يقول الكلبي: كلما نزل شيء من القرآن بعد شيء كان أحدث من الذي قبله.",
+   "src": [
+    "B1",
+    "B2"
+   ]
+  },
+  "action": {
+   "en": "The next time you hear the Quran recited, stop what you are doing and listen until the end of the passage.",
+   "ar": "إذا سمعت تلاوة للقرآن، فتوقف عما في يدك واستمع حتى نهاية المقطع.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "a reminder",
+    "ar": "ذكر: تذكير وموعظة",
+    "src": [
+     "B1",
+     "T1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "new; here, newly sent down",
+    "ar": "محدث: جديد، والمراد هنا جديد في نزوله",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "turning away",
+    "ar": "معرضين: منصرفين غير مقبلين",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   }
+  ]
+ },
+ "6": {
+  "theme": {
+   "en": "They have denied the Quran and mocked it. The truth of what they used to mock will come to them, and punishment will fall on them.",
+   "ar": "لقد قابل هؤلاء القرآن بالتكذيب والسخرية، وسيأتيهم صدق ما كانوا يسخرون منه، وينزل بهم العذاب.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Tabari describes this as a threat from Allah to them, because they persisted in their disbelief and rebelled against their Lord.",
+   "ar": "يذكر الطبري أن هذا وعيد من الله لهم، لتماديهم في كفرهم وتمردهم على ربهم.",
+   "src": [
+    "T3"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "news, reports",
+    "ar": "أنباء: أخبار",
+    "src": [
+     "B1",
+     "T2"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "they mock",
+    "ar": "يستهزئون: يسخرون",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   }
+  ]
+ },
+ "7": {
+  "theme": {
+   "en": "Do the deniers persist in their disbelief, and have they not looked at the earth? Allah has made every kind of plant grow in it, beautiful and useful, and only the Lord of the worlds can do that.",
+   "ar": "أيصر المكذبون على كفرهم ولم ينظروا إلى الأرض؟ فقد أنبت الله فيها من أصناف النبات كل حسن نافع، ولا يقدر على ذلك إلا رب العالمين.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "The word for \"noble\" is used for what is good and generous in yield: Arabs call a palm noble when its fruit is good. Al-Tabari adds that the One who revives barren land can also raise the dead.",
+   "ar": "يوصف بالكريم ما حسن وكثر خيره، فالعرب تقول: نخلة كريمة، إذا طاب حملها. ويضيف الطبري أن من أنبت الأرض بعد جدبها لا يعجزه أن يبعث الأموات.",
+   "src": [
+    "B1",
+    "T2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 5,
+    "en": "We caused to grow",
+    "ar": "أنبتنا: أخرجنا النبات",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "a kind, a type",
+    "ar": "زوج: صنف ونوع",
+    "src": [
+     "B1",
+     "M1"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "good and generous in yield; here, beautiful and useful",
+    "ar": "كريم: طيب كثير الخير، والمراد هنا حسن المنظر كثير النفع",
+    "src": [
+     "B1",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "8": {
+  "theme": {
+   "en": "In the growing of these plants there is a clear sign: the One who brings the earth to life after its death is able to bring the dead to life. Yet most of the deniers did not believe.",
+   "ar": "في إنبات هذا النبات دلالة واضحة: فالذي أحيا الأرض بعد موتها قادر على إحياء الموتى. ومع ذلك لم يؤمن معظم هؤلاء المكذبين.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "similar": {
+   "en": "Al-Sa'di compares this with the words {{ayah:12:103:0-5}}.",
+   "ar": "يشبه السعدي هذا بقوله تعالى: {{ayah:12:103:0-5}}.",
+   "src": [
+    "S1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "surely a sign",
+    "ar": "لآية: لدلالة واضحة",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "most of them",
+    "ar": "أكثرهم: معظمهم",
+    "src": [
+     "M1",
+     "N2"
+    ]
+   }
+  ]
+ },
+ "9": {
+  "theme": {
+   "en": "Your Lord, O Messenger, is the Almighty whom no one can overcome, and the Merciful whose mercy embraces everything.",
+   "ar": "إن ربك أيها الرسول هو الغالب الذي لا يغلبه أحد، وهو الرحيم الذي شملت رحمته كل شيء.",
+   "src": [
+    "M1",
+    "N3"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir explains the name the Merciful: He does not hurry to punish those who disobey Him but gives them time, and then He seizes them with might. Sa'id ibn Jubayr explains it as merciful to whoever repents and turns back to Him.",
+   "ar": "يفسر ابن كثير اسم الرحيم بأن الله لا يعجل بعقوبة من عصاه، بل يمهله، ثم يأخذه أخذ قوي مقتدر. ويفسره سعيد بن جبير بأنه رحيم بمن تاب إليه ورجع.",
+   "src": [
+    "K1",
+    "K3"
+   ]
+  },
+  "reflection": {
+   "en": "He is the Almighty and also the Merciful. What do these two names mean to you when you think of them together?",
+   "ar": "هو العزيز وهو الرحيم، فماذا يعني لك هذان الاسمان حين تتأملهما معا؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "the Almighty, whom none can overcome",
+    "ar": "العزيز: الغالب الذي لا يغلب",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "the Merciful",
+    "ar": "الرحيم: ذو الرحمة الواسعة",
+    "src": [
+     "M1",
+     "N3"
+    ]
+   }
+  ]
+ },
+ "10": {
+  "theme": {
+   "en": "Mention, O Messenger, when your Lord called Musa and commanded him to go to the wrongdoing people. They wronged themselves by disbelief, and they wronged the Children of Israel by enslaving them.",
+   "ar": "اذكر أيها الرسول حين نادى ربك موسى وأمره أن يذهب إلى القوم الظالمين. فقد ظلموا أنفسهم بالكفر، وظلموا بني إسرائيل باستعبادهم.",
+   "src": [
+    "M1",
+    "B1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di notes that the Quran returns to the story of Musa more than to any other, because it holds great wisdom and lessons.",
+   "ar": "يذكر السعدي أن القرآن كرر قصة موسى أكثر من غيرها، لما فيها من الحكم العظيمة والعبر.",
+   "src": [
+    "S1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "He called",
+    "ar": "نادى: دعا",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "go to, come to",
+    "ar": "ائت: اذهب إلى",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "the wrongdoers",
+    "ar": "الظالمين: المعتدين بالكفر واستعباد غيرهم",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "11": {
+  "theme": {
+   "en": "They are the people of Pharaoh. Musa is to say to them: will they not fear the punishment of Allah and leave their disbelief?",
+   "ar": "هم قوم فرعون. وعلى موسى أن يقول لهم: ألا يخافون عقاب الله ويتركون ما هم عليه من الكفر؟",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Mukhtasar and al-Sa'di explain that Musa was to say this gently and with kind words.",
+   "ar": "يوضح المختصر والسعدي أن على موسى أن يقول لهم ذلك برفق ولين ولطف في العبارة.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "the people",
+    "ar": "قوم: جماعة من الناس",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "they fear and guard against Allah's punishment",
+    "ar": "يتقون: يخافون عقاب الله ويحذرونه",
+    "src": [
+     "N1",
+     "T5"
+    ]
+   }
+  ]
+ },
+ "12": {
+  "theme": {
+   "en": "Musa said: my Lord, I fear that they will deny me in the message I bring them from You.",
+   "ar": "قال موسى: يا رب، أخشى أن يقابلوا ما أبلغهم به عنك بالتكذيب.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di and Ibn Kathir explain that Musa was laying his difficulties before his Lord, asking Him for help with this heavy task and for these obstacles to be removed.",
+   "ar": "يبين السعدي وابن كثير أن موسى عرض أعذاره على ربه، يسأله العون على هذا الحمل الثقيل وأن يزيل عنه هذه العوائق.",
+   "src": [
+    "S1",
+    "K1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "I fear",
+    "ar": "أخاف: أخشى",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "they deny me, call me a liar",
+    "ar": "يكذبون: ينسبونني إلى الكذب",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   }
+  ]
+ },
+ "13": {
+  "theme": {
+   "en": "Musa says that his chest would tighten with distress if they denied him, and that his tongue would not speak freely. So he asks Allah to send Jibril with revelation to his brother Harun, so that Harun may help him.",
+   "ar": "يذكر موسى أن صدره يضيق غما إذا قابلوه بالتكذيب، وأن لسانه لا ينطلق بالكلام. فيسأل الله أن يرسل جبريل بالوحي إلى أخيه هارون ليكون معينا له.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di tells us that Allah answered his request: He made his brother Harun a prophet, as He had made Musa a prophet.",
+   "ar": "يذكر السعدي أن الله أجاب طلب موسى، فجعل أخاه هارون نبيا كما جعله نبيا.",
+   "src": [
+    "S5"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir recalls what Musa asked for in Surah Ta-Ha: {{ayah:20:29:0-4}}.",
+   "ar": "يستشهد ابن كثير بما سأله موسى في سورة طه: {{ayah:20:29:0-4}}.",
+   "src": [
+    "K2"
+   ]
+  },
+  "action": {
+   "en": "Before something that makes you nervous, such as an exam or a talk, ask Allah with the words of Musa: {{ayah:20:25:1-4}}.",
+   "ar": "قبل أمر يقلقك، كامتحان أو كلمة تلقيها، ادع الله بكلمات موسى: {{ayah:20:25:1-4}}.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "and it becomes tight",
+    "ar": "ويضيق: لا يتسع، والمراد هنا يمتلئ غما",
+    "src": [
+     "N1",
+     "T2"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "it speaks freely",
+    "ar": "ينطلق: يتكلم بيسر دون انحباس",
+    "src": [
+     "M1",
+     "T5"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "my tongue",
+    "ar": "لساني: عضو النطق في فمي",
+    "src": [
+     "M1",
+     "T5"
+    ]
+   }
+  ]
+ },
+ "14": {
+  "theme": {
+   "en": "Musa says that Pharaoh's people hold a charge against him, because he had killed a man of theirs, a Copt. He fears that they may kill him for it.",
+   "ar": "يذكر موسى أن لقوم فرعون دعوى عليه، لأنه قتل رجلا منهم هو القبطي، ويخشى أن يقتلوه به.",
+   "src": [
+    "M1",
+    "N2",
+    "B1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir recalls that the killing of this man was the reason Musa had left Egypt.",
+   "ar": "يذكر ابن كثير أن قتل هذا الرجل كان سبب خروج موسى من بلاد مصر.",
+   "src": [
+    "K1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "an offence; here, one they charge him with",
+    "ar": "ذنب: إثم، والمراد هنا دعوى ذنب ينسبونه إليه",
+    "src": [
+     "B1",
+     "T2"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "they kill me",
+    "ar": "يقتلون: ينهون حياتي",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "15": {
+  "theme": {
+   "en": "Allah said to Musa: no, they will not kill you. Go, you and your brother Harun, with Our signs that show you are truthful. We are with you with help and support, hearing all that is said, and nothing of it escapes Us.",
+   "ar": "قال الله لموسى: كلا، لن يقتلوك. اذهب أنت وأخوك هارون بآياتنا الدالة على صدقكما، فإنا معكما بالنصر والتأييد، نسمع كل ما يقال ولا يفوتنا منه شيء.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir links this to what Allah said to them both in Surah Ta-Ha: {{ayah:20:46:1-6}}.",
+   "ar": "يربط ابن كثير هذا بما قاله الله لهما في سورة طه: {{ayah:20:46:1-6}}.",
+   "src": [
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "In which moment of your day would you like to remember that Allah hears everything that is said?",
+   "ar": "في أي لحظة من يومك تحب أن تتذكر أن الله يسمع كل ما يقال؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "no, by no means",
+    "ar": "كلا: لا، لن يحدث ذلك",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "with Our signs, Our proofs",
+    "ar": "بآياتنا: بعلاماتنا وحججنا",
+    "src": [
+     "T4",
+     "M1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "listening, hearing",
+    "ar": "مستمعون: سامعون",
+    "src": [
+     "B1",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "16": {
+  "theme": {
+   "en": "Allah commands Musa and Harun to go to Pharaoh and tell him: we are messengers to you from the Lord of all created things.",
+   "ar": "أمر الله موسى وهارون أن يذهبا إلى فرعون ويقولا له: نحن رسولان إليك من رب المخلوقات كلها.",
+   "src": [
+    "M1",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "Two are speaking, yet the word \"messenger\" is singular. One explanation is that it means the message they carry; another is that each of the two is a messenger.",
+   "ar": "المتكلم اثنان، ومع ذلك جاءت كلمة \"رسول\" مفردة. فمما قيل إن المراد بها الرسالة التي يحملانها، وقيل إن كل واحد منهما رسول.",
+   "src": [
+    "B1",
+    "B3"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir compares it with the verse in Surah Ta-Ha, where the word is in the dual: {{ayah:20:47:2-4}}.",
+   "ar": "يقارنها ابن كثير بآية سورة طه التي جاءت فيها الكلمة بالتثنية: {{ayah:20:47:2-4}}.",
+   "src": [
+    "K1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "so go to, both of you",
+    "ar": "فأتيا: فاذهبا أنتما الاثنان إلى",
+    "src": [
+     "M1",
+     "N2"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "the worlds, all created things",
+    "ar": "العالمين: المخلوقات كلها",
+    "src": [
+     "M1",
+     "E1"
+    ]
+   }
+  ]
+ },
+ "17": {
+  "theme": {
+   "en": "Their message to Pharaoh continues: let the Children of Israel go with us, and free them from your grip and your torment.",
+   "ar": "وتتمة رسالتهما إلى فرعون: اترك بني إسرائيل يذهبون معنا، وأطلقهم من قبضتك وتعذيبك.",
+   "src": [
+    "N2",
+    "K1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains the purpose: that they may worship their Lord and uphold their religion.",
+   "ar": "يبين السعدي الغاية من ذلك: أن يعبدوا ربهم ويقيموا أمر دينهم.",
+   "src": [
+    "S1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "send, release",
+    "ar": "أرسل: ابعث وأطلق",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "with us",
+    "ar": "معنا: في صحبتنا",
+    "src": [
+     "M1",
+     "N2"
+    ]
+   }
+  ]
+ },
+ "18": {
+  "theme": {
+   "en": "Pharaoh answered Musa by boasting of what he counted as his own favour: did we not raise you among us as a child, and did you not stay with us for years of your life?",
+   "ar": "رد فرعون على موسى متباهيا بما عده فضلا منه: ألم نرعك عندنا وأنت صغير، ومكثت بيننا سنوات من حياتك؟",
+   "src": [
+    "N1",
+    "M1"
+   ]
+  },
+  "note": {
+   "en": "Al-Mukhtasar explains what Pharaoh meant: so what made you claim to be a prophet? Al-Sa'di adds that he did not believe and did not soften, but began to argue against Musa.",
+   "ar": "يوضح المختصر ما أراده فرعون: فما الذي دعاك إلى ادعاء النبوة؟ ويضيف السعدي أن فرعون لم يؤمن ولم يلن، وأخذ يعارض موسى.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "we raise you, bring you up",
+    "ar": "نربك: نرعاك وننشئك منذ صغرك",
+    "src": [
+     "S1",
+     "M1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "a small child",
+    "ar": "وليدا: طفلا صغيرا",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "and you stayed",
+    "ar": "ولبثت: وأقمت ومكثت",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "19": {
+  "theme": {
+   "en": "Pharaoh went on, speaking of the Copt whom Musa had killed: you did that deed of yours, and you are one of those who deny our favours to you.",
+   "ar": "وتابع فرعون كلامه عن القبطي الذي قتله موسى: لقد فعلت ذلك الفعل، وأنت من الجاحدين لنعمنا عليك.",
+   "src": [
+    "M1",
+    "K1"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi says most commentators understand Pharaoh to mean ingratitude for being raised by him. Al-Hasan and al-Suddi understood Pharaoh to claim that Musa had once followed the religion of Pharaoh's people.",
+   "ar": "يذكر البغوي أن أكثر المفسرين على أن فرعون أراد جحود نعمة التربية. وقال الحسن والسدي إن فرعون زعم أن موسى كان من قبل على دين قوم فرعون.",
+   "src": [
+    "B1",
+    "B2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "your deed, the one act you did",
+    "ar": "فعلتك: صنيعك، أي عملك ذاك مرة واحدة",
+    "src": [
+     "T1",
+     "M1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "disbelievers, or deniers; here, for most commentators, those who deny a favour",
+    "ar": "الكافرين: غير المؤمنين أو الجاحدين، وعند أكثر المفسرين المراد هنا الجاحدون للنعمة",
+    "src": [
+     "B1",
+     "B2"
+    ]
+   }
+  ]
+ },
+ "20": {
+  "theme": {
+   "en": "Musa answered Pharaoh and admitted it: I did it at that time, before revelation came to me from Allah, when I was one of those who did not know.",
+   "ar": "أجاب موسى فرعون معترفا: فعلت ذلك حينها قبل أن يأتيني الوحي من الله، وكنت ممن لا يعلمون.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Several explanations are given for the word \"al-dallin\" here: that no revelation had yet reached Musa, that he did not know his act would lead to the man's death, that he missed what was right without intending it, or that he made a mistake.",
+   "ar": "لكلمة \"الضالين\" هنا أكثر من تفسير: أن الوحي لم يكن قد جاء موسى، أو أنه كان يجهل أن فعله يؤدي إلى موت الرجل، أو أنه أخطأ طريق الصواب من غير تعمد، أو أنه من المخطئين.",
+   "src": [
+    "B1",
+    "B2",
+    "B3"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "I did it",
+    "ar": "فعلتها: قمت بها",
+    "src": [
+     "B1",
+     "T1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "then, at that time",
+    "ar": "إذا: حينئذ، في تلك الحال",
+    "src": [
+     "B1",
+     "K1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "those who lost the way; here explained as those who did not know",
+    "ar": "الضالين: الذين ضلوا الطريق، وفسرت هنا بالجاهلين، أي من لم يكن عندهم علم",
+    "src": [
+     "B1",
+     "K2",
+     "T4"
+    ]
+   }
+  ]
+ },
+ "21": {
+  "theme": {
+   "en": "Musa continues: I fled from you to Madyan when I feared that you would kill me. Then my Lord gave me knowledge as a gift from Him, and made me one of His messengers.",
+   "ar": "يتابع موسى: هربت منكم إلى مدين حين خشيت أن تقتلوني، ثم أعطاني ربي علما تفضلا منه، وجعلني واحدا من رسله.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains that this answers Pharaoh's objection, which treated the killing as a bar to being a messenger. Musa had not intended to kill, and no one is barred from the grace of Allah.",
+   "ar": "يوضح السعدي أن في هذا ردا على اعتراض فرعون، إذ جعل ما جرى من القتل مانعا من الرسالة. فموسى لم يقصد القتل، وفضل الله غير ممنوع عن أحد.",
+   "src": [
+    "S2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "so I fled",
+    "ar": "ففررت: فهربت",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "then He gave as a gift",
+    "ar": "فوهب: فأعطى تفضلا منه",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "here: prophethood, or knowledge and understanding",
+    "ar": "حكما: المراد هنا النبوة، أو العلم والفهم",
+    "src": [
+     "B1",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "22": {
+  "theme": {
+   "en": "Pharaoh saw his raising of Musa in his house as a favour from him. Musa answered by pointing to what Pharaoh had done to the Children of Israel, whom he had made slaves.",
+   "ar": "كان فرعون يرى أن تربيته لموسى في بيته نعمة منه عليه. فرد موسى بذكر ما فعله فرعون ببني إسرائيل، إذ جعلهم عبيدا.",
+   "src": [
+    "N2",
+    "K1"
+   ]
+  },
+  "note": {
+   "en": "The commentators differ on these words. Some take them as an admission: it was a favour that you did not kill or enslave me. Others take them as a question that rejects it: is that a favour, when you enslaved the Children of Israel?",
+   "ar": "اختلف المفسرون في هذا الكلام. فمنهم من عده إقرارا: هي نعمة أنك لم تقتلني ولم تستعبدني. ومنهم من عده استفهام إنكار: أتلك نعمة وقد استعبدت بني إسرائيل؟",
+   "src": [
+    "B1",
+    "B2",
+    "B3"
+   ]
+  },
+  "action": {
+   "en": "When a decision touches people who are not in the room, speak up for them and mention what they need.",
+   "ar": "إذا كان القرار يمس أناسا غائبين عن المجلس، فتكلم من أجلهم واذكر ما يحتاجون إليه.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "a favour",
+    "ar": "نعمة: إحسان وفضل",
+    "src": [
+     "T3",
+     "N2"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "you remind of it as a favour",
+    "ar": "تمنها: تذكرها متفضلا بها",
+    "src": [
+     "M1",
+     "B12"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "you enslaved",
+    "ar": "عبدت: جعلتهم عبيدا",
+    "src": [
+     "N2",
+     "K1"
+    ]
+   }
+  ]
+ },
+ "23": {
+  "theme": {
+   "en": "Pharaoh asked Musa: and what is this Lord of all created things, whose messenger you claim to be?",
+   "ar": "سأل فرعون موسى: وما رب المخلوقات هذا الذي تزعم أنك رسوله؟",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains that Pharaoh was denying his Lord out of injustice and arrogance, though he was certain that Musa's call was true. Al-Baghawi adds that Musa answered by naming works of Allah that no one can match.",
+   "ar": "يوضح السعدي أن فرعون كان ينكر ربه ظلما وعلوا، مع يقينه بصحة ما دعاه إليه موسى. ويضيف البغوي أن موسى أجابه بذكر أفعال الله التي لا يقدر أحد على مثلها.",
+   "src": [
+    "S1",
+    "B2"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir connects the question with what Pharaoh used to say to his people: {{ayah:28:38:4-9}}.",
+   "ar": "يربط ابن كثير هذا السؤال بما كان فرعون يقوله لقومه: {{ayah:28:38:4-9}}.",
+   "src": [
+    "K1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "the Lord, the God who made all things",
+    "ar": "رب: الإله الذي خلق كل شيء",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "the worlds, all created things",
+    "ar": "العالمين: المخلوقات كلها",
+    "src": [
+     "M1",
+     "E1"
+    ]
+   }
+  ]
+ },
+ "24": {
+  "theme": {
+   "en": "Musa answered Pharaoh: He is the Lord of the heavens, the earth and all that lies between them, who owns and directs them. If you are certain of this, then believe and worship Him alone.",
+   "ar": "أجاب موسى فرعون: هو رب السماوات والأرض وكل ما بينهما، ومالك ذلك ومدبره. فإن كنتم على يقين من هذا فآمنوا واعبدوه وحده.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi and al-Tabari explain the link: just as you are certain of the things you see with your eyes, be certain that the Lord of creation is Allah.",
+   "ar": "يبين البغوي والطبري وجه الربط: كما أنكم موقنون بالأشياء التي ترونها بأعينكم، فأيقنوا أن رب الخلق هو الله.",
+   "src": [
+    "B2",
+    "T3"
+   ]
+  },
+  "action": {
+   "en": "When you next feel the wind on your face, remember the Lord of all that is between the heavens and the earth.",
+   "ar": "حين تشعر بالريح على وجهك، تذكر رب كل ما بين السماوات والأرض.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "Lord: the One who creates, owns and directs",
+    "ar": "رب: الخالق المالك المدبر",
+    "src": [
+     "N1",
+     "K1"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "certain, sure",
+    "ar": "موقنين: متأكدين بلا شك",
+    "src": [
+     "M1",
+     "T3"
+    ]
+   }
+  ]
+ },
+ "25": {
+  "theme": {
+   "en": "Pharaoh turned to the nobles of his people around him and said: do you not hear what Musa is saying? He wanted them to find it strange that there should be a Lord other than him.",
+   "ar": "التفت فرعون إلى أشراف قومه من حوله وقال: ألا تسمعون ما يقوله موسى؟ يريد أن يستغربوا وجود رب سواه.",
+   "src": [
+    "M1",
+    "N1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir explains that Pharaoh said this in mockery, rejecting what Musa had said.",
+   "ar": "يوضح ابن كثير أن فرعون قال ذلك متهكما مستهزئا، منكرا لما قاله موسى.",
+   "src": [
+    "K1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "around him",
+    "ar": "حوله: قريبا منه من كل جهة",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "you listen, hear",
+    "ar": "تستمعون: تسمعون وتصغون",
+    "src": [
+     "N1",
+     "T1"
+    ]
+   }
+  ]
+ },
+ "26": {
+  "theme": {
+   "en": "Musa told them: Allah is your Lord and the Lord of your forefathers of old. He created you and He created them.",
+   "ar": "قال لهم موسى: الله هو ربكم ورب أجدادكم السابقين، خلقكم وخلقهم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Muyassar draws out the point: how can you worship someone created like yourselves? Ibn Kathir notes that these forefathers lived before Pharaoh and his time.",
+   "ar": "يبين الميسر المراد: كيف تعبدون من هو مخلوق مثلكم؟ ويذكر ابن كثير أن أولئك الآباء كانوا قبل فرعون وزمانه.",
+   "src": [
+    "N1",
+    "K1"
+   ]
+  },
+  "action": {
+   "en": "Write down the names of your forebears as far back as you know, and remember that Allah is their Lord and yours.",
+   "ar": "اكتب أسماء أجدادك إلى أبعد من تعرف منهم، وتذكر أن الله ربهم وربك.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "your forefathers",
+    "ar": "آبائكم: أجدادكم",
+    "src": [
+     "M1",
+     "E1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "the first, those who came before",
+    "ar": "الأولين: السابقين",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   }
+  ]
+ },
+ "27": {
+  "theme": {
+   "en": "Pharaoh said to those close to him: this man who claims to be a messenger to you is insane, and says what makes no sense.",
+   "ar": "قال فرعون لخاصته: إن هذا الذي يزعم أنه رسول إليكم فاقد العقل، يقول كلاما لا يعقل.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Tabari and Ibn Kathir explain why Pharaoh said this: he claimed that there was no lord but himself, and Musa was calling them to another.",
+   "ar": "يوضح الطبري وابن كثير سبب هذا القول: فقد كان فرعون يزعم أنه لا رب غيره، وموسى يدعوهم إلى رب سواه.",
+   "src": [
+    "T2",
+    "K1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "your messenger; Pharaoh says it about Musa",
+    "ar": "رسولكم: المرسل إليكم، يقولها فرعون عن موسى",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "insane, without reason",
+    "ar": "لمجنون: فاقد العقل",
+    "src": [
+     "T2",
+     "K1"
+    ]
+   }
+  ]
+ },
+ "28": {
+  "theme": {
+   "en": "Musa went on: Allah, to whom I call you, is the Lord of the east and the west and all that is between them. If you use your reason, this calls for faith in Him alone.",
+   "ar": "تابع موسى: الله الذي أدعوكم إليه هو رب المشرق ورب المغرب وكل ما بينهما. وهذا يستوجب الإيمان به وحده إن كنتم من أهل العقل.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains that Musa was telling them: I have made this so clear that anyone with the least reason can understand it.",
+   "ar": "يوضح السعدي أن موسى يقول لهم: قد بينت لكم الأمر بيانا يفهمه كل من له أدنى قدر من العقل.",
+   "src": [
+    "S1"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir likens this to what Ibrahim said to the one who argued with him: {{ayah:2:258:25-34}}.",
+   "ar": "يشبه ابن كثير هذا بما قاله إبراهيم للذي جادله: {{ayah:2:258:25-34}}.",
+   "src": [
+    "K1",
+    "K2"
+   ]
+  },
+  "prayer": {
+   "en": "As you stand for Fajr or Maghrib, remember that you are before the Lord of the east and the west.",
+   "ar": "حين تقوم لصلاة الفجر أو المغرب، تذكر أنك بين يدي رب المشرق والمغرب.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "the east, where the sun rises",
+    "ar": "المشرق: جهة شروق الشمس",
+    "src": [
+     "K1",
+     "T2"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "the west, where the sun sets",
+    "ar": "والمغرب: جهة غروب الشمس",
+    "src": [
+     "K1",
+     "T2"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "you use reason, understand",
+    "ar": "تعقلون: تستعملون عقولكم فتفهمون",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   }
+  ]
+ },
+ "29": {
+  "theme": {
+   "en": "When Pharaoh could no longer argue with Musa, he threatened him: if you take a god other than me, I will put you among those in prison.",
+   "ar": "لما عجز فرعون عن محاججة موسى هدده قائلا: إن عبدت معبودا غيري فسأسجنك مع من سجنت.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir and al-Sa'di explain that once the proof stood against Pharaoh and he had no reply, he turned to his power and authority.",
+   "ar": "يوضح ابن كثير والسعدي أن فرعون لما قامت عليه الحجة وعجز عن الرد، لجأ إلى قوته وسلطانه.",
+   "src": [
+    "K1",
+    "S1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "you take, adopt",
+    "ar": "اتخذت: جعلت لنفسك",
+    "src": [
+     "N1",
+     "M1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "a god, something worshipped",
+    "ar": "إلها: معبودا",
+    "src": [
+     "M1",
+     "T4"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "the prisoners",
+    "ar": "المسجونين: المحبوسين",
+    "src": [
+     "B1",
+     "T5"
+    ]
+   }
+  ]
+ },
+ "30": {
+  "theme": {
+   "en": "Musa replied to Pharaoh: would you put me in prison even if I brought you a decisive proof that shows I am truthful?",
+   "ar": "رد موسى على فرعون: أتسجنني حتى لو جئتك ببرهان قاطع يظهر به صدقي؟",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi and al-Tabari explain why Musa said this: it is part of human character to be at ease with fairness and to accept the truth once it is made clear.",
+   "ar": "يبين البغوي والطبري سبب قول موسى هذا: فمن أخلاق الناس أن يطمئنوا إلى الإنصاف ويقبلوا الحق بعد بيانه.",
+   "src": [
+    "B2",
+    "T2"
+   ]
+  },
+  "reflection": {
+   "en": "Faced with a threat, Musa spoke of proof. When a conversation grows tense, how do you like to bring it back to the point?",
+   "ar": "أمام التهديد تحدث موسى عن البرهان. حين يشتد النقاش، كيف تحب أن تعيده إلى موضوعه؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "with a thing; here, a proof",
+    "ar": "بشيء: بأمر ما، والمراد هنا حجة وبرهان",
+    "src": [
+     "S1",
+     "K2"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "clear, evident",
+    "ar": "مبين: ظاهر واضح",
+    "src": [
+     "S1",
+     "K2"
+    ]
+   }
+  ]
+ },
+ "31": {
+  "theme": {
+   "en": "Pharaoh said to Musa: then bring what you say proves your truthfulness, if you are truthful in your claim.",
+   "ar": "قال فرعون لموسى: هات ما ذكرت أنه يدل على صدقك، إن كنت صادقا في دعواك.",
+   "src": [
+    "M1",
+    "N1",
+    "B1"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi and al-Tabari explain that Pharaoh meant: in that case we will not put you in prison.",
+   "ar": "يوضح البغوي والطبري أن مراد فرعون: فإننا لن نسجنك حينئذ.",
+   "src": [
+    "B1",
+    "T1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "then bring",
+    "ar": "فأت: فأحضر",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "the truthful",
+    "ar": "الصادقين: المحقين فيما يقولون",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   }
+  ]
+ },
+ "32": {
+  "theme": {
+   "en": "Musa threw his staff on the ground, and at once it turned into a real snake, plain for all to see.",
+   "ar": "رمى موسى عصاه على الأرض، فتحولت فجأة إلى ثعبان حقيقي واضح للعيان.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di and al-Muyassar stress that this was no illusion and no trick of the kind magicians perform.",
+   "ar": "يؤكد السعدي والميسر أن ذلك لم يكن خيالا ولا تمويها كالذي يفعله السحرة.",
+   "src": [
+    "S2",
+    "N1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "his staff, his stick",
+    "ar": "عصاه: العود الذي يتوكأ عليه",
+    "src": [
+     "M1",
+     "E1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "a snake",
+    "ar": "ثعبان: حية",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "clear, plain to see",
+    "ar": "مبين: واضح ظاهر",
+    "src": [
+     "M1",
+     "S2"
+    ]
+   }
+  ]
+ },
+ "33": {
+  "theme": {
+   "en": "Musa drew his hand out of the opening of his garment, and it was shining white for all who looked, and not from leprosy.",
+   "ar": "أخرج موسى يده من فتحة ثوبه، فإذا هي بيضاء مضيئة يراها كل من ينظر إليها، من غير برص.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di says that it had a great light with no flaw in it, and Ibn Kathir says that it gleamed like a piece of the moon.",
+   "ar": "يذكر السعدي أن لها نورا عظيما لا نقص فيه، ويقول ابن كثير إنها كانت تتلألأ كقطعة من القمر.",
+   "src": [
+    "S1",
+    "K1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "and he drew out",
+    "ar": "ونزع: وأخرج",
+    "src": [
+     "T2",
+     "N1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "white",
+    "ar": "بيضاء: لونها البياض",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "for those looking",
+    "ar": "للناظرين: لمن ينظر إليها",
+    "src": [
+     "T2",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "34": {
+  "theme": {
+   "en": "Fearing that the nobles around him would believe, Pharaoh told them: this man is a skilled magician.",
+   "ar": "خشي فرعون أن يؤمن أشراف قومه الذين حوله، فقال لهم عن موسى: إنه ساحر ماهر.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir explains that Pharaoh was passing the sign off to them as magic and not a miracle. Al-Sa'di says that he was opposing the truth and the one who brought it.",
+   "ar": "يوضح ابن كثير أن فرعون أوهمهم أن هذا من السحر لا من المعجزات. ويذكر السعدي أنه كان يعارض الحق ومن جاء به.",
+   "src": [
+    "K1",
+    "S1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "to the leading men, the nobles",
+    "ar": "للملإ: لأشراف القوم وسادتهم",
+    "src": [
+     "N1",
+     "T2"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "surely a magician",
+    "ar": "لساحر: لرجل يعمل السحر",
+    "src": [
+     "M1",
+     "E1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "highly skilled, knowing",
+    "ar": "عليم: ماهر واسع المعرفة",
+    "src": [
+     "K1",
+     "T4"
+    ]
+   }
+  ]
+ },
+ "35": {
+  "theme": {
+   "en": "Pharaoh claimed to his nobles that Musa wanted to use magic to drive them out of their land, and asked them: what do you advise me to do about him?",
+   "ar": "زعم فرعون لأشراف قومه أن موسى يريد إخراجهم من بلادهم بالسحر، وسألهم: بماذا تشيرون علي في شأنه؟",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains that Pharaoh frightened them with the loss of their homeland so that they would strive hard in opposing Musa.",
+   "ar": "يوضح السعدي أن فرعون خوفهم من فقد وطنهم ليجتهدوا في معاداة موسى.",
+   "src": [
+    "S1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "he drives you out",
+    "ar": "يخرجكم: يبعدكم",
+    "src": [
+     "M1",
+     "E1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "by his magic; this is what Pharaoh claims about Musa",
+    "ar": "بسحره: بالسحر الذي ينسبه فرعون إلى موسى",
+    "src": [
+     "M1",
+     "E1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "you command; here, you advise",
+    "ar": "تأمرون: تطلبون الفعل، والمراد هنا تشيرون",
+    "src": [
+     "N1",
+     "K1"
+    ]
+   }
+  ]
+ },
+ "36": {
+  "theme": {
+   "en": "They said to Pharaoh: put off the matter of Musa and his brother, do not hurry to punish them, and send men into the cities of Egypt to gather the magicians.",
+   "ar": "قالوا لفرعون: أخر أمر موسى وأخيه ولا تتعجل عقوبتهما، وأرسل إلى مدن مصر من يجمع السحرة.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir says that they hoped Pharaoh would win. Yet Allah arranged it so that people would gather in one place and His signs would appear before them in broad daylight.",
+   "ar": "يذكر ابن كثير أنهم أرادوا أن تكون الغلبة لفرعون، وأن الله سخرهم لذلك ليجتمع الناس في مكان واحد وتظهر لهم آياته نهارا وعلانية.",
+   "src": [
+    "K1",
+    "K2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "delay him, put him off",
+    "ar": "أرجه: أخره",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "the cities",
+    "ar": "المدائن: المدن",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "gatherers, men who assemble people",
+    "ar": "حاشرين: جامعين يجمعون الناس",
+    "src": [
+     "S1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "37": {
+  "theme": {
+   "en": "Pharaoh's people continue: the soldiers you send to the cities will bring you everyone who has mastered magic and excels in knowing it.",
+   "ar": "يتابع قوم فرعون: سيأتيك الجنود الذين ترسلهم إلى المدن بكل من أتقن السحر وتفوق في معرفته.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di sees the kindness of Allah in this. The experts in magic came together before a great crowd, so that they themselves would confirm that what Musa brought was true and was not magic.",
+   "ar": "يرى السعدي في ذلك لطفا من الله: فقد اجتمع أهل المهارة بالسحر أمام حشد عظيم، ليقروا هم أنفسهم بصحة ما جاء به موسى وأنه ليس بسحر.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "they come to you; here, with the magicians",
+    "ar": "يأتوك: يجيئوا إليك، والمراد هنا ومعهم السحرة",
+    "src": [
+     "S1",
+     "T1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "an expert magician",
+    "ar": "سحار: ساحر بارع في السحر",
+    "src": [
+     "S1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "38": {
+  "theme": {
+   "en": "Pharaoh gathered the magicians to face Musa at a set time: the forenoon of the Day of Adornment, when people were free from work and came together dressed in their best.",
+   "ar": "جمع فرعون السحرة لمباراة موسى في وقت محدد، هو الضحى من يوم الزينة، حين يتفرغ الناس من أشغالهم ويجتمعون متزينين.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir notes that the Quran tells of this contest in Surahs al-A'raf and Ta-Ha as well as here. He adds that whenever faith and disbelief face each other, faith prevails.",
+   "ar": "يذكر ابن كثير أن القرآن أورد هذه المناظرة في سورتي الأعراف وطه وفي هذه السورة، وأن الإيمان والكفر ما تقابلا إلا غلب الإيمان.",
+   "src": [
+    "K1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "the magicians",
+    "ar": "السحرة: جمع ساحر",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "for an appointed time",
+    "ar": "لميقات: لوقت محدد",
+    "src": [
+     "T2",
+     "N1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "known, fixed",
+    "ar": "معلوم: محدد معروف",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "39": {
+  "theme": {
+   "en": "A call went out to all the people to gather on that day and see who would win, Musa or the magicians.",
+   "ar": "نودي في عموم الناس أن يجتمعوا في ذلك اليوم ليروا من الغالب: موسى أم السحرة.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "Al-Muyassar explains that the people were urged to come in the hope that the magicians would win.",
+   "ar": "يوضح الميسر أن حث الناس على الحضور كان أملا في أن تكون الغلبة للسحرة.",
+   "src": [
+    "N2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "to the people, to everyone",
+    "ar": "للناس: للجميع",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "gathering, coming together",
+    "ar": "مجتمعون: ملتقون في مكان واحد",
+    "src": [
+     "S1",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "40": {
+  "theme": {
+   "en": "They said that they hoped the magicians would defeat Musa, so that they could follow them and stay in their religion.",
+   "ar": "قالوا إنهم يرجون أن يغلب السحرة موسى، فيتبعوهم ويثبتوا على دينهم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir points out that they did not say they would follow the truth, whether it was with the magicians or with Musa. Al-Baghawi also mentions a view that they spoke in mockery, and meant Musa, Harun and their people by \"the magicians\".",
+   "ar": "يلفت ابن كثير النظر إلى أنهم لم يقولوا إنهم سيتبعون الحق سواء كان مع السحرة أو مع موسى. وينقل البغوي أيضا قولا بأنهم قالوا ذلك استهزاء، وأرادوا بالسحرة موسى وهارون وقومهما.",
+   "src": [
+    "K1",
+    "B1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "we follow",
+    "ar": "نتبع: نسير وراء غيرنا ونقتدي به",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "the winners",
+    "ar": "الغالبين: المنتصرين",
+    "src": [
+     "M1",
+     "T4"
+    ]
+   }
+  ]
+ },
+ "41": {
+  "theme": {
+   "en": "When the magicians came to Pharaoh, they asked him: will we have a reward, in wealth or in rank, if we are the ones who defeat Musa?",
+   "ar": "لما وصل السحرة إلى فرعون سألوه: هل لنا مكافأة من مال أو جاه إن انتصرنا على موسى؟",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 7,
+    "en": "surely a reward, a payment",
+    "ar": "لأجرا: مكافأة وجزاء",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 11,
+    "en": "the winners",
+    "ar": "الغالبين: المنتصرين",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   }
+  ]
+ },
+ "42": {
+  "theme": {
+   "en": "Pharaoh said to them: yes, you will have your reward, and if you win you will also be among those close to me, with high positions.",
+   "ar": "قال لهم فرعون: نعم، لكم ما طلبتم من أجر، وإذا فزتم فستكونون أيضا من المقربين إلي، وأعطيكم المناصب الرفيعة.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains why Pharaoh promised the magicians both a reward and a place near him: so that they would be more eager and do all they could to oppose what Musa had brought.",
+   "ar": "يبين السعدي لماذا وعد فرعون السحرة بالأجر وبالقرب منه: ليزداد نشاطهم ويبذلوا كل ما يقدرون عليه في معارضة ما جاء به موسى.",
+   "src": [
+    "S1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 5,
+    "en": "those brought near, given a close place",
+    "ar": "المقربين: أصحاب المنزلة القريبة",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   }
+  ]
+ },
+ "43": {
+  "theme": {
+   "en": "Musa trusted in the help of Allah and wanted to show that what he had was not magic. So he told the magicians to throw all that they wanted to throw.",
+   "ar": "كان موسى واثقا بنصر الله، وأراد أن يظهر أن ما عنده ليس سحرا، فقال للسحرة أن يلقوا كل ما يريدون إلقاءه.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di points out that Musa set no limit on what they could throw, because he was certain that what they brought against the truth was false.",
+   "ar": "يشير السعدي إلى أن موسى لم يقيدهم بشيء معين يلقونه، لأنه كان جازما ببطلان ما جاؤوا به لمعارضة الحق.",
+   "src": [
+    "S1"
+   ]
+  },
+  "action": {
+   "en": "In your next discussion, let the other person set out all they have to say before you begin.",
+   "ar": "في نقاشك القادم، دع الطرف الآخر يعرض كل ما عنده قبل أن تبدأ أنت.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "throw down",
+    "ar": "ألقوا: ارموا على الأرض",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "44": {
+  "theme": {
+   "en": "The magicians threw down their ropes and staffs, and it seemed to the people that they were moving snakes. The magicians said that, by the might of Pharaoh, they would surely win.",
+   "ar": "رمى السحرة حبالهم وعصيهم، فخيل للناس أنها حيات تتحرك. وقال السحرة إنهم بعزة فرعون سينتصرون حتما.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di mentions two explanations of their words: that they were seeking help from the might of Pharaoh, who was a weak servant, or that they were swearing by it.",
+   "ar": "يذكر السعدي في كلامهم وجهين: أنهم استعانوا بعزة فرعون وهو عبد ضعيف، أو أنهم أقسموا بها.",
+   "src": [
+    "S2"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir recalls how Surah al-A'raf describes this moment: {{ayah:7:116:4-6}}.",
+   "ar": "يستشهد ابن كثير بوصف سورة الأعراف لهذا الموقف: {{ayah:7:116:4-6}}.",
+   "src": [
+    "K2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "their ropes",
+    "ar": "حبالهم: جمع حبل، وهو ما يربط به",
+    "src": [
+     "M1",
+     "E1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "and their staffs, their sticks",
+    "ar": "وعصيهم: جمع عصا",
+    "src": [
+     "M1",
+     "E1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "by the might",
+    "ar": "بعزة: بقوة وعظمة",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   }
+  ]
+ },
+ "45": {
+  "theme": {
+   "en": "Musa threw his staff, and it became a great snake, swallowing up all the false magic with which the magicians had deceived the people.",
+   "ar": "رمى موسى عصاه فصارت حية عظيمة، وابتلعت كل ما خدع به السحرة الناس من سحر وتزوير.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains that it took up all the ropes and staffs, for they were lies and falsehood, and falsehood cannot stand against the truth.",
+   "ar": "يوضح السعدي أنها أخذت كل الحبال والعصي لأنها كذب وزور، والباطل لا يقف أمام الحق.",
+   "src": [
+    "S1"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir recalls the command that Allah gave to Musa in Surah Ta-Ha: {{ayah:20:69:0-6}}.",
+   "ar": "يستشهد ابن كثير بما أمر الله به موسى في سورة طه: {{ayah:20:69:0-6}}.",
+   "src": [
+    "K3"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 5,
+    "en": "it swallows up",
+    "ar": "تلقف: تبتلع وتأخذ",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "they fake, they make up falsely",
+    "ar": "يأفكون: يكذبون ويزورون",
+    "src": [
+     "S1",
+     "T2"
+    ]
+   }
+  ]
+ },
+ "46": {
+  "theme": {
+   "en": "When the magicians saw the staff of Musa swallow what they had thrown, they knew that this was no trick of magic. They believed in Allah and fell down in prostration to Him.",
+   "ar": "لما رأى السحرة عصا موسى تبتلع ما ألقوه، علموا أن هذا ليس من تمويه السحر، فآمنوا بالله وسقطوا على الأرض سجدا له.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains that they were certain because of their knowledge: they could tell that this was not magic, but a sign from Allah showing that Musa was truthful.",
+   "ar": "يوضح السعدي أنهم تيقنوا بسبب علمهم، فقد عرفوا أن هذا ليس سحرا، وإنما هو آية من الله تدل على صدق موسى.",
+   "src": [
+    "S1"
+   ]
+  },
+  "prayer": {
+   "en": "The magicians went down in sujud to Allah as soon as they knew the truth. In your next sujud, stay a moment longer and remember that you are before Allah.",
+   "ar": "سجد السحرة لله فور أن عرفوا الحق. في سجودك القادم، أطل قليلا وتذكر أنك بين يدي الله.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "then they were cast down; here, they fell to the ground",
+    "ar": "فألقي: فرمي، والمراد هنا أن السحرة سقطوا على الأرض",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "prostrating",
+    "ar": "ساجدين: واضعين وجوههم على الأرض لله",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   }
+  ]
+ },
+ "47": {
+  "theme": {
+   "en": "The magicians said: we believe in the Lord of all created things, whom Musa called us to worship instead of Pharaoh.",
+   "ar": "قال السحرة: آمنا برب المخلوقات كلها، الذي دعانا موسى إلى عبادته دون فرعون.",
+   "src": [
+    "M1",
+    "T1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir calls this a tremendous event and a decisive proof: the very people whom Pharaoh had asked to win for him were defeated, and believed in Musa at that very moment.",
+   "ar": "يصف ابن كثير هذا بأنه أمر عظيم وبرهان قاطع: فالذين طلب منهم فرعون أن ينتصروا له انهزموا، وآمنوا بموسى في تلك الساعة نفسها.",
+   "src": [
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "The magicians said their faith in a few clear words. How would you put yours in one sentence?",
+   "ar": "عبر السحرة عن إيمانهم بكلمات قليلة واضحة، فكيف تعبر عن إيمانك في جملة واحدة؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "we believe; we have become believers",
+    "ar": "آمنا: صرنا مؤمنين",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "the worlds, all created things",
+    "ar": "العالمين: المخلوقات كلها",
+    "src": [
+     "M1",
+     "E1"
+    ]
+   }
+  ]
+ },
+ "48": {
+  "theme": {
+   "en": "The magicians added: He is the Lord of Musa and Harun, peace be upon them both.",
+   "ar": "وأضاف السحرة: هو رب موسى وهارون عليهما السلام.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di says that falsehood was crushed in that gathering. Its own leaders admitted that it was false, and the truth became so plain that those present saw it with their eyes.",
+   "ar": "يذكر السعدي أن الباطل انقمع في ذلك المجمع، فقد أقر رؤساؤه أنفسهم ببطلانه، وظهر الحق حتى رآه الحاضرون بأبصارهم.",
+   "src": [
+    "S1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "Lord, God; here, Allah, the Lord of the worlds",
+    "ar": "رب: الإله، والمراد هنا الله رب العالمين",
+    "src": [
+     "N1",
+     "K1"
+    ]
+   }
+  ]
+ },
+ "49": {
+  "theme": {
+   "en": "Pharaoh rejected the magicians' faith: did you believe in Musa before I gave you permission? He claimed that Musa was their chief who had taught them magic. He threatened to cut off a hand and a foot of each from opposite sides, and to crucify them all.",
+   "ar": "أنكر فرعون على السحرة إيمانهم: أآمنتم بموسى قبل أن أسمح لكم؟ وزعم أن موسى رئيسهم الذي علمهم السحر، وهددهم بأن يقطع من كل واحد منهم يدا ورجلا من جهتين مختلفتين، وأن يصلبهم جميعا.",
+   "src": [
+    "M1",
+    "M2"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir and al-Sa'di explain that Pharaoh's claim was plainly false: the magicians had never met Musa before that day.",
+   "ar": "يوضح ابن كثير والسعدي أن دعوى فرعون ظاهرة البطلان، فالسحرة لم يجتمعوا بموسى قبل ذلك اليوم.",
+   "src": [
+    "K3",
+    "S1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 5,
+    "en": "I give permission",
+    "ar": "آذن: أسمح",
+    "src": [
+     "M1",
+     "E1"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "surely your chief",
+    "ar": "لكبيركم: لرئيسكم",
+    "src": [
+     "T2",
+     "M2"
+    ]
+   },
+   {
+    "w": 18,
+    "en": "opposite sides",
+    "ar": "خلاف: جهتين مختلفتين، كاليد اليمنى مع الرجل اليسرى",
+    "src": [
+     "S3",
+     "M2"
+    ]
+   },
+   {
+    "w": 19,
+    "en": "and I will surely crucify you",
+    "ar": "ولأصلبنكم: ولأشدنكم على جذوع النخل",
+    "src": [
+     "M2",
+     "E2"
+    ]
+   }
+  ]
+ },
+ "50": {
+  "theme": {
+   "en": "The magicians answered Pharaoh: what you threaten us with in this world does us no harm. Your punishment will pass, and we are returning to our Lord, who will bring us into His lasting mercy.",
+   "ar": "أجاب السحرة فرعون: لا ضرر علينا فيما تهددنا به في الدنيا، فعذابك يزول، ونحن راجعون إلى ربنا، وسيدخلنا في رحمته الدائمة.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir says that the threat only increased them in faith and surrender to Allah. Al-Sa'di explains that they had tasted the sweetness of faith.",
+   "ar": "يذكر ابن كثير أن التهديد ما زادهم إلا إيمانا وتسليما، ويوضح السعدي أنهم وجدوا حلاوة الإيمان.",
+   "src": [
+    "K2",
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "When did your faith give you the courage to say or do what was right?",
+   "ar": "متى أعطاك إيمانك الشجاعة لتقول الحق أو تفعل الصواب؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "harm",
+    "ar": "ضير: ضرر",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "returning",
+    "ar": "منقلبون: راجعون",
+    "src": [
+     "M1",
+     "T9"
+    ]
+   }
+  ]
+ },
+ "51": {
+  "theme": {
+   "en": "They said: we hope that our Lord will forgive our past sins, such as disbelief and magic, because we were the first to believe in Musa.",
+   "ar": "وقالوا: نرجو أن يصفح ربنا عن ذنوبنا السابقة، كالكفر والسحر، لأننا كنا أول من آمن بموسى.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di says that Allah made them firm and patient. He adds that Pharaoh may have carried out his threat, or Allah may have protected them from him. Both are possible.",
+   "ar": "يذكر السعدي أن الله ثبتهم وصبرهم، وأنه يحتمل أن يكون فرعون قد نفذ ما هددهم به، ويحتمل أن يكون الله قد حماهم منه.",
+   "src": [
+    "S2"
+   ]
+  },
+  "prayer": {
+   "en": "When you sit between the two prostrations, ask Allah for forgiveness with the same hope they had.",
+   "ar": "حين تجلس بين السجدتين، اسأل الله المغفرة برجاء كرجائهم.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "we hope",
+    "ar": "نطمع: نرجو",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "He forgives",
+    "ar": "يغفر: يمحو الذنب ويصفح عنه",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "our sins, our wrongs",
+    "ar": "خطايانا: ذنوبنا",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   }
+  ]
+ }
+}

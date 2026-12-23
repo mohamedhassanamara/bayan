@@ -1,0 +1,1134 @@
+{
+ "52.theme.24d75ea78a158c30": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "The Arabic \"سيلحقون بهم\" says that they will catch up with them; the English and the sources say pursue. EN: \"Allah revealed to Musa to set out by night with the Children of Israel, because Pharaoh and his soldiers would pursue them.\" AR: \"أوحى الله إلى موسى أن يخرج ببني إسرائيل ليلا، لأن فرعون وجنوده سيلاحقونهم.\""
+ },
+ "52.note.-60bedc1271b31651": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "52.vocab4.7ccaa6c53b7f46d1": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "52.vocab7.-e215fb1d9ff797c": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "53.theme.52dce3bf05641d63": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "In the English \"bring them back\" can be read as bringing back the armies; the Arabic names the Children of Israel. EN: \"When Pharaoh learned that the Children of Israel had left, he sent some of his soldiers into the cities to gather his armies, so that they could bring the Children of Israel back.\" AR: \"لما علم فرعون بخروج بني إسرائيل بعث بعض جنوده إلى المدن ليجمعوا جيوشه حتى يردوا بني إسرائيل.\""
+ },
+ "53.vocab3.-c426d8674a3f8f0": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "53.vocab4.-2554dcfacc2ff349": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "54.theme.73d27ae83f62cb3b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "54.note.-5dbfeffc376d6630": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "54.vocab2.21d1decc41f1c582": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "54.vocab3.1ac94724a4894304": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "55.theme.-3effc2e5cf059fac": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "\"زعم\" (claimed) casts doubt on his statement; the English and N1 only say that he said it. EN: \"Pharaoh said that the Children of Israel had filled him and his people with rage, because they went against the religion of Pharaoh and his people and left without permission.\" AR: \"قال فرعون إن بني إسرائيل أثاروا غيظه وغيظ قومه، لأنهم خالفوا دين فرعون وقومه وخرجوا من غير إذن.\""
+ },
+ "55.vocab2.493d402285992cc3": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "56.theme.3665ba044277faba": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "56.note.02b4d17def81f562": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "56.vocab1.-b885aabd81321c0": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "56.vocab2.-1b8c3d453e39e701": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "57.theme.78a1ba70e2c46e67": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "57.note.-5e770899b30866a6": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "57.vocab2.28ede25606721803": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "57.vocab3.69bc512dddad3d45": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "58.theme.79fbe6a5eda5fb83": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "58.note.-6f0376c398bfac28": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "58.vocab0.1f961f55b9f2b2bd": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "58.vocab1.4d4bc30ddbdfef92": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "58.vocab2.-5245877632d820e4": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "59.theme.-474f5d241f8bbc0f": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "59.note.245cc7b1e5aa8485": {
+  "verdict": "partly",
+  "id": "B1",
+  "why": "Nobody is named: \"they\", \"them\" (the blessings) and \"them\" (the people) are mixed in the English, and the Arabic \"ورثوا\" and \"ردهم\" have no owner after a verse that also speaks of Pharaoh's people. EN: \"How did the Children of Israel inherit these blessings? One explanation is that Allah brought them back to Egypt and gave them what Pharaoh and his people had owned. Another is that He gave them blessings of the same kind in the land of al-Sham.\" AR: \"كيف ورث بنو إسرائيل هذه النعم؟ مما قيل إن الله ردهم إلى مصر وأعطاهم ما كان لفرعون وقومه. وقيل: أعطاهم نعما من جنسها في بلاد الشام.\""
+ },
+ "59.reflection.-47516fc286c0cb18": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "59.similar.4cfdbf4e28147738": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "59.vocab1.789e64b41262260f": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "60.theme.4e0fa2b60290b2fa": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "60.note.-365f653c2575d922": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "60.vocab0.-2d51906928b28832": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "60.vocab1.0f42530266aa1171": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "61.theme.-2dc08917021c7481": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "61.note.560f5c6f66fbdb88": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "61.vocab1.-5998f6b4013df561": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "61.vocab2.127d846d745d4e26": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "61.vocab7.51a94db17150179e": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "62.theme.-17d76cbad11025e4": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "62.note.3cbfb5226bd31831": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "62.reflection.0e9c7c48623a5d74": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "62.vocab1.6fc581857bb1c6b0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "62.vocab5.5bc443ce19a0fb72": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "63.theme.-660bd9c64bb31020": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "63.vocab5.65db8b3b55f4c092": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "63.vocab7.2fa4ea4f559fa23b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "63.vocab10.00-d6525dbfa8105": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "63.vocab11.39422c871e5eac9a": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "64.theme.-454190704630b632": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "64.vocab0.311e54dd6ad30b9d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "64.vocab1.-2a1503f85a0ac4be": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "64.vocab2.00-ab79685aba025": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "65.theme.-7ff101109fe34e48": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "65.prayer.13490c98980a0a9b": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "65.vocab0.-30783bfe6aaad846": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "65.vocab4.60600659d0c64453": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "66.theme.12395815c8314d1f": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "66.vocab1.150d4c77e38242e4": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "67.theme.-cbf3f59a935f343": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "67.note.22f4d1856e9fe8eb": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "67.vocab3.789dad560862066a": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "67.vocab6.-5197db34d29c63d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "68.theme.-2623623ea8ed5737": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "68.note.004d0813627f9e52": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "68.prayer.21b17c34af0b8b1d": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "68.vocab3.-6f030a11d072617e": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "68.vocab4.-2cae64e3ccb36ee0": {
+  "verdict": "partly",
+  "id": "K1",
+  "why": "The Arabic adds \"to His creation\", which the English lacks. EN: \"the Merciful to His creation\" AR: \"الرحيم: صاحب الرحمة بخلقه\""
+ },
+ "69.theme.289f95e6b0cdd687": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "69.note.-1905293e4fc9ec3a": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "69.vocab0.-a1ee96881818cea": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "69.vocab2.-1522ad4834c4e239": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "70.theme.-3240e1689659d4b0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "70.vocab2.17b0aaf1e10a1ed4": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "70.vocab5.6f8c617358c1593d": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "71.theme.5580465840615a53": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "71.note.4b5f26815842ab94": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "71.vocab2.-59c56755977b10fb": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "71.vocab5.-64370a4b26ff13c4": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "72.theme.6451bf6924a94839": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "72.note.-3207548d5b1c6fcb": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "72.action.3875794ce101c69b": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "72.vocab2.267b14f216522c26": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "72.vocab4.445434e2ec7726e0": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "73.theme.-48a121c4c617da17": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "73.similar.-26d1e6a65d4f439e": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "73.vocab1.01156efbf4e986e4": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "73.vocab3.18f2355292c73adb": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "74.theme.359392e9bca94c6d": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "74.note.384e2d8615e89b95": {
+  "verdict": "partly",
+  "id": "B2",
+  "why": "\"Blind following\" is narrower than the bare Arabic \"التقليد في الدين\", which a reader can take as a ruling on following scholars; the sentence before (B1) speaks of following their fathers. EN: \"These people followed their fathers in worshipping idols. Al-Baghawi sees in this verse a rejection of such imitation in religion.\" AR: \"اقتدى هؤلاء بآبائهم في عبادة الأصنام. ويرى البغوي في هذه الآية إبطالا لمثل هذا التقليد في الدين.\" SRC: B1,B2,N1"
+ },
+ "74.reflection.4595d6e34b7ac390": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "74.vocab2.6398b3445eda995d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "74.vocab3.-69c18c66a9dea6fc": {
+  "verdict": "partly",
+  "id": "T1",
+  "why": "\"أهلنا الذين سبقونا\" means any family who came before; the word and the English mean fathers and forefathers. EN: \"our fathers and forefathers\" AR: \"آباءنا: أسلافنا من الآباء والأجداد\""
+ },
+ "75.theme.-58b76b13fc6bd252": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "75.vocab1.-645bf28321f9405a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "76.theme.0-600bb5299a7371": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "76.vocab1.13c2048cf7bd3ecd": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The Arabic gives only grandfathers and leaves out the basic meaning, fathers, which the English has. EN: \"and your fathers and forefathers\" AR: \"وآباؤكم: وأسلافكم من الآباء والأجداد\""
+ },
+ "76.vocab2.350a5ce79e6103d2": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "77.theme.41f93d9f2f07ab33": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "77.note.0aed93fd14126c4a": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "77.similar.25a1bcb6ad26686f": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "77.vocab1.53a1ff8768121545": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "77.vocab5.18abe986eaa64dd0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "78.theme.-43ebdb5fe2f58cd0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "78.note.3d1355b3ab42fb49": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "78.vocab1.7e7e986cdb882661": {
+  "verdict": "supported",
+  "id": "N3"
+ },
+ "78.vocab3.-440bd9b216d2fef": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "79.theme.-6cfe941806454a2f": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "79.note.-3781980012d6f867": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "79.action.-7a966e0ba8961da3": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "79.vocab2.-4e4c2dcf948f0cf8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "79.vocab3.3e45a3deb8cd46b6": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "80.theme.-798b5cc85947e124": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "80.note.-65195056841f2ce": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "80.prayer.03db1a37beea602a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "80.similar.5fb6f4529d255fe1": {
+  "verdict": "partly",
+  "id": "B1",
+  "why": "The word range is wrong: it prints \"ٱلْبَحْرِ فَأَرَدتُّ أَنْ\", which starts with \"the sea\" and stops before the verb. B1 quotes \"فأردت أن أعيبها\", words 7-9. EN: \"Al-Baghawi compares this to the words of al-Khidr: {{ayah:18:79:7-9}}.\" AR: \"يشبه البغوي ذلك بقول الخضر: {{ayah:18:79:7-9}}.\""
+ },
+ "80.vocab1.-4b9750ed21c5cec3": {
+  "verdict": "supported",
+  "id": "N3"
+ },
+ "80.vocab3.-2f300161ba5b78ff": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "81.theme.-743e6b77fea2207c": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "81.note.-2d2a2a5e6cc37428": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "81.vocab1.-2f7bdbb4e637c04d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "81.vocab3.-3e8b204c3d1c9b0e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "82.theme.-3e1131f207a8094e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "82.note.50ddc9cb97c7ef62": {
+  "verdict": "partly",
+  "id": "K1",
+  "why": "The report of the three sayings is one explanation (T1: \"وقيل\"), but it is not marked as such, and the quoted \"إني سقيم\" is left unexplained, so a learner may take it that Ibrahim lied. Leave it out, out of respect for him. EN: \"Ibn Kathir explains that no one but Allah is able to forgive sins in this world and the next. Al-Baghawi says that all of this was Ibrahim's argument to his people: whoever does not do these things is not fit to be God.\" AR: \"يوضح ابن كثير أنه لا يقدر على مغفرة الذنوب في الدنيا والآخرة إلا الله. ويذكر البغوي أن هذا كله احتجاج من إبراهيم على قومه: فلا يصلح للإلهية من لا يفعل هذه الأفعال.\" SRC: K1,B3"
+ },
+ "82.reflection.687f719c53ca5489": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "82.vocab5.-794a55802c3c7acf": {
+  "verdict": "supported",
+  "id": "N3"
+ },
+ "82.vocab7.-5c631c35c7252a5a": {
+  "verdict": "supported",
+  "id": "T12"
+ },
+ "83.theme.-3973f3abf3501f48": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "83.note.146e1415dac4559a": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "83.prayer.794ca8c36ed2f4ce": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "83.vocab1.3b4fa09e0bde040a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "83.vocab3.-4da98bb0dfad481c": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "83.vocab4.6eb4629a5c02c2c3": {
+  "verdict": "partly",
+  "id": "K6",
+  "why": "\"واجعلني مع\" is cut off (with whom?), and \"join me\" can be read as \"come to me\". EN: \"and make me join them\" AR: \"وألحقني: وضمني إليهم واجعلني معهم\""
+ },
+ "84.theme.-43a425428e10f84f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "84.note.-1f4a0fc8973b0b1f": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "84.action.257f544919405587": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "84.similar.-61007eeef7c41e8c": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "84.vocab2.6213e6a401851259": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "84.vocab5.23381a3d3b075628": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "85.theme.680a6a0aa4ffdf45": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "85.note.260e752ac627fd66": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "85.vocab2.-79f25f39f08a4220": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "85.vocab4.57bb7a5f1a4a2c72": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "86.theme.163373fdfb78cb87": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "\"Made no duaa for him\" clashes with the first sentence, where he did make duaa; the sense is that he stopped after it became clear (E4: \"no longer supplicated\"). EN: \"Ibrahim asked Allah to forgive his father, who had strayed from the truth through shirk. This duaa was before it became clear to him that his father was one of the people of Hellfire. When that became clear, he disowned him and no longer made duaa for him.\" AR: \"سأل إبراهيم ربه المغفرة لأبيه الذي ضل عن الحق بسبب الشرك. وكان هذا الدعاء قبل أن يتبين له أن أباه من أصحاب الجحيم، فلما تبين له ذلك تبرأ منه ولم يعد يدعو له.\" SRC: M1,B1,E4"
+ },
+ "86.note.-792952639d832d34": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "Ibrahim is not named, so in \"Allah would rescue his father\" and \"ينقذ الله أباه\" the pronoun falls grammatically on Allah. This must not stand. EN: \"Al-Muyassar explains that Ibrahim was asking for his father to be rescued by Allah from misguidance to guidance, and so to be forgiven.\" AR: \"في التفسير الميسر أن إبراهيم سأل لأبيه أن ينقذه الله من الضلال إلى الهدى، فيغفر له.\""
+ },
+ "86.similar.-34a041a3fcf6faa2": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "86.vocab0.292a3610884be043": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "86.vocab5.-53404fcecc4115c": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "87.theme.-130ab4e56af6a04c": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "87.vocab1.-3135e49538fb2b91": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "87.vocab3.15de6dbc3bc94d61": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "88.theme.-578b64863290f4eb": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "88.note.269f4e8f38825fe3": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "88.vocab2.0ca09007a139b61e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "88.vocab5.7ed6279e9bb1f088": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "89.theme.-743a4b86b002ad63": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "\"من جاء الله\" can be read as \"the one to whom Allah came\". Also, being free of showing off and self-admiration is given as a settled condition of being saved, although this is one work's list and most commentators (B1) speak of shirk and doubt. EN: \"The one who is saved comes to Allah with a sound heart, free of shirk and hypocrisy. Such a person benefits from the wealth he spent in Allah's cause and from his children who make duaa for him.\" AR: \"الناجي هو من يلقى ربه بقلب سالم من الشرك والنفاق. فهذا ينتفع بماله الذي أنفقه في سبيل الله، وبأبنائه الذين يدعون له.\" SRC: M1,N1,S1"
+ },
+ "89.note.34b3ab6153d7d737": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "89.reflection.456e2f6756d3f17c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "89.vocab4.-2ddf8c715d0b5aec": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The Arabic does not gloss the word but adds a statement (\"the heart is the place of faith and intention\") that is not in M1 or B1 and not in the English. EN: \"with a heart\" AR: \"بقلب: بفؤاد\""
+ },
+ "89.vocab5.-236ccba014f625e7": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "90.theme.0e396322728fe235": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "90.note.-7f84d6d7bb58abc3": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "90.reflection.-1c188e47bf736b70": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "90.vocab0.2f01bc6041b6092f": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "90.vocab2.1c46a726d88ce4fd": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "91.theme.-6e52e7cf8b778fd6": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "91.vocab0.67394702c3779569": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "91.vocab1.-1d1f35589005574a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "91.vocab2.053b07e02a76f013": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "92.theme.-68708590e9199afa": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "92.vocab2.-2ec7337d5568eda8": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "92.vocab5.-694345b0417103b7": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "93.theme.-41294469e4761167": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "93.vocab4.1bf1c7d8817376d8": {
+  "verdict": "partly",
+  "id": "B1",
+  "why": "The Arabic gives only \"they keep you from the punishment\" and leaves out the basic meaning, help, which is all the English has. EN: \"they help you and protect you\" AR: \"ينصرونكم: يعينونكم ويحمونكم\""
+ },
+ "93.vocab6.-2ca0a364d1e9f3b4": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "94.theme.4960e9111e9ed4f4": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "94.note.2ce1b667a4389c6a": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "\"والذين أضلوهم\" reads two ways, those who misled them or those whom they misled (E1 takes the second), so the English settles something N1 leaves open; \"ما كانوا يعبدونه\" has no owner. EN: \"Who are the two groups? Al-Sa'di says: what was worshipped, and those who worshipped it. Ibn Kathir speaks of the disbelievers and their leaders. Qatadah and Muqatil said that \"those who went astray\" here are the devils.\" AR: \"من الفريقان؟ عند السعدي: المعبودات، والعابدون لها. ويذكر ابن كثير الكفار وقادتهم. وقال قتادة ومقاتل إن الغاوين هنا هم الشياطين.\" SRC: S1,K1,B6"
+ },
+ "94.vocab0.-6af4c6a8558dd69": {
+  "verdict": "supported",
+  "id": "B4"
+ },
+ "94.vocab3.38888a63dc08ee4a": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "95.theme.-4b2d7133f267f2cd": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "\"With them\" and \"معهم\" have no owner in the card. EN: \"The helpers of Iblis are thrown into Hellfire together with the people of misguidance, all of them without exception.\" AR: \"ويلقى في النار مع أهل الضلال أعوان إبليس كلهم بلا استثناء.\""
+ },
+ "95.note.-4dfc3c192832a286": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "95.vocab0.-e8b7ba8dcc6f66d": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "96.theme.-1564b601243e1194": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "\"من عبدوهم\" and \"من أضلوهم\" each read two ways (those they worshipped or those who worshipped them; those who misled them or those they misled). EN: \"In Hellfire, those who went astray argue with those they worshipped and those who misled them, and they admit their error.\" AR: \"في النار يتجادل أهل الضلال مع معبوداتهم ومع من كان سببا في ضلالهم، ويعترفون بخطئهم.\""
+ },
+ "96.vocab3.-7935521d30293e03": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "97.theme.6c4bd82d75a79fb4": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "97.note.166e8c24eb1963ad": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "97.vocab0.-eef62770a2e9068": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "97.vocab4.-5d31daee4545521f": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "97.vocab5.59b0fee89dc87b8a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "98.theme.3cbe4d461597c538": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "\"من عبدوهم\" can also be read as \"those who worshipped them\", and the chain of pronouns after it does not settle it. EN: \"Those who went astray tell those they worshipped: we were in error when we made you equal to the Lord of all creation, and worshipped you as we worshipped Him.\" AR: \"يعترف أهل الضلال أمام معبوداتهم بأنهم ضلوا حين جعلوها مثل رب المخلوقات كلها، فعبدوها كما يعبدون الله.\""
+ },
+ "98.note.-4b1b462a98b372e5": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "\"They made them equal\" and \"سووهم\" name neither side. EN: \"Al-Sa'di explains that the idol worshippers made their idols equal to Allah in worship, love, fear and hope. They did not make them equal in creating, for they accepted that Allah is the Lord of all the worlds.\" AR: \"يوضح السعدي أن عابدي الأصنام سووا أصنامهم بالله في العبادة والمحبة والخوف والرجاء. ولم يسووها به في الخلق، فقد كانوا يقرون بأن الله رب العوالم كلها.\""
+ },
+ "98.prayer.6c40dfeffb15bfdb": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "98.vocab1.-274ae9504dce01b": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "\"نجعلكم متساوين\" means \"we make you equal to one another\", which is not the sense. EN: \"we make you equal to another\" AR: \"نسويكم: نجعلكم مثل غيركم في المنزلة\""
+ },
+ "99.theme.19f7433ea2366d61": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "99.note.7a45cf6c4c297546": {
+  "verdict": "partly",
+  "id": "B2",
+  "why": "\"Who are they?\" can point to those who went astray, the subject of the theme, and not to the criminals. EN: \"Who are these criminals? Muqatil said: the devils. Al-Kalbi said: the earlier people whose example they followed. Al-Tabari says: Iblis, and the son of Adam who began the practice of killing.\" AR: \"من هؤلاء المجرمون؟ قال مقاتل: الشياطين. وقال الكلبي: الأولون الذين اقتدوا بهم. وعند الطبري: إبليس وابن آدم الذي سن القتل.\""
+ },
+ "99.vocab1.22d0bfa3c6498fef": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "99.vocab3.-122ae67e11a3b34d": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "100.theme.0e4ac88881146305": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "The English says \"see\", the Arabic \"يقر حينها\" (admit at that time); the sources give their spoken words. EN: \"Those who went astray then admit that they have no one to intercede for them with Allah and save them from His punishment.\" AR: \"يقر أهل الضلال حينها بأنه لا أحد يشفع لهم عند الله ويخلصهم من عذابه.\""
+ },
+ "100.note.53bd333d7b09eec2": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "100.vocab3.38815edeec344e94": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "101.theme.10ecd105572c47ac": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "101.note.46659381cc7afb12": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "101.action.-60a8bb2416221aa0": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "101.vocab1.-60cb1776f83ee21a": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "102.theme.47d3f235aa7a920b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "102.note.1ca93bcd0da5eb3b": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "102.action.-5e94cb1cf0f974ed": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "102.vocab3.-65b19364018b3cc1": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "103.theme.-284243b4877686d9": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "\"Most of them\" follows \"those who take lessons\", so it seems to say that most of those were not believers; who is meant also differs between the works (N1: those who heard the story, E3: those who rejected what Ibrahim brought). EN: \"The story of Ibrahim, and what becomes of the deniers, hold a lesson for those who take heed. Al-Muyassar explains that most of those who heard this story did not become believers.\" AR: \"في قصة إبراهيم وما ينتهي إليه المكذبون درس لمن يعتبر. وفي التفسير الميسر أن أكثر الذين سمعوا هذه القصة لم يصيروا مؤمنين.\""
+ },
+ "103.note.4b378aa9dec6ee84": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "103.vocab3.-4143364ff407484e": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The Arabic gives only \"a lesson\" and leaves out the basic meaning, sign, which the English has. EN: \"truly a sign, a lesson\" AR: \"لآية: لعلامة وعبرة\" SRC: M1,T1"
+ },
+ "103.vocab7.-404b15926d927ade": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "104.theme.528b65d6d6facf80": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "104.note.61ec4b047b0cd008": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "104.vocab3.-6652227b34973aa0": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "104.vocab4.-3dd9b00e10b255d2": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "105.theme.-327d7dcfc377288": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "105.vocab0.-78415a08a67f622d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "105.vocab3.-14a8b8b1c8cde967": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "106.theme.47cd5d5e2867105b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "106.note.-3eeed561c5b29146": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "106.vocab3.7945d5fbacd64218": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "106.vocab6.-2ad94688fa06813a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "107.theme.14aa93970a6bfbee": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "107.action.-773d8f0e0087a000": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "107.vocab2.6707f175342b7a3d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "107.vocab3.116b13bd55686fef": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "108.theme.2391f9d5d0ffc885": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "In \"بعبادته وطاعته، وأن يطيعوه فيما يأمرهم به\" the second pronoun reads as Allah again, while Nuh is meant; the English separates them only by a capital letter. EN: \"Nuh told his people to be mindful of Allah by worshipping and obeying Him, and to obey Nuh himself in what he commands and what he forbids.\" AR: \"أمر نوح قومه أن يتقوا الله بعبادته وطاعته، وأن يطيعوا نوحا نفسه فيما يأمرهم به وما ينهاهم عنه.\""
+ },
+ "108.note.075e970db3c3070c": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "108.vocab0.0b60c99046d0efb3": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "108.vocab2.724d67c56070f786": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "109.theme.-649b4c85fcbc0edd": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "109.note.-2632d0c87c9185c8": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "The English says that he wanted \"their own good\"; the Arabic and S1 say sincere advice to them (النصح لهم). EN: \"Al-Sa'di explains that all Nuh wanted was to give them sincere advice, and that they walk the straight path.\" AR: \"يوضح السعدي أن غاية ما أراده نوح هو النصح لهم وأن يسلكوا الصراط المستقيم.\""
+ },
+ "109.reflection.312d19a0fb949ba0": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "109.vocab1.-29e3f09b75ec900f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "109.vocab4.-1fae68c8a92ffc5f": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "110.theme.-42741957273293b": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "\"أن يخافوا عقاب الله وأن يطيعوه\" reads as obeying Allah; the verse and the English say obeying Nuh. EN: \"Nuh repeated his call to his people: fear Allah's punishment, and obey me.\" AR: \"كرر نوح دعوته لقومه أن يخافوا عقاب الله وأن يطيعوا نبيهم نوحا.\""
+ },
+ "110.note.-28a275b60148325c": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "110.similar.3f91bb77b0372240": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "110.vocab2.-7c8e6d1a6446e753": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "52.theme.-5ade131fa14c4a59": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "53.theme.545b93f236506f8b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "55.theme.0fc3155af87ebc32": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "59.note.-639cfff30c975f07": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "68.vocab4.-4bbb72714a4f3f4e": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "74.note.0-8f180e6fb3560a": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "74.vocab3.-113988e466a8cbd7": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "76.vocab1.0a5316a55a073041": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "80.similar.2c02d81a14448909": {
+  "verdict": "partly",
+  "id": "B1",
+  "why": "\"This\" / \"ذلك\" has no owner: the field never says what is being compared, so the quote about the ship makes no sense to a learner. B1 gives the point: Ibrahim ascribed illness to himself out of good manners. EN: \"Ibrahim ascribed illness to himself out of good manners, although illness and healing are both from Allah. Al-Baghawi compares this to the words of al-Khidr: {18:79:7-9}.\" AR: \"نسب إبراهيم المرض إلى نفسه من حسن الأدب، مع أن المرض والشفاء كليهما من الله. ويشبه البغوي ذلك بقول الخضر: {18:79:7-9}.\" (the quote token stays the same as in the current field)"
+ },
+ "82.note.-20425c253d5a3901": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "82.vocab1.-6e8778fb8efc8833": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "83.vocab4.-5576b86bf5bed18f": {
+  "verdict": "supported",
+  "id": "K6"
+ },
+ "86.theme.721777518e21c1bf": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "86.note.-3be25b5eeda30c25": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "89.theme.15cef8302c7443ec": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "89.vocab4.-405db13d1e0653d0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "93.vocab4.-1b308be8305b37ae": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "94.note.3d2117ab204617f8": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "95.theme.-2615717f4b57ce70": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "96.theme.07196bf82f2c14fc": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "98.theme.-726046729d81d37": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "98.note.-66145e70c693b3ab": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "98.vocab1.-5aba03a984c7656e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "99.note.0-a9a3e6d1d6d2bf": {
+  "verdict": "partly",
+  "id": "B2",
+  "why": "In al-Kalbi's view \"they followed\" / \"اقتدوا بهم\" has no owner; it can be read as the criminals or devils following earlier people. In B2 it is the speakers, those led astray, who followed them. EN: \"Who are these criminals? Muqatil said: the devils. Al-Kalbi said: the earlier people whose example was followed by those who went astray. Al-Tabari says: Iblis, and the son of Adam who began the practice of killing.\" AR: \"من هؤلاء المجرمون؟ قال مقاتل: الشياطين. وقال الكلبي: الأولون الذين اقتدى بهم أهل الضلال. وعند الطبري: إبليس وابن آدم الذي سن القتل.\""
+ },
+ "100.theme.6d0f4bcca7c60708": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "101.vocab2.1df2e69801f821d9": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "103.theme.-349ca2b66647e925": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "103.vocab3.00bb900ac0451189": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "108.theme.-394ef0adf19ff2db": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "109.note.24562a02576282be": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "\"All Nuh wanted\" / \"غاية ما أراده نوح\" is too wide: S1 limits this to what he wanted from his people (منكم), and the same sentence says he hoped for nearness to Allah and a great reward. EN: \"Al-Sa'di explains that all Nuh wanted from his people was to give them sincere advice, and that they walk the straight path. For himself he hoped for nearness to Allah and a great reward from Him.\" AR: \"يوضح السعدي أن غاية ما أراده نوح من قومه هو النصح لهم وأن يسلكوا الصراط المستقيم. أما هو فكان يرجو القرب من الله والثواب الجزيل منه.\""
+ },
+ "110.theme.10bd540bbbca9fd0": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "80.similar.-157ac861d70b76cc": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "99.note.32611156a814c123": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "109.note.42f9add441bd2c3a": {
+  "verdict": "supported",
+  "id": "S1"
+ }
+}

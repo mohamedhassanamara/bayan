@@ -1,0 +1,901 @@
+{
+ "181.theme.0ce5ed82ac97fb62": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "181.note.-481ffb5e6c237f74": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "181.vocab0.-fd9fa441bd27126": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "181.vocab5.5b123162c5204b84": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "182.theme.3cae551a0e47966a": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "182.reflection.-5d16bde96d1a0b9c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "182.vocab1.3057d4c8ae0a8fa5": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "182.vocab2.158f801373b22252": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "183.theme.02b402dd7213cf0a": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "183.note.44ee8f8902d2f536": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "183.action.-785d98846c53c214": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "183.vocab1.-762f2ba547f6acd1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "183.vocab5.078f9affdd8426ef": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "184.theme.-4316c6ca5fc48014": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "184.note.-6e6cc3e1a285250c": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "184.prayer.509f8f5c44554325": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "184.similar.-7f15ac0ad83532c1": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "184.vocab3.-4c7d37c7f4bcc947": {
+  "verdict": "partly",
+  "id": "T1",
+  "why": "Arabic grammar fault: \"أي الناس المخلوقين\" explains the nominative \"الخليقة\" and cannot stand in that case. EN: \"the created people, the creation\" AR: \"الجبلة: الخليقة، أي من خلقهم الله\""
+ },
+ "185.theme.-243409899e309358": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "185.note.7f12a131873a1da5": {
+  "verdict": "partly",
+  "id": "T2",
+  "why": "\"ممن يعللون\" is unvowelled and is easily read as active (\"those who give excuses\"), which reverses the English \"one who is kept going\"; the passage means the passive. EN: \"Ibn Kathir explains the last word as \"bewitched\", and notes that Thamud had answered their messenger in the same way. Al-Tabari explains it differently: you are kept going with food and drink as we are, and you are not an angel.\" AR: \"يفسر ابن كثير الكلمة الأخيرة بالمسحورين، ويذكر أن ثمود أجابت رسولها بمثل هذا. وللطبري تفسير آخر: أنت مثلنا تعيش على الطعام والشراب، ولست من الملائكة.\""
+ },
+ "185.vocab4.-3a716bfa57b3b093": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "186.theme.7631d5e878a7395a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "186.similar.-198bd4a2ace1dce0": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "186.vocab3.69362581c5f3cec3": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "186.vocab6.-e0af3bb5abc45a5": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "187.theme.5128d7cf34d56dfc": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "187.similar.-39064a595ed91db4": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "187.vocab0.361b822b058bd3cc": {
+  "verdict": "supported",
+  "id": "E1"
+ },
+ "187.vocab2.5b7946cee8b82e18": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "188.theme.-d3d75dfe661301c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "188.note.-5b1510f3b7f23e9": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "188.vocab2.-475c2c60c63880e0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "189.theme.-4c8021cf554db079": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "189.note.658bde15ed2e6d41": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "189.vocab1.-506fdc05d6aca803": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The languages differ: the Arabic adds \"and destroyed them\", which the English lacks. EN: \"so it seized them, struck them\" AR: \"فأخذهم: فأصابهم ونزل بهم\""
+ },
+ "189.vocab4.0f5e64856109e0f0": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "190.theme.-71c4315eaeef0c95": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "190.note.-4b91ad3522f50494": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "190.vocab3.1b8d5ca802a74143": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "191.theme.-2ef1e3d96ff4d453": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "191.note.-6b0355d5676e76dc": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "191.vocab3.5956f8e59651f603": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "191.vocab4.-2b5301a1d2a73626": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "192.theme.-569a7e23c6d431cc": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "192.note.-77231fd2361e336b": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "192.similar.484e033e9a2b82dd": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "192.vocab1.-57490bcbe4757f8": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "192.vocab3.-4b90939fe2ee1de1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "193.theme.-81e486be4b943db": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "193.note.4a3f533f986ca255": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "193.similar.-719e8cf7ca2a9525": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "193.vocab2.5a6c9d27247c6941": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "193.vocab3.-2c6bc252d019f0b1": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "194.theme.1fe13ff215d78a15": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "194.note.12ebb09ac037b4c6": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "194.vocab1.-6c53ee5d94913335": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "194.vocab4.-62afcc9ebd1ecbbf": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "195.theme.-5f67e8535e716639": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "195.note.19484dc2d0feed34": {
+  "verdict": "supported",
+  "id": "T7"
+ },
+ "195.action.-2e8ac358bf929a96": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "195.vocab0.-3e93eae9bb37fd76": {
+  "verdict": "supported",
+  "id": "E1"
+ },
+ "195.vocab2.-68e87c2cbcdfe08e": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "196.theme.-7f6bb94d1600151f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "196.note.0ecb257dad53a83a": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "196.similar.-2421c23d6b702d18": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "196.vocab2.-5c62f1061c8f1faf": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "196.vocab3.147f12d87e441241": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "197.theme.64d242228b23b560": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "197.note.6c76f2e1c525fad7": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "197.reflection.-5004bc8574d4fe71": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "197.vocab3.-43a1751b8578cf25": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "197.vocab6.2b942074770fca54": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "198.theme.7ec5176403debc87": {
+  "verdict": "partly",
+  "id": "B2",
+  "why": "A disputed point is given as settled: T2 explains the word here as beasts that cannot speak, and neither theme nor note tells the reader. EN: \"The verse supposes a different case: that Allah had sent this Quran down to a man whose language was not Arabic. The next verse tells how the deniers would have answered. Al-Tabari explains it here as beasts that cannot speak.\" AR: \"تفترض الآية حالة أخرى: لو أن الله أنزل هذا القرآن على رجل لا يتكلم العربية. وتبين الآية التالية كيف كان المكذبون سيقابلون ذلك. ويفسر الطبري الكلمة هنا بالبهائم التي لا تنطق.\" SRC: M1,B2,N1,T2"
+ },
+ "198.note.7e998d75ae667026": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "198.vocab1.-1e424ca068bed2f0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "198.vocab4.15025799b2c002dd": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "199.theme.-31c3a8204ddcd348": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "199.note.-426f5219504edd8": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "199.similar.4d46cf52b8e39842": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "199.vocab0.170c57d771fd254e": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "199.vocab5.-79bcf07b9130b888": {
+  "verdict": "supported",
+  "id": "E1"
+ },
+ "200.theme.-2fea55566aedb47e": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "200.note.-19637280708595e": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "200.vocab1.-1b838a08912aa71b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "200.vocab4.-7dff37343eac248b": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "201.theme.-4d4cbbf629499fcd": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "201.note.-68c2ece84a76de69": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "201.vocab4.-6b5f7858c112e35c": {
+  "verdict": "supported",
+  "id": "E1"
+ },
+ "201.vocab6.-e0baa1be37b2bba": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "202.theme.121d5d94bbf45320": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "202.vocab1.-7512c445522818c3": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "202.vocab4.-307bf118f7d14ae1": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "203.theme.630ceaa629a258eb": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "203.note.377dc9a752373d99": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "203.similar.-1e74e8831077150c": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "203.vocab3.-2383496094ebc4e9": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "204.theme.293e63447f7d61ea": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "204.note.-3cbdadbef22f3c68": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "204.vocab1.-7e882972027130e7": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "205.theme.444121f239f7d797": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "205.vocab0.3f416ed7fb6a06ac": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "205.vocab2.-78215a17dd4f1e2c": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "205.vocab3.0805fb8c3793ef8c": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "The languages differ: the Arabic says \"many years\", the English only \"years\". EN: \"years; here: many years\" AR: \"سنين: أعواما، والمراد هنا أعوام كثيرة\""
+ },
+ "206.theme.-738e64f8b9b4c1d": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The verse continues the supposition of 26:205 (\"what if\"), but both languages tell it as an event that has already happened to them; \"ما خوفوا به\" can also be read as active. EN: \"The question goes on: what if, after that long time of enjoyment, the punishment they had been warned of then came to them, for denying Allah's signs and His Messenger?\" AR: \"ويستمر السؤال: ماذا لو نزل بهم بعد ذلك الزمن الطويل من النعيم العذاب الموعود، على كفرهم بآيات الله وتكذيبهم رسوله؟\" SRC: M1,N1,T1"
+ },
+ "206.vocab1.-4c019497ab30ab5c": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "206.vocab4.-1de9c3f8bc064b4a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "207.theme.138affeff825c78c": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "207.note.-b25df578e2b921a": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "207.reflection.1cb2937086fed14e": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "207.vocab1.215b397355f1b674": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "207.vocab5.-393f5e5442908c04": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "208.theme.72e18f800a8f0815": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "208.note.396d2319362edb28": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "208.similar.-13d08ee6c5af6aa8": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "208.vocab1.1c3f84af72667e88": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "208.vocab3.-602bdc49d1a7892f": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "208.vocab6.16c0e47acd4f67de": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "209.theme.-7085d2fc4b4dd1b2": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "209.similar.-517ab2be3020ea6d": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "209.vocab0.1db8d2c33d9690c4": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "209.vocab3.5e6d2297eef6124f": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The Arabic adds \"in judgement\", which is in neither the English nor the cited sentences; they speak of punishing people after they were warned. EN: \"unjust\" AR: \"ظالمين: جائرين\""
+ },
+ "210.theme.-8986af17dad3b03": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "210.note.52c75931d29dcd96": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "210.vocab1.-16f8bd56dfd72d8f": {
+  "verdict": "supported",
+  "id": "E1"
+ },
+ "210.vocab3.-2d4fec3549770337": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "211.theme.1cef89f02c52a220": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "211.note.30fe62a97adf04c7": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "211.vocab1.19322fafa350c2cf": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "211.vocab4.0b1f32ab60341bd9": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "212.theme.-6bceb3ad03ffc74b": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "212.note.13c92756f66606ff": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "212.similar.41bd7dd74646de7d": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "212.vocab2.-7b670254e9dd152d": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "212.vocab3.7929d055b46e0560": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "213.theme.13e841c5094d3056": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "213.note.20f6eae86360a729": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "213.prayer.1fb4200066e855c0": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "213.vocab1.-53afc3f2ef2650a7": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "213.vocab4.-503ddc0599b1f2ad": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "213.vocab8.11e0f12156156d20": {
+  "verdict": "supported",
+  "id": "E2"
+ },
+ "214.theme.7315bad09a57c605": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "214.note.-261af39cd58691a": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "S1 speaks of the Prophet's own nearest relatives and his kindness to them (\"وأحقهم بإحسانك\"); the card turns this into a general rule about every person's relatives. EN: \"Al-Sa'di explains that the Prophet's nearest relatives had the most right to his kindness, and that this command does not cancel the warning to all people. The Prophet, peace be upon him, carried it out: he called all the clans of Quraysh and spared no effort in advising them.\" AR: \"يوضح السعدي أن أقرب الناس إلى النبي صلى الله عليه وسلم أحقهم بإحسانه، وأن هذا الأمر لا يلغي إنذار الناس جميعا. وقد امتثل النبي صلى الله عليه وسلم، فدعا بطون قريش كلها، ولم يدخر جهدا في نصحهم.\""
+ },
+ "214.action.2a92f4ce739f4d9f": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "214.vocab0.5da9672ee45ad7dd": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "Unvowelled \"وخوف من العذاب\" reads naturally as the noun \"and fear of the punishment\", not as the command \"and warn\". EN: \"and warn them of the punishment\" AR: \"وأنذر: وحذرهم من العذاب\" SRC: N1,T2"
+ },
+ "214.vocab1.2ffa678595eb6cd4": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "214.vocab2.-1588b26efad08833": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "215.theme.0ca44d17b3c826d5": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "215.action.-37e56a1aeabafff5": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "215.similar.14c89caf7e3828bb": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "215.vocab0.3038577c351f9c8e": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "Unvowelled \"ألن\" standing alone is read as the question word \"will not...?\", so the meaning is lost. EN: \"and lower; here: be gentle\" AR: \"واخفض: ضد ارفع، والمراد هنا: كن لينا رفيقا\""
+ },
+ "215.vocab1.-7a84103c16dba781": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "216.theme.-67a65371c18ad94f": {
+  "verdict": "partly",
+  "id": "T1",
+  "why": "A disputed point is given as settled: only T1 limits \"they\" to the close relatives. M1 does not name them, and S1-S2 read it of believers. EN: \"If they disobey the Prophet, peace be upon him, and do not accept the call to Allah's oneness, he is to tell them that he has no part in the shirk and sins that they commit. Al-Tabari explains that his close relatives are meant.\" AR: \"إن عصوا النبي صلى الله عليه وسلم ولم يستجيبوا لدعوته إلى توحيد الله، فعليه أن يخبرهم أنه بريء مما يعملون من الشرك والمعاصي. ويبين الطبري أن المقصود أقاربه الأدنون.\""
+ },
+ "216.note.26bcc6180e4db96e": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "216.vocab1.42ad06f12c05888f": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "216.vocab4.-414a0234cba5fded": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "217.theme.7a857397e7dd9720": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "217.note.-60aeb43da63cea4b": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "217.prayer.-fc442bc1ee9e882": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "217.vocab0.22c0420ee5511af7": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "218.theme.5ef172bb2b1697a2": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "218.note.6230622705bb1471": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "218.action.16c0c581f01b7283": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "218.similar.-3635703994b0955b": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "218.vocab1.0d3c64afc63f6829": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "218.vocab3.5fe57c88501e97ea": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "219.theme.68f7bdb11a14e844": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "219.note.-64ed170d4ae90faa": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "219.vocab0.-382e8d4d852bb129": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "219.vocab2.-5828fa7ab340db6c": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "220.theme.-24bee4a6a4206158": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "220.note.-544c7a0337b6971e": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "220.prayer.485c4c4940cff245": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "220.similar.-132a0b8666f9654d": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "220.vocab2.-633cb18b00684486": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "220.vocab3.55a41b615189299d": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "221.theme.-354a470a0fb06eaf": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "221.note.776ef2c5d9eae00d": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "221.vocab1.-32167abb182e610f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "221.vocab4.-36777a1c8ad56314": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "222.theme.-2287d11859e82195": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "222.note.7d7bbe49d94688c1": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "222.vocab3.73eef0664e4afe64": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "222.vocab4.414eb777782d5c2b": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "223.theme.-7b660293d982125b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "223.note.0-5cefc00b7c4fd0": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "223.vocab0.-5ff1a301a47b769c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "223.vocab1.-35c88cafcc8597b8": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "223.vocab3.629ad2ccf24bc73a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "224.theme.-5e753ddd5fe2c0e8": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "224.note.2b4982b3de5fae1f": {
+  "verdict": "supported",
+  "id": "B4"
+ },
+ "224.vocab0.6c2e2cacb0020c35": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "224.vocab2.-17c8828903b65dd": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "225.theme.78e099c2e9ad7730": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "225.note.-2f837b65d120055c": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "225.vocab5.-31b4aac0d8852c32": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "225.vocab6.-2c97b19488448c7d": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "226.theme.5dfe62e80ab1af34": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "226.note.3310dc3837f9d4e5": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "226.reflection.-31af22b3617d40f7": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "226.vocab1.1b9d1903beb53ee9": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "226.vocab4.-3d2b44efd6e2ef0f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "227.theme.15c26b4fd0b704a6": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "Unclear pronouns in the Arabic: in \"أعداء الله بعد ظلمهم له\" the word \"له\" attaches most easily to Allah, as if they had wronged Him; the poets are meant. EN: \"An exception: poets who believe, do good deeds, remember Allah much, and take their right from Allah's enemies after being wronged. Those who did wrong through shirk and by attacking Allah's servants will come to know to what end they will return.\" AR: \"يستثنى من الشعراء المؤمنون الذين يعملون الصالحات، ويكثرون من ذكر الله، ويأخذون حقهم من أعداء الله بعد أن وقع الظلم على هؤلاء الشعراء. أما الظالمون بالشرك والاعتداء على عباد الله فسيعلمون إلى أي مصير يرجعون.\""
+ },
+ "227.note.-5e4e4c46c38e5a0d": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "227.action.-44d7c34eac24ec0d": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "227.vocab8.-790902eb9bffd35e": {
+  "verdict": "supported",
+  "id": "E1"
+ },
+ "227.vocab12.-11bf08d2b552a388": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "227.vocab17.4f3f56ca379f1b76": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "184.vocab3.55776c94208e9f05": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "185.note.-1c53ec1e9f404c2d": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "189.vocab1.375c5361c7def3cd": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "198.theme.22c7d54b9a0cba36": {
+  "verdict": "partly",
+  "id": "T2",
+  "why": "In the last sentence the owner of \"it\" is unclear in English (the verse, the Quran, the case, the next verse), while the Arabic says \"الكلمة\" without saying which word. Al-Tabari is explaining \"al-a'jamin\" only. EN: \"The verse supposes a different case: that Allah had sent this Quran down to a man whose language was not Arabic. The next verse tells how the deniers would have answered. Al-Tabari explains \"al-a'jamin\" here as beasts that cannot speak.\" AR: \"تفترض الآية حالة أخرى: لو أن الله أنزل هذا القرآن على رجل لا يتكلم العربية. وتبين الآية التالية كيف كان المكذبون سيقابلون ذلك. ويفسر الطبري لفظ \"الأعجمين\" هنا بالبهائم التي لا تنطق.\""
+ },
+ "205.vocab3.3ebcfac5a7f6bdae": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "206.theme.-675759240c554365": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "209.vocab3.-5be5efde11fce55b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "214.note.-580d617e816db558": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "214.vocab0.-4f95b7c21f9f6911": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "The printed word is only \"and warn\"; it carries no pronoun. \"them\" and the \"هم\" in \"وحذرهم\" stand for the next word (your clan), so a learner would look for a pronoun that is not there. EN: \"and warn (of the punishment)\" AR: \"وأنذر: أمر بالإنذار، أي التحذير من العذاب\""
+ },
+ "215.vocab0.2d4641f4a424f3af": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "216.theme.-59492c608eb2bc7c": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "227.theme.4adcbcfc0efda5e5": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "198.theme.0083fd06b9aae047": {
+  "verdict": "partly",
+  "id": "T2",
+  "why": "The last sentence names al-Tabari, but no cited sentence (nor any passage in the packet) names him; the rules allow a scholar's name only when it is in the cited sentence. The view itself is in T2 and should be given as one explanation. The rest is supported. EN: \"The verse supposes a different case: that Allah had sent this Quran down to a man whose language was not Arabic. The next verse tells how the deniers would have answered. One explanation takes \"al-a'jamin\" here as beasts that cannot speak.\" AR: \"تفترض الآية حالة أخرى: لو أن الله أنزل هذا القرآن على رجل لا يتكلم العربية. وتبين الآية التالية كيف كان المكذبون سيقابلون ذلك. وفي أحد التفسيرات أن \"الأعجمين\" هنا هي البهائم التي لا تنطق.\""
+ },
+ "214.vocab0.-6d1d161ece5209ac": {
+  "verdict": "supported",
+  "id": "T2"
+ }
+}
