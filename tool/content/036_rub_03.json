@@ -1,0 +1,969 @@
+{
+ "60": {
+  "theme": {
+   "en": "Allah reminds them, in rebuke: did I not instruct you through My messengers, children of Adam, not to worship Satan or obey him? He is an enemy to you, and his enmity is plain.",
+   "ar": "يذكرهم الله توبيخا لهم بأنه أوصى بني آدم على ألسنة رسله ألا يعبدوا الشيطان وألا يطيعوه، فهو عدو لهم ظاهر العداوة.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi and al-Tabari explain that worshipping Satan here means obeying him in disobedience to Allah.",
+   "ar": "يوضح البغوي والطبري أن عبادة الشيطان هنا هي طاعته في معصية الله.",
+   "src": [
+    "B1",
+    "T2"
+   ]
+  },
+  "action": {
+   "en": "When something pulls you towards a wrong, say \"I seek refuge in Allah from Satan\" and turn to something good.",
+   "ar": "إذا شدك شيء إلى خطأ، فقل \"أعوذ بالله من الشيطان\" وانصرف إلى عمل طيب.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "I instruct, command",
+    "ar": "أعهد: أوصي وآمر",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 12,
+    "en": "plain, open",
+    "ar": "مبين: واضح ظاهر",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "61": {
+  "theme": {
+   "en": "Allah instructed the children of Adam to worship Him alone. Worshipping and obeying Him is the straight path that leads to His pleasure and to Paradise.",
+   "ar": "أمر الله بني آدم أن يعبدوه وحده. فعبادته وطاعته هي الطريق المستقيم الموصل إلى رضاه وإلى الجنة.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di says that all the knowledge and deeds of the straight path come back to two things: worshipping and obeying Allah, and disobeying Satan.",
+   "ar": "يذكر السعدي أن علوم الصراط المستقيم وأعماله ترجع إلى أمرين: عبادة الله وطاعته، ومعصية الشيطان.",
+   "src": [
+    "S2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "worship Me, giving worship and obedience to Me alone",
+    "ar": "اعبدوني: أفردوني بالعبادة والطاعة",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "a path, a way",
+    "ar": "صراط: طريق",
+    "src": [
+     "M1",
+     "T3"
+    ]
+   }
+  ]
+ },
+ "62": {
+  "theme": {
+   "en": "Satan has led a great many people astray from the truth. Did they not have minds to tell them to obey their Lord and to warn them against obeying Satan?",
+   "ar": "لقد أضل الشيطان عن الحق خلقا كثيرا من الناس. أفلم تكن لهم عقول تأمرهم بطاعة ربهم وتحذرهم من طاعة الشيطان؟",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "led astray, turned away from the truth",
+    "ar": "أضل: أبعد عن الحق",
+    "src": [
+     "N1",
+     "T1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "a crowd of people",
+    "ar": "جبلا: خلقا وجماعة",
+    "src": [
+     "M1",
+     "B2"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "have minds that guide you",
+    "ar": "تعقلون: تكون لكم عقول ترشدكم",
+    "src": [
+     "M1",
+     "S2"
+    ]
+   }
+  ]
+ },
+ "63": {
+  "theme": {
+   "en": "This is Hell, which they were warned of in the world because of their disbelief. It was hidden from them then, and now they see it with their own eyes.",
+   "ar": "هذه جهنم التي جاءهم التحذير منها في الدنيا بسبب كفرهم. كانت غائبة عنهم حينها، وهم اليوم يرونها بأعينهم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "you were warned of",
+    "ar": "توعدون: كان الرسل يحذرونكم منها",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   }
+  ]
+ },
+ "64": {
+  "theme": {
+   "en": "They are told to enter it on that day and to suffer its heat, because they disbelieved in Allah in their life in this world.",
+   "ar": "يؤمرون أن يدخلوها في ذلك اليوم ويقاسوا حرها، بسبب كفرهم بالله في حياتهم الدنيا.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "enter it and suffer its heat",
+    "ar": "اصلوها: ادخلوها وقاسوا حرها",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "you disbelieve, deny",
+    "ar": "تكفرون: تجحدون وتكذبون",
+    "src": [
+     "S1",
+     "T4"
+    ]
+   }
+  ]
+ },
+ "65": {
+  "theme": {
+   "en": "On that day Allah seals the mouths of the idolaters so that they do not speak. Their hands speak of what they did in the world, and their feet bear witness to the sins that they went towards.",
+   "ar": "في ذلك اليوم يختم الله على أفواه المشركين فلا ينطقون. وتتكلم أيديهم بما عملت في الدنيا، وتشهد أرجلهم بما سعت إليه من المعاصي.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi explains that this is when the disbelievers deny their disbelief. Al-Sa'di adds that the One who gives speech to everything makes their limbs speak.",
+   "ar": "يوضح البغوي أن هذا حين ينكر الكفار كفرهم. ويضيف السعدي أن الذي أنطق كل شيء هو الذي ينطق أعضاءهم.",
+   "src": [
+    "B1",
+    "S2"
+   ]
+  },
+  "action": {
+   "en": "Choose one good thing to do with your hands, and one good place to go to.",
+   "ar": "اختر عملا طيبا واحدا تعمله بيديك، ومكانا طيبا واحدا تذهب إليه.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "We seal",
+    "ar": "نختم: نطبع",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "they earn; here, the sins they did",
+    "ar": "يكسبون: المراد هنا ما عملوه من الآثام",
+    "src": [
+     "N1",
+     "T2"
+    ]
+   }
+  ]
+ },
+ "66": {
+  "theme": {
+   "en": "If Allah willed, He would take away their sight. They would hurry to the path to cross it, but how could they, when their sight is gone?",
+   "ar": "لو شاء الله لأذهب أبصارهم، فيبادرون إلى الصراط ليعبروه، فكيف يتحقق لهم ذلك وقد ذهبت أبصارهم؟",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "This is explained in more than one way. Some said it means being blind to guidance, and others said it means being left without sight. Several early commentators said that the path here means the road.",
+   "ar": "في الآية أكثر من قول. فقال بعضهم إن المراد العمى عن الهدى، وقال آخرون إن المراد أن يتركوا بلا بصر. وقال عدد من المفسرين الأوائل إن الصراط هنا هو الطريق.",
+   "src": [
+    "T1",
+    "T4",
+    "K5"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "We would have taken away their sight",
+    "ar": "لطمسنا: لأذهبنا أبصارهم",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "then they would race, hurry",
+    "ar": "فاستبقوا: فتسابقوا وبادروا",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "then how",
+    "ar": "فأنى: فكيف",
+    "src": [
+     "N1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "67": {
+  "theme": {
+   "en": "If Allah willed, He would change their form and fix them where they are. They would not be able to go forward, and they would not be able to go back.",
+   "ar": "لو شاء الله لغير خلقهم وأقعدهم في أماكنهم، فلا يستطيعون التقدم إلى الأمام، ولا يستطيعون الرجوع إلى الوراء.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Tabari explains it as being made to sit in their homes, unable to use their legs. He also reports another view, that it means being destroyed in their homes.",
+   "ar": "يفسر الطبري هذا بإقعادهم من أرجلهم في منازلهم، وينقل قولا آخر أن معناه إهلاكهم في منازلهم.",
+   "src": [
+    "T2",
+    "T8"
+   ]
+  },
+  "action": {
+   "en": "Choose one ability that Allah has given you and use it to help someone.",
+   "ar": "اختر قدرة واحدة أعطاك الله إياها، واستعملها في مساعدة أحد.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "We would have changed their form",
+    "ar": "لمسخناهم: لغيرنا خلقهم",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "their place",
+    "ar": "مكانتهم: مكانهم",
+    "src": [
+     "B1",
+     "T11"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "going forward",
+    "ar": "مضيا: ذهابا إلى الأمام",
+    "src": [
+     "M1",
+     "K4"
+    ]
+   }
+  ]
+ },
+ "68": {
+  "theme": {
+   "en": "When Allah gives someone a long life, He returns them to a state of weakness, in body and in mind. Will people not use their minds and reflect?",
+   "ar": "من يطل الله عمره يرجعه إلى حالة الضعف، ضعف الجسد وضعف العقل. أفلا يتفكر الناس بعقولهم؟",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Two lessons are drawn from this. Al-Mukhtasar says that this world is not a lasting home, and that the Hereafter is. Al-Muyassar says that the One who does this is able to raise people again.",
+   "ar": "في الآية عبرتان: يذكر المختصر أن هذه الدار ليست دار بقاء وأن الدار الباقية هي الآخرة، ويذكر الميسر أن من فعل هذا بالناس قادر على بعثهم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir links this to the words of Allah: {{ayah:30:54:0-17}}.",
+   "ar": "يربط ابن كثير هذا بقوله تعالى: {{ayah:30:54:0-17}}.",
+   "src": [
+    "K1"
+   ]
+  },
+  "action": {
+   "en": "Offer an older person your help, your time or your patience.",
+   "ar": "قدم لشخص كبير في السن مساعدتك أو وقتك أو صبرك.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "We give him a long life",
+    "ar": "نعمره: نمد في حياته",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "We return him; here, to weakness",
+    "ar": "ننكسه: نرجعه، والمراد إلى الضعف",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "69": {
+  "theme": {
+   "en": "Allah did not teach Muhammad, peace be upon him, poetry, and it does not suit him to be a poet. What he brought is only a reminder and a clear Quran.",
+   "ar": "لم يعلم الله محمدا صلى الله عليه وسلم الشعر، ولا يليق به أن يكون شاعرا. وليس ما جاء به إلا تذكيرا وقرآنا واضحا.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains that this answers the idolaters, who claimed that he was a poet and that the Quran was poetry. He adds that the Quran reminds minds of what Allah placed in their nature: the call to all that is good and away from all that is ugly.",
+   "ar": "يوضح السعدي أن في هذا ردا على المشركين الذين زعموا أنه شاعر وأن القرآن شعر. ويضيف أن القرآن يذكر العقول بما جعله الله في فطرتها من الأمر بكل حسن والنهي عن كل قبيح.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "reflection": {
+   "en": "Which verse of the Quran reminded you of something just when you needed it?",
+   "ar": "أي آية من القرآن ذكرتك بشيء في الوقت الذي احتجت إليه؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "suit him, be in his nature",
+    "ar": "ينبغي: يناسب طبعه",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "a reminder, an admonition",
+    "ar": "ذكر: موعظة وتذكير",
+    "src": [
+     "N1",
+     "B7"
+    ]
+   },
+   {
+    "w": 11,
+    "en": "clear, making things clear",
+    "ar": "مبين: واضح يبين الحق",
+    "src": [
+     "M1",
+     "T10"
+    ]
+   }
+  ]
+ },
+ "70": {
+  "theme": {
+   "en": "The Quran is there to warn whoever has a living heart and clear insight, for such a person benefits from it. The punishment becomes due for the disbelievers, because the proof has reached them.",
+   "ar": "القرآن ينذر من كان حي القلب مستنير البصيرة، فهو الذي ينتفع به. ويجب العذاب على الكافرين لأن الحجة قامت عليهم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di says that the Quran is to such a heart like rain to good, fertile soil.",
+   "ar": "يشبه السعدي أثر القرآن في هذا القلب بأثر المطر في الأرض الطيبة الزاكية.",
+   "src": [
+    "S1"
+   ]
+  },
+  "prayer": {
+   "en": "As you listen to the Quran in prayer, let one verse reach your heart and stay with it.",
+   "ar": "حين تستمع إلى القرآن في الصلاة، دع آية واحدة تصل إلى قلبك وتأملها.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "alive; here, with a living heart",
+    "ar": "حيا: المراد هنا حي القلب",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "and becomes due",
+    "ar": "ويحق: ويجب",
+    "src": [
+     "B1",
+     "T7"
+    ]
+   }
+  ]
+ },
+ "71": {
+  "theme": {
+   "en": "Do people not see that Allah created livestock for them, among all that He created? They own them and use them as their needs require.",
+   "ar": "أولا يرى الناس أن الله خلق لأجلهم أنعاما من جملة ما خلق؟ فهم يملكون أمرها ويتصرفون فيها بما تقتضيه مصالحهم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir gives an example of how tame they are: if a small child came to a camel, the child could make it kneel, and could make it stand and drive it along.",
+   "ar": "يضرب ابن كثير مثلا على انقيادها: لو جاء طفل صغير إلى بعير لاستطاع أن ينيخه، ولو شاء لأقامه وساقه.",
+   "src": [
+    "K1"
+   ]
+  },
+  "action": {
+   "en": "Be gentle with an animal: give it water, food or a little care.",
+   "ar": "ارفق بحيوان، فقدم له ماء أو طعاما أو شيئا من العناية.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 8,
+    "en": "livestock: camels, cattle and sheep",
+    "ar": "أنعاما: الإبل والبقر والغنم",
+    "src": [
+     "T2"
+    ]
+   },
+   {
+    "w": 11,
+    "en": "owners who manage and control",
+    "ar": "مالكون: متصرفون ضابطون",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "72": {
+  "theme": {
+   "en": "Allah made these animals obedient to people. They ride some of them and carry their loads on them, and they eat the meat of some.",
+   "ar": "سخر الله هذه الأنعام للناس وجعلها منقادة لهم، فيركبون بعضها ويحملون عليه أثقالهم، ويأكلون من لحوم بعضها.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "and We made them tame and obedient",
+    "ar": "وذللناها: وسخرناها وجعلناها منقادة",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "their mounts, what they ride",
+    "ar": "ركوبهم: ما يركبونه",
+    "src": [
+     "N1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "73": {
+  "theme": {
+   "en": "People have other benefits in these animals, such as wool and hair for clothing and furnishings, and milk to drink. Will they not thank Allah, who gave them these blessings?",
+   "ar": "للناس في هذه الأنعام منافع أخرى، كالأصواف والأوبار والأشعار التي يصنعون منها اللباس والفرش، والألبان التي يشربونها. أفلا يشكرون الله الذي أنعم عليهم بها؟",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di adds that people should not simply enjoy these blessings without taking a lesson and thinking about them.",
+   "ar": "يضيف السعدي أن على الناس ألا يتمتعوا بهذه النعم تمتعا خاليا من العبرة والفكرة.",
+   "src": [
+    "S2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "benefits, such as wool and hair",
+    "ar": "منافع: فوائد، كالأصواف والأشعار",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "drinks; here, their milk",
+    "ar": "ومشارب: المراد ما يشربونه من ألبانها",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "74": {
+  "theme": {
+   "en": "The idolaters took other gods to worship besides Allah, hoping that these would help them and save them from His punishment. That will never happen.",
+   "ar": "اتخذ المشركون معبودات غير الله، راجين أن تنصرهم وتنقذهم من عذابه، ولا يكون ذلك أبدا.",
+   "src": [
+    "M1",
+    "N1",
+    "B1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "gods, things that are worshipped",
+    "ar": "آلهة: معبودات",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "they are helped, saved from the punishment",
+    "ar": "ينصرون: يجدون من ينقذهم من العذاب",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "75": {
+  "theme": {
+   "en": "Those gods cannot help the people who worship them, and they cannot help themselves.",
+   "ar": "تلك المعبودات لا تستطيع نصر من يعبدونها، ولا تستطيع نصر أنفسها.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "The end of the verse is explained in two ways. One is that the disbelievers are like troops for the idols in this world, angry on their behalf, though the idols bring them no good. The other is that in the Hereafter they and their idols are all brought to the punishment.",
+   "ar": "لآخر الآية تفسيران: الأول أن الكفار كالجند للأصنام في الدنيا يغضبون لها، وهي لا تسوق إليهم خيرا. والثاني أن هذا في الآخرة، إذ يحضر المشركون وأصنامهم جميعا في العذاب.",
+   "src": [
+    "B2",
+    "B3",
+    "M1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 5,
+    "en": "troops; here, followers",
+    "ar": "جند: جيش، والمراد هنا الأتباع",
+    "src": [
+     "B2",
+     "B3"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "brought together, present",
+    "ar": "محضرون: مجموعون حاضرون",
+    "src": [
+     "K2",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "76": {
+  "theme": {
+   "en": "Allah tells the Prophet, peace be upon him, not to be saddened by what those who deny him say about him. Allah knows what they hide and what they show, and He will repay them for it.",
+   "ar": "يوصي الله النبي صلى الله عليه وسلم ألا يحزن لما يقوله المكذبون فيه. فالله يعلم ما يخفونه وما يظهرونه، وسيجازيهم عليه.",
+   "src": [
+    "M1",
+    "M2",
+    "N1"
+   ]
+  },
+  "reflection": {
+   "en": "When someone's words hurt you, how does it help to remember that Allah knows everything?",
+   "ar": "حين يؤلمك كلام أحد، كيف يساعدك أن تتذكر أن الله يعلم كل شيء؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "make you sad",
+    "ar": "يحزنك: يشغل قلبك بالحزن",
+    "src": [
+     "S1",
+     "N1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "they hide, keep secret",
+    "ar": "يسرون: يخفون",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "they show openly",
+    "ar": "يعلنون: يظهرون",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "77": {
+  "theme": {
+   "en": "Has the person who denies the resurrection not considered how he began? Allah created him from a drop, and he passed through stages until he grew up. Then he became someone who argues a great deal.",
+   "ar": "أولم يتفكر الإنسان المنكر للبعث في بداية خلقه؟ فقد خلقه الله من نطفة مرت بأطوار حتى كبر، ثم صار كثير الخصام والجدال.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Reports differ about the man meant here. Some said Ubayy ibn Khalaf, and others said al-As ibn Wa'il. Ibn Kathir says that, in any case, the verses apply to everyone who denies the resurrection.",
+   "ar": "اختلفت الروايات في المقصود بالإنسان هنا. فقال بعضهم أبي بن خلف، وقال آخرون العاص بن وائل. ويذكر ابن كثير أن الآيات على كل تقدير عامة في كل من أنكر البعث.",
+   "src": [
+    "T2",
+    "T8",
+    "K4"
+   ]
+  },
+  "reflection": {
+   "en": "Looking back at the stages of your life, where do you see Allah's care for you?",
+   "ar": "حين تنظر إلى مراحل حياتك، أين ترى عناية الله بك؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 6,
+    "en": "a drop of seminal fluid",
+    "ar": "نطفة: قدر من المني",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "one who argues a great deal",
+    "ar": "خصيم: كثير الخصام والجدال",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "78": {
+  "theme": {
+   "en": "This man argued from decayed bones that the resurrection could not happen, and forgot how he himself was first created. He said: who will give life to these bones when they have crumbled?",
+   "ar": "استدل هذا المنكر بالعظام البالية على استحالة البعث، ونسي بداية خلقه هو. وسأل: من الذي يعيد الحياة إلى عظام بالية متفتتة؟",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains his mistake: he measured the power of the Creator by the power of created beings. Had he thought of how he was created after being nothing, he would not have made this comparison.",
+   "ar": "يوضح السعدي خطأه: فقد قاس قدرة الخالق بقدرة المخلوق. ولو فطن لخلقه بعد أن لم يكن شيئا، لما ضرب هذا المثل.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "a comparison, a likeness",
+    "ar": "مثلا: شبها يقيس عليه",
+    "src": [
+     "T2",
+     "S1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "his creation, how he was first made",
+    "ar": "خلقه: ابتداء تكوينه",
+    "src": [
+     "N1",
+     "T3"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "decayed, crumbled",
+    "ar": "رميم: بالية متفتتة",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "79": {
+  "theme": {
+   "en": "Allah tells the Prophet, peace be upon him, to answer him: the One who created these bones the first time will give them life. He knows all that He created, and nothing of it is hidden from Him.",
+   "ar": "أمر الله النبي صلى الله عليه وسلم أن يجيبه بأن من خلق هذه العظام أول الأمر هو الذي يحييها، وهو عليم بجميع خلقه لا يخفى عليه منه شيء.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir explains that Allah knows the bones in every part of the earth: where they went, and where they were scattered.",
+   "ar": "يوضح ابن كثير أن الله يعلم العظام في سائر أقطار الأرض، أين ذهبت وأين تفرقت.",
+   "src": [
+    "K1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "will give them life again",
+    "ar": "يحييها: يعيد إليها الحياة",
+    "src": [
+     "M1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "He created them, brought them into being",
+    "ar": "أنشأها: خلقها وأوجدها",
+    "src": [
+     "N1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "80": {
+  "theme": {
+   "en": "Allah brought fire for you out of green, moist trees, and you light your fires from them. The One who brings a thing out of its opposite is able to bring the dead to life.",
+   "ar": "أخرج الله لكم من الشجر الرطب نارا، فأنتم توقدون منه. والذي يخرج الضد من ضده قادر على إحياء الموتى.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi reports from Ibn Abbas that these are two trees, called markh and afar. Whoever wanted fire would cut two green twigs dripping with water and rub one against the other, and fire would come out by Allah's permission.",
+   "ar": "ينقل البغوي عن ابن عباس أنهما شجرتان: المرخ والعفار. فكان من أراد النار يقطع منهما غصنين أخضرين يقطر منهما الماء، ويحك أحدهما بالآخر، فتخرج النار بإذن الله.",
+   "src": [
+    "B1"
+   ]
+  },
+  "action": {
+   "en": "When you see wood burning, remember the green tree that it came from.",
+   "ar": "حين ترى حطبا يشتعل، تذكر الشجرة الخضراء التي جاء منها.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 5,
+    "en": "green; here, fresh and moist",
+    "ar": "الأخضر: المراد هنا الرطب",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "you light a fire",
+    "ar": "توقدون: تشعلون النار",
+    "src": [
+     "B3",
+     "T7"
+    ]
+   }
+  ]
+ },
+ "81": {
+  "theme": {
+   "en": "Is the One who created the heavens and the earth, vast as they are, not able to create people again? Yes, He is able. He is the Creator of all things and He knows them all.",
+   "ar": "أليس من خلق السماوات والأرض على عظمهما قادرا على أن يعيد خلق الناس؟ بلى، إنه قادر. وهو خالق جميع المخلوقات، العليم بها.",
+   "src": [
+    "M1",
+    "M2",
+    "N1"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir sees the same argument in the words of Allah: {{ayah:40:57:0-6}}.",
+   "ar": "يرى ابن كثير الاستدلال نفسه في قوله تعالى: {{ayah:40:57:0-6}}.",
+   "src": [
+    "K1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 9,
+    "en": "the like of them; here, human beings",
+    "ar": "مثلهم: المراد هنا مثل البشر",
+    "src": [
+     "K1",
+     "N1"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "yes indeed, He is able",
+    "ar": "بلى: نعم إنه قادر",
+    "src": [
+     "M2",
+     "N2"
+    ]
+   },
+   {
+    "w": 12,
+    "en": "the Creator of all created things",
+    "ar": "الخلاق: خالق جميع المخلوقات",
+    "src": [
+     "M2",
+     "N2"
+    ]
+   }
+  ]
+ },
+ "82": {
+  "theme": {
+   "en": "When Allah wills to bring something into being, He only says to it \"Be\", and it is. This includes giving life, causing death and the resurrection.",
+   "ar": "إذا أراد الله إيجاد شيء قال له \"كن\" فكان كما أراد. ومن ذلك الإحياء والإماتة والبعث.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir explains that Allah commands a thing once, with no need to repeat it. Al-Sa'di says that it then happens at once, and nothing holds it back.",
+   "ar": "يوضح ابن كثير أن الله يأمر بالشيء أمرا واحدا لا يحتاج إلى تكرار. ويذكر السعدي أن ذلك يقع في الحال من غير تمانع.",
+   "src": [
+    "K1",
+    "S1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "His way, and what He commands",
+    "ar": "أمره: شأنه وما يأمر به",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "and it is, at once",
+    "ar": "فيكون: فيوجد في الحال",
+    "src": [
+     "S1",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "83": {
+  "theme": {
+   "en": "Allah is exalted above any inability and above having partners. The dominion of all things is His, the keys of everything are in His hand, and to Him alone you will return in the Hereafter.",
+   "ar": "تنزه الله عن العجز والشرك. له ملك الأشياء كلها، وبيده مفاتح كل شيء، وإليه وحده ترجعون في الآخرة.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di counts this as a sixth proof of the resurrection: bringing people back after death, so that they are judged and recompensed, is part of the completeness of His dominion.",
+   "ar": "يعد السعدي هذا دليلا سادسا على البعث: فإعادة الناس بعد موتهم لينفذ فيهم حكم الجزاء من تمام ملكه.",
+   "src": [
+    "S1"
+   ]
+  },
+  "action": {
+   "en": "You have reached the end of the surah. Tell someone one thing from it that stayed with you.",
+   "ar": "وصلت إلى آخر السورة، فأخبر أحدا بشيء واحد منها بقي في قلبك.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "so exalted is He above every flaw",
+    "ar": "فسبحان: فتنزيها عن كل نقص",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   }
+  ]
+ }
+}

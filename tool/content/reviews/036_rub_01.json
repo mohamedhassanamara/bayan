@@ -1,0 +1,486 @@
+{
+ "1.theme.-7281d9b71294bc33": {
+  "verdict": "supported",
+  "id": "K6"
+ },
+ "1.note.-7657e223d3ebf810": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "1.action.-10f5e6362000028f": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "1.vocab0.-22334098b059f264": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "2.theme.-78b0b51a7016daa4": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "2.note.-4e8fe55d49636543": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "2.vocab1.-dbc4441db5d5283": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "3.theme.184d043f2ddd7fc0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "3.reflection.-62986643cb903ecb": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "3.similar.7f2540b262ce6de7": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "3.vocab2.-d8623f4fe5d82f7": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "4.theme.-e3ac0b3133b7092": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "4.note.2a24e62745acb1a4": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "4.vocab1.16fac7f7efb681d8": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "4.vocab2.0ef4d0e7fbccab7f": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "5.theme.5a3291c4b11f89fc": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "5.note.-1e04c6a24d0784df": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "5.vocab0.39a10ff1af933b4d": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "5.vocab1.-38f1c29066183a9d": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "6.theme.-4836fe73ef68a4e7": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "6.note.-12703997da3703f5": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "6.vocab0.-584e8af25bd09177": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "6.vocab6.1d5201efa558b1a9": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "7.theme.0493394d6a6d9fb4": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "7.similar.753ccaec55742fbc": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "7.vocab1.-338cf694f7f02fc9": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "7.vocab2.2fb6cb370d58e7b1": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "8.theme.-cacafda7deadece": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "8.note.192532535a3bef3f": {
+  "verdict": "supported",
+  "id": "B4"
+ },
+ "8.vocab4.62b92f3ad79c19f2": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "8.vocab9.-16b28daa2bd990c6": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "9.theme.03dc047b3b4a2f76": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "9.prayer.19e5789cb37e1862": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "9.vocab4.-1ec89e599447fc00": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "9.vocab8.-2e7308e5ce01edf5": {
+  "verdict": "supported",
+  "id": "K4"
+ },
+ "10.theme.644e118a6a742b0c": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "10.similar.-2f0a96da686d0fdb": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "10.vocab0.5979883702bd04a3": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "10.vocab2.55929adfd89e404d": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The Arabic \"هل خوفتهم\" turns the word into a real question, while the hamza here is one of equality (\"whether\") as the English says. EN: \"whether you warned them\" AR: \"أأنذرتهم: أخوفتهم وحذرتهم\""
+ },
+ "11.theme.-1bf102065c506dff": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "Strength differs: the Arabic says \"إنما\", only, and the English says \"truly\". Also \"وقد أمر النبي أن يبشره\" is unvowelled and can read as the Prophet giving the order. EN: \"The warning benefits only those who follow the Quran and fear the Most Merciful where no one but Allah sees them. Allah tells the Prophet, peace be upon him, to give them good news of forgiveness and a generous reward, which is Paradise.\" AR: \"إنما ينتفع بالإنذار من اتبع القرآن وخاف الرحمن حيث لا يراه أحد إلا الله. وقد أمر الله النبي صلى الله عليه وسلم أن يبشره بمغفرة ذنوبه وبثواب عظيم هو الجنة.\""
+ },
+ "11.reflection.-29ab26798a81a886": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "11.similar.37da778364ac7d1b": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "11.vocab4.74c63b472b43dbd2": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "11.vocab7.-1caca6f1bbd80cb3": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "11.vocab11.-352c3f4ca3a2071a": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "12.theme.0fa1b02a88188c60": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "12.note.4ccb2509b272b95f": {
+  "verdict": "supported",
+  "id": "T7"
+ },
+ "12.action.-1ca5e79ab2cabc02": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "12.vocab7.347feb0e89b8af25": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "12.vocab10.47ab48ce65d91c0c": {
+  "verdict": "supported",
+  "id": "B5"
+ },
+ "12.vocab12.02b07e5b187e3ba5": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "13.theme.32cefcdcd32b6f0e": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "The Arabic \"أمر النبي ... أن يضرب\" is unvowelled and can read as the Prophet giving the order instead of receiving it. EN: \"Allah tells the Prophet, peace be upon him, to give the idolaters who rejected him an example to learn from: the story of the people of a town when messengers came to them.\" AR: \"أمر الله النبي صلى الله عليه وسلم أن يضرب للمشركين الذين ردوا دعوته مثلا يعتبرون به، وهو قصة أهل بلدة حين جاءهم المرسلون.\""
+ },
+ "13.note.452c1d3f43f07447": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "13.vocab2.26c081eb028331a2": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "13.vocab3.-178443fff9e62513": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "14.theme.39bccc79e572b825": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "14.note.-74f61816d3b96a6b": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "14.action.6d563ec5540a3a95": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "14.vocab4.-64b5160b7892678c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "14.vocab5.41a396e86ba74ce7": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "15.theme.283da7a0eb0a15e1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "15.note.1fbf1e7714a0d17c": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "15.vocab4.-1cfc5c0aba6f461a": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "15.vocab5.42dded7f843aec13": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "16.theme.-23f69a0abea8057d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "16.note.-971d642ecd84787": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "16.vocab5.-549b30d0a8f0fb05": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "17.theme.2ed8c30c517412ec": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "17.reflection.-77334ae8cb0c8274": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "17.vocab3.085604afe9207c53": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "17.vocab4.052ecef7cdb763a4": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "18.theme.-6daf13266ae34757": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "18.note.61e6ea6a5f61e36a": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "18.vocab2.50e68b185405d52a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "18.vocab6.-7de955de215984fb": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "18.vocab7.43ca6e6adfb8f816": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "19.theme.-36544a04bb885e3b": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "19.action.7403b73e12fa606a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "19.similar.-13347941cd31f79e": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "19.vocab1.-6b748e6ee8f0f8da": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "19.vocab4.2e2b06c9ee4a3d98": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "19.vocab8.43f2a7d11bb23f40": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "20.theme.-6e214751f44be3dd": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "20.note.784e40eba02c39fa": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "20.reflection.-67268b9021fcbbe5": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "20.vocab2.-1f5a751c428839a1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "20.vocab5.-40fbfe98043dac37": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "21.theme.60cc03c2eaf7858a": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "21.note.365d30e5331b6cc0": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "21.vocab4.-48320145ba158908": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "21.vocab6.10fab3d3e255e45e": {
+  "verdict": "supported",
+  "id": "T7"
+ },
+ "22.theme.403925533d95ee54": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "22.note.-74da944e15dd1a62": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "22.prayer.42c763b0d878c0bd": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "22.vocab5.-6cf46b7ccb244859": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "22.vocab7.3cf6f12ae905a1d4": {
+  "verdict": "partly",
+  "id": "B5",
+  "why": "The Arabic adds \"بعد البعث\", which the English does not have, and the cited B5 says \"عند البعث\". EN: \"you will be returned, at the resurrection\" AR: \"ترجعون: تردون عند البعث\""
+ },
+ "23.theme.-62437b1f81a0450": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "23.note.-2d7dee4420e1a3ec": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "23.vocab7.-30bcce781d8f907e": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "23.vocab9.56cb9461242d01bd": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "23.vocab14.-28ff81dd32ccc04d": {
+  "verdict": "supported",
+  "id": "T6"
+ },
+ "24.theme.155120edd46bab41": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "24.vocab3.-201b52cacc846a6e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "24.vocab4.-7c6ee49c0d4c8621": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "25.theme.-804b4ab8daf1f5e": {
+  "verdict": "supported",
+  "id": "N4"
+ },
+ "25.note.7a0ef0b7b94990b5": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "25.vocab3.-651f1cf78299b41b": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "26.theme.-2270b6c90544d1cf": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "26.note.-66f05e1e3f29a950": {
+  "verdict": "supported",
+  "id": "K5"
+ },
+ "26.action.-18ddaf5e4d9caca1": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "26.vocab4.16727e7ef483c319": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "26.vocab5.571fba9c883d4eb7": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "27.theme.20444e75a2c1e901": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "27.note.4e060a1538d62e27": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "27.vocab1.5b32319c8643a1a4": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "27.vocab6.575064ce3217737c": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "10.vocab2.-72100d7343b6cf21": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "11.theme.1ba05674d4164335": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "13.theme.3dd905d5eceff8be": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "22.vocab7.-31b0867e12edb298": {
+  "verdict": "supported",
+  "id": "B5"
+ }
+}

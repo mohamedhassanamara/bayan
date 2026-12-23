@@ -1,0 +1,1051 @@
+{
+ "1": {
+  "theme": {
+   "en": "Ya Sin are two of the separate letters that open some surahs. Commentators differed about such letters. Some left the knowledge of them to Allah and did not explain them, and others explained them in different ways.",
+   "ar": "يا سين حرفان من الحروف المقطعة التي في أوائل بعض السور. وقد اختلف المفسرون في هذه الحروف، فمنهم من رد علمها إلى الله ولم يفسرها، ومنهم من فسرها على أقوال مختلفة.",
+   "src": [
+    "N1",
+    "K6",
+    "K7"
+   ]
+  },
+  "note": {
+   "en": "Several meanings are reported for Ya Sin itself: that it is an oath, that it means \"O human being\", that it is one of the names of Allah, or that it is one of the names of the Quran.",
+   "ar": "نقلت في يس نفسها عدة أقوال: أنها قسم، أو أن معناها يا إنسان، أو أنها اسم من أسماء الله، أو أنها اسم من أسماء القرآن.",
+   "src": [
+    "B5",
+    "T3",
+    "T11"
+   ]
+  },
+  "action": {
+   "en": "Listen to this surah once from a reciter you love before you study it verse by verse.",
+   "ar": "استمع إلى هذه السورة مرة بصوت قارئ تحبه، قبل أن تتدبرها آية آية.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "Ya Sin, two of the separate letters",
+    "ar": "يس: حرفان من الحروف المقطعة",
+    "src": [
+     "N1",
+     "K6"
+    ]
+   }
+  ]
+ },
+ "2": {
+  "theme": {
+   "en": "Allah swears by the Quran. Its verses are made firm and precise, and falsehood does not reach it, neither from before it nor from behind it.",
+   "ar": "يقسم الله بالقرآن الذي أحكمت آياته، فلا يصل إليه الباطل من أمامه ولا من خلفه.",
+   "src": [
+    "M1",
+    "K1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains that wisdom means putting everything in its right place. The Quran places each command and prohibition where it belongs, and each recompense for good and evil where it belongs.",
+   "ar": "يوضح السعدي أن الحكمة هي وضع كل شيء موضعه. فالقرآن يضع الأمر والنهي في المكان اللائق بهما، ويضع الجزاء بالخير والشر في المكان اللائق بهما.",
+   "src": [
+    "S1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "full of wisdom; also explained as made firm",
+    "ar": "الحكيم: الموصوف بالحكمة، وقيل المحكم",
+    "src": [
+     "S1",
+     "K1"
+    ]
+   }
+  ]
+ },
+ "3": {
+  "theme": {
+   "en": "This is what the oath confirms: Muhammad, peace be upon him, is truly one of the messengers whom Allah sent to His servants, to call them to His oneness and to worship Him alone.",
+   "ar": "هذا ما جاء القسم لتأكيده: أن محمدا صلى الله عليه وسلم من الرسل الذين أرسلهم الله إلى عباده، ليدعوهم إلى توحيده وعبادته وحده.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "similar": {
+   "en": "Al-Baghawi says that this answers what the disbelievers said: {{ayah:13:43:0-4}}.",
+   "ar": "يذكر البغوي أن هذا رد على ما قاله الكفار: {{ayah:13:43:0-4}}.",
+   "src": [
+    "B1"
+   ]
+  },
+  "reflection": {
+   "en": "Which teaching that came to you through Muhammad, peace be upon him, is dearest to you?",
+   "ar": "أي تعليم وصلك عن طريق محمد صلى الله عليه وسلم هو الأحب إلى قلبك؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "the messengers, those Allah sent to His servants",
+    "ar": "المرسلين: المبعوثين من الله إلى عباده",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   }
+  ]
+ },
+ "4": {
+  "theme": {
+   "en": "The Prophet, peace be upon him, is on a straight way and an upright law, with no crookedness in it. It is Islam.",
+   "ar": "النبي صلى الله عليه وسلم على منهج مستقيم وشرع قويم لا اعوجاج فيه، وهو الإسلام.",
+   "src": [
+    "M1",
+    "N1",
+    "T2"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di says that this path leads to Allah and to the home of His honour, and that it includes righteous deeds and fine character.",
+   "ar": "يذكر السعدي أن هذا الصراط يوصل إلى الله وإلى دار كرامته، وأنه يشمل الأعمال الصالحة والأخلاق الفاضلة.",
+   "src": [
+    "S1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "a path, a way",
+    "ar": "صراط: طريق",
+    "src": [
+     "T2",
+     "N1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "straight, with no crookedness",
+    "ar": "مستقيم: لا اعوجاج فيه",
+    "src": [
+     "T2",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "5": {
+  "theme": {
+   "en": "This upright religion is sent down from your Lord, the Almighty, whom no one can overcome, and the Merciful to His believing servants.",
+   "ar": "هذا الدين القويم منزل من ربك العزيز الذي لا يغالبه أحد، الرحيم بعباده المؤمنين.",
+   "src": [
+    "M2",
+    "K1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di links the two names to this religion: by His might Allah protected it from being changed, and through it He showed His servants a mercy that brings them to the home of His mercy.",
+   "ar": "يربط السعدي بين الاسمين وهذا الدين: فالله حماه بعزته من التغيير والتبديل، ورحم به عباده رحمة توصلهم إلى دار رحمته.",
+   "src": [
+    "S1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "sent down, revealed by Allah",
+    "ar": "تنزيل: وحي منزل من عند الله",
+    "src": [
+     "M2",
+     "K1"
+    ]
+   },
+   {
+    "w": 1,
+    "en": "the Almighty, whom no one can overcome",
+    "ar": "العزيز: الذي لا يغالبه أحد",
+    "src": [
+     "M2"
+    ]
+   }
+  ]
+ },
+ "6": {
+  "theme": {
+   "en": "Allah sent this down to the Prophet, peace be upon him, so that he would warn a people whose fathers had not been warned. They were the Arabs, and they were heedless of faith.",
+   "ar": "أنزل الله هذا على النبي صلى الله عليه وسلم ليحذر به قوما لم ينذر آباؤهم، وهم العرب، وكانوا غافلين عن الإيمان.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Another explanation of the words is: to warn them with the same warning that was given to their fathers. Ibn Kathir adds that mentioning the Arabs does not exclude other peoples.",
+   "ar": "في معنى الآية قول آخر: أن ينذرهم بما أنذر به آباؤهم. ويضيف ابن كثير أن ذكر العرب وحدهم لا ينفي غيرهم.",
+   "src": [
+    "B1",
+    "K1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "so that you may warn",
+    "ar": "لتنذر: لكي تحذر",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "heedless, inattentive",
+    "ar": "غافلون: ساهون لاهون",
+    "src": [
+     "N1",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "7": {
+  "theme": {
+   "en": "The punishment has become due for most of these people, after the truth reached them and they refused it. So they do not believe in Allah or in His Messenger.",
+   "ar": "وجب العذاب على أكثر هؤلاء بعد أن بلغهم الحق فرفضوه، فهم لا يؤمنون بالله ولا يؤمنون برسوله.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "similar": {
+   "en": "Al-Baghawi compares this with the words of Allah: {{ayah:39:71:28-33}}.",
+   "ar": "يشبه البغوي هذا بقوله تعالى: {{ayah:39:71:28-33}}.",
+   "src": [
+    "B1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "has become due, binding",
+    "ar": "حق: وجب",
+    "src": [
+     "B1",
+     "T2"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "the word; here, the punishment",
+    "ar": "القول: المراد به هنا العذاب",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "8": {
+  "theme": {
+   "en": "Their state is compared to people with shackles around their necks, their hands tied up beneath their chins. Their heads are forced upwards and they cannot lower them. In the same way they are held back from faith.",
+   "ar": "حالهم كحال من وضعت القيود في أعناقهم وجمعت أيديهم إليها تحت أذقانهم، فارتفعت رؤوسهم ولا يستطيعون خفضها. وهم كذلك مقيدون عن الإيمان.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi reports that some scholars of meanings called this a comparison: there were no actual shackles, and the sense is that they were kept from faith by barriers.",
+   "ar": "ينقل البغوي عن أهل المعاني أن هذا على طريق المثل، ولم تكن هناك قيود حقيقية، والمراد أنهم منعوا من الإيمان بموانع.",
+   "src": [
+    "B4"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "shackles, put around the neck",
+    "ar": "أغلالا: قيودا توضع في العنق",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "with heads raised, unable to lower them",
+    "ar": "مقمحون: رافعو رؤوسهم لا يستطيعون خفضها",
+    "src": [
+     "S3",
+     "K1"
+    ]
+   }
+  ]
+ },
+ "9": {
+  "theme": {
+   "en": "Allah placed a barrier before them and a barrier behind them, and covered their sight from the truth, because of their disbelief and stubbornness. So they do not see in a way that benefits them.",
+   "ar": "جعل الله أمامهم حاجزا وخلفهم حاجزا، وغطى أبصارهم عن الحق بسبب كفرهم وعنادهم، فلا يبصرون إبصارا ينتفعون به.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "prayer": {
+   "en": "In your duaa, ask Allah to show you the truth clearly and help you follow it.",
+   "ar": "اسأل الله في دعائك أن يريك الحق واضحا وأن يعينك على اتباعه.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "a barrier",
+    "ar": "سدا: حاجزا",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "then We covered them; here, their sight",
+    "ar": "فأغشيناهم: فغطيناهم، والمراد أبصارهم",
+    "src": [
+     "B1",
+     "K4"
+    ]
+   }
+  ]
+ },
+ "10": {
+  "theme": {
+   "en": "For these stubborn disbelievers it is the same whether the Prophet, peace be upon him, warns them or does not warn them: they do not believe.",
+   "ar": "يستوي عند هؤلاء الكفار المعاندين أن يحذرهم النبي صلى الله عليه وسلم وألا يحذرهم، فهم لا يصدقون.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "similar": {
+   "en": "In explaining this, Ibn Kathir quotes another verse: {{ayah:10:96:0-7}}.",
+   "ar": "يستشهد ابن كثير عند هذه الآية بآية أخرى: {{ayah:10:96:0-7}}.",
+   "src": [
+    "K1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "and it is the same, equal",
+    "ar": "وسواء: ويستوي الأمران",
+    "src": [
+     "N1",
+     "T1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "whether you warned them",
+    "ar": "أأنذرتهم: أخوفتهم وحذرتهم",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "11": {
+  "theme": {
+   "en": "The warning benefits only those who follow the Quran and fear the Most Merciful where no one but Allah sees them. Allah tells the Prophet, peace be upon him, to give them good news of forgiveness and a generous reward, which is Paradise.",
+   "ar": "إنما ينتفع بالإنذار من اتبع القرآن وخاف الرحمن حيث لا يراه أحد إلا الله. وقد أمر الله النبي صلى الله عليه وسلم أن يبشره بمغفرة ذنوبه وبثواب عظيم هو الجنة.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir links this to the words of Allah: {{ayah:67:12:0-8}}.",
+   "ar": "يربط ابن كثير هذا بقوله تعالى: {{ayah:67:12:0-8}}.",
+   "src": [
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "When you are on your own, what reminds you that Allah sees you?",
+   "ar": "حين تكون وحدك، ما الذي يذكرك بأن الله يراك؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "the Reminder; here, the Quran",
+    "ar": "الذكر: المراد به هنا القرآن",
+    "src": [
+     "B1",
+     "K1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "when no one but Allah sees him",
+    "ar": "بالغيب: حيث لا يراه إلا الله",
+    "src": [
+     "N1",
+     "K1"
+    ]
+   },
+   {
+    "w": 11,
+    "en": "generous, plentiful and beautiful",
+    "ar": "كريم: كثير واسع حسن",
+    "src": [
+     "K1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "12": {
+  "theme": {
+   "en": "Allah will give life to the dead on the Day of Resurrection. He records the deeds people did and the traces they left, good or bad. He has counted everything in a clear book, the Preserved Tablet.",
+   "ar": "سيحيي الله الأموات يوم القيامة. وهو يكتب ما عمله الناس وما تركوه من أثر، خيرا كان أو شرا. وقد أحصى كل الأشياء في كتاب واضح هو اللوح المحفوظ.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Another explanation of the traces is the footsteps people take to the mosque. It is also reported that the verse came down about people who wanted to move closer to the mosque of the Prophet, peace be upon him.",
+   "ar": "في معنى الآثار قول آخر: أنها خطوات الناس إلى المسجد. وذكر أيضا أن الآية نزلت في قوم أرادوا أن يقربوا من مسجد النبي صلى الله عليه وسلم.",
+   "src": [
+    "B3",
+    "T7"
+   ]
+  },
+  "action": {
+   "en": "Teach someone one useful thing that they can go on using after you.",
+   "ar": "علم أحدا شيئا نافعا واحدا يستطيع أن يواصل العمل به من بعدك.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 7,
+    "en": "and their traces; also explained as their footsteps",
+    "ar": "وآثارهم: وما تركوه من أثر، وقيل خطواتهم",
+    "src": [
+     "M1",
+     "B3"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "We have counted it and kept it",
+    "ar": "أحصيناه: عددناه وحفظناه",
+    "src": [
+     "B5"
+    ]
+   },
+   {
+    "w": 12,
+    "en": "here, a book: the Preserved Tablet",
+    "ar": "إمام: المراد هنا كتاب، وهو اللوح المحفوظ",
+    "src": [
+     "N1",
+     "B5"
+    ]
+   }
+  ]
+ },
+ "13": {
+  "theme": {
+   "en": "Allah tells the Prophet, peace be upon him, to give the idolaters who rejected him an example to learn from: the story of the people of a town when messengers came to them.",
+   "ar": "أمر الله النبي صلى الله عليه وسلم أن يضرب للمشركين الذين ردوا دعوته مثلا يعتبرون به، وهو قصة أهل بلدة حين جاءهم المرسلون.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Scholars differed about these messengers: some said that Isa, son of Maryam, sent them, and others that they were messengers sent by Allah. The verse does not name the town. Al-Sa'di says that Allah would have named it if there were benefit in that.",
+   "ar": "اختلف أهل العلم في هؤلاء الرسل: فقال بعضهم إن عيسى ابن مريم هو الذي أرسلهم، وقال آخرون إنهم رسل أرسلهم الله. ولم تسم الآية البلدة، ويرى السعدي أنه لو كانت في تعيينها فائدة لعينها الله.",
+   "src": [
+    "T2",
+    "T6",
+    "S1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "an example, a story with a lesson",
+    "ar": "مثلا: قصة فيها عبرة",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "the people of",
+    "ar": "أصحاب: أهل",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "14": {
+  "theme": {
+   "en": "Allah first sent them two messengers, and they rejected both. So He strengthened the two with a third, and the three said: we have been sent to you.",
+   "ar": "أرسل الله إليهم في البداية رسولين فكذبوهما، فقواهما برسول ثالث، وقال الثلاثة لأهل القرية إنهم رسل إليهم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di sees in this Allah's care for these people, and a proof made complete by messengers coming one after another.",
+   "ar": "يرى السعدي في هذا اعتناء من الله بهؤلاء القوم، وإقامة للحجة عليهم بتتابع الرسل إليهم.",
+   "src": [
+    "S1"
+   ]
+  },
+  "action": {
+   "en": "Look for someone who is doing good work alone, and offer to help.",
+   "ar": "ابحث عن شخص يقوم بعمل خير وحده، واعرض عليه المساعدة.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "but they rejected them both",
+    "ar": "فكذبوهما: فلم يصدقوا الرسولين",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "so We strengthened",
+    "ar": "فعززنا: فقوينا وشددنا",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   }
+  ]
+ },
+ "15": {
+  "theme": {
+   "en": "The people of the town answered the messengers: you are only human beings like us, the Most Merciful has not sent down any revelation, and you are only lying.",
+   "ar": "رد أهل القرية على المرسلين بأنهم ليسوا إلا ناسا مثلهم، وأن الرحمن لم ينزل وحيا، وأنهم كاذبون في دعواهم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir says that many nations who denied their messengers had this same doubt: they found it strange that a human being should receive revelation.",
+   "ar": "يذكر ابن كثير أن هذه شبهة كثير من الأمم المكذبة، فقد استعجبوا أن يوحى إلى بشر.",
+   "src": [
+    "K1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "human beings, people",
+    "ar": "بشر: ناس",
+    "src": [
+     "N1",
+     "T1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "like us, with nothing that sets you above us",
+    "ar": "مثلنا: لا مزية لكم علينا",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "16": {
+  "theme": {
+   "en": "The three messengers replied that their Lord knows that they have truly been sent to the people of the town. That is proof enough for them.",
+   "ar": "أجاب الرسل الثلاثة بأن ربهم يعلم أنهم مرسلون حقا إلى أهل القرية، وكفى بذلك حجة لهم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di and Ibn Kathir explain the reasoning in this answer: if they were lying about Allah, He would have punished them.",
+   "ar": "يوضح السعدي وابن كثير وجه الحجة في هذا الجواب: لو كانوا كاذبين على الله لعاقبهم.",
+   "src": [
+    "S1",
+    "K3"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 5,
+    "en": "truly sent by Allah",
+    "ar": "لمرسلون: مبعوثون من الله حقا",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   }
+  ]
+ },
+ "17": {
+  "theme": {
+   "en": "The messengers say that their task is only to convey the message clearly. They have no power to guide anyone, for guidance is in the hand of Allah alone.",
+   "ar": "يقول الرسل إن مهمتهم هي تبليغ الرسالة بوضوح فقط. وهم لا يملكون هداية أحد، فالهداية بيد الله وحده.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "reflection": {
+   "en": "Once you have done your part clearly and honestly, how do you leave the result to Allah?",
+   "ar": "حين تؤدي ما عليك بوضوح وصدق، كيف تترك النتيجة لله؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "the conveying of the message",
+    "ar": "البلاغ: توصيل الرسالة",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "clear, that makes things plain",
+    "ar": "المبين: الواضح الذي يوضح الأمور",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "18": {
+  "theme": {
+   "en": "The people of the town said that they saw a bad omen in the messengers. They threatened to stone them and make them suffer a painful punishment if they did not stop calling them to Allah's oneness.",
+   "ar": "قال أهل القرية إنهم يتشاءمون بالرسل، وهددوهم بالرمي بالحجارة وبعذاب موجع إن لم يكفوا عن دعوتهم إلى التوحيد.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi mentions that rain had been held back from them, so they said that this came from the messengers' bad omen.",
+   "ar": "يذكر البغوي أن المطر كان قد حبس عنهم، فقالوا إن ذلك أصابهم بشؤم الرسل.",
+   "src": [
+    "B1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "we see a bad omen",
+    "ar": "تطيرنا: تشاءمنا",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "you stop, give up",
+    "ar": "تنتهوا: تكفوا",
+    "src": [
+     "N1",
+     "M1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "we will surely stone you; also explained as insult you",
+    "ar": "لنرجمنكم: لنرمينكم بالحجارة، وقيل لنشتمنكم",
+    "src": [
+     "N1",
+     "K5"
+    ]
+   }
+  ]
+ },
+ "19": {
+  "theme": {
+   "en": "The messengers answered: your bad omen stays with you, because of your own disbelief. Do you see a bad omen in being reminded of Allah? You are a people who go too far in disbelief and sin.",
+   "ar": "أجاب الرسل بأن شؤمهم ملازم لهم بسبب كفرهم. أيتشاءمون لأنهم وعظوا بالله؟ بل هم قوم يسرفون في الكفر والمعاصي.",
+   "src": [
+    "M1",
+    "M2",
+    "N1"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir compares this with what Allah says about the people of Pharaoh: {{ayah:7:131:13-17}}.",
+   "ar": "يشبه ابن كثير هذا بما قاله الله تعالى في قوم فرعون: {{ayah:7:131:13-17}}.",
+   "src": [
+    "K1"
+   ]
+  },
+  "action": {
+   "en": "When something goes wrong, look calmly for one thing you can put right yourself.",
+   "ar": "إذا تعثر أمر من أمورك، فابحث بهدوء عن شيء واحد تستطيع أن تصلحه بنفسك.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "your bad omen; also explained as your share of good and evil",
+    "ar": "طائركم: شؤمكم، وقيل حظكم من الخير والشر",
+    "src": [
+     "M1",
+     "B2"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "you were reminded, admonished",
+    "ar": "ذكرتم: وعظتم",
+    "src": [
+     "N1",
+     "B2"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "going beyond the limits",
+    "ar": "مسرفون: متجاوزون للحد",
+    "src": [
+     "S2",
+     "B3"
+    ]
+   }
+  ]
+ },
+ "20": {
+  "theme": {
+   "en": "A man came hurrying from the far end of the town, afraid for his people because they had denied the messengers and threatened them. He said: my people, follow the messengers.",
+   "ar": "جاء رجل مسرعا من مكان بعيد في المدينة، خائفا على قومه لأنهم كذبوا الرسل وهددوهم، ودعاهم إلى اتباع المرسلين.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Muyassar sees in this the merit of someone who hurries to call to what is right and to forbid what is wrong. The verse does not name the man. In a report from Ibn Abbas his name is Habib.",
+   "ar": "يذكر التفسير الميسر أن في هذا بيان فضل من يسعى إلى الأمر بالمعروف والنهي عن المنكر. ولم تسم الآية الرجل، وفي رواية عن ابن عباس أن اسمه حبيب.",
+   "src": [
+    "N2",
+    "K2"
+   ]
+  },
+  "reflection": {
+   "en": "For which good cause would you gladly cross a whole town?",
+   "ar": "من أجل أي عمل خير يسرك أن تقطع مدينة كاملة؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "the farthest part",
+    "ar": "أقصا: أبعد مكان",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "hurrying",
+    "ar": "يسعى: يسرع",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "21": {
+  "theme": {
+   "en": "The man goes on: follow those who ask you for no payment for bringing the message, and who are rightly guided in what they call you to, the worship of Allah alone.",
+   "ar": "يتابع الرجل نصحه لقومه بأن يتبعوا من لا يطلبون منهم مالا على تبليغ الرسالة، وهم مهتدون فيما يدعون إليه من عبادة الله وحده.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains why he gave two reasons. The messengers want no money for their advice. But a person could ask for nothing and still be wrong, so he added that they are rightly guided.",
+   "ar": "يوضح السعدي سبب ذكر الأمرين معا. فالرسل لا يريدون مالا على نصحهم. لكن قد يدعو المرء بلا أجرة وهو على غير الحق، ولذلك أضاف أنهم مهتدون.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "a payment, a reward",
+    "ar": "أجرا: مالا أو ثوابا",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "rightly guided, on the way of truth",
+    "ar": "مهتدون: مستقيمون على طريق الحق",
+    "src": [
+     "T7",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "22": {
+  "theme": {
+   "en": "The man who gave this advice asks: what could keep me from worshipping Allah, who created me? And you will all return to Him to be recompensed.",
+   "ar": "يسأل هذا الرجل الناصح: أي شيء يمنعني من عبادة الله الذي خلقني؟ وإليه ترجعون جميعا للجزاء.",
+   "src": [
+    "M1",
+    "M2",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "One explanation is that he spoke of being created about himself, since that blessing showed more clearly on him, and of the return about them, since it carries a warning that suited them.",
+   "ar": "مما قيل في الآية أنه نسب الخلق إلى نفسه لأن أثر هذه النعمة كان عليه أظهر، ونسب الرجوع إليهم لأن فيه معنى الزجر وكان أليق بهم.",
+   "src": [
+    "B3"
+   ]
+  },
+  "prayer": {
+   "en": "As you stand to pray, remember that you are standing before the One who created you.",
+   "ar": "حين تقوم إلى الصلاة، تذكر أنك تقف بين يدي الذي خلقك.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 5,
+    "en": "He created me",
+    "ar": "فطرني: خلقني",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "you will be returned, at the resurrection",
+    "ar": "ترجعون: تردون عند البعث",
+    "src": [
+     "B5",
+     "T3"
+    ]
+   }
+  ]
+ },
+ "23": {
+  "theme": {
+   "en": "He asks how he could worship other gods besides Allah. If the Most Merciful willed harm for him, their intercession would be of no use to him, and they could not rescue him.",
+   "ar": "يسأل الرجل كيف يعبد من دون الله معبودات أخرى. فلو أراده الرحمن بسوء لما نفعته شفاعتها، ولما استطاعت أن تنقذه.",
+   "src": [
+    "M1",
+    "M2",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi explains that this question means a refusal: I will not take gods besides Him.",
+   "ar": "يوضح البغوي أن هذا السؤال معناه الإنكار، أي أنه لا يتخذ من دون الله آلهة.",
+   "src": [
+    "B1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 7,
+    "en": "with harm",
+    "ar": "بضر: بسوء ومكروه",
+    "src": [
+     "B1",
+     "M2"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "be of use, protect",
+    "ar": "تغن: تنفع وتدفع",
+    "src": [
+     "B1",
+     "M2"
+    ]
+   },
+   {
+    "w": 14,
+    "en": "rescue me",
+    "ar": "ينقذون: يخلصونني",
+    "src": [
+     "T6",
+     "M2"
+    ]
+   }
+  ]
+ },
+ "24": {
+  "theme": {
+   "en": "He says that if he did this he would be in clear error, for he would be worshipping what does not deserve worship and leaving the worship of the One who deserves it.",
+   "ar": "يقول الرجل إنه لو فعل ذلك لكان في خطأ واضح، لأنه يعبد من لا يستحق العبادة، ويترك عبادة من يستحقها.",
+   "src": [
+    "M1",
+    "N2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "error, straying from the way of truth",
+    "ar": "ضلال: خطأ وميل عن طريق الحق",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "clear, obvious",
+    "ar": "مبين: واضح ظاهر",
+    "src": [
+     "N2",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "25": {
+  "theme": {
+   "en": "He declares his faith openly: I have believed in your Lord, so listen to me. He did not care about their threats to kill him. His people killed him, and Allah admitted him to Paradise.",
+   "ar": "أعلن الرجل إيمانه برب قومه وطلب منهم أن يسمعوه، غير مبال بتهديدهم بالقتل. فقتله قومه، وأدخله الله الجنة.",
+   "src": [
+    "M1",
+    "M2",
+    "N4"
+   ]
+  },
+  "note": {
+   "en": "Some said that he spoke these words to his people to tell them of his faith, and others that he spoke them to the messengers so that they would bear witness for him. Qatadah says that he kept praying for his people to be guided while they stoned him.",
+   "ar": "قال بعضهم إنه خاطب بهذا قومه ليعلمهم بإيمانه، وقال آخرون إنه خاطب به الرسل ليشهدوا له. ويذكر قتادة أنه ظل يدعو لقومه بالهداية وهم يرجمونه.",
+   "src": [
+    "T2",
+    "T4",
+    "K4"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "so listen to me, to what I say",
+    "ar": "فاسمعون: فاستمعوا إلى قولي",
+    "src": [
+     "B1",
+     "K1"
+    ]
+   }
+  ]
+ },
+ "26": {
+  "theme": {
+   "en": "After his people killed him, he was told in honour of him: enter Paradise. When he saw its bliss, he wished that his people knew.",
+   "ar": "قيل له بعد أن قتله قومه، تكريما له، أن يدخل الجنة. فلما شاهد نعيمها تمنى لو أن قومه يعلمون.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Abbas said that this man advised his people in his life and after his death.",
+   "ar": "قال ابن عباس إن هذا الرجل نصح قومه في حياته وبعد مماته.",
+   "src": [
+    "K5",
+    "S3"
+   ]
+  },
+  "action": {
+   "en": "When you feel ready, make a good duaa for someone who treated you badly.",
+   "ar": "حين تشعر أنك مستعد، ادع بالخير لشخص أساء إليك.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "if only, said when wishing for something",
+    "ar": "يا ليت: كلمة تقال عند التمني",
+    "src": [
+     "M1",
+     "K4"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "my people; here, those who denied and killed him",
+    "ar": "قومي: المراد هنا من كذبوه وقتلوه",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "27": {
+  "theme": {
+   "en": "He wished that they knew how his Lord had forgiven him and honoured him, so that they would believe as he did and enter Paradise like him.",
+   "ar": "تمنى أن يعلم قومه بمغفرة ربه له وإكرامه إياه، ليؤمنوا كما آمن ويدخلوا الجنة مثله.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Qatadah drew from this that you will always find the believer sincere in advice and never deceiving.",
+   "ar": "أخذ قتادة من هذا أنك لا تلقى المؤمن إلا ناصحا، ولا تلقاه غاشا.",
+   "src": [
+    "K3"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "forgave",
+    "ar": "غفر: عفا عن الذنوب",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "those who are honoured, whom Allah admits to His Paradise",
+    "ar": "المكرمين: الذين نالوا كرامة الله في جنته",
+    "src": [
+     "T2",
+     "S1"
+    ]
+   }
+  ]
+ }
+}
