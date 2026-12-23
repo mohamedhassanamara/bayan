@@ -430,5 +430,18 @@
  "1.vocab9.-60f87caf5adca8fd": {
   "verdict": "supported",
   "id": "M1"
+ },
+ "15.theme.3654ebccca0c5d79": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "16.theme.-3322bfaf7cdcaf10": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The words \"who claimed to believe\" / \"الذين ادعوا الإيمان\" are not in M1 or M2, which only say \"these desert Arabs\"; the claim is in T1 (\"القائلين: آمنا\"). The wording is fine, only the citation is missing. EN: \"The Prophet is told to ask the desert Arabs who claimed to believe: are you informing Allah of your religion? He knows what is in the heavens and on the earth. He knows everything, so He does not need them to tell Him.\" AR: \"يؤمر النبي أن يسأل الأعراب الذين ادعوا الإيمان: هل تخبرون الله بدينكم؟ وهو يعلم كل ما في السماوات والأرض. وهو بكل شيء عليم، فلا يحتاج إلى إخبارهم إياه.\" SRC: M1,M2,T1"
+ },
+ "16.theme.3b891d14b606b819": {
+  "verdict": "supported",
+  "id": "M2"
  }
 }

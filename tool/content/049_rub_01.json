@@ -701,7 +701,7 @@
  "15": {
   "theme": {
    "en": "The believers are those who believe in Allah and His Messenger, whose faith is not mixed with doubt, and who strive with their wealth and their lives in the way of Allah. They are the ones who are truthful in their faith.",
-   "ar": "المؤمنون هم الذين آمنوا بالله ورسوله، ولم يخالط إيمانهم شك، وجاهدوا بأموالهم وأنفسهم في سبيل الله. فهؤلاء هم الصادقون في إيمانهم.",
+   "ar": "المؤمنون هم الذين آمنوا بالله ورسوله، ولم يخالط إيمانهم شك، وجاهدوا في سبيل الله بالمال والنفس. فهؤلاء هم الصادقون في إيمانهم.",
    "src": [
     "M1",
     "N1"
@@ -743,10 +743,11 @@
  "16": {
   "theme": {
    "en": "The Prophet is told to ask the desert Arabs who claimed to believe: are you informing Allah of your religion? He knows what is in the heavens and on the earth. He knows everything, so He does not need them to tell Him.",
-   "ar": "يؤمر النبي أن يسأل الأعراب الذين ادعوا الإيمان: هل تخبرون الله بدينكم؟ وهو يعلم ما في السماوات وما في الأرض. وهو بكل شيء عليم، فلا يحتاج إلى إخبارهم إياه.",
+   "ar": "يؤمر النبي أن يسأل الأعراب الذين ادعوا الإيمان: هل تخبرون الله بدينكم؟ وهو يعلم كل ما في السماوات والأرض. وهو بكل شيء عليم، فلا يحتاج إلى إخبارهم إياه.",
    "src": [
     "M1",
-    "M2"
+    "M2",
+    "T1"
    ]
   },
   "note": {
