@@ -1,0 +1,1145 @@
+{
+ "1.theme.-3afeb5949168cd14": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "1.note.-fe54c66ff4b8aea": {
+  "verdict": "supported",
+  "id": "B5"
+ },
+ "1.reflection.1b80ffd321d21ad6": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "1.vocab0.373dc7f57d80e5d7": {
+  "verdict": "supported",
+  "id": "T8"
+ },
+ "1.vocab1.7acf1e9fd51e7c30": {
+  "verdict": "partly",
+  "id": "T14",
+  "why": "The sense is disputed but both glosses give only one view as what is meant here. T14 introduces it with 'some said', and T8, T13 and B5 take the word as what is good, which is the view the card's own note uses. Fix: EN 'following one another like a horse's mane, or what is good: two explanations'; AR 'متتابعة كعرف الفرس، وقيل: بالمعروف'; cite T14, T13."
+ },
+ "2.theme.-4d33ae90937e63f": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "2.note.717caf88fec3f3ac": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "2.reflection.-34200ce752ecaa77": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "2.action.-be8142a17e0d2be": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "2.vocab0.292ec47df3fd1342": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "3.theme.-3be5b8346ea436e2": {
+  "verdict": "partly",
+  "id": "K4",
+  "why": "Disputed point given as settled. The packet reports a disagreement (T2, T5, T8: winds, rain or angels; S1: angels or clouds; K3: Ibn Jarir did not decide), yet the theme says flatly that the oath is by the winds. The note gives only al-Tabari's inclusive reading. Fix: begin 'One explanation is that Allah swears by the winds...' / 'مما قيل إن الله يقسم بالرياح...', as in ayah 1."
+ },
+ "3.note.2bfbecc8cb7bbb73": {
+  "verdict": "supported",
+  "id": "T11"
+ },
+ "3.reflection.-16897a68d2551d1d": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "3.action.442197de9f0ab89d": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "3.vocab0.0-deb699166b455b": {
+  "verdict": "supported",
+  "id": "T11"
+ },
+ "4.theme.-6fcc22f4c1cbfd18": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "4.note.52039a68775c9092": {
+  "verdict": "supported",
+  "id": "T10"
+ },
+ "4.reflection.-43a1a92535f68597": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "4.prayer.0666413df3df168f": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "4.vocab0.34158b3da61c41fb": {
+  "verdict": "supported",
+  "id": "T10"
+ },
+ "5.theme.6500c3578c4aaab4": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "5.note.-3cb2a54cb2a8ba15": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "5.reflection.-1307a177144b97e2": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "5.action.-19aa9c3a6dc466b1": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "5.similar.12fb439d756a44b9": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "5.vocab0.509eb6bf963e42c8": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "5.vocab1.-37ef43e5c922d3b9": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "6.theme.-7399207742f0ea0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "6.note.-4ae2a0e0e1d9cca6": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "6.reflection.-31545d5dcd30980d": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "6.vocab0.-3783b5ff8846700e": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "6.vocab2.-6138d8f0299e44bb": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "7.theme.217a66932b93691f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "7.note.-26b1c1fab0b3c013": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "7.reflection.-da918f85c0184e2": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "7.prayer.-1c6bb4efdbbf1276": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "7.vocab1.-93320bf89ce9a78": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "7.vocab2.-297e192d37e74065": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "8.theme.1cad714588ef50c3": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "8.reflection.0-a786040a25d91d": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "8.similar.-ebaf2216a1bcffe": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "8.vocab1.32071e53662ec9a6": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "8.vocab2.-7f45e595d6888b42": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "9.theme.-f76d71f404a83aa": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "9.note.-54ba317d78661eeb": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "9.reflection.-660aca86d75faca5": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "9.vocab1.-71ff9ae2ecf021ab": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "9.vocab2.61454b270b979c34": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "10.theme.-5a290c16a464edda": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "10.reflection.-8b59ff7f2513a9f": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "10.similar.-7aaa8f97f6c7040c": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "10.vocab1.5764261c6c2fd903": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "10.vocab2.08cdbf2f3e3a1bee": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "11.theme.-763aa94e46a2d83a": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "11.note.-47d7ef2c6e916cb4": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "11.reflection.12e2f07a02c3497b": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "11.similar.-3f3280d35176e57a": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "11.vocab1.27447d69225ec045": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "11.vocab2.7c79b7db25bce47f": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "12.theme.0992780496b05454": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "12.note.69280c370aa5b36d": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "12.reflection.-279c7e61ecdcd20e": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "12.vocab2.7ad6044c006799d9": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "13.theme.5f59751420c2ab11": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "13.note.4b2d825662b7de01": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "13.reflection.42f86f5a1b1f6b12": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "13.action.-1a5a2f69b7ec8a4d": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "13.vocab1.56e376a6e3e7171d": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "14.theme.-7aa98501d5ee2f4b": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "14.note.20ca29c6e33480c9": {
+  "verdict": "supported",
+  "id": "N3"
+ },
+ "14.reflection.-1c2275b64d0ef6dd": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "14.prayer.-36a83140b8144c73": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "14.vocab1.-6c992a5ed45c6eb9": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "15.theme.5b5498c146571669": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "15.note.-6953a214bf7410bf": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "15.reflection.-f2ffb9fbf027a44": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "15.prayer.-1a1284a0de9f0354": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "15.vocab0.-7ba799d5377ce0dd": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The languages differ: AR says destruction and punishment (عذاب), EN says 'ruin and destruction' and has no punishment. Fix: EN 'destruction and punishment', or AR 'هلاك ودمار'."
+ },
+ "16.theme.662b520a4bc15f9e": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "16.reflection.-51f945eb9a1e4ceb": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "16.action.-550be8e267f5c2b8": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "16.vocab1.-7731e169460e5b41": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "16.vocab2.-66ce3c2a4be8009b": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "17.theme.-7cd3aad2295ec177": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "17.note.-4d52c00f8243294e": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "17.reflection.24dd2ef076daf6ba": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "17.vocab1.-39a0bcc46952254c": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "17.vocab2.2e6f770a8385e9c7": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "18.theme.-1152db7e5afb9f48": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The languages differ in strength: AR says Allah destroys the criminals (يهلك), as in M1 and E1, while EN only says He 'deals with' them. Fix: EN 'As those nations were destroyed, so Allah destroys the criminals who deny...'."
+ },
+ "18.note.-f676418e03443d7": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "18.reflection.-722f13b6b53ff097": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "18.prayer.-5262849814e64068": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "18.vocab2.-207788d9a911f54f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "19.theme.-6552a0834564d6eb": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "19.note.-5b4dfe899e039936": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "19.reflection.-290dc4c09ecb4864": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "19.vocab2.5fc5b970f2daeaf4": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "20.theme.-6ec4458cfb21be53": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "20.note.-6b302470f562cc7c": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "20.reflection.57c10eb30a5e9e43": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "20.vocab1.-3709d3759e22f7ee": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "EN is past ('We created you') but the printed word alone is present in form, and AR glosses it as present (نوجدكم). The past sense comes from the neighbouring word before it. Fix: EN 'We create you'."
+ },
+ "20.vocab4.-2028843bd36e3079": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "21.theme.-481a0bd42a2c9a86": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "21.note.24135bf10b4cc558": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "21.reflection.-278bd0907ba56a44": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "21.action.5cb5c4b18f899077": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "21.vocab2.-67ed237eb1cfcdc3": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "21.vocab3.134dca459b9393e1": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "22.theme.-278183c7e56f8146": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "22.reflection.-7e9c9665b9b11d4a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "22.action.1346c5cad0e42be0": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "22.vocab1.72337d0332e69110": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "22.vocab2.3cee3a6591d45fec": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "23.theme.-1cdb70cc5ef4a04": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "'Size' is not secured: the unvowelled وقدره in M1 can be read as size or as decree, and the packet's own English of that sentence (E1) has 'its fate'. EN chooses size, and AR repeats the ambiguous word. Fix: drop it: 'the child's features and colour' / 'صفة المولود ولونه'."
+ },
+ "23.note.103c8042ae1aef85": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "23.reflection.-343464fbc2321ebc": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "23.prayer.17a3a7095d08982b": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "23.vocab0.-3d34db6790c063cb": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "One sense given as settled. B1 says the light form, which is the one printed, is from power (القدرة), and N1 and T11 explain it that way; others say it means the same as determining. Fix: EN 'so We determined, or: We had the power'; AR 'فقدرنا: من التقدير، وقيل من القدرة'; add B1 to the citations."
+ },
+ "24.theme.-51fa494567f5c941": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "24.note.-3ee4a7ef02ff410d": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "24.reflection.4c8c710be8df4ee7": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "24.vocab1.-3a580695d531c6f7": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "25.theme.-4d003f2da83905df": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "25.note.2ed8581cf4491225": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "25.reflection.-4342f21d0be31db5": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "25.action.-1b351f2ec3e6b40e": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "25.vocab2.-495696df76d63ee2": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "25.vocab3.158dd73aef6d5f9a": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "26.theme.6dc96f3b033e81ca": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "26.note.5d3953566116e670": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "26.reflection.1d3fd2cee92b05fa": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "26.action.-7f08fde5e10550e5": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "26.vocab0.2beac5be2acad071": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "26.vocab1.-25fd2ef4451abb1c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "27.theme.5844b29417947bd2": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "27.note.-6c66b1907e006313": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "27.reflection.-7ff7e86edd058e92": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "27.action.3149be1a7d104981": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "27.similar.-1f538abc8a473c1f": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "27.vocab2.1769d2047a013318": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "27.vocab3.-118a01d435e8b16": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "27.vocab6.3548058c2171827b": {
+  "verdict": "supported",
+  "id": "T6"
+ },
+ "28.theme.-1ce4beea27a8df7f": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "28.note.-504e87fe60b68a32": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "28.reflection.-32bfeb79c6edcf54": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "28.action.69ded701308951c4": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "28.vocab0.23ff415509100d71": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "29.theme.338b8591e685d371": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "29.reflection.-61f0608ae2ab27e6": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "29.prayer.123f91d7084368ec": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "29.vocab0.-1ee12d4da7d0907c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "29.vocab5.0b53762366acb27d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "30.theme.-6eca98aa895ede5a": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "30.reflection.-10a680d92e85569": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "30.prayer.-2dccd356fb3724dc": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "30.similar.3cc2fbf2361925ff": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "30.vocab2.779628a81cf1a526": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "30.vocab5.1ec0dcad2f9709c8": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "31.theme.46535e3be15bace0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "31.note.-102e6f17fe5960ab": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "31.reflection.58b89992167b60ec": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "31.action.-6ad469f2f7116000": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "31.similar.-5ef379cbd0bf395f": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "31.vocab1.-4c0a6c69f930a0db": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "31.vocab5.-4b74fc845d06acea": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "32.theme.67c612dc087caf01": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "32.note.2ff61833b7251b7d": {
+  "verdict": "supported",
+  "id": "T9"
+ },
+ "32.reflection.-5d6ff73d620187f6": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "32.vocab1.38b75093cf16cd76": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "32.vocab2.-693394b9268593af": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "32.vocab3.-2c55e990125bb2a9": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "33.theme.-30e7ea3f11e51efd": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "33.note.7b6185623e7b17da": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "33.reflection.762fdeb019ddb34b": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "33.prayer.-40344263cf135163": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "33.vocab1.46c98327e2492df4": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "33.vocab2.-2348eb368f01c7ed": {
+  "verdict": "partly",
+  "id": "T4",
+  "why": "Disputed sense given as settled. B1 first explains the word as yellow, the colour of fire, and reports 'black' only as 'it was said'; T2 gives black as the view of some. The neighbouring gloss says 'in one explanation' but this one does not. Fix: EN 'yellow; in one explanation, black leaning to yellow'; AR 'صفر: لونها أصفر، وقيل: سود تميل إلى الصفرة'."
+ },
+ "34.theme.-4bc214b7f86101f": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "34.reflection.76c618cd4db8534a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "34.prayer.1ef0b2d25a649cab": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "34.vocab2.-d1a5bd20c736fc6": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "35.theme.23577c7ced2081f6": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "35.note.-42a8863126403bc": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "35.reflection.-2d67ef40082a03cc": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "35.action.16af37a9ffbabc9a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "35.vocab3.-2dcccc0c790433e9": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "36.theme.-f6c0886fa8300dc": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "36.note.70ce7df5d64eb8af": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "36.reflection.129f348b85890005": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "36.prayer.0-de7f59187a8409": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "36.vocab1.692b9585451deeb7": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "36.vocab3.0bc40be843f44e40": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "37.theme.-1f8940f28e9cb95d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "37.note.7d8e4a76bed5d5c4": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "37.reflection.-4af23471579c24a2": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "37.vocab0.-6d57277c9ae0ef1e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "38.theme.63b423e0a7ef1d49": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "38.note.710f1291d4af846b": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "38.reflection.-685296a9ac9da169": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "38.vocab2.-56ae09bc1b56581b": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "38.vocab3.-3b318e19619b0971": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "39.theme.-6053f1e6f01c0edc": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "39.note.-5600dfce3b34fdd7": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "39.reflection.-68387594c54ac025": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "39.similar.09203800a7bdbe7b": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "39.vocab3.-1576e910ae1960f4": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "39.vocab4.-70bb16f24dbe32d3": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "40.theme.-74dcb0b79e53fa98": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "40.note.-7a73a16a0af1be52": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "40.reflection.383ddc8fa7853626": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "40.vocab1.-547ddaf6652fd7aa": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "41.theme.-bc89d174b66bc9b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "41.note.1baddb281126786f": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "41.reflection.-17d7362551d9a6c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "41.prayer.794d2d2046e4ccd5": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "41.vocab1.7f59d252ca6e8b30": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "41.vocab3.-4d45f1f172f82d8d": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "41.vocab4.2e35de7c4462b89a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "42.theme.-77def779186a9a49": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "42.note.18c98fc4932f4088": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "42.reflection.-28da11613d66d759": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "42.action.-3f087b2a1ccfc94d": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "42.vocab0.-37178c868825dc1c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "42.vocab2.088953724c61c725": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "43.theme.-5e58f9a8d883ff2c": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "43.note.-7bc6b5358b7f0f63": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "43.reflection.-422788475c7e906d": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "43.action.612ea227a7effcc1": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "43.vocab2.326f1e52a79d46fb": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "43.vocab5.59e43abb5bb3e2f0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "44.theme.6743fbf371b7c400": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "44.note.-6652476c835df34f": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "44.reflection.07c622e294a8b0ba": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "44.action.-613226b54ad91f5a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "44.vocab2.48429e344614a744": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "44.vocab3.556a00212e983fa1": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "45.theme.0e6fe9508e91d031": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "45.note.-61b40440912d2a8d": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "45.reflection.-724c03ef31a60d11": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "45.prayer.-1e29f692d2c4ab68": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "45.vocab2.78bf5055c03ee9ae": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "46.theme.2fe5203981e8d7c3": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "46.note.3af82203a9f4819f": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "EN is vaguer and softer than AR and S1: التبعات are the consequences they must answer for, while 'what they earned stays with them' could even sound like a gain. Fix: EN 'The pleasures end, and their consequences remain upon them.'"
+ },
+ "46.reflection.-1f87470b467201ef": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "46.similar.268d9fbac9af3dd8": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "46.vocab1.4a3df0ce6348bced": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "46.vocab2.-697cfee32dbfab5f": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "47.theme.-342305a9068d9aca": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "47.reflection.52b061da55d7d8bc": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "47.action.33867c4e890eeabf": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "47.vocab0.-ec01e9d36c487ef": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "The languages differ: AR says destruction and severe punishment (عذاب شديد), EN 'ruin and destruction' has no punishment. Fix: EN 'destruction and severe punishment', or AR 'هلاك ودمار'."
+ },
+ "48.theme.-44d7692c7003f315": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "48.note.-5abfd595be42569e": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "48.reflection.33c79c7765408fac": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "48.prayer.-74b91d6aa8e0b4f4": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "48.vocab3.46195f627c084799": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "49.theme.-17717bb9da133a74": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "49.note.-31617453846628d4": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "49.reflection.0e7401c32ce0fbae": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "49.action.-31de222eb3e636b4": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "49.vocab1.65aad579162df102": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "50.theme.-6ecdf805a8abe867": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "50.note.-329365a6bf340b85": {
+  "verdict": "partly",
+  "id": "N2",
+  "why": "'Described here' / 'وصف القرآن هنا' reads as if the ayah itself says this. The description is the commentary's own (N2); the ayah only asks a question. Fix: EN 'One tafsir describes the Quran as...'; AR 'يصف أحد التفاسير القرآن بأنه...'."
+ },
+ "50.reflection.-36ef71bdc5fa2c60": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "50.action.-5033f5729feb0729": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "50.similar.3346cc7dc221eebe": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "50.vocab1.6f4bc14997aa2cb1": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "50.vocab3.1d8f7b0841192cce": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "1.vocab1.0ca1de7a9218a950": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "3.theme.170f04f34e8c5b41": {
+  "verdict": "supported",
+  "id": "K4"
+ },
+ "15.vocab0.71196d2591583b1c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "18.theme.42aabac70906c586": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "20.vocab1.-59123f7993f21508": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "23.theme.3772c98792befcd8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "23.vocab0.668a81408a5a2882": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "23.vocab2.4c19ddc01fdf2c7d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "33.vocab2.-4dc8f25ccafe6fb6": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "46.note.24dfcba7cf53872e": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "47.vocab0.-287e9b53ee476f42": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "50.note.-4693758722c00bae": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "21.action.24123302d4d098d2": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "26.action.-6c297de90f084cfc": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "26.action.-5e2614d1d6349f65": {
+  "verdict": "follows",
+  "id": ""
+ }
+}
