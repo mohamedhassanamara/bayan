@@ -1,0 +1,345 @@
+{
+ "1.theme.-262e14fd1f56ef20": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "1.note.-4a3e3af975936b0": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "1.reflection.-57ce0fdefae0718c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "1.prayer.1dd1409aea491832": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "1.similar.-6852e11e3ca77aee": {
+  "verdict": "partly",
+  "id": "K3",
+  "why": "K3 says all created things, the speaking and the inanimate (جامدها). \"All creatures, those that speak and those that do not\" loses the inanimate things, which is the point being made, and \"creatures\" suggests only living beings. EN: \"Ibn Kathir says this includes all created things, those that speak and those without life, and points to {{ayah:17:44:7-12}}.\" AR: \"يذكر ابن كثير أن هذا يشمل جميع المخلوقات، الناطق منها والجماد، ويستشهد بقوله تعالى: {{ayah:17:44:7-12}}.\""
+ },
+ "1.vocab0.-4efbd918629357be": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "1.vocab8.-79d3d97596bcd0fb": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "1.vocab9.708bda43449a991b": {
+  "verdict": "supported",
+  "id": "S4"
+ },
+ "2.theme.-5a75caf2abb43d00": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "2.note.2006323d27c9f90e": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "2.reflection.-5af194003e0dc177": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "2.similar.426d6681c8bd53ed": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "2.vocab4.-2f2ad237f0d9eb75": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "2.vocab10.2e0a423b65e40216": {
+  "verdict": "supported",
+  "id": "T17"
+ },
+ "2.vocab13.-4fbdbee8ff1566f7": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "3.theme.-2166bc8ba530692d": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "3.note.7fa327d49977dde7": {
+  "verdict": "supported",
+  "id": "T14"
+ },
+ "3.reflection.-31aa70c0861a4927": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "3.action.326a54ea0981a16a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "3.vocab0.74f3098854744c24": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "3.vocab3.60032bba9837167a": {
+  "verdict": "supported",
+  "id": "B6"
+ },
+ "4.theme.478d9b7a29776c7e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "4.note.3e7a940104eeae16": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "4.reflection.3c612bd22448aff7": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "4.prayer.33cabfa4a85e0a30": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "4.vocab1.-5ebed30386cb8280": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "4.vocab3.707fd66c363156b8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "5.theme.-6c5bff56ac0d96fe": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "5.note.-33ad39672f353e61": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "5.reflection.0e9ff0ef2a477de3": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "5.action.7dfea453e6addcbe": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "5.vocab2.-15cdbfad9b82657": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "5.vocab10.-1d1ed120c4ef4a23": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "6.theme.-3e4e764c8cf1e3e2": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "6.note.08fac17a27221733": {
+  "verdict": "partly",
+  "id": "T1",
+  "why": "T1 makes the rest and bliss depend on their claim being true (وإن كنتم محقين فيما تقولون). The card drops this condition in both languages, so it can read as if death really would bring these people Paradise. EN: \"Al-Tabari explains the challenge: Allah does not punish His friends but honours them. So if their claim were true, death would bring them rest from worldly distress and the bliss of the Gardens. Ibn Kathir explains it as praying for death upon whichever of the two groups is astray.\" AR: \"يبين الطبري وجه هذا التحدي: أن الله لا يعذب أولياءه بل يكرمهم، فلو صحت دعواهم لاستراحوا بالموت من كرب الدنيا وصاروا إلى نعيم الجنان. وفسره ابن كثير بالدعاء بالموت على الضال من الفئتين.\""
+ },
+ "6.reflection.5452ecc24cb98bfd": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "6.vocab5.-37c984207f160475": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "6.vocab7.-50a66ffcc9be825f": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "6.vocab12.-67a540a5ed152ee7": {
+  "verdict": "supported",
+  "id": "E1"
+ },
+ "7.theme.045dc16c0924b4af": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "7.note.-220c378f5e0f7a85": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "7.action.-ebeac519d4c5fd1": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "7.similar.512fd54a50b16cee": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "7.vocab4.7a8efa7a227875ed": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "7.vocab8.-4040202f0f0cc370": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "8.theme.-442e1974240f2c8b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "8.note.-265ded70b40618ac": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "8.reflection.-5b2985f737f4942a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "8.prayer.-6e4bb543d259aef7": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "8.similar.34e3c7f00bfe0302": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "8.vocab4.38fd0d46119d4dcd": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "8.vocab7.46fbe718641849bc": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "8.vocab12.4259fb2801fbe554": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "8.vocab13.4a062d824a056670": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "9.theme.-2d4628ac94e1717": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "9.note.25563f4d4d623edf": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "9.reflection.65788d08bead5162": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "9.action.6ddd73e9b8823f1d": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "9.similar.78d84b0ac5ec16a9": {
+  "verdict": "supported",
+  "id": "K5"
+ },
+ "9.vocab4.61dd0ee335d8a7ec": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "9.vocab9.3e0e33a44f78683c": {
+  "verdict": "supported",
+  "id": "K5"
+ },
+ "9.vocab13.-10ab9d5b0add107f": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "10.theme.467b872ccc5de484": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "10.note.257a5630bf5f1cc1": {
+  "verdict": "supported",
+  "id": "T5"
+ },
+ "10.reflection.728b9f0ee96c4f0e": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "10.action.-2567f99a1ec674db": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "10.similar.35e858498fb03bdd": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "10.vocab1.-7eaec245bf25bc41": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "10.vocab3.532af22b23d87a08": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "10.vocab14.27dc0637e2437464": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "11.theme.07426699b501f5b0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "11.note.49b4ae1ef1dbfb0a": {
+  "verdict": "supported",
+  "id": "B4"
+ },
+ "11.reflection.7d1f09b0e77c4809": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "11.prayer.-524fa046b4d9d47f": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "11.vocab4.200fbd40fb7bf10b": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "The languages differ: English says \"amusement\", Arabic says \"what distracts from among the adornment of the world\". N1 names amusement and adornment as two things (لهو الدنيا وزينتها), so adornment is not the meaning of this word, and ما يلهي only repeats the root. EN: \"amusement, entertainment\" AR: \"لهوا: تسلية وترفيها\" SRC: N1,E1"
+ },
+ "11.vocab5.1eb48aff310ccb7f": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "11.vocab8.-3bfb002e8581b819": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "1.theme.-1aa64fcf7eb6c2cf": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "1.similar.70152fa708a950e6": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "2.similar.-5878613e0a5b4313": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "6.note.-43d4f72c5d0d6987": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "7.action.581dddfea6d97c53": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "8.note.-51bd77d056c5f421": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "11.theme.170dff498196a409": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "11.vocab4.-73084c88ebe97cb7": {
+  "verdict": "supported",
+  "id": "N1"
+ }
+}
