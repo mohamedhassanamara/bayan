@@ -1,0 +1,510 @@
+{
+ "1.theme.-533b6474d98682d9": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "1.note.-7e647ef30567f02e": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "1.action.-494ac7e502820e16": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "1.vocab0.-c2544cc4bd371e6": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "1.vocab9.1bcc955d21d6acf5": {
+  "verdict": "supported",
+  "id": "T5"
+ },
+ "1.vocab11.6a58b9f5ad826467": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "2.theme.19f67184bea03ed7": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "2.note.-75af974b1c918177": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "The English \"they can do what they want of what is commanded and forbidden\" can be read as permission to do what is forbidden. The Arabic keeps the same unclear phrase. The sentence speaks of ability and will, not permission. EN: \"Al-Sa'di explains that people's faith and disbelief are both by Allah's decree, and that He gave them ability and will, so they are able to act by their own choice in what He commands and forbids.\" AR: \"يوضح السعدي أن إيمان العباد وكفرهم كله بقضاء الله وقدره، وأنه جعل لهم قدرة وإرادة، فهم قادرون على الفعل باختيارهم فيما أمر به وما نهى عنه.\""
+ },
+ "2.reflection.-15f4a753560e0655": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "2.vocab2.18cb72c42ec4b299": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "2.vocab6.44a1b35fe4ac2440": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "2.vocab10.1ab8c180d1ceb947": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "3.theme.332d690c428f1504": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "3.note.039d4422351cd530": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "3.action.-47069e683e89a6cd": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "3.similar.-5233225deaff2a6d": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "3.vocab4.0cef95d1c40c2a3b": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "3.vocab8.35ea87004b96978f": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "4.theme.62a148d711b47678": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "4.note.-65e7358298a5ef3a": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "4.reflection.2e472660735da0aa": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "4.vocab7.-3830f380809ca6a4": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "4.vocab9.-fe36fe3f8abfb9c": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "4.vocab13.-5f0031a1729dfc1e": {
+  "verdict": "partly",
+  "id": "N2",
+  "why": "The gloss takes in the neighbouring word: \"what hearts hold\" / \"ما تخفيه النفوس\" is the sense of the whole phrase, not of the printed word. English says hearts, Arabic says souls. EN: \"the chests, here meaning the hearts\" AR: \"الصدور: جمع صدر، والمراد هنا القلوب\" SRC: N2,E3"
+ },
+ "5.theme.67008305cfa41d62": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "5.note.-743d915f10727b94": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "5.action.-33cc63887509a4e8": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "5.vocab2.-b0bc834f7825b50": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "5.vocab8.686d50663d679038": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "5.vocab12.-12f414bc1033a4c3": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "6.theme.-1f38e66a725fd2c2": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "6.note.-3efe5320f31b2e70": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "6.reflection.5d816a43c088c81a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "6.similar.-59458b06379e0df7": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "6.vocab5.5b6a3e0096368362": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "6.vocab7.-45bc282d49d9e196": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "6.vocab14.560200db9477dc6e": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "6.vocab15.-682d1d40c9e6a5c8": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "7.theme.-7acdfd510e484d8d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "7.note.40905328797b6d4f": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "7.reflection.-850cc0007198351": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "7.vocab0.-3f73b9c80af8c814": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "7.vocab9.-5e400b78c4162160": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "7.vocab11.-201075f7cabc1de8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "7.vocab17.0-57f3cd70533567": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "8.theme.4025bf0c3ae44231": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "8.note.1495eae3eaed581f": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "8.action.-2805919e87f2c721": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "8.vocab3.16fb60506b243ee2": {
+  "verdict": "partly",
+  "id": "B1",
+  "why": "Arabic adds \"ضد الظلمة\", which is missing in English and is not in M1 or B1 (it is in S1). EN: \"and the light, the opposite of darkness, here the Quran\" AR: \"والنور: ضد الظلمة، والمراد هنا القرآن\" SRC: S1,B1"
+ },
+ "8.vocab9.37e449da95e7981b": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "9.theme.2c43513c40e03a86": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "9.note.684b5f0037348651": {
+  "verdict": "partly",
+  "id": "B1",
+  "why": "\"Leaving faith\" in English reads as abandoning a faith once held, while the sentence is about every disbeliever, who did not believe. EN: \"Al-Baghawi explains the day's name through the idea of missing one's share: every disbeliever's loss in not believing becomes clear, and so does every believer's loss in falling short in doing good.\" AR: \"يفسر البغوي اسم هذا اليوم بمعنى فوات الحظ: فتظهر خسارة كل كافر بعدم إيمانه، وخسارة كل مؤمن بتقصيره في الإحسان.\""
+ },
+ "9.prayer.41f8114e1998d811": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "9.similar.-4361792e94eee179": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "9.vocab6.-626586c278eaaf7c": {
+  "verdict": "partly",
+  "id": "B1",
+  "why": "The languages differ: English gives \"loss and gain between people\", Arabic only the root meaning, missing one's share. EN: \"loss and difference showing between people, from missing one's share\" AR: \"التغابن: ظهور الخسارة والتفاوت بين الناس، من الغبن وهو فوات الحظ\""
+ },
+ "9.vocab12.-3ca3fdd5fe25773b": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "9.vocab25.436fdbe0118d5ab8": {
+  "verdict": "supported",
+  "id": "T13"
+ },
+ "10.theme.-285d967a72f66c69": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "10.note.-22be8dc11c3989bb": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "10.prayer.-110b48bddad99bee": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "10.vocab2.-65bc33abe4c162c0": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "Strength differs: \"they denied\" is active rejection, \"ولم يصدقوا\" only says they did not believe. EN: \"and they denied, rejected as untrue\" AR: \"وكذبوا: وأنكروا ورفضوا التصديق\" SRC: M1,E1"
+ },
+ "10.vocab3.0693a3db5829cbe3": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "10.vocab9.75ce32eacf2e8da4": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "11.theme.-6038f41090e6e92f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "11.note.-403c1b5bcc8a2da5": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "11.reflection.-6abc6b862ebcf549": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "11.action.-1c6c580e84e7551c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "11.similar.-646efe0d0a9092e2": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "11.vocab3.7dd73448ff9cacec": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "11.vocab5.400887ff822b6154": {
+  "verdict": "partly",
+  "id": "T2",
+  "why": "The languages differ: English gives permission, then decree; Arabic gives \"command and decree\" and leaves out the basic meaning, permission. \"أمر\" in this sense is not in M1 or T2. EN: \"by permission, here by decree\" AR: \"بإذن: بسماح، والمراد هنا بقضاء وقدر\""
+ },
+ "11.vocab10.3d805764c1e346bc": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "12.theme.-9c1f8810803fb02": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "12.note.-5926f7635deb748b": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "12.reflection.-4b617501ad5ce0de": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "12.vocab5.789f35f46f5df9c7": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "12.vocab9.-1f2739fae6338d48": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "12.vocab10.7a07b430667426ee": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "13.theme.-7306df7b640f73a6": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "13.note.7f1d2cd0628ded94": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "13.action.-2b0372b21e2bb110": {
+  "verdict": "misleading",
+  "id": "",
+  "why": "\"Rely on Allah for the rest\" limits reliance to what is left after one's own part, while the claim says to rely on Him in all affairs. EN: \"Pick one matter that worries you, do your part in it, and rely on Allah in all of it.\" AR: \"اختر أمرا يقلقك، وقم بما عليك فيه، وتوكل على الله فيه كله.\""
+ },
+ "13.similar.-53ddf184e39b7493": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "13.vocab2.-5ae159fc799d841f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "13.vocab7.-5304ec51cb55ea7d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "14.theme.-7432a452998bdb0": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "14.note.3c04e5dfccc5fa9b": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "14.action.-602f7a998d9dc74": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "14.similar.-17ddfc0c61b0ab6e": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "14.vocab9.2cdcc4a77bb4e0ee": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "14.vocab11.2f6625f2c994c455": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "14.vocab12.-4ecdf7f50ac96fd": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "15.theme.-18c28a0361d406c7": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "15.note.043b26f44b69230d": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "15.reflection.-15d6996c5936c266": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "15.vocab3.08f61ff02599294d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "15.vocab6.066dca1d4f22a913": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "16.theme.-5e365d9daa27efe4": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "16.note.24d88bf8c31f2867": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "16.reflection.-666ff131a3818ae2": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "16.similar.-457a3654112160e5": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "16.vocab3.-42e692202bbc5c9c": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "16.vocab10.-37824f18403bc0e2": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "16.vocab11.117da398bd3b1dc2": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "16.vocab15.5cdbd35d5686573a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "17.theme.-e58f0b39d18c240": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "17.note.-2e10e3f707d25808": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "17.action.-4c3516c25da38abd": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "17.similar.-2b4176be47100191": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "17.vocab1.6912c4c282cd6666": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "17.vocab5.-365af8d31998cacc": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "17.vocab10.-11860509d6c48e79": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "17.vocab11.-7d75176843c87d53": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "18.theme.-4710f1c98993d0f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "18.note.-f0477395e84ef79": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "18.prayer.-9509161c8a5462e": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "18.vocab1.-b181be6e2016d08": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "18.vocab2.-286f7f9bb9b515e0": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "18.vocab3.-523c201dcc0ad7df": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "2.note.78f755cf46ff9b97": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "4.vocab13.4b65f34b0d8b2639": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "8.vocab3.5a0fb0bbf8ff4cb0": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "9.note.7294d816d6212429": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "9.vocab6.-696074ce7c498d15": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "10.vocab2.1fcfbd4495ecb8f6": {
+  "verdict": "supported",
+  "id": "E1"
+ },
+ "11.vocab5.-15f5bdfdc0ec77e6": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "13.action.0fa0f1fed510defc": {
+  "verdict": "follows",
+  "id": ""
+ }
+}
