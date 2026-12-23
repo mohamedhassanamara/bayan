@@ -1,0 +1,1382 @@
+{
+ "1.theme.-1a73e376effa533f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "1.note.42aac1a111c74e48": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "1.reflection.-4db34de4a78c44da": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "1.vocab0.-1ae11518132adaee": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "2.theme.357f15241672a620": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "2.note.-7cc08728b57f8091": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "2.action.5cfdb44296991d6e": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "2.vocab0.-38af0447a9578795": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "3.theme.-3911fa23f20e71fe": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "3.note.1dd4412568574723": {
+  "verdict": "supported",
+  "id": "T7"
+ },
+ "3.action.62fdd3b358fe20b9": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "3.vocab0.-70cb73592d3ce1be": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "3.vocab1.-2efe4e99387f4899": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "4.theme.-37ef35da9c346399": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "4.note.-1c6966a08c4d887e": {
+  "verdict": "supported",
+  "id": "T9"
+ },
+ "4.action.-43367ba5b56b0326": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "4.vocab1.-40c65672eb390a66": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "5.theme.-3e0e97e90e1b76af": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "5.note.-3410e51b04564349": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "5.reflection.-561e2692819aecd5": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "5.similar.1530c1a6a30f6b5c": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "5.vocab0.5b546acbb65c793e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "5.vocab1.-6d81bacb0a6901a7": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "5.vocab2.1eafabd0eff606f9": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The languages differ: the Arabic adds \"exact\" (دقيق), the English has only \"a reckoning\". EN: \"by an exact reckoning\" AR: \"بحسبان: بحساب متقن\" SRC: M1,B4"
+ },
+ "6.theme.0cb917b033a08a0b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "6.note.76ad1c7258a70200": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "6.prayer.34e4e92464f6b0eb": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "6.similar.-24dc158523f55aa0": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "6.vocab0.-47feacbbdec63e99": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "6.vocab1.-527685707e1635ce": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "6.vocab2.-697d81bc1771e75e": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The glosses differ: the English gives the basic meaning \"prostrate\", the Arabic only the explanation (submit and yield). EN: \"they prostrate, submitting\" AR: \"يسجدان: يسجد كلاهما منقادا\" SRC: M1,N1"
+ },
+ "7.theme.25580fcb58ba81ec": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "7.note.-6b51d0c1b27963ac": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "7.reflection.-93aa270e1f6fa4a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "7.vocab1.68486a76609f3e6e": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "7.vocab3.-6bee4ba599606f25": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "8.theme.51d881abaf9b3e8c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "8.note.73aebbf9e5edf7a3": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "8.vocab1.412e0f384fc331b8": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "9.theme.-1ee7799c04487477": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "9.note.38210e58809a7d50": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "9.action.-4832a18b8bbf0ce9": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "9.similar.5c85921b97efe927": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "9.vocab0.-43d97da6ec859ba4": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "9.vocab2.38a0854c8988e920": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "9.vocab4.5918fbec245c64ff": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "10.theme.-57c4d915c1def7c4": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "10.note.-6c32e69fdac0b9af": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "10.action.7c6b8b2fb2e769ff": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "10.vocab1.-2a6b24bdb9e87e84": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "10.vocab2.-49a45e179717d5b": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "11.theme.-4db3514122e91ff0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "11.note.0ec271fbfa6f6548": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "11.action.7ce9e4ba6ba1022b": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "11.vocab1.-614759cc401f2d8f": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "11.vocab2.138d23298c8223e8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "11.vocab4.-6d71e1b9ede3e343": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "12.theme.181a7fcb664b44be": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "12.note.-1a28e2120b73bb81": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "12.reflection.-4c6a3818c0e81aea": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "12.vocab0.7b519b63f8e0ccdc": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "12.vocab2.-1de83871e71ee038": {
+  "verdict": "partly",
+  "id": "B3",
+  "why": "The English adds \"the husk\", which is neither in the Arabic gloss nor in M1 or B3, and the meaning is disputed in the passages (straw, or leaves of the crop) but given as settled. EN: \"the straw, in one explanation\" AR: \"العصف: التبن في أحد التفاسير\" SRC: M1,B3"
+ },
+ "12.vocab3.-6d062b5b88ea29e4": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "13.theme.5fa7eb95590fc301": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "13.note.-16da25b81bc0af93": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "13.prayer.068408c3fc5b205d": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "13.vocab1.656924d2a4fa0567": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "13.vocab2.-62bcbe902872544": {
+  "verdict": "supported",
+  "id": "T7"
+ },
+ "13.vocab3.65cbdfe528db039a": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "14.theme.13ea111b70155f59": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "\"The father of humankind\" is not in M1 or T2; it is in N1 (أبا الإنسان), which is not cited. The wording can stay when N1 is cited. EN: \"Allah created Adam, the father of humankind, from dry clay that rings when struck, like baked pottery.\" AR: \"خلق الله آدم أبا البشر من طين يابس يسمع له صوت إذا نقر، كالفخار.\" SRC: M1,N1,T2"
+ },
+ "14.note.54b3968f535fc911": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "14.reflection.-40a128374a1c80c5": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "14.vocab3.-560d7fd50cc77c3d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "14.vocab4.2af46f8140c0286c": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "15.theme.2f59fa43f0c672a7": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "15.note.7672628e79bef89c": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "15.vocab1.-1662364656016820": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "15.vocab3.6c0f7e217eac3be7": {
+  "verdict": "supported",
+  "id": "T17"
+ },
+ "16.theme.-4e5e8d7fb5545489": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "16.reflection.-5b175a674ad0b639": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "17.theme.-57b8e5dc531cb526": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "17.action.-5a53d13bc4a3b458": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "17.similar.-5cb84a5fc6ec1fc": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "17.vocab1.2c581a8e321027ba": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "17.vocab3.-375c426e32f2f90d": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "18.theme.-118bfaa962de7e63": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "18.reflection.34c4030358b5af44": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "19.theme.-72e3e3fa6914a3fe": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "19.note.-70a6c82c8e682d6e": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "19.similar.-54dedd502d620203": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "19.vocab0.-549e31989439be06": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "19.vocab2.-402f36f7717d451d": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "20.theme.504d234f54f44512": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "20.note.-538e96973c50871a": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "20.action.-49cc8a19b909ab81": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "20.vocab1.61eebf13adb24a36": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "20.vocab3.37d1fb3bbace4e3d": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "21.theme.-68f3dbd15da0593c": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "21.reflection.-dab42ec8bc3b037": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "22.theme.-582bf29446d896e2": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "22.note.-b74b5c865db5e2c": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "22.similar.783863afcebb2c18": {
+  "verdict": "supported",
+  "id": "K6"
+ },
+ "22.vocab0.5e6d257631fa1831": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "22.vocab2.6cf42145fd8f7abb": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "22.vocab3.-18db5368679f69d4": {
+  "verdict": "partly",
+  "id": "K2",
+  "why": "The printed word begins with \"and\", which both glosses drop, and the Arabic ranks small pearls first with the red gem as a lesser report, while the English gives two equal options. EN: \"and marjan, here small pearls or a red gem\" AR: \"والمرجان: صغار اللؤلؤ هنا، أو جوهر أحمر\" SRC: K2,K4"
+ },
+ "23.theme.-5ee57727224a1cd9": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "23.reflection.17cde59e330cf395": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "24.theme.-56806ae482a2b70a": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "24.note.-685a5c45a6c57299": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "24.action.-6ea0947d41efe03": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "24.vocab1.-2c5e749f4a89cfdb": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "24.vocab2.-64e21350bcc522e6": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "24.vocab5.5d8c626fa5ff0a07": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "25.theme.3360bd10130ee7f2": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "25.action.-717a0ecc4df7c5fa": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "26.theme.-34dc1007d89aa701": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The strength differs: the Arabic says this is inevitable (لا محالة, as in M1), the English leaves it out. EN: \"Everyone on the earth will inevitably perish: humans, jinn, animals and all other creatures.\" AR: \"كل من على الأرض فان لا محالة، من إنس وجن ودواب وسائر المخلوقات.\""
+ },
+ "26.note.-cb1b8c21503e56d": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "26.reflection.21e2ba2dabbdcb03": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "26.vocab3.-82db30f579ab0e0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "27.theme.-1d2793507b2503d0": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "27.note.63b272a3cee33b67": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "27.prayer.308ed3a6171e8104": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "27.similar.035d7a2506283c61": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "27.vocab0.58f3e2264a2f09b3": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "27.vocab4.6c808d26da49e079": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "27.vocab5.-32ccef43cb435184": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "28.theme.-a8000a46f8cc36b": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "28.action.0-a14272ba0d2b9c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "29.theme.39d190d64887e9a5": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "\"Giving and withholding\" is not in M1 or N1; it is in N2 (ويعطي ويمنع), which is not cited. The wording can stay when N2 is cited. EN: \"All in the heavens and on the earth ask Him for what they need, and none can do without Him. Every day He is bringing about some matter: giving life and death, providing, giving and withholding.\" AR: \"يسأله من في السماوات والأرض حاجاتهم، فلا غنى لأحد عنه، وكل يوم هو في شأن من شؤون عباده، من إحياء وإماتة ورزق وعطاء ومنع.\" SRC: M1,N1,N2"
+ },
+ "29.note.1ef99fbae825c882": {
+  "verdict": "supported",
+  "id": "B6"
+ },
+ "29.action.28206b2f6c621e96": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "29.vocab0.16491086fca01267": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "29.vocab6.-a108b3b8ab4868c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "29.vocab9.1a72ce9d9dd07a81": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "30.theme.-568e82927af9ff7": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "30.reflection.-3c1d6de22406fc58": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "31.theme.-5f677404f1f6973d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "31.note.-7dd89d162a1a9e3e": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "31.action.679af52eb06dd4ee": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "31.vocab0.1739d1294b310492": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "The Arabic gloss سنقصد is not in N1 or S2 (it is one view, in B3) and does not mean the same as the English \"attend\". EN: \"We will attend, here to the reckoning\" AR: \"سنفرغ: سنقبل، والمراد هنا على الحساب\" SRC: N1,S2,T8"
+ },
+ "31.vocab3.-29a736e5b7d191ed": {
+  "verdict": "partly",
+  "id": "B4",
+  "why": "The English gives the basic meaning \"the two weighty ones\", the Arabic leaves it out and only names the two groups. EN: \"the two weighty ones: jinn and humans\" AR: \"الثقلان: ذوا الثقل، وهما الإنس والجن\" SRC: B4,K6"
+ },
+ "32.theme.4fad7170247eb0dd": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "32.reflection.4a77de4b16228610": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "33.theme.1f375c36edc5d861": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "33.note.-5400b60f3cea61b3": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "33.prayer.71378f74adeb9737": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "33.similar.1159868184c66789": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "33.vocab6.-58a9ce323d8ad996": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "33.vocab8.467a1a1291203382": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "33.vocab15.5dd4bf1faf06ef87": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "34.theme.2f3918f018485aad": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "34.action.408941693e42fb59": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "35.theme.-4d29176cb8a4a43c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "35.note.5660d2f5c703d4fc": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "35.prayer.7feb9b940d384c85": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "35.vocab2.3c5a8d99147b0403": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "35.vocab5.-1552bd2f0fade15f": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "The languages differ: the English says molten copper, as N1 does, the Arabic says only \"the molten metal\". EN: \"and smoke, or molten copper\" AR: \"ونحاس: ودخان، أو نحاس مذاب\" SRC: B5,N1"
+ },
+ "35.vocab7.42cf429b871fe4e9": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "36.theme.-3570aa914c42ea2a": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "36.reflection.2646efd80c818e3f": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "37.theme.-543d15aa6b2ed1bf": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The comparison with oil is disputed in the passages (T11 and T13: oil, or red leather) and the card's own gloss calls it one explanation, but here it is given as settled. EN: \"On the Day of Resurrection the sky will split open and turn red, bright in colour like oil in one explanation.\" AR: \"يوم القيامة تتشقق السماء فتصير حمراء، مشرقة اللون كالدهن في أحد التفاسير.\" SRC: M1,N1,T11,T13"
+ },
+ "37.note.-34de3e13e842bd22": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "37.similar.14ede80b5a080890": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "37.vocab1.2eedea8dadc82f7d": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "37.vocab4.-5e776023f4f54cc3": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "37.vocab5.-20afd909132686bd": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "38.theme.4dc07ddbe71eca8c": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "38.reflection.-1cff3d04eb8b26ca": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "39.theme.399bb538d66bd259": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "39.note.-765e7f1540b1bc6f": {
+  "verdict": "partly",
+  "id": "B2",
+  "why": "B2 and the Arabic say the angels do not ask the guilty themselves; the English says they \"will not need to ask about\" the guilty, which is a different and weaker statement. EN: \"Other explanations are given too. One is that the angels do not ask the guilty, since they know them by their marks. Another is that there are different stages: questioning in some, none in others.\" AR: \"وذكرت أقوال أخرى، منها أن الملائكة لا تسأل المجرمين لأنها تعرفهم بعلاماتهم، ومنها أنها مواقف مختلفة، يسألون في بعضها ولا يسألون في بعض.\""
+ },
+ "39.similar.-78c55fab53a363f4": {
+  "verdict": "supported",
+  "id": "B5"
+ },
+ "39.vocab2.79b60f907c692bfc": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "39.vocab4.3534aef0da025143": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "40.theme.0d5786ab7051ef2f": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "40.action.0b932bd9a99b905f": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "41.theme.-356f288ecdc4f50c": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "41.note.-6cbab8eaa10e71b5": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "41.similar.-25ec5de5a0fc21b1": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "41.vocab2.-226d80a548169f80": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "41.vocab4.0c0ea3c54ef403b4": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "41.vocab5.-da1e962e6d6d8f8": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "42.theme.-7f12245f5f2b5a54": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "42.prayer.-6fb47ef8ea271cb5": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "43.theme.26cddfaf1e46fe20": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "43.reflection.-1bd405f0a9351c6a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "43.vocab1.13f718deff53cea4": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "43.vocab5.-6402f1bb680d000a": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "44.theme.-261ec9d0e8ada540": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "44.similar.-6bb4104c97e09158": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "44.vocab0.728f7fde90ae4593": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "44.vocab3.-2bc7b8b5868d6702": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The strength differs: \"scalding water\" in English, only \"hot water\" in Arabic. EN: \"scalding water\" AR: \"حميم: ماء شديد الحرارة\""
+ },
+ "44.vocab4.-1eb8a9b00f1a975d": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "45.theme.-797df04e8a762609": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "45.note.-17fc623e6bdd05ed": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "45.prayer.-35be8501ac26855f": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "46.theme.-6fa124dbff4d34a5": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "46.note.463f73fe0951bd98": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "46.reflection.-63209116c9440d2a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "46.vocab1.-13168a8c1b36d548": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "46.vocab2.24e40ebac858ebc2": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "46.vocab4.-21d5ea2b43c11056": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "47.theme.1928652d36a7499b": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "47.action.3ce2dcadc8f920dd": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "48.theme.-4563e65d1c118094": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "48.note.-73da7d8dfaf1cdbf": {
+  "verdict": "supported",
+  "id": "B7"
+ },
+ "48.vocab0.-1fa9cb3b3c87c3ca": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "48.vocab1.76ea9089ffd6052d": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "49.theme.-53a17084f0ec2a3d": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "49.prayer.-5449639d756296dd": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "50.theme.-79f51a71a160d6f3": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "50.note.6bb871251a12833c": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "50.vocab1.-6b20e112618bf133": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "50.vocab2.043c1b18d9c97633": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "51.theme.0a1c58e45d977993": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "51.action.2a880c6d0ddd13b2": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "52.theme.-1626834e20a727a5": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "52.note.-1d1ca87445fe0b88": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "52.vocab3.0d3e5dcc973c52bd": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "52.vocab4.3b6525525f2ef23c": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "53.theme.6687c86c788be10c": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "53.reflection.-4e0276fb8f669ad8": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "54.theme.-1de6fd461353086": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "54.note.-64bf7b30866829ff": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "The English says only Allah knows the beauty of the outer side; S1 and the Arabic say this of the couches. Also, that only the linings are described is stated in B6, which is not cited. EN: \"Only the linings are described. If the side towards the ground is of the finest silk, Al-Sa'di asks, what must the outer side be like? Only Allah knows the beauty of these couches.\" AR: \"وصفت البطائن وحدها، ويتساءل السعدي: إذا كانت البطائن التي تلي الأرض من أحسن الحرير فكيف بالظواهر؟ ولا يعلم حسن تلك الفرش إلا الله.\" SRC: S1,B6"
+ },
+ "54.similar.3ade5495b34fde95": {
+  "verdict": "supported",
+  "id": "B5"
+ },
+ "54.vocab3.-16798b40a4d14ad5": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "54.vocab5.742ef014dec34399": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "54.vocab6.-1767440a71cb2717": {
+  "verdict": "supported",
+  "id": "B7"
+ },
+ "54.vocab8.-30d9cba3c4d936f9": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "55.theme.-42db34129d41e2ff": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "55.action.-431ec9131707a330": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "56.theme.0029ee0f76d793e2": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "56.note.-26dba4e5fcd73adc": {
+  "verdict": "supported",
+  "id": "B8"
+ },
+ "56.vocab1.-4cb8fe1a6fe3fc03": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "56.vocab2.66f5f20c0b99a9e6": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "57.theme.38298b6c0ec662bb": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "57.action.13cf3ab8e72b2e34": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "58.theme.7bc90336bac2e630": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "58.note.34f050ffaae01a28": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "58.vocab1.032cca76b0537133": {
+  "verdict": "supported",
+  "id": "T7"
+ },
+ "58.vocab2.13fd15beccf21f1e": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "59.theme.218ef5a27ce0749a": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "59.action.1faf68be3f171f3c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "60.theme.-29baf1bf6243e8ec": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "60.note.6f2ebbd7a0e7683b": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "60.action.-6684c421093cf71c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "60.similar.-56e6ecb539e32f8a": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "60.vocab1.-141426c9f131b585": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "60.vocab2.1769d179a2085bd6": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "61.theme.-705fcf96424d9fac": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "61.reflection.-2eee4e07647e49ea": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "62.theme.0c7119fe9e0f1b37": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "62.note.-315f5f3c82164b99": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "62.vocab1.-376c3ad848ddc1a2": {
+  "verdict": "partly",
+  "id": "K2",
+  "why": "The languages differ: the Arabic says lower in rank, the English only \"below\", which reads as a place. The sense is also disputed (B6), so \"here\" is needed. EN: \"below the two of them, here in rank\" AR: \"دونهما: أقل منهما، والمراد هنا في المنزلة\""
+ },
+ "63.theme.0-b9ca78ab30deb1": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "63.reflection.5f5d10d5e5a0c336": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "64.theme.38f555a068ffbaae": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "64.note.-2b7c7b77e63d5942": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "64.vocab0.-2cfd53e8ba41ccc7": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "65.theme.0914f91012473400": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "65.action.4eb9c10d86436f10": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "66.theme.1151c182676e8576": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "66.note.0fccd847e25c47ad": {
+  "verdict": "supported",
+  "id": "T21"
+ },
+ "66.similar.04f8c0e953a24884": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "66.vocab2.5e755ccf89de4924": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "67.theme.-1e4200f1061d72dc": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "67.reflection.5f8944be478f5d7e": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "68.theme.4f054b0b39748ec8": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "68.note.-64a57858c4af9978": {
+  "verdict": "supported",
+  "id": "T7"
+ },
+ "68.action.-6f8554a27f8e3433": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "68.similar.-14e053ea9c18c240": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "68.vocab2.081a836d8be57051": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "68.vocab3.724a07d16ff0cb9a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "69.theme.-6397f6e867d40198": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "69.action.-4e7c9ec6f4c72b78": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "70.theme.-459331cc058a3f4b": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "70.note.-6f63dab310b71043": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "70.reflection.774edfe8b7382f42": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "70.vocab1.01dcbe39a9e099e5": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "70.vocab2.2c80e933f1cd8a5f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "71.theme.76ed5427db79cf72": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "71.reflection.36879952ad9ff0e4": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "72.theme.52708b5e45b63633": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "72.note.22ca4443e1e0bd47": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "In S1 \"that\" is their being kept in the tents, as the English says. In the Arabic, ذلك points back to Mujahid's explanation about the gaze, so Al-Sa'di is made to say something else. EN: \"Mujahid explains the word \"maqsurat\" as keeping their gaze and themselves for their husbands. Al-Sa'di adds that being in tents does not rule out going out into the gardens of Paradise.\" AR: \"يفسر مجاهد وصف المقصورات بأنهن قصرن طرفهن وأنفسهن على أزواجهن، ويضيف السعدي أن كونهن في الخيام لا ينفي خروجهن في رياض الجنة.\""
+ },
+ "72.vocab0.-381a3517532c81eb": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "72.vocab1.1e2da449e457c4fc": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The languages differ: the English has \"kept within\", which the Arabic gloss leaves out. EN: \"sheltered, protected\" AR: \"مقصورات: مستورات مصونات\" SRC: M1,N1"
+ },
+ "72.vocab3.-6b837fe4346ef6d1": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "73.theme.7e6399a41adf9d55": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "73.action.-a2aad514ffc898d": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "74.theme.-2f8893f99f999dd4": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "74.similar.-ed5e5796caac062": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "74.vocab3.7013e74ea14e2faf": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "75.theme.-6d4a296da90219d4": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "75.action.-5b75cf0e8e953e64": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "76.theme.-4693d91645422707": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "76.note.-6d62dd7a033dcd95": {
+  "verdict": "supported",
+  "id": "B12"
+ },
+ "76.vocab0.-624f854fdd7f0b1d": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The Arabic adds \"at ease\" (في راحة), which is not in the cited sentences or in the English. EN: \"reclining\" AR: \"متكئين: مستندين\""
+ },
+ "76.vocab2.38e162e02a211e58": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "76.vocab3.055c419223dbcb47": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "76.vocab4.-263dc8d66a04ab30": {
+  "verdict": "supported",
+  "id": "B9"
+ },
+ "77.theme.6409855be80fde42": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "77.reflection.221cf6d34badb7c4": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "78.theme.461addacea402c64": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "78.note.2c90e6b5be631093": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "78.reflection.-2ebc4be9d960e6d6": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "78.vocab0.5139a7630696c221": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "78.vocab1.4322cd210cd015e2": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "5.vocab2.7a6b4a2c6aaaa1d4": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "6.vocab2.-463477da736b7363": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "12.vocab2.-5af55b6d3c2fe64c": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "14.theme.-1e01e389d1cff79a": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "22.vocab3.13111c6bf4189723": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "26.theme.4b77cb02ff5fbb62": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "27.theme.48b6fd3afdeb16be": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The languages differ on what is described. M1 and N1 describe the Face as having greatness and generosity (T2 and K2 say so outright), and the Arabic can be read that way, but the English moves the description to the Lord (\"He is the Lord of greatness\"). EN: \"The Face of your Lord remains and never perishes. It is described with greatness, majesty, grace and generosity.\" AR: \"يدوم وجه ربك ولا يلحقه فناء أبدا، وهو وجه موصوف بالعظمة والكبرياء والفضل والجود.\" SRC: M1,N1,T2"
+ },
+ "27.prayer.-595848a17d873e51": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "29.theme.2aa5c72599e14890": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "31.vocab0.-2f8f1967a1a4c882": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "31.vocab3.67ca19bb71d1ab24": {
+  "verdict": "supported",
+  "id": "B4"
+ },
+ "33.theme.4daff467e5704d46": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "34.action.-4ad5b51f63e7fcc4": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "35.vocab5.7c5b8b604e6c3654": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "37.theme.630d2743bd3edced": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "38.theme.-3e61dd9d56cc08a0": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "39.note.-7555e60e84477c3e": {
+  "verdict": "supported",
+  "id": "B6"
+ },
+ "43.theme.-3da2bc12ce9bfcbb": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "43.reflection.1bdf5a3f604cef8c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "44.vocab3.-7960d0a1a4eb4b6d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "54.theme.-334ba8c46b36550b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "54.note.-fbb59f6bf4cdb06": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "56.theme.6f517a99ed7fc9e8": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "58.theme.-42b2af316721d6cf": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "62.vocab1.-404322674f929db8": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "69.action.2c69f8908ac318ef": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "72.note.-75277f118b99c6b4": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "72.vocab0.7244374b960e30a9": {
+  "verdict": "partly",
+  "id": "T3",
+  "why": "The cited sentences explain the word as the plural of hawra, a fair (white) woman. That meaning is missing in both languages, and \"women of Paradise\" is not in T3 or T4. EN: \"houris, fair women of Paradise\" AR: \"حور: جمع حوراء، وهي البيضاء، والمراد نساء في الجنة\" SRC: T3,T4,S1"
+ },
+ "72.vocab1.-6fe5d1b314932b63": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "74.theme.-375bfbaffc978026": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "74.similar.431c58e7fab49a53": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "76.vocab0.1dbd5f205b96a22e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "27.theme.21720f983bedffcf": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "72.vocab0.-f5afc23a4ce013c": {
+  "verdict": "supported",
+  "id": "T4"
+ }
+}
