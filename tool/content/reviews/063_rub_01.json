@@ -1,0 +1,302 @@
+{
+ "1.theme.11b3b4a393b4609b": {
+  "verdict": "supported",
+  "id": "K4"
+ },
+ "1.note.58581b775958216c": {
+  "verdict": "supported",
+  "id": "K4"
+ },
+ "1.reflection.0124cdc43e88b23c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "1.vocab2.2570dec5637db934": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "1.vocab4.12d17b4d00068454": {
+  "verdict": "supported",
+  "id": "T5"
+ },
+ "1.vocab16.71cc51aa2bbb16f4": {
+  "verdict": "supported",
+  "id": "T5"
+ },
+ "2.theme.-55124865917b687e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "2.note.-46fba0e8c5ad81d2": {
+  "verdict": "supported",
+  "id": "T7"
+ },
+ "2.action.-1767f68035b0e381": {
+  "verdict": "misleading",
+  "id": "",
+  "why": "Does not follow from the claim. The theme speaks of oaths used as a cover and of turning people from Allah's path; it says nothing about news, rumours or doubt. EN: \"Do one small thing that makes good easier for someone, such as a kind word or useful help.\" AR: \"افعل شيئا صغيرا ييسر الخير على غيرك، ككلمة طيبة أو مساعدة نافعة.\""
+ },
+ "2.vocab1.-49ab13531d8bf45": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "2.vocab2.-368a8e4ead8a2385": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "2.vocab3.758b8058fe588632": {
+  "verdict": "supported",
+  "id": "T11"
+ },
+ "3.theme.-3f1f6c3fa7d2ac9e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "3.note.76a370125e7ef37e": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "3.prayer.4e4d4cd6c9881b51": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "3.vocab5.1cccb5c95b9c02e7": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "3.vocab10.-42c7ce802042f833": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "4.theme.-2ce1fde75b27319f": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "4.note.-5b704b08fc16e5b": {
+  "verdict": "supported",
+  "id": "B5"
+ },
+ "4.reflection.-457e80efe9641d2a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "4.similar.133e023bf5e0b246": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "4.vocab9.58295e0812401338": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "4.vocab10.08d782af66612fd6": {
+  "verdict": "supported",
+  "id": "B5"
+ },
+ "4.vocab13.0eb04f981f510c98": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "4.vocab21.50f924a2856e558d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "5.theme.-2a18fec8bbe90da0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "5.note.470cb16bc8f204ce": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "5.action.-2efbcacf5610cf4f": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "5.vocab8.-33d8f01968bbd02a": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "5.vocab11.2db9a8d3a9761e67": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "5.vocab13.-31f49fcdb052d26e": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "6.theme.51850eba247837c4": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "6.prayer.-59028093f7a5d113": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "6.similar.-2c4e6f9b27df7029": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "6.vocab0.-362bdef6382237c7": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "6.vocab17.4828316593acdf73": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "7.theme.568fc7fe9370b4a4": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "7.note.-7900dd52342b3854": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "7.reflection.-3d3f2842b3a908e3": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "7.vocab4.-7143f579727541df": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "7.vocab11.1fab1c23b8d3c0b3": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "7.vocab13.5e010228039af5cd": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "8.theme.08bff98310d35fbe": {
+  "verdict": "partly",
+  "id": "S2",
+  "why": "The cited sentences contrast the mighty with the lowly (الأذل, الأذلون). \"The weaker\" / \"الأضعف\" is not in M1 or S2 and softens the insult the ayah reports. EN: \"Their leader Abdullah ibn Ubayy said that on returning to Madinah the mighty would drive out the lowly, meaning himself and his people against the Prophet and his Companions. The answer: might belongs to Allah, His Messenger and the believers, but the hypocrites do not know.\" AR: \"قال رأسهم عبد الله بن أبي إنهم إذا عادوا إلى المدينة فسيخرج الأعزاء الأذلاء منها، يقصد بالأعزاء نفسه وقومه، وبالأذلاء النبي وأصحابه. فجاء الرد: العزة لله ولرسوله وللمؤمنين، ولكن المنافقين لا يعلمون.\""
+ },
+ "8.note.-4bdcb54280886fd2": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "8.action.303d04292d24bf45": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "8.vocab6.-45e3ba9565e381d6": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "8.vocab8.-3c7e813d4898c718": {
+  "verdict": "supported",
+  "id": "E1"
+ },
+ "8.vocab10.-2c52c8ef22e90696": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "9.theme.-27207e8dbd8d0caf": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "9.note.3890c30a84034063": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "9.reflection.1bc5e87b782390af": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "9.similar.38b23b550ffc6749": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "9.vocab4.4ee668cb79d88464": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "9.vocab16.-47d9b5319f70a050": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "10.theme.35b6bf61d5e8867f": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "10.note.-3c6dcde78e9c8a83": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "10.action.-2adba6ee1d955240": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "10.similar.6172f6dcb8adf6dc": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "10.vocab13.-56f3085802a588b1": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "10.vocab15.0a369341bd142586": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "\"Set\" / \"محدد\" is not in M1 or N1, which give only a short period or time; here it is the extra time being asked for. EN: \"a term, a period of time\" AR: \"أجل: مدة من الوقت\""
+ },
+ "10.vocab17.-691889dbc0b78f02": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "11.theme.63fcdd9e96f14f9c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "11.note.-596b42a7dbc7a99b": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "11.reflection.-1820ad50f65172c6": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "11.prayer.43db63158ba60732": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "11.vocab1.-2b60a212390260c": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "11.vocab6.4e918d6da930d244": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "The languages differ: Arabic says the time of its death, English only \"its appointed time\". \"Appointed\" / \"المحدد\" is also not in N1 or M1; S1 has it (المحتوم لها). EN: \"its appointed time, here the time of its death\" AR: \"أجلها: وقتها المحتوم، والمراد هنا وقت موتها\" SRC: N1,S1"
+ },
+ "11.vocab8.590efaa758fa778c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "1.theme.644afd811b57a168": {
+  "verdict": "supported",
+  "id": "K4"
+ },
+ "2.action.-49fa89520993eb20": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "8.theme.5726e59b22c57906": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "9.theme.0fb86a72a305d6af": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "10.vocab15.0-427dc498e1144b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "11.vocab6.-2c64edcc06db62af": {
+  "verdict": "supported",
+  "id": "N1"
+ }
+}
