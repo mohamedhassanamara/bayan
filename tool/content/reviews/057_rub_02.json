@@ -1,0 +1,436 @@
+{
+ "16.theme.53975d17d89176cb": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "16.note.-5655412a37d9d6c9": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "16.reflection.-1d7a614f97f3b52": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "16.vocab1.7cc3d45504d62fe8": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The English is a question in the perfect, taken from the neighbouring word ألم; the printed word alone means that its time comes, as the Arabic says. EN: \"its time comes\" AR: \"يأن: يحن وقته\""
+ },
+ "16.vocab5.50ff500b34b95ff6": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "16.vocab22.0d6170cb41fcdcdd": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The English says \"the length of time\" while the Arabic and both sources say only \"الزمن\"/\"الزمان\"; the length comes from the neighbouring word طال. EN: \"the time, the period\" AR: \"الأمد: الزمن\""
+ },
+ "16.vocab23.340620a03613d0a9": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "17.theme.0cef84e57b02e23e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "17.note.1c8e01e575fc3b58": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "The Arabic \"قادر عند السعدي\" reads as if Allah's power to revive hearts were al-Sa'di's opinion; the English correctly attributes only the statement to him. EN: \"The verse also gives hope for hearts. Al-Sa'di says that the One who revives the earth with rain can revive dead hearts with the truth He sent down. Ibn Kathir says Allah softens hearts after they were hard and brings relief after hardship.\" AR: \"وفي الآية أمل للقلوب أيضا، إذ يقول السعدي إن الذي أحيا الأرض بماء المطر قادر على إحياء القلوب الميتة بالحق الذي أنزله. ويذكر ابن كثير أن الله يلين القلوب بعد قسوتها ويفرج الكروب بعد شدتها.\""
+ },
+ "17.action.393ed273ffff0aaf": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "17.vocab6.7dd245d8ad7ea7f0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "17.vocab8.5ca4eb4b909471b0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "17.vocab12.-d7643c52c6618b1": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "18.theme.17f3c4811122f26d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "18.note.786b85cd9b96e4f2": {
+  "verdict": "supported",
+  "id": "T5"
+ },
+ "18.reflection.-1034cd8db3f66e89": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "18.vocab1.-54a853a9d9701828": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "18.vocab3.-17ee5b1b7f4e0b8e": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "18.vocab7.0c96e2329e159123": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "19.theme.-48747963ce18e0ba": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "19.note.59b2ef20be0ec91e": {
+  "verdict": "supported",
+  "id": "B5"
+ },
+ "19.reflection.7a650962ffaa3b86": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "19.similar.18af06bf8e11d8eb": {
+  "verdict": "supported",
+  "id": "K4"
+ },
+ "19.vocab6.-5d7166e2da6249c3": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "19.vocab12.-60211f669492aa4e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "19.vocab15.16bc74ae268999a6": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The Arabic \"ولم يصدقوا\" (they did not believe) is weaker than the English \"they denied\" and than the printed word, which is active rejection. EN: \"and they denied\" AR: \"وكذبوا: وأنكروا ولم يصدقوا\""
+ },
+ "20.theme.201e9a0cd7fade9f": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "M1 and N1 say worldly life is only this (\"أنما\"). The Arabic keeps the restriction, the English drops it. The Arabic in turn makes adornment and boasting things found in it (\"وفيها\") while the source and the English make them part of what it is. EN: \"This worldly life is only play for bodies and amusement for hearts, adornment, boasting and rivalry in wealth and children. It is like rain whose plants delight farmers, then dry, yellow and crumble. The Hereafter holds severe punishment for disbelievers, and Allah's forgiveness and pleasure for believers.\" AR: \"ليست الحياة الدنيا إلا لعبا تلعب به الأبدان ولهوا تلهو به القلوب، وزينة وتفاخرا وتباهيا بكثرة المال والولد. وهي كمطر أعجب الزراع نباته، ثم يبس واصفر وصار فتاتا. وفي الآخرة عذاب شديد للكفار، ومغفرة من الله ورضوان للمؤمنين.\""
+ },
+ "20.note.6b4b3941de06f621": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "20.reflection.4f6efe1854c614a3": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "20.similar.020f59e86c0d9e86": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "20.vocab14.3b5dbab6f52efecd": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "20.vocab16.5ff7d382dd972e9f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "20.vocab19.-37d2aca8ebe68e7f": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "20.vocab24.-1665e190cec6b553": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "21.theme.-61685bf2a29f81cd": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "21.note.-1f5ff5660ef0e2e0": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "21.action.-4f00213857d36009": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "21.similar.4f024875ddaf82f0": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "21.vocab0.01179b254a31a58c": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "21.vocab6.6331145372e503b2": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "21.vocab10.-535b0a7228abeff9": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "22.theme.-491238f40cc193ec": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "22.note.-4948913ea6b55598": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "22.prayer.-3e92a6f590a909d0": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "22.vocab3.5304733c3e6b6bd7": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "22.vocab15.141178684ea23236": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "22.vocab20.-7fc0285af20ce2f1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "23.theme.3a2e30f0ffe30d5f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "23.note.-ddb1e40b5e6deaa": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "23.reflection.-665476dce2fb5eff": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "23.action.-2249132c4697b912": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "23.vocab1.-58d32671aea769ae": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "23.vocab4.-4e9b7f42243f48de": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "23.vocab13.01472b9d89923a71": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "23.vocab14.378baadb4ff68dd2": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "24.theme.4817c80421d2abd6": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "24.note.16b9be8ab17707fe": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "24.action.36a710942ebc29bf": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "24.similar.557530f0c9168ab4": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "24.vocab1.09669acccb1d8038": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "24.vocab6.59735c8e1b6108f6": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "24.vocab10.-47c5c3a1a4d22c55": {
+  "verdict": "supported",
+  "id": "N4"
+ },
+ "24.vocab11.31c8784e9ed1a9d8": {
+  "verdict": "supported",
+  "id": "N4"
+ },
+ "25.theme.-27ef81c6f0fb37f7": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "25.note.0ad4a7c59107b7b5": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "25.action.2c411a334c7fc667": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "25.similar.-3a94b9c06dc36e97": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "25.vocab7.5c2998b91c701795": {
+  "verdict": "partly",
+  "id": "T1",
+  "why": "The basic meaning \"وما يوزن به\" / \"the balance\" is stated in B2, which is not cited; T1 and B1 give only justice. EN: \"and the balance, here justice in one explanation\" AR: \"والميزان: وما يوزن به، ومما قيل هنا العدل\" SRC: T1,B1,B2"
+ },
+ "25.vocab10.-7335abda9d781ff2": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "25.vocab14.-2190674e06ab5280": {
+  "verdict": "supported",
+  "id": "T9"
+ },
+ "25.vocab16.0a444af6c6eb541d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "26.theme.21ed0d3519edaf4d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "26.note.4bd3f4f56b5479f8": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "26.reflection.-386f37cf8bcdb1b6": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "26.vocab6.4a8c6705ccd22c44": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "26.vocab10.536159f6f6980ce9": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "26.vocab13.01e52ba237616f58": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "27.theme.-5cace723af3642a1": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "27.note.58dd1e8d8f32ebee": {
+  "verdict": "supported",
+  "id": "K5"
+ },
+ "27.action.46991908b413fa96": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "27.similar.-201e10243846f563": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "27.vocab1.-3db5e1a6d56a281b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "27.vocab16.-6438ccc699ad99cd": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "27.vocab18.-b0bd7000bb906ea": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "27.vocab19.3a8fb1ef188b550d": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "28.theme.-6061c3b8c76ad05f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "28.note.-1035246a173706e5": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "28.reflection.7b13e97717b3f51a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "28.similar.-6dd484322aed2d1d": {
+  "verdict": "supported",
+  "id": "K4"
+ },
+ "28.vocab8.-6c323dd717345803": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "28.vocab13.-1b9d02daf8ea800c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "28.vocab14.687a7248a2748e62": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "29.theme.3f0c6e2b3f7175b1": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "29.note.1be95e6a21bf8745": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "29.action.33f21ce24277202c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "29.vocab5.43e6ed18833d43cb": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "29.vocab12.-36705db4fb29f5cb": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "29.vocab15.05fdf25b1fc4cf69": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "16.vocab1.2319b2fed7f9bd08": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "16.vocab22.-57839943de03fc5a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "17.note.-63b99e25a95e46f0": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "19.vocab15.-52aa2a3e07558ece": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "20.theme.-5dbba1499887306c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "22.prayer.-218492e38e9b4ffd": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "24.theme.-5f4b6db22bf5ce63": {
+  "verdict": "supported",
+  "id": "N4"
+ },
+ "25.theme.-7f4a2d15bb7e66bd": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "25.vocab7.-7387d1e369310599": {
+  "verdict": "supported",
+  "id": "B2"
+ }
+}
