@@ -1,6 +1,6 @@
 # Progress
 
-**Next action:** Phase 8, write surah 37, then on down to surah 2 (`dart run tool/content.dart next`, process in `tool/review/README.md`).
+**Next action:** Phase 8, write surah 36, then on down to surah 2 (`dart run tool/content.dart next`, process in `tool/review/README.md`).
 
 ## Phase 0: migrate
 - [x] 0.1 Audit of the web project
@@ -55,5 +55,6 @@ Per unit (`dart run tool/content.dart next`): write from passages, `check` clean
 - Process, briefs and helpers: `tool/review/README.md`. Drafts of a batch in progress stay uncommitted in `tool/content/` until the surah ships
 - [x] 50 to 66 (611 ayahs), reviewed, read whole, shipped in content pack 4
 - [x] 39 to 49 (572 ayahs), reviewed, read whole, shipped in content pack 5
-- [x] 38 (88 ayahs), drafted by another model, reviewed again and corrected. Not in a content pack yet: run `build_pack.dart --bump` with the next batch
-- [ ] 37 back to 2 (3963 ayahs): see `dart run tool/content.dart status`
+- [x] 38 (88 ayahs), drafted by another model, reviewed again and corrected. Shipped in content pack 6
+- [x] 37 (182 ayahs), reviewed, read whole, shipped in content pack 6
+- [ ] 36 back to 2 (3781 ayahs): see `dart run tool/content.dart status`
