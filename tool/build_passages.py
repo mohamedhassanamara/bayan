@@ -22,14 +22,24 @@ def clean(t):
     t = MARKS.sub('', t).replace('_', '')
     return t
 
-def sentences(t, cap):
+def pieces(s, size=420):
+    """A long sentence cut at its own commas, so nothing is lost."""
+    out = ['']
+    for x in re.split(r'(?<=[؛،;,])\s+', s):
+        if out[-1] and len(out[-1]) + len(x) > size: out.append('')
+        out[-1] = (out[-1] + ' ' + x).strip()
+    return out
+
+def sentences(t, cap, whole=False, chains=True):
     out, size = [], 0
-    for s in re.split(r'(?<=[.؟!])\s+|\n+', clean(t)):
+    parts = re.split(r'(?<=[.؟!])\s+|\n+', clean(t))
+    if whole: parts = [y for x in parts for y in pieces(re.sub(r'\s+', ' ', x))]
+    for s in parts:
         s = re.sub(r'\s+', ' ', s).strip(' ،')
         s = re.sub(r'^\{?\(?\d+\)?\}?\s*', '', s)
         # the verse alone, headings and chains of narration say nothing by themselves
-        if len(s) < 12 or CHAIN.search(s) or re.fullmatch(r'\{[^}]*\}\.?', s) or re.fullmatch(r'.*\(\d+\)\}\.?', s): continue
-        if len(s) > 420: s = s[:420].rsplit(' ', 1)[0] + ' …'
+        if len(s) < 12 or (chains and CHAIN.search(s)) or re.fullmatch(r'\{[^}]*\}\.?', s) or re.fullmatch(r'.*\(\d+\)\}\.?', s): continue
+        if len(s) > (900 if whole else 420): s = s[:900 if whole else 420].rsplit(' ', 1)[0] + ' …'
         if out and size + len(s) > cap: break
         out.append(s); size += len(s)
     return out
@@ -41,15 +51,18 @@ def main():
     for s in want:
         n = c.execute('select count(*) from QuranTafseer where surahNo=?', (s,)).fetchone()[0]
         scale = 2 if s == 1 else 1
+        # Cards from surah 57 on cite ids of the first cut, which shortened long sentences.
+        whole = 1 < s < 57
+        full = 5000 if whole else 900
         doc = {}
         for a in range(1, n + 1):
             p = {}
             ar, en = c.execute('select Mukhtasarar, Mukhtasaren from QuranTafseer where surahNo=? and ayahNo=?', (s, a)).fetchone()
-            for i, x in enumerate(sentences(ar, 900), 1): p[f'M{i}'] = x
-            for i, x in enumerate(sentences(en, 900), 1): p[f'E{i}'] = x
+            for i, x in enumerate(sentences(ar, full, whole, not whole), 1): p[f'M{i}'] = x
+            for i, x in enumerate(sentences(en, full, whole, not whole), 1): p[f'E{i}'] = x
             for k, t, cap in WORKS:
                 row = c.execute(f'select tafsir from {t} where sura=? and aya=?', (s, a)).fetchone()
-                for i, x in enumerate(sentences(row[0] if row else '', cap * scale), 1): p[f'{k}{i}'] = x
+                for i, x in enumerate(sentences(row[0] if row else '', 5000 if whole and k == 'N' else cap * scale, whole, not (whole and k == 'N')), 1): p[f'{k}{i}'] = x
             doc[a] = p
         json.dump(doc, open(f'{OUT}/{s:03}.json', 'w'), ensure_ascii=False, indent=0)
 main()
