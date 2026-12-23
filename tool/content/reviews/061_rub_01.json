@@ -453,5 +453,17 @@
  "7.theme.-6e4f211f680d03b1": {
   "verdict": "supported",
   "id": "N1"
+ },
+ "1.theme.-66a9bdc169c7dade": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "11.theme.-56707386c9afbacc": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "12.theme.-408eda4080885174": {
+  "verdict": "supported",
+  "id": "M1"
  }
 }
