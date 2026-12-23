@@ -585,5 +585,9 @@
  "25.note.-270ada20d75fed4": {
   "verdict": "supported",
   "id": "T1"
+ },
+ "25.theme.-5eaccbfc02111034": {
+  "verdict": "supported",
+  "id": "N1"
  }
 }
