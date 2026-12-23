@@ -1,0 +1,471 @@
+{
+ "1": {
+  "theme": {
+   "en": "Ha Mim are among the separate letters that open some surahs. Commentators differed about them. Some left their meaning to Allah and did not explain them, while others did, one saying that they are names of the surahs.",
+   "ar": "حا ميم من الحروف المقطعة التي تفتتح بها بعض السور. وقد اختلف المفسرون فيها، فمنهم من رد علمها إلى الله ولم يفسرها، ومنهم من فسرها، كمن قال إنها أسماء السور.",
+   "src": [
+    "K2",
+    "K3",
+    "N1"
+   ]
+  }
+ },
+ "2": {
+  "theme": {
+   "en": "This Quran is sent down from Allah, the Mighty, whom none can overcome, the Wise in His creation, His decree and how He manages all things.",
+   "ar": "هذا القرآن منزل من الله، العزيز الذي لا يغلبه أحد، الحكيم في خلقه وقدره وتدبيره.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di says this statement also carries a command: to honour the Quran and give it care.",
+   "ar": "يقول السعدي إن هذا الخبر يتضمن أمرا بتعظيم القرآن والاعتناء به.",
+   "src": [
+    "S1"
+   ]
+  },
+  "prayer": {
+   "en": "As you recite, remember that the words on your tongue are the words of Allah.",
+   "ar": "وأنت ترتل، تذكر أن ما يجري على لسانك هو كلام الله.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "the sending down",
+    "ar": "تنزيل: إنزال",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "the Mighty",
+    "ar": "العزيز: الذي لا يغلب",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "the Wise",
+    "ar": "الحكيم: ذو الحكمة في تدبيره",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "3": {
+  "theme": {
+   "en": "In the heavens and the earth, and the many kinds of creatures in them, are signs of the power and oneness of Allah. The believers are the ones who learn from them.",
+   "ar": "في السماوات والأرض وما فيهما من أنواع المخلوقات دلائل على قدرة الله ووحدانيته، والمؤمنون هم الذين يعتبرون بها.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir notices an order in these verses: signs for those who believe, then for those who are certain, then for those who use their reason. He sees in it a rise from one noble state to a higher one.",
+   "ar": "يلحظ ابن كثير ترتيبا في هذه الآيات: للمؤمنين، ثم للموقنين، ثم لأهل العقل، ويراه ترقيا من حال شريف إلى ما هو أعلى منه.",
+   "src": [
+    "K4"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "surely signs, evidence",
+    "ar": "لآيات: لدلائل وحججا",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "4": {
+  "theme": {
+   "en": "In how you were created, and in the creatures that Allah spread across the earth, are signs for people who are certain that Allah is the Creator.",
+   "ar": "في خلقكم، وفيما نشره الله على الأرض من الدواب، دلائل لقوم يوقنون بأن الله هو الخالق.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Mukhtasar recalls the stages of human creation: a drop, then a clinging clot, then a lump of flesh.",
+   "ar": "يذكر المختصر مراحل خلق الإنسان: نطفة، ثم علقة، ثم مضغة.",
+   "src": [
+    "M1",
+    "E1"
+   ]
+  },
+  "reflection": {
+   "en": "What about the way your body works fills you with wonder?",
+   "ar": "ما الذي يدهشك في الطريقة التي يعمل بها جسمك؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "He spreads, scatters",
+    "ar": "يبث: ينشر ويفرق",
+    "src": [
+     "N1",
+     "T1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "a creature that moves on the earth",
+    "ar": "دابة: كل ما يدب على الأرض",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "they are certain",
+    "ar": "يوقنون: يعلمون بلا شك",
+    "src": [
+     "T2",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "5": {
+  "theme": {
+   "en": "Night and day follow each other, Allah sends down rain and brings the dry earth to life with it, and He turns the winds in different directions. In all this are signs for people who use their reason.",
+   "ar": "يتعاقب الليل والنهار، وينزل الله المطر فيحيي به الأرض بعد يبسها، ويصرف الرياح من جهة إلى أخرى. وفي ذلك كله دلائل لأهل العقل.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "The verse calls rain provision, because it is the cause of people's provision and of the food the earth brings out.",
+   "ar": "سمت الآية المطر رزقا، لأنه سبب أرزاق العباد وبه تخرج الأرض أقواتهم.",
+   "src": [
+    "B1",
+    "T1"
+   ]
+  },
+  "action": {
+   "en": "The next time you feel the wind or hear the rain, name one benefit it brings.",
+   "ar": "حين تشعر بالريح أو تسمع المطر في المرة القادمة، اذكر منفعة واحدة يأتي بها.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "and the alternation, one after the other",
+    "ar": "واختلاف: وتعاقب",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "provision, here rain",
+    "ar": "رزق: عطاء ينتفع به، والمراد هنا المطر",
+    "src": [
+     "B1",
+     "T1"
+    ]
+   },
+   {
+    "w": 15,
+    "en": "and the turning, the directing",
+    "ar": "وتصريف: وتحويل من جهة إلى جهة",
+    "src": [
+     "M1",
+     "T5"
+    ]
+   }
+  ]
+ },
+ "6": {
+  "theme": {
+   "en": "These are the signs of Allah, recited to the Prophet in truth. If the idolaters do not believe in the words of Allah and His proofs, what words after them will they believe?",
+   "ar": "هذه آيات الله وحججه تتلى على النبي بالحق. فإن لم يؤمن المشركون بكلام الله وبراهينه، فبأي كلام بعد ذلك يصدقون؟",
+   "src": [
+    "M1",
+    "N1",
+    "T3"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di says people are of two kinds with these signs. One kind reason from them, reflect on them and benefit from them, and so they rise.",
+   "ar": "يذكر السعدي أن الناس مع هذه الآيات قسمان، منهم من يستدلون بها ويتفكرون فيها وينتفعون، فيرتفعون.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "We recite them, relate them",
+    "ar": "نتلوها: نقرؤها ونقصها",
+    "src": [
+     "T2",
+     "B1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "speech, words",
+    "ar": "حديث: كلام",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "7": {
+  "theme": {
+   "en": "Ruin and punishment from Allah are for every great liar who sins much.",
+   "ar": "هلاك وعذاب من الله لكل كذاب كثير الآثام.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains the two descriptions: a liar in what he says, and a sinner in what he does.",
+   "ar": "يوضح السعدي الوصفين: كذاب في مقاله، أثيم في فعاله.",
+   "src": [
+    "S1"
+   ]
+  },
+  "action": {
+   "en": "Check one piece of news before you pass it on.",
+   "ar": "تحقق من خبر واحد قبل أن تنقله إلى غيرك.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "ruin, destruction",
+    "ar": "ويل: هلاك وعذاب",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "a habitual liar",
+    "ar": "أفاك: كذاب",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "very sinful",
+    "ar": "أثيم: كثير الذنوب",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "8": {
+  "theme": {
+   "en": "This sinful liar hears the verses of Allah recited to him, then persists in his disbelief, too proud to follow the truth, as if he had not heard them. A painful punishment awaits him in the next life.",
+   "ar": "يسمع هذا الأفاك الأثيم القرآن وهو يقرأ عليه، ثم يستمر على كفره متعاليا عن اتباع الحق، كأنه ما سمعه. وينتظره في الآخرة عذاب موجع.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "reflection": {
+   "en": "What helps a verse stay with you after you have heard it?",
+   "ar": "ما الذي يعين الآية على أن تبقى معك بعد سماعها؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 6,
+    "en": "he persists",
+    "ar": "يصر: يستمر ولا يرجع",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "out of pride",
+    "ar": "مستكبرا: متعاليا",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   },
+   {
+    "w": 13,
+    "en": "painful",
+    "ar": "أليم: موجع",
+    "src": [
+     "M1",
+     "T4"
+    ]
+   }
+  ]
+ },
+ "9": {
+  "theme": {
+   "en": "When something of the Quran reaches this sinful liar, he makes it an object of mockery. Those who do this will have a punishment that humiliates them on the Day of Resurrection.",
+   "ar": "إذا بلغ هذا الأفاك الأثيم شيء من القرآن جعله موضع سخرية. ومن يفعل ذلك فله يوم القيامة عذاب يذله ويخزيه.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Their punishment answers their act: they treated the Quran as something low, so they are humiliated.",
+   "ar": "جزاؤهم في مقابل عملهم: استهانوا بالقرآن، فكان لهم عذاب يهينهم.",
+   "src": [
+    "K1",
+    "N1"
+   ]
+  },
+  "action": {
+   "en": "Give your mushaf a clean and honoured place at home.",
+   "ar": "اجعل لمصحفك مكانا نظيفا مكرما في بيتك.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 6,
+    "en": "mockery",
+    "ar": "هزوا: سخرية",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "humiliating",
+    "ar": "مهين: مذل",
+    "src": [
+     "M1",
+     "T5"
+    ]
+   }
+  ]
+ },
+ "10": {
+  "theme": {
+   "en": "Hell lies ahead of those who mocked. Neither what they earned nor the idols they worshipped besides Allah will help them at all, and theirs is a great punishment.",
+   "ar": "جهنم أمام أولئك المستهزئين. ولن ينفعهم ما كسبوه، ولا الأصنام التي عبدوها من دون الله، وعذابهم عظيم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "What they earned is explained as their wealth and children.",
+   "ar": "وفسر ما كسبوه بأموالهم وأولادهم.",
+   "src": [
+    "K1",
+    "T4"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "behind them, here ahead of them",
+    "ar": "ورائهم: خلفهم، والمراد هنا أمامهم",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "it avails, benefits",
+    "ar": "يغني: ينفع ويدفع",
+    "src": [
+     "K1",
+     "S1"
+    ]
+   },
+   {
+    "w": 15,
+    "en": "protectors, supporters",
+    "ar": "أولياء: نصراء",
+    "src": [
+     "S1",
+     "T6"
+    ]
+   }
+  ]
+ },
+ "11": {
+  "theme": {
+   "en": "This Quran is guidance to the way of truth for whoever follows it and acts on it. Those who rejected the signs of their Lord will have a severe, painful punishment.",
+   "ar": "هذا القرآن هداية إلى طريق الحق لمن اتبعه وعمل به. والذين جحدوا بآيات ربهم لهم عذاب شديد موجع.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di says this describes the whole Quran. It guides to knowing Allah and His messengers, and to good deeds, and it makes clear which deeds are bad and how deeds are repaid.",
+   "ar": "يقول السعدي إن هذا وصف عام لجميع القرآن، فهو يهدي إلى معرفة الله ورسله وإلى الأعمال الصالحة، ويبين الأعمال السيئة والجزاء على الأعمال.",
+   "src": [
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "In which part of your life would you most welcome the Quran's guidance now?",
+   "ar": "في أي جانب من حياتك تود أن تسترشد بالقرآن الآن؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "guidance",
+    "ar": "هدى: إرشاد إلى الحق",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "punishment, among the worst kinds",
+    "ar": "رجز: عذاب من أسوأ العذاب",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "painful",
+    "ar": "أليم: موجع",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   }
+  ]
+ }
+}

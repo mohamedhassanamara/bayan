@@ -1,0 +1,1261 @@
+{
+ "12": {
+  "theme": {
+   "en": "Allah made the sea serve you, so that ships sail on it by His command, so that you seek His bounty through trade and lawful earning, and so that you give Him thanks.",
+   "ar": "ذلل الله لكم البحر لتسير السفن فيه بأمره، ولتطلبوا من فضله بالتجارة والكسب المباح، ولتشكروه على نعمته.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir links the thanks to the benefits that are brought by sea from distant regions.",
+   "ar": "يربط ابن كثير الشكر بالمنافع التي تجلب عبر البحر من الأقاليم البعيدة.",
+   "src": [
+    "K2"
+   ]
+  },
+  "reflection": {
+   "en": "Which things in your home may have reached you across the sea?",
+   "ar": "أي الأشياء في بيتك ربما وصلت إليك عبر البحر؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "made to serve, made usable",
+    "ar": "سخر: ذلل ويسر",
+    "src": [
+     "S1",
+     "M1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "the ships",
+    "ar": "الفلك: السفن",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "and so that you seek",
+    "ar": "ولتبتغوا: ولتطلبوا",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   }
+  ]
+ },
+ "13": {
+  "theme": {
+   "en": "Allah made what is in the heavens and on the earth serve you: sun, moon and stars, trees and more. All of it is His favour alone. In this are signs for people who reflect.",
+   "ar": "سخر الله لكم ما في السماوات والأرض من شمس وقمر ونجوم وشجر وغير ذلك، وكله فضل منه وحده. وفي ذلك دلائل لقوم يتفكرون.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di reads these signs closely: creating and managing all this shows the perfect power of Allah, and its precision and beauty show His perfect wisdom and knowledge.",
+   "ar": "يتأمل السعدي هذه الدلائل: فخلقها وتدبيرها يدل على كمال قدرة الله، وما فيها من إتقان وحسن يدل على كمال حكمته وعلمه.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir supports the words \"all from Him\" with {{ayah:16:53:0-5}}.",
+   "ar": "يستشهد ابن كثير على أن ذلك كله من الله بقوله تعالى: {{ayah:16:53:0-5}}.",
+   "src": [
+    "K1"
+   ]
+  },
+  "action": {
+   "en": "Care for one of these gifts: water a plant, or leave a place cleaner than you found it.",
+   "ar": "اعتن بشيء من هذه النعم: اسق نبتة، أو اترك مكانا أنظف مما وجدته.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 8,
+    "en": "all together",
+    "ar": "جميعا: كله دون استثناء",
+    "src": [
+     "N1",
+     "K1"
+    ]
+   },
+   {
+    "w": 15,
+    "en": "they reflect",
+    "ar": "يتفكرون: يتأملون ويعتبرون",
+    "src": [
+     "M1",
+     "N2"
+    ]
+   }
+  ]
+ },
+ "14": {
+  "theme": {
+   "en": "The believers are told to pardon the disbelievers who harm them and who neither hope for Allah's reward nor fear His punishment. Allah will repay people for what they earned.",
+   "ar": "يؤمر المؤمنون بأن يتجاوزوا عمن يؤذيهم من الكفار الذين لا يرجون ثواب الله ولا يخافون عقابه، والله يجازي كلا بما كسب.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains this as a command to show good character and to be patient when the idolaters cause harm. Ibn Kathir places it in the early days of Islam, and some commentators hold that the later command to fight replaced it.",
+   "ar": "يفسر السعدي هذا بأنه أمر بحسن الخلق والصبر على أذى المشركين. ويذكر ابن كثير أنه كان في ابتداء الإسلام، ويرى بعض المفسرين أن الأمر بالقتال نسخه فيما بعد.",
+   "src": [
+    "S1",
+    "K1",
+    "B2"
+   ]
+  },
+  "action": {
+   "en": "Let one hurtful remark pass without answering it.",
+   "ar": "دع كلمة جارحة واحدة تمر دون أن ترد عليها.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "they pardon",
+    "ar": "يغفروا: يعفوا ويتجاوزوا",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "they hope for",
+    "ar": "يرجون: يأملون وينتظرون",
+    "src": [
+     "N1",
+     "S1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "the days, here His acts of punishment",
+    "ar": "أيام: جمع يوم، والمراد هنا وقائع عقابه",
+    "src": [
+     "B1",
+     "T1"
+    ]
+   }
+  ]
+ },
+ "15": {
+  "theme": {
+   "en": "Whoever does good, its benefit is for themselves, and Allah has no need of it. Whoever does evil, its result falls on them. Then you will all return to your Lord, and He will repay each one.",
+   "ar": "من عمل عملا صالحا فنفعه له، والله غني عنه، ومن أساء فعاقبة إساءته عليه. ثم ترجعون جميعا إلى ربكم فيجازي كلا بعمله.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di ties this to the verse before: the believers will be repaid for their faith, their pardon and their patience.",
+   "ar": "يصل السعدي هذا بالآية السابقة: فالمؤمنون يجزون على إيمانهم وصفحهم وصبرهم.",
+   "src": [
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "Which small good deed would do your own soul good this week?",
+   "ar": "أي عمل صالح صغير ينفع نفسك هذا الأسبوع؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "a good deed",
+    "ar": "صالحا: عملا طيبا",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "did evil",
+    "ar": "أساء: عمل سوءا",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "you will be returned",
+    "ar": "ترجعون: تعودون",
+    "src": [
+     "K1",
+     "T3"
+    ]
+   }
+  ]
+ },
+ "16": {
+  "theme": {
+   "en": "Allah gave the Children of Israel the Torah and judgment by it, and placed most of the prophets among them. He provided them with good things, and favoured them over the people of their time.",
+   "ar": "آتى الله بني إسرائيل التوراة والحكم بها، وجعل أكثر الأنبياء فيهم، ورزقهم من الطيبات، وفضلهم على أهل زمانهم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Among the good things they were given, the tafsirs mention manna and quails.",
+   "ar": "ومن الطيبات التي رزقوها يذكر المفسرون المن والسلوى.",
+   "src": [
+    "B1",
+    "S1",
+    "T5"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 5,
+    "en": "here judging between people, or understanding the Book",
+    "ar": "والحكم: المراد هنا الفصل بين الناس، أو فهم الكتاب",
+    "src": [
+     "M1",
+     "T3"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "the good, lawful things",
+    "ar": "الطيبات: الحلال الطيب من الرزق",
+    "src": [
+     "B1",
+     "N1"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "and We favoured them",
+    "ar": "وفضلناهم: وميزناهم بالنعم",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "17": {
+  "theme": {
+   "en": "Allah gave the Children of Israel clear proofs. They differed only after knowledge had come to them, because some wronged others in seeking leadership. Allah will judge between them on the Day of Resurrection.",
+   "ar": "آتى الله بني إسرائيل دلائل واضحة، فلم يختلفوا إلا بعد أن جاءهم العلم، لأن بعضهم بغى على بعض طلبا للرئاسة. وسيقضي الله بينهم يوم القيامة.",
+   "src": [
+    "N1",
+    "M1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir and al-Muyassar see in this a warning to the Muslim community not to take the same path.",
+   "ar": "يرى ابن كثير والتفسير الميسر في هذا تحذيرا للأمة المسلمة من أن تسلك المسلك نفسه.",
+   "src": [
+    "K1",
+    "N2"
+   ]
+  },
+  "reflection": {
+   "en": "How can knowledge bring people closer instead of dividing them?",
+   "ar": "كيف يمكن للعلم أن يقرب الناس بدل أن يفرقهم؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "clear proofs",
+    "ar": "بينات: دلائل واضحات",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 12,
+    "en": "out of wrongdoing, aggression",
+    "ar": "بغيا: ظلما وتعديا",
+    "src": [
+     "S2",
+     "M1"
+    ]
+   },
+   {
+    "w": 16,
+    "en": "He judges, decides",
+    "ar": "يقضي: يحكم ويفصل",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "18": {
+  "theme": {
+   "en": "Then Allah set the Prophet on a clear way in religion. He is told to follow it, and not to follow the desires of those who do not know the truth.",
+   "ar": "ثم جعل الله نبيه على منهاج واضح من الدين، وأمره باتباعه، ونهاه عن اتباع أهواء من يجهلون الحق.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di describes this way as complete, calling to every good and forbidding every evil, and says that lasting happiness lies in following it.",
+   "ar": "يصف السعدي هذه الشريعة بأنها كاملة تدعو إلى كل خير وتنهى عن كل شر، ويقول إن في اتباعها السعادة الأبدية.",
+   "src": [
+    "S1"
+   ]
+  },
+  "action": {
+   "en": "Learn one detail of your prayer better, from a teacher or book you trust.",
+   "ar": "أتقن تفصيلا واحدا من صلاتك، من معلم أو كتاب تثق به.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "a way, a path to follow",
+    "ar": "شريعة: طريقة ومنهاج",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "the desires",
+    "ar": "أهواء: رغبات النفوس",
+    "src": [
+     "S1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "19": {
+  "theme": {
+   "en": "Those who call the Prophet to follow their desires could not hold back anything of Allah's punishment from him if he followed them. Wrongdoers support one another, and Allah is the supporter of those who are mindful of Him.",
+   "ar": "من يدعون النبي إلى اتباع أهوائهم لن يدفعوا عنه شيئا من عقاب الله إن اتبعهم. والظالمون ينصر بعضهم بعضا، والله ناصر المتقين.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di and Ibn Kathir explain what this support means: Allah brings them out of darkness into light.",
+   "ar": "يفسر السعدي وابن كثير هذه الولاية بأن الله يخرجهم من الظلمات إلى النور.",
+   "src": [
+    "S2",
+    "K2"
+   ]
+  },
+  "reflection": {
+   "en": "Who around you makes it easier to do what is right?",
+   "ar": "من ممن حولك يسهل عليك فعل الصواب؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "they avail, are of use",
+    "ar": "يغنوا: ينفعوا ويدفعوا",
+    "src": [
+     "S1",
+     "B1"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "supporters",
+    "ar": "أولياء: أنصار",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 13,
+    "en": "supporter, protector",
+    "ar": "ولي: ناصر",
+    "src": [
+     "M1",
+     "T5"
+    ]
+   }
+  ]
+ },
+ "20": {
+  "theme": {
+   "en": "This Quran is insight by which people see truth from falsehood. It is guidance and mercy for those who are certain that it is true.",
+   "ar": "هذا القرآن بصائر يرى بها الناس الحق من الباطل، وفيه الهدى والرحمة لمن أيقنوا بأنه حق.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Tabari explains why those who are certain are mentioned in particular: they are the ones who benefited from it.",
+   "ar": "يبين الطبري سبب تخصيص الموقنين بالذكر، وهو أنهم الذين انتفعوا به.",
+   "src": [
+    "T11"
+   ]
+  },
+  "prayer": {
+   "en": "Before you recite, ask Allah to make the Quran insight and mercy for you.",
+   "ar": "قبل أن ترتل، اسأل الله أن يجعل القرآن بصيرة ورحمة لك.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "insights, by which the truth is seen",
+    "ar": "بصائر: جمع بصيرة، وهي ما يبصر به الحق",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "and a mercy",
+    "ar": "ورحمة: وخير وإحسان",
+    "src": [
+     "S1",
+     "M1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "they are certain",
+    "ar": "يوقنون: يصدقون بلا شك",
+    "src": [
+     "N1",
+     "T10"
+    ]
+   }
+  ]
+ },
+ "21": {
+  "theme": {
+   "en": "Do those who commit disbelief and evil deeds think Allah will make them equal to those who believe and do good, in this life and the next? How bad a judgment that is.",
+   "ar": "هل يظن أهل الكفر والسيئات أن الله يسويهم بمن آمن وعمل الصالحات في الدنيا والآخرة؟ ما أقبح هذا الحكم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "It is told that Tamim al-Dari once stood in prayer all night until morning, repeating this verse.",
+   "ar": "يروى أن تميما الداري قام ليلة حتى أصبح يردد هذه الآية.",
+   "src": [
+    "K4"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir explains it by {{ayah:59:20:0-5}}.",
+   "ar": "يفسرها ابن كثير بقوله تعالى: {{ayah:59:20:0-5}}.",
+   "src": [
+    "K1"
+   ]
+  },
+  "prayer": {
+   "en": "Repeat this verse slowly a few times, and think about it.",
+   "ar": "ردد هذه الآية ببطء مرات قليلة وتفكر فيها.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "committed, earned",
+    "ar": "اجترحوا: اكتسبوا وارتكبوا",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 11,
+    "en": "equal, the same",
+    "ar": "سواء: متساوين",
+    "src": [
+     "B1",
+     "K1"
+    ]
+   },
+   {
+    "w": 14,
+    "en": "how bad",
+    "ar": "ساء: بئس وقبح",
+    "src": [
+     "K1",
+     "B2"
+    ]
+   }
+  ]
+ },
+ "22": {
+  "theme": {
+   "en": "Allah created the heavens and the earth with truth and wisdom, not in vain, and so that every soul is repaid for what it earned. No one is wronged: no good deed is lessened and no evil deed is added.",
+   "ar": "خلق الله السماوات والأرض بالحق والحكمة ولم يخلقهما عبثا، ولتنال كل نفس جزاء عملها. ولا يظلم أحد بنقص حسنة ولا بزيادة سيئة.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Tabari explains that it is part of truth and justice that the doer of evil and the doer of good are not judged the same.",
+   "ar": "يوضح الطبري أن من الحق والعدل ألا يكون حكم المسيء كحكم المحسن.",
+   "src": [
+    "T1"
+   ]
+  },
+  "reflection": {
+   "en": "How do you feel, knowing that none of the good you do is lessened?",
+   "ar": "بم تشعر حين تعلم أنه لا ينقص شيء من الخير الذي تعمله؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 5,
+    "en": "and so that it is repaid",
+    "ar": "ولتجزى: ولتنال جزاءها",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "it earned",
+    "ar": "كسبت: عملت من خير أو شر",
+    "src": [
+     "M1",
+     "T3"
+    ]
+   },
+   {
+    "w": 12,
+    "en": "they are wronged",
+    "ar": "يظلمون: ينقص حقهم",
+    "src": [
+     "M1",
+     "T3"
+    ]
+   }
+  ]
+ },
+ "23": {
+  "theme": {
+   "en": "The verse points to one who made his desire his god and follows it in everything. Allah led him astray with knowledge, sealed his hearing and heart, and veiled his sight. Who can guide him after that?",
+   "ar": "تلفت الآية إلى من جعل هواه إلها يطيعه في كل شيء. وقد أضله الله عن علم، وطبع على سمعه وقلبه، وجعل غطاء على بصره. فمن يهديه بعد ذلك؟",
+   "src": [
+    "M1",
+    "S1",
+    "S2"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir gives two possible meanings of \"with knowledge\": Allah knew that he deserved it, or it came after knowledge had reached him and the proof was established.",
+   "ar": "يذكر ابن كثير معنيين محتملين لذكر العلم هنا: أن الله علم أنه يستحق ذلك، أو أن ذلك كان بعد بلوغ العلم إليه وقيام الحجة عليه.",
+   "src": [
+    "K2"
+   ]
+  },
+  "action": {
+   "en": "In one choice, ask first whether it pleases Allah, and only then whether you want it.",
+   "ar": "في اختيار واحد، اسأل أولا هل يرضي الله، ثم اسأل هل ترغب فيه.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "his desire, what his self wants",
+    "ar": "هواه: ما تميل إليه نفسه",
+    "src": [
+     "S1",
+     "N1"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "and He sealed",
+    "ar": "وختم: وطبع",
+    "src": [
+     "B5",
+     "N1"
+    ]
+   },
+   {
+    "w": 16,
+    "en": "a veil, a covering",
+    "ar": "غشاوة: غطاء",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "24": {
+  "theme": {
+   "en": "Those who denied the resurrection said: there is only our life in this world. Some die and others live, and nothing but the passing of time makes us perish. They have no knowledge of this. They only guess.",
+   "ar": "قال منكرو البعث: لا حياة إلا هذه، يموت قوم ويحيا آخرون، وما يفنينا إلا مرور الزمان. وليس عندهم في ذلك علم، إنما هو ظن.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di says they denied the return to life without any evidence or proof that led them to it.",
+   "ar": "يقول السعدي إنهم أنكروا المعاد من غير دليل دلهم على ذلك ولا برهان.",
+   "src": [
+    "S2"
+   ]
+  },
+  "action": {
+   "en": "Take one opinion you hold, and separate what you know from what you assume.",
+   "ar": "خذ رأيا واحدا من آرائك، وميز فيه ما تعلمه مما تظنه.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 9,
+    "en": "makes us perish",
+    "ar": "يهلكنا: يفنينا ويميتنا",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 11,
+    "en": "time, the passing of days",
+    "ar": "الدهر: مر الزمان",
+    "src": [
+     "B1",
+     "N1"
+    ]
+   },
+   {
+    "w": 20,
+    "en": "they guess, assume",
+    "ar": "يظنون: يتوهمون بلا علم",
+    "src": [
+     "N1",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "25": {
+  "theme": {
+   "en": "When Allah's clear verses are recited to those who deny the resurrection, their only argument is to ask for their dead forefathers to be brought back to life, if what they are told is true.",
+   "ar": "إذا تليت على منكري البعث آيات الله الواضحة، لم تكن لهم حجة إلا أن يطلبوا إحياء آبائهم الذين ماتوا، إن كان ما يقال لهم حقا.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di says their aim was to push away the call of the messengers, not to make the truth clear.",
+   "ar": "يقول السعدي إن قصدهم كان دفع دعوة الرسل، لا بيان الحق.",
+   "src": [
+    "S1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "clear, plain",
+    "ar": "بينات: واضحات",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "their argument",
+    "ar": "حجتهم: ما يحتجون به",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "26": {
+  "theme": {
+   "en": "The Prophet is told to answer them: Allah gives you life, then causes you to die, then gathers you for the Day of Resurrection, about which there is no doubt. But most people do not know.",
+   "ar": "يؤمر النبي بأن يجيبهم: الله هو الذي يهبكم الحياة، ثم يتوفاكم، ثم يجمعكم ليوم القيامة الذي لا شك في مجيئه، لكن معظم الناس لا يعلمون.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir draws out the argument: the One who was able to begin creation is all the more able to bring it back.",
+   "ar": "يستخرج ابن كثير الحجة من الآية: من قدر على بدء الخلق فهو أقدر على إعادته.",
+   "src": [
+    "K1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "He gives you life",
+    "ar": "يحييكم: يهبكم الحياة",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "He gathers you",
+    "ar": "يجمعكم: يضمكم جميعا",
+    "src": [
+     "T2",
+     "M1"
+    ]
+   },
+   {
+    "w": 11,
+    "en": "doubt",
+    "ar": "ريب: شك",
+    "src": [
+     "M1",
+     "T4"
+    ]
+   }
+  ]
+ },
+ "27": {
+  "theme": {
+   "en": "The dominion of the heavens and the earth belongs to Allah alone. On the day the Hour comes, those who followed falsehood and denied His signs will be the losers.",
+   "ar": "لله وحده سلطان السماوات والأرض. ويوم تأتي الساعة يخسر أصحاب الباطل الذين جحدوا آياته.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di says that on that day the truth of things becomes clear, and deeds tied to falsehood come to nothing.",
+   "ar": "يقول السعدي إن الحقائق تستبين في ذلك اليوم، وتبطل الأعمال المتعلقة بالباطل.",
+   "src": [
+    "S1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "the dominion, sovereignty",
+    "ar": "ملك: سلطان",
+    "src": [
+     "N1",
+     "T1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "the Hour, the Day of Resurrection",
+    "ar": "الساعة: يوم القيامة",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "the followers of falsehood",
+    "ar": "المبطلون: أصحاب الباطل",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "28": {
+  "theme": {
+   "en": "On that day you will see every nation on its knees, waiting. Each is called to its book, and they are told: today you are repaid for what you used to do.",
+   "ar": "في ذلك اليوم ترى الأمم كلها على ركبها تنتظر. وتدعى كل منها إلى كتابها، ويقال لهم: اليوم جزاؤكم على ما عملتم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di gives possible meanings for \"its book\": the law its prophet brought, the record of its deeds, or both together.",
+   "ar": "يذكر السعدي معاني محتملة لكتاب كل أمة: شريعة نبيها، أو كتاب أعمالها، أو المعنيين معا.",
+   "src": [
+    "S2",
+    "S5",
+    "S6"
+   ]
+  },
+  "prayer": {
+   "en": "Ask Allah to make your reckoning easy on that day.",
+   "ar": "اسأل الله أن ييسر حسابك في ذلك اليوم.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "a nation, the people of one religion",
+    "ar": "أمة: جماعة على ملة واحدة",
+    "src": [
+     "N1",
+     "T1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "kneeling",
+    "ar": "جاثية: باركة على الركب",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "is called",
+    "ar": "تدعى: تنادى",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "29": {
+  "theme": {
+   "en": "This is the record in which the angels wrote deeds by Allah's command. It speaks the truth about all that people did, adding nothing and leaving nothing out.",
+   "ar": "هذا هو الكتاب الذي كتبت فيه الملائكة الأعمال بأمر الله. وهو يشهد بالحق على كل ما عمله الناس من غير زيادة ولا نقص.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Other explanations are also given: that the book meant is the Preserved Tablet, or the Book Allah sent down to people.",
+   "ar": "وذكرت تفسيرات أخرى، منها أن المراد بالكتاب اللوح المحفوظ، أو الكتاب الذي أنزله الله على الناس.",
+   "src": [
+    "B1",
+    "S1"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir recalls what will be said of the record on that day: {{ayah:18:49:9-18}}.",
+   "ar": "يستشهد ابن كثير بما يقال عن الكتاب في ذلك اليوم: {{ayah:18:49:9-18}}.",
+   "src": [
+    "K1"
+   ]
+  },
+  "action": {
+   "en": "Send someone a kind message.",
+   "ar": "أرسل إلى أحدهم رسالة لطيفة.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "speaks, here bears witness",
+    "ar": "ينطق: يتكلم، والمراد هنا يشهد",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "We order to be copied, written down",
+    "ar": "نستنسخ: نأمر بالنسخ والكتابة",
+    "src": [
+     "B2",
+     "T2"
+    ]
+   }
+  ]
+ },
+ "30": {
+  "theme": {
+   "en": "Those who believed and did good deeds, their Lord admits them to His Paradise by His mercy. That is the clear success, which no success comes near.",
+   "ar": "المؤمنون الذين عملوا الأعمال الصالحة يدخلهم ربهم جنته برحمته، وذلك هو النجاح الواضح الذي لا يدانيه نجاح.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di says that whoever gains this success has gained every good, and every evil has been turned away from them.",
+   "ar": "يقول السعدي إن من ناله حصل له كل خير واندفع عنه كل شر.",
+   "src": [
+    "S2"
+   ]
+  },
+  "prayer": {
+   "en": "Ask your Lord to admit you, with those you love, into His mercy.",
+   "ar": "اسأل ربك أن يدخلك ومن تحب في رحمته.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 8,
+    "en": "His mercy, here Paradise",
+    "ar": "رحمته: إحسانه، والمراد هنا الجنة",
+    "src": [
+     "S1",
+     "K1"
+    ]
+   },
+   {
+    "w": 11,
+    "en": "the success",
+    "ar": "الفوز: الظفر بالمطلوب",
+    "src": [
+     "T6",
+     "B1"
+    ]
+   },
+   {
+    "w": 12,
+    "en": "clear",
+    "ar": "المبين: الواضح",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   }
+  ]
+ },
+ "31": {
+  "theme": {
+   "en": "As for those who disbelieved, they are told in rebuke that Allah's verses were recited to them, but they were too proud to believe in them and were a people given to sin.",
+   "ar": "وأما الكافرون فيقال لهم توبيخا إن آيات الله كانت تقرأ عليهم، فتعالوا عن الإيمان بها، وكانوا قوما يكسبون الآثام.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di says those verses had shown them what was good for them and forbidden them what harmed them, and were the greatest blessing to reach them, had they been guided to accept it.",
+   "ar": "يقول السعدي إن تلك الآيات دلتهم على ما فيه صلاحهم ونهتهم عما يضرهم، وكانت أكبر نعمة وصلت إليهم لو وفقوا لها.",
+   "src": [
+    "S1"
+   ]
+  },
+  "action": {
+   "en": "Listen to a short recitation without doing anything else at the same time.",
+   "ar": "استمع إلى تلاوة قصيرة دون أن تنشغل معها بشيء آخر.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 6,
+    "en": "recited, read aloud",
+    "ar": "تتلى: تقرأ",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "but you were too proud",
+    "ar": "فاستكبرتم: فتعاليتم وترفعتم",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   },
+   {
+    "w": 11,
+    "en": "sinful, guilty of crime",
+    "ar": "مجرمين: مرتكبين للآثام",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "32": {
+  "theme": {
+   "en": "When the disbelievers were told that Allah's promise is true and that the Hour is beyond doubt, they said: we do not know what the Hour is. We only suppose it faintly, and we are not certain.",
+   "ar": "حين كان يقال للكافرين إن وعد الله صدق وإن القيامة آتية بلا شك، كانوا يقولون إنهم لا يعرفونها، ولا يظنونها إلا ظنا ضعيفا، وليسوا على يقين منها.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 12,
+    "en": "we know",
+    "ar": "ندري: نعرف ونعلم",
+    "src": [
+     "K1",
+     "B1"
+    ]
+   },
+   {
+    "w": 21,
+    "en": "certain, sure",
+    "ar": "بمستيقنين: بمتحققين",
+    "src": [
+     "K1",
+     "N2"
+    ]
+   }
+  ]
+ },
+ "33": {
+  "theme": {
+   "en": "The evil of what the deniers did in the world becomes plain to them, and the punishment they used to mock comes down on them.",
+   "ar": "يظهر للمكذبين قبح ما عملوه في الدنيا، وينزل بهم العذاب الذي سخروا منه من قبل.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Tabari says they see how ugly their deeds were when they read the records that the keepers of deeds had been copying.",
+   "ar": "يقول الطبري إن قبائح أعمالهم تظهر لهم حين يقرؤون كتب أعمالهم التي كانت الحفظة تنسخها.",
+   "src": [
+    "T2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "and it appeared",
+    "ar": "وبدا: وظهر",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "and it came down on, surrounded",
+    "ar": "وحاق: ونزل وأحاط",
+    "src": [
+     "S1",
+     "K1"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "they mock",
+    "ar": "يستهزئون: يسخرون",
+    "src": [
+     "M1",
+     "T3"
+    ]
+   }
+  ]
+ },
+ "34": {
+  "theme": {
+   "en": "The disbelievers are told: today We leave you in the punishment, as you left faith and work for the meeting of this day. The Fire is your home, and you have no helpers.",
+   "ar": "يقال للكافرين إنهم يتركون اليوم في العذاب، كما تركوا الإيمان والعمل للقاء هذا اليوم، وإن مسكنهم النار ولا ناصر لهم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di notes that the repayment is of the same kind as the deed.",
+   "ar": "ينبه السعدي إلى أن الجزاء من جنس العمل.",
+   "src": [
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "Which daily habit helps you remember the meeting with Allah?",
+   "ar": "أي عادة يومية تعينك على تذكر لقاء الله؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "We treat you as forgotten, leave you",
+    "ar": "ننساكم: نعاملكم معاملة المنسي فنترككم",
+    "src": [
+     "K1",
+     "M1"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "and your home, where you end up",
+    "ar": "ومأواكم: ومقركم الذي تنتهون إليه",
+    "src": [
+     "S1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "35": {
+  "theme": {
+   "en": "The disbelievers are punished because they took Allah's verses as a joke, and the life of this world deceived them. They will not be taken out of the Fire, nor returned to the world to repent and do good.",
+   "ar": "يعذب الكافرون لأنهم سخروا من آيات الله وخدعتهم الحياة الدنيا. فلا يخرجون من النار، ولا يردون إلى الدنيا ليتوبوا ويعملوا صالحا.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di says these verses require seriousness and effort, and being received with joy and gladness.",
+   "ar": "يقول السعدي إن هذه الآيات توجب الجد والاجتهاد، وتلقيها بالسرور والفرح.",
+   "src": [
+    "S2"
+   ]
+  },
+  "action": {
+   "en": "Take a quiet minute to turn to Allah and ask Him to forgive you.",
+   "ar": "خذ دقيقة هادئة تتوب فيها إلى الله وتسأله المغفرة.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 6,
+    "en": "and it deceived you",
+    "ar": "وغرتكم: وخدعتكم",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 15,
+    "en": "asked to make amends, given another chance",
+    "ar": "يستعتبون: يطلب منهم الرجوع أو يمهلون",
+    "src": [
+     "S3",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "36": {
+  "theme": {
+   "en": "All praise belongs to Allah alone for His countless blessings, Lord of the heavens, Lord of the earth and Lord of all creatures.",
+   "ar": "لله وحده الثناء على نعمه التي لا تحصى، فهو رب السماوات والأرض ورب جميع المخلوقات.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir notes that this praise comes after the judgment on believers and disbelievers. Al-Sa'di adds that Allah is praised for being Lord of all creation, as He created them, raised them and blessed them.",
+   "ar": "يلحظ ابن كثير أن هذا الحمد جاء بعد ذكر حكم الله في المؤمنين والكافرين. ويضيف السعدي أن الله يحمد على ربوبيته لسائر الخلق، إذ خلقهم ورباهم وأنعم عليهم.",
+   "src": [
+    "K1",
+    "S1"
+   ]
+  },
+  "action": {
+   "en": "Name three blessings from your day out loud, and praise Allah for each.",
+   "ar": "سم بصوت مسموع ثلاث نعم من يومك، واحمد الله على كل منها.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "the praise",
+    "ar": "الحمد: الثناء",
+    "src": [
+     "T2",
+     "M1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "Lord: owner and manager",
+    "ar": "رب: مالك ومدبر",
+    "src": [
+     "K1",
+     "N1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "the worlds, all creatures",
+    "ar": "العالمين: جميع المخلوقات",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "37": {
+  "theme": {
+   "en": "To Him alone belong greatness and majesty in the heavens and the earth. He is the Mighty, whom none can overcome, and the Wise in His creation, His decree and His law.",
+   "ar": "له وحده العظمة والجلال في السماوات والأرض. وهو العزيز الذي لا يغالب، الحكيم في خلقه وقدره وشرعه.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di joins the last two verses: praise holds love for Allah, and grandeur holds His greatness and majesty. Worship is built on two pillars: love for Allah and humility before Him.",
+   "ar": "يجمع السعدي بين الآيتين الأخيرتين: ففي الحمد محبة الله، وفي الكبرياء عظمته وجلاله. والعبادة مبنية على ركنين: محبة الله والذل له.",
+   "src": [
+    "S1"
+   ]
+  },
+  "prayer": {
+   "en": "As you bow, bring both to mind: love for Allah and humility before Him.",
+   "ar": "وأنت راكع، استحضر الأمرين معا: محبة الله والتذلل له.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "greatness, majesty",
+    "ar": "الكبرياء: العظمة والجلال",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "the Mighty",
+    "ar": "العزيز: الذي لا يغالب",
+    "src": [
+     "M1",
+     "K2"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "the Wise",
+    "ar": "الحكيم: الذي يضع الأشياء في مواضعها",
+    "src": [
+     "M1",
+     "S2"
+    ]
+   }
+  ]
+ }
+}

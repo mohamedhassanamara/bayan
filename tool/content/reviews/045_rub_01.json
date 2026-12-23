@@ -1,0 +1,247 @@
+{
+ "1.theme.76350c7a9f42c24a": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "2.theme.5668ea10698f252f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "2.note.1191caf85edb94e0": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "2.prayer.1102a04965a3d09c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "2.vocab0.40f1ebd313080335": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The Arabic gloss adds \"من الله\", which belongs to the neighbouring words, not to the printed word; the English does not have it. EN: \"the sending down\" AR: \"تنزيل: إنزال\""
+ },
+ "2.vocab4.7341e4b18b93b96a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "2.vocab5.-7118569b7752ab2e": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "3.theme.75c1ed6f89a11c92": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "3.note.-2347951194a0bdf6": {
+  "verdict": "supported",
+  "id": "K4"
+ },
+ "3.vocab4.1b883267a3b7e4ed": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "4.theme.-1263cb7fd7e3d1b3": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "4.note.0990a7ee6a485bb3": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "4.reflection.-21b84ac6eb81c0c4": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "4.vocab3.-3dcf24cd2f587b02": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "4.vocab5.-16a9f597e4784b1c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "4.vocab8.-120ffe244dd88fd7": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "5.theme.69e1d906a15804da": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "5.note.21657437982d2fab": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "5.action.0ff7844944064102": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "5.vocab0.791d2184280f6753": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "5.vocab9.6d363297bd4d2ddf": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "5.vocab15.524b45bc23b67816": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "6.theme.-cac50290443636a": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The cited M1 and N1 say only \"they\"; that these are the idolaters is stated in T3, which is not cited. Wording can stay with T3 added. EN: \"These are the signs of Allah, recited to the Prophet in truth. If the idolaters do not believe in the words of Allah and His proofs, what words after them will they believe?\" AR: \"هذه آيات الله وحججه تتلى على النبي بالحق. فإن لم يؤمن المشركون بكلام الله وبراهينه، فبأي كلام بعد ذلك يصدقون؟\" SRC: M1,N1,T3"
+ },
+ "6.note.-68e8b99fed3a2a2b": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "6.vocab3.-21a70c998aa48f73": {
+  "verdict": "partly",
+  "id": "T2",
+  "why": "The English gives the basic meaning \"recite\", the Arabic only \"relate, inform\", so the languages differ and the Arabic lacks the basic meaning of the word. EN: \"We recite them, relate them\" AR: \"نتلوها: نقرؤها ونقصها\""
+ },
+ "6.vocab7.-3926d82e2e6ed191": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "7.theme.-7a825b61dca39156": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "7.note.-25eb1000b1f621a1": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "7.action.14313c3f7814a735": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "7.vocab0.-607aaed0290a197f": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "7.vocab2.-4d443f8635a27cf2": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "7.vocab3.-1ad0a821790efc25": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "8.theme.56bc34451a8a18ba": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The Arabic \"يستمع إلى\" means he listens attentively, while M1, N1 and the English say only that he hears (يسمع). \"آيات القرآن يتلى عليه\" also does not agree grammatically. EN: \"This sinful liar hears the verses of Allah recited to him, then persists in his disbelief, too proud to follow the truth, as if he had not heard them. A painful punishment awaits him in the next life.\" AR: \"يسمع هذا الأفاك الأثيم القرآن وهو يقرأ عليه، ثم يستمر على كفره متعاليا عن اتباع الحق، كأنه ما سمعه. وينتظره في الآخرة عذاب موجع.\""
+ },
+ "8.reflection.-567c335161f20d88": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "8.vocab6.-7a15f5079253eff7": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "8.vocab7.-1af1db44009b5d2a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "8.vocab13.-2df226d79979a1cc": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "9.theme.3aed5fa97b6b99fa": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "9.note.2397b9c78ed57539": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "9.action.-1c591c5eb5e01059": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "9.vocab6.-1391af06ffea0d9d": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "9.vocab10.448879cc0f9892b6": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "10.theme.-186f00ecb6d35807": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "10.note.2a5ff63b29d2d341": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "10.vocab1.4e9df734707e5af8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "10.vocab4.7404ecaf0ba83037": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "10.vocab15.18bbee85ee65bdab": {
+  "verdict": "supported",
+  "id": "T6"
+ },
+ "11.theme.530ff19d547abd46": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "11.note.65feb7fab416973c": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "11.reflection.-1bd5f677e8a315e8": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "11.vocab1.2942c8f848cb0a0a": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "11.vocab9.-660cc4fbcd98cad4": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "The English says \"the worst kind\", but N1 and the Arabic say \"among the worst kinds\" (من أسوأ), and M1 only \"bad\". EN: \"punishment, among the worst kinds\" AR: \"رجز: عذاب من أسوأ العذاب\""
+ },
+ "11.vocab10.-53c1870994c95527": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "2.prayer.-73a36a492a08f6ea": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "2.vocab0.-4e39522cff8485d5": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "6.theme.-45c7ae318de11133": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "6.note.-66bdd275b73675ff": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "6.vocab3.-5c65754cbfaf2008": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "8.theme.0ac6933b3e004156": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "11.vocab9.-31ce0df1d23e8752": {
+  "verdict": "supported",
+  "id": "N1"
+ }
+}
