@@ -31,6 +31,15 @@ void main() {
     expect(check(card({'verse_text': 'x'})), isNotEmpty);
   });
 
+  test('a quote may not lose a negation, and a meaning sits on its own word', () {
+    expect(check(card({'note': bi('{{ayah:14:22:13-17}}')})).single, contains('bad quote'));
+    expect(check(card({'note': bi('{{ayah:14:22:12-17}}')})), isEmpty);
+    expect(check(card({'note': bi('{{ayah:2:255:37-44}}')})).single, contains('ends on'));
+    final word = bareLetters(q.words['114:1']![1]);
+    expect(check(card({'vocab': [{'w': 0, ...bi('x', '$word: نص')}]})).single, contains('another word'));
+    expect(check(card({'vocab': [{'w': 1, ...bi('x', '$word: نص')}]})), isEmpty);
+  });
+
   test('bad indexes, quotes, roots and layouts are refused', () {
     expect(check(card(), ayah: '7').single, contains('outside surah'));
     expect(check(card({'note': bi('{{ayah:114:1:0-9}}')})).single, contains('bad quote'));

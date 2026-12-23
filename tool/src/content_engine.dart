@@ -163,7 +163,11 @@ class Unit {
         if (words > (maxWords[f] ?? 14)) out.add('$at: $words words, at most ${maxWords[f] ?? 14}');
         if (f.startsWith('vocab')) {
           final w = m['w'];
-          if (w is! int || w < 0 || w >= q.words['$surah:$a']!.length) out.add('$at: word index out of range');
+          if (w is! int || w < 0 || w >= q.words['$surah:$a']!.length) {
+            out.add('$at: word index out of range');
+          } else if (q.glossOnWrongWord('$surah:$a', w, '${m['ar']}')) {
+            out.add('$at: the meaning belongs to another word');
+          }
         }
         // grounding
         final src = (m['src'] as List? ?? const []).cast<String>();

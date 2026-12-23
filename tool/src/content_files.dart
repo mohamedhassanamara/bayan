@@ -53,6 +53,12 @@ class QuranFacts {
     return null;
   }
 
+  /// The Arabic meaning opens with the word it explains. True when that word is elsewhere in the verse.
+  bool glossOnWrongWord(String key, int w, String ar) {
+    final head = _stem(ar.split(':').first), all = words[key]!;
+    return ar.contains(':') && head != _stem(all[w]) && all.any((x) => _stem(x) == head);
+  }
+
   /// Every quote points at words that exist.
   String? badQuote(String text) {
     for (final m in placeholder.allMatches(text)) {
@@ -66,6 +72,9 @@ class QuranFacts {
     return text.replaceAll(placeholder, '').contains(RegExp(r'\{\{|\}\}')) ? 'malformed {{ }}' : null;
   }
 }
+
+/// Bare letters without the long vowels, which the two spellings write differently.
+String _stem(String s) => bareLetters(s).replaceAll(RegExp('[اوىيءؤئٱ]'), '');
 
 const _negations = {'لا', 'ولا', 'فلا', 'الا', 'ما', 'وما', 'فما', 'لم', 'ولم', 'لن', 'ولن', 'فلن', 'ليس', 'وليس', 'غير'};
 
@@ -151,7 +160,8 @@ List<String> checkContentFile(QuranFacts q, String path, String source) {
         continue;
       }
       if (!both(v)) out.add('ayah $a word $w: meaning needs both languages');
-      if ((v as Map)['root'] case final Object r) {
+      if (q.glossOnWrongWord('$surah:$a', w, '${(v as Map)['ar']}')) out.add('ayah $a word $w: the meaning belongs to another word');
+      if (v['root'] case final Object r) {
         final corpus = w < roots.length ? roots[w] : null;
         if (corpus == null || r is! String || bareLetters(r) != bareLetters(corpus)) out.add('ayah $a word $w: root $r differs from the corpus root $corpus');
       }
