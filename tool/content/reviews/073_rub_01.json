@@ -1,0 +1,541 @@
+{
+ "1.theme.-519717362cd8e381": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "1.note.-7449e994da34c545": {
+  "verdict": "supported",
+  "id": "T8"
+ },
+ "1.reflection.4e6f5b641def0115": {
+  "verdict": "follows"
+ },
+ "1.action.1723293219ee29d9": {
+  "verdict": "follows"
+ },
+ "1.vocab1.1232f14f06161e73": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "2.theme.-2814002d7519e3fb": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "2.note.4cb9dc6de900e563": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "2.reflection.69ceb228e651ad05": {
+  "verdict": "follows"
+ },
+ "2.action.-127bce77c970803e": {
+  "verdict": "follows"
+ },
+ "2.vocab0.-4961b17b342e6844": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "2.vocab1.50f65dcdbade4a72": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "3.theme.471fa04c3e16edff": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "3.note.-5b1c5eef55d2744d": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "3.reflection.-6ee854ac99a0fac3": {
+  "verdict": "follows"
+ },
+ "3.vocab0.-6c5d9d912ce4cd7a": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "3.vocab2.68aca2172b52b324": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "4.theme.-159e70f7c347dcb": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "4.note.-41d446a80c9986e6": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "4.reflection.7358a3ebfe860c79": {
+  "verdict": "follows"
+ },
+ "4.prayer.-39303eb0161a0b94": {
+  "verdict": "follows"
+ },
+ "4.vocab1.-6cf815dcffadc3c1": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "4.vocab3.42c2565e498dac0a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "5.theme.1ac4f3c7695ac24c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "5.note.1194a18906864dd6": {
+  "verdict": "partly",
+  "id": "T1",
+  "why": "English softens the first explanation: \"living by it takes effort\" against Arabic \"العمل به ثقيل\" (heavy). Fix the English: \"living by it is heavy\"."
+ },
+ "5.reflection.6ed93a2b57ded34f": {
+  "verdict": "follows"
+ },
+ "5.action.322303fb7093fb56": {
+  "verdict": "follows"
+ },
+ "5.vocab3.-41cc01b1b2b158be": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "5.vocab4.-632246ea7fbd7c8a": {
+  "verdict": "supported",
+  "id": "T9"
+ },
+ "6.theme.67e34dfe379ecbcb": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "Narrows the ayah to worship \"in the depth of the night\" as settled. M1, B1, T2 and K3 take it as all the hours of the night, and others as after Isha or after sleep; the card's own vocab1 says \"the hours of the night\". Fix: \"Worship at night...\" / \"العبادة في الليل...\", citing K3 with N1."
+ },
+ "6.note.62d728296c171a8d": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "6.reflection.11ccc1275833ffd0": {
+  "verdict": "follows"
+ },
+ "6.prayer.769bbd359c15f641": {
+  "verdict": "follows"
+ },
+ "6.vocab1.59315bb7b1532eed": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "6.vocab5.-7657383ae692259e": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "6.vocab6.172cacb1c59dff41": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "7.theme.7ab0b06d6d77aae5": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "7.note.35c0e361e9a3280e": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "7.reflection.0-c0dea28ee0bd76": {
+  "verdict": "follows"
+ },
+ "7.action.2151f1663c14039a": {
+  "verdict": "follows"
+ },
+ "7.vocab3.-59a9e74156aecb4c": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The Arabic gives only \"the time of work and striving\" and never the basic meaning, while the English says \"the day\". Fix: \"النهار: ما يقابل الليل، وهو وقت العمل\"."
+ },
+ "7.vocab4.-4a3cf3fe19148a23": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "8.theme.6e2abf5457b5ce0a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "8.note.-7aa74b40b4613ce0": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "8.reflection.3c5088dc7edcb776": {
+  "verdict": "follows"
+ },
+ "8.action.-6c8604ae9c85bf5f": {
+  "verdict": "follows"
+ },
+ "8.similar.-70afdac0b01dcfc1": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "8.vocab0.-7073bd1a89f71144": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "8.vocab3.-75aceeb7998ce26b": {
+  "verdict": "supported",
+  "id": "B5"
+ },
+ "9.theme.197b7eda01cdba59": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "9.note.-5711b827de9c604b": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "9.reflection.-70bba139a760c2fe": {
+  "verdict": "follows"
+ },
+ "9.action.21909d0070ecd461": {
+  "verdict": "follows"
+ },
+ "9.similar.-f46d772e107b85d": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "9.vocab1.-56b2cea3131b6d51": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "9.vocab8.-53d52e028c09cb5e": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "10.theme.-394f7cf5f5a0ca85": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "10.note.-4b10a929b57f33b1": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "10.reflection.42a932f263a2aa61": {
+  "verdict": "follows"
+ },
+ "10.action.-4348c352749547e1": {
+  "verdict": "follows"
+ },
+ "10.vocab0.-6d6f40e4d754071b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "10.vocab4.72f943fc361ccc38": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "10.vocab6.-57c81a06b9acaefd": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "11.theme.-390df5b89c339cc5": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "11.note.-5af6fcdab6a9ae6a": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "11.reflection.-7ab4cb3142bf9634": {
+  "verdict": "follows"
+ },
+ "11.action.5380bf6849202a4e": {
+  "verdict": "misleading",
+  "why": "The Arabic \"من هو أقل منك\" reads as \"someone lesser than you\", a ranking of people; the English says \"someone who has less\". Fix: \"مع من يملك أقل مما تملك\"."
+ },
+ "11.similar.-78a0d9c783760aa7": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "11.vocab3.1a8e92b1c1031ce5": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "11.vocab4.55f496c0f332cc38": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "12.theme.6153b2c2c398c135": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "12.note.-7c33e0e57075f03": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "12.reflection.-7f2a8878730f4d72": {
+  "verdict": "follows"
+ },
+ "12.prayer.04ff8336e02da0d9": {
+  "verdict": "follows"
+ },
+ "12.vocab2.19ccf06373d234ac": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "12.vocab3.-2c1810297a096432": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "13.theme.33f65f87f6470673": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "13.note.-7fd05f518cc8329d": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "13.reflection.-5b180255d4bb4019": {
+  "verdict": "follows"
+ },
+ "13.action.-2fb046510c2e66d": {
+  "verdict": "follows"
+ },
+ "13.vocab0.2fc9984c165c6d5f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "13.vocab2.-3fb09c06fc05f854": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The languages gloss different things: English \"choking\" (the state), Arabic \"ما يعلق في الحلق\" (the thing stuck). Fix: English \"something that sticks in the throat, choking\" and keep the Arabic, or Arabic \"غصة: اختناق بما يعلق في الحلق\"."
+ },
+ "13.vocab4.-22d3d2baf55e1490": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "14.theme.-419073a434ead2e3": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "14.note.-4f264f3601bbbe58": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "14.reflection.77b9c705599908ff": {
+  "verdict": "follows"
+ },
+ "14.vocab1.000d4b2bbbc831cd": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "14.vocab6.7a16416048528b55": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "14.vocab7.-86da124d4c7646d": {
+  "verdict": "supported",
+  "id": "T7"
+ },
+ "15.theme.-696ab507774281b4": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "15.note.0ecf6ca144e9ee42": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "15.reflection.-47f7ce676b629460": {
+  "verdict": "follows"
+ },
+ "15.action.-5e10b0ae8a370b83": {
+  "verdict": "follows"
+ },
+ "15.vocab3.-64fabfe32205a04c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "15.vocab4.-37858e49919353de": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "16.theme.-9ef36a765f764d1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "16.note.-17b490d564cfc73f": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "16.reflection.3f62100e0bc73043": {
+  "verdict": "follows"
+ },
+ "16.action.62ae5bd678f2cd25": {
+  "verdict": "follows"
+ },
+ "16.similar.-529d2f4297084862": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "16.vocab0.-60ced41356fe01e9": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "16.vocab3.-75d50262c9e9a7e2": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "16.vocab5.-844b1693a905460": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "17.theme.125d04c16e6c8171": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "17.note.-7222d6a16fcd843b": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "17.reflection.7b67948af5f39023": {
+  "verdict": "follows"
+ },
+ "17.action.-6825079471584c4a": {
+  "verdict": "follows"
+ },
+ "17.vocab1.-6aada3e1e7d2912e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "17.vocab6.57fa2e9e98689af5": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "17.vocab7.0c0dfe1bd35d861d": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "18.theme.33cdede0e1fb5245": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "18.note.54ca75890e777686": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "18.reflection.4ba7fcec9b17d04e": {
+  "verdict": "follows"
+ },
+ "18.action.-3eb0b7a0a0357072": {
+  "verdict": "follows"
+ },
+ "18.vocab1.-15e158b5c8ba8b0e": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "18.vocab4.-51e77606a53039f1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "18.vocab5.-69bcf2866e3a89f2": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "19.theme.1af4b9b37a48895b": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "19.note.-2f49d95543d46c92": {
+  "verdict": "partly",
+  "id": "S2",
+  "why": "English adds \"and to choose\", which the Arabic card does not say. S2 does support a will of their own, so the fix is to add it in Arabic: \"وأن لهم مشيئة في أفعالهم\", or drop \"and to choose\"."
+ },
+ "19.reflection.-5906aa3be6809749": {
+  "verdict": "follows"
+ },
+ "19.action.-bb001da5cd97364": {
+  "verdict": "follows"
+ },
+ "19.similar.5fb0679277d2ef92": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "19.vocab2.-326ada1b2903be63": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "19.vocab7.4c744a8882044f4c": {
+  "verdict": "unsupported",
+  "id": "S2",
+  "why": "Wrong word: index 7 is رَبِّهِۦ (his Lord), but the gloss is for سَبِيلًا, index 8. Fix: move this gloss to word 8."
+ },
+ "20.theme.20710a371a57281b": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "20.note.0f261534d1d31de8": {
+  "verdict": "partly",
+  "id": "S3",
+  "why": "\"A sick person prays what is easy for him\" is given without its scope. S3 is about the night prayer (half, two thirds or a third of the night), so a learner could apply it to the amount of the obligatory prayers. Fix: \"a sick person prays as much of the night prayer as is easy for him\" / \"يصلي من قيام الليل ما يسهل عليه\"."
+ },
+ "20.reflection.7566bdc0f88bf9eb": {
+  "verdict": "follows"
+ },
+ "20.action.5392671932f618a0": {
+  "verdict": "follows"
+ },
+ "20.vocab5.-1817d23da5174d92": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "20.vocab22.29c9081fcf16e4de": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "20.vocab27.-7810dcc5237fb4cd": {
+  "verdict": "partly",
+  "id": "S2",
+  "why": "English \"what is easy\" takes in the neighbouring word مَا (26); the printed word is only the verb, and the Arabic \"سهل\" glosses it correctly. Fix: \"is easy, has become easy\"."
+ },
+ "20.vocab34.-61b0792290028da4": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "4.prayer.5ecd8dcf345127f8": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "5.note.1bd5927e5be37535": {
+  "verdict": "supported",
+  "id": "B9"
+ },
+ "6.theme.23b9ddca9173741e": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "7.vocab3.559082c22eb7c80c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "10.note.66dff2b970b42e0e": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "11.action.-44bd7a834f760ddd": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "13.vocab2.-5e918af677b8a95e": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "19.note.75c937e46f0cd0e8": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "19.vocab8.0f9c9193ee345e07": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "20.note.357ce1032a1a2c27": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "20.vocab27.-2fd8ffbce89dde3a": {
+  "verdict": "supported",
+  "id": "N2"
+ }
+}
