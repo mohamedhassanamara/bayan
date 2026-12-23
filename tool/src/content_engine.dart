@@ -228,6 +228,9 @@ class Unit {
         if (x != a) continue;
         final m = claims(a)[f]!;
         b.writeln('- $f ${f.startsWith('vocab') ? '(word ${m['w']}: ${q.words['$surah:$a']![m['w'] as int]}) ' : ''}${m['from'] != null ? '[suggestion from ${m['from']}: "${(card(a)![m['from']] as Map)['en']}"]' : '[cites ${(m['src'] as List).join(', ')}]'}\n  EN: ${m['en']}\n  AR: ${m['ar']}');
+        for (final p in placeholder.allMatches('${m['en']}')) {
+          b.writeln('  Quote ${p[1]}:${p[2]} reads: ${q.words['${p[1]}:${p[2]}']!.sublist(int.parse(p[3]!), int.parse(p[4]!) + 1).join(' ')}');
+        }
       }
     }
     return b.toString();

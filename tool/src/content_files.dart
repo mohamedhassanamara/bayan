@@ -59,10 +59,15 @@ class QuranFacts {
       final w = words['${m[1]}:${m[2]}'];
       final a = int.parse(m[3]!), b = int.parse(m[4]!);
       if (w == null || a > b || b >= w.length) return m[0];
+      // One word off can turn a "no" into a "yes".
+      if (a > 0 && _negations.contains(bareLetters(w[a - 1]))) return '${m[0]} starts after "${w[a - 1]}"';
+      if (_negations.contains(bareLetters(w[b]))) return '${m[0]} ends on "${w[b]}"';
     }
     return text.replaceAll(placeholder, '').contains(RegExp(r'\{\{|\}\}')) ? 'malformed {{ }}' : null;
   }
 }
+
+const _negations = {'لا', 'ولا', 'فلا', 'الا', 'ما', 'وما', 'فما', 'لم', 'ولم', 'لن', 'ولن', 'فلن', 'ليس', 'وليس', 'غير'};
 
 const cardFields = ['theme', 'note', 'reflection', 'action', 'prayer', 'similar'];
 const schemaVersion = 1;
