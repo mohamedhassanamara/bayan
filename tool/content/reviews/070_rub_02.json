@@ -1,0 +1,737 @@
+{
+ "19.theme.40ceeeea1a1d8e12": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "19.note.286e0d65330a9f7b": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "19.reflection.090c859e7e5eee59": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "19.prayer.2829222f6eec96ba": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "19.vocab2.-136a24e439d0436e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "19.vocab3.1c643f38a4e669e5": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "20.theme.1eccdc2d5a2364b9": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "20.note.-6c6c07177a8f030b": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "20.reflection.03ad263cdf0b7e78": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "20.action.4c2b70556059d149": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "20.vocab1.6b449afd84c87573": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "20.vocab2.38c683ace1e88204": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "20.vocab3.-166597879edc8b35": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "21.theme.5094e3ed3809e964": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "21.note.718eaddff8e4632d": {
+  "verdict": "partly",
+  "id": "B2",
+  "why": "B2 says \"تعبده بإنفاق ما يحب\": Allah made it an act of worship required of him. English \"asked them\" is weaker than this and than the Arabic. AR \"مما يحب\" (some of what he loves) also differs from B2 and the English \"what they love\". Fix EN: \"then made it part of their worship to spend what they love...\" AR: \"ثم تعبده بإنفاق ما يحب والصبر على ما يكره\"."
+ },
+ "21.reflection.573e90b951f6e65b": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "21.action.40187edcf2556c23": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "21.vocab2.771a0bf183b544e4": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "21.vocab3.-7221aa22a5d92414": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "22.theme.-1d09e52ca4eb5aa": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "22.note.4e78bea451ad2244": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "22.reflection.06d5086d0d4da7c6": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "22.prayer.58027e964f5bc3f4": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "22.vocab0.-17594e2b91d7469e": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "22.vocab1.0207ab817571ff90": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "23.theme.5232c8463e68d49c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "23.note.4be0e28e314311c9": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "23.reflection.3c1a5fae96433b32": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "23.prayer.-7c9974ed6507472f": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "23.similar.6dd678910e9c5197": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "23.vocab3.-795f4b6a410f0924": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "AR \"عبادتهم المعروفة\" (their well-known worship) does not say what the word means and could be any worship; the English says \"their prayer\". Fix AR: \"صلاتهم: الصلاة التي يؤدونها لله\"."
+ },
+ "23.vocab4.-231ff63065c68ac6": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "24.theme.0-abd48fa392d370": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "24.note.-7748da73ccd8561": {
+  "verdict": "supported",
+  "id": "T6"
+ },
+ "24.reflection.-32705f73fb1b9583": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "24.action.71f06241403af1f7": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "24.vocab2.6ea38d2f56b91802": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "24.vocab3.-34173d07c2b6406f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "24.vocab4.-72e89ef4e2bd31f9": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "25.theme.7efdf536c67c541e": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "25.note.-189134ba0571f7b3": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "25.reflection.7fe530ef80a3faf5": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "25.action.-5f8c682db2058acf": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "25.vocab0.2a944233ec70621d": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "25.vocab1.140b0bef522de16d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "26.theme.7068bb9fb20b0ea5": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "26.note.-1f511e4256f9d5a5": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "26.reflection.6cde27aacd5d88fa": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "26.action.1b8539007d89bf6e": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "26.vocab1.-63e6f2ca2d88cfa7": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "26.vocab3.035f0bdb496cce5c": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "27.theme.-7a18750b8f485036": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "27.note.36beb4f781fd6cbd": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "27.reflection.24646d473f79d82a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "27.prayer.-4dcc344c7d4c0b68": {
+  "verdict": "misleading",
+  "id": "",
+  "why": "The languages differ: English says \"after a good deed\", Arabic says \"بعد كل عمل صالح\" (after every good deed), which asks for more. Fix AR: \"بعد عمل صالح تقوم به، اسأل الله أن يتقبله منك\"."
+ },
+ "27.vocab3.4d3ab4ed49ef9cf4": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "27.vocab5.177ed1f1d3f585ef": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "28.theme.374ad2e6fad4ab2f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "28.note.2ae95481c18afab0": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "28.reflection.1d0af2db17b77f9a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "28.prayer.5b6237236e34e96d": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "28.vocab3.-7f004a94fcf847d6": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "28.vocab4.-2dfa0e7177f77590": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "29.theme.-7fea0788768b0412": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "29.note.79a4be9003890a98": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "29.reflection.-5c7ad05209d1ca6d": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "29.action.7b47fc0108fe1ad7": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "29.vocab2.-1311d5b592a935a1": {
+  "verdict": "partly",
+  "id": "T1",
+  "why": "AR \"عوراتهم\" is wider than the printed word: عورة covers more of the body than the private parts. T1 defines it as \"أقبالهم\", and the English says \"private parts\". Fix AR: \"لفروجهم: مواضع العفة من أجسادهم\"."
+ },
+ "29.vocab3.6106f84870ee6dd0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "30.theme.-32d360e60eabb760": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "30.reflection.0c59110ed82fa187": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "30.action.-5ae63bb9604c74a3": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "30.similar.-2bec14264d170dc2": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "30.vocab2.-65c1c65834f5c61f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "30.vocab9.570d7837568403e2": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "31.theme.683abc0716d8a07a": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "\"Anything other than this\" / \"غير ذلك\" has no referent on the card, so it reads as a ban on anything else. M1 limits it to seeking sexual enjoyment with other than the wives and slave women mentioned. Fix: \"Whoever seeks intimacy with anyone other than those mentioned has gone past...\" AR: \"من طلب الاستمتاع بغير من ذكر من الزوجات والإماء فقد تجاوز...\""
+ },
+ "31.note.387733570285ae47": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "31.reflection.439c5493a65442ce": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "31.vocab1.-6ec3a19993e1071f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "31.vocab2.2ef9e1ca0bc9e6f7": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "31.vocab6.-18d959301c47ab2b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "32.theme.736ed391a220cf8f": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "32.note.4946b35f22aa6dc3": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "32.reflection.6ce5e4ae9f18dfd9": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "32.action.-1abba272957ea173": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "32.vocab2.-70441c2323cb4830": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "32.vocab3.67f0d5a1023775dd": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "32.vocab4.-21d9e5ea74336677": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "33.theme.-572454bf60cd9415": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "33.note.-250f8e160b4baab0": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "33.reflection.-7851634cde506324": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "33.action.-61e6fcc34e6901cb": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "33.similar.1178026e0fa56790": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "33.vocab2.-63d23cc195d6f521": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "33.vocab3.-25746f56499607d4": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "34.theme.-6d8b4cbce15ebc26": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "34.note.3c2b9a27fcb96ad1": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "34.reflection.1177b6d7c040734d": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "34.action.-5e137d6c52d2c942": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "34.vocab3.-228e9568decca2fc": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "34.vocab4.-6f861e4d1ec17dd5": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "35.theme.-26cae5b8c2b6ad15": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "35.note.5dcb44ff852cc871": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "35.reflection.00cb7c5edd7f0540": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "35.prayer.-4ab5c6b5b8f6ea2b": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "35.vocab2.-62b464324a5c4e7c": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "35.vocab3.-5b9f6b085437ce49": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "36.theme.-574a25655a1647ea": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "36.note.-3654ed9ee4d22240": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "36.reflection.086f3e684bfcb85f": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "36.action.2bc7b1dbf92bad62": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "36.similar.-69e44f1eafa6c9c2": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "36.vocab3.1459e77ce4bc0883": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "36.vocab4.330d9ff7c302ab58": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "37.theme.0-b75114e9c8dd5d": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "37.note.55cc279a34e1f564": {
+  "verdict": "supported",
+  "id": "T15"
+ },
+ "37.reflection.-14dafe279795e465": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "37.vocab1.-477369f3e270f24f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "37.vocab3.3bf3742b01bae412": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "37.vocab4.-212b300d4b337d0e": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "38.theme.02388467cdf57c1f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "38.note.0206e52ea78c9b16": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "38.reflection.180889a28e4f7801": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "38.prayer.166a770f3eb55050": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "38.vocab0.-3250350c70354508": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "38.vocab2.-6d4712b0ad252697": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "38.vocab7.-6b48f74adb82ef49": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "39.theme.-5ae85049796b5100": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "English \"humble fluid\" is softer than Arabic \"ماء حقير\" and M1; T4 is stronger still. \"Humble\" can also read as praise. Fix EN: \"a lowly, contemptible fluid\"."
+ },
+ "39.note.0662699a13759a40": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "39.reflection.-7c10742d12a7effa": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "39.action.43446f8ee32ea2b3": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "39.similar.5859e9557b20c99a": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "39.vocab0.37062c4c62cf6cd5": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "39.vocab2.0f3eb3dbcecf6735": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "40.theme.2e0905aeb725e896": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "40.note.-312c82c6b252276": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "40.reflection.-788671716184f449": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "40.action.4eed3e0d2c113f6c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "40.similar.6fda66a9c24ba7fd": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "40.vocab1.-1d230fec8642f3d6": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "40.vocab3.4e938e078ef5a707": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "40.vocab4.562e4cd9c40cb1cc": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "41.theme.3d4bcc385e458ae3": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "41.note.21187ef508d0ed80": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "41.reflection.-3fef065b9e031494": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "41.prayer.580f40414ff0d97b": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "41.similar.-466fdbdfa86cc009": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "41.vocab2.5522636cffb4d0ab": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "41.vocab3.-223a0ec14a48761e": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "41.vocab7.76523f871e9c7d54": {
+  "verdict": "partly",
+  "id": "K1",
+  "why": "The languages differ: English starts with \"outrun\", Arabic says only \"بمغلوبين أو عاجزين\" (overpowered or incapable), so the basic sense of the word (سبق) is missing in Arabic. \"Outrun\" is also not in M1 or K1; it is in N1. Fix: EN \"outrun, overpowered\"; AR \"بمسبوقين: لا يسبقنا أحد\" must not include the negation, so use \"بمسبوقين: يسبقهم غيرهم أو يغلبهم\"; cite N1 and M1."
+ },
+ "42.theme.6edcf811275a08ef": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "42.note.-4a5655eba654dbf2": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "42.reflection.07cf0f2045c5055e": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "42.action.-78722f6a5bcce33c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "42.vocab0.-62f389bc916742f4": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "42.vocab1.-7c292425cc21a75c": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "42.vocab2.00e7f18b107cd0f6": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "42.vocab4.-26d07f7cc2238f0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "43.theme.3b41cd09b680ba85": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "43.note.46f428746194d7d0": {
+  "verdict": "supported",
+  "id": "K5"
+ },
+ "43.reflection.-7c8ca606ebba166b": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "43.action.-2179e02a4e292ad3": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "43.vocab3.-69327c4b73fa178b": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "43.vocab4.3c6fe6e6447d7eab": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "43.vocab7.5561a4e4ddc1c704": {
+  "verdict": "supported",
+  "id": "K5"
+ },
+ "43.vocab8.-1a710ca0fa63f3b2": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "44.theme.-7331298a96c31705": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "44.note.0669c808837524c8": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "44.reflection.0fb98469ece925e1": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "44.prayer.-472b241299c53f9e": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "44.vocab0.-51582bb6de187436": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "44.vocab2.-ee4dbcfe5bf3ca8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "44.vocab3.2847d33e91c0e7ab": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "21.note.-6e36df8e57aaa83": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "23.vocab3.-351507331962758f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "27.prayer.-5002ceed46c32483": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "29.vocab2.7b623e2b6ac61f0e": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "31.theme.55f86a1276374fa6": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "39.theme.7a6337e60515efb3": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "41.vocab7.-254577198ea4f4fd": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "38.note.-639924de499bb39c": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "40.similar.-30954bff0d6047b2": {
+  "verdict": "supported",
+  "id": "K3"
+ }
+}

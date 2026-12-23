@@ -1,0 +1,893 @@
+{
+ "1": {
+  "theme": {
+   "en": "One of the idolaters mockingly called down punishment on himself and his people. That punishment will come on the Day of Judgement.",
+   "ar": "دعا واحد من المشركين على نفسه وقومه بالعذاب ساخرا، وهذا العذاب واقع يوم القيامة.",
+   "src": [
+    "M1",
+    "E2"
+   ]
+  },
+  "note": {
+   "en": "One explanation of the opening word is that someone called for the punishment. Another is that someone asked about it and on whom it would fall.",
+   "ar": "مما قيل في الفعل الأول إن داعيا دعا بالعذاب، وقيل إن سائلا سأل عنه وعلى من ينزل.",
+   "src": [
+    "B5",
+    "S3"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir compares it to another verse about their asking for the punishment to be hurried: {{ayah:22:47:0-5}}.",
+   "ar": "يشبهها ابن كثير بآية أخرى في استعجالهم العذاب: {{ayah:22:47:0-5}}.",
+   "src": [
+    "K2"
+   ]
+  },
+  "reflection": {
+   "en": "When something serious is turned into a joke, what helps you keep listening?",
+   "ar": "حين يتحول أمر جاد إلى مزاح، ما الذي يعينك على مواصلة الإصغاء؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "a punishment",
+    "ar": "عذاب: عقوبة، والمراد هنا عذاب الله",
+    "src": [
+     "M1",
+     "T3"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "happening, coming down without doubt",
+    "ar": "واقع: نازل لا محالة",
+    "src": [
+     "B5",
+     "K2"
+    ]
+   }
+  ]
+ },
+ "2": {
+  "theme": {
+   "en": "This punishment is for those who disbelieve in Allah, and there is no one who can turn it away from them.",
+   "ar": "هذا العذاب للكافرين بالله، ولا أحد يستطيع أن يرده عنهم.",
+   "src": [
+    "M1",
+    "T3"
+   ]
+  },
+  "note": {
+   "en": "Al-Hasan and Qatadah said that people in Makkah, warned of a punishment, told one another to ask Muhammad who it was for. This came as the answer.",
+   "ar": "قال الحسن وقتادة إن أهل مكة لما خوفوا بالعذاب قال بعضهم لبعض: سلوا محمدا لمن هو؟ فنزل الجواب.",
+   "src": [
+    "B1",
+    "B2"
+   ]
+  },
+  "reflection": {
+   "en": "Which question about faith would you like to ask in order to learn?",
+   "ar": "أي سؤال عن الإيمان تود أن تسأله لتتعلم؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Take one question about your religion to a person of knowledge you trust.",
+   "ar": "اعرض سؤالا واحدا عن دينك على من تثق بعلمه.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "for the disbelievers",
+    "ar": "للكافرين: لمن كفر بالله",
+    "src": [
+     "M1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "one who averts or holds back",
+    "ar": "دافع: مانع يرد الشيء",
+    "src": [
+     "B3",
+     "T3"
+    ]
+   }
+  ]
+ },
+ "3": {
+  "theme": {
+   "en": "The punishment they rushed is from Allah, the Lord of highness and ranks, of favours and blessings.",
+   "ar": "العذاب الذي استعجلوه هو من الله صاحب العلو والدرجات والفضل والنعم.",
+   "src": [
+    "M1",
+    "S2"
+   ]
+  },
+  "note": {
+   "en": "The last word is explained in several ways: the heavens, because the angels ascend through them, or ranks, or favours and blessings.",
+   "ar": "في معنى الكلمة الأخيرة أقوال: السماوات لأن الملائكة تصعد فيها، أو الدرجات، أو الفواضل والنعم.",
+   "src": [
+    "B1",
+    "B2",
+    "B3"
+   ]
+  },
+  "reflection": {
+   "en": "Highness and generosity are named together here. Which of the two do you think of first when you call on Allah?",
+   "ar": "اجتمع هنا العلو والفضل، فأيهما يسبق إلى قلبك حين تدعو الله؟",
+   "from": "theme"
+  },
+  "prayer": {
+   "en": "As you say \"Allahu akbar\", let His highness and His favours come to mind together.",
+   "ar": "حين تقول \"الله أكبر\"، استحضر علوه وفضله معا.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "possessor of",
+    "ar": "ذي: صاحب",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "ways of ascent, explained here as the heavens, ranks or favours",
+    "ar": "المعارج: المصاعد، وفسرت هنا بالسماوات أو الدرجات أو النعم",
+    "src": [
+     "B1",
+     "B2",
+     "T2"
+    ]
+   }
+  ]
+ },
+ "4": {
+  "theme": {
+   "en": "The angels and the Spirit, explained as Jibril or as the souls of people, ascend to Allah in a day that measures fifty thousand years. One explanation is that this is the Day of Judgement.",
+   "ar": "تصعد الملائكة والروح إلى الله في يوم مقداره 50 ألف سنة. وفسر الروح بجبريل أو بأرواح الناس، ومما قيل في هذا اليوم إنه يوم القيامة.",
+   "src": [
+    "M1",
+    "T2",
+    "S1",
+    "K3"
+   ]
+  },
+  "note": {
+   "en": "Another explanation is that it describes a distance. The angels cross it in a day, while others would need fifty thousand years.",
+   "ar": "ومما قيل إنه وصف لمسافة تقطعها الملائكة في يوم، ولو قطعها غيرهم لاحتاج إلى 50 ألف سنة.",
+   "src": [
+    "S2",
+    "B1"
+   ]
+  },
+  "reflection": {
+   "en": "How does your own busy day look beside a measure as vast as this?",
+   "ar": "كيف يبدو يومك المزدحم أمام مقدار بهذه السعة؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "ascends, goes up",
+    "ar": "تعرج: تصعد",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "the Spirit, said to be Jibril, and also said to be human souls",
+    "ar": "الروح: قيل هو جبريل، وقيل أرواح الناس",
+    "src": [
+     "B1",
+     "T2",
+     "S1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "its measure",
+    "ar": "مقداره: قدره ومدته",
+    "src": [
+     "M1",
+     "T4"
+    ]
+   }
+  ]
+ },
+ "5": {
+  "theme": {
+   "en": "The Messenger is told to be patient with their mockery and harm, without panic and without complaining to anyone but Allah.",
+   "ar": "أمر الرسول بالصبر على استهزائهم وأذاهم، صبرا لا جزع فيه ولا شكوى لغير الله.",
+   "src": [
+    "N1",
+    "T4"
+   ]
+  },
+  "note": {
+   "en": "This patience does not mean stopping. He is to keep calling people to Allah without weariness, even when they do not respond.",
+   "ar": "ليس هذا الصبر توقفا، بل أن يستمر في دعوة الناس إلى الله دون ملل، وإن لم يستجيبوا.",
+   "src": [
+    "S1",
+    "T4"
+   ]
+  },
+  "reflection": {
+   "en": "Which good work of yours needs patience rather than quick results?",
+   "ar": "أي عمل طيب تقوم به يحتاج إلى الصبر أكثر من النتائج السريعة؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Tell Allah about one thing that weighs on you, in your own words.",
+   "ar": "حدث الله بكلماتك عن أمر واحد يثقل عليك.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "so be patient",
+    "ar": "فاصبر: تحمل بلا جزع",
+    "src": [
+     "M1",
+     "T4"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "beautiful, here free of panic",
+    "ar": "جميلا: حسنا، والمراد هنا بلا جزع",
+    "src": [
+     "M1",
+     "T3"
+    ]
+   }
+  ]
+ },
+ "6": {
+  "theme": {
+   "en": "The disbelievers think this punishment is far away, meaning that it could never happen.",
+   "ar": "يرى الكافرون هذا العذاب بعيدا، أي مستحيل الوقوع.",
+   "src": [
+    "M1",
+    "K2"
+   ]
+  },
+  "note": {
+   "en": "They saw it this way because they did not believe in it. They denied being raised after death, and denied reward and punishment.",
+   "ar": "رأوه كذلك لأنهم لم يصدقوا به، وأنكروا البعث بعد الموت والثواب والعقاب.",
+   "src": [
+    "T3",
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "What helps you keep in mind something true that you cannot yet see?",
+   "ar": "ما الذي يعينك على أن تتذكر حقا لا تراه بعد؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "they see it, they think it to be",
+    "ar": "يرونه: يظنونه ويعتقدونه",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "far, here impossible to them",
+    "ar": "بعيدا: غير قريب، والمراد أنه عندهم لا يقع",
+    "src": [
+     "K2",
+     "T4"
+    ]
+   }
+  ]
+ },
+ "7": {
+  "theme": {
+   "en": "Allah sees it as near, and it will certainly happen. Whatever is on its way is near.",
+   "ar": "الله يراه قريبا وواقعا لا محالة، فكل ما هو آت قريب.",
+   "src": [
+    "M1",
+    "T1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir explains it through the believers: they hold that it is near, even though only Allah knows its time.",
+   "ar": "فسرها ابن كثير بالمؤمنين، فهم يعتقدون أنه قريب وإن كان وقته لا يعلمه إلا الله.",
+   "src": [
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "If everything that is coming counts as near, what would you like to begin now?",
+   "ar": "إذا كان كل آت قريبا، فما الذي تحب أن تبدأ به من الآن؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Choose one good deed you had planned for later, and start it.",
+   "ar": "اختر عملا صالحا كنت تنوي فعله لاحقا، وابدأ به.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "and We see it, this punishment",
+    "ar": "ونراه: ونرى هذا العذاب",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 1,
+    "en": "near, surely coming",
+    "ar": "قريبا: غير بعيد، آتيا لا محالة",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "8": {
+  "theme": {
+   "en": "On that Day the sky will be like melted metal. It is also explained as being like the dregs of oil.",
+   "ar": "في ذلك اليوم تكون السماء كالمعدن المذاب، وقيل أيضا كعكر الزيت.",
+   "src": [
+    "M1",
+    "B1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di says the sky comes to this because it splits apart, and because the terror of that Day reaches its limit in it.",
+   "ar": "يقول السعدي إن السماء تصير إلى ذلك من تشققها ومن بلوغ الهول منها كل مبلغ.",
+   "src": [
+    "S2"
+   ]
+  },
+  "reflection": {
+   "en": "The sky seems so settled above us. What does it stir in you to hear that it will change?",
+   "ar": "تبدو السماء ثابتة فوقنا، فماذا يحرك فيك أن تسمع أنها ستتغير؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "the sky",
+    "ar": "السماء: ما نراه فوقنا",
+    "src": [
+     "N1",
+     "T2"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "like something melted, or like oil dregs",
+    "ar": "كالمهل: كالشيء المذاب، أو كعكر الزيت",
+    "src": [
+     "M1",
+     "B1",
+     "T2"
+    ]
+   }
+  ]
+ },
+ "9": {
+  "theme": {
+   "en": "The mountains will become as light as wool, dyed and fluffed out, that the wind has scattered.",
+   "ar": "تصير الجبال خفيفة كالصوف المصبوغ المنفوش الذي فرقته الريح.",
+   "src": [
+    "N1",
+    "M1"
+   ]
+  },
+  "note": {
+   "en": "Al-Hasan described stages: the mountains first become loose sand, then fluffed wool, then scattered dust.",
+   "ar": "ذكر الحسن مراحل لذلك: تصير الجبال أولا رملا منهالا، ثم صوفا منفوشا، ثم غبارا متفرقا.",
+   "src": [
+    "B4",
+    "S1"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir compares it to a verse in Surah Al-Qari'ah: {{ayah:101:5:0-3}}.",
+   "ar": "يشبهها ابن كثير بآية في سورة القارعة: {{ayah:101:5:0-3}}.",
+   "src": [
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "What seems as solid as a mountain in your life, and what do you hope will outlast it?",
+   "ar": "ما الذي يبدو في حياتك راسخا كالجبل، وما الذي ترجو أن يبقى بعده؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "the mountains",
+    "ar": "الجبال: جمع جبل",
+    "src": [
+     "T2",
+     "M1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "like wool, dyed or fluffed out",
+    "ar": "كالعهن: كالصوف، وقيل المصبوغ أو المنفوش",
+    "src": [
+     "B1",
+     "K1",
+     "T2"
+    ]
+   }
+  ]
+ },
+ "10": {
+  "theme": {
+   "en": "No relative will ask another how he is, because each one is taken up with himself.",
+   "ar": "لا يسأل قريب قريبه عن حاله، لأن كل واحد مشغول بنفسه.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di asks: if such huge, mighty bodies are shaken, how will it be for a weak servant weighed down by sins?",
+   "ar": "يتساءل السعدي: إذا اضطربت هذه الأجرام الكبيرة الشديدة، فكيف بحال العبد الضعيف الذي أثقلته الذنوب؟",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir recalls a verse where a burdened soul calls for help and even a relative carries nothing for it: {{ayah:35:18:5-17}}.",
+   "ar": "يستشهد ابن كثير بآية عن نفس مثقلة تطلب من يحمل عنها فلا يحمل عنها حتى القريب: {{ayah:35:18:5-17}}.",
+   "src": [
+    "K3"
+   ]
+  },
+  "reflection": {
+   "en": "Whose question \"how are you?\" means the most to you?",
+   "ar": "ممن يعني لك سؤال \"كيف حالك؟\" أكثر من غيره؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Ask a relative how they are, and listen to the whole answer.",
+   "ar": "اسأل قريبا لك عن حاله، واستمع إلى جوابه كاملا.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "asks",
+    "ar": "يسأل: يستفسر عن الحال",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "a close relative",
+    "ar": "حميم: قريب",
+    "src": [
+     "S1",
+     "B2",
+     "K1"
+    ]
+   }
+  ]
+ },
+ "11": {
+  "theme": {
+   "en": "Relatives will see one another clearly. The guilty one, the disbeliever, will wish he could ransom himself from that Day's punishment with his own children.",
+   "ar": "يرى الأقارب بعضهم بعضا بوضوح، ويتمنى المجرم، وهو الكافر، لو يفدي نفسه من عذاب ذلك اليوم بأولاده.",
+   "src": [
+    "M1",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "There are different views on who sees whom: relatives recognising each other, believers seeing disbelievers, or followers seeing those they followed into disbelief.",
+   "ar": "اختلف في من يرى من: أهم الأقارب يعرف بعضهم بعضا، أم المؤمنون يرون الكفار، أم الأتباع يرون من تبعوهم على الكفر.",
+   "src": [
+    "T2",
+    "T5",
+    "T7"
+   ]
+  },
+  "reflection": {
+   "en": "What good can you do for your children, or for the young people near you, while you are together?",
+   "ar": "ما الخير الذي يمكنك أن تقدمه لأولادك أو للصغار من حولك ما دمتم معا؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Give a child in your family a few minutes of your full attention.",
+   "ar": "امنح طفلا في عائلتك دقائق من انتباهك الكامل.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "they are made to see them",
+    "ar": "يبصرونهم: يجعلون يرونهم",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "the guilty one, here the disbeliever",
+    "ar": "المجرم: المذنب، والمراد هنا الكافر",
+    "src": [
+     "S2",
+     "N2",
+     "B4"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "ransom himself, give something in his place",
+    "ar": "يفتدي: يقدم فداء عن نفسه",
+    "src": [
+     "N2",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "12": {
+  "theme": {
+   "en": "He would also wish to give his wife and his brother as a ransom for himself.",
+   "ar": "ويتمنى كذلك لو يقدم زوجته وأخاه فداء عن نفسه.",
+   "src": [
+    "M1",
+    "T1"
+   ]
+  },
+  "note": {
+   "en": "People will see and recognise one another, but no one will be able to help anyone.",
+   "ar": "يرى الناس بعضهم بعضا ويتعارفون، لكن لا يستطيع أحد أن ينفع أحدا.",
+   "src": [
+    "N1"
+   ]
+  },
+  "similar": {
+   "en": "A report from Ibn Abbas says they will know one another, then flee from each other, and it recalls this verse: {{ayah:80:37:0-5}}.",
+   "ar": "روي عن ابن عباس أنهم يتعارفون ثم يفر بعضهم من بعض، واستشهد بهذه الآية: {{ayah:80:37:0-5}}.",
+   "src": [
+    "K2"
+   ]
+  },
+  "reflection": {
+   "en": "How do you and your family help one another towards good?",
+   "ar": "كيف تتعاون أنت وأهلك على الخير؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Do one helpful thing for your husband, wife, brother or sister without being asked.",
+   "ar": "قدم لزوجك أو لأخيك أو أختك عونا واحدا دون أن يطلب منك.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "and his wife",
+    "ar": "وصاحبته: زوجته",
+    "src": [
+     "S1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "13": {
+  "theme": {
+   "en": "He would offer his closest kin as well, those who stood with him in hardship and used to help one another in this world.",
+   "ar": "ويود لو يقدم أقرب عشيرته، الذين وقفوا معه في الشدائد واعتادوا في الدنيا أن يعين بعضهم بعضا.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "The word for kin is explained as the clan he branched from, as his tribe, or as his nearest relatives.",
+   "ar": "فسرت الفصيلة بالعشيرة التي تفرع منها، أو بالقبيلة، أو بأقرب الأقرباء.",
+   "src": [
+    "B1",
+    "B2",
+    "B3"
+   ]
+  },
+  "reflection": {
+   "en": "Who stood by you in a hard time, and what did it mean to you?",
+   "ar": "من وقف معك في وقت صعب، وماذا عنى لك ذلك؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Thank a relative who once stood by you.",
+   "ar": "اشكر قريبا وقف إلى جانبك يوما.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "and his clan, his near kin",
+    "ar": "وفصيلته: عشيرته وأقرباؤه",
+    "src": [
+     "B1",
+     "B3",
+     "T1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "takes him in, gives him shelter",
+    "ar": "تؤويه: تضمه إليها",
+    "src": [
+     "B3",
+     "T1"
+    ]
+   }
+  ]
+ },
+ "14": {
+  "theme": {
+   "en": "He would give everyone on earth if that could save him from the punishment. But even that would not help him.",
+   "ar": "ويود لو يقدم أهل الأرض كلهم لينجو من العذاب، لكن ذلك لن ينفعه.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "Al-Tabari notes the order: children, then wife, then brother. The disbeliever would give up the people dearest and nearest to him, so great is his distress.",
+   "ar": "يلفت الطبري إلى الترتيب: البنون ثم الزوجة ثم الأخ، فالكافر من شدة ما ينزل به يفتدي بأحب الناس وأقربهم إليه.",
+   "src": [
+    "T2"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir compares these verses to one about a day when no parent can stand in for a child: {{ayah:31:33:5-10}}.",
+   "ar": "يشبه ابن كثير هذه الآيات بآية عن يوم لا يغني فيه والد عن ولده: {{ayah:31:33:5-10}}.",
+   "src": [
+    "K3"
+   ]
+  },
+  "reflection": {
+   "en": "Who are the people dearest to you, and what do you ask Allah for them?",
+   "ar": "من أحب الناس إليك، وماذا تسأل الله لهم؟",
+   "from": "note"
+  },
+  "prayer": {
+   "en": "In sujud, ask Allah to save you and the people you love on that Day.",
+   "ar": "اسأل الله في سجودك النجاة في ذلك اليوم لك ولمن تحب.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "all together",
+    "ar": "جميعا: كلهم",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "saves him",
+    "ar": "ينجيه: ينقذه",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "15": {
+  "theme": {
+   "en": "No, it will not be as the guilty one wishes. No ransom is accepted from him, and ahead is a Fire that blazes.",
+   "ar": "لا، ليس الأمر كما يتمنى المجرم، فلا يقبل منه فداء، وأمامه نار تلتهب.",
+   "src": [
+    "M1",
+    "K1"
+   ]
+  },
+  "note": {
+   "en": "\"Laza\" is one of the names of Hell. It is also said to be its second level, called this because it flames.",
+   "ar": "\"لظى\" اسم من أسماء جهنم، وقيل هي الدركة الثانية منها، سميت بذلك لأنها تتلهب.",
+   "src": [
+    "T4",
+    "B2"
+   ]
+  },
+  "reflection": {
+   "en": "A ransom will not be accepted then. What good is within your reach now?",
+   "ar": "لا يقبل الفداء يومئذ، فما الخير الذي في متناول يدك الآن؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "no, it is not so",
+    "ar": "كلا: ليس الأمر كذلك",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "Laza, a name of Hell, a blazing fire",
+    "ar": "لظى: من أسماء جهنم، نار تتلهب",
+    "src": [
+     "T4",
+     "M1",
+     "B2"
+    ]
+   }
+  ]
+ },
+ "16": {
+  "theme": {
+   "en": "Its fierce heat strips away the skin of the head and the body's outer parts.",
+   "ar": "من شدة حرها واشتعالها تنزع جلدة الرأس وسائر أطراف البدن.",
+   "src": [
+    "M1",
+    "T2"
+   ]
+  },
+  "note": {
+   "en": "The last word is used for parts of the body where a wound is not fatal. It is explained here as the hands, feet and limbs, or the skin of the head.",
+   "ar": "تطلق الكلمة الأخيرة على ما ليس مقتلا من البدن، وفسرت هنا باليدين والرجلين وسائر الأطراف، أو بجلد الرأس.",
+   "src": [
+    "T3",
+    "B1",
+    "B2"
+   ]
+  },
+  "reflection": {
+   "en": "Verses like this are hard to read. What reminds you of Allah's mercy when you read them?",
+   "ar": "مثل هذه الآيات صعبة على القلب، فما الذي يذكرك برحمة الله حين تقرؤها؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "stripping away with force",
+    "ar": "نزاعة: تقلع بشدة",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 1,
+    "en": "the limbs, or the skin of the head",
+    "ar": "للشوى: للأطراف، أو لجلدة الرأس",
+    "src": [
+     "T3",
+     "B1",
+     "K1"
+    ]
+   }
+  ]
+ },
+ "17": {
+  "theme": {
+   "en": "The Fire calls to whoever turned his back on obeying Allah in this world and turned away from believing in His Book and messengers.",
+   "ar": "تنادي النار من أعرض في الدنيا عن طاعة الله، وانصرف عن الإيمان بكتابه ورسله.",
+   "src": [
+    "M1",
+    "T2"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir explains the two words through heart and body: he denied with his heart, and left off acting with his limbs.",
+   "ar": "يفسر ابن كثير الكلمتين بالقلب والجوارح: كذب بقلبه، وترك العمل بجوارحه.",
+   "src": [
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "Where do your heart and your actions agree most easily?",
+   "ar": "أين يتفق قلبك وعملك بأيسر ما يكون؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Choose one truth you hold in your heart, and do one thing that shows it.",
+   "ar": "اختر حقا تؤمن به في قلبك، واعمل عملا واحدا يدل عليه.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "it calls",
+    "ar": "تدعو: تنادي",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "turned his back",
+    "ar": "أدبر: ولى ظهره وأعرض",
+    "src": [
+     "T2",
+     "M1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "and turned away",
+    "ar": "وتولى: انصرف",
+    "src": [
+     "T2",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "18": {
+  "theme": {
+   "en": "He gathered wealth, stored it away and did not give what Allah had made due from it.",
+   "ar": "جمع المال وخزنه، ولم يؤد ما أوجب الله عليه فيه.",
+   "src": [
+    "M1",
+    "T2"
+   ]
+  },
+  "note": {
+   "en": "The last word pictures a container: the money is put inside and kept there. What was held back includes zakat and the spending required of him.",
+   "ar": "في الكلمة الأخيرة صورة وعاء يوضع فيه المال ويمسك، ومما منعه الزكاة وما يجب عليه من النفقات.",
+   "src": [
+    "B1",
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "What would you love your money to do for someone else?",
+   "ar": "ما الذي تحب أن يصنعه مالك لغيرك؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Take one useful thing out of storage and give it to someone who can use it.",
+   "ar": "أخرج شيئا نافعا مما تخزنه، وأعطه لمن ينتفع به.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "and he gathered, here wealth",
+    "ar": "وجمع: ضم الشيء بعضه إلى بعض، والمراد المال",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 1,
+    "en": "then put it in a container, stored it away",
+    "ar": "فأوعى: جعله في وعاء وأمسكه",
+    "src": [
+     "T2",
+     "B1"
+    ]
+   }
+  ]
+ }
+}

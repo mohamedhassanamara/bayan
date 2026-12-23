@@ -1,0 +1,1354 @@
+{
+ "19": {
+  "theme": {
+   "en": "The human being was created quick to panic and very grasping, with strong greed and little patience.",
+   "ar": "خلق الإنسان سريع الجزع شديد الحرص قليل الصبر.",
+   "src": [
+    "N1",
+    "B7"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di reads this as a description of human nature itself. Al-Tabari says that the human being meant here is the disbeliever.",
+   "ar": "يرى السعدي أن هذا وصف لطبيعة الإنسان من حيث هو، ويقول الطبري إن المراد هنا الإنسان الكافر.",
+   "src": [
+    "S1",
+    "T1"
+   ]
+  },
+  "reflection": {
+   "en": "What calms you when worry and wanting pull at you together?",
+   "ar": "ما الذي يهدئك حين يجتمع عليك القلق والرغبة في المزيد؟",
+   "from": "theme"
+  },
+  "prayer": {
+   "en": "Ask Allah for a patient heart that is content with what He gives.",
+   "ar": "اسأل الله قلبا صابرا يرضى بما يعطيه.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "was created",
+    "ar": "خلق: أوجده الله",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "anxious and greedy, with little patience",
+    "ar": "هلوعا: شديد الجزع والحرص",
+    "src": [
+     "T2",
+     "B7"
+    ]
+   }
+  ]
+ },
+ "20": {
+  "theme": {
+   "en": "When harm touches him, such as illness, poverty or the loss of something he loves, he panics and shows little patience.",
+   "ar": "إذا أصابه ضر من مرض أو فقر أو فقد شيء يحبه، جزع وقل صبره.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir describes the state: the heart comes loose from sheer dread, and the person despairs that any good will come afterwards.",
+   "ar": "يصف ابن كثير هذه الحال: ينخلع القلب من شدة الرعب، وييأس صاحبه من أن يأتيه خير بعد ذلك.",
+   "src": [
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "When did something good reach you after a hard time?",
+   "ar": "متى جاءك خير بعد وقت صعب؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Check on someone who is ill or short of money, and offer one practical thing.",
+   "ar": "تفقد مريضا أو من ضاقت به الحال، واعرض عليه عونا عمليا واحدا.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "touched him",
+    "ar": "مسه: أصابه",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "harm, hardship",
+    "ar": "الشر: الضر والمكروه",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "panicking, with little patience",
+    "ar": "جزوعا: كثير الجزع قليل الصبر",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   }
+  ]
+ },
+ "21": {
+  "theme": {
+   "en": "When good such as plenty and wealth comes to him, he holds it back from others and withholds what is due to Allah from it.",
+   "ar": "وإذا أصابه خير من سعة وغنى، بخل به على غيره ومنع حق الله فيه.",
+   "src": [
+    "M1",
+    "K1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kaysan said that Allah created people loving what pleases them and fleeing what they dislike, then made it their worship to spend what they love and be patient with what they dislike.",
+   "ar": "قال ابن كيسان إن الله خلق الإنسان يحب ما يسره ويهرب مما يكره، ثم تعبده بإنفاق ما يحب والصبر على ما يكره.",
+   "src": [
+    "B2"
+   ]
+  },
+  "reflection": {
+   "en": "What do you love that you would also enjoy sharing?",
+   "ar": "ما الشيء الذي تحبه ويسعدك أيضا أن تشاركه؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Share a little of something you like, not only what you can spare.",
+   "ar": "شارك غيرك قليلا مما تحبه، لا مما زاد عن حاجتك فقط.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "good, here wealth and blessing",
+    "ar": "الخير: ما ينفع، والمراد هنا المال والنعمة",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "withholding, very unwilling to give",
+    "ar": "منوعا: كثير المنع بخيلا",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   }
+  ]
+ },
+ "22": {
+  "theme": {
+   "en": "Those who pray are the exception. They are safe from these traits: they give thanks and spend when good comes, and are patient when harm comes.",
+   "ar": "يستثنى المصلون، فهم سالمون من هذه الصفات: يشكرون وينفقون إذا أصابهم الخير، ويصبرون إذا أصابهم الشر.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir says they are the ones Allah protected, guided to good and gave the means to reach it.",
+   "ar": "يقول ابن كثير إنهم من عصمهم الله ووفقهم وهداهم إلى الخير ويسر لهم أسبابه.",
+   "src": [
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "How does prayer change the way you meet a difficult day?",
+   "ar": "كيف تغير الصلاة طريقتك في استقبال يوم صعب؟",
+   "from": "theme"
+  },
+  "prayer": {
+   "en": "Ask Allah to guide you to good and make the way to it easy.",
+   "ar": "اسأل الله أن يهديك إلى الخير وييسر لك أسبابه.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "except",
+    "ar": "إلا: أداة استثناء",
+    "src": [
+     "K1"
+    ]
+   },
+   {
+    "w": 1,
+    "en": "those who pray",
+    "ar": "المصلين: الذين يؤدون الصلاة",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   }
+  ]
+ },
+ "23": {
+  "theme": {
+   "en": "They keep up their prayers, each in its time, and nothing distracts them from it.",
+   "ar": "يواظبون على صلاتهم في أوقاتها، ولا يشغلهم عنها شيء.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "One explanation is that they guard its times and duties. Another is that \"constant\" here means stillness and humility, as in the Arabic phrase for still water.",
+   "ar": "مما قيل إنهم يحافظون على أوقاتها وواجباتها، وقيل إن الدوام هنا السكون والخشوع، ومنه وصف الماء الساكن بالدائم.",
+   "src": [
+    "K1",
+    "K2"
+   ]
+  },
+  "similar": {
+   "en": "For the meaning of stillness, Ibn Kathir recalls a verse about humility in prayer: {{ayah:23:2:0-4}}.",
+   "ar": "وفي معنى السكون يستشهد ابن كثير بآية عن الخشوع في الصلاة: {{ayah:23:2:0-4}}.",
+   "src": [
+    "K2"
+   ]
+  },
+  "reflection": {
+   "en": "Which prayer fits most naturally into your day, and what makes it so?",
+   "ar": "أي صلاة تجد مكانها في يومك بسهولة، وما الذي يجعلها كذلك؟",
+   "from": "theme"
+  },
+  "prayer": {
+   "en": "Let your body settle in ruku' and sujud before you move on.",
+   "ar": "دع جسدك يسكن في الركوع والسجود قبل أن تنتقل.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "their prayer",
+    "ar": "صلاتهم: الصلاة التي يؤدونها",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "constant, keeping it up",
+    "ar": "دائمون: مداومون مواظبون",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "24": {
+  "theme": {
+   "en": "In their wealth there is a set share, an obligation, for people in need.",
+   "ar": "في أموالهم نصيب محدد مفروض لأصحاب الحاجة.",
+   "src": [
+    "M1",
+    "K1"
+   ]
+  },
+  "note": {
+   "en": "Some said this share is zakat. Others said it is a right besides it, such as helping relatives, hosting a guest or supporting someone deprived.",
+   "ar": "قال بعضهم إن هذا الحق هو الزكاة، وقال آخرون إنه حق سواها، كصلة الرحم وإكرام الضيف وإعانة المحروم.",
+   "src": [
+    "T2",
+    "T6",
+    "T8"
+   ]
+  },
+  "reflection": {
+   "en": "What changes when giving has a fixed place in a budget?",
+   "ar": "ما الذي يتغير حين يكون للعطاء مكان ثابت في الميزانية؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Decide on a small fixed amount to give this month, and set it aside first.",
+   "ar": "حدد مبلغا صغيرا ثابتا تعطيه هذا الشهر، وضعه جانبا أولا.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "their wealth",
+    "ar": "أموالهم: ما يملكونه من مال",
+    "src": [
+     "N1",
+     "K1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "a right, a due share",
+    "ar": "حق: نصيب واجب",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "known, here a set amount",
+    "ar": "معلوم: معروف، والمراد محدد المقدار",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   }
+  ]
+ },
+ "25": {
+  "theme": {
+   "en": "They give it to the one who asks, and to the one who has been deprived and does not ask.",
+   "ar": "يعطونه لمن يسألهم، ولمن حرم الرزق وهو لا يسأل.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "One explanation of the deprived is a poor person who does not ask, so no one notices him. Another is someone whose fruit and crops were struck.",
+   "ar": "مما قيل في المحروم إنه المسكين الذي لا يسأل فلا ينتبه إليه أحد، وقيل هو من أصيب ثمره وزرعه.",
+   "src": [
+    "S1",
+    "T1"
+   ]
+  },
+  "reflection": {
+   "en": "How might you come to notice a need that nobody mentions?",
+   "ar": "كيف يمكنك أن تنتبه إلى حاجة لا يذكرها أحد؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Offer help quietly to someone, before they have to ask.",
+   "ar": "اعرض المساعدة على أحدهم بهدوء قبل أن يضطر إلى طلبها.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "for the one who asks",
+    "ar": "للسائل: لمن يطلب العون",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 1,
+    "en": "and the one deprived",
+    "ar": "والمحروم: من منع الرزق",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "26": {
+  "theme": {
+   "en": "They believe in the Day of Judgement, when Allah repays each person as they deserve, and so they prepare for it.",
+   "ar": "يؤمنون بيوم القيامة الذي يجازي الله فيه كلا بما يستحقه، فيستعدون له.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "This certainty shows in what they do. Ibn Kathir says they act like someone who hopes for reward and fears punishment.",
+   "ar": "يظهر هذا اليقين في عملهم، ويقول ابن كثير إنهم يعملون عمل من يرجو الثواب ويخاف العقاب.",
+   "src": [
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "Which part of your day would you gladly present to Allah?",
+   "ar": "أي جزء من يومك يسرك أن تلقى الله به؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Do one ordinary task with care, hoping for Allah's reward.",
+   "ar": "أد عملا عاديا واحدا بإتقان، راجيا ثواب الله.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "they believe, affirm as true",
+    "ar": "يصدقون: يؤمنون ويوقنون",
+    "src": [
+     "S1",
+     "K1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "judgement, repayment",
+    "ar": "الدين: الحساب والجزاء",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   }
+  ]
+ },
+ "27": {
+  "theme": {
+   "en": "They fear the punishment of their Lord, even with the good deeds they have done.",
+   "ar": "يخافون عذاب ربهم مع ما قدموه من أعمال صالحة.",
+   "src": [
+    "M1",
+    "K1"
+   ]
+  },
+  "note": {
+   "en": "This fear shapes how they live. They do not neglect a duty or cross a limit, and they leave whatever would bring them near His punishment.",
+   "ar": "لهذا الخوف أثر في حياتهم، فلا يضيعون فرضا ولا يتعدون حدا، ويتركون ما يقربهم من عذابه.",
+   "src": [
+    "T2",
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "When has a wise fear protected you from something harmful?",
+   "ar": "متى حماك خوف حكيم من أمر يضرك؟",
+   "from": "note"
+  },
+  "prayer": {
+   "en": "After a good deed, ask Allah to accept it from you.",
+   "ar": "بعد عمل صالح تقوم به، اسأل الله أن يتقبله منك.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "punishment",
+    "ar": "عذاب: عقوبة",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "fearful, anxious",
+    "ar": "مشفقون: خائفون وجلون",
+    "src": [
+     "M1",
+     "S1",
+     "K1"
+    ]
+   }
+  ]
+ },
+ "28": {
+  "theme": {
+   "en": "No one who understands feels secure from their Lord's punishment, unless Allah Himself grants safety.",
+   "ar": "عذاب ربهم مخوف، لا يأمنه أحد ممن يعقل، إلا بأمان من الله تبارك وتعالى.",
+   "src": [
+    "K1",
+    "M1"
+   ]
+  },
+  "note": {
+   "en": "It is a punishment to be feared and guarded against. Al-Tabari adds that it may strike those who disobeyed Allah and opposed His command.",
+   "ar": "هو عذاب يخشى ويحذر، ويضيف الطبري أنه لا يؤمن أن ينال من عصى الله وخالف أمره.",
+   "src": [
+    "T1",
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "What does it mean to you that safety is something Allah gives?",
+   "ar": "ماذا يعني لك أن الأمان عطاء من الله؟",
+   "from": "theme"
+  },
+  "prayer": {
+   "en": "Ask Allah in your own words to grant you His safety.",
+   "ar": "اسأل الله بكلماتك أن يمنحك أمانه.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "not, other than",
+    "ar": "غير: أداة نفي",
+    "src": [
+     "N1",
+     "M1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "felt to be safe from",
+    "ar": "مأمون: لا يخاف منه",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   }
+  ]
+ },
+ "29": {
+  "theme": {
+   "en": "They guard their private parts, keeping them covered and away from shameful acts and all that is forbidden.",
+   "ar": "يحفظون فروجهم بسترها وإبعادها عن الفواحش وكل حرام.",
+   "src": [
+    "M1",
+    "K1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di says this guarding reaches further: they also leave the things that lead towards shameful acts.",
+   "ar": "يقول السعدي إن هذا الحفظ أوسع، فهم يتركون أيضا الوسائل التي تدعو إلى الفاحشة.",
+   "src": [
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "What surroundings make it easier for you to live with modesty?",
+   "ar": "أي بيئة تسهل عليك أن تعيش بعفة؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Make one small choice in what you watch or follow that supports your modesty.",
+   "ar": "اختر أمرا صغيرا واحدا فيما تشاهده أو تتابعه يعينك على العفة.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "guarding, protecting",
+    "ar": "حافظون: صائنون",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   }
+  ]
+ },
+ "30": {
+  "theme": {
+   "en": "The exception is their wives and the slave women they owned. There is no blame on them in this.",
+   "ar": "يستثنى من ذلك زوجاتهم وما ملكوا من الإماء، فلا لوم عليهم في ذلك.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "reflection": {
+   "en": "What helps trust and kindness grow between husband and wife?",
+   "ar": "ما الذي ينمي الثقة والمودة بين الزوجين؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "If you are married, say one sincere word of appreciation to your spouse.",
+   "ar": "إن كنت متزوجا، فقل لزوجك كلمة تقدير صادقة.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "their wives",
+    "ar": "أزواجهم: زوجاتهم",
+    "src": [
+     "M1"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "blamed",
+    "ar": "ملومين: مؤاخذين",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "31": {
+  "theme": {
+   "en": "Whoever seeks intimacy with anyone other than the wives and slave women mentioned has gone past what Allah allowed into what He forbade.",
+   "ar": "من طلب الاستمتاع بغير من ذكر من الزوجات والإماء فقد تجاوز ما أحله الله إلى ما حرمه.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "Al-Tabari adds that these are the ones who are blamed, while the verse before spoke of those who are not.",
+   "ar": "يضيف الطبري أن هؤلاء هم الملومون، بخلاف من نفي عنهم اللوم في الآية السابقة.",
+   "src": [
+    "T1"
+   ]
+  },
+  "reflection": {
+   "en": "How can a clear limit protect something precious?",
+   "ar": "كيف يمكن لحد واضح أن يحمي شيئا ثمينا؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "sought",
+    "ar": "ابتغى: طلب",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "beyond, other than",
+    "ar": "وراء: غير وسوى",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "those who go past the limits",
+    "ar": "العادون: المتجاوزون للحدود",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "32": {
+  "theme": {
+   "en": "They look after what is entrusted to them and the promises they make. They do not betray, and they do not break their word.",
+   "ar": "يرعون ما اؤتمنوا عليه وما تعهدوا به، فلا يخونون ولا ينقضون عهدا.",
+   "src": [
+    "M1",
+    "K1"
+   ]
+  },
+  "note": {
+   "en": "This covers trusts and promises with Allah as well as with people: private duties that only He sees, and also money and secrets.",
+   "ar": "يشمل هذا الأمانات والعهود مع الله ومع الناس: التكاليف الخفية التي لا يطلع عليها إلا هو، والأموال والأسرار.",
+   "src": [
+    "S1",
+    "T1"
+   ]
+  },
+  "reflection": {
+   "en": "What have people trusted you with that you are glad to look after?",
+   "ar": "ما الذي ائتمنك الناس عليه ويسعدك أن ترعاه؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Return something you borrowed, or keep one promise you have made.",
+   "ar": "أعد شيئا استعرته، أو أوف بوعد قطعته.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "their trusts",
+    "ar": "لأماناتهم: ما اؤتمنوا عليه",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "and their promise",
+    "ar": "وعهدهم: ما التزموا به",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "looking after, keeping",
+    "ar": "راعون: حافظون مراعون",
+    "src": [
+     "S1",
+     "T1"
+    ]
+   }
+  ]
+ },
+ "33": {
+  "theme": {
+   "en": "They give their testimony as it should be given, adding nothing, leaving nothing out and hiding nothing. Neither kinship nor enmity affects it.",
+   "ar": "يؤدون شهاداتهم كما ينبغي، فلا يزيدون ولا ينقصون ولا يكتمون، ولا تؤثر فيها قرابة ولا عداوة.",
+   "src": [
+    "M1",
+    "K1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di says they testify only to what they know, and their aim in it is Allah's pleasure.",
+   "ar": "يقول السعدي إنهم لا يشهدون إلا بما يعلمون، وقصدهم بها وجه الله.",
+   "src": [
+    "S1"
+   ]
+  },
+  "similar": {
+   "en": "Al-Sa'di recalls the command to stand for justice, even against yourself or your family: {{ayah:4:135:3-13}}.",
+   "ar": "يستشهد السعدي بالأمر بالعدل ولو على النفس والأهل: {{ayah:4:135:3-13}}.",
+   "src": [
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "When is it hardest to be fair: about someone you love, or someone you disagree with?",
+   "ar": "متى يكون الإنصاف أصعب: مع من تحب، أم مع من تختلف معه؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "When you retell something that happened, tell it exactly, with nothing added.",
+   "ar": "حين تروي أمرا حدث، اروه كما كان دون زيادة.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "their testimonies",
+    "ar": "بشهاداتهم: ما يشهدون به",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "standing by, carrying out",
+    "ar": "قائمون: يؤدونها كما يجب",
+    "src": [
+     "B1",
+     "T1"
+    ]
+   }
+  ]
+ },
+ "34": {
+  "theme": {
+   "en": "They guard their prayers by praying on time, with purity and calm, and nothing takes them away from it.",
+   "ar": "يحافظون على صلاتهم بأدائها في وقتها، بطهارة وطمأنينة، لا يشغلهم عنها شاغل.",
+   "src": [
+    "M1",
+    "T1"
+   ]
+  },
+  "reflection": {
+   "en": "What small preparation helps you enter prayer calmly?",
+   "ar": "أي استعداد صغير يعينك على دخول الصلاة بهدوء؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Before the next prayer, put your phone in another room.",
+   "ar": "قبل الصلاة القادمة، ضع هاتفك في غرفة أخرى.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "their prayer",
+    "ar": "صلاتهم: ما يؤدونه من الصلوات",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "they guard, keep carefully",
+    "ar": "يحافظون: يصونون ولا يضيعون",
+    "src": [
+     "T1",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "35": {
+  "theme": {
+   "en": "People with these qualities are honoured in gardens, with lasting bliss and all kinds of delight.",
+   "ar": "أصحاب هذه الصفات مكرمون في جنات، بنعيم دائم وأنواع من السرور.",
+   "src": [
+    "M1",
+    "K1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di gathers up the list: worship with the body, fear of Allah in the heart, giving from wealth, sound beliefs, and the best treatment of people.",
+   "ar": "يجمع السعدي هذه الأوصاف: عبادات بدنية، وخشية الله في القلب، وعبادات مالية، وعقائد نافعة، ومعاملة الناس أحسن معاملة.",
+   "src": [
+    "S2"
+   ]
+  },
+  "reflection": {
+   "en": "Which of these qualities would you like to grow in next?",
+   "ar": "أي هذه الصفات تحب أن تنمو فيها الآن؟",
+   "from": "note"
+  },
+  "prayer": {
+   "en": "Ask Allah to make you and your family among those He honours.",
+   "ar": "اسأل الله أن يجعلك وأهلك ممن يكرمهم.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "gardens",
+    "ar": "جنات: بساتين",
+    "src": [
+     "T2",
+     "M1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "honoured",
+    "ar": "مكرمون: يكرمهم الله",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   }
+  ]
+ },
+ "36": {
+  "theme": {
+   "en": "The Messenger is asked: what makes these disbelievers hurry towards you, with necks stretched out and eyes fixed on you?",
+   "ar": "يسأل الرسول: ما الذي يدفع هؤلاء الكافرين إلى الإسراع نحوك، مادين أعناقهم ومقبلين بأبصارهم عليك؟",
+   "src": [
+    "N1",
+    "M1"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi says this came about a group who used to gather around the Prophet, listening to him while mocking and denying him, without benefiting from what they heard.",
+   "ar": "يذكر البغوي أنها نزلت في جماعة كانوا يجتمعون حول النبي، يستمعون إليه ويستهزئون به ويكذبونه، ولا ينتفعون بما يسمعون.",
+   "src": [
+    "B2"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir takes it as hurrying away from him, and sets this verse beside it: {{ayah:74:49:0-4}}.",
+   "ar": "يفسرها ابن كثير بإسراعهم نافرين عنه، ويقرن بها هذه الآية: {{ayah:74:49:0-4}}.",
+   "src": [
+    "K1",
+    "K2"
+   ]
+  },
+  "reflection": {
+   "en": "What turns listening into real benefit for you?",
+   "ar": "ما الذي يحول الاستماع عندك إلى نفع حقيقي؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "towards you, around you",
+    "ar": "قبلك: نحوك وحولك",
+    "src": [
+     "T1",
+     "B1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "hurrying, here with eyes fixed on you",
+    "ar": "مهطعين: مسرعين، مديمي النظر إليك",
+    "src": [
+     "S1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "37": {
+  "theme": {
+   "en": "They surround him on the right and on the left in scattered groups, turning away from him and from the Book of Allah.",
+   "ar": "يحيطون به عن يمينه وشماله جماعات متفرقة، معرضين عنه وعن كتاب الله.",
+   "src": [
+    "M1",
+    "T2"
+   ]
+  },
+  "note": {
+   "en": "One report describes them moving to the right and the left, asking: what did this man say?",
+   "ar": "في إحدى الروايات أنهم كانوا يأخذون يمينا وشمالا ويقولون: ما قال هذا الرجل؟",
+   "src": [
+    "T15"
+   ]
+  },
+  "reflection": {
+   "en": "In a crowd full of opinions, how do you find your way to what is true?",
+   "ar": "وسط جمع كثير الآراء، كيف تهتدي إلى ما هو حق؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "the right side",
+    "ar": "اليمين: الجهة اليمنى",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "the left side",
+    "ar": "الشمال: الجهة اليسرى",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "in separate groups",
+    "ar": "عزين: جماعات متفرقة",
+    "src": [
+     "B1",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "38": {
+  "theme": {
+   "en": "Does each of them hope that Allah will let him into the garden of bliss while he remains in his disbelief?",
+   "ar": "هل يأمل كل واحد منهم أن يدخله الله جنة النعيم وهو باق على كفره؟",
+   "src": [
+    "M1",
+    "E1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Abbas put the meaning this way: does he hope to enter it as the Muslims do, when he has called Allah's Prophet a liar?",
+   "ar": "بين ابن عباس المعنى هكذا: أيطمع أن يدخلها كما يدخلها المسلمون، وقد كذب نبي الله؟",
+   "src": [
+    "B1"
+   ]
+  },
+  "reflection": {
+   "en": "What does your hope for Paradise encourage you to do?",
+   "ar": "إلى أي عمل يشجعك رجاؤك في الجنة؟",
+   "from": "theme"
+  },
+  "prayer": {
+   "en": "Ask Allah for the garden of bliss, for yourself and for someone you know.",
+   "ar": "اسأل الله جنة النعيم لنفسك ولشخص تعرفه.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "does he hope",
+    "ar": "أيطمع: أيأمل",
+    "src": [
+     "M1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "person",
+    "ar": "امرئ: شخص",
+    "src": [
+     "B1",
+     "M1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "bliss, delight",
+    "ar": "نعيم: ما يتنعم به",
+    "src": [
+     "M1",
+     "T3"
+    ]
+   }
+  ]
+ },
+ "39": {
+  "theme": {
+   "en": "No. Allah created them from something they know, a contemptible fluid. They are weak, so how can they be proud?",
+   "ar": "كلا، خلقهم الله مما يعرفونه، من ماء حقير، فهم ضعفاء، فكيف يتكبرون؟",
+   "src": [
+    "M1",
+    "T4"
+   ]
+  },
+  "note": {
+   "en": "One explanation is that this reminds people they all come from one origin. They differ, and deserve Paradise, through faith and obedience.",
+   "ar": "مما قيل إن في هذا تنبيها للناس على أن أصلهم واحد، وإنما يتفاضلون ويستوجبون الجنة بالإيمان والطاعة.",
+   "src": [
+    "B2"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir sees here an argument that Allah can bring people back, and recalls this verse: {{ayah:77:20:0-4}}.",
+   "ar": "يرى ابن كثير هنا دليلا على البعث، ويستشهد بهذه الآية: {{ayah:77:20:0-4}}.",
+   "src": [
+    "K3"
+   ]
+  },
+  "reflection": {
+   "en": "How does sharing one origin change the way you look at people?",
+   "ar": "كيف يغير الأصل الواحد نظرتك إلى الناس؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Greet someone whose work often goes unnoticed, and thank them.",
+   "ar": "سلم على شخص قلما ينتبه الناس إلى عمله، واشكره.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "no, it is not so",
+    "ar": "كلا: ليس الأمر كذلك",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "We created them",
+    "ar": "خلقناهم: أوجدناهم",
+    "src": [
+     "M1",
+     "T4"
+    ]
+   }
+  ]
+ },
+ "40": {
+  "theme": {
+   "en": "Allah swears by Himself, the Lord of the places where the sun, the moon and other heavenly bodies rise and set, that He is fully able.",
+   "ar": "يقسم الله بنفسه، وهو رب مطالع الشمس والقمر وسائر الكواكب ومغاربها، أنه قادر قدرة تامة.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Many risings and settings are mentioned. Al-Baghawi explains that each day of the year has its own place of sunrise and sunset.",
+   "ar": "ذكرت مشارق ومغارب كثيرة، ويفسر البغوي ذلك بأن لكل يوم من أيام السنة مشرقا ومغربا.",
+   "src": [
+    "B1"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir recalls that they had already seen something greater than the raising of the dead: {{ayah:40:57:0-6}}.",
+   "ar": "يذكر ابن كثير أنهم شاهدوا ما هو أعظم من بعث الموتى: {{ayah:40:57:0-6}}.",
+   "src": [
+    "K3"
+   ]
+  },
+  "reflection": {
+   "en": "What do you notice when you watch the same place through the seasons?",
+   "ar": "ماذا تلاحظ حين تتأمل المكان نفسه على مر الفصول؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Watch one sunrise or sunset this week, and notice where on the horizon it happens.",
+   "ar": "شاهد شروقا أو غروبا هذا الأسبوع، ولاحظ موضعه من الأفق.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "I swear",
+    "ar": "أقسم: أحلف",
+    "src": [
+     "M1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "places of rising",
+    "ar": "المشارق: مواضع الشروق",
+    "src": [
+     "B1",
+     "T1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "and places of setting",
+    "ar": "والمغارب: مواضع الغروب",
+    "src": [
+     "B1",
+     "T1"
+    ]
+   }
+  ]
+ },
+ "41": {
+  "theme": {
+   "en": "He is able to replace them with others better than them, who obey Allah. No one can escape Him or stop Him.",
+   "ar": "هو قادر على أن يستبدل بهم غيرهم خيرا منهم ممن يطيعون الله، ولا أحد يفوته أو يعجزه.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir explains it differently: on the Day of Resurrection Allah will bring them back in bodies better than these.",
+   "ar": "يفسرها ابن كثير تفسيرا آخر: أن الله يعيدهم يوم القيامة بأبدان خير من هذه.",
+   "src": [
+    "K1"
+   ]
+  },
+  "similar": {
+   "en": "For this meaning he recalls a verse about remaking even the fingertips: {{ayah:75:4:0-5}}.",
+   "ar": "وفي هذا المعنى يستشهد بآية عن تسوية أطراف الأصابع: {{ayah:75:4:0-5}}.",
+   "src": [
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "Which matter feels lighter when you remember that nothing is beyond Allah?",
+   "ar": "أي أمر يخف عليك حين تتذكر أن الله لا يعجزه شيء؟",
+   "from": "theme"
+  },
+  "prayer": {
+   "en": "Ask Allah for something that seems difficult to you, trusting that He is able.",
+   "ar": "اسأل الله أمرا يبدو لك صعبا، واثقا بقدرته.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "We replace",
+    "ar": "نبدل: نأتي بغيرهم مكانهم",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "better",
+    "ar": "خيرا: أفضل",
+    "src": [
+     "B1",
+     "N1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "outrun, overpowered",
+    "ar": "بمسبوقين: يسبقهم غيرهم أو يغلبهم",
+    "src": [
+     "N1",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "42": {
+  "theme": {
+   "en": "The Messenger is told to leave them to their falsehood and their play in this world, until they meet the Day they were promised.",
+   "ar": "أمر الرسول أن يتركهم في باطلهم ولعبهم في الدنيا، حتى يلاقوا يوم القيامة الذي وعدوا به.",
+   "src": [
+    "M1",
+    "T2"
+   ]
+  },
+  "note": {
+   "en": "Their punishment was delayed because this was already in Allah's knowledge and will.",
+   "ar": "أخرت عقوبتهم لأن ذلك سبق في علم الله ومشيئته.",
+   "src": [
+    "N1"
+   ]
+  },
+  "reflection": {
+   "en": "How do you know when to continue a discussion and when to let it rest?",
+   "ar": "كيف تعرف متى تواصل النقاش ومتى تتركه؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Leave one unhelpful argument calmly, and give that time to something useful.",
+   "ar": "اترك جدالا لا نفع فيه بهدوء، واصرف وقته إلى شيء مفيد.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "so leave them",
+    "ar": "فذرهم: اتركهم",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   },
+   {
+    "w": 1,
+    "en": "they plunge into, here into falsehood",
+    "ar": "يخوضوا: يدخلوا في الكلام، والمراد هنا الباطل",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "and play",
+    "ar": "ويلعبوا: يلهوا",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "they meet",
+    "ar": "يلاقوا: يبلغوا ويواجهوا",
+    "src": [
+     "M1",
+     "T3"
+    ]
+   }
+  ]
+ },
+ "43": {
+  "theme": {
+   "en": "On that Day they come out of their graves quickly, answering the caller, as if they were racing towards a banner.",
+   "ar": "في ذلك اليوم يخرجون من القبور مسرعين مجيبين الداعي، كأنهم يتسابقون إلى راية.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "Another explanation is that they hurry as they used to hurry to their idols in this world, each trying to touch the idol first.",
+   "ar": "ومما قيل إنهم يسرعون كما كانوا في الدنيا يسرعون إلى أصنامهم، أيهم يلمسها أولا.",
+   "src": [
+    "K5",
+    "B3"
+   ]
+  },
+  "reflection": {
+   "en": "What do you hurry towards with a glad heart?",
+   "ar": "ما الذي تسرع إليه بقلب فرح؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "When you hear the next adhan, get up for prayer a little sooner than usual.",
+   "ar": "حين تسمع الأذان القادم، قم إلى الصلاة أبكر قليلا من عادتك.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "the graves",
+    "ar": "الأجداث: القبور",
+    "src": [
+     "M1",
+     "T4"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "quickly",
+    "ar": "سراعا: مسرعين",
+    "src": [
+     "N1",
+     "M1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "something set up, explained as a banner or an idol",
+    "ar": "نصب: شيء منصوب، قيل راية وقيل صنم",
+    "src": [
+     "M1",
+     "K2",
+     "K5"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "they hurry, race",
+    "ar": "يوفضون: يسرعون",
+    "src": [
+     "B3",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "44": {
+  "theme": {
+   "en": "Their eyes are lowered and humiliation covers them. This is the Day they were promised in the world and did not care about.",
+   "ar": "أبصارهم منكسرة وتغشاهم الذلة، وهذا هو اليوم الذي وعدوا به في الدنيا ولم يبالوا به.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir says this humiliation is in return for their being too proud to obey in this world.",
+   "ar": "يقول ابن كثير إن هذه الذلة في مقابل استكبارهم عن الطاعة في الدنيا.",
+   "src": [
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "What does humility look like in an ordinary conversation?",
+   "ar": "كيف يبدو التواضع في حديث عادي بين الناس؟",
+   "from": "note"
+  },
+  "prayer": {
+   "en": "As you lower your forehead in sujud, ask Allah for a humble heart.",
+   "ar": "حين تضع جبهتك في السجود، اسأل الله قلبا متواضعا.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "humbled, lowered",
+    "ar": "خاشعة: ذليلة خاضعة",
+    "src": [
+     "M1",
+     "B1",
+     "T2"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "covers them",
+    "ar": "ترهقهم: تغشاهم",
+    "src": [
+     "M1",
+     "T3"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "humiliation",
+    "ar": "ذلة: هوان",
+    "src": [
+     "B1",
+     "N1"
+    ]
+   }
+  ]
+ }
+}
