@@ -1,0 +1,1332 @@
+{
+ "1.theme.05f260c87e9d25bd": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "1.note.-65b6dc3ad9cd47f8": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "1.reflection.-4ed7ccd20ba9695": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "1.vocab0.05fe3b7bed758037": {
+  "verdict": "partly",
+  "id": "S3",
+  "why": "Arabic gives no basic meaning of the word, only that it is a name, and then states one reason as the reason, while S3, B3 and the card's own note list several. The English has no reason at all. Fix AR: \"الحاقة: الثابتة الواقعة حقا، من أسماء القيامة\"."
+ },
+ "2.theme.-59e5086c3d35a5bb": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "2.reflection.02a3d830727b9146": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "2.prayer.-2872fbe2958d4464": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "2.similar.-451344a21d294a04": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "2.vocab0.-2cd72d74012ddb83": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "3.theme.-40384e9a541cdce2": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "3.note.-672a7a16ab8157e3": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "3.reflection.0cbd812397780a88": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "3.action.2eb0b7dbd5318207": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "3.vocab1.-37a5f95aac4ac15e": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "4.theme.-b6e7c6e7d7f5530": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "4.note.-6c7ecde48c8f98a9": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "4.reflection.-20266ce6beeb4789": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "4.vocab0.21a9f0039903cc0a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "4.vocab3.3d274e6475c049a7": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "5.theme.-7196b369adc5287": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "5.note.4efc4f0655a25ce7": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "5.reflection.462d5c453feceea0": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "5.action.-f287914d0954f1b": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "5.vocab2.646f07a09b26f95e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "5.vocab3.-37d0845b8ec07814": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "6.theme.43cda0d51c309d85": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "6.note.20acf03e7910cb6e": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "6.reflection.-79edf66a8625e57f": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "6.action.62ef751f997bdd82": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "6.vocab3.387a202c9cb31666": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "6.vocab4.184c68640fda8b7a": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "6.vocab5.-7e1ccbf9709a5297": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "7.theme.-1d671bc7ed12e1e7": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "7.note.60e0a6f7fe5ac299": {
+  "verdict": "supported",
+  "id": "B4"
+ },
+ "7.reflection.-73d5d1aa1d43572": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "7.similar.20973eedb1455dbe": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "7.vocab0.46e3cd91da30d234": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "7.vocab6.-60f99a5a75437c0c": {
+  "verdict": "supported",
+  "id": "B4"
+ },
+ "7.vocab10.7b97fdac88d35d6d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "7.vocab14.2da6d128929f33f4": {
+  "verdict": "partly",
+  "id": "K5",
+  "why": "Languages differ: English begins with \"hollow\", Arabic has only \"ruined, decayed\" (خربة بالية). Fix AR: \"خاوية: متآكلة الأجواف بالية\" (N1, K5)."
+ },
+ "8.theme.-17b5125741af0854": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "8.note.12bf7c5d21f8d6e7": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "8.reflection.43dc1c9f63e767ef": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "8.action.7f2cc842a2efad55": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "8.vocab4.193a9299e510edf5": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "9.theme.16d8db012eb03778": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "9.note.5e03111ad119b744": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "9.reflection.-57e472ca18a552e8": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "9.vocab4.24fc499fb97c96e3": {
+  "verdict": "supported",
+  "id": "T6"
+ },
+ "9.vocab5.13f57e5a835827bb": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "10.theme.-23d419e79e19efc": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "10.note.-7ddfd3a460255851": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "10.reflection.6f60687144d505d1": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "10.action.5d545c96c51bef4b": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "10.similar.3c1c36afcb536ec1": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "10.vocab0.6df224712d0d76de": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "10.vocab5.2be71fc85d42136f": {
+  "verdict": "supported",
+  "id": "T5"
+ },
+ "11.theme.255b9219b73a8bd2": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "11.note.-4969b36f42650d56": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "11.reflection.0e155d4336fa4a9d": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "11.action.-4a9a772929624628": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "11.vocab2.-34ced4d7af7afaaf": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "11.vocab6.-5693cfb8a56fcd8b": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "12.theme.40a63c825a337b4f": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "What is made a lesson is disputed and nothing in the card says so: M1 and T2 say the ship, B1 and N1 the whole event, S1 and K1 ships as a kind (K1 calls this the clearer view). Fix: add \"One explanation is\" / \"مما قيل\", or put the other views in the note."
+ },
+ "12.note.497c368e4b416144": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "12.reflection.-24275c359a1f1649": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "12.action.-62df3d1d0518629a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "12.similar.54d1572659fc090e": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "12.vocab2.-3dbe7d1d0a3467dd": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "12.vocab3.3558be4b08344c63": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "12.vocab5.-2f0de6a87ba315ff": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "13.theme.-2b0cbcf32acaa00": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "13.note.-3875132c2d6aefb5": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "13.reflection.-630eb0bcf43be32e": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "13.vocab1.4213be47e9cdea83": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "13.vocab3.10b091f2cd826140": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "14.theme.2e23db3f8021c9c2": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "14.note.-65e921a96cd8061d": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "14.reflection.-3e40a7633dc1973e": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "14.vocab0.-3991182ea7d1e2be": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "14.vocab3.-10cb8343a81df894": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "15.theme.-50ef33a4fea9c6b5": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "15.reflection.7db59578d9a04cf1": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "15.action.-1dfa085b835ab489": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "15.vocab1.4c188f8ce9776416": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "15.vocab2.-71e070716f173ba9": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "16.theme.-1a9443d205cea4e8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "16.reflection.-2ee3b809e6135ad": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "16.action.550bfc751ecca1a5": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "16.similar.3cd20092a2b199a4": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "16.vocab0.2fc123673db1b073": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "16.vocab4.-168337592015d150": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "17.theme.-5c255d0415c98902": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "17.note.-6d9274be628618fd": {
+  "verdict": "supported",
+  "id": "T14"
+ },
+ "17.reflection.-3391a3913a41db08": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "17.prayer.56049230ed0655df": {
+  "verdict": "misleading",
+  "id": "",
+  "why": "Languages differ: English \"mighty angels\", Arabic \"الملائكة الكرام\" (noble angels). S1 calls those at the edges noble, and uses strength only for the eight. Fix EN: \"even the noble angels are humble before Him\"."
+ },
+ "17.vocab0.-40a742b79b8af4b3": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "17.vocab2.0f04aa951d86ab97": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "17.vocab8.30ae4aba256ead95": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "18.theme.-6db8b9d37b5f6fe2": {
+  "verdict": "supported",
+  "id": "N3"
+ },
+ "18.note.24a6ef1e435f60aa": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "18.reflection.-53e91d765fb9f446": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "18.action.-3e8cf3f49346e8f0": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "18.vocab1.5a925a0040948362": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "18.vocab5.2a3ba98b000d9639": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "19.theme.-484e6d2b82ab3721": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "19.note.6bcfb8a33b35a28f": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "19.reflection.112e2305f34e2e83": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "19.action.-353e08adcf6a2a1e": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "19.vocab4.090f1871a24dc967": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "19.vocab6.-7cfea1dcb00fcb9f": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "19.vocab8.0-501aeebd88f58c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "20.theme.2f5e8103f3ee52ad": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "20.note.5c2624e0998a9ecd": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "\"often means to suppose\" is not in S1 or B1, and the Arabic does not say it (it only says the word is from الظن). Fix EN: \"The word used is from supposing, but here it means certainty\", and AR to match."
+ },
+ "20.reflection.-62fdfd990093e0b6": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "20.similar.0-df21fdc0c81f7d": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "20.vocab1.-53b92581b4516ae4": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "20.vocab3.23b727c41be7d155": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The printed word is a participle with no \"I\" in it; Arabic \"سألقى\" means \"I will meet\", so it covers the neighbouring word and differs from the English. Fix AR: \"ملاق: مقابل، صائر إلى لقائه\"."
+ },
+ "20.vocab4.-5e9d131c39a40386": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "21.theme.22d8a5135cb5aaab": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "21.note.2907856ab39848d5": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "21.reflection.52d1e7d14c57a493": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "21.action.53b3b3c0cb096f81": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "21.vocab2.-4e7ab2d2ff93a56b": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "21.vocab3.-449b902f2d844f59": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "22.theme.-61495bc2c320095": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "22.note.-7fbb3fcb3be41516": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "22.reflection.-38a166e53d4bf9a6": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "22.prayer.-6782ea5e27776871": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "22.vocab1.-786cde4215ab4559": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "22.vocab2.7a8d793dbc1623fc": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "23.theme.69540505b18cffcc": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "23.note.30ecc52da462d39b": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "23.reflection.-5be372725b54612b": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "23.action.79aef66db8e2097d": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "23.vocab0.655903fc2cec1165": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "23.vocab1.783e7c3b560aa71e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "24.theme.-6a67730df9094b56": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "24.note.-5c070d2b3489c234": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "24.reflection.7f26af7390270fc3": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "24.action.-119ca3d1560f773b": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "24.vocab2.410b5b83ca26c26f": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "24.vocab4.-7ebdb71196e213fa": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "24.vocab7.-7cf97944b0bb72c7": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "25.theme.-e9f5fab8bfd60e4": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "25.reflection.5f1a01d8cf65fe16": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "25.action.79e1fa388bb569c7": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "25.vocab4.434e23301b7f03d6": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "25.vocab6.-5b822b13c78062f1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "26.theme.-2f05d1efacc4d1bc": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "26.reflection.48b35acd91b4ffb1": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "26.action.2e0dfda6a38c691c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "26.vocab1.-17bdd3698aaa9962": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "26.vocab3.60ecc63282d21ab7": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "27.theme.-307a0e18f47f8258": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "27.note.7add67c120c1989c": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "27.reflection.-2f36bda612b59410": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "27.prayer.-7cae60ae0a4d57a1": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "27.vocab2.-4b776a42acdd551a": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "28.theme.1cbe1eb39866d49a": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "28.note.-45583338e75f546a": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "28.reflection.7d469012ca01b6af": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "28.action.0af0fd088275a8a7": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "28.vocab1.-475d79e52b7e6f79": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "28.vocab3.36b8442578972bf4": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "29.theme.-1852aea90dd70876": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "29.note.-1d2f8c785ccedd84": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "29.reflection.-55046c70ef3c1b8a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "29.action.7cbb03fe3e1198d9": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "29.vocab0.-10dfcbf5b7d70d88": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "29.vocab2.-2a79f99c2385277b": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "30.theme.-7bab0afca7667ddb": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "30.reflection.3d531e25b709a8e0": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "30.action.-7bd8d91496166d3a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "30.vocab0.-24e317e8c667a279": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "30.vocab1.5e20bc6ca455dff7": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "31.theme.-6e4fd94a4845ea77": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "31.reflection.-54c0be6fef0a21d6": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "31.prayer.0a24cab6fc4b1d4e": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "31.vocab1.2c15fc80a579cfd4": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "31.vocab2.375768dc5f942552": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "Languages differ: Arabic adds \"to suffer its heat\" (ليعاني حرها), English only \"make him enter it\". Fix EN: \"make him enter it and suffer its heat\"."
+ },
+ "32.theme.-1855ed39ddf766d": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "32.note.-4587373d1783417a": {
+  "verdict": "partly",
+  "id": "B4",
+  "why": "The first sentence (reports differ on the length of the cubit) is not in B4 or T2, which only say that Allah knows best. It rests on B2 and B3. Fix: cite B2, B3, B4."
+ },
+ "32.reflection.-256fdaa89ba365bb": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "32.vocab2.5fdd6024fb506c59": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "32.vocab3.064cb084c182d8d0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "32.vocab6.-36e30c309d08253": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "33.theme.-6af0c188616a969d": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "33.note.-71553ca9b227614d": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "33.reflection.-46c174fc480e27b5": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "33.prayer.-317047178b975b96": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "33.vocab3.-38d515c0eae523b": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "33.vocab5.1942d4c3bd0be59e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "34.theme.13d032a69640da00": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "34.note.-542dc18b5dec88e": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "34.reflection.-328e7653af819e93": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "34.action.188b658383bbfd4e": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "34.vocab1.-4a55d5c24be703f9": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "34.vocab3.-3dc90255601fd09a": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "Languages differ: English gives \"food, feeding\", Arabic only \"feeding\" (إطعام), so the basic meaning is missing. Fix AR: \"طعام: ما يؤكل، والمراد إطعامه\"."
+ },
+ "34.vocab4.-6fe01f73250532cb": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "35.theme.-a0512034cfe6968": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "35.reflection.25e3439b6739737c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "35.action.-d2b1f55e07c4311": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "35.similar.63e2428e6e5b2ea3": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "35.vocab2.73fe20e31e575213": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "35.vocab4.107d02ceb0945620": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "36.theme.41e6cbb042c27a55": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "36.note.-2ac4b0b42d0cf5ec": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "36.reflection.-2e67d3472b98d854": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "36.action.-7efabe85a533c795": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "36.vocab1.519ffaf1daaa990f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "36.vocab4.10e61792b1347b26": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "37.theme.3bd5421b14252b02": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "37.note.-55a546fc0b9687c8": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "37.reflection.0fb063b93f18c75a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "37.prayer.2d0ea6fa90eb47c4": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "37.vocab1.29a87a6c003788d9": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "37.vocab3.343cbd1ebc97ab75": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "38.theme.22e3668808435c32": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "38.note.2422e6ed24cfe3ab": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "38.reflection.2266855ae5cc0a42": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "38.action.-83fff3e3d1b515d": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "38.vocab1.-6bff20eaf508afa": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "38.vocab3.-37622936f3056d97": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "39.theme.2d7e412e8497de98": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "39.note.-4b5f5004a3fb34d7": {
+  "verdict": "partly",
+  "id": "B6",
+  "why": "B5, B6 and B7 are separate explanations, each introduced by \"وقيل\", not examples given together. \"Several examples are given\" / \"ذكرت أمثلة\" hides the disagreement. Fix: \"Several explanations are given\" / \"ذكرت في ذلك أقوال\"."
+ },
+ "39.reflection.161b6972ad85f178": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "39.action.-7be46e6a9350d0aa": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "39.vocab2.-4f4f14acc3debaf6": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "40.theme.015440711485f7b2": {
+  "verdict": "partly",
+  "id": "B1",
+  "why": "\"What the oath affirms\" / \"المقسم عليه\" is not in M1 or B1; the link to the oath is in N1. Fix: add N1 to the citations."
+ },
+ "40.note.38ca783fbdafdd94": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "40.reflection.1e4bf8d5e03dd4b6": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "40.action.-6f9d5dbffd62286a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "40.vocab2.-777e2d317a774ce7": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "40.vocab3.40c5bce52b6bc7f0": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "41.theme.-2ca49dadab82e339": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "41.note.-6e4f3c90d7602d98": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "41.reflection.-551971bf13138899": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "41.vocab3.-72e044ab0fa8da8e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "41.vocab4.79aac10c15c45e4e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "41.vocab6.4ede978e60ee1b32": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "42.theme.7284b2f751efadf0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "42.note.-53fc1959056f5f67": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "42.reflection.1f67129f4c9c1d6e": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "42.action.-21abf7a539fc2901": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "42.vocab2.-7d6c46398de4db32": {
+  "verdict": "partly",
+  "id": "T1",
+  "why": "Arabic does not explain the word: \"واحد الكهان\" repeats it, while English says \"soothsayer\" (compare E1, fortune teller). Fix AR: \"كاهن: من يدعي الإخبار بالغيب، ولهم كلام مسجوع\", and cite E1."
+ },
+ "42.vocab5.-1ccf9e198c1d6475": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "43.theme.514c42065ab37085": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "43.note.-46d71b8d6ea2fd5c": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "Strength differs: S1 and the Arabic say it is not fitting (لا يليق) for this to be human speech; English says it \"could not be\". Fix EN: \"it is not fitting that such words be a human's\"."
+ },
+ "43.reflection.-35a8313cf107ed35": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "43.prayer.-1b7045614a2dedba": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "43.vocab0.0693e5f88eee2415": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "43.vocab3.663c269c8295d07e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "44.theme.-7054555a1d5b50f7": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "44.reflection.-6be7c2ebed2293cb": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "44.action.376d3f9eed01b68b": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "44.vocab1.3bc05eb65ca9a1a8": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "44.vocab4.-73f890346105ee87": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "45.theme.-10015f0bf3bd2b8f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "45.note.-36b29add55bf6e2a": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "45.reflection.4d1320dbbbcd1f91": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "45.vocab0.-489b8a64f8702674": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "Languages differ: English \"We would have seized\", Arabic \"لعاقبنا\" (We would have punished). Fix AR: \"لأخذنا: لأمسكنا، والمراد العقوبة\", with the same addition in English."
+ },
+ "45.vocab2.-499018dc12b0b7f3": {
+  "verdict": "partly",
+  "id": "T1",
+  "why": "English gives the basic meaning \"by the right hand\" first; Arabic leaves it out and gives only the explained sense. Fix AR: \"باليمين: باليد اليمنى، والمراد هنا بالقوة والقدرة\"."
+ },
+ "46.theme.5694643b5007feb7": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "46.reflection.63c72a81393f8e91": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "46.action.4b2a91d11ac6ad52": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "46.vocab1.-14b75ea75b95bd5": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "46.vocab3.-596feb2453544f98": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "47.theme.-29a88c296ce865ad": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "47.note.4e7f315e229504e1": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "47.reflection.-8011d65b3d36dd7": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "47.action.235bbf6592787ce4": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "47.vocab5.-163026f56755d2be": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "48.theme.-7faf8eac5957ba01": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "48.note.0ae5434557dba9b0": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "48.reflection.7bb67c5a7ae8cdab": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "48.similar.-5b60bbd7ca455e1f": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "48.vocab1.527f61c1eeac6d2b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "48.vocab2.-36816c874be6bcc9": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "49.theme.3f85566ceb3bf9ea": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "49.note.777167ec626bfadb": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "49.reflection.4a0ba2dd85495f3e": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "49.action.692bfeafae3596a8": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "49.vocab1.4ee908b54e459c28": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "49.vocab4.-34771641e431493a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "50.theme.-66fc777179fa0e10": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "50.note.-769352479d0d2878": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "50.reflection.-3e33e9c88db163e": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "50.action.0dff71fa6979be95": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "50.vocab1.01edacbf94b8e5fd": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "Languages differ: English \"a cause of regret\", Arabic \"great regret\" (ندامة عظيمة). The word itself is the regret. Fix EN: \"deep regret\"."
+ },
+ "51.theme.7d1ede3f45537ab6": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "51.note.-4fc88200b27fe904": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "51.reflection.-3a46cf5412d5a724": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "51.prayer.-4a5e5e15675f0be9": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "51.vocab1.-3d5b96938c5ca2e4": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "51.vocab2.-71b1763fd0e435ac": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "52.theme.0b90656ca81ff51d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "52.note.77b9c2240b4fd3d1": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "52.reflection.-4bfcceba0d95c454": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "52.action.7a75c4e7ef7a36b1": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "52.vocab0.-6df3f4404e2587b4": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "52.vocab3.78e73adaa16d5d43": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "1.vocab0.-ac9202328aa918c": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "7.vocab14.3d4c49ddc85c3590": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "12.theme.6beb0bbd6e634fea": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "17.prayer.26bea65b7d281525": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "20.note.75be459fe1f951f7": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "20.vocab3.-e04bf2cb04d3932": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "31.vocab2.679e3251f17ec528": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "32.note.-5ae1d13d71155bd1": {
+  "verdict": "supported",
+  "id": "B4"
+ },
+ "34.vocab3.083c15cc9c6a3bf7": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "37.prayer.56f10580ddf75564": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "39.note.-7aa637f2a7df963d": {
+  "verdict": "partly",
+  "id": "B6",
+  "why": "B6 makes humans the seen, and the angels and jinn the unseen. The Arabic \"الإنس مع الملائكة والجن\" puts all three together, so the division is lost and it differs from the English. Replace. EN: \"Several explanations are given of the seen and the unseen: bodies and souls, humans on one side and angels and jinn on the other, or outward and inward blessings.\" AR: \"ذكرت أقوال في معنى ما يرى وما لا يرى: فقيل الأجسام والأرواح، وقيل ما يرى هو الإنس وما لا يرى هو الملائكة والجن، وقيل النعم الظاهرة والباطنة.\""
+ },
+ "40.theme.2a63c684a49ae755": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "42.vocab2.-43068e5dd449cca9": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "43.note.24a24af5d46af711": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "45.vocab0.543161213e8e3ac7": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "45.vocab2.-43059c834f774fbf": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "50.vocab1.199785c4769c9b9e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "3.action.4d8af5bc648afa33": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "9.theme.-7308d4b7bcaf4a9a": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "Different strength: English says \"grave wrongs\", Arabic and M1/E1 say only wrong acts. The Arabic also reads two ways: \"انقلبت بأهلها بأفعال خاطئة\" can mean the towns were overturned by the acts, instead of all of them coming with those acts. EN: replace \"grave wrongs\" with \"wrong acts\". AR: \"جاء فرعون والأمم الكافرة قبله، وقرى قوم لوط التي انقلبت بأهلها، وكلهم أتوا بأفعال خاطئة من الشرك والمعاصي.\""
+ },
+ "11.theme.46f44248c18fed91": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "13.reflection.-16e25fe2323f9a6f": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "15.reflection.-ea019019a2be900": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "39.note.502d8ca09ffd2ce9": {
+  "verdict": "supported",
+  "id": "B6"
+ },
+ "47.note.-bb6b0e374db9684": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "49.action.-194c7da932ffeed2": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "9.theme.52c3f7b29b17a122": {
+  "verdict": "supported",
+  "id": "M1"
+ }
+}
