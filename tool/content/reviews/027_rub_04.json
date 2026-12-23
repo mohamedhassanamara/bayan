@@ -1,0 +1,332 @@
+{
+ "82.theme.2b3e8a4cece3a86a": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The English \"not certain in their faith in His signs\" implies that they had faith and softens M1 (لا يصدقون); the Arabic says only that they had no certainty about the signs. EN: \"When the punishment becomes due on people because they persist in disbelief and sin, Allah will bring out one of the great signs of the Hour: a creature from the earth that speaks to them. People were not certain of His signs.\" AR: \"إذا وجب العذاب على الناس لإصرارهم على الكفر والمعاصي، أخرج الله لهم علامة من علامات الساعة الكبرى، وهي دابة تخرج من الأرض فتكلمهم. ولم يكن الناس على يقين بآيات الله.\""
+ },
+ "82.note.7aec756efbd179d0": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "82.vocab1.3b15a953eb0ab5d7": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "82.vocab6.-7490694b6eca7f0e": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "82.vocab9.5adf8c9de11d692a": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "82.vocab15.-37453eeb82d57269": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "83.theme.-6feb98d2e963e6c1": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "A disputed point is given as settled: N1 and M1 say that they are then driven to the reckoning, B1 and T3 say to the Fire. Leave the destination out. EN: \"On the Day of Resurrection Allah will gather from every nation a group of those who denied His signs. The first of them will be held back until the last arrive, so that they are all together.\" AR: \"يوم القيامة يجمع الله من كل أمة جماعة من المكذبين بآياته، فيحبس أولهم حتى يلحق بهم آخرهم، ليجتمعوا كلهم.\""
+ },
+ "83.note.3aac4f453c9f57cc": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "83.vocab1.-763d31484a308a59": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "83.vocab5.7c7ebb09232d9980": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "83.vocab10.19906b9610bf9808": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "84.theme.3e20b46eac21e0ae": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "\"وأنتم لا تعلمون أنها باطلة\" (and \"without knowing them to be false\") can be read as granting that the signs are false and that they merely did not know it. This misleads about belief. Use the sense of T3 and B1. EN: \"When the deniers come to the place of reckoning, Allah will rebuke them: did you deny My signs without knowing them as they should be known, or what was it that you were doing?\" AR: \"حين يصل المكذبون إلى مكان الحساب، يوبخهم الله: هل كذبتم بآياتي من غير أن تعرفوها حق المعرفة، أم أي شيء كنتم تعملون؟\" SRC: M1,B1,T3"
+ },
+ "84.note.-6ba77e4b81ea244d": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "84.reflection.65c4f2c53793737a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "84.vocab4.-578802df3db18c8d": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "84.vocab7.-717e1b9cfb6dbb87": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "85.theme.2c85737f6273a305": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "85.note.-7c5e0d4e393e26c0": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "85.similar.-7294cdcbe3065019": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "85.vocab1.257322b18e7b9eab": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "85.vocab4.-bbe087a338b0819": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "85.vocab7.4e3d6ed343b501f4": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "86.theme.-27f43d9dda15cc81": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The last sentence (signs for people who believe) is not in M1 or N1; it is in M2 and N2, which must be cited. The wording is sound. EN: \"Do those who deny the resurrection not see that Allah made the night for them to rest and sleep in, and the day bright so that they can see and go about their work? In this are signs for people who believe.\" AR: \"ألا يرى المكذبون بالبعث أن الله خلق الليل ليناموا فيه ويرتاحوا، والنهار مضيئا ليبصروا ويسعوا إلى أعمالهم؟ وفي هذا دلائل للمؤمنين.\" SRC: M1,M2,N2"
+ },
+ "86.note.3521dbcec3286fce": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "86.action.-2a249d427522dc78": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "86.vocab5.-77d204879333bc2": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "86.vocab8.6ca20397eb3a760a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "86.vocab12.288fec5453c1124a": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "87.theme.432ab6248c86544d": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "87.note.-3d1d2be35b4cf86c": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "87.similar.34209424e520dcae": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "87.vocab3.-61ad6456a6ecef4d": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "87.vocab4.-254a2bbefcf3bb45": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "87.vocab17.-5890444efd4f45aa": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "88.theme.-62451fb6071e025a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "88.note.-55511928c65f391b": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "88.reflection.-312ede9ce069fcff": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "88.similar.-270b3dedd2c8244e": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "88.vocab3.6b9c3551f457b849": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "88.vocab7.1b9234c03d1211e8": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "88.vocab11.-7b2299080591c845": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "88.vocab15.-150763f3e293cf2b": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "89.theme.5225917562e1f91a": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "89.note.-24eed17089061336": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "89.prayer.52b5af49c4ac9d35": {
+  "verdict": "misleading",
+  "id": "",
+  "why": "\"ويؤمن من تحب\" unvowelled reads as \"and that those you love believe\", which differs from the English \"keep safe\". EN: \"In your duaa, ask Allah to keep you and those you love safe on the Day of Resurrection.\" AR: \"اسأل الله في دعائك الأمان لك ولمن تحب يوم القيامة.\""
+ },
+ "89.similar.-2b22329d098a26a1": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "89.vocab2.-617e6eaf5e21bae8": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "89.vocab8.365456288ee300ce": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "89.vocab10.1c1f4ae810eb6d00": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "90.theme.1917ecbf5efa1c71": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "90.note.-42ff5f7457d6a733": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "90.vocab2.1841bd55ca95b74e": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "90.vocab3.259c98e4f98c259b": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "90.vocab8.-2a734ead94e985de": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "91.theme.3234e6fcb76c75ba": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "A ruling is given without its condition and as a plain fact (\"no blood is shed in it\"): N1 says that Allah forbade people to shed blood unlawfully there. EN: \"The Prophet is told to say that he is commanded only to worship the Lord of Makkah, who made it sacred and forbade people to shed blood unlawfully or wrong anyone there. Everything belongs to Him, and the Prophet is commanded to submit to Him.\" AR: \"أمر الله النبي أن يقول إنه مأمور بعبادة رب مكة وحده، الذي جعلها حرما، ومنع الناس أن يسفكوا فيها دما بغير حق أو يظلموا فيها أحدا. والله مالك كل شيء، والنبي مأمور بالانقياد له.\" SRC: M1,N1"
+ },
+ "91.note.-112045c8ff64427b": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "91.prayer.560de2f46330d0b4": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "91.similar.0d11b2b0b362bf11": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "91.vocab6.456ec6c0ce62c229": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "91.vocab8.-65879845b4387f54": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "91.vocab16.1f8532ee268a7ae6": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "92.theme.-4c2c8c2de53b919": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "92.note.-5cb28990502c871c": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "92.reflection.-6909f2b05ad8077a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "92.similar.5768a63842d96f38": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "92.vocab1.-64e335a12a9069d7": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "92.vocab4.-1487b26d3cd1d352": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "92.vocab14.-46c9516fc04a927b": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "93.theme.-18ed1986650b738e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "93.note.-46df39ee69b322d7": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "93.action.783f4bb983061e82": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "93.similar.79d5eb195090aa91": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "93.vocab1.5dcf412154b83c86": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "93.vocab5.-245c23ced0e18c0e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "93.vocab8.-40cc94d15ff2dd8d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "82.theme.758501e0d4b839a9": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "83.theme.1b6de7e746fcd4c6": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "84.theme.-242be49d2b73a585": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "86.theme.7248f29fbe82e6f3": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "89.prayer.7e4193c8958a4438": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "91.theme.07cb8ce65ad332d2": {
+  "verdict": "supported",
+  "id": "N1"
+ }
+}

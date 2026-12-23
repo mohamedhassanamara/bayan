@@ -1,0 +1,1265 @@
+{
+ "56": {
+  "theme": {
+   "en": "Lut forbade his people the immoral acts they committed. Their only answer was to tell one another to drive his family out of the town. They mocked them as people who kept themselves pure from filth.",
+   "ar": "نهى لوط قومه عن الفواحش التي كانوا يرتكبونها، فلم يكن ردهم إلا أن دعا بعضهم بعضا إلى طرد أهله من القرية. وقالوا عنهم مستهزئين إنهم أناس يتنزهون عن الأقذار.",
+   "src": [
+    "M1",
+    "T1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di points out that they neither accepted the advice nor took heed. They threatened Lut, their sincere and trustworthy prophet, with being driven from his home.",
+   "ar": "يلفت السعدي إلى أنهم لم يقبلوا النصح ولم يتذكروا، بل توعدوا لوطا، وهو نبيهم الناصح الأمين، بإبعاده عن وطنه.",
+   "src": [
+    "S1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 7,
+    "en": "drive out, expel",
+    "ar": "أخرجوا: أبعدوا واطردوا",
+    "src": [
+     "S1",
+     "K1"
+    ]
+   },
+   {
+    "w": 14,
+    "en": "they keep themselves pure",
+    "ar": "يتطهرون: يتنزهون عن القبيح",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "57": {
+  "theme": {
+   "en": "Allah saved Lut and his family from the punishment, except his wife. He decreed that she would be among those who remained in it, because she supported her people in their ugly deeds and was pleased with them.",
+   "ar": "نجى الله لوطا وأهله من العذاب، إلا امرأته، فقد حكم عليها أن تكون ممن بقي فيه، لأنها كانت تعين قومها على أفعالهم القبيحة وترضى بها.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di tells how they were saved. The angels told Lut to leave with his family by night, and that his people would be destroyed in the morning.",
+   "ar": "يذكر السعدي كيف كانت نجاتهم: فقد طلبت الملائكة من لوط أن يخرج بأهله ليلا، وأخبرته أن موعد هلاك قومه الصبح.",
+   "src": [
+    "S1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "so We saved him",
+    "ar": "فأنجيناه: فسلمناه من العذاب",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "We decreed it for her",
+    "ar": "قدرناها: جعلناها كذلك بتقديرنا",
+    "src": [
+     "B1",
+     "T2"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "those who remained behind",
+    "ar": "الغابرين: الباقين",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "58": {
+  "theme": {
+   "en": "Allah sent down stones from the sky on the people of Lut. It was an evil and destructive rain for people who had been warned of the punishment and did not respond.",
+   "ar": "أنزل الله على قوم لوط حجارة من السماء، فكانت مطرا سيئا مهلكا لقوم خوفهم الله بالعذاب فلم يستجيبوا.",
+   "src": [
+    "M1",
+    "E1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "and We rained down",
+    "ar": "وأمطرنا: وأنزلنا ما يشبه المطر",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "how evil it was",
+    "ar": "فساء: فبئس وقبح",
+    "src": [
+     "B1",
+     "S1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "those who had been warned of punishment",
+    "ar": "المنذرين: الذين جاءهم التخويف من العذاب",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   }
+  ]
+ },
+ "59": {
+  "theme": {
+   "en": "Allah commands the Prophet to praise Him and to greet with peace the servants He chose. Then He tells him to ask: is Allah better, or what the idolaters worship, which can bring neither benefit nor harm?",
+   "ar": "أمر الله النبي أن يحمده، وأن يسلم على عباده الذين اختارهم. ثم أمره أن يسأل المشركين: هل الله خير أم ما يعبدونه من دونه، وهو لا يملك نفعا ولا ضرا؟",
+   "src": [
+    "K1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Who are these chosen servants? Several views are passed on. Among them: they are the prophets and messengers, they are the Companions of the Prophet Muhammad, or they are all the believers.",
+   "ar": "من هؤلاء العباد المختارون؟ في ذلك أقوال، منها أنهم الأنبياء والمرسلون، ومنها أنهم أصحاب النبي محمد، ومنها أنهم كل المؤمنين.",
+   "src": [
+    "B3",
+    "B4",
+    "K3"
+   ]
+  },
+  "similar": {
+   "en": "Muqatil, who takes them to be the prophets and messengers, points to the words {{ayah:37:181:0-2}}.",
+   "ar": "يستدل مقاتل، وهو ممن قال إنهم الأنبياء والمرسلون، بقوله تعالى: {{ayah:37:181:0-2}}.",
+   "src": [
+    "B3"
+   ]
+  },
+  "action": {
+   "en": "The next time you speak to a group, begin with praise of Allah and peace on His chosen servants.",
+   "ar": "حين تتحدث أمام مجموعة من الناس، ابدأ بحمد الله والسلام على عباده المختارين.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "and peace, safety",
+    "ar": "وسلام: وأمان",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "He chose",
+    "ar": "اصطفى: اختار",
+    "src": [
+     "S1",
+     "K1"
+    ]
+   }
+  ]
+ },
+ "60": {
+  "theme": {
+   "en": "Allah created the heavens and the earth with no model before them. With rain He made lovely gardens grow, whose trees people could not have grown. Did any god do this with Him? No, yet the idolaters turn from the truth and make others equal to Him.",
+   "ar": "خلق الله السماوات والأرض على غير مثال سابق، وأنبت بماء المطر بساتين جميلة يعجز الناس عن إنبات شجرها. فهل فعل ذلك معبود معه؟ لا، لكن المشركين ينحرفون عن الحق ويساوون غيره به.",
+   "src": [
+    "M1",
+    "M2",
+    "N5"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi mentions that the word used here for gardens means gardens with a wall around them, and that the word for their beauty means a beauty that delights whoever sees it.",
+   "ar": "يذكر البغوي أن الحديقة هي البستان الذي يحيط به حائط، وأن البهجة حسن يفرح به من يراه.",
+   "src": [
+    "B2"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir notes that the idolaters admitted that Allah alone creates, and he recalls: {{ayah:43:87:0-5}}.",
+   "ar": "ينبه ابن كثير إلى أن المشركين كانوا يعترفون بأن الله وحده هو الخالق، ويستشهد بقوله تعالى: {{ayah:43:87:0-5}}.",
+   "src": [
+    "K5"
+   ]
+  },
+  "reflection": {
+   "en": "Is there a tree that you have known for years? What do you love about it?",
+   "ar": "هل هناك شجرة تعرفها منذ سنين؟ وما الذي تحبه فيها؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 11,
+    "en": "walled gardens",
+    "ar": "حدائق: بساتين حولها حيطان",
+    "src": [
+     "B2",
+     "T5"
+    ]
+   },
+   {
+    "w": 13,
+    "en": "beauty that brings delight",
+    "ar": "بهجة: حسن يسر الناظر",
+    "src": [
+     "M1",
+     "B2"
+    ]
+   },
+   {
+    "w": 26,
+    "en": "here: they make others equal to Allah",
+    "ar": "يعدلون: يسوون غير الله به هنا",
+    "src": [
+     "S4",
+     "N5"
+    ]
+   }
+  ]
+ },
+ "61": {
+  "theme": {
+   "en": "Allah made the earth steady for those who live on it, made rivers run through it, set firm mountains on it, and placed a barrier between salt water and fresh. Did any god do this with Him? No, but most of the idolaters do not know.",
+   "ar": "جعل الله الأرض ثابتة بمن عليها، وأجرى فيها الأنهار، وجعل لها جبالا راسخة، وجعل بين الماء المالح والعذب فاصلا. فهل فعل ذلك معبود معه؟ لا، لكن معظم المشركين لا يعلمون.",
+   "src": [
+    "M1",
+    "N3"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains that the barrier keeps the two waters from mixing, so that the benefit of each is not lost. From the rivers people water their crops, trees and animals, and drink.",
+   "ar": "يوضح السعدي أن الحاجز يمنع اختلاط الماءين حتى لا تضيع منفعة كل منهما. فمن الأنهار يسقي الناس زروعهم وأشجارهم ومواشيهم، ومنها يشربون.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "action": {
+   "en": "When you next cross a bridge over a river, remember the One who made it run.",
+   "ar": "حين تعبر جسرا فوق نهر، تذكر الذي أجراه.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "a steady place to live on",
+    "ar": "قرارا: مستقرا ثابتا",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "firm mountains",
+    "ar": "رواسي: جبالا ثوابت",
+    "src": [
+     "M1",
+     "T3"
+    ]
+   },
+   {
+    "w": 13,
+    "en": "a barrier",
+    "ar": "حاجزا: فاصلا مانعا",
+    "src": [
+     "M1",
+     "B2"
+    ]
+   }
+  ]
+ },
+ "62": {
+  "theme": {
+   "en": "Allah is the One who answers a person in distress who calls on Him. He lifts illness, poverty and other harm, and makes people follow one another on the earth, generation after generation. Does any god do this with Him? No. How little you take heed!",
+   "ar": "الله هو الذي يجيب من اشتد عليه الضيق إذا دعاه، ويرفع عن الإنسان المرض والفقر وغيرهما، ويجعل الناس يخلف بعضهم بعضا في الأرض جيلا بعد جيل. فهل يفعل ذلك معبود معه؟ لا، وما أقل ما تتعظون!",
+   "src": [
+    "M1",
+    "M2"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di points to what the idolaters themselves used to do. When harm touched them they called on Allah alone, because they knew that only He is able to remove it.",
+   "ar": "يشير السعدي إلى ما كان المشركون أنفسهم يفعلونه: فإذا أصابهم الضر دعوا الله وحده، لعلمهم أنه وحده القادر على إزالته.",
+   "src": [
+    "S5"
+   ]
+  },
+  "similar": {
+   "en": "In hardship there is no one to turn to but Allah, and Ibn Kathir recalls here: {{ayah:16:53:6-11}}.",
+   "ar": "لا ملجأ في الشدة إلا إلى الله، ويستشهد ابن كثير هنا بقوله تعالى: {{ayah:16:53:6-11}}.",
+   "src": [
+    "K1"
+   ]
+  },
+  "prayer": {
+   "en": "Think of someone who is going through a hard time, and ask Allah in your sujud to relieve them.",
+   "ar": "تذكر شخصا يمر بوقت صعب، واسأل الله في سجودك أن يفرج عنه.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "the one in distress and great need",
+    "ar": "المضطر: من اشتد به الكرب والحاجة",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "and He removes, lifts",
+    "ar": "ويكشف: ويرفع ويزيل",
+    "src": [
+     "M1",
+     "S5"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "successors, those who come after others",
+    "ar": "خلفاء: يأتون بعد من سبقهم",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "63": {
+  "theme": {
+   "en": "Allah is the One who guides you in the darkness of land and sea by landmarks and stars, and who sends the winds with the good news that rain is near. Does any god do this with Him? He is far above all that they associate with Him.",
+   "ar": "الله هو الذي يرشدكم في ظلمات البر والبحر بما جعله لكم من علامات ونجوم، ويرسل الرياح تبشر بقرب المطر. فهل يفعل ذلك معبود معه؟ تنزه الله عن كل ما يشركونه به.",
+   "src": [
+    "M1",
+    "M2"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di describes how the winds stir up the clouds and gather them, so that people are filled with gladness before the rain comes down.",
+   "ar": "يصف السعدي كيف تثير الرياح السحاب ثم تجمعه، فيستبشر الناس قبل أن ينزل المطر.",
+   "src": [
+    "S2"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir links this guidance to the verse {{ayah:6:97:0-10}}.",
+   "ar": "يربط ابن كثير هذه الهداية بقوله تعالى: {{ayah:6:97:0-10}}.",
+   "src": [
+    "K1"
+   ]
+  },
+  "action": {
+   "en": "When a map or a road sign shows you the way, thank Allah for guiding you by it.",
+   "ar": "حين ترشدك خريطة أو لافتة إلى طريقك، اشكر الله الذي هداك بها.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "He guides you, shows you the way",
+    "ar": "يهديكم: يرشدكم إلى الطريق",
+    "src": [
+     "N1",
+     "S1"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "bringing good news",
+    "ar": "بشرا: مبشرات بالخير",
+    "src": [
+     "M1",
+     "S2"
+    ]
+   },
+   {
+    "w": 12,
+    "en": "His mercy, here the rain",
+    "ar": "رحمته: إحسانه إلى عباده، والمراد هنا المطر",
+    "src": [
+     "M1",
+     "S2"
+    ]
+   }
+  ]
+ },
+ "64": {
+  "theme": {
+   "en": "Allah begins the creation and brings it back after death, and He provides for you with rain from the sky and plants from the earth. Does any god do this with Him? The Prophet is told to ask the idolaters for their proof, if they are truthful.",
+   "ar": "الله هو الذي يبدأ الخلق ثم يعيده بعد الموت، ويرزقكم بالمطر من السماء وبالنبات من الأرض. فهل يفعل ذلك معبود معه؟ وأمر الله النبي أن يطلب من المشركين حجتهم إن كان قولهم حقا.",
+   "src": [
+    "M1",
+    "M3",
+    "B1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains that without proof their words are only a claim. The certain evidence shows that Allah alone directs all things, and that every kind of worship is due to Him.",
+   "ar": "يوضح السعدي أن قولهم بلا برهان مجرد دعوى، وأن الأدلة اليقينية تدل على أن الله وحده المتصرف في كل شيء، وأنه المستحق لجميع أنواع العبادة.",
+   "src": [
+    "S3"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir recalls here the verse {{ayah:30:27:0-8}}.",
+   "ar": "يستشهد ابن كثير هنا بقوله تعالى: {{ayah:30:27:0-8}}.",
+   "src": [
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "Which sign in yourself or in the world around you most strengthens your certainty that Allah is One?",
+   "ar": "أي آية في نفسك أو في العالم من حولك تزيدك يقينا بأن الله واحد؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "He begins, brings into being",
+    "ar": "يبدأ: ينشئ أول مرة",
+    "src": [
+     "S1",
+     "N1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "He brings it back to life",
+    "ar": "يعيده: يحييه بعد الموت",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 15,
+    "en": "your proof",
+    "ar": "برهانكم: حجتكم ودليلكم",
+    "src": [
+     "M1",
+     "S3"
+    ]
+   }
+  ]
+ },
+ "65": {
+  "theme": {
+   "en": "The Prophet is told to say that no one in the heavens or on the earth knows the unseen. Allah alone knows it. They do not know when they will be raised to be repaid for their deeds.",
+   "ar": "أمر الله النبي أن يقول إن الغيب لا يعلمه أحد في السماوات ولا في الأرض، بل الله وحده يعلمه. وهم لا يعلمون متى يكون بعثهم للجزاء.",
+   "src": [
+    "M1"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi says this came down about the idolaters, who asked the Prophet when the Hour would come. Al-Sa'di adds that such matters are not known even to an angel close to Allah or to a prophet He sent.",
+   "ar": "يذكر البغوي أن الآية نزلت في المشركين حين سألوا النبي عن وقت قيام الساعة. ويضيف السعدي أن هذه الغيوب لا يعلمها حتى الملائكة المقربون ولا الأنبياء المرسلون.",
+   "src": [
+    "B1",
+    "S2"
+   ]
+  },
+  "similar": {
+   "en": "Al-Sa'di and Ibn Kathir both recall the verse {{ayah:6:59:0-6}}.",
+   "ar": "يستشهد السعدي وابن كثير بقوله تعالى: {{ayah:6:59:0-6}}.",
+   "src": [
+    "S1",
+    "K2"
+   ]
+  },
+  "reflection": {
+   "en": "How does it feel to leave what you cannot know to Allah, who knows it?",
+   "ar": "ما شعورك حين تترك ما لا تستطيع أن تعلمه إلى الله الذي يعلمه؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 7,
+    "en": "the unseen, what is hidden from creatures",
+    "ar": "الغيب: ما خفي عن الخلق علمه",
+    "src": [
+     "T2",
+     "N1"
+    ]
+   },
+   {
+    "w": 11,
+    "en": "they know, are aware",
+    "ar": "يشعرون: يدرون",
+    "src": [
+     "S3",
+     "T3"
+    ]
+   },
+   {
+    "w": 12,
+    "en": "when",
+    "ar": "أيان: متى",
+    "src": [
+     "S3",
+     "T3"
+    ]
+   },
+   {
+    "w": 13,
+    "en": "they are raised from their graves",
+    "ar": "يبعثون: يقومون أحياء من قبورهم",
+    "src": [
+     "T3",
+     "S3"
+    ]
+   }
+  ]
+ },
+ "66": {
+  "theme": {
+   "en": "Those who deny the Hereafter are in doubt and confusion about it. Their hearts have even become blind to it.",
+   "ar": "المنكرون للآخرة في شك وحيرة من أمرها، بل عميت عنها قلوبهم.",
+   "src": [
+    "M2",
+    "S2"
+   ]
+  },
+  "note": {
+   "en": "The opening words have more than one reading and several explanations. One is that these people will know the Hereafter when they see it, when knowing no longer helps them. Another is that this is a question that denies they ever reached such knowledge. Al-Sa'di says their knowledge was weak and uncertain.",
+   "ar": "في أول الآية أكثر من قراءة وعدة أقوال. منها أن هؤلاء سيعلمون الآخرة حين يرونها، في وقت لا ينفعهم فيه علمهم. ومنها أنه استفهام ينفي أن يكونوا قد بلغوا هذا العلم. ويرى السعدي أن علمهم بها ضعيف لا يقين فيه.",
+   "src": [
+    "T2",
+    "T6",
+    "B2",
+    "B5",
+    "B6",
+    "S1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 8,
+    "en": "doubt, not being sure",
+    "ar": "شك: تردد لا يقين معه",
+    "src": [
+     "M2",
+     "S1"
+    ]
+   },
+   {
+    "w": 13,
+    "en": "blind, here in the heart",
+    "ar": "عمون: فاقدو البصر، والمراد هنا عمى القلب",
+    "src": [
+     "M2",
+     "S2"
+    ]
+   }
+  ]
+ },
+ "67": {
+  "theme": {
+   "en": "Those who disbelieved asked in denial: once we and our fathers have died and become dust, will we really be brought back to life?",
+   "ar": "قال الكافرون منكرين: هل نبعث أحياء نحن وآباؤنا بعد أن نموت ونصير ترابا؟",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains their mistake. They measured the power of Allah, whose power is perfect, by their own weak power.",
+   "ar": "يبين السعدي موضع خطئهم: فقد قاسوا قدرة الله الكاملة بقدرتهم الضعيفة.",
+   "src": [
+    "S1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 5,
+    "en": "dust, what bodies turn into after death",
+    "ar": "ترابا: ما تصير إليه الأجساد بعد الموت",
+    "src": [
+     "K1",
+     "T1"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "brought out of the graves alive",
+    "ar": "لمخرجون: مبعوثون أحياء من القبور",
+    "src": [
+     "B1",
+     "T1"
+    ]
+   }
+  ]
+ },
+ "68": {
+  "theme": {
+   "en": "The deniers said that they and their fathers before them had been promised this rising from the dead, and that they had not seen it happen. They called it nothing but lies that earlier people had written in their books.",
+   "ar": "قال المنكرون إنهم سمعوا هذا الوعد بالبعث هم وآباؤهم من قبل، ولم يروا له تحقيقا. وزعموا أنه مجرد أكاذيب كتبها السابقون في كتبهم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di follows the steps in these verses. The deniers do not know when the Hereafter will come, then their knowledge of it is weak, then they doubt it, then they are blind to it, and then they reject it.",
+   "ar": "يتتبع السعدي التدرج في هذه الآيات: فالمنكرون لا يدرون متى تأتي الآخرة، ثم علمهم بها ضعيف، ثم هم في شك منها، ثم في عمى عنها، ثم ينكرونها.",
+   "src": [
+    "S3"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "we were promised",
+    "ar": "وعدنا: جاءنا الوعد",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "tales with no truth in them",
+    "ar": "أساطير: حكايات مكذوبة لا أصل لها",
+    "src": [
+     "S2",
+     "B1"
+    ]
+   },
+   {
+    "w": 11,
+    "en": "the people of earlier times",
+    "ar": "الأولين: السابقين من الناس",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "69": {
+  "theme": {
+   "en": "The Prophet is told to say to those who deny the resurrection: travel through the earth and consider how the evildoers before you ended. Allah destroyed them because they denied the truth.",
+   "ar": "أمر الله النبي أن يقول لمنكري البعث: تنقلوا في الأرض، وتأملوا ما انتهى إليه أمر المجرمين من قبلكم، فقد أهلكهم الله بسبب تكذيبهم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir adds the other side. Allah saved His messengers from among those peoples, and the believers who followed them. This shows that what the messengers brought was true.",
+   "ar": "يذكر ابن كثير الجانب الآخر: فقد نجى الله من بين هؤلاء رسله ومن اتبعهم من المؤمنين، وهذا يدل على صدق ما جاءت به الرسل.",
+   "src": [
+    "K1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "travel, go about",
+    "ar": "سيروا: امشوا وتنقلوا",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "the end, the outcome",
+    "ar": "عاقبة: نهاية",
+    "src": [
+     "M1",
+     "E2"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "the evildoers, here those who denied",
+    "ar": "المجرمين: المذنبين، والمراد هنا المكذبون",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   }
+  ]
+ },
+ "70": {
+  "theme": {
+   "en": "Allah comforts His Prophet: do not grieve because the idolaters turn away from your call, and do not let your heart feel tight because of their plotting, for Allah will help you against them.",
+   "ar": "يواسي الله نبيه: لا تحزن لأن المشركين يعرضون عن دعوتك، ولا يضق صدرك بمكرهم، فالله ناصرك عليهم.",
+   "src": [
+    "K1",
+    "M1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di adds that the outcome of their plotting will come back upon them.",
+   "ar": "يضيف السعدي أن عاقبة مكرهم سترجع عليهم.",
+   "src": [
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "Who has comforted you when something good that you said was not accepted?",
+   "ar": "من الذي واساك حين قلت خيرا فلم يقبله الناس؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "you grieve",
+    "ar": "تحزن: تأسف ويصيبك الغم",
+    "src": [
+     "S1",
+     "K1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "tightness in the heart, worry",
+    "ar": "ضيق: انقباض في الصدر وقلق",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "they plot",
+    "ar": "يمكرون: يكيدون في خفاء",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   }
+  ]
+ },
+ "71": {
+  "theme": {
+   "en": "The disbelievers of the Prophet's people ask him and the believers when the punishment they are promised will come, if what they say is true.",
+   "ar": "يقول الكفار من قوم النبي له وللمؤمنين: متى يأتي العذاب الذي تعدوننا به إن كان كلامكم حقا؟",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains that Allah has set a time for it and decreed it. That it is not hurried proves nothing for them.",
+   "ar": "يوضح السعدي أن الله قد جعل لهذا العذاب أجلا وقدره، فعدم تعجيله لا يدل على شيء مما يريدون.",
+   "src": [
+    "S1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "when",
+    "ar": "متى: في أي وقت",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "the promise, here of punishment",
+    "ar": "الوعد: الخبر بما سيأتي، والمراد هنا العذاب",
+    "src": [
+     "N1",
+     "T1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "truthful",
+    "ar": "صادقين: قائلين للحق",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   }
+  ]
+ },
+ "72": {
+  "theme": {
+   "en": "The Prophet is told to answer them that some of the punishment they are asking to hurry may already have drawn near to them.",
+   "ar": "أمر الله النبي أن يجيبهم بأن بعض العذاب الذي يطلبون تعجيله ربما اقترب منهم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi says that this came upon them on the day of Badr.",
+   "ar": "يذكر البغوي أن ذلك نزل بهم يوم بدر.",
+   "src": [
+    "B1"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir recalls another verse about their haste: {{ayah:29:54:0-5}}.",
+   "ar": "يستشهد ابن كثير بآية أخرى في استعجالهم: {{ayah:29:54:0-5}}.",
+   "src": [
+    "K2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "drew near, or followed close",
+    "ar": "ردف: اقترب، وقيل تبع",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "you ask to come quickly",
+    "ar": "تستعجلون: تطلبون وقوعه سريعا",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "73": {
+  "theme": {
+   "en": "Allah is full of favour to people. He does not hurry to punish them, despite their disbelief and sins, yet most of them do not thank Him.",
+   "ar": "الله صاحب فضل على الناس، فهو لا يعجل لهم العقوبة مع كفرهم ومعاصيهم، لكن أكثرهم لا يشكرونه.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di says that Allah draws His servants' attention to how wide His generosity is, and urges them to be thankful for it.",
+   "ar": "يبين السعدي أن الله ينبه عباده إلى سعة جوده وكثرة فضله، ويحثهم على شكره.",
+   "src": [
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "Which favour of Allah reached you before you had even thought of asking for it?",
+   "ar": "أي فضل من الله وصل إليك قبل أن يخطر ببالك أن تسأله؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "favour, kindness",
+    "ar": "فضل: إحسان وكرم",
+    "src": [
+     "S1",
+     "T1"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "they give thanks",
+    "ar": "يشكرون: يعترفون بالنعمة ويحمدون الله عليها",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "74": {
+  "theme": {
+   "en": "Allah knows what the hearts of His servants hide and what they show. None of it is hidden from Him, and He will repay them for it.",
+   "ar": "يعلم الله ما في قلوب عباده وما يظهرونه، فلا يخفى عليه شيء من ذلك، وسيجازيهم عليه.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir links this to the words {{ayah:13:10:0-7}}.",
+   "ar": "يربط ابن كثير هذا بقوله تعالى: {{ayah:13:10:0-7}}.",
+   "src": [
+    "K1"
+   ]
+  },
+  "prayer": {
+   "en": "In your duaa, ask Allah to make good both what your heart hides and what you show.",
+   "ar": "اسأل الله في دعائك أن يصلح ما في قلبك وما يظهر منك.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "hides, keeps within",
+    "ar": "تكن: تخفي",
+    "src": [
+     "B1",
+     "N1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "their chests, here their hearts",
+    "ar": "صدورهم: جمع صدر، والمراد هنا قلوبهم",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "they show openly",
+    "ar": "يعلنون: يظهرون",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "75": {
+  "theme": {
+   "en": "Whatever is hidden from people in the sky or on the earth is in a clear book, the Preserved Tablet.",
+   "ar": "كل ما غاب عن الناس في السماء أو في الأرض مثبت في كتاب واضح، وهو اللوح المحفوظ.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di says that this book takes in all that has been and all that will be until the Hour comes. Whatever happens, open or hidden, matches what was written there.",
+   "ar": "يذكر السعدي أن هذا الكتاب أحاط بكل ما كان وما يكون إلى قيام الساعة، فما من حادث ظاهر أو خفي إلا وهو موافق لما كتب فيه.",
+   "src": [
+    "S1",
+    "N2"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir likens this to a verse in Surah al-Hajj: {{ayah:22:70:3-12}}.",
+   "ar": "يشبه ابن كثير هذا بآية من سورة الحج: {{ayah:22:70:3-12}}.",
+   "src": [
+    "K2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "something hidden from people",
+    "ar": "غائبة: خفية غابت عن الناس",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "clear",
+    "ar": "مبين: واضح",
+    "src": [
+     "N1",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "76": {
+  "theme": {
+   "en": "This Quran makes clear to the Children of Israel the truth about most of the matters of religion on which they differ.",
+   "ar": "يبين هذا القرآن لبني إسرائيل الحق في أكثر أمور الدين التي اختلفوا فيها.",
+   "src": [
+    "N1",
+    "B1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir gives an example. They differed about Isa, and the Quran came with the true and just word: he is a servant of Allah and one of His prophets and noble messengers.",
+   "ar": "يضرب ابن كثير مثالا: اختلفوا في عيسى، فجاء القرآن بالقول الحق العدل، أنه عبد من عباد الله وأنبيائه ورسله الكرام.",
+   "src": [
+    "K1"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir supports this with what the Quran says of Isa: {{ayah:19:34:0-8}}.",
+   "ar": "يستدل ابن كثير بما جاء في القرآن عن عيسى: {{ayah:19:34:0-8}}.",
+   "src": [
+    "K1"
+   ]
+  },
+  "action": {
+   "en": "Read how the Quran tells the story of Isa and his mother in Surah Maryam.",
+   "ar": "اقرأ كيف يحكي القرآن قصة عيسى وأمه في سورة مريم.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "relates, makes clear",
+    "ar": "يقص: يخبر ويبين",
+    "src": [
+     "B1",
+     "N1"
+    ]
+   },
+   {
+    "w": 11,
+    "en": "they differ, disagree",
+    "ar": "يختلفون: لا يتفقون على رأي واحد",
+    "src": [
+     "N1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "77": {
+  "theme": {
+   "en": "The Quran is guidance out of error and mercy from punishment for the believers, who hold it to be true and act on what it brought.",
+   "ar": "القرآن هداية من الضلال ورحمة من العذاب للمؤمنين الذين آمنوا به وعملوا بما جاء فيه.",
+   "src": [
+    "N1",
+    "M1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di describes these believers. They accept the Quran, turn to it with thought and reflect on its meanings. It brings comfort to their hearts and sets right the affairs of their religion and their life in this world.",
+   "ar": "يصف السعدي هؤلاء المؤمنين بأنهم يتلقون القرآن بالقبول، ويقبلون على تدبره، ويتفكرون في معانيه. فتطمئن به صدورهم، وتستقيم به أمور دينهم ودنياهم.",
+   "src": [
+    "S1"
+   ]
+  },
+  "prayer": {
+   "en": "Before you recite al-Fatihah, ask Allah in your heart to make the Quran a guidance and a mercy for you.",
+   "ar": "قبل أن تقرأ الفاتحة، اسأل الله في قلبك أن يجعل القرآن هدى ورحمة لك.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "truly guidance",
+    "ar": "لهدى: هداية إلى الحق، واللام للتأكيد",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "and mercy",
+    "ar": "ورحمة: وإحسان من الله ونجاة من العذاب",
+    "src": [
+     "N1",
+     "S2"
+    ]
+   }
+  ]
+ },
+ "78": {
+  "theme": {
+   "en": "On the Day of Resurrection Allah will judge with justice between those who differed. He is the Almighty, whose judgment no one can turn back, and the All-Knowing, for whom truth is never confused with falsehood.",
+   "ar": "يفصل الله يوم القيامة بين المختلفين بحكمه العدل. وهو العزيز الذي لا يرد قضاءه أحد، العليم الذي لا يلتبس عليه الحق بالباطل.",
+   "src": [
+    "M1",
+    "N1",
+    "B1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di says that in this world a matter can stay unclear between people who differ, because the evidence is hidden or because of certain aims. Allah will make the truth of it clear when He judges.",
+   "ar": "يذكر السعدي أن الأمر قد يشتبه في الدنيا بين المختلفين، لخفاء الدليل أو لبعض المقاصد، وأن الله سيبين الحق فيه حين يحكم.",
+   "src": [
+    "S1"
+   ]
+  },
+  "action": {
+   "en": "If two people bring you their disagreement, listen to both of them fully before you say what you think.",
+   "ar": "إذا عرض عليك اثنان خلافا بينهما، فاستمع إلى كل منهما حتى يتم كلامه قبل أن تبدي رأيك.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "He judges, decides",
+    "ar": "يقضي: يفصل ويحكم",
+    "src": [
+     "B1",
+     "S1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "the Almighty, whom no one overcomes",
+    "ar": "العزيز: الغالب الذي لا يغلبه أحد",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "the All-Knowing",
+    "ar": "العليم: المحيط علمه بكل شيء",
+    "src": [
+     "S3",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "79": {
+  "theme": {
+   "en": "The Prophet is told to rely on Allah in all his affairs and to trust Him, for Allah is enough for him. The Prophet is on the clear truth, in which there is no doubt.",
+   "ar": "أمر الله النبي أن يعتمد عليه في كل أموره وأن يثق به، فالله كافيه. والنبي على الحق الواضح الذي لا شك فيه.",
+   "src": [
+    "N1",
+    "T1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains how the two halves of the verse belong together. Someone who is on the truth, calls to it and supports it has more reason than others to rely on Allah, because what he works for is certain.",
+   "ar": "يوضح السعدي صلة آخر الآية بأولها: فمن كان على الحق يدعو إليه وينصره أولى من غيره بالتوكل، لأنه يسعى في أمر مقطوع به لا شك فيه.",
+   "src": [
+    "S2"
+   ]
+  },
+  "action": {
+   "en": "Before your next important meeting or exam, prepare well, and then rely on Allah for the outcome.",
+   "ar": "قبل موعدك المهم أو امتحانك القادم، استعد جيدا، ثم توكل على الله في النتيجة.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "so rely, put your trust",
+    "ar": "فتوكل: فاعتمد وفوض أمرك",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "the clear",
+    "ar": "المبين: الواضح",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "80": {
+  "theme": {
+   "en": "The Prophet cannot make the dead hear, meaning those whose hearts have died through disbelief. Nor can he make the deaf hear his call when they turn their backs. This is a comparison for how strongly they turn away from the truth.",
+   "ar": "لا يقدر النبي أن يجعل الأموات يسمعون، والمقصود من ماتت قلوبهم بالكفر، ولا أن يجعل الصم يسمعون دعوته إذا انصرفوا عنه. وهذا تشبيه لشدة إعراضهم عن الحق.",
+   "src": [
+    "M1",
+    "N1",
+    "B7"
+   ]
+  },
+  "note": {
+   "en": "Why does the verse mention turning away? One answer is that it adds emphasis. Another is that a deaf person who is present may still understand by signs, but not once he has turned and gone.",
+   "ar": "لماذا ذكرت الآية انصرافهم؟ قيل إن ذلك للتأكيد. وقيل إن الأصم إذا كان حاضرا فقد يفهم بالإشارة، فإذا انصرف لم يفهم.",
+   "src": [
+    "B4",
+    "B5"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "the dead, here those with dead hearts",
+    "ar": "الموتى: من فارقوا الحياة، والمراد هنا موتى القلوب",
+    "src": [
+     "M1",
+     "B7"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "the deaf, here to the truth",
+    "ar": "الصم: الذين لا يسمعون، والمراد هنا الصمم عن سماع الحق",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "the call",
+    "ar": "الدعاء: النداء والدعوة",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "turning away",
+    "ar": "مدبرين: معرضين",
+    "src": [
+     "M1",
+     "B2"
+    ]
+   }
+  ]
+ },
+ "81": {
+  "theme": {
+   "en": "The Prophet cannot guide those whose hearts are blind to the truth. The ones he can make hear are those who believe in Allah's signs and submit to His commands.",
+   "ar": "لا يستطيع النبي أن يهدي من عميت قلوبهم عن الحق، وإنما يسمع منه من يؤمن بآيات الله وينقاد لأوامره.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir explains that the hearing and sight meant here are those that bring benefit, in the heart and in insight.",
+   "ar": "يوضح ابن كثير أن السمع والبصر المقصودين هنا هما النافعان، في القلب والبصيرة.",
+   "src": [
+    "K1"
+   ]
+  },
+  "similar": {
+   "en": "Al-Sa'di recalls the words {{ayah:28:56:0-9}}.",
+   "ar": "يستشهد السعدي بقوله تعالى: {{ayah:28:56:0-9}}.",
+   "src": [
+    "S1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "the blind, here to the truth",
+    "ar": "العمي: فاقدي البصر، والمراد هنا العمى عن الحق",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 13,
+    "en": "those who submit to Allah",
+    "ar": "مسلمون: منقادون لله مطيعون",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ }
+}

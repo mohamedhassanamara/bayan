@@ -30849,375 +30849,2695 @@
   ]
  },
  "27:1": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "action",
+   "vocab0",
+   "vocab5"
+  ]
  },
  "27:2": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "similar",
+   "vocab0",
+   "vocab1"
+  ]
  },
  "27:3": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "prayer",
+   "vocab1",
+   "vocab8"
+  ]
  },
  "27:4": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "similar",
+   "vocab5",
+   "vocab9"
+  ]
  },
  "27:5": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab3",
+   "vocab9"
+  ]
  },
  "27:6": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "similar",
+   "vocab1",
+   "vocab5"
+  ]
  },
  "27:7": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "reflection",
+   "vocab5",
+   "vocab12",
+   "vocab15"
+  ]
  },
  "27:8": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab2",
+   "vocab4"
+  ]
  },
  "27:9": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "similar",
+   "vocab4",
+   "vocab5"
+  ]
  },
  "27:10": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "action",
+   "similar",
+   "vocab4",
+   "vocab6",
+   "vocab10"
+  ]
  },
  "27:11": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "reflection",
+   "similar",
+   "vocab2",
+   "vocab4"
+  ]
  },
  "27:12": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "similar",
+   "vocab3",
+   "vocab8",
+   "vocab18"
+  ]
  },
  "27:13": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab3",
+   "vocab6"
+  ]
  },
  "27:14": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "reflection",
+   "vocab0",
+   "vocab2",
+   "vocab5"
+  ]
  },
  "27:15": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "reflection",
+   "vocab1",
+   "vocab9"
+  ]
  },
  "27:16": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "similar",
+   "vocab0",
+   "vocab7",
+   "vocab17"
+  ]
  },
  "27:17": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "action",
+   "vocab0",
+   "vocab8"
+  ]
  },
  "27:18": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "action",
+   "vocab11",
+   "vocab13",
+   "vocab18"
+  ]
  },
  "27:19": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "prayer",
+   "vocab0",
+   "vocab6",
+   "vocab18"
+  ]
  },
  "27:20": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "action",
+   "vocab0",
+   "vocab7"
+  ]
  },
  "27:21": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "reflection",
+   "vocab7",
+   "vocab8"
+  ]
  },
  "27:22": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "action",
+   "vocab4",
+   "vocab11",
+   "vocab12"
+  ]
  },
  "27:23": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab3",
+   "vocab9"
+  ]
  },
  "27:24": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab2",
+   "vocab11",
+   "vocab13"
+  ]
  },
  "27:25": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "action",
+   "similar",
+   "vocab5",
+   "vocab13"
+  ]
  },
  "27:26": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "prayer",
+   "vocab2",
+   "vocab7"
+  ]
  },
  "27:27": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab1",
+   "vocab6"
+  ]
  },
  "27:28": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab1",
+   "vocab6",
+   "vocab10"
+  ]
  },
  "27:29": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab2",
+   "vocab7"
+  ]
  },
  "27:30": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "action",
+   "vocab4"
+  ]
  },
  "27:31": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "action",
+   "vocab1",
+   "vocab4"
+  ]
  },
  "27:32": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "action",
+   "vocab3",
+   "vocab8",
+   "vocab11"
+  ]
  },
  "27:33": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab5",
+   "vocab9"
+  ]
  },
  "27:34": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "reflection",
+   "vocab6",
+   "vocab8",
+   "vocab10"
+  ]
  },
  "27:35": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab3",
+   "vocab4"
+  ]
  },
  "27:36": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "reflection",
+   "vocab4",
+   "vocab15"
+  ]
  },
  "27:37": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab5",
+   "vocab12"
+  ]
  },
  "27:38": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab2",
+   "vocab5"
+  ]
  },
  "27:39": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab1",
+   "vocab11",
+   "vocab15"
+  ]
  },
  "27:40": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "action",
+   "vocab13",
+   "vocab23",
+   "vocab36"
+  ]
  },
  "27:41": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab1",
+   "vocab5"
+  ]
  },
  "27:42": {
-  "state": "written",
-  "fields": []
+  "state": "dropped",
+  "fields": [
+   "note",
+   "action",
+   "vocab3",
+   "vocab6",
+   "vocab13"
+  ]
  },
  "27:43": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab0",
+   "vocab5"
+  ]
  },
  "27:44": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "prayer",
+   "vocab3",
+   "vocab7",
+   "vocab14",
+   "vocab16"
+  ]
  },
  "27:45": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "similar",
+   "vocab4",
+   "vocab11",
+   "vocab12"
+  ]
  },
  "27:46": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "prayer",
+   "vocab3",
+   "vocab4",
+   "vocab8"
+  ]
  },
  "27:47": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "similar",
+   "vocab1",
+   "vocab6",
+   "vocab12"
+  ]
  },
  "27:48": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "action",
+   "vocab4",
+   "vocab9"
+  ]
  },
  "27:49": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab1",
+   "vocab3",
+   "vocab7"
+  ]
  },
  "27:50": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab0",
+   "vocab6"
+  ]
  },
  "27:51": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab3",
+   "vocab6"
+  ]
  },
  "27:52": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab2",
+   "vocab8"
+  ]
  },
  "27:53": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "prayer",
+   "vocab0",
+   "vocab4"
+  ]
  },
  "27:54": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab5",
+   "vocab7"
+  ]
  },
  "27:55": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "vocab3",
+   "vocab10"
+  ]
  },
  "27:56": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab7",
+   "vocab14"
+  ]
  },
  "27:57": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab0",
+   "vocab4",
+   "vocab6"
+  ]
  },
  "27:58": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "vocab0",
+   "vocab3",
+   "vocab5"
+  ]
  },
  "27:59": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "action",
+   "similar",
+   "vocab3",
+   "vocab7"
+  ]
  },
  "27:60": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "reflection",
+   "similar",
+   "vocab11",
+   "vocab13",
+   "vocab26"
+  ]
  },
  "27:61": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "action",
+   "vocab3",
+   "vocab9",
+   "vocab13"
+  ]
  },
  "27:62": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "prayer",
+   "similar",
+   "vocab2",
+   "vocab5",
+   "vocab8"
+  ]
  },
  "27:63": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "action",
+   "similar",
+   "vocab1",
+   "vocab9",
+   "vocab12"
+  ]
  },
  "27:64": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "reflection",
+   "similar",
+   "vocab1",
+   "vocab4",
+   "vocab15"
+  ]
  },
  "27:65": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "reflection",
+   "similar",
+   "vocab7",
+   "vocab11",
+   "vocab12",
+   "vocab13"
+  ]
  },
  "27:66": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab8",
+   "vocab13"
+  ]
  },
  "27:67": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab5",
+   "vocab8"
+  ]
  },
  "27:68": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab1",
+   "vocab10",
+   "vocab11"
+  ]
  },
  "27:69": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab1",
+   "vocab7",
+   "vocab8"
+  ]
  },
  "27:70": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "reflection",
+   "vocab1",
+   "vocab6",
+   "vocab8"
+  ]
  },
  "27:71": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab1",
+   "vocab3",
+   "vocab6"
+  ]
  },
  "27:72": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "similar",
+   "vocab4",
+   "vocab8"
+  ]
  },
  "27:73": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "reflection",
+   "vocab3",
+   "vocab9"
+  ]
  },
  "27:74": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "prayer",
+   "similar",
+   "vocab4",
+   "vocab5",
+   "vocab7"
+  ]
  },
  "27:75": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "similar",
+   "vocab2",
+   "vocab9"
+  ]
  },
  "27:76": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "action",
+   "similar",
+   "vocab3",
+   "vocab11"
+  ]
  },
  "27:77": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "prayer",
+   "vocab1",
+   "vocab2"
+  ]
  },
  "27:78": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "action",
+   "vocab2",
+   "vocab6",
+   "vocab7"
+  ]
  },
  "27:79": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "action",
+   "vocab0",
+   "vocab6"
+  ]
  },
  "27:80": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab3",
+   "vocab6",
+   "vocab7",
+   "vocab10"
+  ]
  },
  "27:81": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "similar",
+   "vocab3",
+   "vocab13"
+  ]
  },
  "27:82": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab1",
+   "vocab6",
+   "vocab9",
+   "vocab15"
+  ]
  },
  "27:83": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab1",
+   "vocab5",
+   "vocab10"
+  ]
  },
  "27:84": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "reflection",
+   "vocab4",
+   "vocab7"
+  ]
  },
  "27:85": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "similar",
+   "vocab1",
+   "vocab4",
+   "vocab7"
+  ]
  },
  "27:86": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "action",
+   "vocab5",
+   "vocab8",
+   "vocab12"
+  ]
  },
  "27:87": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "similar",
+   "vocab3",
+   "vocab4",
+   "vocab17"
+  ]
  },
  "27:88": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "reflection",
+   "similar",
+   "vocab3",
+   "vocab7",
+   "vocab11",
+   "vocab15"
+  ]
  },
  "27:89": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "prayer",
+   "similar",
+   "vocab2",
+   "vocab8",
+   "vocab10"
+  ]
  },
  "27:90": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab2",
+   "vocab3",
+   "vocab8"
+  ]
  },
  "27:91": {
-  "state": "written",
-  "fields": []
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "prayer",
+   "similar",
+   "vocab6",
+   "vocab8",
+   "vocab16"
+  ]
  },
  "27:92": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "reflection",
+   "similar",
+   "vocab1",
+   "vocab4",
+   "vocab14"
+  ]
+ },
+ "27:93": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "action",
+   "similar",
+   "vocab1",
+   "vocab5",
+   "vocab8"
+  ]
+ },
+ "26:1": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab0"
+  ]
+ },
+ "26:2": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "reflection",
+   "vocab1",
+   "vocab3"
+  ]
+ },
+ "26:3": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "reflection",
+   "similar",
+   "vocab1",
+   "vocab5"
+  ]
+ },
+ "26:4": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "similar",
+   "vocab6",
+   "vocab8",
+   "vocab10"
+  ]
+ },
+ "26:5": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "action",
+   "vocab3",
+   "vocab6",
+   "vocab10"
+  ]
+ },
+ "26:6": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab3",
+   "vocab7"
+  ]
+ },
+ "26:7": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab5",
+   "vocab9",
+   "vocab10"
+  ]
+ },
+ "26:8": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "similar",
+   "vocab3",
+   "vocab6"
+  ]
+ },
+ "26:9": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "reflection",
+   "vocab3",
+   "vocab4"
+  ]
+ },
+ "26:10": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab1",
+   "vocab5",
+   "vocab7"
+  ]
+ },
+ "26:11": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab0",
+   "vocab3"
+  ]
+ },
+ "26:12": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab3",
+   "vocab5"
+  ]
+ },
+ "26:13": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "action",
+   "similar",
+   "vocab0",
+   "vocab3",
+   "vocab4"
+  ]
+ },
+ "26:14": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab2",
+   "vocab5"
+  ]
+ },
+ "26:15": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "reflection",
+   "similar",
+   "vocab1",
+   "vocab3",
+   "vocab6"
+  ]
+ },
+ "26:16": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "similar",
+   "vocab0",
+   "vocab6"
+  ]
+ },
+ "26:17": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab1",
+   "vocab2"
+  ]
+ },
+ "26:18": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab2",
+   "vocab4",
+   "vocab5"
+  ]
+ },
+ "26:19": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab1",
+   "vocab6"
+  ]
+ },
+ "26:20": {
+  "state": "written",
+  "fields": [
+   "theme",
+   "vocab1",
+   "vocab2",
+   "vocab5"
+  ]
+ },
+ "26:21": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab0",
+   "vocab4",
+   "vocab7"
+  ]
+ },
+ "26:22": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "action",
+   "vocab1",
+   "vocab2",
+   "vocab5"
+  ]
+ },
+ "26:23": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "similar",
+   "vocab3",
+   "vocab4"
+  ]
+ },
+ "26:24": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "action",
+   "vocab1",
+   "vocab8"
+  ]
+ },
+ "26:25": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab2",
+   "vocab4"
+  ]
+ },
+ "26:26": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "action",
+   "vocab3",
+   "vocab4"
+  ]
+ },
+ "26:27": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab2",
+   "vocab6"
+  ]
+ },
+ "26:28": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "prayer",
+   "similar",
+   "vocab2",
+   "vocab3",
+   "vocab8"
+  ]
+ },
+ "26:29": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab2",
+   "vocab3",
+   "vocab7"
+  ]
+ },
+ "26:30": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "reflection",
+   "vocab3",
+   "vocab4"
+  ]
+ },
+ "26:31": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab1",
+   "vocab6"
+  ]
+ },
+ "26:32": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab1",
+   "vocab4",
+   "vocab5"
+  ]
+ },
+ "26:33": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab0",
+   "vocab4",
+   "vocab5"
+  ]
+ },
+ "26:34": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab1",
+   "vocab5",
+   "vocab6"
+  ]
+ },
+ "26:35": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab2",
+   "vocab5",
+   "vocab7"
+  ]
+ },
+ "26:36": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab1",
+   "vocab5",
+   "vocab6"
+  ]
+ },
+ "26:37": {
+  "state": "written",
+  "fields": [
+   "note",
+   "vocab0",
+   "vocab2"
+  ]
+ },
+ "26:38": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab1",
+   "vocab2",
+   "vocab4"
+  ]
+ },
+ "26:39": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab1",
+   "vocab4"
+  ]
+ },
+ "26:40": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab1",
+   "vocab6"
+  ]
+ },
+ "26:41": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "vocab7",
+   "vocab11"
+  ]
+ },
+ "26:42": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab5"
+  ]
+ },
+ "26:43": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "action",
+   "vocab3"
+  ]
+ },
+ "26:44": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "similar",
+   "vocab1",
+   "vocab2",
+   "vocab4"
+  ]
+ },
+ "26:45": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "similar",
+   "vocab5",
+   "vocab7"
+  ]
+ },
+ "26:46": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "prayer",
+   "vocab0",
+   "vocab2"
+  ]
+ },
+ "26:47": {
+  "state": "written",
+  "fields": [
+   "theme",
+   "note",
+   "reflection",
+   "vocab3"
+  ]
+ },
+ "26:48": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab0"
+  ]
+ },
+ "26:49": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab5",
+   "vocab8",
+   "vocab18",
+   "vocab19"
+  ]
+ },
+ "26:50": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "reflection",
+   "vocab2",
+   "vocab6"
+  ]
+ },
+ "26:51": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "prayer",
+   "vocab1",
+   "vocab3",
+   "vocab6"
+  ]
+ },
+ "26:52": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab4",
+   "vocab7"
+  ]
+ },
+ "26:53": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "vocab3",
+   "vocab4"
+  ]
+ },
+ "26:54": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab2",
+   "vocab3"
+  ]
+ },
+ "26:55": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "vocab2"
+  ]
+ },
+ "26:56": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab1",
+   "vocab2"
+  ]
+ },
+ "26:57": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab2",
+   "vocab3"
+  ]
+ },
+ "26:58": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab0",
+   "vocab1",
+   "vocab2"
+  ]
+ },
+ "26:59": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "reflection",
+   "similar",
+   "vocab1"
+  ]
+ },
+ "26:60": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab0",
+   "vocab1"
+  ]
+ },
+ "26:61": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab1",
+   "vocab2",
+   "vocab7"
+  ]
+ },
+ "26:62": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "reflection",
+   "vocab1",
+   "vocab5"
+  ]
+ },
+ "26:63": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "vocab5",
+   "vocab7",
+   "vocab10",
+   "vocab11"
+  ]
+ },
+ "26:64": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "vocab0",
+   "vocab1",
+   "vocab2"
+  ]
+ },
+ "26:65": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "prayer",
+   "vocab0",
+   "vocab4"
+  ]
+ },
+ "26:66": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "vocab1"
+  ]
+ },
+ "26:67": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab3",
+   "vocab6"
+  ]
+ },
+ "26:68": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "prayer",
+   "vocab3",
+   "vocab4"
+  ]
+ },
+ "26:69": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab0",
+   "vocab2"
+  ]
+ },
+ "26:70": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "vocab2",
+   "vocab5"
+  ]
+ },
+ "26:71": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab2",
+   "vocab5"
+  ]
+ },
+ "26:72": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "action",
+   "vocab2",
+   "vocab4"
+  ]
+ },
+ "26:73": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "similar",
+   "vocab1",
+   "vocab3"
+  ]
+ },
+ "26:74": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "reflection",
+   "vocab2",
+   "vocab3"
+  ]
+ },
+ "26:75": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "vocab1"
+  ]
+ },
+ "26:76": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "vocab1",
+   "vocab2"
+  ]
+ },
+ "26:77": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "similar",
+   "vocab1",
+   "vocab5"
+  ]
+ },
+ "26:78": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab1",
+   "vocab3"
+  ]
+ },
+ "26:79": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "action",
+   "vocab2",
+   "vocab3"
+  ]
+ },
+ "26:80": {
+  "state": "written",
+  "fields": [
+   "theme",
+   "note",
+   "prayer",
+   "vocab1",
+   "vocab3"
+  ]
+ },
+ "26:81": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab1",
+   "vocab3"
+  ]
+ },
+ "26:82": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "reflection",
+   "vocab1",
+   "vocab5",
+   "vocab7"
+  ]
+ },
+ "26:83": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "prayer",
+   "vocab1",
+   "vocab3",
+   "vocab4"
+  ]
+ },
+ "26:84": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "action",
+   "similar",
+   "vocab2",
+   "vocab5"
+  ]
+ },
+ "26:85": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab2",
+   "vocab4"
+  ]
+ },
+ "26:86": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "similar",
+   "vocab0",
+   "vocab5"
+  ]
+ },
+ "26:87": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "vocab1",
+   "vocab3"
+  ]
+ },
+ "26:88": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab2",
+   "vocab5"
+  ]
+ },
+ "26:89": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "reflection",
+   "vocab4",
+   "vocab5"
+  ]
+ },
+ "26:90": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "reflection",
+   "vocab0",
+   "vocab2"
+  ]
+ },
+ "26:91": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "vocab0",
+   "vocab1",
+   "vocab2"
+  ]
+ },
+ "26:92": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "vocab2",
+   "vocab5"
+  ]
+ },
+ "26:93": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "vocab4",
+   "vocab6"
+  ]
+ },
+ "26:94": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab0",
+   "vocab3"
+  ]
+ },
+ "26:95": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab0"
+  ]
+ },
+ "26:96": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "vocab3"
+  ]
+ },
+ "26:97": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab0",
+   "vocab4",
+   "vocab5"
+  ]
+ },
+ "26:98": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "prayer",
+   "vocab1"
+  ]
+ },
+ "26:99": {
+  "state": "written",
+  "fields": [
+   "theme",
+   "vocab1",
+   "vocab3"
+  ]
+ },
+ "26:100": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab3"
+  ]
+ },
+ "26:101": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "action",
+   "vocab1",
+   "vocab2"
+  ]
+ },
+ "26:102": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "action",
+   "vocab3"
+  ]
+ },
+ "26:103": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab3",
+   "vocab7"
+  ]
+ },
+ "26:104": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab3",
+   "vocab4"
+  ]
+ },
+ "26:105": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "vocab0",
+   "vocab3"
+  ]
+ },
+ "26:106": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab3",
+   "vocab6"
+  ]
+ },
+ "26:107": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "action",
+   "vocab2",
+   "vocab3"
+  ]
+ },
+ "26:108": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab0",
+   "vocab2"
+  ]
+ },
+ "26:109": {
+  "state": "written",
+  "fields": [
+   "theme",
+   "reflection",
+   "vocab1",
+   "vocab4"
+  ]
+ },
+ "26:110": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "similar",
+   "vocab2"
+  ]
+ },
+ "26:111": {
   "state": "written",
   "fields": []
  },
- "27:93": {
+ "26:112": {
   "state": "written",
   "fields": []
+ },
+ "26:113": {
+  "state": "written",
+  "fields": []
+ },
+ "26:114": {
+  "state": "written",
+  "fields": []
+ },
+ "26:115": {
+  "state": "written",
+  "fields": []
+ },
+ "26:116": {
+  "state": "written",
+  "fields": []
+ },
+ "26:117": {
+  "state": "written",
+  "fields": []
+ },
+ "26:118": {
+  "state": "written",
+  "fields": []
+ },
+ "26:119": {
+  "state": "written",
+  "fields": []
+ },
+ "26:120": {
+  "state": "written",
+  "fields": []
+ },
+ "26:121": {
+  "state": "written",
+  "fields": []
+ },
+ "26:122": {
+  "state": "written",
+  "fields": []
+ },
+ "26:123": {
+  "state": "written",
+  "fields": []
+ },
+ "26:124": {
+  "state": "written",
+  "fields": []
+ },
+ "26:125": {
+  "state": "written",
+  "fields": []
+ },
+ "26:126": {
+  "state": "written",
+  "fields": []
+ },
+ "26:127": {
+  "state": "written",
+  "fields": []
+ },
+ "26:128": {
+  "state": "written",
+  "fields": []
+ },
+ "26:129": {
+  "state": "written",
+  "fields": []
+ },
+ "26:130": {
+  "state": "written",
+  "fields": []
+ },
+ "26:131": {
+  "state": "written",
+  "fields": []
+ },
+ "26:132": {
+  "state": "written",
+  "fields": []
+ },
+ "26:133": {
+  "state": "written",
+  "fields": []
+ },
+ "26:134": {
+  "state": "written",
+  "fields": []
+ },
+ "26:135": {
+  "state": "written",
+  "fields": []
+ },
+ "26:136": {
+  "state": "written",
+  "fields": []
+ },
+ "26:137": {
+  "state": "written",
+  "fields": []
+ },
+ "26:138": {
+  "state": "written",
+  "fields": []
+ },
+ "26:139": {
+  "state": "written",
+  "fields": []
+ },
+ "26:140": {
+  "state": "written",
+  "fields": []
+ },
+ "26:141": {
+  "state": "written",
+  "fields": []
+ },
+ "26:142": {
+  "state": "written",
+  "fields": []
+ },
+ "26:143": {
+  "state": "written",
+  "fields": []
+ },
+ "26:144": {
+  "state": "written",
+  "fields": []
+ },
+ "26:145": {
+  "state": "written",
+  "fields": []
+ },
+ "26:146": {
+  "state": "written",
+  "fields": []
+ },
+ "26:147": {
+  "state": "written",
+  "fields": []
+ },
+ "26:148": {
+  "state": "written",
+  "fields": []
+ },
+ "26:149": {
+  "state": "written",
+  "fields": []
+ },
+ "26:150": {
+  "state": "written",
+  "fields": []
+ },
+ "26:151": {
+  "state": "written",
+  "fields": []
+ },
+ "26:152": {
+  "state": "written",
+  "fields": []
+ },
+ "26:153": {
+  "state": "written",
+  "fields": []
+ },
+ "26:154": {
+  "state": "written",
+  "fields": []
+ },
+ "26:155": {
+  "state": "written",
+  "fields": []
+ },
+ "26:156": {
+  "state": "written",
+  "fields": []
+ },
+ "26:157": {
+  "state": "written",
+  "fields": []
+ },
+ "26:158": {
+  "state": "written",
+  "fields": []
+ },
+ "26:159": {
+  "state": "written",
+  "fields": []
+ },
+ "26:160": {
+  "state": "written",
+  "fields": []
+ },
+ "26:161": {
+  "state": "written",
+  "fields": []
+ },
+ "26:162": {
+  "state": "written",
+  "fields": []
+ },
+ "26:163": {
+  "state": "written",
+  "fields": []
+ },
+ "26:164": {
+  "state": "written",
+  "fields": []
+ },
+ "26:165": {
+  "state": "written",
+  "fields": []
+ },
+ "26:166": {
+  "state": "written",
+  "fields": []
+ },
+ "26:167": {
+  "state": "written",
+  "fields": []
+ },
+ "26:168": {
+  "state": "written",
+  "fields": []
+ },
+ "26:169": {
+  "state": "written",
+  "fields": []
+ },
+ "26:170": {
+  "state": "written",
+  "fields": []
+ },
+ "26:171": {
+  "state": "written",
+  "fields": []
+ },
+ "26:172": {
+  "state": "written",
+  "fields": []
+ },
+ "26:173": {
+  "state": "written",
+  "fields": []
+ },
+ "26:174": {
+  "state": "written",
+  "fields": []
+ },
+ "26:175": {
+  "state": "written",
+  "fields": []
+ },
+ "26:176": {
+  "state": "written",
+  "fields": []
+ },
+ "26:177": {
+  "state": "written",
+  "fields": []
+ },
+ "26:178": {
+  "state": "written",
+  "fields": []
+ },
+ "26:179": {
+  "state": "written",
+  "fields": []
+ },
+ "26:180": {
+  "state": "written",
+  "fields": []
+ },
+ "26:181": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab0",
+   "vocab5"
+  ]
+ },
+ "26:182": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "reflection",
+   "vocab1",
+   "vocab2"
+  ]
+ },
+ "26:183": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "action",
+   "vocab1",
+   "vocab5"
+  ]
+ },
+ "26:184": {
+  "state": "failed",
+  "fields": [
+   "theme",
+   "note",
+   "prayer",
+   "similar"
+  ]
+ },
+ "26:185": {
+  "state": "failed",
+  "fields": [
+   "theme",
+   "vocab4"
+  ]
+ },
+ "26:186": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "similar",
+   "vocab3",
+   "vocab6"
+  ]
+ },
+ "26:187": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "similar",
+   "vocab0",
+   "vocab2"
+  ]
+ },
+ "26:188": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab2"
+  ]
+ },
+ "26:189": {
+  "state": "failed",
+  "fields": [
+   "theme",
+   "note",
+   "vocab4"
+  ]
+ },
+ "26:190": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab3"
+  ]
+ },
+ "26:191": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab3",
+   "vocab4"
+  ]
+ },
+ "26:192": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "similar",
+   "vocab1",
+   "vocab3"
+  ]
+ },
+ "26:193": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "similar",
+   "vocab2",
+   "vocab3"
+  ]
+ },
+ "26:194": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab1",
+   "vocab4"
+  ]
+ },
+ "26:195": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "action",
+   "vocab0",
+   "vocab2"
+  ]
+ },
+ "26:196": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "similar",
+   "vocab2",
+   "vocab3"
+  ]
+ },
+ "26:197": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "reflection",
+   "vocab3",
+   "vocab6"
+  ]
+ },
+ "26:198": {
+  "state": "failed",
+  "fields": [
+   "note",
+   "vocab1",
+   "vocab4"
+  ]
+ },
+ "26:199": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "similar",
+   "vocab0",
+   "vocab5"
+  ]
+ },
+ "26:200": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab1",
+   "vocab4"
+  ]
+ },
+ "26:201": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab4",
+   "vocab6"
+  ]
+ },
+ "26:202": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "vocab1",
+   "vocab4"
+  ]
+ },
+ "26:203": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "similar",
+   "vocab3"
+  ]
+ },
+ "26:204": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab1"
+  ]
+ },
+ "26:205": {
+  "state": "failed",
+  "fields": [
+   "theme",
+   "vocab0",
+   "vocab2"
+  ]
+ },
+ "26:206": {
+  "state": "failed",
+  "fields": [
+   "vocab1",
+   "vocab4"
+  ]
+ },
+ "26:207": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "reflection",
+   "vocab1",
+   "vocab5"
+  ]
+ },
+ "26:208": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "similar",
+   "vocab1",
+   "vocab3",
+   "vocab6"
+  ]
+ },
+ "26:209": {
+  "state": "failed",
+  "fields": [
+   "theme",
+   "similar",
+   "vocab0"
+  ]
+ },
+ "26:210": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab1",
+   "vocab3"
+  ]
+ },
+ "26:211": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab1",
+   "vocab4"
+  ]
+ },
+ "26:212": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "similar",
+   "vocab2",
+   "vocab3"
+  ]
+ },
+ "26:213": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "prayer",
+   "vocab1",
+   "vocab4",
+   "vocab8"
+  ]
+ },
+ "26:214": {
+  "state": "failed",
+  "fields": [
+   "theme",
+   "action",
+   "vocab1",
+   "vocab2"
+  ]
+ },
+ "26:215": {
+  "state": "failed",
+  "fields": [
+   "theme",
+   "action",
+   "similar",
+   "vocab1"
+  ]
+ },
+ "26:216": {
+  "state": "failed",
+  "fields": [
+   "note",
+   "vocab1",
+   "vocab4"
+  ]
+ },
+ "26:217": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "prayer",
+   "vocab0"
+  ]
+ },
+ "26:218": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "action",
+   "similar",
+   "vocab1",
+   "vocab3"
+  ]
+ },
+ "26:219": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab0",
+   "vocab2"
+  ]
+ },
+ "26:220": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "prayer",
+   "similar",
+   "vocab2",
+   "vocab3"
+  ]
+ },
+ "26:221": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab1",
+   "vocab4"
+  ]
+ },
+ "26:222": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab3",
+   "vocab4"
+  ]
+ },
+ "26:223": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab0",
+   "vocab1",
+   "vocab3"
+  ]
+ },
+ "26:224": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab0",
+   "vocab2"
+  ]
+ },
+ "26:225": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "vocab5",
+   "vocab6"
+  ]
+ },
+ "26:226": {
+  "state": "accepted",
+  "fields": [
+   "theme",
+   "note",
+   "reflection",
+   "vocab1",
+   "vocab4"
+  ]
+ },
+ "26:227": {
+  "state": "failed",
+  "fields": [
+   "note",
+   "action",
+   "vocab8",
+   "vocab12",
+   "vocab17"
+  ]
  }
 }

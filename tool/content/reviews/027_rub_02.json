@@ -1,0 +1,667 @@
+{
+ "27.theme.-219ced061c09e604": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "27.note.-607128b7c47ec5af": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "27.vocab1.79774a2e7ffedd74": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "27.vocab6.-3add7c931065bfa4": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "28.theme.-31815ad07dc02870": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "28.note.3f06db120c537acf": {
+  "verdict": "supported",
+  "id": "T7"
+ },
+ "28.vocab1.-7d927c276b6f638b": {
+  "verdict": "supported",
+  "id": "E2"
+ },
+ "28.vocab6.332b3c0bff08b003": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "28.vocab10.4de7ca3c5f7b195c": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "29.theme.1364396dc52fccb5": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "29.note.0e0abfd0ddf927ea": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "29.vocab2.-2db3b2651013f05d": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "29.vocab7.492d3ed6b826e260": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "30.theme.-24b828448a101ecd": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "30.note.708076de696a4df8": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "30.action.4a6e7595852ad898": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "30.vocab4.-38deb47b50cb1300": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "31.theme.2d8b5797e2bf252f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "31.note.3264c37dfe2e26a2": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "31.action.33abf808bd8f90e0": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "31.vocab1.66516328466cb571": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "31.vocab4.5004565c7fff96f7": {
+  "verdict": "supported",
+  "id": "K4"
+ },
+ "32.theme.-18d3f959f0525b97": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "32.note.-64a0f8676a3b97c6": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "32.action.-45675299477c1d1d": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "32.vocab3.38b6f825aa064795": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "32.vocab8.-2f27603b4b8508ff": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "32.vocab11.19b4934309ad1fe9": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "33.theme.-d94ce9f5c22e164": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "\"They would obey\" is not in M1 or N1 (M1 only says they are able to carry it out); it stands in N2, which must be cited. EN: \"The nobles answered that they had great strength and were mighty in war. Yet the decision was hers: she should consider what to command, and they would obey.\" AR: \"أجابها الأشراف بأنهم أصحاب قوة عظيمة وشدة في الحرب، لكن القرار لها، فلتنظر بم تأمرهم وهم مطيعون.\" SRC: M1,N1,N2"
+ },
+ "33.note.3f95992186bcd1ea": {
+  "verdict": "partly",
+  "id": "S2",
+  "why": "S2 only says they leaned to \"this view\"; that the view was fighting stands in S1, which must be cited. EN: \"Al-Sa'di says that they seemed to lean towards fighting. They still left the matter to her, because they knew her good sense, her firmness and her sincere care for them.\" AR: \"يذكر السعدي أنهم كأنهم مالوا إلى القتال، غير أنهم تركوا الأمر إليها لعلمهم بعقلها وحزمها ونصحها لهم.\" SRC: S1,S2"
+ },
+ "33.vocab5.70eec6794bc34f17": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "33.vocab9.192b82ab0bd60d5d": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "34.theme.-6fb649cad11b0620": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "34.note.-2cea7ee2eba80947": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "34.reflection.63c7270a1bbdd716": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "34.vocab6.-3764fac6a8c512c": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "34.vocab8.3f988fb7fa3c1a5a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "34.vocab10.-41b524c2187adb7c": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "35.theme.-528cef94632bfe8b": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "35.note.29fdf0acde88eb7d": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "35.vocab3.-1d925ea49fb06fd1": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "35.vocab4.-683a44edf7717c42": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "36.theme.-562e6b256d532b43": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "36.note.1d31f05549c21a82": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "36.reflection.101171cb7753f11f": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "36.vocab4.-32e0b0e682fbc6a8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "36.vocab15.3cde178f68716a1f": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "37.theme.1c93529789fe771b": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "In the Arabic \"إلى قومه\" can mean Sulayman's own people, and the English \"them\" has no owner. EN: \"Sulayman told the queen's envoy to go back to her people. If they did not submit, he would come to them with armies they could not withstand, and drive them out of their land humiliated and brought low.\" AR: \"أمر سليمان رسول الملكة بالرجوع إلى قومها، وأنذرهم: إن لم ينقادوا فسيأتيهم بجيوش لا طاقة لهم بمواجهتها، وسيخرجهم من أرضهم أذلة مهانين.\""
+ },
+ "37.note.-a75cbb59aa3ec5c": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "37.vocab5.-667f6eaa3bea319": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "37.vocab12.2d0099f7f0af2854": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "38.theme.62ce7e94319eb7c6": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "38.note.-63b8da1e903da0cd": {
+  "verdict": "partly",
+  "id": "B2",
+  "why": "The Arabic never names the throne, so \"طلبه\" and \"أراده\" have no owner; the English speaks of \"their\" wealth and Islam where B2 and the Arabic speak of hers. EN: \"Why Sulayman wanted the throne is explained in different ways. Among the reasons given: to have it before the queen's acceptance of Islam made her wealth forbidden to him, to show her the power of Allah, or to test her judgement.\" AR: \"اختلف العلماء في سبب طلب سليمان للعرش. ومما قيل: أنه أراده قبل أن يصير مال الملكة محرما عليه بإسلامها، أو ليريها قدرة الله، أو ليختبر عقلها.\""
+ },
+ "38.vocab2.-39e0ca26020badd4": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "38.vocab5.7e711eb697dde8aa": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "39.theme.-5ebfa35abdf87328": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "39.note.1139f3ce3a2817bd": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "39.vocab1.-7654c14593902e3a": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "39.vocab11.23216be6c739cbab": {
+  "verdict": "supported",
+  "id": "K4"
+ },
+ "39.vocab15.-2fcb11bba51ed7a9": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "40.theme.2925236c387b1f89": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "Unvowelled \"وعده\" reads \"and He promised him\" as easily as \"and he counted it\"; also \"it\" is never named as the throne in either language. EN: \"One with knowledge of the Book offered to bring the throne before Sulayman could blink. Seeing it before him, Sulayman called this a favour from his Lord, to test whether he would be thankful. Whoever gives thanks benefits himself, and Allah needs no one's thanks.\" AR: \"تعهد من عنده علم من الكتاب بإحضار العرش في أقل من طرفة عين. فلما رآه سليمان أمامه قال إن ذلك فضل من ربه، ليختبره أيشكر أم لا. ومن شكر فنفع شكره يعود إليه، والله غني عن شكر العباد.\""
+ },
+ "40.note.-1c81632278b4717a": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "40.action.-50aa7e4aee6dd4d9": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "40.vocab13.-2849f138dcd0230a": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "40.vocab23.52e341bc0c3a5f66": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "40.vocab36.-1a7a3555b200af20": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "41.theme.388effcacf547b15": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "41.note.6b4d95b1f6c5cad6": {
+  "verdict": "partly",
+  "id": "K1",
+  "why": "The Arabic lists her mind, her recognition and her steadiness; the English leaves out the recognition that K1 names. EN: \"It is reported that parts were added to the throne and parts taken away. Al-Sa'di explains that this was to test her mind, and Ibn Kathir that it was to test her recognition and steadiness.\" AR: \"نقل أن السرير زيد فيه ونقص منه. ويوضح السعدي أن المقصود اختبار عقلها، ويوضح ابن كثير أن المقصود اختبار معرفتها وثباتها.\""
+ },
+ "41.vocab1.-140b505dff62c3f3": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "41.vocab5.-778cc477d3c98da1": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "\"أتصل\" reads as \"I contact\" as easily as \"does she arrive\". EN: \"will she find the way; here, to recognising it\" AR: \"أتهتدي: هل تصل إلى الصواب، والمراد هنا معرفة سريرها\""
+ },
+ "42.theme.-4d0f258ef71cc3a0": {
+  "verdict": "partly",
+  "id": "M2",
+  "why": "The words are quoted as \"we had submitted to Allah\" before any view is named, but that object belongs only to the view that Sulayman is speaking; in the other view (S4, B3) it is submission to Sulayman. EN: \"When the queen came, she was asked whether her throne was like this one. She said that it looked like it. One explanation of the rest is that Sulayman says: we were given knowledge before her, and we had submitted to Allah.\" AR: \"لما جاءت الملكة سئلت هل سريرها مثل هذا، فأجابت بأنه يشبهه. ومما قيل في بقية الآية إنها من كلام سليمان: أنه ومن معه أوتوا العلم قبلها، وكانوا منقادين لله.\""
+ },
+ "42.note.1abd4c6bc814761d": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "42.action.-497dbc96ee800da3": {
+  "verdict": "misleading",
+  "id": "",
+  "why": "It does not follow: the note says the queen knew the throne and chose words that fitted both cases, while the action is about not being sure. EN: \"Before you answer a question, take a moment to choose words that are exact and true.\" AR: \"قبل أن تجيب عن سؤال، تمهل قليلا واختر كلمات دقيقة صادقة.\""
+ },
+ "42.vocab3.56659f9cd5f62e85": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "42.vocab6.-6c80818d40bd0ab8": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "42.vocab13.611621d58b7ccb71": {
+  "verdict": "partly",
+  "id": "N3",
+  "why": "The gloss fixes \"to Allah\" as settled, though the speaker is disputed and S4 and B3 give submission to Sulayman. EN: \"submitting, obedient; one view: to Allah\" AR: \"مسلمين: منقادين مطيعين، ومما قيل: لله\" SRC: M2,N3,S4"
+ },
+ "43.theme.-6bda90ab0c8023e8": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "43.note.-454b2d9f50b72dac": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "\"Another reading of the words\" suggests a different recitation; T5 and the Arabic mean another meaning. EN: \"Al-Sa'di says that she was clever enough to tell truth from falsehood, but false beliefs take away the heart's insight. Al-Tabari also accepts another meaning: that Sulayman kept her from what she used to worship.\" AR: \"يذكر السعدي أن للملكة من الذكاء ما تعرف به الحق من الباطل، ولكن العقائد الباطلة تذهب بصيرة القلب. ويقبل الطبري أيضا معنى آخر: أن سليمان منعها مما كانت تعبده.\""
+ },
+ "43.vocab0.-64a88ae57fc0db88": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "43.vocab5.461eba909db4261c": {
+  "verdict": "supported",
+  "id": "E1"
+ },
+ "44.theme.-238f5275182ffc5a": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "44.note.-6c00797a25cb70a": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "44.prayer.-7253206cd6124f43": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "44.vocab3.-78903a2dc8c28f4f": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "44.vocab7.-79c2d12499d4128d": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "\"Deep\" is in neither cited sentence nor in the Arabic. EN: \"water with moving waves\" AR: \"لجة: ماء تتردد أمواجه\""
+ },
+ "44.vocab14.2705f4d5e2cfb9ec": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "44.vocab16.78f52194aad9da0a": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "45.theme.5cc4400cdd05e346": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "45.similar.-360dfe14373027b8": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "45.vocab4.-4e63950027d0bc4": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "45.vocab11.2d64acd0604039ce": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "45.vocab12.-41b0e135cd1452cc": {
+  "verdict": "supported",
+  "id": "T6"
+ },
+ "46.theme.-694b9011008b9921": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "That he spoke to those who disbelieved is not in M1 or M2; it stands in N1, which must be cited. EN: \"Salih asked those of his people who disbelieved: why do you want the punishment to come quickly, before mercy? Why not ask Allah to forgive your sins, in the hope that He will have mercy on you?\" AR: \"سأل صالح الكافرين من قومه: لماذا تطلبون تعجيل العذاب قبل الرحمة؟ فهلا طلبتم من الله مغفرة ذنوبكم رجاء أن يرحمكم.\" SRC: M1,M2,N1"
+ },
+ "46.note.2054ef1af1f90ca9": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "46.prayer.293e187e85a46d75": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "46.vocab3.55b3e50ed4b7a5c1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "46.vocab4.-676f92c66acd3982": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "46.vocab8.-32b11e9a5fd663e3": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "47.theme.64706eb6331112f1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "47.similar.6217b6883c76fc39": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "47.vocab1.-320bac26985ff44b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "47.vocab6.6cd1a3764969c0c1": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "47.vocab12.-2cda81638731141c": {
+  "verdict": "supported",
+  "id": "B6"
+ },
+ "48.theme.-21dedf09aa1bcaed": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "48.note.-938ca7f21a38ef2": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "48.action.-5e693810c3c97e92": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "48.vocab4.-824b0811646ddbd": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "48.vocab9.-41fcad1f4996f380": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "49.theme.0a83ec58989160d7": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "\"إنكار حضورهم أمام قريبه\" also reads as denying that they appeared before his relative, not denying presence at the killing. EN: \"The nine told one another to swear by Allah that they would come to Salih by night and kill him and his family. Then they would tell his next of kin that they had not been present at the killing, and claim to be truthful.\" AR: \"طلب التسعة بعضهم من بعض أن يحلفوا بالله على مباغتة صالح ليلا وقتله هو وأهله، ثم أن يقولوا لقريبه المطالب بدمه إنهم لم يحضروا القتل، وإنهم صادقون في قولهم.\""
+ },
+ "49.note.-35e3a553b12d185": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "49.vocab1.-443d60a32b32369a": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "49.vocab3.46ab6b3bb6031e4b": {
+  "verdict": "partly",
+  "id": "B2",
+  "why": "The English says \"attack\", the Arabic and B2 say \"kill\". EN: \"we will surely kill him by night\" AR: \"لنبيتنه: لنقتلنه ليلا\""
+ },
+ "49.vocab7.-4907109ddbd67d7e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "50.theme.-39d6b05353dbb016": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "50.note.35da3da6593ed46f": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "50.vocab0.-2a9ebcf7ec8fab5d": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "50.vocab6.-421c1a3f28cc0c7e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "51.theme.-3e7072c6b890ead6": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "51.note.0124dfff5f8847fe": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "51.vocab3.27dab2039c60b272": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "51.vocab6.458f3fed7e69fc84": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "52.theme.-dbc9d309594b6d1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "52.note.090ddbe7da2e3a81": {
+  "verdict": "partly",
+  "id": "S2",
+  "why": "\"أهل العلم\" commonly means the scholars; S2 and the English mean anyone who knows these truths. EN: \"Their wrong was to worship others with Allah and to deny their prophet. Al-Sa'di says that people who know the truth of things learn from this: wrongdoing ends in ruin, while faith and justice end in safety and success.\" AR: \"كان ظلمهم الشرك بالله وتكذيب نبيهم. ويذكر السعدي أن من يعلمون الحقائق يعتبرون بهذا: فعاقبة الظلم الهلاك، وعاقبة الإيمان والعدل النجاة والفوز.\""
+ },
+ "52.vocab2.-1427966e247a70cc": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "52.vocab8.-55a767d33e56fa50": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "53.theme.-2444a32732ea1e16": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "53.prayer.158bf1176feac76c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "53.vocab0.2e246df93deca145": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "53.vocab4.-295cffc7ccaef21f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "54.theme.-746ba9023754eba1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "54.note.4c1ed40ad9b8b688": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "54.vocab5.-74bfa3c74e166a4e": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "54.vocab7.-738ef21a8b966637": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "55.theme.37b530a59c6517e9": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "55.vocab3.1b28a88e8563349d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "55.vocab10.-4f4c79779fcef7b6": {
+  "verdict": "supported",
+  "id": "N3"
+ },
+ "33.theme.-42f19393c55dc1b8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "33.note.448c40cae59dcf8c": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "37.theme.-49d87fd4001d7f03": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "38.note.-38b019a374d814fc": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "40.theme.42d813f4f02cdb39": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "41.note.-376ba2822b005934": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "41.vocab5.3e6e009376d3c2ab": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "42.theme.-3a41648182260408": {
+  "verdict": "partly",
+  "id": "M2",
+  "why": "The Arabic adds \"ومن معه\" (he and those with him were given the knowledge). No cited sentence says who shares the \"we\" with Sulayman, and the English does not say it either, so the languages differ and the addition has no source. EN: \"When the queen came, she was asked whether her throne was like this one. She said that it looked like it. One explanation of the rest is that Sulayman says: Allah gave us knowledge before her, and we had submitted to Him.\" AR: \"لما جاءت الملكة سئلت هل سريرها مثل هذا، فأجابت بأنه يشبهه. ومما قيل في بقية الآية إنها من كلام سليمان، ومعناها: أعطانا الله العلم قبلها، وكنا منقادين له.\""
+ },
+ "42.action.-1c95e1e1ca6ad235": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "42.vocab13.1bd33a22150297b4": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "43.note.-16c7fb398648168c": {
+  "verdict": "partly",
+  "id": "T6",
+  "why": "The wording is sound but the sources are incomplete: T5 is only the opening of a conditional sentence. That al-Tabari accepts this meaning, and that it means \"kept her from\", stands in T6, which is not cited. Keep the text and add T6. EN: \"Al-Sa'di says that she was clever enough to tell truth from falsehood, but false beliefs take away the heart's insight. Al-Tabari also accepts another meaning: that Sulayman kept her from what she used to worship.\" AR: \"يذكر السعدي أن للملكة من الذكاء ما تعرف به الحق من الباطل، ولكن العقائد الباطلة تذهب بصيرة القلب. ويقبل الطبري أيضا معنى آخر: أن سليمان منعها مما كانت تعبده.\" SRC: S1,T1,T5,T6"
+ },
+ "44.vocab7.40eaff6f35f12699": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "46.theme.100a85041f8d37d6": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "Salih's question is given as settled in one sense (asking for the punishment before mercy, M1). The cited N1, and also S1, explain it differently: hurrying to evil deeds before good ones. The theme must show that there is more than one explanation. EN: \"Salih asked those of his people who disbelieved: why do you want the punishment to come quickly, before mercy? Another explanation: why do you rush to evil deeds before good ones? He urged them to ask Allah's forgiveness, in the hope of His mercy.\" AR: \"سأل صالح الكافرين من قومه: لماذا تطلبون تعجيل العذاب قبل الرحمة؟ ومما قيل في معناه أيضا: لماذا تسارعون إلى السيئات قبل الحسنات؟ وحثهم على طلب المغفرة من الله رجاء رحمته.\" SRC: M1,M2,N1,S1"
+ },
+ "49.theme.42ba39234bfb8fe9": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "49.vocab3.7d79f80be9c0dea3": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "52.note.-6ea45108a39e7a7f": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "42.theme.707a64acde91ab77": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The Arabic says سريرها, which a modern reader takes as \"her bed\"; every passage says عرش and the English says \"throne\", so the two languages differ in meaning. Only this word is at fault. EN: \"When the queen came, she was asked whether her throne was like this one. She said that it looked like it. One explanation of the rest is that Sulayman says: Allah gave us knowledge before her, and we had submitted to Him.\" AR: \"لما جاءت الملكة سئلت هل عرشها مثل هذا، فأجابت بأنه يشبهه. ومما قيل في بقية الآية إنها من كلام سليمان، ومعناها: أعطانا الله العلم قبلها، وكنا منقادين له.\""
+ },
+ "43.note.717970540a6265ee": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "46.theme.-60e8b8c9d2210a69": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "38.theme.72713c22bf7e73a4": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "39.theme.-65c9d2b1ddd5e67a": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "41.theme.723f8c8178ed512f": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "41.note.-2aa678a3c8c45116": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "41.vocab5.-3d5829bb9ebda90f": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The English \"recognising it\" has no owner inside the gloss, while the Arabic names her throne. The basic sense also differs: English \"find the way\", Arabic \"reach what is right\" (الصواب), a wording found only in S1, which is not cited. EN: \"will she find the way; here, to recognising her throne\" AR: \"أتهتدي: هل تجد الطريق، والمراد هنا التعرف على عرشها\" SRC: M1,T7"
+ },
+ "41.vocab5.-5b7a4481f86d85b0": {
+  "verdict": "supported",
+  "id": "M1"
+ }
+}

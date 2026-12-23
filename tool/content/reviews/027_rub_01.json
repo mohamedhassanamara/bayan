@@ -1,0 +1,583 @@
+{
+ "1.theme.35dfeb977fb0eb6c": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "1.note.237815594546d9e8": {
+  "verdict": "supported",
+  "id": "K4"
+ },
+ "1.action.5a5cc289b8861164": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "1.vocab0.-6055e648e5505d56": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "1.vocab5.2b4ac2a81f76fa92": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "2.theme.6fc60bb81a29d1ef": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "2.similar.20fd7cc0460ec8bd": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "2.vocab0.-159dc02a5e5e37ca": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "2.vocab1.11b546bea2a76e43": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "3.theme.0cf7564c335ef375": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "3.note.-49b7e3d789c50885": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "3.prayer.51b597f1d74dd0dd": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "3.vocab1.0187d66b3fc750dd": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "3.vocab8.238520418396a1bc": {
+  "verdict": "supported",
+  "id": "S4"
+ },
+ "4.theme.0f2d6abc9798e8bd": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "4.similar.-6b41eb5a01f96241": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "4.vocab5.23146565a77912e6": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The Arabic gloss, unvowelled, reads as the adjective \"good\" (hasanan) as easily as \"We made good\". EN: \"We made attractive\" AR: \"زينا: جعلنا الشيء يبدو حسنا\""
+ },
+ "4.vocab9.77c4c44c4ba58f6b": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "5.theme.668a319cb6355d2a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "5.note.2499e11760988d96": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "5.vocab3.714bf3970c0d840a": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "5.vocab9.5fb7a64d46fc3c00": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "6.theme.7d81e4196488f3f8": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "6.similar.-77cf5bd5012a2967": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "6.vocab1.-39a92deb0cf2b466": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "6.vocab5.-2b2b260c0acc3389": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "7.theme.6b6ac610cdf150ce": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "7.note.-594a7cb3910d707b": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "7.reflection.4a1ff68c22d9f1a6": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "7.vocab5.-7e93a4450750ff86": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "7.vocab12.7dfd36c9ffcb2410": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "7.vocab15.-5f6e0323b7fc72b9": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "8.theme.1d24d067e15c1613": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "8.note.-5166e5d0c890c5cc": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "8.vocab2.-4bd5c615fdb2d3dd": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "8.vocab4.-2c401399ca2e0e8e": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "9.theme.-3d3a15472f66ec3c": {
+  "verdict": "partly",
+  "id": "N2",
+  "why": "Unvowelled \"عرف الله موسى بنفسه\" also reads \"Musa knew Allah by himself\", so who tells whom is unclear. EN: \"Allah told Musa that He is Allah, who alone deserves worship: the Mighty, whom no one can overcome, and the Wise in His creation, His decree and His law.\" AR: \"أخبر الله موسى بأنه هو الله المستحق للعبادة وحده، العزيز الذي لا يغلبه أحد، الحكيم في خلقه وتقديره وشرعه.\""
+ },
+ "9.similar.2cd3097128bf6cb3": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "9.vocab4.61b6044da64d5dc9": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "9.vocab5.6e39b2a553374db6": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "10.theme.373eec3927360232": {
+  "verdict": "supported",
+  "id": "N3"
+ },
+ "10.note.19d205528aac5747": {
+  "verdict": "partly",
+  "id": "B2",
+  "why": "English and Arabic differ in strength: B2 and the Arabic call this fear a condition of faith, the English only says it \"belongs to faith\". EN: \"Al-Sa'di says that Musa's alarm was in keeping with human nature. Al-Baghawi explains that the messengers have no fear once Allah has made them safe, while the fear of Allah that is a condition of faith never leaves them.\" AR: \"يذكر السعدي أن فزع موسى كان على مقتضى طبيعة البشر. ويوضح البغوي أن الرسل لا يخافون إذا آمنهم الله، أما الخوف من الله الذي هو شرط الإيمان فلا يفارقهم.\""
+ },
+ "10.action.-228740ab36690647": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "10.similar.-4d593b49f74ec895": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "10.vocab4.-53795fd2cf8f1291": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "10.vocab6.-58d2ec5c95db6d0a": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "10.vocab10.7ffae9afad7be7b8": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "11.theme.-67f085ab7d6ec223": {
+  "verdict": "supported",
+  "id": "N3"
+ },
+ "11.note.-7c0a7c93dc477a5f": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "11.reflection.2bffec3e727b363c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "11.similar.7fb28daf476c0365": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "11.vocab2.-6ff8f28d83a2dccb": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The Arabic says \"exceeded the limit\", which stands only in N3 (not cited), while the English says \"did wrong\"; the two glosses differ. EN: \"he overstepped the limit; here, he wronged himself by a sin\" AR: \"ظلم: تجاوز الحد، والمراد هنا أنه ظلم نفسه بالذنب\" SRC: N3,M1"
+ },
+ "11.vocab4.-6dc4a5dd95e1e402": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "12.theme.-565410c789b7675f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "12.note.-17fdbeb429f8ffc9": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "12.similar.-3838d1223b3a3332": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "12.vocab3.1b7e5dfdaefcf89d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "12.vocab8.-6e746fdbead29567": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "12.vocab18.17db742afc060d83": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "13.theme.-10c8623dfb7f3a31": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "13.note.-5bd1c85c0e51ab57": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "13.vocab3.-9ee1728e476262a": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "13.vocab6.-75074489ba7f2fd1": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "14.theme.-73d923908da9fb75": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "14.note.2ac1d13afddad8d7": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "14.reflection.018ddce6f9429f34": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "14.vocab0.20b480a52082fab0": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "14.vocab2.6fdab68a1cb79515": {
+  "verdict": "supported",
+  "id": "T5"
+ },
+ "14.vocab5.04959e392182d2c4": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "15.theme.-45d1b5611d22cb90": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "15.note.-26e801b53081a619": {
+  "verdict": "partly",
+  "id": "S5",
+  "why": "S5 and the Arabic call this the mark (\"عنوان\") of a person's happiness; the English says happiness \"lies in\" it, which is stronger and different. EN: \"The verse shows the honour of knowledge. Al-Sa'di adds that the mark of a person's happiness is to thank Allah and to see every blessing as coming from Him, without boasting about it.\" AR: \"في الآية دليل على شرف العلم. ويضيف السعدي أن عنوان سعادة العبد أن يشكر الله، وأن يرى النعم كلها منه، فلا يفخر بها.\""
+ },
+ "15.reflection.-3995bfda9efd5dfb": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "15.vocab1.1b4769d482b395eb": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "15.vocab9.-6333bd6bac5c7e36": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "16.theme.7840bbb421644661": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "\"He told the people that they had been taught\" lets \"they\" be the people, in both languages, and unvowelled \"علموا\" also reads \"they knew\". The owners are Sulayman and his father (M1). EN: \"Sulayman followed his father Dawud in prophethood, knowledge and kingship. Speaking of Allah's favour to him and his father, he told the people: Allah has let us understand the speech of birds and given us of all things, and this is a clear favour.\" AR: \"خلف سليمان أباه داود في النبوة والعلم والملك. وقال للناس متحدثا بنعمة الله عليه وعلى أبيه: إن الله أفهمنا كلام الطير، وأعطانا من كل شيء، وهذا فضل ظاهر.\""
+ },
+ "16.note.62dc0763e27877dc": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "16.similar.772bc64b6bb5fb42": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "16.vocab0.7fc4824a87032891": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "16.vocab7.14dc752c74686c44": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "16.vocab17.338e67c1b7fb7acb": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "17.theme.1a64b08530ac20cb": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "17.note.-b074a56c6ed5c49": {
+  "verdict": "supported",
+  "id": "T10"
+ },
+ "17.action.-6e491f6bb0fdf713": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "17.vocab0.-7f68e3a62c40d60": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "17.vocab8.-7da90020781f67b1": {
+  "verdict": "supported",
+  "id": "B6"
+ },
+ "18.theme.1b4efba5bd4f86fb": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "18.note.-7067cc4dfc954037": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "18.action.12482050d3f208fe": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "18.vocab11.49a53f80521ddf18": {
+  "verdict": "supported",
+  "id": "E1"
+ },
+ "18.vocab13.-6186db6849334141": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "18.vocab18.769eb157ffb71c01": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "19.theme.33b4ed212a58f2a7": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "19.note.73b7c629bafbb71f": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "19.prayer.49fe34dfa95e10de": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "19.vocab0.-aedceaaa946b191": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "19.vocab6.12f4cf831a131178": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "19.vocab18.-37b277001da6f685": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "20.theme.36d71be059b454ea": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "20.note.-7e66fb69e75222d2": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "20.action.-7ff221c1a434c083": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "20.vocab0.-3ed89d2ed70f550b": {
+  "verdict": "supported",
+  "id": "S6"
+ },
+ "20.vocab7.-1d1531bd83f1f490": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "21.theme.-25e8b8918b489c07": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "21.note.7df6b0a90faef659": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "21.reflection.-67c062ae8ed20efd": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "21.vocab7.7081c0dd4974be6b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "21.vocab8.-c5a1fdfd159eaa8": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "22.theme.6a0cbf53f1a43a46": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "22.note.-58de3ab8d24cbf81": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "22.action.-79f89d204943699c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "22.vocab4.-12f55204ada2b9b5": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "22.vocab11.24e93fef5c8a32b6": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "22.vocab12.214a529055a8157f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "23.theme.47593837e0ed75da": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "23.note.-68b2cfe874d1efbe": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "23.vocab3.7f5be005f2fb71cf": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "23.vocab9.-545d5a963f575eb2": {
+  "verdict": "supported",
+  "id": "K6"
+ },
+ "24.theme.-1dc632b07e1fa6aa": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The English says they bowed down to the sun, the Arabic says they worshipped it; the languages differ and the Arabic loses the prostration that M1 names. EN: \"The hoopoe found the queen and her people prostrating to the sun instead of Allah. Satan had made their deeds seem good to them and turned them away from the true path, so they were not guided to it.\" AR: \"وجد الهدهد الملكة وقومها يسجدون للشمس بدلا من الله. وقد حسن الشيطان لهم أعمالهم، فصرفهم عن طريق الحق، فهم لا يهتدون إليه.\""
+ },
+ "24.note.4d82a1f98fb42173": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "24.vocab2.015c02d9da803efe": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "24.vocab11.1261abca2c655749": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "24.vocab13.63a41eb0f581ac4c": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "25.theme.-491975f29e6b9c6b": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "25.note.-1f283e9c46214fe5": {
+  "verdict": "supported",
+  "id": "B5"
+ },
+ "25.action.5a288d5c913bea9b": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "25.similar.-5c75e9573f943821": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "25.vocab5.-6edf0ddd8cbaffc4": {
+  "verdict": "supported",
+  "id": "B6"
+ },
+ "25.vocab13.-69da48c0e717ef54": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "26.theme.19b530504dca2f40": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "26.note.-825d4b0b01f488c": {
+  "verdict": "partly",
+  "id": "B2",
+  "why": "The first sentence, that the hoopoe called her throne great, is not in B2 or T3; and the English leaves out the queen's throne that the Arabic names in the second view. EN: \"Al-Baghawi says that the queen of Sheba's throne, great as it was, was small beside the Throne of Allah. Al-Tabari adds that neither her throne nor any other resembles the Throne of Allah.\" AR: \"يذكر البغوي أن عرش ملكة سبأ، وإن كان عظيما، صغير في جنب عرش الله. ويضيف الطبري أن عرش الله لا يشبهه عرشها ولا غيره.\""
+ },
+ "26.prayer.75fe04262db5e27d": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "26.vocab2.280f4ebeccf68b60": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "26.vocab7.-2f3903f2ee68ef3f": {
+  "verdict": "partly",
+  "id": "K1",
+  "why": "The Arabic adds \"none among created things is bigger than it\", absent from the English, and without saying that the word describes the Throne; a learner could apply it to Allah. EN: \"great, mighty; here, describing the Throne\" AR: \"العظيم: الكبير الجليل، وهو هنا وصف للعرش\""
+ },
+ "4.vocab5.-237b7ecdf6c01941": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "9.theme.07dc9584ec57f564": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "10.note.2169bf4ff0cf1b67": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "11.vocab2.-50c613a789e7b008": {
+  "verdict": "supported",
+  "id": "N3"
+ },
+ "15.note.-77384b080712d350": {
+  "verdict": "supported",
+  "id": "S5"
+ },
+ "16.theme.-2805435ed8dc2bb9": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "24.theme.68cc4efb5d3ff3dd": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "26.note.-72478456c14f89bb": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "26.vocab7.-6296056345928fa4": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "23.theme.-2b0189c59645ae60": {
+  "verdict": "supported",
+  "id": "M1"
+ }
+}
