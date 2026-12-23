@@ -1,0 +1,476 @@
+{
+ "66.theme.-74ea32a2cbd3c800": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "66.note.45f6c00707caee72": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "66.reflection.-4acb2f493cf316c6": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "66.vocab2.7801a5b9f189707e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "66.vocab12.53511d933f16fb2f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "66.vocab17.75f3d835df83f33a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "67.theme.-516e67044380608b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "67.note.514eff72814ea23a": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "67.action.-77a8a4b3912eb2bc": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "67.similar.4e9f5865f4a8ee56": {
+  "verdict": "partly",
+  "id": "K1",
+  "why": "K1 brings 22:5 with \"كقوله\" after speaking of those who die before birth or before old age, not as an explanation of the fixed term. EN: \"On those who die before old age, some even before birth, Ibn Kathir points to {{ayah:22:5:24-33}}.\" AR: \"وفيمن يموت قبل الشيخوخة، ومنهم من يموت قبل أن يولد، يذكر ابن كثير قوله تعالى: {{ayah:22:5:24-33}}.\""
+ },
+ "67.vocab7.-e0a51cb15e393bb": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "67.vocab16.-463cd47c814e608a": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "67.vocab26.678801c24db28380": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "68.theme.684a30c8a2da1ec7": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "68.note.0c780ba9dd128284": {
+  "verdict": "supported",
+  "id": "T5"
+ },
+ "68.reflection.-51e95029fe892116": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "68.similar.-355ab051fa9365c": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "68.vocab2.04481c31275b49e2": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "68.vocab3.-29b04dab00284022": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "68.vocab5.-2c7248811b0e5ce8": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "69.theme.2023846697e5fd86": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "69.note.-53955d006c3513a1": {
+  "verdict": "partly",
+  "id": "T5",
+  "why": "T5 says only \"أهل القدر\"; that these are people who deny the decree comes from T10, which is not cited. Text can stay with the added source. EN: \"Al-Tabari explains this of the idolaters of the Prophet's people, and mentions that commentators differed: some said it means those who deny the decree, and others said the idolaters.\" AR: \"يفسر الطبري الآية بالمشركين من قوم النبي، ويذكر أن المفسرين اختلفوا: فقال بعضهم إن المراد المكذبون بالقدر، وقال آخرون إنهم أهل الشرك.\" SRC: T2,T5,T10,T11"
+ },
+ "69.vocab4.0422073403feda63": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "69.vocab8.-4d26cf690792bd22": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "69.vocab9.-27be267fc59ae669": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "70.theme.3deaa83a4611f364": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "70.note.2a92b378fba1fe87": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "70.similar.-171919768dfb17e2": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "70.vocab1.4f2cd37aba5caf29": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "70.vocab2.-633226eb7007de2e": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "71.theme.-22625c835b109785": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "In the English \"its outcome\" refers to the Quran, not to their denial as in the Arabic and N1. EN: \"Those who denied the Quran will know the outcome of their denial when shackles are on their necks and chains on their feet, and the angels of punishment drag them.\" AR: \"يعلم المكذبون بالقرآن عاقبة تكذيبهم حين توضع القيود في أعناقهم والسلاسل في أرجلهم، وتجرهم ملائكة العذاب.\""
+ },
+ "71.note.3e041c26e9683c1b": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "71.vocab1.0acb6db4d3608aa8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "71.vocab4.-3d9af38bf94e1515": {
+  "verdict": "supported",
+  "id": "E1"
+ },
+ "71.vocab5.-686258513a0d6e9b": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "72.theme.00aa1e201d826351": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "72.note.-6d8011fec7bd8215": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "72.vocab1.-5e6e055b106e73f7": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "The Arabic says only very hot water, weaker than the English \"boiling\" and than M1 and S1. EN: \"the boiling water\" AR: \"الحميم: الماء الذي اشتد غليانه\""
+ },
+ "72.vocab5.3ac6aaf4e05aaf6e": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "73.theme.-3469d87daf31df33": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "73.note.-136a0a56271beca7": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "73.vocab1.7fa68df40545fd29": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "\"خوطبوا بالقول\" means \"they were addressed\", not \"it was said\", and the cited sentences only repeat the word without explaining it. DROP"
+ },
+ "73.vocab6.-4a87856bf81aeb7": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "74.theme.30555e0c37817124": {
+  "verdict": "partly",
+  "id": "M3",
+  "why": "\"Allah lets the disbelievers go astray\" softens \"يضل الله\" (E3: leads astray) and differs from the Arabic. Also \"nothing worthy of worship\" gives one of two disputed meanings as settled, while the note and K3 report denial too. EN: \"The idolaters are asked about the gods they worshipped besides Allah. They will answer: they have gone from us, and we were not worshipping anything before. In this way Allah leads the disbelievers astray.\" AR: \"يسأل المشركون عن الآلهة التي عبدوها من دون الله، فيجيبون: غابوا عنا، وما كنا نعبد من قبل شيئا. وهكذا يضل الله من كفر به.\" SRC: M1,M2,M3,T2,T3"
+ },
+ "74.note.-581ff9003cfca2fe": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "74.reflection.0846c7c0d3384049": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "74.similar.5be766bb0d538407": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "74.vocab4.-2982d1bbe77d325c": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "74.vocab9.72fa7bda10371b69": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "75.theme.-129fed096a5e214": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "75.note.17506dc03d563fb1": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "75.action.5eb15276a53d1898": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "75.similar.333ec92c379820bd": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "75.vocab3.4daecfb716a8630e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "75.vocab10.1024419def0fdb4a": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "76.theme.-41fc32445b8300ef": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "76.note.-75b615fe966db338": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "76.prayer.-2f53ca7a6ec19766": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "76.vocab3.356c3b32dcf351bf": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "76.vocab6.33a470a39db25c32": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "77.theme.-29995aafc1006897": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "77.note.72e254e6d8c3c4b8": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "77.reflection.-37fd4fcaa68f5e9c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "77.vocab0.-3ac3f15c5c04b543": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "77.vocab6.-550db53a9a854d4b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "77.vocab11.3959ff6e7f0b365e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "78.theme.-6912b5651dd52ac": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "78.note.-3fd3c07a374f04a8": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "78.action.414da1d6a02a516b": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "78.vocab7.1924f4d05b4cd373": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "78.vocab21.506fdbc5912dddea": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "78.vocab31.0-cea39dec5ab7d6": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "79.theme.-39bae667723c4b25": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "79.note.-7ac608eb1acc2ee4": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "79.action.2c3bfd9904c745ae": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "79.vocab4.-285b626758acb38f": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "79.vocab5.-7a222fcae8e55c76": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "80.theme.59b96667a26295ab": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "80.note.-41f18aa9a5a0c455": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "80.reflection.307666ed9bd1e73f": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "80.similar.-79f0131f7f1de799": {
+  "verdict": "supported",
+  "id": "T5"
+ },
+ "80.vocab2.-5a34642ae3eab3cf": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "80.vocab5.-6cc6b27cfd124adc": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "80.vocab10.088c9f25bfc4baff": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "81.theme.3d47658876ea57ca": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "81.note.-6343b47b6291a920": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "81.action.6715b43ad4df9240": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "81.vocab0.-628a426878e80fb2": {
+  "verdict": "supported",
+  "id": "T5"
+ },
+ "81.vocab5.-615047136e7261ec": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "82.theme.-30bcd5e32c9c7dd4": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "82.note.0f065e87201dd512": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "82.vocab14.-4caf1d33eb728ed8": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "82.vocab20.-f94272bdff0bfaf": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "82.vocab24.1dafebf1af849324": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "83.theme.-3cf867a93365e6db": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "83.note.-3c16d960f64271c4": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "83.reflection.4a180b0a765d3031": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "83.vocab9.4ac60b6847665670": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "83.vocab14.-1da6e5b87900f39": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "84.theme.44ccdfed9d7375c0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "84.note.-9e05543d26b37f9": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "84.similar.1fa1ca87ddb6820b": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "84.vocab2.73b0873f9d25341f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "84.vocab7.-357eb6a4c222dda4": {
+  "verdict": "supported",
+  "id": "T6"
+ },
+ "85.theme.-64e529efebb0739b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "85.note.-38fcebbcf6ce1365": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "85.prayer.6976d232ed567b2e": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "85.vocab2.-4d3ebac6219761de": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "85.vocab7.-5c1497d8a3a477af": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "85.vocab11.-20a473e7708d072d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "67.note.-c53a75a34ae8b39": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "67.similar.-4e521451065e57ee": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "69.note.-485ff92736d3932c": {
+  "verdict": "supported",
+  "id": "T5"
+ },
+ "71.theme.42844647e6ce99fc": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "72.vocab1.-59b3f1553e302502": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "74.theme.4cdf77510f6eed5a": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "83.vocab4.20c66e1b97dfb00d": {
+  "verdict": "supported",
+  "id": "B1"
+ }
+}
