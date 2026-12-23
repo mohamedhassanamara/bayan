@@ -1,6 +1,6 @@
 # Progress
 
-**Next action:** Phase 8, finish surahs 27 and 26 (drafts may exist in tool/content, not yet reviewed), then on down to surah 2 (`dart run tool/content.dart next`, process in `tool/review/README.md`).
+**Next action:** Phase 8 is paused by the user after surah 26: do not start surah 25 or below until they ask. When they do, carry on down to surah 2 (`dart run tool/content.dart next`, process in `tool/review/README.md`).
 
 ## Phase 0: migrate
 - [x] 0.1 Audit of the web project
@@ -63,4 +63,5 @@ Per unit (`dart run tool/content.dart next`): write from passages, `check` clean
 - [x] 33 (73 ayahs), reviewed, read whole, shipped in content pack 10
 - [x] 32, 31, 30 (124 ayahs), reviewed, read whole, shipped in content pack 11
 - [x] 29, 28 (157 ayahs), reviewed, read whole, shipped in content pack 12
-- [ ] 27 back to 2 (3245 ayahs): see `dart run tool/content.dart status`
+- [x] 27, 26 (318 of 320 ayahs), reviewed, read whole, shipped in content pack 13. 27:42 and 26:198 show the general lesson: their theme was turned down three times and dropped
+- [ ] 25 back to 2 (2925 ayahs), paused by the user: see `dart run tool/content.dart status`
