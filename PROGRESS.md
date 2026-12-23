@@ -1,6 +1,6 @@
 # Progress
 
-**Next action:** Phase 8, next unit from `dart run tool/content.dart next`.
+**Next action:** Phase 8, write 49/rub_01, then on down to surah 2 (`dart run tool/content.dart next`, process in `tool/review/README.md`).
 
 ## Phase 0: migrate
 - [x] 0.1 Audit of the web project
@@ -53,4 +53,5 @@
 Per unit (`dart run tool/content.dart next`): write from passages, `check` clean, `packet`, a fresh reviewer writes `tool/cache/review/<unit>.json`, `record`, fix at most twice or `drop`, whole-surah reading, `finish`, commit. New long surahs need their folder under `assets:` in `pubspec.yaml`. Then `dart run tool/build_pack.dart --bump` and rebuild the site.
 - [x] 67 to 77 (416 ayahs), reviewed, read whole, shipped in content pack 3
 - Process, briefs and helpers: `tool/review/README.md`. Drafts of a batch in progress stay uncommitted in `tool/content/` until the surah ships
-- [ ] 66 back to 2: see `dart run tool/content.dart status`
+- [x] 50 to 66 (611 ayahs), reviewed, read whole, shipped in content pack 4
+- [ ] 49 back to 2 (4623 ayahs): see `dart run tool/content.dart status`
