@@ -159,5 +159,795 @@
  "5.theme.2514c79303be5091": {
   "verdict": "supported",
   "id": "M1"
+ },
+ "6.theme.-75a986d22726d39c": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The meaning is supported, but the Arabic repeats the verse word for word (\"للذين كفروا بربهم عذاب جهنم\", five words) as plain card text, which the rules do not allow outside a {S:A:f-t} quote. Fix AR: \"من كفر بربه فله في الآخرة عذاب النار، وساء المرجع الذي يرجع إليه\"."
+ },
+ "6.note.467d996cd31b81fc": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "6.reflection.-692d2ab84a7e8626": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "6.prayer.-6545567b4a745012": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "6.vocab1.0acef43660f7208e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "6.vocab6.64a5a8f3a8b78cae": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "7.theme.015f58f61eabb4fb": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "7.note.28f752bebf167bb0": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "7.reflection.-1a1e147c5a39d7fa": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "7.prayer.0d4dd207c3ffb1e6": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "7.vocab1.2e4a98038f84f09f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "7.vocab5.0aeec676306afc9e": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "7.vocab7.0528a3b4f36c464d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "8.theme.6a00d4efcf8147a6": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "8.note.-109510fa6550ce16": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "8.reflection.682b04b505bbde2b": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "8.action.-28cf5ee513612e2e": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "8.similar.-69c3a012a7d2db60": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "8.vocab1.-7b492db4d415b634": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "8.vocab3.-6222db72423292ef": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "8.vocab7.72f3c791133b8d4d": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "8.vocab9.38cd86246b404453": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "9.theme.-20cc8b2064f4e0db": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "9.note.427e81ae8f8bdbb3": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "9.reflection.30f8222d1f75c37f": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "9.action.-18a5336c1959c384": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "9.vocab1.6ceabdeb9731ea57": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "9.vocab5.3c98eafdabcbbc12": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The languages differ in strength: English \"denied, called it false\" is an active rejection, Arabic \"لم نصدق\" is only not believing. Fix AR: \"فكذبنا: رددنا قوله وعددناه كذبا\"."
+ },
+ "9.vocab16.33055a3d64774c86": {
+  "verdict": "supported",
+  "id": "T5"
+ },
+ "10.theme.1abf4a4e6e4a7fbe": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "10.note.-5159647225b5f607": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "10.reflection.-d0cb821eacfd6bc": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "10.action.56ff4a2f89a19fcd": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "10.vocab3.-2cc61cb5beded7d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "10.vocab5.6232a7ec3d053cd8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "10.vocab10.378835e5788eb66b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "11.theme.26e002aa0983478f": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "M1 and N1 have \"فبعدا لأهل النار\", a declaration against them (\"away with\", E2), and the Arabic keeps it. The English turns it into a plain description, \"are far removed\". Fix EN: \"So away with the people of the Fire, far from Allah's mercy.\""
+ },
+ "11.note.38ca52e9e1ab9812": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "11.reflection.-4f1a1bda741429c8": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "11.action.62a7c6ef89fe2332": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "11.vocab0.-3dbee323c10a16fe": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "11.vocab1.-7f312b805027ccb0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "11.vocab2.-749073e3027f2b67": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "12.theme.5d44bf5f17a5a430": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "12.note.2d3ba0a842aa4980": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "12.reflection.-655ffb049fb06347": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "12.action.-5d0c441f1125bdc3": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "12.vocab2.6c4bb1523e1ca6b8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "12.vocab4.607b60d61b5c57c4": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "12.vocab6.-196835e26e7773b7": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "12.vocab7.0d7cbb2a87239573": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "13.theme.-2a5c0e8f6852c3e5": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "13.note.-462ee27f1e73d5f9": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "13.reflection.57b9ed2404812e91": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "13.prayer.3ce4f9f77b697e18": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "13.vocab0.0ee2119f222946dc": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "13.vocab3.64f69e431beee809": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "13.vocab8.-10b572c275dcc052": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "14.theme.2f6c431550cee2ad": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "14.note.-42dbb979278c06c1": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "14.reflection.7b9f83f66e769c41": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "14.prayer.-1901e1089cafda66": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "14.vocab3.-47c05ad58bc12b1d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "14.vocab5.-4b81f3e595887340": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "14.vocab6.42d6bc3a0362c192": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "15.theme.-7ad8ab57857b399c": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The meaning is supported, but the Arabic runs \"وكلوا من رزقه، وإليه\", four consecutive words of the verse as plain card text, which the rules do not allow outside a {S:A:f-t} quote. Fix AR: \"فسيروا في نواحيها وكلوا مما رزقكم فيها، وبعثكم إليه وحده\"."
+ },
+ "15.note.656f6af59c8970fd": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "15.reflection.71e743769521cdf4": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "15.action.5f62b9d749cf90b9": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "15.vocab5.3054a8563ec5de1d": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "15.vocab8.-54e9a3d554e354b7": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "15.vocab13.6289086fa0defffb": {
+  "verdict": "supported",
+  "id": "B8"
+ },
+ "16.theme.-5b014e8ffa85144": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "16.note.-29c45186a4bd17af": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "16.reflection.-5421ec7c1b1dd9c2": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "16.action.239431dc407774ef": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "16.similar.38a561d1e8be94e7": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "16.vocab0.0953392057ae4586": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "16.vocab5.05259550e8f1ceee": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "M1 and E1 support splitting the earth, but not \"swallow\" / \"فتبتلع من عليها\". The gloss also takes in the next words (the earth). Fix: EN \"causes to split and sink\"; AR \"يخسف: يشق ويغيب إلى أسفل\"; cite M1 and B3."
+ },
+ "16.vocab10.-2a1efd47f62f7257": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "17.theme.-52690e415481e50d": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "17.note.-21cbe4ef361a2820": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "17.reflection.-3f2ed046aef0a441": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "17.action.3cfa51a905d1914f": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "17.similar.-51abe3f189c5d910": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "17.vocab6.-79e3c99e01753725": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "17.vocab8.559cfdf415116f81": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "17.vocab11.1677cad5f7c0a4b5": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "18.theme.4c353d689914f6ff": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "18.note.5bf664d3870fb172": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "18.reflection.-75bf4c75f2c21e08": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "18.action.-54c749643b065ccc": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "18.vocab1.-66fbc1e74855c8f5": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "The languages differ in strength: English \"denied, called false\" is an active rejection, Arabic \"لم يصدق\" is only not believing. Fix AR: \"كذب: رد الحق وعده كذبا\"."
+ },
+ "18.vocab4.-7a78fcf282917e46": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "18.vocab7.67ca0538bb00412a": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "19.theme.60f092e9ebabe4e4": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "19.note.49421f8bb3329c43": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "19.reflection.-128f149b46dd3161": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "19.action.-6faa1834c1b45772": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "19.similar.40127add3c102dc0": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "19.vocab3.7c6f18114ee64277": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "19.vocab5.-5447fbcdd001c676": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "19.vocab6.-64839e6a5fea3997": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "19.vocab8.-61283f1f6fa308a": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "20.theme.4c48be9e9cb5e88d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "20.note.-1d92933b87b2e5e3": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "20.reflection.-484d17e9b2d9fa92": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "20.action.25302cc53ca795eb": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "20.vocab3.-6e44c75ea0ee704f": {
+  "verdict": "unsupported",
+  "id": "M1",
+  "why": "Wrong word index. Word 3 is \"هُوَ\" (he, it), but the gloss \"an army\" / \"جند\" belongs to word 4 \"جُندٌ\". Fix: change the index to 4."
+ },
+ "20.vocab6.-1598f1ab447ec4ec": {
+  "verdict": "supported",
+  "id": "N4"
+ },
+ "20.vocab14.-5ccae20973222313": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "21.theme.-1311a1c2e72618c1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "21.note.-4bda18aed3cc706f": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "21.reflection.4f9d0ca3920a6088": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "21.action.-5134dbeae7b7f748": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "21.vocab3.-598ae783623c3cce": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "21.vocab5.-6148a896fcf8e85b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "21.vocab10.-37d29a8154818b8b": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "21.vocab11.-e74415adad3d65c": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "22.theme.505dffdd3084c84c": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "22.note.45563e63be3a8b73": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "22.reflection.60b86a27a4683f39": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "22.prayer.7a6e321068b4fb04": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "22.vocab2.-5b39ffaf23b75ad8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "22.vocab5.531d03ab4d860036": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "22.vocab8.219370aadb5d1160": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "22.vocab10.158399efe801b4ab": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "23.theme.4e288087ca2127b1": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "23.note.-6699e79cba1ad676": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "23.reflection.068cda257a238dd8": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "23.action.-6033539efb038eb4": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "23.vocab3.-3df258397b7480e0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "23.vocab8.0a248b73dcb35925": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "23.vocab11.6c6646451ed330aa": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "24.theme.-33d444ee56309462": {
+  "verdict": "partly",
+  "id": "N2",
+  "why": "English \"reward\" does not match \"الجزاء\", which covers both reward and punishment (E3 \"requital\"). It makes the gathering sound like reward only. Fix EN: \"for account and repayment\"."
+ },
+ "24.note.-426e9152a7bdd9f9": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "24.reflection.-607f239076a19fce": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "24.action.-7676924c84768327": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "24.vocab3.1f0ec486f720ea5f": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "24.vocab7.790fb96d4a38823a": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "25.theme.-70bfab8cffb14d3a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "25.note.2c1161ddebc0904a": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "25.reflection.-3e701be56f600c3a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "25.action.364543e99f771ae9": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "25.vocab1.451a7208f64a548d": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "25.vocab3.-e61f1f1840171c8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "25.vocab6.-274cbb1cbe6a1419": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "26.theme.-2b78a590f7c40291": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "26.note.-6e49cf1a9dd7e515": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "26.reflection.784b14372fcf5caf": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "26.action.-3424afd6a0bc1d35": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "26.vocab2.-ce79f9fd0e0b4d0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "26.vocab7.-5aef182600f3424b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "26.vocab8.-15c849b111602a0c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "27.theme.-5b7236de3584ec95": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "27.note.-25277f606d004ecd": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "27.reflection.-b55f8c1b84b10d2": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "27.prayer.51486b8c32930a3b": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "27.vocab2.-21ee1085962ee50b": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "27.vocab3.2a7dadfafc0ac43e": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "27.vocab12.-356964cc0d948a52": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "28.theme.0b93113e5fddf7db": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The card drops \"Say\" and the addressee, both in M1 (the Messenger speaking to the idolaters who denied him). \"My life\" has no speaker, and \"as you wish\" seems to accuse the reader of wishing it. Fix: \"The Messenger is told to say to the idolaters: whether Allah takes my life...\" AR: \"أمر الرسول أن يقول للمشركين: سواء أماتني الله...\""
+ },
+ "28.note.-4d1880267294c710": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "28.reflection.-6e472bf30ba118ae": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "28.prayer.7056064dcd8ff591": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "28.vocab3.-668050a0ec6f2873": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "28.vocab8.-18b988c6b873554f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "28.vocab10.05ce17037266257e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "29.theme.-115bb0ab7ea13929": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The meaning is supported, but the Arabic repeats the verse (\"قل هو الرحمن آمنا به وعليه\") as plain card text, which the rules do not allow outside a {S:A:f-t} quote. Fix AR: \"أمر الرسول أن يقول: ربنا الرحمن، صدقنا به واعتمدنا عليه وحده في كل أمورنا، وستعرفون من البعيد عن الحق بعدا واضحا\"."
+ },
+ "29.note.-273e48694eb01e29": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "29.reflection.-34dfc34984a3cee0": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "29.action.-7638806827c54c47": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "29.similar.32031fa077f765cf": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "29.vocab3.-62d5459b8f67af53": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "29.vocab6.0-8c0fd2d9ebc4bf": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "29.vocab12.625c720d11c65535": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "30.theme.1bcfc568ccbf166f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "30.note.458eb12322472672": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "30.reflection.-3cec38e39659a74c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "30.action.34fb9f0b25fe3b1f": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "30.vocab4.6f30a66789f624b5": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "30.vocab5.2c50008ad616d859": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "30.vocab9.-51efe5beaf62e7fb": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "6.theme.-1fa226bd66c94924": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "9.vocab5.36e4aa07b4e0839f": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "11.theme.739f1be69eea44a8": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "15.theme.66092d67dd2871fe": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "16.vocab5.4f0e0ead6d6104b7": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "18.vocab1.-6984d1f6e8bcb5a0": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "20.vocab4.-478649b951577e15": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "24.theme.-6471dea992976431": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "28.theme.-dde7d2df04fa854": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "29.theme.1be4ee76c8b716ce": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "1.action.-3bcead8e86d11d5": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "29.theme.-39f99733a0803035": {
+  "verdict": "supported",
+  "id": "N1"
  }
 }
