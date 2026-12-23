@@ -1,0 +1,1975 @@
+{
+ "1": {
+  "theme": {
+   "en": "Allah swears by the Day of Resurrection, when people will stand before their Lord, that they will be raised again.",
+   "ar": "يقسم الله بيوم القيامة، حين يقف الناس بين يدي ربهم، على أنهم سيبعثون.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di says the opening \"la\" does not cancel the oath here. It opens the speech and draws attention to what comes after it.",
+   "ar": "يرى السعدي أن \"لا\" في أول السورة لا تنفي القسم، وإنما جاءت لافتتاح الكلام والاهتمام بما بعدها.",
+   "src": [
+    "S3"
+   ]
+  },
+  "reflection": {
+   "en": "What helps you slow down and pay attention when you open the Quran?",
+   "ar": "ما الذي يعينك على التمهل والانتباه حين تفتح المصحف؟",
+   "from": "note"
+  },
+  "prayer": {
+   "en": "You are standing before your Lord now. Ask Him for a good standing on that Day.",
+   "ar": "أنت الآن واقف بين يدي ربك، فاسأله حسن الوقوف في ذلك اليوم.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "I swear, I take an oath",
+    "ar": "أقسم: أحلف",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "the Resurrection, when people stand before their Lord",
+    "ar": "القيامة: يوم يقوم الناس لربهم",
+    "src": [
+     "M1"
+    ]
+   }
+  ]
+ },
+ "2": {
+  "theme": {
+   "en": "The second oath is by the soul that blames its owner. One explanation is that this is the good soul, which blames itself for falling short in good and for doing wrong.",
+   "ar": "القسم الثاني بالنفس التي تلوم صاحبها. ومما قيل إنها النفس الطيبة، تلوم صاحبها على تقصيره في الخير وعلى فعل السوء.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di includes every soul, good or bad, since at death each blames its owner. Mujahid explained it as the soul that regrets what it missed.",
+   "ar": "يرى السعدي أنها تشمل كل نفس، خيرة كانت أو فاجرة، لأنها تلوم صاحبها عند الموت. وفسرها مجاهد بالنفس التي تندم على ما فات.",
+   "src": [
+    "S1",
+    "B8"
+   ]
+  },
+  "reflection": {
+   "en": "When your conscience speaks, how do you usually answer it?",
+   "ar": "حين يكلمك ضميرك، كيف تجيبه في العادة؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Put right one small thing that your heart has been reminding you about.",
+   "ar": "أصلح أمرا صغيرا ما زال قلبك يذكرك به.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "the soul, the self",
+    "ar": "النفس: ذات الإنسان",
+    "src": [
+     "M1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "the one that blames often",
+    "ar": "اللوامة: كثيرة اللوم",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "3": {
+  "theme": {
+   "en": "Does the one who denies the resurrection think that Allah is unable to gather his bones once they have scattered?",
+   "ar": "أيظن منكر البعث أن الله لا يقدر على جمع عظامه بعد أن تتفرق؟",
+   "src": [
+    "N2",
+    "K1"
+   ]
+  },
+  "note": {
+   "en": "One explanation is that the bones are mentioned but the whole person is meant, because bones are the frame, and the body is set right only when they are.",
+   "ar": "مما قيل إن العظام ذكرت والمراد الإنسان كله، لأنها قالب الجسد، فلا يستقيم خلقه إلا باستقامتها.",
+   "src": [
+    "B4"
+   ]
+  },
+  "similar": {
+   "en": "Al-Sa'di and al-Baghawi recall the same doubt in another verse: {{ayah:36:78:5-10}}.",
+   "ar": "يستحضر السعدي والبغوي الاستبعاد نفسه في آية أخرى: {{ayah:36:78:5-10}}.",
+   "src": [
+    "S1",
+    "B5"
+   ]
+  },
+  "reflection": {
+   "en": "What have you seen put back together that once looked beyond repair?",
+   "ar": "ما الشيء الذي رأيته يعود كما كان بعد أن بدا إصلاحه مستحيلا؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "does he think",
+    "ar": "أيحسب: أيظن",
+    "src": [
+     "M1",
+     "N2"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "We gather, bring together",
+    "ar": "نجمع: نضم المتفرق",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "his bones",
+    "ar": "عظامه: عظام جسده",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "4": {
+  "theme": {
+   "en": "Yes, Allah will gather them, and He is able to restore even the tips of the fingers, whole as they were.",
+   "ar": "بلى، سيجمعها الله، وهو قادر على أن يعيد حتى أطراف الأصابع سوية كما كانت.",
+   "src": [
+    "M1",
+    "N3"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi reports another explanation from most commentators: Allah is able to make the fingers one joined piece, unable to grasp or to do fine work such as writing and sewing.",
+   "ar": "ينقل البغوي عن أكثر المفسرين معنى آخر: أن في قدرة الله جعل الأصابع قطعة واحدة، لا تقبض ولا تقوم بالأعمال الدقيقة كالكتابة والخياطة.",
+   "src": [
+    "B3",
+    "B4"
+   ]
+  },
+  "reflection": {
+   "en": "What have your fingers already done for you since you woke up?",
+   "ar": "ما الذي أنجزته لك أصابعك منذ استيقظت؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Write or make something small for someone, and thank Allah for hands that can.",
+   "ar": "اكتب أو اصنع شيئا صغيرا لأحدهم، واشكر الله على يدين تقدران على ذلك.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "yes indeed, an answer that corrects the doubt",
+    "ar": "بلى: جواب يرد الظن السابق",
+    "src": [
+     "M1",
+     "N3"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "We make whole and well formed",
+    "ar": "نسوي: نجعله تام الخلق",
+    "src": [
+     "M1",
+     "N3"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "his fingertips",
+    "ar": "بنانه: أطراف أصابعه",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "5": {
+  "theme": {
+   "en": "By denying the resurrection, such a person wants to go on sinning in the days ahead with nothing to hold him back.",
+   "ar": "يريد هذا الإنسان بإنكاره البعث أن يمضي في فجوره فيما يستقبل من أيامه، دون رادع يردعه.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Another explanation is that he rushes into sin and puts off repentance, saying that he will repent later.",
+   "ar": "ومما قيل إنه يعجل بالذنب ويؤخر التوبة، ويقول: سوف أتوب.",
+   "src": [
+    "B2",
+    "K4"
+   ]
+  },
+  "reflection": {
+   "en": "What makes the word \"later\" so easy to say?",
+   "ar": "ما الذي يجعل كلمة \"لاحقا\" سهلة على اللسان؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Pick one good deed you had planned for another day, and do it now.",
+   "ar": "اختر عملا صالحا كنت تنويه ليوم آخر، وافعله الآن.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "he wants",
+    "ar": "يريد: يرغب",
+    "src": [
+     "M1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "to sin, from a root that means leaning away",
+    "ar": "ليفجر: ليعصي، وأصل الفجور الميل",
+    "src": [
+     "B5",
+     "M1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "ahead of him, in the days to come",
+    "ar": "أمامه: فيما يستقبل من أيامه",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "6": {
+  "theme": {
+   "en": "He asks when the Day of Resurrection will be. He is not asking to learn: he thinks it far-fetched and denies it.",
+   "ar": "يسأل: متى يكون يوم القيامة؟ وليس سؤاله للتعلم، بل يستبعد وقوعه ويكذب به.",
+   "src": [
+    "M1",
+    "B1"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir compares it with a question that other deniers ask in the Quran: {{ayah:34:29:0-6}}.",
+   "ar": "يقرنه ابن كثير بسؤال مثله للمكذبين في القرآن: {{ayah:34:29:0-6}}.",
+   "src": [
+    "K2"
+   ]
+  },
+  "reflection": {
+   "en": "How can you tell when a question truly wants an answer?",
+   "ar": "كيف تعرف أن السؤال يريد الجواب حقا؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Take one sincere question about your faith to someone with knowledge.",
+   "ar": "احمل سؤالا صادقا عن دينك إلى شخص من أهل العلم.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "he asks",
+    "ar": "يسأل: يستفهم",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 1,
+    "en": "when",
+    "ar": "أيان: متى",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "7": {
+  "theme": {
+   "en": "On that Day eyes will be dazzled and bewildered by the greatness of what they see.",
+   "ar": "في ذلك اليوم تنبهر الأبصار وتتحير من عظم ما تراه.",
+   "src": [
+    "M1",
+    "K2"
+   ]
+  },
+  "note": {
+   "en": "Qatadah and Muqatil said the gaze will be fixed, without blinking. It is also said that this happens at death.",
+   "ar": "قال قتادة ومقاتل إن البصر يشخص فلا يطرف. وقيل أيضا إن ذلك يكون عند الموت.",
+   "src": [
+    "B2",
+    "B3"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir likens it to another verse about eyes in fear: {{ayah:14:43:3-6}}.",
+   "ar": "يشبهه ابن كثير بآية أخرى تصف الأبصار عند الفزع: {{ayah:14:43:3-6}}.",
+   "src": [
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "What sight has ever left you with no words?",
+   "ar": "ما المشهد الذي تركك يوما بلا كلام؟",
+   "from": "theme"
+  },
+  "prayer": {
+   "en": "As you recite, ask Allah to keep you safe from the fear of that Day.",
+   "ar": "وأنت تقرأ، اسأل الله الأمان من فزع ذلك اليوم.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "was dazzled and bewildered",
+    "ar": "برق: تحير واندهش",
+    "src": [
+     "M1",
+     "B5"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "the eyesight",
+    "ar": "البصر: النظر",
+    "src": [
+     "M1",
+     "B2"
+    ]
+   }
+  ]
+ },
+ "8": {
+  "theme": {
+   "en": "The moon will lose its light and go dark.",
+   "ar": "يذهب ضوء القمر فيصير مظلما.",
+   "src": [
+    "M1",
+    "B1"
+   ]
+  },
+  "reflection": {
+   "en": "What do you feel on a night when the moon is hidden?",
+   "ar": "بم تشعر في ليلة يغيب فيها القمر؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Next time you see the moon, thank Allah for its light.",
+   "ar": "حين ترى القمر في المرة القادمة، اشكر الله على نوره.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "went dark, lost its light",
+    "ar": "خسف: أظلم وذهب نوره",
+    "src": [
+     "B1",
+     "S1"
+    ]
+   },
+   {
+    "w": 1,
+    "en": "the moon",
+    "ar": "القمر: الجرم المعروف في السماء",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   }
+  ]
+ },
+ "9": {
+  "theme": {
+   "en": "The sun and the moon will be brought together. One explanation is that both will lose their light.",
+   "ar": "يجمع بين الشمس والقمر. ومما قيل في معناه أن ضوءهما يذهب معا.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di says they have not come together since Allah created them. What happens to them on that Day shows people that both are only servants under His command.",
+   "ar": "يقول السعدي إنهما لم يجتمعا منذ خلقهما الله. وما يجري لهما يومئذ يري الناس أنهما عبدان مسخران لله.",
+   "src": [
+    "S1"
+   ]
+  },
+  "similar": {
+   "en": "It is also said that they will be joined and then rolled up, and a verse about the sun is recalled here: {{ayah:81:1:0-2}}.",
+   "ar": "وقيل إنهما يجمعان ثم يكوران، وتذكر هنا آية عن الشمس: {{ayah:81:1:0-2}}.",
+   "src": [
+    "T3",
+    "K2"
+   ]
+  },
+  "reflection": {
+   "en": "How do you see the sky when you remember that everything in it serves Allah?",
+   "ar": "كيف ترى السماء حين تتذكر أن كل ما فيها مسخر لله؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Pause for a minute at sunset and think of the One who made the sun.",
+   "ar": "قف دقيقة عند الغروب، وتفكر في خالق الشمس.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "were brought together",
+    "ar": "جمع: ضم أحدهما إلى الآخر",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 1,
+    "en": "the sun",
+    "ar": "الشمس: الجرم المضيء المعروف",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "10": {
+  "theme": {
+   "en": "On that Day the one who disbelieved and denied will see these upheavals and ask where he can flee.",
+   "ar": "في ذلك اليوم يرى الكافر المكذب تلك الأهوال، فيسأل عن مهرب منها.",
+   "src": [
+    "B1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "The last word can mean the place one flees to, or the act of fleeing itself.",
+   "ar": "تحتمل الكلمة الأخيرة معنيين: موضع الفرار، أو الفرار نفسه.",
+   "src": [
+    "B1",
+    "B2"
+   ]
+  },
+  "reflection": {
+   "en": "Who or what do you turn to first when everything feels too much?",
+   "ar": "إلى من أو إلى ماذا تلجأ أولا حين تثقل عليك الأمور؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "When a worry comes, turn to Allah with a short duaa before anything else.",
+   "ar": "حين يأتيك هم، ابدأ بدعاء قصير تتوجه به إلى الله.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "where",
+    "ar": "أين: سؤال عن المكان",
+    "src": [
+     "S1",
+     "K2"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "the escape, a place to flee",
+    "ar": "المفر: المهرب",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "11": {
+  "theme": {
+   "en": "There is no fleeing on that Day, and no refuge for anyone except with Allah.",
+   "ar": "لا فرار في ذلك اليوم، ولا ملجأ لأحد من دون الله.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "Some explain the word as a mountain. When Arabs were afraid they would run to one for safety, and on that Day no mountain will protect anyone.",
+   "ar": "فسر بعضهم الكلمة بالجبل، فقد كان العرب إذا خافوا لجؤوا إليه ليحتموا به، ولا جبل يحمي أحدا يومئذ.",
+   "src": [
+    "B2",
+    "T11"
+   ]
+  },
+  "reflection": {
+   "en": "What \"mountains\" do people run to when they are afraid?",
+   "ar": "ما \"الجبال\" التي يلجأ إليها الناس حين يخافون؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Be a safe place for someone who is worried: sit with them and listen.",
+   "ar": "كن موضع أمان لشخص قلق: اجلس معه وأصغ إليه.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "no, it is not as you wish",
+    "ar": "كلا: ليس الأمر كما تتمنى",
+    "src": [
+     "N1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "a refuge, a stronghold",
+    "ar": "وزر: ملجأ وحصن",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "12": {
+  "theme": {
+   "en": "On that Day all creatures return to your Lord alone, and He repays each one as they deserve.",
+   "ar": "في ذلك اليوم يرجع الخلق كلهم إلى ربك وحده، فيجازي كلا بما يستحق.",
+   "src": [
+    "M1",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "No one will be able to hide or run away from that standing.",
+   "ar": "لا يستطيع أحد أن يستتر أو يهرب من ذلك الموقف.",
+   "src": [
+    "S1"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Mas'ud explained it as the return, and a similar verse is mentioned with it: {{ayah:96:8:0-3}}.",
+   "ar": "فسره ابن مسعود بالمرجع، وذكر معه نظير له: {{ayah:96:8:0-3}}.",
+   "src": [
+    "B2"
+   ]
+  },
+  "reflection": {
+   "en": "What changes in a busy day when you remember where every road ends?",
+   "ar": "ما الذي يتغير في يوم مزدحم حين تتذكر أين تنتهي كل الطرق؟",
+   "from": "theme"
+  },
+  "prayer": {
+   "en": "Rest your heart on the words \"to your Lord\" and ask Him for a good return.",
+   "ar": "قف بقلبك عند \"إلى ربك\" واسأله حسن المرجع.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "the place of settling, the final return",
+    "ar": "المستقر: موضع الاستقرار والمرجع",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "13": {
+  "theme": {
+   "en": "A person will be told about everything he did, the good and the bad, from the first of it to the last.",
+   "ar": "يخبر الإنسان بكل ما عمله من خير وشر، من أوله إلى آخره.",
+   "src": [
+    "N1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "One explanation is that \"sent ahead\" means what he did before he died, and \"left behind\" means a practice, good or bad, that others follow after his death.",
+   "ar": "مما قيل إن ما قدمه هو عمله قبل موته، وما أخره سنة حسنة أو سيئة يعمل بها الناس بعد موته.",
+   "src": [
+    "B1"
+   ]
+  },
+  "reflection": {
+   "en": "What good habit would you love others to carry on after you?",
+   "ar": "ما العادة الطيبة التي تحب أن يواصلها غيرك من بعدك؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Teach someone one small good thing that they can keep doing.",
+   "ar": "علم أحدهم أمرا طيبا صغيرا يستطيع أن يداوم عليه.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "is told, is informed",
+    "ar": "ينبأ: يخبر",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "he sent ahead, here his deeds",
+    "ar": "قدم: أرسل أمامه، والمراد هنا الأعمال",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "he left behind, delayed",
+    "ar": "أخر: تركه لما بعد",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "14": {
+  "theme": {
+   "en": "A person is a witness against himself. His own limbs will testify to the wrong he did.",
+   "ar": "الإنسان شاهد على نفسه، وستشهد عليه جوارحه بما فعل من إثم.",
+   "src": [
+    "M1",
+    "K1"
+   ]
+  },
+  "note": {
+   "en": "Qatadah remarked that a person may see the faults of others clearly and be unaware of his own.",
+   "ar": "قال قتادة إنك قد ترى الإنسان بصيرا بعيوب الناس، غافلا عن عيوبه.",
+   "src": [
+    "K3"
+   ]
+  },
+  "similar": {
+   "en": "The same thought is recalled from the verse about each person's record: {{ayah:17:14:0-6}}.",
+   "ar": "ويذكر معها المعنى نفسه في آية عن كتاب الإنسان: {{ayah:17:14:0-6}}.",
+   "src": [
+    "K1",
+    "B4"
+   ]
+  },
+  "reflection": {
+   "en": "What helps you look at yourself as clearly as you look at others?",
+   "ar": "ما الذي يعينك على أن ترى نفسك بوضوح كما ترى غيرك؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "When someone's fault catches your eye, let it pass and improve one thing in yourself.",
+   "ar": "إذا لفت نظرك عيب في أحد، فدعه وأصلح شيئا في نفسك.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "himself, his own self",
+    "ar": "نفسه: ذاته",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "here, a witness who sees and knows",
+    "ar": "بصيرة: هنا بمعنى شاهد عالم",
+    "src": [
+     "S1",
+     "K1"
+    ]
+   }
+  ]
+ },
+ "15": {
+  "theme": {
+   "en": "Whatever excuses he brings to defend himself, they will not help him.",
+   "ar": "مهما جاء بأعذار يدافع بها عن نفسه، فلن تنفعه.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "Another explanation is that the word means curtains, as people in Yemen used it: even if he lowers the curtain to hide what he does, his own self is a witness.",
+   "ar": "ومما قيل إن الكلمة تعني الستور بلغة أهل اليمن: فلو أرخى الستر ليخفي ما يعمل، فنفسه شاهدة عليه.",
+   "src": [
+    "B2",
+    "B3"
+   ]
+  },
+  "similar": {
+   "en": "The same point is made in another verse about excuses: {{ayah:40:52:0-4}}.",
+   "ar": "ويرد المعنى نفسه في آية أخرى عن الأعذار: {{ayah:40:52:0-4}}.",
+   "src": [
+    "B1",
+    "K7"
+   ]
+  },
+  "reflection": {
+   "en": "How does it feel to say \"I was wrong\" and stop there?",
+   "ar": "ما شعورك حين تقول \"أخطأت\" وتكتفي بها؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "If you owe someone an apology, give it simply, without an excuse.",
+   "ar": "إن كان لأحد عليك اعتذار، فاعتذر ببساطة ودون تبرير.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "threw, here meaning he said",
+    "ar": "ألقى: رمى، والمراد هنا قال",
+    "src": [
+     "B1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "his excuses",
+    "ar": "معاذيره: أعذاره",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "16": {
+  "theme": {
+   "en": "The Prophet is told not to hurry his tongue with the Quran while it is being revealed, out of fear that it might slip away from him.",
+   "ar": "يؤمر النبي ألا يستعجل بتحريك لسانه بالقرآن وقت نزول الوحي، مخافة أن يتفلت منه.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "He did this out of eagerness. When Jibril began to recite, he would recite along with him before he had finished.",
+   "ar": "كان يفعل ذلك من شدة حرصه، فإذا شرع جبريل في التلاوة تلا معه قبل أن يفرغ.",
+   "src": [
+    "S1"
+   ]
+  },
+  "similar": {
+   "en": "The same guidance is given in another surah: {{ayah:20:114:4-12}}.",
+   "ar": "وجاء التوجيه نفسه في سورة أخرى: {{ayah:20:114:4-12}}.",
+   "src": [
+    "S1",
+    "K3"
+   ]
+  },
+  "reflection": {
+   "en": "What do you learn better when you take it slowly?",
+   "ar": "ما الذي تتعلمه بشكل أفضل حين تأخذه على مهل؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Choose one verse you are learning and repeat it without rushing.",
+   "ar": "اختر آية تحفظها الآن، وكررها دون استعجال.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "you move",
+    "ar": "تحرك: تجعله يتحرك",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "your tongue",
+    "ar": "لسانك: عضو الكلام",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "so that you hurry",
+    "ar": "لتعجل: لتسرع",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "17": {
+  "theme": {
+   "en": "Allah takes it upon Himself to gather the Quran in the Prophet's heart and to make him able to recite it.",
+   "ar": "تكفل الله بأن يجمع القرآن في صدر نبيه، وأن يمكنه من قراءته.",
+   "src": [
+    "M1",
+    "K1"
+   ]
+  },
+  "note": {
+   "en": "His eagerness came from fear of missing something or forgetting. Once Allah has guaranteed it, that worry has no cause.",
+   "ar": "كان الداعي إلى حرصه خوف الفوات والنسيان، فإذا ضمنه الله له فلا موجب لذلك.",
+   "src": [
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "Which worry grows lighter when you leave it with Allah?",
+   "ar": "أي هم يخف عنك حين تكله إلى الله؟",
+   "from": "note"
+  },
+  "prayer": {
+   "en": "Ask Allah to keep what you have learned of the Quran firm in your heart.",
+   "ar": "اسأل الله أن يثبت في قلبك ما تعلمته من القرآن.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "gathering it",
+    "ar": "جمعه: ضمه",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "reciting it",
+    "ar": "قرآنه: قراءته",
+    "src": [
+     "K1",
+     "T3"
+    ]
+   }
+  ]
+ },
+ "18": {
+  "theme": {
+   "en": "When Jibril recites it to him, the Prophet, peace be upon him, is told to follow it. One explanation is to listen closely, then recite it as Jibril did. Another is to act on what it commands and forbids.",
+   "ar": "يؤمر النبي صلى الله عليه وسلم إذا قرأه عليه جبريل أن يتبعه. ومما قيل في معناه أن ينصت إليه ثم يقرأه كما أقرأه إياه، وقيل أن يعمل بما فيه من الأمر والنهي.",
+   "src": [
+    "M1",
+    "N3",
+    "K1",
+    "T15"
+   ]
+  },
+  "note": {
+   "en": "Al-Tabari prefers another explanation: when it is recited to you, act on what it commands and forbids.",
+   "ar": "ويرجح الطبري معنى آخر: إذا تلي عليك فاعمل بما فيه من أمر ونهي.",
+   "src": [
+    "T15"
+   ]
+  },
+  "reflection": {
+   "en": "What do you notice in a verse when you only listen?",
+   "ar": "ما الذي تنتبه إليه في الآية حين تكتفي بالاستماع؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Listen to a short recitation with nothing else in your hands.",
+   "ar": "استمع إلى تلاوة قصيرة ولا تشغل يديك بشيء آخر.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "We recited it, here through Jibril",
+    "ar": "قرأناه: تلوناه، والمراد هنا بقراءة جبريل",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "then follow",
+    "ar": "فاتبع: فسر على أثره",
+    "src": [
+     "S1",
+     "K1"
+    ]
+   }
+  ]
+ },
+ "19": {
+  "theme": {
+   "en": "Allah also promises to make its meanings clear. So the Prophet is promised that both its words and its meanings will be preserved.",
+   "ar": "ويعد الله ببيان معانيه أيضا، فصار الوعد للنبي بحفظ لفظه وحفظ معانيه.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di takes from this a manner for learning: let the teacher finish the point, then ask about what is unclear to you.",
+   "ar": "يستنبط السعدي من ذلك أدبا في طلب العلم: أن تدع المعلم يفرغ من المسألة، ثم تسأله عما أشكل عليك.",
+   "src": [
+    "S3"
+   ]
+  },
+  "reflection": {
+   "en": "Who listens to you until you finish, and how does that feel?",
+   "ar": "من الذي يصغي إليك حتى تنتهي، وكيف تشعر حينها؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "In your next conversation, let the other person finish before you answer.",
+   "ar": "في حديثك القادم، دع من أمامك يكمل كلامه قبل أن ترد.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "its explanation, making it clear",
+    "ar": "بيانه: تفسيره وتوضيحه",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "20": {
+  "theme": {
+   "en": "It is not as those who deny the resurrection claim. The reason for their denial is their love for this life, which soon passes.",
+   "ar": "ليس الأمر كما يزعم منكرو البعث، وإنما سبب تكذيبهم حبهم للحياة الدنيا التي تنقضي سريعا.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "reflection": {
+   "en": "Which good moment of your life seemed to pass the fastest?",
+   "ar": "أي لحظة جميلة في حياتك بدت لك أسرع مرورا؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Give some of your free time to something whose good will last.",
+   "ar": "خصص شيئا من وقت فراغك لأمر يبقى نفعه.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "you love",
+    "ar": "تحبون: تميلون إليه بقلوبكم",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "what is quick and near, meaning this life",
+    "ar": "العاجلة: السريعة الحاضرة، وهي الدنيا",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   }
+  ]
+ },
+ "21": {
+  "theme": {
+   "en": "They leave the Hereafter and its joys, and do not work for it.",
+   "ar": "يتركون الآخرة ونعيمها، ولا يعملون لها.",
+   "src": [
+    "N1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains why: people are fond of what comes quickly, while the lasting joys of the Hereafter come later.",
+   "ar": "يبين السعدي السبب: الإنسان مولع بما هو عاجل، ونعيم الآخرة الدائم يأتي متأخرا.",
+   "src": [
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "What have you waited a long time for and been glad that you did?",
+   "ar": "ما الشيء الذي انتظرته طويلا ثم سعدت بأنك انتظرت؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "When you plan your week, write down one deed for the Hereafter beside your other tasks.",
+   "ar": "حين تخطط لأسبوعك، اكتب عملا للآخرة إلى جانب مهامك الأخرى.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "you leave, you abandon",
+    "ar": "تذرون: تتركون",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 1,
+    "en": "the Hereafter, the later life",
+    "ar": "الآخرة: الحياة التي بعد الدنيا",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "22": {
+  "theme": {
+   "en": "On that Day the faces of the people of faith will be beautiful, bright and full of joy.",
+   "ar": "وجوه أهل الإيمان في ذلك اليوم حسنة مشرقة مسرورة.",
+   "src": [
+    "M1",
+    "K1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di says this beauty and light come from the delight of their hearts and souls.",
+   "ar": "يقول السعدي إن هذا الحسن والنور مما هم فيه من نعيم القلوب وبهجة النفوس.",
+   "src": [
+    "S1"
+   ]
+  },
+  "similar": {
+   "en": "Al-Baghawi recalls a verse about the same glow: {{ayah:83:24:0-4}}.",
+   "ar": "يستشهد البغوي بآية عن هذه النضرة نفسها: {{ayah:83:24:0-4}}.",
+   "src": [
+    "B7"
+   ]
+  },
+  "reflection": {
+   "en": "Whose face lights up when they see you?",
+   "ar": "من الذي يشرق وجهه حين يراك؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Greet the next person you meet with a cheerful face.",
+   "ar": "استقبل أول من تلقاه بوجه بشوش.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "faces",
+    "ar": "وجوه: جمع وجه",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "radiant, bright and beautiful",
+    "ar": "ناضرة: حسنة مشرقة",
+    "src": [
+     "K1",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "23": {
+  "theme": {
+   "en": "They will look at their Lord, seeing Him with their own eyes, and delight in it.",
+   "ar": "ينظرون إلى ربهم فيرونه عيانا، ويتمتعون بذلك.",
+   "src": [
+    "M1",
+    "K1"
+   ]
+  },
+  "note": {
+   "en": "Another explanation is that they wait for their Lord's reward. Ibn Kathir says that the believers' seeing Allah in the Hereafter is established by sound reports that cannot be rejected.",
+   "ar": "ومما قيل إنهم ينتظرون ثواب ربهم. ويقول ابن كثير إن رؤية المؤمنين لله في الآخرة ثابتة بأحاديث صحيحة لا يمكن دفعها.",
+   "src": [
+    "K1",
+    "T7"
+   ]
+  },
+  "reflection": {
+   "en": "What does the hope of seeing Allah awaken in you?",
+   "ar": "ماذا يوقظ فيك رجاء رؤية الله؟",
+   "from": "theme"
+  },
+  "prayer": {
+   "en": "Pause here and ask Allah to make you one of those who will look at Him.",
+   "ar": "توقف هنا، واسأل الله أن يجعلك ممن ينظرون إليه.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "their Lord",
+    "ar": "ربها: خالقها ومالك أمرها",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "here, looking",
+    "ar": "ناظرة: المراد هنا تنظر",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "24": {
+  "theme": {
+   "en": "Other faces on that Day will be gloomy and frowning. These are the faces of the people of disbelief.",
+   "ar": "ووجوه أخرى في ذلك اليوم عابسة كالحة، وهي وجوه أهل الكفر.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di links them to what came before: these are the people who preferred the life that passes quickly over the one that comes later.",
+   "ar": "يربطها السعدي بما سبق: فهؤلاء هم الذين آثروا الحياة العاجلة على الآجلة.",
+   "src": [
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "What helps you keep the next life in view when this one is loud?",
+   "ar": "ما الذي يعينك على تذكر الآخرة حين تشغلك الدنيا؟",
+   "from": "note"
+  },
+  "prayer": {
+   "en": "Ask Allah to keep your heart firm in faith and to brighten your face on that Day.",
+   "ar": "اسأل الله أن يثبت قلبك على الإيمان، وأن ينير وجهك في ذلك اليوم.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "and faces",
+    "ar": "ووجوه: جمع وجه",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "frowning, gloomy",
+    "ar": "باسرة: عابسة كالحة",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "25": {
+  "theme": {
+   "en": "They are certain that a severe and painful punishment is about to come down on them.",
+   "ar": "توقن هذه الوجوه أن عقابا شديدا مؤلما سينزل بها.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "Explanations of this calamity include entering the Fire, and being kept from seeing the Lord.",
+   "ar": "مما قيل في هذه الداهية إنها دخول النار، وقيل إنها الحجب عن رؤية الرب.",
+   "src": [
+    "B3",
+    "B4"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir compares this scene with another verse about faces on that Day: {{ayah:3:106:0-4}}.",
+   "ar": "يقرن ابن كثير هذا المقام بآية أخرى عن الوجوه يومئذ: {{ayah:3:106:0-4}}.",
+   "src": [
+    "K5"
+   ]
+  },
+  "reflection": {
+   "en": "Which words do you reach for when you ask Allah for mercy?",
+   "ar": "ما الكلمات التي تختارها حين تسأل الله الرحمة؟",
+   "from": "theme"
+  },
+  "prayer": {
+   "en": "Ask Allah for His mercy, for yourself and for someone you love.",
+   "ar": "اسأل الله رحمته لنفسك ولشخص تحبه.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "thinks, here meaning is certain",
+    "ar": "تظن: تعتقد، والمراد هنا توقن",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "a great calamity, as if it breaks the spine",
+    "ar": "فاقرة: داهية عظيمة تكسر فقار الظهر",
+    "src": [
+     "B1",
+     "K1"
+    ]
+   }
+  ]
+ },
+ "26": {
+  "theme": {
+   "en": "The verse describes the moment of death, when the soul reaches the bones at the top of the chest.",
+   "ar": "تصف الآية ساعة الاحتضار، حين تصل الروح إلى العظام التي في أعلى الصدر.",
+   "src": [
+    "N1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "At that moment the distress grows, and the person seeks every means that he thinks may bring healing and relief.",
+   "ar": "وحينئذ يشتد الكرب، ويطلب الإنسان كل وسيلة يظن أن فيها الشفاء والراحة.",
+   "src": [
+    "S1"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir recalls another verse about the same moment: {{ayah:56:83:0-3}}.",
+   "ar": "يستحضر ابن كثير آية أخرى عن اللحظة نفسها: {{ayah:56:83:0-3}}.",
+   "src": [
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "What brings comfort to someone who is seriously ill?",
+   "ar": "ما الذي يخفف عن إنسان اشتد عليه المرض؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Visit or call someone who is ill, and let them feel that they are not alone.",
+   "ar": "زر مريضا أو اتصل به، ودعه يشعر أنه ليس وحده.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "reached",
+    "ar": "بلغت: وصلت",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "the collarbones",
+    "ar": "التراقي: جمع ترقوة، وهي عظام أعلى الصدر",
+    "src": [
+     "S1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "27": {
+  "theme": {
+   "en": "Those around the dying person ask one another who can heal him with words of ruqyah or with medicine.",
+   "ar": "يسأل من حول المحتضر بعضهم بعضا: من يشفيه برقيته أو بدوائه؟",
+   "src": [
+    "M1",
+    "B1"
+   ]
+  },
+  "note": {
+   "en": "Another explanation is that this is said by the angels, who ask one another which of them will take his soul up.",
+   "ar": "ومما قيل إن هذا من كلام الملائكة، يسأل بعضهم بعضا: من يصعد بروحه؟",
+   "src": [
+    "B3",
+    "T11"
+   ]
+  },
+  "reflection": {
+   "en": "Who took care of you the last time you were unwell?",
+   "ar": "من الذي اعتنى بك في آخر مرة مرضت فيها؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Thank someone who looks after the sick, at home or in a hospital.",
+   "ar": "اشكر شخصا يعتني بالمرضى، في بيت أو في مستشفى.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "who",
+    "ar": "من: سؤال عن الشخص",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "a healer by ruqyah; also explained as one who ascends with the soul",
+    "ar": "راق: من يعالج بالرقية، وفسر أيضا بمن يصعد بالروح",
+    "src": [
+     "S1",
+     "B1",
+     "T11"
+    ]
+   }
+  ]
+ },
+ "28": {
+  "theme": {
+   "en": "The dying person becomes certain that this is the parting from this world, and from family, wealth and children.",
+   "ar": "يوقن المحتضر أن هذا هو فراق الدنيا والأهل والمال والولد.",
+   "src": [
+    "M1",
+    "T2"
+   ]
+  },
+  "note": {
+   "en": "His certainty comes from seeing the angels of death.",
+   "ar": "ويأتيه هذا اليقين من معاينته ملائكة الموت.",
+   "src": [
+    "N2"
+   ]
+  },
+  "reflection": {
+   "en": "Who would you like to spend more time with while you can?",
+   "ar": "مع من تود أن تقضي وقتا أطول ما دمت تستطيع؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Tell someone in your family something kind that you have not yet said.",
+   "ar": "قل لأحد من أهلك كلمة طيبة لم تقلها له بعد.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "thought, here meaning became certain",
+    "ar": "ظن: اعتقد، والمراد هنا أيقن",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "the parting, here from this world",
+    "ar": "الفراق: المفارقة، والمراد هنا مفارقة الدنيا",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   }
+  ]
+ },
+ "29": {
+  "theme": {
+   "en": "Hardship meets hardship: the last of this world joins the first of the next.",
+   "ar": "تلتقي الشدة بالشدة: آخر الدنيا بأول الآخرة.",
+   "src": [
+    "M1",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "Al-Hasan took it as the person's own legs, wrapped together in the shroud. Al-Dahhak said people prepare his body while the angels prepare his soul.",
+   "ar": "حمله الحسن على ساقي الميت حين تلتفان في الكفن. وقال الضحاك: الناس يجهزون جسده والملائكة يجهزون روحه.",
+   "src": [
+    "B6",
+    "B7"
+   ]
+  },
+  "reflection": {
+   "en": "What has carried you through a time when one hardship followed another?",
+   "ar": "ما الذي أعانك في وقت توالت عليك فيه الشدائد؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Make duaa for a Muslim who has died, and check on their family.",
+   "ar": "ادع لمسلم توفي، واسأل عن أهله.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "wrapped around, came together",
+    "ar": "التفت: التوت واجتمعت",
+    "src": [
+     "S1",
+     "B1"
+    ]
+   },
+   {
+    "w": 1,
+    "en": "the leg, explained here also as hardship",
+    "ar": "ساق الإنسان، وفسرت هنا أيضا بالشدة",
+    "src": [
+     "B7",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "30": {
+  "theme": {
+   "en": "Then the one who has died is driven to his Lord, who will repay the soul for its deeds.",
+   "ar": "ثم يساق الميت إلى ربه، فيجازي النفس بأعمالها.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di says this stern reminder drives hearts towards what saves them and holds them back from what would ruin them.",
+   "ar": "يقول السعدي إن هذا الزجر يسوق القلوب إلى ما فيه نجاتها، ويردها عما فيه هلاكها.",
+   "src": [
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "Which reminder has moved you towards something good?",
+   "ar": "أي تذكير دفعك يوما إلى أمر فيه خير؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "to, towards",
+    "ar": "إلى: حرف يدل على الجهة والغاية",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "being driven or led",
+    "ar": "المساق: السوق، أي أن يساق المرء",
+    "src": [
+     "B1",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "31": {
+  "theme": {
+   "en": "The disbeliever did not believe in what the Messenger brought, and he did not pray to Allah.",
+   "ar": "لم يؤمن الكافر بما جاء به الرسول، ولم يؤد الصلاة لله.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi says the one meant is Abu Jahl.",
+   "ar": "يقول البغوي إن المقصود هو أبو جهل.",
+   "src": [
+    "B1"
+   ]
+  },
+  "reflection": {
+   "en": "What does prayer bring to your day that nothing else does?",
+   "ar": "ما الذي تضيفه الصلاة إلى يومك ولا يضيفه شيء غيرها؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Give your next prayer a few extra minutes so that you do not have to rush.",
+   "ar": "امنح صلاتك القادمة دقائق إضافية حتى لا تتعجل فيها.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "believed, accepted as true",
+    "ar": "صدق: آمن وقبل الحق",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "prayed",
+    "ar": "صلى: أدى الصلاة",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "32": {
+  "theme": {
+   "en": "Instead he denied the message that came to him and turned away from it.",
+   "ar": "بل كذب بالرسالة التي جاءته وأعرض عنها.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di notes that denying is set against believing in the verse before, and that turning away is from what is commanded and forbidden.",
+   "ar": "يلاحظ السعدي أن التكذيب جاء مقابل التصديق في الآية السابقة، وأن التولي إعراض عن الأمر والنهي.",
+   "src": [
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "What helps you stay open to a truth that is hard to hear?",
+   "ar": "ما الذي يعينك على تقبل حقيقة يصعب سماعها؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "When someone gives you good advice, thank them and act on one part of it.",
+   "ar": "إذا نصحك أحد بخير، فاشكره واعمل بشيء من نصيحته.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "denied, called it a lie",
+    "ar": "كذب: أنكر الحق ولم يقبله",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "turned away",
+    "ar": "تولى: أعرض",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "33": {
+  "theme": {
+   "en": "Then he went off to his family, strutting with pride.",
+   "ar": "ثم مضى إلى أهله متبخترا في مشيته من الكبر.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "One explanation links the word to stretching. Another links it to the back, because he twists his back as he struts.",
+   "ar": "مما قيل إن أصل الكلمة من المد، وقيل من المطا وهو الظهر، لأنه يلوي ظهره متبخترا.",
+   "src": [
+    "B1",
+    "T12"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir sets it beside a verse about a man who was cheerful among his family: {{ayah:84:13:0-4}}.",
+   "ar": "يذكر ابن كثير معها آية عمن كان مسرورا بين أهله: {{ayah:84:13:0-4}}.",
+   "src": [
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "What do you like to bring home with you to the people you live with?",
+   "ar": "ما الذي تحب أن تحمله معك إلى من يعيشون معك حين تعود؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Walk into your home gently, with a greeting and an offer to help.",
+   "ar": "ادخل بيتك بهدوء، وسلم على أهله واعرض عليهم المساعدة.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "his family",
+    "ar": "أهله: أسرته",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "he struts, walks proudly",
+    "ar": "يتمطى: يتبختر في مشيته",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "34": {
+  "theme": {
+   "en": "These are words of threat: Allah warns the disbeliever that His punishment has come close to him.",
+   "ar": "هذه كلمات وعيد: يتوعد الله الكافر بأن عذابه قد قرب منه.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir hears in it a threat with scorn for the one who strutted, like this address to another: {{ayah:44:49:0-4}}.",
+   "ar": "يرى فيها ابن كثير تهديدا على سبيل التهكم بالمتبختر، كما في خطاب آخر: {{ayah:44:49:0-4}}.",
+   "src": [
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "What keeps a heart soft and ready to turn back to Allah?",
+   "ar": "ما الذي يبقي القلب لينا مستعدا للرجوع إلى الله؟",
+   "from": "theme"
+  },
+  "prayer": {
+   "en": "Ask Allah for a humble heart that heeds His warnings.",
+   "ar": "اسأل الله قلبا متواضعا ينتفع بالوعيد.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "a word of threat: harm is near",
+    "ar": "أولى: كلمة وعيد، أي قرب منك المكروه",
+    "src": [
+     "S1",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "35": {
+  "theme": {
+   "en": "The threat is repeated to stress it, one warning on top of another.",
+   "ar": "يعاد الوعيد للتأكيد، فهو وعيد بعد وعيد.",
+   "src": [
+    "M1",
+    "B1"
+   ]
+  },
+  "note": {
+   "en": "Some scholars say it means that he is the most deserving of this punishment. It is also said that Arabs used the phrase for someone whom harm had come near.",
+   "ar": "قال بعض العلماء إن معناه أنه الأجدر بهذا العذاب. وقيل إنها كلمة تقولها العرب لمن قاربه المكروه.",
+   "src": [
+    "B2",
+    "B3"
+   ]
+  },
+  "reflection": {
+   "en": "Has a warning that someone repeated ever kept you from harm?",
+   "ar": "هل حماك يوما تحذير كرره عليك أحد؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Thank a person who cares enough to remind you more than once.",
+   "ar": "اشكر شخصا يهتم بك فيذكرك أكثر من مرة.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "then, here adding the threat again",
+    "ar": "ثم: حرف عطف، وجاء هنا لإعادة الوعيد",
+    "src": [
+     "M1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "here, a word of threat and warning",
+    "ar": "فأولى: المراد هنا كلمة تهديد ووعيد",
+    "src": [
+     "B1"
+    ]
+   }
+  ]
+ },
+ "36": {
+  "theme": {
+   "en": "Does man think he will be left to himself, with no commands, no prohibitions and no account to give?",
+   "ar": "أيظن الإنسان أن يهمل، فلا يؤمر ولا ينهى ولا يحاسب؟",
+   "src": [
+    "N1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "Al-Suddi explained the word as \"neglected\". It is used of camels that graze wherever they like with no shepherd.",
+   "ar": "فسر السدي الكلمة بالمهمل، وتوصف بها الإبل التي ترعى حيث شاءت بلا راع.",
+   "src": [
+    "B1"
+   ]
+  },
+  "reflection": {
+   "en": "What gives your days their sense of purpose?",
+   "ar": "ما الذي يعطي أيامك معناها؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Write down one responsibility that you are glad to have been given.",
+   "ar": "اكتب مسؤولية تسعد بأنها أوكلت إليك.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "he is left",
+    "ar": "يترك: يخلى وشأنه",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "neglected, without command or prohibition",
+    "ar": "سدى: مهملا لا يؤمر ولا ينهى",
+    "src": [
+     "S1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "37": {
+  "theme": {
+   "en": "Was he not once a weak drop of fluid, poured into the womb?",
+   "ar": "ألم يكن يوما قطرة ضعيفة من ماء تصب في الرحم؟",
+   "src": [
+    "N2",
+    "K1"
+   ]
+  },
+  "note": {
+   "en": "Al-Tabari says this is about the one who denies that Allah can bring him back to life after death.",
+   "ar": "يبين الطبري أن الكلام فيمن ينكر قدرة الله على إحيائه بعد موته.",
+   "src": [
+    "T1"
+   ]
+  },
+  "reflection": {
+   "en": "What do you feel when you think of how small your beginning was?",
+   "ar": "بم تشعر حين تتذكر كم كانت بدايتك صغيرة؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Ask a parent or an older relative to tell you about the time when you were a baby.",
+   "ar": "اطلب من أحد والديك أو أقاربك الكبار أن يحدثك عن أيامك وأنت رضيع.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "a small drop of fluid",
+    "ar": "نطفة: ماء قليل",
+    "src": [
+     "T2",
+     "K1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "is poured out",
+    "ar": "يمنى: يصب ويراق",
+    "src": [
+     "M1",
+     "K2"
+    ]
+   }
+  ]
+ },
+ "38": {
+  "theme": {
+   "en": "Then he became a clot of blood, and Allah created him and shaped him into a complete human being who speaks, hears and sees.",
+   "ar": "ثم صار قطعة من دم جامد، فخلقه الله وسواه بشرا سويا، ينطق ويسمع ويبصر.",
+   "src": [
+    "M1",
+    "T3"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir fills in the stages: the clot became a small lump of flesh, then it was given form, and the soul was breathed into it.",
+   "ar": "يفصل ابن كثير المراحل: صار علقة ثم مضغة، ثم شكل ونفخ فيه الروح.",
+   "src": [
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "Of speech, hearing and sight, which one are you most aware of now?",
+   "ar": "أي هذه النعم أكثر حضورا في ذهنك الآن: النطق أم السمع أم البصر؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "a clot of blood",
+    "ar": "علقة: قطعة من دم جامد",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "then He shaped it soundly",
+    "ar": "فسوى: فأتقن خلقه",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "39": {
+  "theme": {
+   "en": "From human beings Allah made the two kinds, male and female.",
+   "ar": "جعل الله من الإنسان الصنفين، الذكر والأنثى.",
+   "src": [
+    "M1",
+    "N3"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi and al-Tabari explain this as the children he is given, sons and daughters.",
+   "ar": "يفسر البغوي والطبري ذلك بما يخلق له من الأولاد، ذكورا وإناثا.",
+   "src": [
+    "B1",
+    "T1"
+   ]
+  },
+  "action": {
+   "en": "Do something thoughtful for a brother, a sister, a son or a daughter.",
+   "ar": "افعل شيئا لطيفا لأخ أو أخت أو ابن أو ابنة.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "the two kinds, the pair",
+    "ar": "الزوجين: الصنفين",
+    "src": [
+     "M1",
+     "N3"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "the male",
+    "ar": "الذكر: خلاف الأنثى",
+    "src": [
+     "M1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "and the female",
+    "ar": "والأنثى: خلاف الذكر",
+    "src": [
+     "M1"
+    ]
+   }
+  ]
+ },
+ "40": {
+  "theme": {
+   "en": "The One who made a human being from a drop and then a clot: is He not able to give life to the dead? Yes, He is able.",
+   "ar": "الذي خلق الإنسان من نطفة ثم علقة، ألا يقدر على أن يعيد الحياة إلى الموتى؟ بلى، إنه لقادر.",
+   "src": [
+    "M1",
+    "N3",
+    "N4"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir recalls here a verse on beginning creation and then repeating it: {{ayah:30:27:0-8}}.",
+   "ar": "يستحضر ابن كثير هنا آية عن بدء الخلق ثم إعادته: {{ayah:30:27:0-8}}.",
+   "src": [
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "Where do you see life return to something that seemed lifeless?",
+   "ar": "أين ترى الحياة تعود إلى ما بدا بلا حياة؟",
+   "from": "theme"
+  },
+  "prayer": {
+   "en": "The surah ends with a question. Let your heart answer: yes, He is able.",
+   "ar": "تختم السورة بسؤال، فدع قلبك يجيب: بلى، إنه قادر.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "able",
+    "ar": "بقادر: له القدرة",
+    "src": [
+     "M1",
+     "N3"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "He gives life",
+    "ar": "يحيي: يهب الحياة",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "the dead",
+    "ar": "الموتى: من فارقوا الحياة",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   }
+  ]
+ }
+}

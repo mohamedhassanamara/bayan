@@ -1,0 +1,1076 @@
+{
+ "1.theme.-4b16a14333bb2478": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "1.note.-71ab108567a8dc99": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "1.reflection.-1190d19ba5b73764": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "1.prayer.-69840a58f51ec5a2": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "1.vocab1.6a98bf3fcc33a56a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "1.vocab3.65815745869fdf32": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "2.theme.54966afc5aca3bd6": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "2.note.-2ac6519c66621b40": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "2.reflection.2e832a83b71bfc3c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "2.action.-a84b42493eeb977": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "2.vocab2.-13c4489cb20036b9": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "2.vocab3.-7b49337987ac6043": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "3.theme.18eb3cb50d9511c1": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "3.note.0689ab1bf3f95d88": {
+  "verdict": "supported",
+  "id": "B4"
+ },
+ "3.reflection.434ca6199ce49bca": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "3.similar.-4aa9e9b7c64a01e0": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "3.vocab0.565c6ec2d82bcc75": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "3.vocab3.-65cefcc020d039e9": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "3.vocab4.-27a3111d82e49ee5": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "4.theme.3ee91a02e5b3f4c0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "4.note.-43d80bfbc4bce7d": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "4.reflection.09a8b896ed8d2bbc": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "4.action.6960ceb4ba5a45ed": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "4.vocab0.-51ad2326d9befcb9": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "4.vocab4.-52282f1d540c0844": {
+  "verdict": "supported",
+  "id": "N3"
+ },
+ "4.vocab5.64f46f7a6790a267": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "5.theme.-6f064d4bbefe6821": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "5.note.70a73c17d404a803": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "5.reflection.5ef47ba67fc147ea": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "5.action.-41ccefc702cacc1f": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "5.vocab1.130663cf4cadc50f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "5.vocab3.4ac3d1276ce36895": {
+  "verdict": "supported",
+  "id": "B5"
+ },
+ "5.vocab4.7adbe06f4edf352f": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "6.theme.-3240bc13b0e8006b": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "6.reflection.-24353f9c9ad4193c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "6.action.17ab5e32b7ee8e72": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "6.similar.-440a09cf88748c85": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "6.vocab0.-317072ae963798e2": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "6.vocab1.-3e6263e5f47fea74": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "7.theme.-1d162ca9fb8fe70c": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "7.note.219cba85454a2451": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "7.reflection.-6e2062c682a12b7c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "7.prayer.6bcf8b0d52ae601a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "7.similar.-7b7b969439655d5c": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "7.vocab1.-34c2a4405f030d4e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "7.vocab2.20013cdb905f9301": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "8.theme.6a017d7073cc5421": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "8.reflection.3c02b56a52870481": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "8.action.5ce3f3b8578db6e4": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "8.vocab0.4e915aa755121364": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "8.vocab1.-767059a6c663f53d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "9.theme.-6b1a11d4f25a16a9": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "9.note.-20780bdd4548533e": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "9.reflection.6a215898eb9154eb": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "9.action.07e23dcda66f4c3b": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "9.similar.5587395387534979": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "9.vocab0.34157135cfa79d64": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "9.vocab1.-172360eb69038a83": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "10.theme.-68a6aca8ae0a5ce0": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "10.note.48eccb9998c39b7b": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "10.reflection.031538e16e3e987b": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "10.action.-31d15bcca0d36e96": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "10.vocab3.-512b3ebb7bb1bd1d": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "10.vocab4.035cc9c715f6ed48": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "11.theme.-13619a8a5a015e03": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "11.note.06a72b9b56765215": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "11.reflection.68167c2e96c6d957": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "11.action.-8811161e6bf0ef7": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "11.vocab0.-2e13342aaa381e05": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "11.vocab2.-2289c6a057947e23": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "12.theme.-2b98d8504e8b7745": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "12.note.05a7b7ed345792e0": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "12.reflection.691357cdead0e9cf": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "12.prayer.-1d62ecdec0bf318f": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "12.similar.-5881c04048ac3782": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "12.vocab1.-7eac52f435f9174b": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The Arabic glosses رب as إلهك (your God), which is a different word from the English 'your Lord'. Both glosses also add the return, which comes from the rest of the verse, not from this word. Fix: 'your Lord' | 'ربك: خالقك ومالك أمرك'. N2 does not define the word, so cite a passage that does or keep to the plain sense."
+ },
+ "12.vocab3.0ff022fe67cf3ba6": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "13.theme.-740a2705d15732a1": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "13.note.639bc5b09ac9b106": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "13.reflection.-59f8a61fdf080cfa": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "13.action.6d22e59d080a93ec": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "13.vocab0.056f9f316abfb243": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "13.vocab4.77e170e1af2034a8": {
+  "verdict": "partly",
+  "id": "B1",
+  "why": "The two glosses differ: English says 'he sent ahead', Arabic says he did it beforehand (عمله من قبل), which loses the sense of sending forward. Fix the Arabic: 'قدم: أرسله أمامه من عمل', or make the English 'he did beforehand'."
+ },
+ "13.vocab5.-222290567b8cf7f1": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "14.theme.-69e0468dcc3593c3": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "14.note.-53d66086a4adf104": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "14.reflection.355f577f4eeee239": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "14.action.-3b579205a293fe1": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "14.similar.-3dabf684782f2f49": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "14.vocab3.-4366c85b30195744": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "14.vocab4.-602fdc3fa04d766e": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "15.theme.-55acd11bf5293b84": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "15.note.-3c987b7c83be2e53": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "15.reflection.630ff37e353bc1f6": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "15.action.411bcafef1b1121c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "15.similar.2ae032f484573015": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "15.vocab1.-23e03cb9de349cba": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "15.vocab2.-66561134f94c49c8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "16.theme.-47718d0bc7f035b": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "16.note.65bd34a45da4a594": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "16.reflection.64e86c262e46bd15": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "16.action.4bef0915071b952d": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "16.similar.1596db8caeee6b5e": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "16.vocab1.-606d947359545db": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "16.vocab3.-411122246132d243": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "16.vocab4.3920c0954c9f847e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "17.theme.-628cb705404eb419": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "17.note.-41bd2b3e56bfddf": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "17.reflection.-13147f4824948f9f": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "17.prayer.622ae4430c80e579": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "17.vocab2.0b80284681563d18": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The Arabic adds fixing it firmly in the chest, which the English does not say and which is not part of the printed word (M1 and K1 state the chest separately). Fix the Arabic: 'جمعه: ضمه', or add 'here, in the heart' in both languages."
+ },
+ "17.vocab3.7dbdaa50d2b6a517": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "18.theme.-4fc47a37bc9ccd8d": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The verse is addressed to the Prophet, but the card says 'recites it to you' and 'عليك' with no addressee, so a learner may read it as if Jibril recites to the reader. Fix: 'The Prophet is told: when Jibril recites it to you, listen closely, then recite it as he recited it.' | 'يؤمر النبي إذا قرأه عليه جبريل أن ينصت إليه، ثم يقرأه كما أقرأه إياه.'"
+ },
+ "18.note.-65d1454af29063dc": {
+  "verdict": "supported",
+  "id": "T15"
+ },
+ "18.reflection.57d98f3ab9821b9c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "18.action.3c436470d705016d": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "18.vocab1.-4568842a31e3b936": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "18.vocab2.47b0fe408784b8a1": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "19.theme.0-38597b43bd7f0d": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "19.note.-6df8951165eb02b5": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "19.reflection.2266febecd64b3f7": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "19.action.-4a4fa08cf3d542c6": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "19.vocab3.3b90b80168bf2a13": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "20.theme.-3291c8fca945944d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "20.reflection.1c64b607f4a1328e": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "20.action.152b57f542420946": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "20.vocab2.-455e47a371e58e97": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "20.vocab3.665ed4f8db073fdd": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "21.theme.17eafb0bc26c99d9": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "21.note.4fd24408193957cb": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "21.reflection.-23ee85e38f200e6a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "21.action.445960723487a9fa": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "21.vocab0.-444d70dcfa2b1c71": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "21.vocab1.560189d720845dd8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "22.theme.-35a7ae5fa8ba9f5": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "22.note.6f45d171efbfbfd1": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "22.reflection.34f5ba9380dfa202": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "22.action.690bc89cf2cb7bc8": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "22.similar.2b486d5c828230c9": {
+  "verdict": "supported",
+  "id": "B7"
+ },
+ "22.vocab0.6d3d7788d170caea": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "22.vocab2.0204c951c0f344be": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "23.theme.-46428bdb5bb4e9a6": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "23.note.31c15988fe8d9282": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "23.reflection.-76591dc8739baba0": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "23.prayer.6b2782e7a0ed482c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "23.vocab1.-6f21df80b5faa8f9": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "23.vocab2.-4d1d016c5e1ce377": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The sense is disputed in this ayah's own passages (T7: they await their Lord's reward) but the gloss does not say 'here', and the Arabic adds 'with its eye' (بعينها), which the English lacks. Fix: 'here, looking' | 'ناظرة: هنا تنظر'."
+ },
+ "24.theme.7782405e539f0d26": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "24.note.06f4e63b61bfc5f6": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "24.reflection.639c78dbb8ec2224": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "24.prayer.-73df34f0aea61217": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "24.vocab0.-5f5fd89bcf5371a7": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "24.vocab2.44c6e94838d79676": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "25.theme.1a012a4bba5aa069": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "25.note.76b1285f19e554af": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "25.reflection.-61e71048bddba00a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "25.prayer.-1535557a3104ae43": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "25.similar.-22a48da273d75f0a": {
+  "verdict": "supported",
+  "id": "K5"
+ },
+ "25.vocab0.-7b4a56d017052b3a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "25.vocab4.288d913e58c0e17a": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "26.theme.-6fc0d206203bcd40": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "26.note.-1f2400ffecb23ae9": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "26.reflection.-336d7bc140b2d0db": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "26.action.28a82590f020c7b2": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "26.similar.79d95de8666b6534": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "26.vocab2.23513a8b32f16e57": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "26.vocab3.-4fbcdec93ab97d16": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "27.theme.-6dfcd9ae8a66ec69": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "27.note.-24f1d3587eb06e81": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "27.reflection.0a1f64897aa37e23": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "27.action.3089e09d1166e8f5": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "27.vocab1.6de2bf5d1343b645": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "27.vocab2.-5c45ca0a4aef79d3": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "The sense is disputed: B3 and T11 read the word as the one who ascends with the soul, yet the gloss gives only ruqyah and does not mark it. Fix: 'here, one who heals by ruqyah; also explained as one who ascends' | 'راق: هنا من يعالج بالرقية، وقيل من يصعد بالروح'."
+ },
+ "28.theme.-2dea3395295e54b6": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "28.note.0d11830bf7a3b980": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "28.reflection.32bb88ba22340e4b": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "28.action.-563c20f0ab4ddc08": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "28.vocab0.-4811136f3368a6db": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "28.vocab2.-7a9f3e8b1046337b": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The English gives only 'the parting', while the Arabic adds this world and those in it, which is the explanation of the verse and not the printed word. Fix: 'the parting, here from this world' | 'الفراق: المفارقة، وهي هنا مفارقة الدنيا'."
+ },
+ "29.theme.1288cc2fcfc3daa3": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "29.note.-637a7fd494e7bf0": {
+  "verdict": "supported",
+  "id": "B6"
+ },
+ "29.reflection.-52d2583184220b3f": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "29.action.5adbfab685ca67bb": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "29.vocab0.-2e780f0eeb9e80c3": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "29.vocab1.-3a2cd0bf96c1f644": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "30.theme.1a11cada29761d4d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "30.note.-610c3a3a0253b5bf": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "30.reflection.4968880de0dcfe7f": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "30.prayer.-63285eba2e061e38": {
+  "verdict": "misleading",
+  "id": "",
+  "why": "The languages ask for different things: English 'a gentle end' suggests an easy death, Arabic خاتمة حسنة is a good ending to one's life and deeds. Fix the English: 'Ask Allah for a good end and for His mercy when you meet Him.'"
+ },
+ "30.vocab0.-fd7c6fe0c7f8fe8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "30.vocab3.0-b752e38a28a383": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "31.theme.6c9e8f02e244cf3a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "31.note.-2bd7c68701f5322c": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "31.reflection.5d28d21bcf8518a1": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "31.action.-79d826cebda028c0": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "31.vocab1.-4b6784cb0dbccc91": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "31.vocab3.2e4c5295847bbb39": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "32.theme.0b829415ad3df6bc": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "32.note.-4eb8b48476985d80": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "32.reflection.42b0fc527a7d828e": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "32.action.029dad5a101fe438": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "32.vocab1.-6036cd54f0fda764": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "32.vocab2.6f66e2bfd2f57842": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "33.theme.619431c1394276ab": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "33.note.36893084b6045321": {
+  "verdict": "supported",
+  "id": "T12"
+ },
+ "33.reflection.77d5499f14f386b3": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "33.action.-6e0efaa4d6dc493a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "33.similar.-5696f05f53422a92": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "33.vocab3.-3d04ca0d5cb269ff": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "33.vocab4.-a708e05835f5fc8": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "34.theme.-5787a36e87813f67": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "34.reflection.-35fced69b7516cf4": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "34.prayer.-4af1fe1d0b492158": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "34.similar.-6637ecd8e42ed324": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "34.vocab0.432b834861d5651a": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "35.theme.7fc5ecdb25e29bb9": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "35.note.11c596c5889eb37a": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "35.reflection.4de237e220a19b74": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "35.action.-186d1d0e4f2e38d1": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "35.vocab0.-12853aa1bdeb54c9": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "35.vocab3.-48baff7ba9b2db28": {
+  "verdict": "partly",
+  "id": "B1",
+  "why": "English 'then nearer still' is a comparative that neither B1 nor B3 gives, and the Arabic says something else (harm has come near you). B2 also gives a different sense (more deserving), so the gloss should be marked. Fix: 'here, a word of threat: harm has come near' | 'فأولى: هنا كلمة تهديد، أي قارب المكروه'."
+ },
+ "36.theme.-4e1525af230a02fe": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "36.note.-62a49903025fac89": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "36.reflection.-597dedf1c2c5f366": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "36.action.-2b1ed18e1bac82b1": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "36.vocab3.7a01c1d695c7ac71": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "36.vocab4.0df15b4ea12a1406": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "37.theme.733aa26eeb2ea958": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "37.note.-27fd52d8d0e00739": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "37.reflection.-5af284858553f96b": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "37.action.-26a2ed9fe892b098": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "37.vocab2.-67504daa9cc9519d": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "37.vocab5.58cd2eee4dd08d52": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "38.theme.-54b080f8777068c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "38.note.14e77b1ecaf236c8": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "38.reflection.749555304fc72b3c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "38.action.-92aa384b0c19f5a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "38.vocab2.-1404ac4d26259b14": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "38.vocab4.6b6ef2ebb0b89fc3": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "39.theme.6f7bff073bef36a6": {
+  "verdict": "supported",
+  "id": "N3"
+ },
+ "39.note.-371c43c146f2ec60": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "39.reflection.2d31066bf483a525": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "39.action.37dce8dc6e4c2a6f": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "39.vocab2.-1d4c08d150bd68b3": {
+  "verdict": "supported",
+  "id": "N3"
+ },
+ "39.vocab3.-1d78cbd590e47dc7": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "39.vocab4.-1362a22243168c5b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "40.theme.0cd9e6a95a2e9e41": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "40.reflection.-5fa0fbb8b15d59fa": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "40.prayer.-2f6043aa1d9d6cb3": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "40.similar.-23cc0d10f609ef96": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "40.vocab2.7cdc82a6e58eb210": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "40.vocab5.-721c5e229e78d88a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "40.vocab6.55a44e96829f2f41": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "13.vocab4.-6e548e093a47dcd4": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "17.vocab2.13d49a3410be22fd": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "18.theme.64662fd0c71c071d": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "A disputed meaning is given as settled. T2 to T15 report other views of \"follow its recitation\", and al-Tabari himself prefers acting on what it commands and forbids. Replace. EN: \"When Jibril recites it to him, the Prophet, peace be upon him, is told to follow it. One explanation is to listen closely, then recite it as Jibril did. Another is to act on what it commands and forbids.\" AR: \"يؤمر النبي صلى الله عليه وسلم إذا قرأه عليه جبريل أن يتبعه. ومما قيل في معناه أن ينصت إليه ثم يقرأه كما أقرأه إياه، وقيل أن يعمل بما فيه من الأمر والنهي.\" Cite T15 too."
+ },
+ "23.vocab2.32aac954e092418a": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "27.vocab2.1aee57f4bdf98d73": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "28.vocab2.41d57889f055928f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "30.prayer.69eafbbfe228ed9c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "35.vocab3.-56004e3dd23566cd": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "10.action.6fc2b24ff69d4aa4": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "18.theme.265d6585e39572b1": {
+  "verdict": "supported",
+  "id": "N3"
+ },
+ "29.action.121b5b628b3d6331": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "29.vocab1.-7c537bfbdc6c182a": {
+  "verdict": "supported",
+  "id": "B7"
+ },
+ "29.action.084cfc4c3f0ec675": {
+  "verdict": "follows",
+  "id": ""
+ }
+}
