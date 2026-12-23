@@ -1,0 +1,653 @@
+{
+ "22": {
+  "theme": {
+   "en": "Whoever devotes worship sincerely to Allah and does good has taken hold of the firmest thing that anyone hoping for salvation can hold, with no fear that it will break. All matters return to Allah alone, and He repays each as they deserve.",
+   "ar": "من أخلص عبادته لله وأحسن عمله فقد أمسك بأوثق ما يمسك به من يرجو النجاة، ولا يخاف أن ينقطع. وإلى الله وحده مصير كل أمر، فيجازي كل واحد بما يستحق.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Tabari says that this is a comparison. Such a person has hold of the pleasure of Allah, and with that need not fear the punishment of Allah on the Day of Resurrection.",
+   "ar": "يذكر الطبري أن هذا مثل، والمراد أن من فعل ذلك تمسك من رضا الله بما لا يخاف معه عذاب الله يوم القيامة.",
+   "src": [
+    "T2",
+    "T3"
+   ]
+  },
+  "prayer": {
+   "en": "Before you begin to pray, turn your heart to Allah and let your worries wait.",
+   "ar": "قبل أن تبدأ صلاتك، توجه بقلبك إلى الله ودع همومك تنتظر.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "he submits, devotes sincerely",
+    "ar": "يسلم: يخلص وينقاد",
+    "src": [
+     "B1",
+     "N1"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "the handhold, what one holds on to",
+    "ar": "بالعروة: بالطرف الذي يتمسك به",
+    "src": [
+     "S2",
+     "T2"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "the firmest, most secure",
+    "ar": "الوثقى: الأقوى التي لا يخاف انقطاعها",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   }
+  ]
+ },
+ "23": {
+  "theme": {
+   "en": "The Prophet, peace be upon him, is told not to grieve over the disbelief of those who disbelieve. They will return to Allah, and He will tell them what they did and repay them for it. He knows all that is in the hearts.",
+   "ar": "نهى الله النبي صلى الله عليه وسلم أن يحزن بسبب كفر من كفر. فإلى الله يعود هؤلاء، فيخبرهم بأعمالهم ويجازيهم عليها، وهو يعلم كل ما في القلوب.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Muyassar and al-Sa'di give the reason: the Prophet, peace be upon him, had done what was asked of him in calling people and delivering the message.",
+   "ar": "يذكر الميسر والسعدي السبب: أن النبي صلى الله عليه وسلم أدى ما عليه من الدعوة والبلاغ.",
+   "src": [
+    "N1",
+    "S1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "make you grieve, sadden you",
+    "ar": "يحزنك: يجعلك تأسى",
+    "src": [
+     "N1",
+     "K1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "their return, their final end",
+    "ar": "مرجعهم: مصيرهم",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 14,
+    "en": "the chests; here, what people hold in their hearts",
+    "ar": "الصدور: جمع صدر، والمراد ما في القلوب",
+    "src": [
+     "M1"
+    ]
+   }
+  ]
+ },
+ "24": {
+  "theme": {
+   "en": "Allah lets those who disbelieve enjoy the pleasures of this world for a short time, until their terms end. Then, on the Day of Resurrection, He will force them to a severe punishment, the punishment of the Fire.",
+   "ar": "يترك الله الكافرين يتمتعون بملذات الدنيا زمنا قصيرا إلى أن تنقضي آجالهم، وبعد ذلك يلجئهم يوم القيامة إلى عذاب شديد، هو عذاب النار.",
+   "src": [
+    "M1",
+    "B1"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir recalls what Allah says of those who invent lies against Him: {{ayah:10:70:0-9}}.",
+   "ar": "يستشهد ابن كثير بما قاله الله فيمن يفترون عليه الكذب: {{ayah:10:70:0-9}}.",
+   "src": [
+    "K1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "We let them enjoy",
+    "ar": "نمتعهم: نجعلهم ينتفعون بالملذات",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "We force them, drive them",
+    "ar": "نضطرهم: نلجئهم ونسوقهم",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "harsh, severe",
+    "ar": "غليظ: شديد عظيم",
+    "src": [
+     "M1",
+     "S2"
+    ]
+   }
+  ]
+ },
+ "25": {
+  "theme": {
+   "en": "If the idolaters are asked who created the heavens and the earth, they will surely say: Allah. The Prophet is told to praise Allah, who made the proof against them plain. But most of them do not know who deserves all praise.",
+   "ar": "لو سئل المشركون عمن خلق السماوات والأرض لأقروا بأنه الله. وقد أمر الله النبي أن يحمده على إظهار الحجة عليهم، لكن معظمهم لا يعلمون من الذي يستحق الحمد.",
+   "src": [
+    "M1",
+    "M2",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains that their own admission is the proof against them. Had they known, they would have been certain that the One who alone creates and directs is the One to be worshipped alone.",
+   "ar": "يوضح السعدي أن إقرارهم هو الحجة عليهم. فلو كانوا يعلمون لجزموا بأن المنفرد بالخلق والتدبير هو الذي يفرد بالعبادة.",
+   "src": [
+    "S1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "you asked them",
+    "ar": "سألتهم: طلبت منهم الجواب",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 12,
+    "en": "most of them",
+    "ar": "أكثرهم: معظمهم",
+    "src": [
+     "M2",
+     "N2"
+    ]
+   }
+  ]
+ },
+ "26": {
+  "theme": {
+   "en": "Everything in the heavens and the earth belongs to Allah alone. He created it, owns it and directs it. He is free of need of all His creatures, and is praised in this world and the next.",
+   "ar": "كل ما في السماوات والأرض لله وحده، فهو خالقه ومالكه ومدبره. والله مستغن عن جميع المخلوقات، ومحمود في الدنيا والآخرة.",
+   "src": [
+    "M1",
+    "N1",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di says that even the deeds of the prophets and the righteous do not benefit Allah at all. They benefit only those who do them.",
+   "ar": "يذكر السعدي أن أعمال النبيين والصالحين نفسها لا تنفع الله شيئا، وإنما تنفع من يعملونها.",
+   "src": [
+    "S2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 8,
+    "en": "free of need, needing no one",
+    "ar": "الغني: المستغني عما سواه",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "worthy of praise in all things",
+    "ar": "الحميد: المحمود في الأمور كلها",
+    "src": [
+     "M1",
+     "K2"
+    ]
+   }
+  ]
+ },
+ "27": {
+  "theme": {
+   "en": "If all the trees on earth were cut into pens and the sea were ink, with seven seas added to it, and the words of Allah were written with them, His words would not run out. He is the Almighty, whom no one can overcome, and the Wise.",
+   "ar": "لو صارت أشجار الأرض كلها أقلاما، وصار البحر حبرا وزادت عليه سبعة أبحر، وكتبت بها كلمات الله، لم تنته كلماته. وهو العزيز الذي لا يغالبه أحد، وهو الحكيم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir says that seven is mentioned here for emphasis, not as a limit, for there is no counting the signs of Allah and His words.",
+   "ar": "يذكر ابن كثير أن العدد سبعة جاء للمبالغة لا للحصر، لأن آيات الله وكلماته لا حصر لها.",
+   "src": [
+    "K3"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir recalls another verse with the same meaning: {{ayah:18:109:0-13}}.",
+   "ar": "يستشهد ابن كثير بآية أخرى في المعنى نفسه: {{ayah:18:109:0-13}}.",
+   "src": [
+    "K3"
+   ]
+  },
+  "action": {
+   "en": "Write out one short verse of the Quran by hand, slowly and with care.",
+   "ar": "اكتب بيدك آية قصيرة من القرآن، بتمهل وعناية.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 6,
+    "en": "pens",
+    "ar": "أقلام: جمع قلم، وهو أداة الكتابة",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "supplies it with more, adds to it",
+    "ar": "يمده: يزيده ويزوده",
+    "src": [
+     "N1",
+     "S1"
+    ]
+   },
+   {
+    "w": 14,
+    "en": "they ran out, came to an end",
+    "ar": "نفدت: فنيت وانتهت",
+    "src": [
+     "M1"
+    ]
+   }
+  ]
+ },
+ "28": {
+  "theme": {
+   "en": "For Allah, creating all people and raising them on the Day of Resurrection is as easy as creating and raising one soul. He hears all that is said and sees all that is done.",
+   "ar": "خلق الناس جميعا وبعثهم يوم القيامة سهل على الله كخلق نفس واحدة وبعثها. وهو يسمع كل ما يقال ويبصر كل ما يعمل.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Mukhtasar explains that hearing one sound does not keep Allah from hearing another, and that seeing one thing does not keep Him from seeing another. In the same way, creating or raising one soul does not keep Him from another.",
+   "ar": "يوضح المختصر أن سماع صوت لا يشغل الله عن سماع صوت آخر، وأن إبصار شيء لا يشغله عن إبصار شيء آخر. وكذلك لا يشغله خلق نفس أو بعثها عن غيرها.",
+   "src": [
+    "M1"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir and al-Tabari both recall here: {{ayah:36:82:0-9}}.",
+   "ar": "يستشهد ابن كثير والطبري هنا بقوله تعالى: {{ayah:36:82:0-9}}.",
+   "src": [
+    "K1",
+    "T1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "your being raised after death",
+    "ar": "بعثكم: إحياؤكم بعد الموت",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "like a soul, a person",
+    "ar": "كنفس: مثل شخص",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "29": {
+  "theme": {
+   "en": "Allah takes from the night to lengthen the day, and takes from the day to lengthen the night. He made the sun and the moon serve people, each moving in its course until a set time. He is aware of everything they do and will repay them.",
+   "ar": "يأخذ الله من ساعات الليل فيطول النهار، ويأخذ من ساعات النهار فيطول الليل. وذلل للناس الشمس والقمر، وكل منهما يسير في مداره حتى موعد محدد. وهو مطلع على كل أعمالهم وسيجازيهم عليها.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir mentions two explanations of the set time: a fixed limit that each of them reaches, or the Day of Resurrection. He says that both meanings are correct.",
+   "ar": "يذكر ابن كثير في معنى الأجل قولين: أنه غاية محدودة، أو أنه يوم القيامة. ويقول إن كلا المعنيين صحيح.",
+   "src": [
+    "K1"
+   ]
+  },
+  "action": {
+   "en": "Note the time of sunrise today and again in a week, and see how the day has changed.",
+   "ar": "سجل وقت شروق الشمس اليوم ثم بعد أسبوع، ولاحظ كيف تغير النهار.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "He makes enter, inserts",
+    "ar": "يولج: يجعل الشيء داخلا في غيره",
+    "src": [
+     "S1",
+     "T2"
+    ]
+   },
+   {
+    "w": 12,
+    "en": "and He made it serve you",
+    "ar": "وسخر: وذلل",
+    "src": [
+     "N1",
+     "T5"
+    ]
+   },
+   {
+    "w": 18,
+    "en": "a term, a time that ends",
+    "ar": "أجل: وقت له نهاية",
+    "src": [
+     "M1",
+     "T6"
+    ]
+   }
+  ]
+ },
+ "30": {
+  "theme": {
+   "en": "All this shows that Allah alone is the Truth, in His being, His attributes and His actions, and that what the idolaters worship besides Him is false. He is the Most High, above all His creation, and He is greater than everything.",
+   "ar": "كل ذلك يشهد أن الله وحده هو الحق في ذاته وصفاته وأفعاله، وأن ما يعبده المشركون من دونه باطل. وهو العلي فوق جميع مخلوقاته، وهو أكبر من كل شيء.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir says that Allah shows people His signs so that they may take them as proof that He is the Truth. He needs nothing besides Him, while everything is in need of Him.",
+   "ar": "يذكر ابن كثير أن الله يظهر للناس آياته ليستدلوا بها على أنه الحق، فهو غني عما سواه، وكل شيء فقير إليه.",
+   "src": [
+    "K1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 10,
+    "en": "falsehood, which has no foundation and passes away",
+    "ar": "الباطل: ما لا أساس له ويزول",
+    "src": [
+     "M1",
+     "T3"
+    ]
+   },
+   {
+    "w": 14,
+    "en": "the Most High, whom nothing is above",
+    "ar": "العلي: الذي لا أعلى منه",
+    "src": [
+     "M1",
+     "K2"
+    ]
+   },
+   {
+    "w": 15,
+    "en": "the Great, greater than everything",
+    "ar": "الكبير: الذي هو أكبر من كل شيء",
+    "src": [
+     "M1",
+     "K2"
+    ]
+   }
+  ]
+ },
+ "31": {
+  "theme": {
+   "en": "Ships sail on the sea by the command of Allah, as a blessing from Him, so that He may show people some of His signs. In this are proofs for everyone who is very patient and very thankful.",
+   "ar": "تسير السفن في البحر بأمر الله نعمة منه على خلقه، ليطلع الناس على بعض آياته. وفي سيرها دلالات لكل كثير الصبر كثير الشكر.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di says that such a person is patient in obeying Allah, in keeping from disobedience and with what He decrees. Al-Tabari explains that patience and thankfulness are named because they are the ways of people of understanding.",
+   "ar": "يذكر السعدي أن هذا العبد صبار على طاعة الله وعن معصيته وعلى أقداره. ويوضح الطبري أن الصبر والشكر خصا بالذكر لأنهما من أفعال أصحاب العقول.",
+   "src": [
+    "S3",
+    "T7"
+   ]
+  },
+  "reflection": {
+   "en": "When has patience opened your eyes to something you are now thankful for?",
+   "ar": "متى فتح الصبر عينيك على أمر أنت اليوم شاكر له؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "the ships",
+    "ar": "الفلك: السفن",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 17,
+    "en": "very patient in hardship",
+    "ar": "صبار: كثير الصبر على الضراء",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   },
+   {
+    "w": 18,
+    "en": "very thankful for blessings",
+    "ar": "شكور: كثير الشكر على النعم",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "32": {
+  "theme": {
+   "en": "When waves like mountains and clouds cover the idolaters at sea, they call on Allah alone in sincere devotion. When He brings them safely to land, some of them take a middle course. Only the treacherous and ungrateful deny His signs.",
+   "ar": "إذا علت المشركين في البحر أمواج كالجبال والسحب دعوا الله وحده بإخلاص. وحين ينقذهم إلى البر يكون منهم المتوسط. ولا ينكر آيات الله إلا الغدار الجاحد لنعمه.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "The middle course is explained in different ways. Al-Sa'di says that it means those who did not thank Allah fully. Al-Baghawi says that it means one who kept on land the promise he made to Allah at sea. Mujahid said that it means a disbeliever.",
+   "ar": "اختلف المفسرون في معنى المقتصد. فذكر السعدي أنه من لم يشكر الله على وجه الكمال، وذكر البغوي أنه من وفى في البر بما عاهد الله عليه في البحر، وقال مجاهد إنه الكافر.",
+   "src": [
+    "S1",
+    "B3",
+    "K2"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir recalls another verse about people at sea: {{ayah:29:65:0-8}}.",
+   "ar": "يستشهد ابن كثير بآية أخرى في حال الناس في البحر: {{ayah:29:65:0-8}}.",
+   "src": [
+    "K1"
+   ]
+  },
+  "action": {
+   "en": "Remember a hardship that Allah brought you out of, and thank Him for it in your own words.",
+   "ar": "تذكر شدة أخرجك الله منها، واشكره عليها بكلماتك أنت.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "covered them, surrounded them from above",
+    "ar": "غشيهم: علاهم وأحاط بهم",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "like canopies; here, like mountains or clouds",
+    "ar": "كالظلل: كالأشياء التي تظلل من فوق، والمراد كالجبال أو السحب",
+    "src": [
+     "K1",
+     "B2"
+    ]
+   },
+   {
+    "w": 20,
+    "en": "treacherous, one who breaks his promise",
+    "ar": "ختار: غدار ناقض للعهد",
+    "src": [
+     "M1",
+     "B5"
+    ]
+   }
+  ]
+ },
+ "33": {
+  "theme": {
+   "en": "People are commanded to be mindful of their Lord and to fear a Day when no father can help his child and no child can help his father. Allah's promise is true, so this world must not deceive them, and Satan must not deceive them about Allah.",
+   "ar": "أمر الله الناس أن يتقوه ويخافوا يوما لا ينفع فيه أب ابنه ولا ينفع فيه ابن أباه. وما وعد الله به حق، فيجب ألا تخدعهم الدنيا، وألا يخدعهم الشيطان في أمر الله.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir says that if a father wished to ransom his child with himself, it would not be accepted from him. The same is true of a child who wished to ransom a parent.",
+   "ar": "يذكر ابن كثير أن الوالد لو أراد أن يفدي ولده بنفسه لما قبل ذلك منه، وكذلك الولد لو أراد أن يفدي والده بنفسه.",
+   "src": [
+    "K1",
+    "K2",
+    "K3"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir recalls what Allah says about the promises of Satan: {{ayah:4:120:0-6}}.",
+   "ar": "يستشهد ابن كثير بما قاله الله عن وعود الشيطان: {{ayah:4:120:0-6}}.",
+   "src": [
+    "K5"
+   ]
+  },
+  "prayer": {
+   "en": "In your duaa, ask Allah to keep the Hereafter close to your heart amid the busyness of this world.",
+   "ar": "اسأل الله في دعائك أن يبقي الآخرة حاضرة في قلبك وسط مشاغل الدنيا.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 7,
+    "en": "avail, be of help",
+    "ar": "يجزي: يغني وينفع",
+    "src": [
+     "B1",
+     "M1"
+    ]
+   },
+   {
+    "w": 23,
+    "en": "deceive you",
+    "ar": "تغرنكم: تخدعنكم",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 29,
+    "en": "the deceiver; here, Satan",
+    "ar": "الغرور: كل ما يخدع الإنسان، والمراد هنا الشيطان",
+    "src": [
+     "T7",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "34": {
+  "theme": {
+   "en": "Allah alone knows when the Hour will come. He sends down the rain and knows what is in the wombs. No soul knows what it will earn tomorrow, and no soul knows in which land it will die. Allah knows it all, and nothing is hidden from Him.",
+   "ar": "الله وحده يعلم متى تقوم الساعة، وهو الذي ينزل المطر ويعلم ما تحمله الأرحام. ولا يعلم أحد ما سيكسبه في غده، ولا يعلم أحد في أي مكان سيموت. والله يعلم ذلك كله، ولا يخفى عليه شيء.",
+   "src": [
+    "M1",
+    "N1",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di says that no prophet and no angel knows these five. Ibn Kathir adds that once Allah commands the rain or decides what is in the womb, the angels in charge of it know, and whomever He wills of His creation.",
+   "ar": "يذكر السعدي أن هذه الأمور الخمسة لا يعلمها نبي ولا أحد من الملائكة. ويضيف ابن كثير أن الله إذا أمر بالمطر أو قضى ما في الرحم علمته الملائكة الموكلون بذلك ومن شاء الله من خلقه.",
+   "src": [
+    "K1",
+    "S1"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir says that this is like the words of Allah: {{ayah:6:59:0-6}}.",
+   "ar": "يذكر ابن كثير أن هذه الآية شبيهة بقوله تعالى: {{ayah:6:59:0-6}}.",
+   "src": [
+    "K2"
+   ]
+  },
+  "action": {
+   "en": "When you plan something for tomorrow, say \"in sha Allah\" and leave the outcome to Him.",
+   "ar": "حين تخطط لأمر في الغد، قل: إن شاء الله، واترك نتيجته لله.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "the Hour, the time of the Resurrection",
+    "ar": "الساعة: وقت قيام القيامة",
+    "src": [
+     "N1",
+     "T2"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "the rain",
+    "ar": "الغيث: المطر",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 15,
+    "en": "it will earn, gain by what it does",
+    "ar": "تكسب: تعمل وتحصل",
+    "src": [
+     "N1",
+     "S5"
+    ]
+   }
+  ]
+ }
+}

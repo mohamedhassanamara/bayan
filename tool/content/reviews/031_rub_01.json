@@ -1,0 +1,501 @@
+{
+ "1.theme.-5e6acb2b0d4c797c": {
+  "verdict": "partly",
+  "id": "K1",
+  "why": "K1 only tells of those who left the meaning to Allah; that others explained the letters stands in K2, which is not cited. EN: \"Alif Lam Mim are three of the separate letters found at the opening of some surahs. Commentators differed about such letters: some left their meaning to the knowledge of Allah and did not explain them, and others explained them.\" AR: \"ألف لام ميم ثلاثة من الحروف المقطعة التي تأتي في أوائل بعض السور. وقد اختلف المفسرون في مثل هذه الحروف، فمنهم من رد علمها إلى الله ولم يفسرها، ومنهم من فسرها.\" SRC: K1,K2,N1"
+ },
+ "1.note.-17c00b0a9f5df036": {
+  "verdict": "supported",
+  "id": "K4"
+ },
+ "1.vocab0.25bd945554e0fede": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "2.theme.61d7127181c60295": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "2.note.2c7f9ac079204ee9": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "2.vocab1.1e8a6dc1c100cfa7": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "The Arabic defines an ayah as \"الجملة من القرآن\", a sentence of the Quran. No cited sentence says this, it is not accurate, and the English does not have it. EN: \"verses; here, the verses of the Quran\" AR: \"آيات: جمع آية، والمراد هنا آيات القرآن\""
+ },
+ "2.vocab3.1e7f75a394fa9771": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "3.theme.-376ec06932b6cb87": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The Arabic \"القرآن يهدي ويرحم\" makes the Quran the one who shows mercy; the English and M1 say it is guidance and mercy. EN: \"The Quran is guidance and mercy for those who do good: they fulfil the rights of their Lord and the rights of His servants, and act on what Allah sent down.\" AR: \"القرآن هداية ورحمة لمن يحسنون العمل، فيؤدون حقوق ربهم وحقوق عباده، ويعملون بما أنزل الله.\""
+ },
+ "3.note.5599e3ae7b356774": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "3.action.6221da96486ca4fd": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "3.vocab0.-62d9261648bc3651": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "3.vocab2.597069b022b258a3": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "4.theme.-3a414cf76f3ada34": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "4.note.3877b7c2ead14c60": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "4.prayer.1eadbeb446a4d493": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "4.vocab1.20e15f396966ee85": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "4.vocab4.6c07cadfa75b9e7a": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "4.vocab8.20bd2e6b1efc90b1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "5.theme.-33f3f2cb0662e3a5": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "5.note.-394dafca04b63816": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "5.vocab7.608413d0f7803031": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "6.theme.4f7fb734d24de120": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "6.note.4e3756f9e56c19dc": {
+  "verdict": "partly",
+  "id": "B5",
+  "why": "The languages differ: the Arabic says the verse came down about an-Nadr, the English only that a report speaks of him. EN: \"One report says the verse came down about an-Nadr ibn al-Harith, who told Quraysh tales of the Persians, so that they left listening to the Quran. Ibn Masud, Ibn Abbas and others explained it as singing. Al-Sa'di includes all vain and forbidden speech, such as lies and backbiting, and singing too.\" AR: \"في رواية أن الآية نزلت في النضر بن الحارث، وكان يحدث قريشا بأخبار العجم فيتركون سماع القرآن. وفسرها ابن مسعود وابن عباس وغيرهما بالغناء. ويدخل السعدي فيها كل كلام باطل أو محرم، كالكذب والغيبة، ويدخل فيها الغناء أيضا.\""
+ },
+ "6.reflection.-5d378c8aa3338cde": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "6.similar.0e07d936959df6bb": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "6.vocab3.-423d073329f62747": {
+  "verdict": "supported",
+  "id": "T8"
+ },
+ "6.vocab4.-223c5f6767bd3088": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "6.vocab13.165d94dd03ca53f0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "7.theme.-ab37cad12e42b61": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "7.note.-309d34e1cfeb51ec": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "7.vocab4.-5417f25987e0671": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "7.vocab5.-ed7651db68ef3b8": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "7.vocab12.250e1cb7bf659b06": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "8.theme.-e1d7749e9e87268": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "8.note.4704f69c0e900e72": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "8.vocab6.-1f32532c39ae3f95": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "8.vocab7.-3b6b0b8ac0c564d3": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "9.theme.5043126bb9b8fe7a": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "9.note.755cdb887cfa3628": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "9.vocab0.-7a72a5f36efe69e": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "9.vocab7.7ff444909ce70f89": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "10.theme.7600c884c6ce0c28": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "10.note.4247044affd0278e": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "10.action.-485adcab6d0452ae": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "10.vocab3.5abecc3f7134a46e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "10.vocab8.52da9a34d21383f1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "10.vocab10.4349e9368bc5fe1e": {
+  "verdict": "supported",
+  "id": "T9"
+ },
+ "10.vocab25.-7214ee869d2b4c22": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "11.theme.-4969976f42cddaa8": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "11.note.-4f9ade13de96a5f8": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "11.vocab3.3422b5bf7899d73a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "11.vocab12.-3a829cff171bd3d0": {
+  "verdict": "supported",
+  "id": "T7"
+ },
+ "11.vocab13.33d31bfacac0f7e7": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "12.theme.5b32615b1525f479": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "The Arabic leaves out wisdom itself, the central word of the verse, which the English names and then explains. EN: \"Allah gave Luqman wisdom: understanding of the religion, and being right in what he said and did. He told him to thank his Lord. Whoever is thankful benefits himself, and whoever is ungrateful does not harm Allah, who needs no one and is praised in every state.\" AR: \"أعطى الله لقمان الحكمة، وهي الفقه في الدين والإصابة في القول والأمور، وأمره بشكر ربه. ومن شكر عاد نفع شكره إليه، ومن جحد النعمة فلن يضر الله شيئا، فهو مستغن عن خلقه، وله الثناء على كل حال.\""
+ },
+ "12.note.-54011b9b2464c279": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "12.action.-6365680f1c0b7c4c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "12.vocab3.749da02ed3f909b5": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "12.vocab16.-2501f1a109d0da6d": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "12.vocab17.1bee93f585438d8d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "13.theme.-39d97530127117e2": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "13.note.5280f707dc9904e0": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "13.reflection.-a011555374e72cb": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "13.vocab5.-ef54206e03d3dc8": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "13.vocab11.-497b99966ef2acd3": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "13.vocab12.-3fdb6c126399300e": {
+  "verdict": "supported",
+  "id": "S4"
+ },
+ "14.theme.-5457569456e5d472": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "In the Arabic \"وأمره أن يشكر\" follows \"ويفطم الطفل\", so the command can be read as given to the weaned infant; the English says each person. EN: \"Allah commands people to be good to their parents, in what is not disobedience to Him. The mother carried her child through hardship upon hardship, and weaning comes within two years. Each person is told to thank Allah, then their parents. To Him is the return.\" AR: \"أوصى الله كل إنسان بأن يبر والديه فيما لا معصية فيه. فقد تحملت الأم في حملها مشقة بعد مشقة، ويفطم الطفل في مدة عامين. وأمر الله كل إنسان أن يشكر ربه ثم يشكر والديه، وإليه المرجع.\""
+ },
+ "14.note.-4a510e242ce305e3": {
+  "verdict": "supported",
+  "id": "K4"
+ },
+ "14.prayer.5a3f25b4776c11de": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "14.similar.0fb4849335618f97": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "14.vocab5.-7e708418b34836fd": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "14.vocab8.-c5021baca510bf0": {
+  "verdict": "supported",
+  "id": "T15"
+ },
+ "14.vocab16.3f6eb244ec6b5a33": {
+  "verdict": "supported",
+  "id": "B6"
+ },
+ "15.theme.-50f915da394b956a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "15.note.1091569632054c14": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "15.vocab1.20dcbdb6cf201a17": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "15.vocab16.376be5a1d92b9ef7": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "15.vocab20.275e457874db08d2": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "16.theme.-109d5406388b3cf7": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "16.note.-3048b6ff6447fd03": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "16.action.-141aebe06ba45be4": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "16.similar.-63aa19b50122aa12": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "16.vocab4.3b14f1e833fb1766": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "16.vocab7.3d8d84c26b4abc8a": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "16.vocab22.383cf2a621a54eb1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "17.theme.168920c56ab30b17": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "17.note.1eac865a3c423dfd": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "17.reflection.7b6707d93413d697": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "17.vocab4.2e9bec8ae69062e0": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "17.vocab8.-f1e96aee60ef47d": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "17.vocab15.-7dfc0cf6493f485f": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "18.theme.2fcddc03c5bf2743": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "18.note.1ece2352b7e935d9": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "18.action.70279ff6d24cebac": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "18.vocab1.7c158cd9427d094a": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "18.vocab8.-5e666d841f15529f": {
+  "verdict": "supported",
+  "id": "B5"
+ },
+ "18.vocab14.30144ceb10425a62": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "18.vocab15.-2381918631cb05b8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "19.theme.22e7d70879d4cb84": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "19.note.-60de38ec2bdb2312": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "19.reflection.71f9ad4ef83a2113": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "19.similar.473540159419814f": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "19.vocab0.-2901b8757f14d38e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "19.vocab3.-45376d1e81c26520": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "19.vocab7.4c94c413a0ae1c97": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "20.theme.-6d3f2553a8e6cd15": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "20.note.-5ae37a0b4871f3de": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "20.reflection.4f1aabdfeb1078f6": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "20.similar.542cd36425353d49": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "20.vocab4.1535aaa6e049df76": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "20.vocab12.1b8a57495802e32c": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "20.vocab16.-754adfde74c8ce8d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "21.theme.17da07a9be8720cb": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "21.note.-d4e48481d3c8a6d": {
+  "verdict": "supported",
+  "id": "S4"
+ },
+ "21.similar.0-3e845cf00eb2e3": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "21.vocab11.-339b5224a2142241": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "21.vocab20.20dfd97494def240": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "1.theme.0347e569e8e0eebf": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "2.vocab1.42db52d0f7c11eb1": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "3.theme.-1e2023a3bcc029d0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "6.note.-6dfa1ca33c5f2d78": {
+  "verdict": "partly",
+  "id": "B5",
+  "why": "Unclear in both languages: the note never names the phrase being explained. In English \"explained it as singing\" follows \"listening to the Quran\", so \"it\" can be read as the Quran; in Arabic the whole verse is said to be explained as singing. B5 explains only the words \"lahw al-hadith\". EN: \"One report says the verse came down about an-Nadr ibn al-Harith, whose tales of the Persians drew Quraysh away from listening to the Quran. Ibn Masud, Ibn Abbas and others explained 'idle talk' as singing. Al-Sa'di includes all vain and forbidden speech, such as lies and backbiting, and singing too.\" AR: \"في رواية أن الآية نزلت في النضر بن الحارث، وكان يحدث قريشا بأخبار العجم فيتركون سماع القرآن. وفسر ابن مسعود وابن عباس وغيرهما لهو الحديث بالغناء. ويدخل السعدي فيه كل كلام باطل أو محرم، كالكذب والغيبة، ويدخل فيه الغناء أيضا.\""
+ },
+ "12.theme.-14be75104f2b701f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "14.theme.-86e9ad5a3c506f1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "6.note.-11477c0d9b39bdbf": {
+  "verdict": "supported",
+  "id": "B2"
+ }
+}
