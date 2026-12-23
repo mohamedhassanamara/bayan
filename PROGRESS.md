@@ -1,6 +1,6 @@
 # Progress
 
-**Next action:** Phase 8, next unit from `dart run tool/content.dart next`. Phase 4 only waits for the owner's yes.
+**Next action:** Phase 8, next unit from `dart run tool/content.dart next`.
 
 ## Phase 0: migrate
 - [x] 0.1 Audit of the web project
@@ -32,7 +32,7 @@
 
 ## Phase 4: remove `_legacy_web/`
 - [x] all five conditions checked (22 Dec 2026)
-- [ ] waiting for the owner's yes: the folder also holds Firebase config for another app, benchmark data and feed backups. Then delete only `_legacy_web/`
+- [x] `_legacy_web/` deleted on 23 Dec 2026 with the owner's yes. Its git history stays in this repo under `legacy/*` branches
 
 ## Phase 5: content engine
 - [x] 5.1 Tool, checks, ledger  - [x] 5.2 Pilot (1, 112, 113, 114, 67:1-5)  - [x] 5.3 Surahs 111 to 78  - [x] 5.4 Content packs

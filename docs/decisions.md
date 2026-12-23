@@ -16,7 +16,7 @@
 - **Tasbih phrases** are cut from the cited hadith; Bukhari 843 replaced 6318, whose wording differs.
 - **First activity points** go to the first lesson or review of a day. Reading earns none and no longer uses them up.
 - **Content layout**: one JSON per surah (78-114) or per part, keyed by ayah, without manifests: the part bounds come from the bundled index. `tool/src/content_files.dart` refuses anything malformed.
-- **Phase 4 checks passed on 22 Dec 2026** (features, data rebuild without differences, secrets, no references, both builds with the folder renamed). The folder waits for the owner's word because it also holds files the brief did not mention.
+- **Phase 4 checks passed on 22 Dec 2026** (features, data rebuild without differences, secrets, no references, both builds with the folder renamed). The owner said yes on 23 Dec 2026 and the folder was deleted; its commits stay under the `legacy/*` branches.
 - **Android emulator** `bayan_test` was created for this project; `spotter_android` belongs to another one.
 
 ## Commentary
