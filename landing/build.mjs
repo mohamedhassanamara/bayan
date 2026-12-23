@@ -22,7 +22,7 @@ const quoted = (s) => s.replace(/\{\{ayah:(\d+):(\d+):(\d+)-(\d+)\}\}/g, (_, s, 
 const cards = {};
 const load = (dir) => { for (const f of readdirSync(new URL(dir, import.meta.url), { withFileTypes: true })) {
   if (f.isDirectory()) load(`${dir}${f.name}/`);
-  else if (f.name !== 'version.json') { const d = read(dir + f.name); if (d.ayahs) Object.assign(cards[d.surah] ??= {}, d.ayahs); }
+  else if (f.name.endsWith('.json') && f.name !== 'version.json') { const d = read(dir + f.name); if (d.ayahs) Object.assign(cards[d.surah] ??= {}, d.ayahs); }
 } };
 load('../assets/commentary/');
 

@@ -69,6 +69,16 @@ flutter:
     - assets/commentary/
     - assets/commentary/001/
     - assets/commentary/067/
+    - assets/commentary/068/
+    - assets/commentary/069/
+    - assets/commentary/070/
+    - assets/commentary/071/
+    - assets/commentary/072/
+    - assets/commentary/073/
+    - assets/commentary/074/
+    - assets/commentary/075/
+    - assets/commentary/076/
+    - assets/commentary/077/
     - assets/fonts/OFL.txt
   fonts:
     - family: Amiri Quran
