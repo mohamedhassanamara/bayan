@@ -22,9 +22,10 @@ class QuranFacts {
       for (var a = 1; a <= list.length; a++) {
         final w = coreWords(list[a - 1]);
         words['$n:$a'] = w;
-        final t = [for (final x in w) bareLetters(x)];
+        final t = [for (final x in w) _spelling(x)];
         for (var i = 0; i + run <= t.length; i++) {
           _runs.add(t.sublist(i, i + run).join('|'));
+          if (i + run < t.length) _runs.add(t.sublist(i, i + run + 1).join('|'));
         }
       }
       final info = jsonDecode(File('$root/assets/words/${'$n'.padLeft(3, '0')}.json').readAsStringSync()) as List;
@@ -44,11 +45,16 @@ class QuranFacts {
   /// The first five or more consecutive Quran words written out in [text]
   /// instead of quoted with a placeholder.
   String? verseRun(String text) {
-    final raw = text.replaceAll(placeholder, ' | ').split(RegExp(r'\s+')).where((x) => x.isNotEmpty).toList();
-    final t = [for (final x in raw) bareLetters(x)];
-    for (var i = 0; i + run <= t.length; i++) {
-      final w = t.sublist(i, i + run);
-      if (w.every((x) => x.isNotEmpty) && _runs.contains(w.join('|'))) return raw.sublist(i, i + run).join(' ');
+    for (final sentence in text.replaceAll(placeholder, '.').split(RegExp('[.؟!:]'))) {
+      final raw = sentence.split(RegExp(r'\s+')).where((x) => x.isNotEmpty).toList();
+      final t = [for (final x in raw) _spelling(x)];
+      for (var i = 0; i + run <= t.length; i++) {
+        // Everyday phrases such as "the heavens and the earth" fill two of the words.
+        final n = t.sublist(i, i + run).any(_stock.contains) ? run + 1 : run;
+        if (i + n > t.length) continue;
+        final w = t.sublist(i, i + n);
+        if (w.every((x) => x.isNotEmpty) && _runs.contains(w.join('|'))) return raw.sublist(i, i + n).join(' ');
+      }
     }
     return null;
   }
@@ -72,6 +78,11 @@ class QuranFacts {
     return text.replaceAll(placeholder, '').contains(RegExp('[{}]')) ? 'malformed { }' : null;
   }
 }
+
+final _stock = {for (final w in ['السماوات', 'القيامة', 'والمؤمنات']) _spelling(w)};
+
+/// Letters only, without alef: the Quran text often leaves out the long alef that ordinary spelling writes.
+String _spelling(String s) => bareLetters(s).replaceAll('ا', '');
 
 /// Bare letters without the long vowels, which the two spellings write differently.
 String _stem(String s) => bareLetters(s).replaceAll(RegExp('[اوىيءؤئٱ]'), '');
