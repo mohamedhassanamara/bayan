@@ -1,0 +1,211 @@
+{
+ "47.theme.-6c25a1f6bb0e44ea": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "47.note.-66f29d36bae4dcc0": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "47.action.-7bf672c4722df72d": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "47.similar.-372cd401ef71d624": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "47.vocab3.5ee8e772024551ee": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "47.vocab9.-21cf0d845726a6cc": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "47.vocab23.782734e67f53d05e": {
+  "verdict": "supported",
+  "id": "B4"
+ },
+ "48.theme.-629589227a11bef2": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "48.note.40dd925d8746a4b5": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "48.similar.-9b60a7222205017": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "48.vocab0.-3576fb0a84120dff": {
+  "verdict": "supported",
+  "id": "E1"
+ },
+ "48.vocab7.-7a306ecd528212a8": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "48.vocab11.-55c7d370ea04ec37": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "49.theme.24631279178ef60a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "49.note.-2b876e240962c92d": {
+  "verdict": "partly",
+  "id": "S2",
+  "why": "That al-Sa'di takes the verse as describing human nature is stated in S1, which is not cited; S2 holds only the exception. Text can stay, add the source. EN: \"Al-Baghawi says the disbeliever is meant here. Al-Sa'di takes it as human nature, and excepts those who believe and do good deeds: they give thanks when good comes to them, and in misfortune they are patient and hope for their Lord's favour.\" AR: \"يرى البغوي أن المراد هنا الكافر. ويراه السعدي وصفا لطبيعة الإنسان، ويستثني الذين آمنوا وعملوا الصالحات: فإذا أصابهم الخير شكروا، وإن أصابتهم مصيبة صبروا ورجوا فضل ربهم.\" SRC: B1,S1,S2"
+ },
+ "49.reflection.6439227df41e10b9": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "49.vocab5.-19ede3fc00e7f69b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "49.vocab9.-44e65e41232ba77f": {
+  "verdict": "supported",
+  "id": "E2"
+ },
+ "49.vocab10.-6262695b1caf50dd": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "50.theme.-5aecb9702f788169": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "50.note.7ada0ef42ec53a6f": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "50.action.731c1bf6f8d03b02": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "50.similar.705a1b4d3073fe56": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "50.vocab6.-65bd6a9b64eeaabc": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "50.vocab22.-4247f8de34e63b2c": {
+  "verdict": "supported",
+  "id": "E3"
+ },
+ "50.vocab31.-abe254bcfb749f9": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "51.theme.48c664d450051016": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "51.note.398ec5ee7ab5a341": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "51.prayer.-761b485962aa6bf6": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "51.similar.-797420691453c1e2": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "51.vocab4.2f553ce019cdd642": {
+  "verdict": "supported",
+  "id": "E1"
+ },
+ "51.vocab5.3803211810145e5e": {
+  "verdict": "supported",
+  "id": "T7"
+ },
+ "51.vocab12.-240e76fdf71a6aa2": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "52.theme.-2b6beed93fdcf8e4": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "52.note.-46f09b16fec8d977": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "52.vocab11.108604d565255a8a": {
+  "verdict": "supported",
+  "id": "T5"
+ },
+ "52.vocab15.-46cab1bb23b14712": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "53.theme.717185dfe86c9c5a": {
+  "verdict": "supported",
+  "id": "N3"
+ },
+ "53.note.-7b0a2331db9f78d6": {
+  "verdict": "supported",
+  "id": "B8"
+ },
+ "53.reflection.-70117ef95cc2de5a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "53.vocab3.-1abd6c2693d65783": {
+  "verdict": "supported",
+  "id": "B8"
+ },
+ "53.vocab7.7ba98e1e6eef176e": {
+  "verdict": "supported",
+  "id": "E2"
+ },
+ "53.vocab18.-5129950f5f492022": {
+  "verdict": "supported",
+  "id": "E3"
+ },
+ "54.theme.58f8e2c7263923fc": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "54.note.-4e4bcf6836d5ccd4": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "54.reflection.-62ce068b2c8baf9a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "54.vocab3.59cdffa21f552460": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "54.vocab5.1c0b25f9ec118249": {
+  "verdict": "supported",
+  "id": "E1"
+ },
+ "54.vocab11.-71bb24ce3a9d26a3": {
+  "verdict": "supported",
+  "id": "E3"
+ },
+ "49.note.-6c331ffe27e770b9": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "50.theme.53578f992b049c39": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "51.prayer.-27a62998e7ab6b24": {
+  "verdict": "follows",
+  "id": ""
+ }
+}

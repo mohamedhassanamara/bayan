@@ -1,0 +1,533 @@
+{
+ "25.theme.13df58bdea8a3f13": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "25.note.29a6b4ca9807a9da": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "25.reflection.-bf5d0a3c7dc24a7": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "25.similar.-3aa05acb873445cd": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "25.vocab2.-4e4febd053c480ca": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "25.vocab3.72fae1c7d4c7a599": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "25.vocab16.-21d4f124156aa072": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "26.theme.-1aa229ee8e00e531": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "26.note.61e8fabac56ae4ab": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "26.action.05667cb1a072b687": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "26.similar.-60ef39c94e5003bc": {
+  "verdict": "supported",
+  "id": "K4"
+ },
+ "26.vocab7.-732db98746213074": {
+  "verdict": "supported",
+  "id": "T5"
+ },
+ "26.vocab10.6887c1d4ccf6e757": {
+  "verdict": "supported",
+  "id": "E1"
+ },
+ "27.theme.-444ac9416bf96d53": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "27.note.79e6087cff543b82": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "27.vocab4.59e62bd914be433d": {
+  "verdict": "supported",
+  "id": "E1"
+ },
+ "27.vocab6.-5f0ac1a61f61cac7": {
+  "verdict": "supported",
+  "id": "E2"
+ },
+ "28.theme.202f3c596b91229f": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "28.note.-56b62c099fd0950": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "28.action.70ee001eb5fb4101": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "28.vocab1.-4df515e2a184e2eb": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "28.vocab8.4697b83f5d3fa70a": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "29.theme.2bd1918205513b34": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "29.note.2b805cef1b54cd2e": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "29.vocab4.0fd1c597f0d77825": {
+  "verdict": "supported",
+  "id": "E2"
+ },
+ "29.vocab6.-3cd5d4b2d02c574c": {
+  "verdict": "supported",
+  "id": "E2"
+ },
+ "29.vocab15.-226fd12a0979defd": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "30.theme.-6bb9e47597b3d50b": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "30.note.0dc0c34c09bf054b": {
+  "verdict": "supported",
+  "id": "B8"
+ },
+ "30.prayer.-233bd78927722c26": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "30.vocab6.-2fbbdc7d09ad0c5b": {
+  "verdict": "supported",
+  "id": "B5"
+ },
+ "30.vocab7.-72a22d94a9b386de": {
+  "verdict": "partly",
+  "id": "S2",
+  "why": "English and Arabic differ: the English says 'one group after another', the Arabic 'time after time'. S2 supports only repeated descent, not successive groups. EN: \"come down, time after time\" AR: \"تتنزل: تنزل مرة بعد مرة\""
+ },
+ "30.vocab14.27d09fd68c09c051": {
+  "verdict": "supported",
+  "id": "E2"
+ },
+ "31.theme.-170356a627c06a53": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "31.note.6096770012b792c4": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "31.reflection.-3555c868926b6973": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "31.vocab1.-6262c38cc1a0efe2": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "31.vocab10.-60f41a35ea06a495": {
+  "verdict": "supported",
+  "id": "E2"
+ },
+ "31.vocab15.-22778451ceced418": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "32.theme.-3b879f4ed7f5831c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "32.note.-f7b54ea15bd41a0": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "32.action.-4d673907b8c03a33": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "32.vocab0.-2942a1f46d876503": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "32.vocab2.32827bd17b12c113": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "33.theme.-7c44302e0ee41cb2": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "33.note.0efafe5bf7d56079": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "33.reflection.776329bf6f767cd8": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "33.vocab4.3ae76059033a6e1c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "33.vocab12.49b59550302aed51": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "34.theme.-4032f6215cc834ac": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "34.note.62a72a4861133793": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "34.action.22ee5be1754c9eaa": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "34.vocab5.56fd2efedc1e9f0c": {
+  "verdict": "supported",
+  "id": "E2"
+ },
+ "34.vocab13.5bea63057cf78f17": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "34.vocab16.41084534bde07623": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "35.theme.66e820fd132e4ddb": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "35.note.-6a68d7c8ee1696aa": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "35.reflection.39dd658bb355418e": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "35.vocab1.-4c55a789679059c9": {
+  "verdict": "supported",
+  "id": "E1"
+ },
+ "35.vocab9.-2da394442df01714": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "36.theme.-696cd92bd9cc48fd": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "36.note.33548dd32188d3e7": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "36.action.-38c7a7c9ba423730": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "36.vocab1.4c0797b5c1169182": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "36.vocab5.-1506641f4a1472d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "37.theme.-398b529375ecb8b0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "37.note.-48de8f4d37234e19": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "37.prayer.1498732f6fbc52e6": {
+  "verdict": "misleading",
+  "id": "",
+  "why": "The languages differ: sujud is prostration, and 'bowing' names a different position of the prayer; the Arabic says prostrating. EN: \"In sujud, remember that you are prostrating to the One who created the sun and the moon.\" AR: \"في سجودك، تذكر أنك تسجد لمن خلق الشمس والقمر.\""
+ },
+ "37.vocab1.00537647e7c9af94": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "37.vocab14.225c4103e6342950": {
+  "verdict": "supported",
+  "id": "E2"
+ },
+ "38.theme.-321fa357ec9c574e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "38.note.2583e7b51dc638d0": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "38.reflection.1f65e6f1bfa77282": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "38.similar.0-364800ecbb6fb5": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "38.vocab5.-23c8527e9d8c70d": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "38.vocab11.72fe0b6acd63ba17": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "39.theme.-3d9f35f7fd28e6a7": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "39.reflection.2682863c2a3abb83": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "39.vocab5.-41821f9ae23541e3": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "39.vocab10.-7cacdea938427c42": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "39.vocab11.011914b332604c4b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "40.theme.-57d05730197e1d8d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "40.note.0e33c2ccd565e751": {
+  "verdict": "supported",
+  "id": "B7"
+ },
+ "40.similar.5b209ad5887877df": {
+  "verdict": "supported",
+  "id": "S4"
+ },
+ "40.vocab2.-537e71896865fd5e": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "40.vocab6.3672161931815b61": {
+  "verdict": "supported",
+  "id": "E1"
+ },
+ "40.vocab16.0c9c4f28e99c5f6d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "41.theme.-7bc585e8e6b3e221": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "41.note.-3e54da679d16fe24": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "41.vocab3.-5514aee59813d086": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "41.vocab8.4b87a6d6013093d8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "42.theme.522771fa88a8d905": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "42.note.-fd9523189847ec8": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "42.reflection.4ce5407875e49967": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "42.similar.338e92eae038f5f8": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "42.vocab2.-3365989ae9dc535f": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "42.vocab11.4fb4bb623e7b546e": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "42.vocab12.23330f8aed2fe407": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "43.theme.-5735c2152e28aa01": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "43.note.-1a1d7b9b5e431024": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "43.reflection.5ee4e848dca11564": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "43.vocab7.2f54f68c1f47b5eb": {
+  "verdict": "supported",
+  "id": "E2"
+ },
+ "43.vocab13.-5078edd827833d43": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "43.vocab16.-57fec1e8afb6d7a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "44.theme.271410fe2c169659": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "44.note.0633c7b9c50e6416": {
+  "verdict": "supported",
+  "id": "S4"
+ },
+ "44.prayer.0ab941fb5cbd5a21": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "44.similar.3db0482bf957b2c2": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "44.vocab3.-493c07c59d3db12d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "44.vocab15.03d4e354693929c8": {
+  "verdict": "supported",
+  "id": "E2"
+ },
+ "44.vocab24.01c7144ba10c37e8": {
+  "verdict": "supported",
+  "id": "E3"
+ },
+ "45.theme.-3b5775d1cefe53b7": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "45.note.-7510a0f95d077982": {
+  "verdict": "supported",
+  "id": "T7"
+ },
+ "45.vocab3.-60733c476c64d3c6": {
+  "verdict": "supported",
+  "id": "E1"
+ },
+ "45.vocab15.775c260830cbf1ca": {
+  "verdict": "supported",
+  "id": "E5"
+ },
+ "45.vocab17.-5c1a445dc642b15d": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "46.theme.-2d0d2040e4a55e42": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "46.note.-784b09693cd67ac6": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "46.reflection.-a1a8a38e01f5383": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "46.vocab5.-2e45c8f7da9fb3ed": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "46.vocab9.-7b05dfbe11bab24e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "27.note.4bf4eb4a5dbd1415": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "28.note.-413391febdcd58eb": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "30.theme.6a1dd51eafdefe21": {
+  "verdict": "partly",
+  "id": "B10",
+  "why": "\"The tafsirs explain that this is at the time of death\" gives a differing point as agreed: B10 reports from Qatada and Muqatil that it is when they rise from their graves. Name the two cited tafsirs instead. EN: \"To those who say 'our Lord is Allah' and stay firm on His commands, angels come down; al-Mukhtasar and al-Muyassar explain that this is at the time of death. They reassure them not to fear or grieve, and give them good news of the Paradise they were promised.\" AR: \"من قالوا «ربنا الله» واستقاموا على أمره تتنزل عليهم الملائكة، وذلك عند الموت كما يوضح «المختصر» و«الميسر»، فتطمئنهم ألا يخافوا وألا يحزنوا، وتبشرهم بالجنة التي وعدوا بها.\""
+ },
+ "30.vocab7.-530804d35d389538": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "31.theme.-1ddeb71f96743f73": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "34.theme.7fd9e452a05325dd": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "37.theme.-679314efcd5f2174": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "37.prayer.-26bd4c33eaa49753": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "40.theme.-f551bedc7563fee": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "40.note.43fdef2c657e401c": {
+  "verdict": "supported",
+  "id": "B7"
+ },
+ "30.theme.-2f1f57943fb0f3ce": {
+  "verdict": "supported",
+  "id": "M1"
+ }
+}
