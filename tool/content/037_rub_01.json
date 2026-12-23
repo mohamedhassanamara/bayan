@@ -1,0 +1,822 @@
+{
+ "1": {
+  "theme": {
+   "en": "Allah swears by the angels, who stand in close, even rows in their worship.",
+   "ar": "يقسم الله بالملائكة التي تقف في عبادتها صفوفا متراصة.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi reports from Ibn Abbas, al-Hasan and Qatadah that these are the angels in heaven, standing in rows like the rows of people at prayer. He also mentions a view that they are birds.",
+   "ar": "ينقل البغوي عن ابن عباس والحسن وقتادة أنهم الملائكة في السماء، يصفون كصفوف الناس في الصلاة. ويذكر أيضا قولا بأنها الطيور.",
+   "src": [
+    "B2",
+    "B6"
+   ]
+  },
+  "prayer": {
+   "en": "When you stand in a row with others to pray, remember the angels standing in their rows.",
+   "ar": "حين تقف في الصف مع المصلين، تذكر الملائكة وهي تقف في صفوفها.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "by those who stand in rows",
+    "ar": "والصافات: الواقفات بانتظام بعضهن بجانب بعض، وهم الملائكة",
+    "src": [
+     "M1",
+     "T3"
+    ]
+   },
+   {
+    "w": 1,
+    "en": "in rows",
+    "ar": "صفا: في صفوف منتظمة",
+    "src": [
+     "N1",
+     "S2"
+    ]
+   }
+  ]
+ },
+ "2": {
+  "theme": {
+   "en": "Allah swears by the angels who drive the clouds, leading them by His command to wherever He wills.",
+   "ar": "يقسم الله بالملائكة التي تدفع السحاب وتسوقه بأمره إلى حيث يشاء.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "The early scholars differed here. Some said these are angels driving the clouds; others, such as Qatadah, said they are the verses of the Quran that hold people back from wrong. Al-Tabari prefers the first.",
+   "ar": "اختلف المفسرون هنا: فقال بعضهم هم الملائكة تسوق السحاب، وقال آخرون، ومنهم قتادة، هي آيات القرآن التي تنهى عن القبيح. ويرجح الطبري القول الأول.",
+   "src": [
+    "T1",
+    "T5",
+    "T8",
+    "B1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "then those who drive with force",
+    "ar": "فالزاجرات: اللاتي يدفعن ويسقن بقوة",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 1,
+    "en": "driving, pushing on",
+    "ar": "زجرا: دفعا وسوقا",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "3": {
+  "theme": {
+   "en": "Allah swears by the angels who recite His words and His remembrance.",
+   "ar": "يقسم الله بالملائكة التي تتلو كلامه وذكره.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Other explanations are reported too: that these are the people who recite the Quran, or that the oath is by the accounts of earlier nations recited in it.",
+   "ar": "ونقلت أقوال أخرى: أنهم جماعة قراء القرآن، أو أن القسم بما يتلى في القرآن من أخبار الأمم السابقة.",
+   "src": [
+    "B2",
+    "T7"
+   ]
+  },
+  "similar": {
+   "en": "Al-Suddi explains that the angels bring the Book from Allah to people. Ibn Kathir compares this with the words of Allah: {{ayah:77:5:0-1}}.",
+   "ar": "يفسرها السدي بأن الملائكة تأتي بالكتاب من عند الله إلى الناس، ويشبهها ابن كثير بقوله تعالى: {{ayah:77:5:0-1}}.",
+   "src": [
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "Angels recite the words of Allah. At what time of day do you most enjoy reciting them?",
+   "ar": "الملائكة تتلو كلام الله، ففي أي وقت من يومك تستمتع أكثر بتلاوته؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "then those who recite",
+    "ar": "فالتاليات: القارئات",
+    "src": [
+     "T2",
+     "M1"
+    ]
+   },
+   {
+    "w": 1,
+    "en": "the reminder; here, the words of Allah",
+    "ar": "ذكرا: المراد هنا كلام الله",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "4": {
+  "theme": {
+   "en": "This is what the oaths affirm: the One who deserves your worship is one, without any partner. He is Allah.",
+   "ar": "هذا هو المقسم عليه: أن معبودكم المستحق للعبادة واحد لا شريك له، وهو الله.",
+   "src": [
+    "M1",
+    "B1",
+    "T2"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di draws out what follows from this: give Allah alone your love, fear, hope and every kind of worship.",
+   "ar": "يبين السعدي ما يترتب على ذلك: أن تخلصوا لله الحب والخوف والرجاء وسائر أنواع العبادة.",
+   "src": [
+    "S1"
+   ]
+  },
+  "prayer": {
+   "en": "Before you begin, take a moment to intend this prayer for Allah alone.",
+   "ar": "قبل أن تبدأ، توقف لحظة واجعل نيتك أن هذه الصلاة لله وحده.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "your God, the One you worship",
+    "ar": "إلهكم: معبودكم",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "surely one, without a partner",
+    "ar": "لواحد: لا شريك له",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "5": {
+  "theme": {
+   "en": "He created the heavens, the earth and all that lies between them, and He directs them. He is Lord of the places where the sun rises and sets throughout the year.",
+   "ar": "هو خالق السماوات والأرض وما بينهما ومدبر ذلك كله، ورب مطالع الشمس ومغاربها طول السنة.",
+   "src": [
+    "M1",
+    "N1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "Only the places of rising are named here. Ibn Kathir says that this is enough, because they point to the places of setting as well.",
+   "ar": "ذكرت المشارق وحدها هنا، ويقول ابن كثير إن ذكرها يكفي لأنها تدل على المغارب.",
+   "src": [
+    "K2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "Lord: the One who creates, owns and directs",
+    "ar": "رب: الخالق المالك المدبر",
+    "src": [
+     "S1",
+     "T2"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "the places where the sun rises",
+    "ar": "المشارق: مطالع الشمس",
+    "src": [
+     "B1",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "6": {
+  "theme": {
+   "en": "Allah has made the heaven nearest to the earth beautiful with an adornment: the stars, which look like sparkling jewels.",
+   "ar": "جمل الله أقرب السماوات إلى الأرض بزينة هي النجوم، تبدو للناظر كالجواهر المتلألئة.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di adds that without the stars the sky would be dark. They light it, make it beautiful, and people find their way by them on land and at sea.",
+   "ar": "يضيف السعدي أن السماء لولا النجوم لكانت مظلمة، فهي تنيرها وتحسن صورتها، ويهتدي بها الناس في البر والبحر.",
+   "src": [
+    "S2"
+   ]
+  },
+  "reflection": {
+   "en": "Which things around you do you find both beautiful and useful?",
+   "ar": "ما الأشياء من حولك التي تجدها جميلة ونافعة معا؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "We made beautiful, adorned",
+    "ar": "زينا: جملنا",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "the nearest",
+    "ar": "الدنيا: الأقرب إلى الأرض",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "the stars",
+    "ar": "الكواكب: النجوم",
+    "src": [
+     "N1",
+     "E1"
+    ]
+   }
+  ]
+ },
+ "7": {
+  "theme": {
+   "en": "With the stars Allah also guards this heaven from every rebellious devil.",
+   "ar": "وبالنجوم أيضا حفظ الله هذه السماء من كل شيطان متمرد.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "and as a protection",
+    "ar": "وحفظا: حماية وحراسة",
+    "src": [
+     "B1",
+     "T2"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "rebellious, defiant",
+    "ar": "مارد: متمرد عات",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   }
+  ]
+ },
+ "8": {
+  "theme": {
+   "en": "The devils cannot reach the angels in heaven to listen to what Allah reveals to them. They are pelted with flames from every side.",
+   "ar": "لا تستطيع الشياطين الوصول إلى الملائكة في السماء للاستماع إلى ما يوحيه الله إليهم، ويرمون بالشهب من كل جهة.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "they listen in, try to hear",
+    "ar": "يسمعون: يصغون محاولين التقاط الكلام",
+    "src": [
+     "B1",
+     "T3"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "the assembly; here, the angels",
+    "ar": "الملإ: الجماعة، والمراد هنا الملائكة",
+    "src": [
+     "B2",
+     "S1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "and they are pelted",
+    "ar": "ويقذفون: ويرمون",
+    "src": [
+     "B2",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "9": {
+  "theme": {
+   "en": "They are driven away from listening, and in the Hereafter they will have a painful, lasting punishment.",
+   "ar": "يطردون ويبعدون عن الاستماع، ولهم في الآخرة عذاب مؤلم دائم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "driving away, repelling",
+    "ar": "دحورا: طردا وإبعادا",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "here: lasting, without end",
+    "ar": "واصب: المراد هنا دائم لا ينقطع",
+    "src": [
+     "T19",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "10": {
+  "theme": {
+   "en": "A devil may snatch a word by stealth from what the angels say, and then a bright flame pursues it.",
+   "ar": "قد يختطف شيطان خلسة كلمة مما تقوله الملائكة، فيتبعه شهاب مضيء.",
+   "src": [
+    "M1",
+    "B1"
+   ]
+  },
+  "action": {
+   "en": "When you hear a surprising piece of news, check where it came from before you pass it on.",
+   "ar": "إذا سمعت خبرا غريبا، فتأكد من مصدره قبل أن تنقله.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "he snatched quickly and by stealth",
+    "ar": "خطف: أخذ بسرعة وخفية",
+    "src": [
+     "N1",
+     "B1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "a shining flame",
+    "ar": "شهاب: شعلة مضيئة",
+    "src": [
+     "M1",
+     "T6"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "here: bright, blazing",
+    "ar": "ثاقب: المراد هنا مضيء متوقد",
+    "src": [
+     "T3",
+     "K1"
+    ]
+   }
+  ]
+ },
+ "11": {
+  "theme": {
+   "en": "The Prophet is told to ask those who deny the resurrection: are they harder to create, or the heavens, the earth and the angels? Allah created them, through their father Adam, from sticky clay.",
+   "ar": "يؤمر النبي أن يسأل منكري البعث: أهم أشد خلقا أم السماوات والأرض والملائكة؟ وقد خلقهم الله من طين لزج، إذ خلق منه أباهم آدم.",
+   "src": [
+    "M1",
+    "N1",
+    "N2"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir links this question to the verse {{ayah:40:57:0-6}}.",
+   "ar": "يربط ابن كثير هذا السؤال بقوله تعالى: {{ayah:40:57:0-6}}.",
+   "src": [
+    "K3"
+   ]
+  },
+  "reflection": {
+   "en": "What in creation strengthens your trust that Allah can bring the dead back to life?",
+   "ar": "ما الذي تراه في الخلق فيزيدك ثقة بأن الله قادر على إحياء الموتى؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "so ask them",
+    "ar": "فاستفتهم: فاسألهم",
+    "src": [
+     "B1",
+     "M1"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "clay, wet earth",
+    "ar": "طين: تراب مختلط بالماء",
+    "src": [
+     "M1",
+     "N2"
+    ]
+   },
+   {
+    "w": 11,
+    "en": "sticky, clinging",
+    "ar": "لازب: لزج يلتصق بعضه ببعض",
+    "src": [
+     "N2",
+     "K4"
+    ]
+   }
+  ]
+ },
+ "12": {
+  "theme": {
+   "en": "The Prophet wonders at the idolaters' denial of the resurrection, while they mock what he says about it.",
+   "ar": "يعجب النبي من تكذيب المشركين بالبعث، وهم يسخرون مما يقوله عنه.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "This word has two well-known readings. In one, the Prophet is told that he wondered. In the other, Allah speaks of His own wonder, and al-Baghawi says that it is not like the wonder of human beings.",
+   "ar": "لهذه الكلمة قراءتان مشهورتان: في إحداهما خطاب للنبي بأنه عجب، وفي الأخرى يخبر الله عن عجبه هو، ويقول البغوي إنه ليس كتعجب الآدميين.",
+   "src": [
+    "B1",
+    "B4",
+    "T2",
+    "T5"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "you wondered, you were amazed",
+    "ar": "عجبت: استغربت",
+    "src": [
+     "M1",
+     "B4"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "and they mock",
+    "ar": "ويسخرون: ويستهزئون",
+    "src": [
+     "N1",
+     "T4"
+    ]
+   }
+  ]
+ },
+ "13": {
+  "theme": {
+   "en": "When these idolaters are given a reminder, they do not take it to heart or benefit from it.",
+   "ar": "إذا وعظ هؤلاء المشركون بموعظة لم يتعظوا بها ولم ينتفعوا.",
+   "src": [
+    "M1",
+    "B1"
+   ]
+  },
+  "action": {
+   "en": "Choose one reminder from the Quran and write it where you will see it often.",
+   "ar": "اختر تذكرة واحدة من القرآن، واكتبها حيث تراها كثيرا.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "they were reminded, advised",
+    "ar": "ذكروا: وعظوا ونصحوا",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "they take heed",
+    "ar": "يذكرون: يتعظون وينتفعون",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   }
+  ]
+ },
+ "14": {
+  "theme": {
+   "en": "When they see a sign that shows the Prophet is truthful, they go to great lengths in mocking it.",
+   "ar": "إذا رأوا آية تدل على صدق النبي بالغوا في السخرية منها.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi reports from Ibn Abbas and Muqatil that the sign meant here is the splitting of the moon.",
+   "ar": "ينقل البغوي عن ابن عباس ومقاتل أن الآية المقصودة هنا هي انشقاق القمر.",
+   "src": [
+    "B1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "a sign, a clear proof",
+    "ar": "آية: علامة واضحة ودليل",
+    "src": [
+     "N1",
+     "K1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "they mock, they ridicule",
+    "ar": "يستسخرون: يستهزئون",
+    "src": [
+     "B1",
+     "T3"
+    ]
+   }
+  ]
+ },
+ "15": {
+  "theme": {
+   "en": "They said that what Muhammad, peace be upon him, had brought was nothing but plain sorcery.",
+   "ar": "قالوا إن ما جاء به محمد صلى الله عليه وسلم ليس إلا سحرا واضحا.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di points out how strange this was: they took the truth, the highest and noblest of things, and put it on the level of the lowest.",
+   "ar": "يبين السعدي وجه العجب في ذلك: فقد جعلوا الحق، وهو أعلى الأشياء وأجلها، في رتبة أخس الأشياء.",
+   "src": [
+    "S1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 5,
+    "en": "clear, plain",
+    "ar": "مبين: واضح ظاهر",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "16": {
+  "theme": {
+   "en": "They asked in disbelief: once we have died and become dust and crumbling bones, will we really be raised to life?",
+   "ar": "سألوا منكرين: أإذا متنا وصرنا ترابا وعظاما بالية، هل نبعث أحياء حقا؟",
+   "src": [
+    "M1",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains their mistake: they measured the power of the Lord of the earth and the heavens by the limited power of a human being.",
+   "ar": "يبين السعدي خطأهم: فقد قاسوا قدرة رب الأرض والسماوات على قدرة الإنسان الناقصة.",
+   "src": [
+    "S1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "and bones",
+    "ar": "وعظاما: ما يبقى من الجسد بعد ذهاب اللحم",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "surely raised to life",
+    "ar": "لمبعوثون: لمخرجون من القبور أحياء",
+    "src": [
+     "M1",
+     "N2"
+    ]
+   }
+  ]
+ },
+ "17": {
+  "theme": {
+   "en": "They also asked whether their forefathers, who had died before them, would be raised.",
+   "ar": "وسألوا كذلك: هل يبعث آباؤنا الذين ماتوا من قبلنا؟",
+   "src": [
+    "M1",
+    "N2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "and our forefathers too?",
+    "ar": "أوآباؤنا: وهل أجدادنا كذلك",
+    "src": [
+     "N2",
+     "T1"
+    ]
+   },
+   {
+    "w": 1,
+    "en": "the earlier ones, those of old",
+    "ar": "الأولون: السابقون الذين مضوا",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   }
+  ]
+ },
+ "18": {
+  "theme": {
+   "en": "The Prophet is told to answer: yes, you and your forefathers will all be raised, and you will be humbled.",
+   "ar": "يؤمر النبي أن يجيبهم: نعم، ستبعثون أنتم وآباؤكم جميعا، وأنتم أذلاء صاغرون.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir explains that they will be lowly beneath the great power of Allah, as in the verse {{ayah:27:87:15-17}}.",
+   "ar": "يفسر ابن كثير ذلك بأنهم حقيرون تحت القدرة العظيمة، كقوله تعالى: {{ayah:27:87:15-17}}.",
+   "src": [
+    "K1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "yes",
+    "ar": "نعم: جواب بالإثبات",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "humbled, brought low",
+    "ar": "داخرون: أذلاء صاغرون",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "19": {
+  "theme": {
+   "en": "It will be only one blast of the Trumpet, and at once they will all be standing, looking at the terrors of the Day of Resurrection.",
+   "ar": "إنما هي نفخة واحدة في الصور، فإذا هم جميعا قائمون ينظرون إلى أهوال يوم القيامة.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "a shout, a blast",
+    "ar": "زجرة: صيحة، وهي النفخ في الصور",
+    "src": [
+     "B1",
+     "T2"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "one, single",
+    "ar": "واحدة: مفردة، أي نفخة واحدة",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "they look on",
+    "ar": "ينظرون: يرون بأعينهم",
+    "src": [
+     "M1",
+     "T3"
+    ]
+   }
+  ]
+ },
+ "20": {
+  "theme": {
+   "en": "Those who denied the resurrection will say: what ruin for us! This is the Day of Recompense, when Allah repays people for what they did in this life.",
+   "ar": "يقول المكذبون بالبعث: يا هلاكنا، هذا يوم الجزاء الذي يجازي الله فيه عباده على ما عملوا في الدنيا.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "prayer": {
+   "en": "When you reach {{ayah:1:4:0-2}} in al-Fatihah, slow down and remember that this is the day of reckoning and reward.",
+   "ar": "حين تصل إلى {{ayah:1:4:0-2}} في الفاتحة، تمهل وتذكر أنه يوم الحساب والجزاء.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "woe to us, what ruin for us",
+    "ar": "يا ويلنا: يا هلاكنا",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "here: recompense and reckoning",
+    "ar": "الدين: المراد هنا الجزاء والحساب",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "21": {
+  "theme": {
+   "en": "They will be told: this is the Day of Judgement, when Allah judges between people with justice, and which you used to deny in the world.",
+   "ar": "يقال لهم: هذا يوم القضاء بين الخلق بالعدل، الذي كنتم تكذبون به في الدنيا.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir says that these words are spoken to them by the angels and the believers.",
+   "ar": "يذكر ابن كثير أن الذين يقولون لهم هذا هم الملائكة والمؤمنون.",
+   "src": [
+    "K1"
+   ]
+  },
+  "action": {
+   "en": "If two people bring you their disagreement, listen to each of them fully before you say what you think.",
+   "ar": "إذا عرض عليك اثنان خلافا بينهما، فاستمع لكل منهما كاملا قبل أن تقول رأيك.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "judgement, deciding between people",
+    "ar": "الفصل: القضاء والحكم",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "you deny, you call a lie",
+    "ar": "تكذبون: تنكرون ولا تصدقون",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   }
+  ]
+ }
+}

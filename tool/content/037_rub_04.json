@@ -1,0 +1,1219 @@
+{
+ "145": {
+  "theme": {
+   "en": "Allah brought Yunus out of the fish and onto bare land, without trees or buildings. His body was weak from his time inside the fish.",
+   "ar": "أخرج الله يونس من بطن الحوت إلى أرض خالية من الشجر والبناء، وكان بدنه ضعيفا من مكثه في بطن الحوت.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Reports differ on how long Yunus was inside the fish: 3 days, 7, 20 or 40. Al-Sha'bi said he was swallowed in the forenoon and released in the evening.",
+   "ar": "اختلفت الأقوال في مدة بقاء يونس في بطن الحوت: 3 أيام أو 7 أو 20 أو 40. وقال الشعبي إن الحوت التقمه ضحى ولفظه عشية.",
+   "src": [
+    "B3",
+    "B4",
+    "B5",
+    "B6",
+    "B7"
+   ]
+  },
+  "action": {
+   "en": "Visit or call someone who is weak after an illness.",
+   "ar": "زر شخصا أضعفه المرض أو اتصل به.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "then We cast him out",
+    "ar": "فنبذناه: فطرحناه وألقيناه",
+    "src": [
+     "N1",
+     "B1"
+    ]
+   },
+   {
+    "w": 1,
+    "en": "on the bare, empty land",
+    "ar": "بالعراء: بالأرض الخالية",
+    "src": [
+     "S1",
+     "B1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "unwell, weak in body",
+    "ar": "سقيم: ضعيف البدن عليل",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   }
+  ]
+ },
+ "146": {
+  "theme": {
+   "en": "Allah made a gourd plant grow over Yunus in that empty land, to give him shade and to be of use to him.",
+   "ar": "أنبت الله على يونس في تلك الأرض الخالية شجرة من القرع تظله وينتفع بها.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di sees in this Allah's gentleness and kindness to Yunus.",
+   "ar": "يرى السعدي في هذا لطف الله بيونس وبره به.",
+   "src": [
+    "S1"
+   ]
+  },
+  "action": {
+   "en": "Water a plant or sit in the shade of a tree, and thank Allah for His gentleness.",
+   "ar": "اسق نبتة أو اجلس في ظل شجرة، واشكر الله على لطفه.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "and We made grow",
+    "ar": "وأنبتنا: وأخرجنا من الأرض",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "gourd; also said of any plant without a standing stem",
+    "ar": "يقطين: القرع، وقيل: كل نبات لا يقوم على ساق",
+    "src": [
+     "K1",
+     "T2"
+    ]
+   }
+  ]
+ },
+ "147": {
+  "theme": {
+   "en": "Allah sent Yunus as a messenger to a hundred thousand people, or more.",
+   "ar": "أرسل الله يونس رسولا إلى 100 ألف من الناس، أو أكثر من ذلك.",
+   "src": [
+    "M1",
+    "T1"
+   ]
+  },
+  "note": {
+   "en": "How is \"or\" explained here? Ibn Abbas said it means \"and\", and others said \"indeed, they were more\". Another explanation is that it speaks of what people would estimate on seeing them, so any doubt is only on the side of people.",
+   "ar": "كيف فسرت \"أو\" هنا؟ قال ابن عباس إنها بمعنى الواو، وقال غيره معناها: بل يزيدون. ومما قيل إنها على تقدير من يراهم من الناس، فالشك إنما هو من جهة المخلوقين.",
+   "src": [
+    "B2",
+    "B3"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "and We sent him",
+    "ar": "وأرسلناه: وبعثناه برسالة",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "they are more",
+    "ar": "يزيدون: يكونون أكثر من ذلك",
+    "src": [
+     "S1",
+     "T1"
+    ]
+   }
+  ]
+ },
+ "148": {
+  "theme": {
+   "en": "The people of Yunus believed in what he brought them, so Allah let them enjoy their life until their appointed time came.",
+   "ar": "آمن قوم يونس بما جاءهم به، فمتعهم الله في حياتهم إلى أن جاءت آجالهم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir links this to what another verse says about them: {{ayah:10:98:6-20}}.",
+   "ar": "يربط ابن كثير هذا بما جاء عنهم في آية أخرى: {{ayah:10:98:6-20}}.",
+   "src": [
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "What hope does the story of Yunus and his people give you?",
+   "ar": "أي أمل تمنحك قصة يونس وقومه؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "so We let them enjoy life",
+    "ar": "فمتعناهم: فأبقيناهم ينتفعون بحياتهم",
+    "src": [
+     "M1",
+     "T4"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "a time, the end of their lives",
+    "ar": "حين: وقت، وهو انقضاء آجالهم",
+    "src": [
+     "B1",
+     "K1"
+    ]
+   }
+  ]
+ },
+ "149": {
+  "theme": {
+   "en": "Allah tells His Prophet to question the idolaters who claimed that the angels are His daughters. How could they assign to Allah the daughters they themselves disliked, and keep for themselves the sons they loved?",
+   "ar": "يأمر الله نبيه أن يسأل المشركين الذين زعموا أن الملائكة بنات الله: كيف ينسبون إلى الله البنات اللاتي يكرهونهن، ويجعلون لأنفسهم البنين الذين يحبونهم؟",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir compares this with the words {{ayah:53:21:0-3}} {{ayah:53:22:0-3}}.",
+   "ar": "يشبه ابن كثير هذا بقوله تعالى: {{ayah:53:21:0-3}} {{ayah:53:22:0-3}}.",
+   "src": [
+    "K2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "so ask them",
+    "ar": "فاستفتهم: فاسألهم",
+    "src": [
+     "S1",
+     "K2"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "the sons",
+    "ar": "البنون: الأولاد الذكور",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "150": {
+  "theme": {
+   "en": "The idolaters claimed that the angels are female, though they were not present when Allah created them. They said this without knowledge, inventing it against Allah.",
+   "ar": "زعم المشركون أن الملائكة إناث، وهم لم يحضروا خلقهم. فقالوا ذلك بلا علم، افتراء على الله.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "similar": {
+   "en": "Al-Baghawi and Ibn Kathir compare this with the question {{ayah:43:19:7-8}}.",
+   "ar": "يقارن البغوي وابن كثير هذا بالسؤال في قوله تعالى: {{ayah:43:19:7-8}}.",
+   "src": [
+    "B1",
+    "K1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 5,
+    "en": "present as witnesses",
+    "ar": "شاهدون: حاضرون يرون",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "151": {
+  "theme": {
+   "en": "One of the lies that these idolaters invented against Allah was to say that He has a child.",
+   "ar": "من كذب هؤلاء المشركين على الله وافترائهم عليه أنهم ينسبون له الولد.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "their lie, their invention",
+    "ar": "إفكهم: كذبهم وافترائهم",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "152": {
+  "theme": {
+   "en": "The idolaters claimed that Allah has a child. They are lying, because they say what they have no knowledge of.",
+   "ar": "ادعى المشركون أن لله ولدا، وهم كاذبون، لأنهم يقولون ما لا يعلمون.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "truly liars",
+    "ar": "لكاذبون: لمفترون غير صادقين",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "153": {
+  "theme": {
+   "en": "This question rebukes the idolaters of Quraysh: would Allah choose for Himself the daughters they disliked over the sons they loved?",
+   "ar": "هذا سؤال توبيخ لمشركي قريش: هل اختار الله لنفسه البنات اللاتي يكرهونهن على البنين الذين يحبونهم؟",
+   "src": [
+    "M1",
+    "T1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "has He chosen",
+    "ar": "أصطفى: هل اختار",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "154": {
+  "theme": {
+   "en": "The idolaters are asked how they can judge so unjustly, giving Allah daughters and themselves sons, when they do not accept daughters for themselves.",
+   "ar": "يسأل المشركون كيف يحكمون هذا الحكم الجائر، فيجعلون لله البنات ولهم البنين، وهم لا يرضون البنات لأنفسهم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "you judge, decide",
+    "ar": "تحكمون: تقضون",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   }
+  ]
+ },
+ "155": {
+  "theme": {
+   "en": "The idolaters are asked whether they will not reflect and see that this belief is false. Allah is far above having a child.",
+   "ar": "يسأل المشركون: أفلا تتفكرون فتعرفوا بطلان هذا الاعتقاد؟ فالله متعال عن أن يكون له ولد.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di points out that if they had reflected, they would not have said this.",
+   "ar": "ينبه السعدي إلى أنهم لو تذكروا لم يقولوا هذا القول.",
+   "src": [
+    "M2",
+    "S2"
+   ]
+  },
+  "reflection": {
+   "en": "When did stopping to think last change your mind about something?",
+   "ar": "متى كانت آخر مرة غير فيها التفكر رأيك في أمر ما؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "you reflect and take heed",
+    "ar": "تذكرون: تتدبرون وتتعظون",
+    "src": [
+     "B1",
+     "T2"
+    ]
+   }
+  ]
+ },
+ "156": {
+  "theme": {
+   "en": "The idolaters are asked whether they have a clear proof for their claim, from a scripture or a messenger. They have none.",
+   "ar": "يسأل المشركون: هل لديهم حجة واضحة على قولهم من كتاب أو رسول؟ وليس لديهم شيء من ذلك.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "a proof",
+    "ar": "سلطان: حجة وبرهان",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "clear, obvious",
+    "ar": "مبين: ظاهر بين",
+    "src": [
+     "S1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "157": {
+  "theme": {
+   "en": "The idolaters are told to bring a book from Allah that holds the proof of their claim, if they are truthful.",
+   "ar": "يطالب المشركون بأن يأتوا بكتاب من عند الله فيه الحجة على قولهم، إن كانوا صادقين.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir adds that what they say cannot be based on reason either, and that reason rejects it altogether.",
+   "ar": "يضيف ابن كثير أن قولهم لا يمكن أن يستند إلى العقل أيضا، بل لا يجيزه العقل بالكلية.",
+   "src": [
+    "K1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "then bring",
+    "ar": "فأتوا: فهاتوا",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "truthful in what you claim",
+    "ar": "صادقين: محقين في قولكم",
+    "src": [
+     "B1",
+     "T6"
+    ]
+   }
+  ]
+ },
+ "158": {
+  "theme": {
+   "en": "The idolaters claimed a kinship between Allah and the angels, who are meant here in one explanation. On this explanation, the angels know that these idolaters will be brought to account and punishment.",
+   "ar": "زعم المشركون أن بين الله والملائكة قرابة، والملائكة هم المقصودون هنا في أحد التفسيرات. وعلى هذا التفسير، فقد علمت الملائكة أن هؤلاء المشركين سيحضرون للحساب والعذاب.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Mujahid and Qatadah said that \"al-jinnah\" here means the angels, so called because they are hidden from sight. Al-Sa'di mentions that the idolaters called the angels Allah's daughters, and claimed their mothers were from the nobles of the jinn.",
+   "ar": "قال مجاهد وقتادة إن كلمة \"الجنة\" هنا، بكسر الجيم، يراد بها الملائكة، وسموا بذلك لاستتارهم عن الأبصار. ويذكر السعدي أن المشركين سموا الملائكة بنات الله، وزعموا أن أمهاتهم من أشراف الجن.",
+   "src": [
+    "B1",
+    "S1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "kinship, a family tie",
+    "ar": "نسبا: قرابة",
+    "src": [
+     "N1",
+     "M1"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "surely brought to account and punishment",
+    "ar": "لمحضرون: سيؤتى بهم للحساب والعذاب",
+    "src": [
+     "M1",
+     "K2"
+    ]
+   }
+  ]
+ },
+ "159": {
+  "theme": {
+   "en": "Allah is free of everything the idolaters say about Him that does not befit Him, such as having a child or a partner.",
+   "ar": "تنزه الله عن كل ما يصفه به المشركون مما لا يليق به، كالولد والشريك.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "prayer": {
+   "en": "When you glorify Allah in your bowing, remember that He is free of every flaw.",
+   "ar": "حين تسبح الله في ركوعك، تذكر أنه منزه عن كل نقص.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "glory be: declaring Allah free of what does not befit Him",
+    "ar": "سبحان: تنزيه وتقديس",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "they describe, say about Him",
+    "ar": "يصفون: ينسبون إليه",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   }
+  ]
+ },
+ "160": {
+  "theme": {
+   "en": "Allah's chosen, sincere servants are not like that. They describe Him only with what befits His majesty.",
+   "ar": "عباد الله المخلصون ليسوا كذلك، فهم لا يصفونه إلا بما يليق بجلاله.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi understands the exception differently: these servants are not among those who are brought to the punishment mentioned earlier.",
+   "ar": "يفهم البغوي الاستثناء على وجه آخر: أن هؤلاء العباد ليسوا من المحضرين الذين سبق ذكرهم.",
+   "src": [
+    "B1"
+   ]
+  },
+  "reflection": {
+   "en": "By which of Allah's names do you most love to call Him?",
+   "ar": "بأي اسم من أسماء الله تحب أن تدعوه أكثر؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "the servants",
+    "ar": "عباد: من يعبدون الله ويطيعونه",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "161": {
+  "theme": {
+   "en": "These words are addressed to the idolaters, about themselves and the false gods they worship besides Allah. The next verses say how powerless they are to lead others astray.",
+   "ar": "الخطاب للمشركين عن أنفسهم وعن الآلهة التي يعبدونها من دون الله. وتبين الآيات التالية عجزهم عن إضلال غيرهم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "you worship",
+    "ar": "تعبدون: تتخذونه إلها من دون الله",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   }
+  ]
+ },
+ "162": {
+  "theme": {
+   "en": "The idolaters and their gods cannot turn anyone away from the true religion, apart from the exception in the next verse.",
+   "ar": "لا يقدر المشركون ولا آلهتهم على إضلال أحد عن دين الحق، إلا من تستثنيه الآية التالية.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "able to lead astray",
+    "ar": "بفاتنين: بمضلين أحدا",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "163": {
+  "theme": {
+   "en": "The only exception is someone for whom Allah has decreed that he will enter the Fire, because of his disbelief and wrongdoing. The idolaters and their gods have no power over this.",
+   "ar": "لا يستثنى إلا من قدر الله عليه أن يدخل النار لكفره وظلمه. أما المشركون ومعبوداتهم فلا قدرة لهم على ذلك.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains the purpose: to show that they and their gods are powerless to lead anyone astray, and that Allah's power is perfect.",
+   "ar": "يوضح السعدي المقصود من هذا: بيان عجزهم وعجز آلهتهم عن إضلال أحد، وبيان كمال قدرة الله.",
+   "src": [
+    "S2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "one who will enter the Fire",
+    "ar": "صال: داخل في النار",
+    "src": [
+     "N1",
+     "B1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "the Fire",
+    "ar": "الجحيم: النار",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "164": {
+  "theme": {
+   "en": "The angels say that each of them has a known place in worshipping and obeying Allah. They show that they are His servants, and are free of what the idolaters claimed about them.",
+   "ar": "تقول الملائكة إن لكل منهم مقاما معلوما في عبادة الله وطاعته. فهم يبينون أنهم عباد الله، وأنهم بريئون مما زعمه المشركون فيهم.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "Which act of worship has a fixed place in your day?",
+   "ar": "أي عبادة لها مكان ثابت في يومك؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "a place, a position",
+    "ar": "مقام: موضع ومنزلة",
+    "src": [
+     "K1",
+     "T2"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "known, set and not to be overstepped",
+    "ar": "معلوم: محدد لا يتجاوزه",
+    "src": [
+     "K1",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "165": {
+  "theme": {
+   "en": "The angels say that they stand in rows, worshipping and obeying Allah.",
+   "ar": "تقول الملائكة إنهم يقفون صفوفا في عبادة الله وطاعته.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi passes on an explanation from al-Kalbi: the rows of the angels in heaven for worship are like the rows of people on earth.",
+   "ar": "ينقل البغوي عن الكلبي أن صفوف الملائكة في السماء للعبادة كصفوف الناس في الأرض.",
+   "src": [
+    "B2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "those who stand in rows",
+    "ar": "الصافون: الواقفون صفوفا",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   }
+  ]
+ },
+ "166": {
+  "theme": {
+   "en": "The angels say that they glorify Allah and declare Him free of all that does not befit Him.",
+   "ar": "تقول الملائكة إنهم يسبحون الله وينزهونه عن كل ما لا يليق به.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi explains the message in this: the angels worship Allah with prayer and glorifying, and they are not themselves to be worshipped, as the disbelievers claimed.",
+   "ar": "يبين البغوي ما في هذا من إخبار: أن الملائكة يعبدون الله بالصلاة والتسبيح، وأنهم ليسوا بمعبودين كما زعم الكفار.",
+   "src": [
+    "B1"
+   ]
+  },
+  "reflection": {
+   "en": "How does it feel to join the angels in glorifying Allah?",
+   "ar": "ما شعورك وأنت تشارك الملائكة في تسبيح الله؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "those who glorify Allah",
+    "ar": "المسبحون: المنزهون الله عما لا يليق به",
+    "src": [
+     "S1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "167": {
+  "theme": {
+   "en": "Before Muhammad, peace be upon him, was sent, the idolaters of Makkah used to make a claim, which the next verses quote.",
+   "ar": "كان المشركون من أهل مكة يقولون قبل بعثة محمد صلى الله عليه وسلم قولا تذكره الآيات التالية.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "they surely say",
+    "ar": "ليقولون: لينطقون بهذا القول",
+    "src": [
+     "B1",
+     "T2"
+    ]
+   }
+  ]
+ },
+ "168": {
+  "theme": {
+   "en": "The idolaters of Makkah used to say: if only we had a book like those given to earlier peoples, such as the Torah.",
+   "ar": "كان مشركو مكة يقولون: لو كان عندنا كتاب مثل كتب من سبقونا كالتوراة.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "action": {
+   "en": "Open the Quran at a page you have not read for a long time.",
+   "ar": "افتح المصحف على صفحة لم تقرأها منذ زمن.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "a reminder, a book sent down",
+    "ar": "ذكرا: كتابا منزلا",
+    "src": [
+     "B1",
+     "T1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "the earlier peoples",
+    "ar": "الأولين: الأمم السابقة",
+    "src": [
+     "B1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "169": {
+  "theme": {
+   "en": "The idolaters of Makkah claimed that if they had a book like those of earlier peoples, they would be true in faith and would worship Allah sincerely, but they were lying in this.",
+   "ar": "ادعى مشركو مكة أنهم لو كان عندهم كتاب من كتب الأولين لصدقوا في الإيمان وأخلصوا العبادة لله، وهم كاذبون في ذلك.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "reflection": {
+   "en": "What did you once wish for that you now have, and how would you like to use it?",
+   "ar": "ما الذي تمنيته يوما وصار عندك الآن، وكيف تحب أن تستعمله؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "we would surely be",
+    "ar": "لكنا: لصرنا",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "170": {
+  "theme": {
+   "en": "When Muhammad, peace be upon him, brought the idolaters of Makkah the Quran, they rejected it. They will come to know the punishment that awaits them in the hereafter.",
+   "ar": "لما جاء محمد صلى الله عليه وسلم مشركي مكة بالقرآن كفروا به، وسوف يعلمون ما ينتظرهم من العذاب في الآخرة.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "but they rejected, disbelieved",
+    "ar": "فكفروا: فجحدوا ولم يؤمنوا",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "they will know, when it comes to them",
+    "ar": "يعلمون: يعرفون ذلك حين يقع بهم",
+    "src": [
+     "N1",
+     "S2"
+    ]
+   }
+  ]
+ },
+ "171": {
+  "theme": {
+   "en": "Allah's word to His messengers has already been given, and nothing can turn it back: they will be helped against their enemies.",
+   "ar": "سبقت كلمة الله لرسله، ولا راد لها: أنهم منصورون على أعدائهم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "similar": {
+   "en": "Al-Baghawi says that this word is the one in the verse {{ayah:58:21:0-4}}.",
+   "ar": "يذكر البغوي أن هذه الكلمة هي قوله تعالى: {{ayah:58:21:0-4}}.",
+   "src": [
+    "B1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "has gone before, been decided",
+    "ar": "سبقت: مضت وتقدمت",
+    "src": [
+     "T2",
+     "S1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "Our word, what We have said",
+    "ar": "كلمتنا: قولنا الذي قلناه",
+    "src": [
+     "T2",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "172": {
+  "theme": {
+   "en": "Allah's messengers are given victory over their enemies, by the proof and the strength that He grants them.",
+   "ar": "رسل الله منصورون على أعدائهم بما من الله به عليهم من الحجة والقوة.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "prayer": {
+   "en": "In your duaa, ask Allah for help with something that feels bigger than your strength.",
+   "ar": "اسأل الله في دعائك أن يعينك على أمر تراه أكبر من قوتك.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "those who are helped to victory",
+    "ar": "المنصورون: الذين يعينهم ربهم فيغلبون",
+    "src": [
+     "S1",
+     "T1"
+    ]
+   }
+  ]
+ },
+ "173": {
+  "theme": {
+   "en": "Victory belongs to Allah's soldiers, who fight in His way so that His word is the highest. They are the ones who win in the final outcome.",
+   "ar": "الغلبة لجند الله الذين يقاتلون في سبيله لتكون كلمته هي العليا. فهم الغالبون باعتبار العاقبة.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "Our soldiers, those who stand with Allah's cause",
+    "ar": "جندنا: حزبنا وأهل ولايتنا",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "the victors",
+    "ar": "الغالبون: أهل الظفر",
+    "src": [
+     "B1",
+     "T3"
+    ]
+   }
+  ]
+ },
+ "174": {
+  "theme": {
+   "en": "Allah tells His Messenger to turn away from the idolaters who stubbornly refuse the truth, until the time comes that He has set for their punishment.",
+   "ar": "يأمر الله رسوله أن يعرض عن المشركين المعاندين حتى يأتي الوقت الذي حدده لعذابهم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "What time is meant? Al-Tabari mentions several views: until death, until the day of Badr, or until the Day of Resurrection.",
+   "ar": "ما الوقت المقصود؟ يذكر الطبري عدة أقوال: إلى الموت، أو إلى يوم بدر، أو إلى يوم القيامة.",
+   "src": [
+    "T2",
+    "T5",
+    "T8"
+   ]
+  },
+  "action": {
+   "en": "When a discussion turns into stubborn arguing, step away from it calmly.",
+   "ar": "إذا تحول النقاش إلى عناد، فانصرف عنه بهدوء.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "so turn away",
+    "ar": "فتول: فأعرض",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "a time set by Allah",
+    "ar": "حين: وقت مؤجل يعلمه الله",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   }
+  ]
+ },
+ "175": {
+  "theme": {
+   "en": "Allah tells His Messenger to watch the idolaters when the punishment comes upon them. They will see it then, when seeing no longer helps them.",
+   "ar": "يأمر الله رسوله أن ينظر إلى المشركين حين ينزل بهم العذاب. فسيبصرونه حين لا ينفعهم الإبصار.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "and watch them",
+    "ar": "وأبصرهم: وانظرهم",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   }
+  ]
+ },
+ "176": {
+  "theme": {
+   "en": "This question rebukes the idolaters: are they asking for Allah's punishment to come sooner?",
+   "ar": "هذا سؤال ينكر على المشركين: هل يطلبون أن يعجل لهم عذاب الله؟",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "similar": {
+   "en": "Al-Tabari explains that this refers to what they used to say to the Prophet, peace be upon him: {{ayah:36:48:1-6}}.",
+   "ar": "يبين الطبري أن هذا إشارة إلى قولهم للنبي صلى الله عليه وسلم: {{ayah:36:48:1-6}}.",
+   "src": [
+    "T3"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "they ask for it to come quickly",
+    "ar": "يستعجلون: يطلبون حصوله قبل وقته",
+    "src": [
+     "K1",
+     "T2"
+    ]
+   }
+  ]
+ },
+ "177": {
+  "theme": {
+   "en": "When Allah's punishment comes down on them, it will be an evil morning for people who were warned and did not believe the warning.",
+   "ar": "إذا نزل بهم عذاب الله، فبئس الصباح صباح قوم أنذروا فلم يصدقوا.",
+   "src": [
+    "M1",
+    "T5"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "in their yard, close by them",
+    "ar": "بساحتهم: بفناء دارهم، أي قريبا منهم",
+    "src": [
+     "T4",
+     "B2"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "then how evil",
+    "ar": "فساء: فبئس",
+    "src": [
+     "M1",
+     "B3"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "those who were warned",
+    "ar": "المنذرين: من بلغهم التحذير من العذاب",
+    "src": [
+     "B3",
+     "T5"
+    ]
+   }
+  ]
+ },
+ "178": {
+  "theme": {
+   "en": "The Messenger is told again to turn away from the idolaters, until Allah gives leave for their punishment.",
+   "ar": "يؤمر الرسول مرة أخرى بالإعراض عن المشركين حتى يأذن الله بعذابهم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Why is the command repeated? Al-Baghawi and Ibn Kathir say that it is for emphasis.",
+   "ar": "لماذا تكرر الأمر؟ يذكر البغوي وابن كثير أن ذلك للتأكيد.",
+   "src": [
+    "B1",
+    "K1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "and turn away",
+    "ar": "وتول: وأعرض",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   }
+  ]
+ },
+ "179": {
+  "theme": {
+   "en": "The Messenger is told to watch, for the idolaters will see Allah's punishment come upon them, at a time when repentance no longer helps them.",
+   "ar": "يؤمر الرسول بأن ينظر، فسيرى المشركون ما يحل بهم من عذاب الله في وقت لا تنفعهم فيه التوبة.",
+   "src": [
+    "M1",
+    "T1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "they will see",
+    "ar": "يبصرون: يرون بأعينهم",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   }
+  ]
+ },
+ "180": {
+  "theme": {
+   "en": "Allah, the Lord of might, is free of the flaws that the idolaters ascribe to Him.",
+   "ar": "تنزه الله رب العزة عما يصفه به المشركون من صفات النقص.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains that this surah mentions many of the terrible things they said about Allah, so He declares Himself free of them here.",
+   "ar": "يوضح السعدي أن هذه السورة ذكرت كثيرا من أقوالهم الشنيعة في وصف الله، فنزه الله نفسه عنها هنا.",
+   "src": [
+    "S1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "might, strength that prevails",
+    "ar": "العزة: القوة والغلبة",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "they describe, falsely say",
+    "ar": "يصفون: يقولون فيه من الافتراء",
+    "src": [
+     "M1",
+     "T4"
+    ]
+   }
+  ]
+ },
+ "181": {
+  "theme": {
+   "en": "Allah's greeting and praise are upon all His noble messengers.",
+   "ar": "تحية الله وثناؤه على جميع رسله الكرام.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir explains that peace is upon them in this world and the next, because what they said about their Lord was sound and true.",
+   "ar": "يوضح ابن كثير أن السلام عليهم في الدنيا والآخرة، لسلامة ما قالوه في ربهم وصحته.",
+   "src": [
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "Which of the messengers in this surah would you like to know better?",
+   "ar": "أي المرسلين في هذه السورة تحب أن تعرفه أكثر؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "and peace: a greeting and safety",
+    "ar": "وسلام: وتحية وأمان",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "the messengers",
+    "ar": "المرسلين: الذين بلغوا رسالة الله",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "182": {
+  "theme": {
+   "en": "All praise belongs to Allah. He alone deserves it, in this world and the next, and He is the Lord of all the worlds, who have no lord but Him.",
+   "ar": "الثناء كله لله، فهو وحده المستحق له في الدنيا والآخرة. وهو رب العالمين جميعا، لا رب لهم سواه.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Tabari explains why praise is purely His: every blessing His servants have comes from Him alone.",
+   "ar": "يبين الطبري لماذا كان الحمد خالصا له: لأن كل نعمة عند عباده فهي منه وحده.",
+   "src": [
+    "T1"
+   ]
+  },
+  "action": {
+   "en": "When you finish a piece of work, close it with \"Alhamdulillah\".",
+   "ar": "إذا أنهيت عملا، فاختمه بقول \"الحمد لله\".",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "and all praise",
+    "ar": "والحمد: والثناء كله",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "the worlds, all creation",
+    "ar": "العالمين: جميع الخلق",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   }
+  ]
+ }
+}
