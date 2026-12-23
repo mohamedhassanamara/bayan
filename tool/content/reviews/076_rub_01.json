@@ -1,0 +1,534 @@
+{
+ "1.theme.323aca5f68e74f64": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "1.note.1f4deb18b6a3e0e6": {
+  "verdict": "partly",
+  "id": "T3",
+  "why": "Not all of it is in the cited T3. 'When you have honoured him' is in T4, which is not cited, and 'is usually a question' is not stated: T3 only says that here the word is a statement and not a denial. EN 'usually a question' also differs from AR 'a question word'. Fix: cite T3 and T4, and write 'The opening word has the form of a question. Here it states a fact...'."
+ },
+ "1.reflection.-18edfc8432eb695": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "1.vocab3.19a8947d7d9dce40": {
+  "verdict": "supported",
+  "id": "B4"
+ },
+ "1.vocab4.01ed1188ac3f6fab": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "1.vocab10.-3486a8a131e187aa": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "2.theme.7e82cebe5e6a41b1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "2.note.16eee3afe5953413": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "2.reflection.79530f088b98c1da": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "2.action.3800a02f006492a0": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "2.vocab4.1305dcc342766db9": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "2.vocab5.3ea6a3dbbe1d1330": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "2.vocab6.-4571b0d09f3625a6": {
+  "verdict": "supported",
+  "id": "K4"
+ },
+ "3.theme.-325613cf59497406": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "3.reflection.65b4304f8ebf60c5": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "3.action.-7fbe5093b9c8db20": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "3.similar.0b65170e6ba812b4": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "3.vocab1.-7afa1905d747df8b": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "3.vocab4.271671892e527ce9": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "3.vocab6.04f5d0bdd9bf914d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "4.theme.56433455958889e5": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "4.reflection.-3bc398f2506123a5": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "4.prayer.03fb0c75ecc6291c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "4.similar.7e3464ac5a130eeb": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "4.vocab1.-61da34e6c1f30a2d": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "4.vocab4.19d72c1f1cf63754": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "4.vocab5.73339caba4bbc5b0": {
+  "verdict": "supported",
+  "id": "T5"
+ },
+ "5.theme.-70881ff84e5e2597": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "5.note.-65055de8c0c90a7d": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "5.reflection.1f97b306855de2bb": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "5.action.-71ff639df8daef77": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "5.vocab1.-5836ba684033643c": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "5.vocab4.-132ceffe062202fd": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "5.vocab6.-1c1982995ee1b4ad": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "6.theme.4d4ce1aa30867cb1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "6.note.7012bce130308b5c": {
+  "verdict": "partly",
+  "id": "K1",
+  "why": "One view given as settled. T5, which is cited, goes on to say 'it was also said' that the two ways of saying it mean the same, and B4 reports 'from it' as well. Fix: open with 'One explanation is that...' / 'مما قيل إن...'."
+ },
+ "6.reflection.-6d9e01ffd2638068": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "6.prayer.30a1a1124676661a": {
+  "verdict": "misleading",
+  "id": "",
+  "why": "EN tells the reader 'You are called a servant of Allah here', but the ayah speaks of the servants who drink in Paradise (T2), so it gives the reader a status the ayah does not. AR says something else: that the ayah mentions Allah's servants by this name. Fix: EN 'As you recite, ask Allah to make you one of these servants of His.'; AR 'وأنت تتلو، اسأل الله أن يجعلك من عباده هؤلاء.'"
+ },
+ "6.vocab0.-582fada78e6728e1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "6.vocab5.136a3b0b4c9f80e2": {
+  "verdict": "supported",
+  "id": "T11"
+ },
+ "7.theme.-702bc152c194173": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "7.note.-67fe9cd618094a48": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "7.reflection.-56919ae7f9d10baf": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "7.action.2f5cc052605585ab": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "7.vocab0.3172b14f02f75671": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "7.vocab1.199ff2ab7f23dd92": {
+  "verdict": "supported",
+  "id": "T8"
+ },
+ "7.vocab6.-7bdb732134fa95e1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "8.theme.3fdf2cb65617817f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "8.note.036076b85034199f": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "8.reflection.526574ea813e752b": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "8.action.-6028ca1c25d3ce38": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "8.similar.-5484e93bd335811b": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "8.vocab4.-5fef8f5765a76b8f": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "8.vocab5.5efb717a123bd48a": {
+  "verdict": "supported",
+  "id": "T9"
+ },
+ "8.vocab6.-30a8edaf71e3a00c": {
+  "verdict": "supported",
+  "id": "T10"
+ },
+ "9.theme.10cfe73e88d8d105": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "9.note.-7f1047531ce0050b": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "9.reflection.-42006c7ea0d96231": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "9.action.-6256b740da04cfc2": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "9.vocab1.3874ca591efb73b6": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "9.vocab7.3118b1f68d328a84": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "9.vocab9.5f94816a24ea9f58": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "10.theme.-30f2cb9178d42309": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "10.note.-575aee367596a1a7": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "10.reflection.6cbba3a657336764": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "10.prayer.-6b9a878df1f40fb1": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "10.vocab1.-7b7289834fbb9304": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "10.vocab5.06d5e3b1a1893d1f": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "10.vocab6.20ebb1641f2711a0": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "11.theme.-72b1e599be6a8eff": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "11.note.-73fdc2b89dd5ee5": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "11.reflection.34f5ba9380dfa202": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "11.action.776e7ab5dbadefe7": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "11.similar.-3cac75b55ee99bb6": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "11.vocab0.6aa329d2b7bacfe9": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "11.vocab6.-6497830e15e5d005": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "11.vocab7.352051465dd931c1": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "12.theme.-1643b5cd71da6374": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "12.note.72c6e28f8ce71887": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "12.reflection.39a9c505cd6cca06": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "12.action.-1a0fc338ab8f878d": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "12.vocab0.-335618a567e3663d": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "12.vocab2.15727deb2866d0f9": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "12.vocab4.589127688b2243d8": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "13.theme.-4dd89ab3c9a64e4b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "13.note.-257823e09f894d4e": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "13.reflection.0b55526fc4003fe0": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "13.action.-5cdbd93012f16c1d": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "13.vocab0.-1ba49c1e9738904f": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "The languages differ: EN 'reclining', AR 'sitting' (جالسين). The sense is also disputed in the packet: K1 lists lying down, leaning on the elbow, sitting cross-legged or being settled in one's seat. Fix: use one sense in both and mark it: EN 'here, settled at ease in their seats'; AR 'المراد هنا متمكنون في جلوسهم براحة'."
+ },
+ "13.vocab3.02f9833883da094e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "13.vocab9.-40420d7cdd2c8ce9": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "14.theme.57fac795b3c471e1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "14.note.48ac71ba18da63aa": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "14.reflection.-421f45f3ff4ce4ed": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "14.action.632032ab362a5f31": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "14.similar.01a5c921d4cc5a47": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "14.vocab0.-1fae8550a0d65e50": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "14.vocab3.-49b32136ed79b2ef": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "14.vocab4.-4f40a7cb0d2fafb2": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "15.theme.-fea90757dc408e9": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "15.note.35c78966d88c57fb": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "15.reflection.-222c8770583cd90d": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "15.action.615d3dda7749cc99": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "15.vocab2.-c438560aca3f9a3": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "15.vocab5.-6bb81bfdd6d19366": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "15.vocab7.-3018d6eaa719881f": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "16.theme.27d31c7a27d412ec": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "EN says the cups are 'filled' to the exact measure, but AR and M1 say they are measured (مقدرة) to what they want; E1 has 'neither bigger or smaller', and S1 speaks of the size of the vessels. Fix: EN 'The cups are of silver as clear as glass, measured exactly to what they want, no more and no less.'"
+ },
+ "16.note.-5de4f91a006efde2": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "16.reflection.3e2a2fd1ebb5f215": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "16.prayer.-41bb04dfc5fea267": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "16.vocab2.-1cf2be720ec4f3c6": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "16.vocab3.-1cef67586101216a": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "17.theme.10058d6b38f1fa6d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "17.note.7a8371dc2b42f6da": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "17.reflection.451b86f5612f5b47": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "17.action.52c0439cba2c4d0d": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "17.vocab0.-1b47ca0bcb248f2c": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "17.vocab5.-41cfc3bc89bc6fb": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "18.theme.7129ac4087e84c3c": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "18.note.50b8495ef4a327ec": {
+  "verdict": "supported",
+  "id": "K5"
+ },
+ "18.reflection.4743f34a4d2e0655": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "18.prayer.-3399b1250bd7790c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "18.vocab2.-65344c3b47b1639f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "18.vocab3.-6a5c2f8d7a81b3e2": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "The languages differ: AR adds 'pleasant' (لذيذة), which EN lacks. Fix: EN 'here, a spring that flows smoothly and is pleasant', or drop لذيذة from AR."
+ },
+ "1.note.-17809f9aad999664": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "6.note.4b82861468efb932": {
+  "verdict": "supported",
+  "id": "T5"
+ },
+ "6.prayer.-1146b9247f70f6c7": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "13.vocab0.1a1334ae36095058": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "16.theme.-50bab765eec78f22": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "18.vocab3.-57ef84c11a90a52c": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "The gloss leaves out that this is the spring's name, which S1 itself says (\"it was called that\"), as do M1, N1 and K2; only B3 and T8 report it as a description. A learner would take it for an ordinary adjective. Replace. EN: \"Salsabil, a spring in Paradise, so called for being smooth and pleasant\". AR: \"سلسبيلا: عين في الجنة، سميت بذلك لسلاستها ولذتها\"."
+ },
+ "18.vocab3.-4e1a08f5da18722f": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "A disputed point is given as settled, against a cited sentence: B3 says most scholars hold that the word is a description, not a name, but the gloss presents it only as the name of the spring. The basic meaning should come first. EN: \"smooth and pleasant; the name or description of a spring in Paradise\"; AR: \"سلسبيلا: سلسة لذيذة، اسم لعين في الجنة أو وصف لها\". Cite M1, S1, B3."
+ }
+}

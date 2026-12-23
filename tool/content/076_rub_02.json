@@ -1,0 +1,753 @@
+{
+ "19": {
+  "theme": {
+   "en": "Youths who never grow old go around serving them. So bright and so many, they look like scattered pearls.",
+   "ar": "يطوف لخدمتهم ولدان لا يكبرون، تحسبهم من حسنهم وكثرتهم لؤلؤا متفرقا.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "One explanation of \"scattered\" is that they are spread out in their service. Had they stood in a row, they would have been compared to strung pearls.",
+   "ar": "مما قيل في وصف التفرق إنهم منتشرون في الخدمة، ولو كانوا صفا لشبهوا باللؤلؤ المنظوم.",
+   "src": [
+    "B2"
+   ]
+  },
+  "reflection": {
+   "en": "Where have you seen beauty in people busy helping others?",
+   "ar": "أين رأيت الجمال في أناس منشغلين بخدمة غيرهم؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Thank someone whose work of serving others often goes unnoticed.",
+   "ar": "اشكر شخصا يخدم الناس وقل من ينتبه إلى عمله.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "youths",
+    "ar": "ولدان: غلمان في سن الشباب",
+    "src": [
+     "S1",
+     "N1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "here, staying as they are, never changing",
+    "ar": "مخلدون: المراد هنا باقون على حالهم لا يتغيرون",
+    "src": [
+     "K1",
+     "N1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "pearls",
+    "ar": "لؤلؤا: الجوهر الأبيض المعروف",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "scattered",
+    "ar": "منثورا: مفرقا",
+    "src": [
+     "N1",
+     "B2"
+    ]
+   }
+  ]
+ },
+ "20": {
+  "theme": {
+   "en": "Wherever you look in Paradise, you see bliss beyond description and a vast, great kingdom.",
+   "ar": "حيثما نظرت في الجنة رأيت نعيما لا يحيط به الوصف وملكا عظيما واسعا.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "One explanation of the great kingdom is that it never comes to an end.",
+   "ar": "مما قيل في الملك الكبير أنه ملك لا يزول.",
+   "src": [
+    "B3"
+   ]
+  },
+  "reflection": {
+   "en": "What is the most beautiful place you have seen, and what did it make you long for?",
+   "ar": "ما أجمل مكان رأيته، وإلى أي شيء شوقك؟",
+   "from": "theme"
+  },
+  "prayer": {
+   "en": "Let your heart look ahead as you recite, and ask Allah for this bliss.",
+   "ar": "دع قلبك ينظر إلى ما هنالك وأنت تتلو، واسأل الله هذا النعيم.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "there, here in Paradise",
+    "ar": "ثم: هناك، والمراد هنا في الجنة",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "bliss",
+    "ar": "نعيما: عيشا طيبا ومتعة",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "and a kingdom",
+    "ar": "وملكا: ومملكة",
+    "src": [
+     "N1",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "21": {
+  "theme": {
+   "en": "They wear green garments of fine silk and of thick silk, with bracelets of silver, and their Lord gives them a pure drink.",
+   "ar": "يلبسون ثيابا خضرا من رقيق الحرير وغليظه، وأساور من فضة، ويسقيهم ربهم شرابا نقيا.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "After outer beauty comes inner beauty: Ibn Kathir explains that this drink cleanses them within of envy, grudges and every bad trait.",
+   "ar": "بعد زينة الظاهر تأتي زينة الباطن: يفسر ابن كثير الشراب بأنه يطهر بواطنهم من الحسد والحقد وسائر الأخلاق الرديئة.",
+   "src": [
+    "K3"
+   ]
+  },
+  "reflection": {
+   "en": "How light would a heart be with no grudge left in it?",
+   "ar": "كم يخف القلب إذا لم يبق فيه حقد؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "If something is in your heart against someone, ask Allah for good for them.",
+   "ar": "إن كان في قلبك شيء على أحد، فادع له بخير.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "here, fine silk",
+    "ar": "سندس: المراد هنا الحرير الرقيق",
+    "src": [
+     "M1",
+     "T9"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "here, thick silk brocade",
+    "ar": "إستبرق: المراد هنا الحرير الغليظ",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "bracelets",
+    "ar": "أساور: حلي تلبس في اليد",
+    "src": [
+     "S1",
+     "N1"
+    ]
+   },
+   {
+    "w": 12,
+    "en": "pure, with nothing foul in it",
+    "ar": "طهورا: نقيا لا دنس فيه",
+    "src": [
+     "N1",
+     "S3"
+    ]
+   }
+  ]
+ },
+ "22": {
+  "theme": {
+   "en": "They are told, in their honour, that all this is a reward for their good deeds, and that Allah has accepted what they did.",
+   "ar": "يقال لهم تكريما إن هذا ثواب أعمالهم الصالحة، وإن عملهم مقبول عند الله.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Allah gives them much for a little: a small deed brings bliss that cannot be counted.",
+   "ar": "جزاهم الله بالكثير على القليل، فالعمل القليل ينالون به من النعيم ما لا يحصر.",
+   "src": [
+    "K2",
+    "S1"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir recalls similar words of honour to the people of Paradise: {{ayah:69:24:0-7}}.",
+   "ar": "يذكر ابن كثير مثل هذا التكريم في قوله تعالى: {{ayah:69:24:0-7}}.",
+   "src": [
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "What effort of yours would you most love Allah to accept?",
+   "ar": "أي سعي لك ترجو أن يقبله الله قبل غيره؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Keep up one small good deed, even if it seems very little.",
+   "ar": "حافظ على عمل صالح صغير وإن بدا قليلا جدا.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "a reward",
+    "ar": "جزاء: ثوابا",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "your effort, your deeds",
+    "ar": "سعيكم: عملكم",
+    "src": [
+     "B1",
+     "M1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "thanked, accepted with approval",
+    "ar": "مشكورا: مقبولا محمودا",
+    "src": [
+     "T2",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "23": {
+  "theme": {
+   "en": "Allah sent the Quran down to the Messenger in parts, not all at once.",
+   "ar": "أنزل الله القرآن على الرسول مفرقا، ولم ينزله جملة واحدة.",
+   "src": [
+    "M1",
+    "B1"
+   ]
+  },
+  "note": {
+   "en": "It holds promise and warning and makes clear everything people need.",
+   "ar": "فيه الوعد والوعيد وبيان كل ما يحتاج إليه الناس.",
+   "src": [
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "What has learning the Quran little by little taught you about patience?",
+   "ar": "ماذا علمك تعلم القرآن شيئا فشيئا عن الصبر؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Take just one new ayah to learn, and stay with it until it settles.",
+   "ar": "خذ آية جديدة واحدة، والزمها حتى ترسخ.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "We sent down",
+    "ar": "نزلنا: أنزلنا",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "sending down, here in stages",
+    "ar": "تنزيلا: إنزالا، والمراد هنا مفرقا",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "24": {
+  "theme": {
+   "en": "So be patient with what your Lord decrees and what He commands. Do not follow anyone who calls to sin or to disbelief.",
+   "ar": "فاصبر على ما يقضي به ربك وما يشرعه، ولا تطع من يدعو إلى إثم أو كفر.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "The Messenger is told that the One who sent him the revelation will look after him with His good care, so he should go on delivering it and rely on Him.",
+   "ar": "يخاطب الرسول بأن الذي أنزل عليه الوحي سيدبر أمره بحسن تدبيره، فليبلغه وليتوكل عليه.",
+   "src": [
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "Who helps you stay with what is right when you are pulled away from it?",
+   "ar": "من يعينك على الثبات على الصواب حين يشدك شيء بعيدا عنه؟",
+   "from": "theme"
+  },
+  "prayer": {
+   "en": "Recite this and place one worry in Allah's care.",
+   "ar": "اتل هذه الآية، وفوض إلى الله هما واحدا.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "so be patient",
+    "ar": "فاصبر: فاثبت ولا تتسخط",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "obey",
+    "ar": "تطع: تتبع أمر غيرك",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "a sinner, one who does wrong",
+    "ar": "آثما: فاعلا للإثم",
+    "src": [
+     "S1",
+     "K1"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "here, a denier of blessings, a disbeliever",
+    "ar": "كفورا: جاحدا للنعم كافرا",
+    "src": [
+     "T4",
+     "K1"
+    ]
+   }
+  ]
+ },
+ "25": {
+  "theme": {
+   "en": "Remember your Lord at the start of the day and at its end. This includes the prescribed prayers and the remembrance that goes with them.",
+   "ar": "اذكر ربك في أول النهار وآخره، ويدخل في ذلك الصلوات المكتوبة وما يتبعها من ذكر.",
+   "src": [
+    "N1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "This follows the command to be patient, because patience draws its strength from obeying Allah and remembering Him often.",
+   "ar": "جاء هذا بعد الأمر بالصبر، لأن الصبر يستمد من طاعة الله والإكثار من ذكره.",
+   "src": [
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "What do you turn to first when your patience runs low?",
+   "ar": "إلى أي شيء تلجأ أولا حين يقل صبرك؟",
+   "from": "note"
+  },
+  "action": {
+   "en": "Begin your morning with a few words of remembrance before you open your phone.",
+   "ar": "ابدأ صباحك بشيء من الذكر قبل أن تفتح هاتفك.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "and remember, here remembering Allah and calling on Him",
+    "ar": "واذكر: من الذكر، وهو هنا ذكر الله ودعاؤه",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "in the early morning",
+    "ar": "بكرة: أول النهار",
+    "src": [
+     "K1",
+     "S1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "in the late day",
+    "ar": "أصيلا: آخر النهار",
+    "src": [
+     "K1",
+     "T1"
+    ]
+   }
+  ]
+ },
+ "26": {
+  "theme": {
+   "en": "In the night, prostrate to Him in the Maghrib and Isha prayers, and add voluntary prayer after them for a long part of the night.",
+   "ar": "ومن الليل اسجد له في صلاتي المغرب والعشاء، وتطوع بعدهما بالصلاة وقتا طويلا.",
+   "src": [
+    "M1",
+    "B1"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir compares it to another call to pray at night: {{ayah:17:79:0-5}}.",
+   "ar": "يشبهها ابن كثير بآية أخرى في التهجد: {{ayah:17:79:0-5}}.",
+   "src": [
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "What do you find in the quiet of the night that the day does not give?",
+   "ar": "ماذا تجد في هدوء الليل مما لا يعطيك إياه النهار؟",
+   "from": "theme"
+  },
+  "prayer": {
+   "en": "Pray two unhurried rak'ahs one night this week before you sleep.",
+   "ar": "صل ركعتين بلا عجلة في إحدى ليالي هذا الأسبوع قبل نومك.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "so prostrate, here in prayer",
+    "ar": "فاسجد: من السجود، والمراد هنا الصلاة",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "and glorify Him, here in prayer",
+    "ar": "وسبحه: ونزهه، والمراد هنا الصلاة له",
+    "src": [
+     "B1",
+     "T5"
+    ]
+   }
+  ]
+ },
+ "27": {
+  "theme": {
+   "en": "These idolaters love the life of this world and are taken up with it. They leave behind them work for a heavy Day, full of hardship.",
+   "ar": "هؤلاء المشركون يحبون الدنيا وينشغلون بها، ويتركون خلفهم العمل ليوم ثقيل كثير الشدائد.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Some explain \"behind them\" here as \"ahead of them\". Al-Tabari takes it as leaving the work for the Hereafter behind their backs.",
+   "ar": "فسر بعضهم الوراء هنا بالأمام. وحمله الطبري على أنهم تركوا العمل للآخرة خلف ظهورهم.",
+   "src": [
+    "B2",
+    "S1",
+    "T2",
+    "T3"
+   ]
+  },
+  "reflection": {
+   "en": "How do you leave room for the Hereafter in a busy week?",
+   "ar": "كيف تترك للآخرة مكانا في أسبوع مزدحم؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Give one hour of this week to something that will last beyond this life.",
+   "ar": "خصص ساعة من هذا الأسبوع لعمل يبقى لك بعد هذه الحياة.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "the immediate one, here this world",
+    "ar": "العاجلة: الدار القريبة الحاضرة، والمراد هنا الدنيا",
+    "src": [
+     "B1",
+     "T2"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "and they leave",
+    "ar": "ويذرون: ويتركون",
+    "src": [
+     "S1",
+     "T2"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "heavy, here with hardship",
+    "ar": "ثقيلا: شديدا، لما فيه من الشدائد",
+    "src": [
+     "M1",
+     "B2"
+    ]
+   }
+  ]
+ },
+ "28": {
+  "theme": {
+   "en": "Allah created them and made their bodies strong. If He willed, He could destroy them and bring others like them in their place.",
+   "ar": "خلقهم الله وأحكم أجسامهم، ولو شاء لأهلكهم وجاء بأمثالهم بدلا منهم.",
+   "src": [
+    "M1",
+    "M2",
+    "B4"
+   ]
+  },
+  "note": {
+   "en": "The first creation is a proof here: the One who made them in this form is able to bring them back after death.",
+   "ar": "في الخلق الأول دليل على البعث: فمن أوجدهم على هذه الحال قادر على إعادتهم بعد موتهم.",
+   "src": [
+    "S1",
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "Which strength in your body do you rely on without thinking about it?",
+   "ar": "أي قوة في جسدك تعتمد عليها دون أن تنتبه إليها؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Use your strength to carry, lift or fix something for someone.",
+   "ar": "استعمل قوتك في حمل شيء أو إصلاحه لأحد.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "and We made strong",
+    "ar": "وشددنا: وقوينا وأحكمنا",
+    "src": [
+     "B1",
+     "T1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "their build, the way they were made",
+    "ar": "أسرهم: خلقهم",
+    "src": [
+     "B1",
+     "T13"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "We replace",
+    "ar": "بدلنا: جعلنا غيرهم مكانهم",
+    "src": [
+     "M2",
+     "B4"
+    ]
+   }
+  ]
+ },
+ "29": {
+  "theme": {
+   "en": "This surah is a reminder. Whoever wishes can take, through faith and mindfulness of Allah, a path that leads to His pleasure.",
+   "ar": "هذه السورة تذكير وموعظة، فمن شاء سلك بالإيمان والتقوى طريقا يوصله إلى رضا ربه.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Allah makes the truth clear, then lets people choose between following it and turning away.",
+   "ar": "يبين الله الحق والهدى، ثم يخير الناس بين الاهتداء والنفور.",
+   "src": [
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "Which part of this surah would you like to carry with you?",
+   "ar": "أي جزء من هذه السورة تحب أن يبقى معك؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Write down one step on your path to Allah and put it where you will see it.",
+   "ar": "اكتب خطوة واحدة في طريقك إلى الله، وضعها حيث تراها.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "a reminder",
+    "ar": "تذكرة: تذكير وموعظة",
+    "src": [
+     "B1",
+     "M1"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "a way, a path",
+    "ar": "سبيلا: طريقا",
+    "src": [
+     "S1",
+     "K1"
+    ]
+   }
+  ]
+ },
+ "30": {
+  "theme": {
+   "en": "You cannot will to take the path to Allah unless Allah wills it, for the whole matter belongs to Him.",
+   "ar": "لا تشاؤون سلوك الطريق إلى الله إلا أن يشاء الله ذلك، فالأمر كله إليه.",
+   "src": [
+    "M1",
+    "T1"
+   ]
+  },
+  "note": {
+   "en": "The ayah ends with His knowledge and wisdom: He knows what is good for His servants, and He is wise in what He creates and decrees.",
+   "ar": "تختم الآية بعلمه وحكمته: فهو عليم بما يصلح عباده، حكيم في خلقه وقدره.",
+   "src": [
+    "M1",
+    "N3"
+   ]
+  },
+  "reflection": {
+   "en": "What becomes easier when you trust that Allah knows what is good for you?",
+   "ar": "ما الذي يصير أهون حين تثق بأن الله أعلم بما يصلحك؟",
+   "from": "note"
+  },
+  "prayer": {
+   "en": "Ask Allah to will good for you and to open the way to Him.",
+   "ar": "اسأل الله أن يشاء لك الخير وأن ييسر لك الطريق إليه.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "you will, you wish",
+    "ar": "تشاؤون: تريدون",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "All-Knowing",
+    "ar": "عليما: واسع العلم بخلقه",
+    "src": [
+     "M1",
+     "N3"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "All-Wise",
+    "ar": "حكيما: ذا حكمة في خلقه وتدبيره",
+    "src": [
+     "M1",
+     "N3"
+    ]
+   }
+  ]
+ },
+ "31": {
+  "theme": {
+   "en": "Allah admits whom He wills into His mercy, guiding them to faith and good deeds. For the wrongdoers, by their disbelief and sins, He has prepared a painful punishment.",
+   "ar": "يدخل الله من يشاء في رحمته فيوفقهم للإيمان والعمل الصالح، وأعد للظالمين بكفرهم ومعاصيهم عذابا موجعا.",
+   "src": [
+    "M1",
+    "N4"
+   ]
+  },
+  "note": {
+   "en": "Al-Tabari describes how this mercy unfolds: Allah turns to a person until he dies repentant, forgives his sins, and admits him to Paradise.",
+   "ar": "يصف الطبري هذه الرحمة: يتوب الله على العبد حتى يموت تائبا، ويغفر ذنوبه، ويدخله جنته.",
+   "src": [
+    "T2"
+   ]
+  },
+  "reflection": {
+   "en": "Where have you noticed Allah's mercy opening a door for you?",
+   "ar": "أين لمست رحمة الله وهي تفتح لك بابا؟",
+   "from": "note"
+  },
+  "prayer": {
+   "en": "Close the surah by asking Allah for His mercy and a sincere return to Him.",
+   "ar": "اختم السورة بسؤال الله رحمته وتوبة صادقة.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "He admits",
+    "ar": "يدخل: يجعله داخلا",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "His mercy",
+    "ar": "رحمته: رحمة الله بعباده",
+    "src": [
+     "M1",
+     "N4"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "and the wrongdoers",
+    "ar": "والظالمين: ومن ظلموا أنفسهم بالكفر والمعاصي",
+    "src": [
+     "M1",
+     "T3"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "painful",
+    "ar": "أليما: موجعا مؤلما",
+    "src": [
+     "M1",
+     "T3"
+    ]
+   }
+  ]
+ }
+}
