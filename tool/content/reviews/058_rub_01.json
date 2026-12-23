@@ -1,0 +1,410 @@
+{
+ "1.theme.323f44ab7da1e391": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "\"kept coming back to the Prophet\" says she returned repeatedly; the cited text says she discussed her husband's case with him, and the Arabic only says راجعت. The Prophet is not named in N1 or N2 (M1 has him). The Arabic also opens with three words of the verse. EN: \"Allah heard the woman who discussed her husband's case with the Prophet and pleaded with Allah. He heard what the two of them said to each other. He hears every word and sees everything.\" AR: \"سمع الله كلام المرأة التي راجعت النبي في شأن زوجها وتضرعت إلى الله، وسمع ما دار بينهما من الكلام، فهو سميع لكل قول بصير بكل شيء.\" SRC: M1,N1,N2"
+ },
+ "1.note.-54c9c00097ee26cf": {
+  "verdict": "supported",
+  "id": "S5"
+ },
+ "1.reflection.-27933d327d8e0b5f": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "1.action.517cf5488ab06032": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "1.vocab5.4dcf79a73ff52944": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "1.vocab8.2b2eaeef0f868ec1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "1.vocab13.11d22c1d24f0bfb0": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "2.theme.611720324bf9f4ca": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "2.note.3bbb4e1497707fce": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "2.action.-2af510872e37d5a1": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "2.vocab1.4a79326e43fa4094": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "2.vocab15.5a54c7a7e12d9fe4": {
+  "verdict": "partly",
+  "id": "S4",
+  "why": "The Arabic gloss adds قولا, which belongs to the neighbouring words مِّنَ ٱلْقَوْلِ, while the English glosses only the printed word. EN: \"something ugly, disgraceful\" AR: \"منكرا: شيئا قبيحا شنيعا\""
+ },
+ "2.vocab18.51d0c3d76f55dd45": {
+  "verdict": "supported",
+  "id": "B5"
+ },
+ "3.theme.-1ddb383a94699a09": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "English \"goes back on what he said\" already means retracting, one side of the dispute the card then calls open (others: repeating the words, or keeping her); the Arabic عاد لما قال stays open, so the languages differ. \"Intimacy\" and يعاشرها are also vaguer than the cited يجامعوهن; يعاشرها can read as \"live with\". EN: \"Whoever says this to his wife and then returns to what he said must free a slave before sexual relations with her. Scholars differ on what this return means. The ruling is an admonition, and Allah is aware of all they do.\" AR: \"من قال هذا لزوجته ثم عاد لما قال فعليه عتق رقبة قبل أن يجامعها. واختلف العلماء في المراد بالعود هنا. وهذا الحكم موعظة لهم، والله خبير بكل ما يعملون.\" SRC: M1,S1,K1"
+ },
+ "3.note.498b1abce62b87b3": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "3.reflection.-542c13a79e2a8655": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "3.vocab8.67fdd9c0d3319f92": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "3.vocab9.0c4f68deb614d9c9": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "3.vocab15.47f28effebde6e58": {
+  "verdict": "partly",
+  "id": "S2",
+  "why": "The Arabic adds \"by the ruling, as a deterrent\", absent from the English, and unvowelled تذكرون reads two ways. EN: \"you are admonished, told the ruling with a warning\" AR: \"توعظون: يبين لكم الحكم مع الترهيب\""
+ },
+ "4.theme.-2c86dbf324c4cd35": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The ruling is stated without its condition: the card never says it concerns a man who pronounced zihar. The English \"he\" has no antecedent and the Arabic من لم يجد رقبة reads as anyone at all. EN: \"A man who spoke zihar and finds no slave must fast two consecutive months before sexual relations with his wife. If unable, he must feed sixty poor people. These are Allah's limits, not to be crossed, and those who deny them face a painful punishment.\" AR: \"من ظاهر من زوجته ولم يجد رقبة يعتقها فعليه أن يصوم شهرين متتابعين قبل أن يجامعها، فإن عجز عن الصيام فعليه أن يطعم ستين مسكينا. وهذه حدود الله فلا تتجاوز، وللجاحدين بها عذاب موجع.\" SRC: M1,N1"
+ },
+ "4.note.2d7e6a05782efe04": {
+  "verdict": "supported",
+  "id": "S5"
+ },
+ "4.reflection.-3c479b45638a7d29": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "4.vocab5.4212012a5f10f657": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "4.vocab15.35cb23e79eb057d3": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "4.vocab21.7d756df452203fa7": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The languages differ: English gives only \"limits\", Arabic gives \"rulings not to be crossed\" and lacks the basic sense. EN: \"limits, rulings not to be crossed\" AR: \"حدود: أحكام محددة لا تتجاوز\""
+ },
+ "5.theme.3155d3c60cb8c13d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "5.note.-318bc36f217b4645": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "5.reflection.7fc2af19cb8c3d4a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "5.vocab2.0c8296796861a02b": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "5.vocab5.-4a57e416af98c4d9": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "5.vocab14.-5866354e7676a76d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "5.vocab17.-62128b5ae1ef07d0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "6.theme.7bcd27870ea172d2": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "6.note.-12b30fcc3a8efd2e": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "6.reflection.0e9e96c239c1b2ed": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "6.prayer.60748dbeaa8466c2": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "6.vocab1.7020d1f9f7e59176": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "6.vocab4.-45d0b864bd9ffb68": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "6.vocab7.78a2a41d552ae5de": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "6.vocab14.50eab243ee97dd55": {
+  "verdict": "partly",
+  "id": "T4",
+  "why": "The languages differ: Arabic adds \"knowing it\", and به points to nothing, so the gloss is not a complete phrase. EN: \"a witness who knows\" AR: \"شهيد: شاهد عليم\""
+ },
+ "7.theme.-3d3be5ea1985d2a3": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The cited text qualifies \"the fourth\" with \"by His knowledge\". The card drops that from the first sentence and attaches it only to \"fewer or more\", so a learner may take \"He is the fourth\" literally. The Arabic also has three verse words together. EN: \"Allah knows all in the heavens and on earth. When three speak in secret He is, by His knowledge, the fourth; when five, the sixth. Fewer or more, He is with them by His knowledge wherever they are. On Resurrection Day He tells them what they did.\" AR: \"يعلم الله كل شيء في السماوات والأرض. فإذا تناجى ثلاثة فهو بعلمه رابعهم، أو خمسة فهو بعلمه سادسهم، ومهما قلوا أو كثروا فهو معهم بعلمه أينما كانوا، ثم يخبرهم يوم القيامة بما عملوا.\" SRC: M1,N2"
+ },
+ "7.note.558f021ecc94a355": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "7.reflection.27012679cd2e21fc": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "7.vocab14.387158416428ded5": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "7.vocab18.-3f411a741753a8b9": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "Arabic \"the one by whom the number becomes four\" differs from the English and counts Allah as one of the group; the cited sentence says He is the fourth by His knowledge. EN: \"the fourth with them, here by His knowledge\" AR: \"رابعهم: الرابع معهم، والمراد هنا بعلمه\""
+ },
+ "7.vocab25.-3243ddcf91cb674c": {
+  "verdict": "supported",
+  "id": "T5"
+ },
+ "8.theme.-38958dd8a4a8bbf2": {
+  "verdict": "partly",
+  "id": "N2",
+  "why": "Two parts of the cited text are missing: they said it among themselves, and it was about punishment for what they were saying. As written it reads as an open question to the Prophet. Rule: Arabic verse text of three or more words may not stand outside a quote marker. Here: بالإثم والعدوان ومعصية الرسول. EN: \"Some were forbidden secret talk, yet returned to it, whispering of sin, aggression and disobedience to the Messenger. They greeted him with a greeting not from Allah, and asked among themselves why Allah did not punish their words. Hell is enough for them, an evil end.\" AR: \"قوم نهوا عن التناجي ثم عادوا إليه، يتحدثون سرا بما فيه إثم وعدوان ومخالفة لأمر الرسول. وحيوه بتحية ليست من الله، وتساءلوا فيما بينهم لماذا لا يعاقبهم الله على قولهم. تكفيهم جهنم، وبئس المصير.\" SRC: N1,N2,M1,M2"
+ },
+ "8.note.14094fdaecaac6b5": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "8.action.-5642a7774cbfaffd": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "8.vocab14.702a38a59df40105": {
+  "verdict": "supported",
+  "id": "K6"
+ },
+ "8.vocab19.-24e2eb8e9410037f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "8.vocab33.3f1488eb7b0add94": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "8.vocab37.-5212568656d7beef": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "9.theme.-10357eec34887f3e": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "The meaning is supported. Rule: Arabic verse text of three or more words may not stand outside a quote marker. Here: الله الذي إليه, with يحشرون making it the closing clause of the verse. EN: \"When believers talk in private, they must not speak of sin, of wronging others or of disobeying the Messenger, but of goodness and of what keeps them from disobedience. They are to fear Allah, to whom they will be gathered on Resurrection Day.\" AR: \"إذا تحدث المؤمنون سرا فلا يكن حديثهم بإثم ولا عدوان على غيرهم ولا معصية للرسول، بل بالخير وبما يكفهم عن المعصية. وليتقوا الله، فإليه يجمعون يوم القيامة.\" SRC: N1,M1"
+ },
+ "9.note.-62cf2b60ef4aa163": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "9.reflection.1cfd6e6ebbf97a73": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "9.action.-358e095ab6111bf7": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "9.vocab4.53f6cea822a1a4b6": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "9.vocab12.-58ee2b24d93d5586": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "9.vocab18.-3d5b496e6b6576b8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "10.theme.-70d514aafa9f2242": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "10.note.6ab76969faa4b902": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "10.action.0-e4e6017ca7455d": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "10.prayer.708d029ac49eda6c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "10.similar.38a5ac2986ab1099": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "10.vocab4.-57340f0eb2589d6d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "10.vocab11.21bed6a6f98d764a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "10.vocab15.-1f77a0c8ccd1c16c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "11.theme.-5025162b289c28d5": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "11.note.-3374dbe7ce909c71": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "11.reflection.-36242c94c9031bb4": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "11.action.25525362be465b29": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "11.vocab6.4cb2f94e383c2ee6": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "11.vocab15.-68eb699e940036dc": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "11.vocab25.6de8b1d926418474": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "The Arabic says \"high ranks\", stronger than the English \"ranks\" and more than the printed word. EN: \"ranks\" AR: \"درجات: مراتب\""
+ },
+ "12.theme.-2b20cb664357891b": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "12.note.-2e50a706a17ff1c1": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "12.action.-72d141ab6e21151d": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "12.vocab4.46bcdca9c9644517": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "12.vocab6.75a3b62c8d5926a2": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "12.vocab14.-74fe646c15533951": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "13.theme.-861aee70fdd4e2d": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "13.note.45b05706e0476e67": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "13.prayer.287cf69ca82d2f45": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "13.vocab0.-669fb83a3e377948": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "13.vocab10.7d089d8284106e42": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "13.vocab13.-465fe7d4e5d9cab0": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "1.theme.64d7e10c9157db63": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "2.vocab15.75e5c9c9818c3eb6": {
+  "verdict": "supported",
+  "id": "S4"
+ },
+ "3.theme.157f5d2783a8c51c": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "3.vocab15.322bc52a1ff7b644": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "4.theme.-7fd1538c17160795": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "4.vocab21.6d0a870863881b11": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "6.vocab14.1baedd09fcce9320": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "7.theme.-607254ebaaf67c50": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "7.vocab18.533cdfb3ed5c071c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "8.theme.-60ffdea4b5ac120f": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "9.theme.-53a68d40d8880596": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "11.vocab25.-2e41a1f6f4897c2c": {
+  "verdict": "supported",
+  "id": "N1"
+ }
+}
