@@ -1,0 +1,461 @@
+{
+ "1.theme.666c6b8a78e69c11": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "1.note.-65027ecba09e9c99": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "1.reflection.-260f9e7fad676eae": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "1.vocab0.48a556dd50d0f944": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "2.theme.-1b448c4fc2f0de14": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "2.note.-aaa32338b062eeb": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "The English opens with \"He describes each of them\" and never names al-Sa'di, so in a card about Allah's oath \"He\" reads as Allah, and one scholar's description loses its attribution; the Arabic names him. EN: \"Al-Sa'di describes each of them. In the Preserved Tablet Allah wrote everything. The Quran is the best of books, and it holds the news of those who came first and those who come last.\" AR: \"ويصف السعدي كلا منهما: فاللوح المحفوظ كتب الله به كل شيء، والقرآن أفضل الكتب، وفيه نبأ الأولين والآخرين.\""
+ },
+ "2.action.3e0d06f3e7df0418": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "2.vocab1.6d71a362c93c89e6": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "3.theme.-30b50d5ebeb3eb84": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "3.note.-69f6e1e2b3170b75": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "3.similar.5614d239ac135389": {
+  "verdict": "supported",
+  "id": "B4"
+ },
+ "3.vocab1.2671021b1c54eaab": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "3.vocab2.-5f0417f37dfda974": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "4.theme.1e595b398d78f0a3": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "4.note.050f023dc4126526": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "4.prayer.4139c33b9dfb9cd5": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "4.vocab1.5abb8aa0f142077a": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "5.theme.60214dba4f087735": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "5.note.48db1ef12231b66e": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "5.reflection.-263923f99a3727dc": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "5.similar.6de5d121e167196e": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "5.vocab0.428d8ae6cbb2efc5": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "5.vocab1.1b5d987d93f63161": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "6.theme.01f4d283fa8f69cb": {
+  "verdict": "supported",
+  "id": "T19"
+ },
+ "6.note.-569fc865bb4cf094": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "6.reflection.7665eff844e48176": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "6.similar.-6e8f2de2ed1c61c8": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "6.vocab1.7ddfbf6c971c20e9": {
+  "verdict": "supported",
+  "id": "T11"
+ },
+ "7.theme.-22a70053c2cf713a": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "7.note.-2833e4ee224bf068": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "7.reflection.1dffc93f9967df7a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "7.vocab3.-1bf62ae34c64ed15": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "8.theme.741dab7a1424e37b": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "8.note.-32b22716d5a294a6": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "8.action.-215f12bf4e03c64a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "8.vocab3.-638ff87079e68cd4": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "9.theme.-3b8c3e97dc4c4e26": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "9.note.69bd31fbb1244d08": {
+  "verdict": "supported",
+  "id": "B5"
+ },
+ "9.reflection.70a1bc0b867b3aa7": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "9.vocab1.3a72ff362e8fdcad": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "10.theme.07d7102bf693e26c": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "10.note.6089501fb450bab0": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "10.action.683dc3ae0b7d08c8": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "10.vocab0.-472d86ad00d2065d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "11.theme.-24f4d15940f415d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "11.note.318a056097588e6e": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "11.prayer.3a8862fa7044f654": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "11.vocab0.-5f777b03c736da54": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "11.vocab2.-211f6f37398958a2": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "12.theme.-1e6e8def3189d483": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "12.note.3216b9943d46bce7": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "12.action.-2c3d6162496972d8": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "12.vocab3.-33bcd0563b4ae6a1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "12.vocab4.-183d3995345da51d": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "13.theme.-67f860b0f210ace4": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "13.action.-2c4b04b81d00f9e6": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "13.similar.398c12ae461dbcdc": {
+  "verdict": "supported",
+  "id": "T14"
+ },
+ "13.vocab1.6a0bba2cfc9fa486": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "14.theme.6c07dd82533ee928": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "14.note.-15450fa9fa2ddc39": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "14.reflection.-1cf651d80a21c422": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "14.vocab5.-7ff8fa27006eefd0": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "15.theme.575a17e295fcfcaa": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "15.note.049d8fffa474acd8": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "15.vocab0.3a0072ca177fe0e4": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "15.vocab5.5eb52947e12c2e78": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "16.theme.29c3c03c4184a512": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "16.note.-3709c544be0c6fe": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "16.action.418aa1d023a6d187": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "16.vocab0.-3ac0502a00e3e5bd": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "16.vocab5.4418e8fb70d9d0de": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "16.vocab8.0d126fad006c8d03": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "17.theme.-6fbbfb3c4c6cd575": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "17.note.68d5e54bf09ca685": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "17.action.3e53f50b7782a3e1": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "17.vocab1.4ccf88cf624014b7": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "17.vocab3.18888ec72dddbbbd": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "18.theme.08590eb73a81d0ae": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "18.note.-3be595446d1d8691": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "18.prayer.4dcfd677bbc71991": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "18.vocab0.752d8f53f1fc1daf": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "The sense of this word is disputed in the packet: al-Tabari (T2, T9) explains it as having much fruit, while the gloss gives delight as the only meaning. EN: \"delighting; also explained as having much fruit\" AR: \"فاكهين: متمتعين مسرورين، وقيل: عندهم فاكهة كثيرة\" SRC: S1,B1,T2"
+ },
+ "18.vocab4.51d2a61b1c07c58c": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "19.theme.611312d8fdf4133c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "19.action.79b108ab706de7d1": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "19.similar.476cde64bd1dd15f": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "19.vocab2.-1db55ae3626477a2": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "20.theme.6bf7acbb80d6df82": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "20.note.780dacba35bc499c": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "20.reflection.6a703045ba38f96c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "20.similar.7c54af0bed553201": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "20.vocab0.6ebb02834613663c": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "20.vocab2.73b482cdcd99fff0": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "20.vocab3.-1d5639753618b216": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "21.theme.-1e8e6f3e98d3f082": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "The last sentence drops the scope in the cited M1, which says each person is held by the bad deeds he earned and no one else bears them. As written, right after the reward of believers, \"held by what they earned\" is left open and can be misread. N2 gives the safe wording but is not cited. EN: \"When the children of believers follow them in faith, Allah joins the children to them in their rank in Paradise, even if their deeds did not reach it. He takes nothing from the parents' reward. Each person is held by their own deeds, not by another's sin.\" AR: \"إذا اتبع الأبناء آباءهم المؤمنين في الإيمان ألحقهم الله بهم في منزلتهم في الجنة، وإن لم يبلغوا أعمالهم، ولا ينقص الآباء شيئا من ثوابهم. وكل إنسان مرهون بعمله، لا بذنب غيره.\" SRC: M1,N1,N2"
+ },
+ "21.note.-198fdbf4f11d3153": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "21.prayer.-7a275e437503cd7e": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "21.vocab5.-26266625e2613933": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "21.vocab9.-12d48e55dd283fd4": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "21.vocab18.-1d12158af72e7599": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "22.theme.0dc690a1d8d338bc": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "22.note.-21cb4f6f6562ff51": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "22.reflection.-50486cc5f0c2ae4c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "22.vocab0.759147316c652463": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "22.vocab4.-765c750fd281c4f5": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "23.theme.037d7f987ae54f90": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "23.note.-63c4e4ef9eb525b4": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "23.action.-1735597a73196aac": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "23.similar.-5219c63b30ea3afa": {
+  "verdict": "supported",
+  "id": "K5"
+ },
+ "23.vocab0.-5589f712ebbb312": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "23.vocab4.-6eb9c44b5b1f0943": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "23.vocab7.-3594940111aa305d": {
+  "verdict": "supported",
+  "id": "T12"
+ },
+ "2.note.5eb2d1ef0e3e2fe6": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "18.vocab0.-1b9b02d65f8d39f5": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "21.theme.-7042b4e573b5444c": {
+  "verdict": "supported",
+  "id": "N1"
+ }
+}
