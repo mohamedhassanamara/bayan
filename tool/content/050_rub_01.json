@@ -1,0 +1,1265 @@
+{
+ "1": {
+  "theme": {
+   "en": "Allah swears by the Quran, a book of glory and honour, rich in meaning and full of goodness and blessing.",
+   "ar": "يقسم الله بالقرآن ذي المجد والشرف، الغني بمعانيه، الكثير الخير والبركة.",
+   "src": [
+    "M2",
+    "N2",
+    "B6"
+   ]
+  },
+  "note": {
+   "en": "The verse does not say outright what the oath affirms, and scholars differ about it. One explanation is that people will surely be raised after death.",
+   "ar": "لا تصرح الآية بما أقسم الله عليه، وقد اختلف العلماء فيه. ومما قيل إن المعنى أن الناس سيبعثون بعد الموت حتما.",
+   "src": [
+    "B7",
+    "B8",
+    "T16"
+   ]
+  },
+  "reflection": {
+   "en": "Which short passage of the Quran keeps giving you new meaning?",
+   "ar": "أي مقطع قصير من القرآن تجد فيه معنى جديدا كلما عدت إليه؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "by the Quran, an oath",
+    "ar": "والقرآن: قسم بالقرآن",
+    "src": [
+     "M2",
+     "N2"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "glorious, vast and great in its qualities",
+    "ar": "المجيد: ذو المجد، الواسع الأوصاف العظيمها",
+    "src": [
+     "N2",
+     "S3"
+    ]
+   }
+  ]
+ },
+ "2": {
+  "theme": {
+   "en": "Those who denied the Prophet, peace be upon him, were amazed that a messenger from among themselves came to warn them of Allah's punishment. They said: this is a strange thing.",
+   "ar": "تعجب المكذبون للنبي صلى الله عليه وسلم من أن يأتيهم رسول من جنسهم ينذرهم عقاب الله، وعدوا ذلك أمرا غريبا.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di points out that this was no reason for surprise: because he was one of them, they could learn from him and know his character and truthfulness.",
+   "ar": "ينبه السعدي إلى أن هذا لا يدعو إلى العجب، فكونه منهم يتيح لهم أن يتلقوا عنه وأن يعرفوا أحواله وصدقه.",
+   "src": [
+    "S1",
+    "B2"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir compares this to {{ayah:10:2:0-10}}.",
+   "ar": "يقارن ابن كثير هذا بقوله تعالى: {{ayah:10:2:0-10}}.",
+   "src": [
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "What do you find easier to learn from a person whose life you can see up close?",
+   "ar": "ما الذي يسهل عليك أن تتعلمه من شخص ترى حياته عن قرب؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "they were amazed",
+    "ar": "عجبوا: استغربوا",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "one who warns of harm",
+    "ar": "منذر: من يخوف من الضرر قبل وقوعه",
+    "src": [
+     "N1",
+     "S1"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "strange, surprising",
+    "ar": "عجيب: غريب يتعجب منه",
+    "src": [
+     "N1",
+     "B2"
+    ]
+   }
+  ]
+ },
+ "3": {
+  "theme": {
+   "en": "The deniers asked: when we have died and become dust, will we be raised again? They held that a return to life after that was far-fetched and could not happen.",
+   "ar": "قال المكذبون: أإذا متنا وصرنا ترابا نبعث من جديد؟ ورأوا أن الرجوع إلى الحياة بعد ذلك أمر مستبعد لا يمكن أن يقع.",
+   "src": [
+    "M1",
+    "M2",
+    "K1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains their mistake: they measured the power of Allah, who is able to do all things, by the power of a weak human being, and His knowledge by that of one who does not know.",
+   "ar": "يوضح السعدي خطأهم: فقد قاسوا قدرة الله القادر على كل شيء بقدرة العبد العاجز، وقاسوا علمه بمن لا علم له.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "action": {
+   "en": "If you carry a question about the life to come, take it to someone knowledgeable you trust.",
+   "ar": "إن كان في نفسك سؤال عن الآخرة، فاسأل عنه من تثق بعلمه.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "dust, earth",
+    "ar": "ترابا: ما نعم من الأرض",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "a return, here to life",
+    "ar": "رجع: رجوع، والمراد هنا العودة إلى الحياة",
+    "src": [
+     "B1",
+     "M2"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "far, here unlikely to happen",
+    "ar": "بعيد: مستبعد الوقوع",
+    "src": [
+     "M2",
+     "K2"
+    ]
+   }
+  ]
+ },
+ "4": {
+  "theme": {
+   "en": "Allah knows what the earth consumes of the deniers' bodies after death, and none of it is hidden from Him. With Him is a book that preserves all that happens to them in life and after death.",
+   "ar": "يعلم الله ما تأكله الأرض من أجسام المكذبين بعد الموت، لا يخفى عليه منه شيء. وعنده كتاب محفوظ فيه كل ما يجري عليهم في حياتهم وبعد موتهم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "This answers their doubt. Al-Sa'di explains that the vastness of Allah's knowledge is given here as evidence that He is able to bring the dead back to life.",
+   "ar": "في هذا رد عليهم. ويوضح السعدي أن سعة علم الله ذكرت هنا دليلا على قدرته على إحياء الموتى.",
+   "src": [
+    "S2",
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "What does it give you to know that no one is ever lost to Allah's knowledge?",
+   "ar": "ماذا يمنحك أن تعلم أنه لا يغيب أحد عن علم الله؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "consumes, takes away from",
+    "ar": "تنقص: تأخذ من الشيء فيقل، والمراد هنا تأكل",
+    "src": [
+     "B1",
+     "M1"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "one that preserves, guarded from change",
+    "ar": "حفيظ: حافظ لما فيه، لا يتغير ولا يتبدل",
+    "src": [
+     "M1",
+     "T3"
+    ]
+   }
+  ]
+ },
+ "5": {
+  "theme": {
+   "en": "The idolaters denied the Quran when it came to them. So they are in a confused state, not settled on anything about it.",
+   "ar": "جاء القرآن إلى المشركين فكذبوا به، فصار أمرهم مضطربا، لا يثبتون على شيء بشأنه.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Their confusion showed in their words: at one time they called the Prophet, peace be upon him, a sorcerer, then a madman, then a poet. Al-Sa'di adds that whoever follows the truth finds their affairs upright and their deeds true to their words.",
+   "ar": "ظهر اضطرابهم في كلامهم: فتارة يقولون عن النبي صلى الله عليه وسلم ساحر، وتارة مجنون، وتارة شاعر. ويضيف السعدي أن من اتبع الحق استقام أمره وصدق فعله قوله.",
+   "src": [
+    "S2",
+    "S3",
+    "S4",
+    "S6"
+   ]
+  },
+  "action": {
+   "en": "Pick one thing you said you would do, and do it.",
+   "ar": "اختر أمرا قلت إنك ستفعله، وافعله.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "the truth, here the Quran",
+    "ar": "بالحق: بالصدق الثابت، والمراد هنا القرآن",
+    "src": [
+     "B1",
+     "S1"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "confused, mixed up",
+    "ar": "مريج: مختلط مضطرب",
+    "src": [
+     "S2",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "6": {
+  "theme": {
+   "en": "Have those who deny the resurrection not looked at the sky above them, how Allah built it and adorned it with stars, with no cracks in it? The One who created it is not unable to raise the dead.",
+   "ar": "ألم ينظر المكذبون بالبعث إلى السماء فوقهم، كيف بناها الله وزينها بالنجوم، وليس فيها شقوق؟ فالذي خلقها لا يعجز عن إحياء الموتى.",
+   "src": [
+    "M1",
+    "N1",
+    "M2"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di notes that this looking needs no effort and no travel. It is very easy.",
+   "ar": "يلاحظ السعدي أن هذا النظر لا يحتاج إلى مشقة ولا إلى سفر، بل هو في غاية السهولة.",
+   "src": [
+    "S1"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir recalls another verse on the flawless sky: {{ayah:67:3:5-11}}.",
+   "ar": "يستشهد ابن كثير بآية أخرى في سلامة السماء من العيب: {{ayah:67:3:5-11}}.",
+   "src": [
+    "K2"
+   ]
+  },
+  "reflection": {
+   "en": "When you see something finely made, what do you wish to know about its maker?",
+   "ar": "حين ترى شيئا متقن الصنع، ماذا تحب أن تعرف عن صانعه؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 7,
+    "en": "and We adorned it",
+    "ar": "وزيناها: وجملناها",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 11,
+    "en": "cracks, openings",
+    "ar": "فروج: شقوق وفتوق",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "7": {
+  "theme": {
+   "en": "Allah spread out the earth, placed firm mountains in it so that it would not sway, and made every kind of plant that is lovely to look at grow in it.",
+   "ar": "بسط الله الأرض، وجعل فيها جبالا ثوابت لئلا تضطرب، وأنبت فيها من كل صنف من النبات حسن المنظر.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di mentions both sides of this gift: the plants delight those who see them, and they are food for people and their animals.",
+   "ar": "يذكر السعدي وجهين لهذه النعمة: فالنبات يسر من يراه، وهو طعام للناس ولبهائمهم.",
+   "src": [
+    "S2"
+   ]
+  },
+  "action": {
+   "en": "Learn the name of one plant that grows near your home.",
+   "ar": "تعرف على اسم نبتة تنمو قرب بيتك.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "We spread it out",
+    "ar": "مددناها: بسطناها ووسعناها",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "firm mountains",
+    "ar": "رواسي: جبالا ثوابت",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "kind, type",
+    "ar": "زوج: صنف ونوع",
+    "src": [
+     "M1",
+     "T3"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "lovely, delighting",
+    "ar": "بهيج: حسن المنظر يسر من يراه",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "8": {
+  "theme": {
+   "en": "All of this was created to open the eyes and to remind every servant who turns back to Allah.",
+   "ar": "خلق الله ذلك كله تبصرة وتذكيرا لكل عبد يرجع إليه.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di describes this servant as one who comes to Allah with love, fear and hope, and answers His call.",
+   "ar": "يصف السعدي هذا العبد بأنه مقبل على الله بالحب والخوف والرجاء، ومجيب لندائه.",
+   "src": [
+    "S1"
+   ]
+  },
+  "action": {
+   "en": "Walk a familiar street a little more slowly, and let one thing you notice remind you of Allah.",
+   "ar": "امش في طريق تعرفه بتمهل، ودع شيئا مما تلاحظه يذكرك بالله.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "something that gives insight",
+    "ar": "تبصرة: ما يفتح البصيرة ويزيل الجهل",
+    "src": [
+     "S1",
+     "N1"
+    ]
+   },
+   {
+    "w": 1,
+    "en": "and a reminder",
+    "ar": "وذكرى: وتذكيرا",
+    "src": [
+     "M1",
+     "T3"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "turning back to Allah again and again",
+    "ar": "منيب: كثير الرجوع إلى الله",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   }
+  ]
+ },
+ "9": {
+  "theme": {
+   "en": "Allah sent down from the sky rain full of benefit, and with it He made gardens grow, and the grain of crops that are harvested.",
+   "ar": "أنزل الله من السماء مطرا كثير المنافع، فأنبت به البساتين وحب الزرع الذي يحصد.",
+   "src": [
+    "N1",
+    "M1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di names some of the grain meant here: wheat, barley, rice and millet.",
+   "ar": "يعدد السعدي بعض هذه الحبوب: البر والشعير والأرز والدخن.",
+   "src": [
+    "S1"
+   ]
+  },
+  "action": {
+   "en": "When you wash or cook, use a little less water than usual, with gratitude.",
+   "ar": "حين تغسل أو تطبخ، استعمل ماء أقل قليلا من المعتاد، شاكرا لله.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "blessed, full of good",
+    "ar": "مباركا: كثير الخير والنفع",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "gardens",
+    "ar": "جنات: بساتين",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "harvested crops",
+    "ar": "الحصيد: الزرع المحصود",
+    "src": [
+     "N1",
+     "T1"
+    ]
+   }
+  ]
+ },
+ "10": {
+  "theme": {
+   "en": "With this water Allah also made tall palm trees grow, their fruit clusters layered one upon another.",
+   "ar": "وأنبت الله بهذا الماء أيضا النخل الطويل، وله طلع متراكب بعضه فوق بعض.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di describes the palms: their benefit is long, and what comes from their fruit clusters is food and fruit that people eat and store.",
+   "ar": "يصف السعدي النخل بأن نفعه يطول، وأن ما يخرج من طلعه قوت وفاكهة يأكل الناس منها ويدخرون.",
+   "src": [
+    "S1"
+   ]
+  },
+  "action": {
+   "en": "Share some dates, or another fruit, with a neighbour or a colleague.",
+   "ar": "شارك جارا أو زميلا بعض التمر، أو فاكهة أخرى.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "tall, towering",
+    "ar": "باسقات: طويلات عاليات",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "the palm's first fruit clusters",
+    "ar": "طلع: أول ما يظهر من ثمر النخل",
+    "src": [
+     "B3",
+     "S1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "layered, stacked",
+    "ar": "نضيد: متراكب بعضه فوق بعض",
+    "src": [
+     "M1",
+     "T17"
+    ]
+   }
+  ]
+ },
+ "11": {
+  "theme": {
+   "en": "All this grows as provision for people. With the rain Allah also revives a land that has no plants, and in the same way He will bring the dead out alive.",
+   "ar": "ينبت ذلك كله رزقا للعباد. وبالمطر يحيي الله أرضا لا نبات فيها، وكذلك يخرج الموتى أحياء.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di sums up what these signs point to: their strength shows Allah's power, their fine design His wisdom, their benefits His mercy, and the land coming alive shows that He will revive the dead.",
+   "ar": "يلخص السعدي دلالة هذه الآيات: فقوتها تدل على قدرة الله، وإتقانها على حكمته، ومنافعها على رحمته، وإحياء الأرض على إحيائه الموتى.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir recalls a similar picture: {{ayah:41:39:0-11}}.",
+   "ar": "يستشهد ابن كثير بصورة مشابهة: {{ayah:41:39:0-11}}.",
+   "src": [
+    "K2"
+   ]
+  },
+  "reflection": {
+   "en": "Where have you seen bare ground turn green again?",
+   "ar": "أين رأيت أرضا جرداء تعود خضراء؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "provision, food",
+    "ar": "رزقا: قوتا وعطاء",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "dead, here barren",
+    "ar": "ميتا: لا حياة فيه، والمراد هنا الأرض المجدبة",
+    "src": [
+     "N1",
+     "T4"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "the coming out, here from the graves",
+    "ar": "الخروج: المراد هنا خروج الناس من القبور",
+    "src": [
+     "B1",
+     "T6"
+    ]
+   }
+  ]
+ },
+ "12": {
+  "theme": {
+   "en": "Before the idolaters of Quraysh, other peoples denied their messengers: the people of Nuh, the people of the well, and Thamud.",
+   "ar": "قبل المشركين من قريش كذبت أقوام أخرى رسلها: قوم نوح، وأصحاب البئر، وثمود.",
+   "src": [
+    "N1",
+    "M1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains the order: after reminding them of the signs in the sky and the earth, Allah warns them of what befell earlier nations, so that they do not go on denying.",
+   "ar": "يوضح السعدي هذا الترتيب: فبعد أن ذكرهم الله بآيات السماء والأرض، خوفهم مما أصاب الأمم السابقة، لئلا يستمروا على التكذيب.",
+   "src": [
+    "S1"
+   ]
+  },
+  "action": {
+   "en": "Tell the story of Nuh in your own words to a child or a friend.",
+   "ar": "احك قصة نوح بأسلوبك لطفل أو صديق.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "denied, called untrue",
+    "ar": "كذبت: أنكرت الصدق ولم تقبله",
+    "src": [
+     "S2",
+     "N1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "the well",
+    "ar": "الرس: البئر",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "13": {
+  "theme": {
+   "en": "Ad, Pharaoh and the people of Lut denied as well. Ad denied Hud, and the people of Lut denied Lut.",
+   "ar": "وكذبت أيضا عاد وفرعون وقوم لوط. فقد كذبت عاد هودا، وكذب قوم لوط لوطا.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "and the brothers of, here the people of",
+    "ar": "وإخوان: جمع أخ، والمراد هنا القوم",
+    "src": [
+     "M1",
+     "K2"
+    ]
+   }
+  ]
+ },
+ "14": {
+  "theme": {
+   "en": "The people of the thicket, who were the people of Shuayb, and the people of Tubba, king of Yemen, denied too. All of these peoples denied the messengers, so the punishment they had been warned of became due.",
+   "ar": "وكذب أصحاب الأيكة، وهم قوم شعيب، وقوم تبع ملك اليمن. كل هؤلاء كذبوا الرسل، فوجب عليهم ما توعدهم الله به من العذاب.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Each people had one messenger, yet the verse says they denied the messengers. Ibn Kathir explains that whoever denies one messenger is as if they had denied them all.",
+   "ar": "جاء كل قوم رسول واحد، والآية تذكر تكذيبهم الرسل. ويوضح ابن كثير أن من كذب رسولا فكأنما كذب الرسل جميعا.",
+   "src": [
+    "K2"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir gives the example of {{ayah:26:105:0-3}}.",
+   "ar": "يمثل ابن كثير لذلك بقوله تعالى: {{ayah:26:105:0-3}}.",
+   "src": [
+    "K2"
+   ]
+  },
+  "reflection": {
+   "en": "What helps you learn from what happened to others before you?",
+   "ar": "ما الذي يعينك على أن تتعلم مما جرى لمن كانوا قبلك؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "Tubba, a title of kings of Yemen",
+    "ar": "تبع: لقب لملوك اليمن",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "became due",
+    "ar": "فحق: فوجب وثبت",
+    "src": [
+     "M1",
+     "B2"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "My warning of punishment",
+    "ar": "وعيد: وعيدي، أي تهديدي بالعذاب",
+    "src": [
+     "N1",
+     "K2"
+    ]
+   }
+  ]
+ },
+ "15": {
+  "theme": {
+   "en": "Was Allah unable to create people the first time, that He should be unable to raise them? He is able to do it, but those who deny the resurrection are confused and in doubt about being created anew.",
+   "ar": "هل عجز الله عن خلق الناس أول مرة حتى يعجز عن بعثهم؟ بل هو قادر على ذلك، لكن المكذبين بالبعث في حيرة وشك من أن يخلقوا مرة أخرى.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "They accepted that Allah created them the first time, yet denied the resurrection. Al-Sa'di says there is no room for confusion here, since repeating is easier than beginning.",
+   "ar": "كانوا يقرون بالخلق الأول وينكرون البعث. ويقول السعدي إنه لا محل للالتباس هنا، لأن الإعادة أهون من الابتداء.",
+   "src": [
+    "B2",
+    "S1"
+   ]
+  },
+  "similar": {
+   "en": "Al-Sa'di and Ibn Kathir recall {{ayah:30:27:0-8}}.",
+   "ar": "يستشهد السعدي وابن كثير بقوله تعالى: {{ayah:30:27:0-8}}.",
+   "src": [
+    "S2",
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "What once seemed impossible to you, until you saw it happen?",
+   "ar": "ما الذي كان يبدو لك مستحيلا حتى رأيته يحدث؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "were We then unable?",
+    "ar": "أفعيينا: أفعجزنا",
+    "src": [
+     "M1",
+     "B2"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "confusion, doubt",
+    "ar": "لبس: حيرة وشك",
+    "src": [
+     "N2",
+     "B3"
+    ]
+   }
+  ]
+ },
+ "16": {
+  "theme": {
+   "en": "Allah created the human being and knows what their soul says within them. He is closer to them than the jugular vein, a vein in the neck connected to the heart.",
+   "ar": "خلق الله الإنسان، ويعلم ما تحدثه به نفسه. وهو أقرب إليه من عرق الوريد الذي في عنقه، المتصل بالقلب.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "This nearness has been explained in more than one way: by Allah's knowledge of the person, by His power over them, or, as Ibn Kathir holds, as the nearness of the angels by Allah's decree.",
+   "ar": "فسر هذا القرب بأكثر من وجه: فقيل بعلم الله بالإنسان، وقيل بقدرته عليه، ويرى ابن كثير أن المراد قرب الملائكة منه بتقدير الله.",
+   "src": [
+    "B1",
+    "T8",
+    "K2",
+    "K3"
+   ]
+  },
+  "prayer": {
+   "en": "In sujud, tell Allah in simple words what is on your mind.",
+   "ar": "في سجودك، حدث الله بكلمات بسيطة عما يشغل بالك.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 5,
+    "en": "whispers, says inwardly",
+    "ar": "توسوس: تحدث به النفس في خفاء",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "closer, nearer",
+    "ar": "أقرب: أدنى",
+    "src": [
+     "S1",
+     "B1"
+    ]
+   },
+   {
+    "w": 13,
+    "en": "the jugular vein in the neck",
+    "ar": "الوريد: عرق في العنق",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "17": {
+  "theme": {
+   "en": "Two angels, one on the right and one on the left, receive all that a person does. The one on the right writes the good deeds and the one on the left the bad deeds.",
+   "ar": "ملكان، أحدهما عن اليمين والآخر عن الشمال، يتلقيان أعمال الإنسان كلها. فالذي عن اليمين يكتب الحسنات، والذي عن الشمال يكتب السيئات.",
+   "src": [
+    "B1",
+    "S1",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di draws a lesson: a person should keep these noble writers in mind, honour them, and beware of doing or saying what does not please Allah.",
+   "ar": "يستخلص السعدي أن على العبد أن يستحضر هؤلاء الملائكة الكرام الكاتبين، فيوقرهم ويحذر أن يفعل أو يقول ما لا يرضي الله.",
+   "src": [
+    "S1"
+   ]
+  },
+  "action": {
+   "en": "Do a small kindness that no person will ever hear about from you.",
+   "ar": "اصنع معروفا صغيرا لا يسمع به أحد من الناس منك.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "receives, takes",
+    "ar": "يتلقى: يأخذ ويستقبل",
+    "src": [
+     "B1",
+     "S1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "the two receivers, here two angels",
+    "ar": "المتلقيان: الآخذان، وهما ملكان",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "seated, or always present",
+    "ar": "قعيد: قاعد، وقيل ملازم لا يبرح",
+    "src": [
+     "B2",
+     "B3"
+    ]
+   }
+  ]
+ },
+ "18": {
+  "theme": {
+   "en": "Whatever a person says, there is an angel present who watches over the word and writes it.",
+   "ar": "ما يتكلم الإنسان بقول إلا وعنده ملك حاضر يرقب قوله ويكتبه.",
+   "src": [
+    "N1",
+    "M1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di says this covers both good and bad words. Scholars differ on whether the angel writes every kind of speech.",
+   "ar": "يذكر السعدي أن هذا يشمل الكلام خيره وشره. واختلف العلماء هل يكتب الملك كل شيء من الكلام.",
+   "src": [
+    "S1",
+    "K2"
+   ]
+  },
+  "similar": {
+   "en": "Both Ibn Kathir and al-Sa'di link it to {{ayah:82:10:0-2}} {{ayah:82:11:0-1}}.",
+   "ar": "يربطه ابن كثير والسعدي بقوله تعالى: {{ayah:82:10:0-2}} {{ayah:82:11:0-1}}.",
+   "src": [
+    "K1",
+    "S1"
+   ]
+  },
+  "action": {
+   "en": "Before you send your next message, reread it and keep only what is true and kind.",
+   "ar": "قبل أن ترسل رسالتك القادمة، أعد قراءتها ولا تبق فيها إلا الصادق اللطيف.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "utters, speaks",
+    "ar": "يلفظ: يتكلم به فيخرجه من فمه",
+    "src": [
+     "B1",
+     "N1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "a watcher, a guardian",
+    "ar": "رقيب: مراقب حافظ",
+    "src": [
+     "S1",
+     "B1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "present, ready",
+    "ar": "عتيد: حاضر معد",
+    "src": [
+     "S1",
+     "T3"
+    ]
+   }
+  ]
+ },
+ "19": {
+  "theme": {
+   "en": "The hardship of death comes with the truth from which there is no escape. This is what the human being used to run from.",
+   "ar": "تأتي شدة الموت بالحق الذي لا مهرب منه، وهو ما كان الإنسان يفر منه.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "\"The truth\" here has more than one explanation: the reality of death itself, or the truth about the hereafter, which then becomes clear to the person.",
+   "ar": "للحق هنا أكثر من تفسير: فقيل هو حقيقة الموت نفسه، وقيل هو حق الآخرة الذي يتبينه الإنسان حينئذ.",
+   "src": [
+    "B1",
+    "T1",
+    "T2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "the overwhelming hardship",
+    "ar": "سكرة: شدة تغلب على الفهم",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "you turn away, flee",
+    "ar": "تحيد: تميل وتهرب",
+    "src": [
+     "B3",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "20": {
+  "theme": {
+   "en": "The Horn will be blown for the raising of the dead. That is the Day of Resurrection, when what Allah warned the disbelievers and sinners of takes place.",
+   "ar": "ينفخ في الصور نفخة البعث. وذلك يوم القيامة الذي يقع فيه ما توعد الله به الكفار والعصاة.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di mentions both sides of this Day: the wrongdoers meet the punishment they were warned of, and the believers the reward they were promised.",
+   "ar": "يذكر السعدي في هذا اليوم جانبين: يلحق الظالمين ما أوعدهم الله من العقاب، والمؤمنين ما وعدهم من الثواب.",
+   "src": [
+    "S1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "the Horn",
+    "ar": "الصور: القرن الذي ينفخ فيه",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "the threat of punishment",
+    "ar": "الوعيد: التهديد بالعذاب",
+    "src": [
+     "B2",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "21": {
+  "theme": {
+   "en": "Every soul will come with an angel driving it to the place of gathering, and an angel bearing witness to the good and bad it did in the world.",
+   "ar": "تأتي كل نفس معها ملك يسوقها إلى المحشر، وملك يشهد عليها بما عملت في الدنيا من خير وشر.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir sees two angels as the apparent meaning of the verse. Other reports say the witness is the person's own self, or their hands and feet.",
+   "ar": "يرى ابن كثير أن كونهما ملكين هو الظاهر من الآية. وفي أقوال أخرى أن الشهيد هو الإنسان نفسه، أو يداه ورجلاه.",
+   "src": [
+    "K1",
+    "K2",
+    "B1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "a driver, one who leads along",
+    "ar": "سائق: من يسوق غيره إلى موضع",
+    "src": [
+     "N1",
+     "K1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "a witness",
+    "ar": "شهيد: من يشهد بما رأى وعلم",
+    "src": [
+     "N1",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "22": {
+  "theme": {
+   "en": "It will be said to the person: in the world you were heedless of this Day. Now the covering has been removed, and your sight today is strong and sharp.",
+   "ar": "يقال للإنسان: كنت في الدنيا في غفلة عن هذا اليوم، فأزيل عنك الغطاء، وبصرك اليوم قوي حاد.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "One view is that this is said to the disbeliever. Another is that it is said to everyone, good or wicked, because beside the hereafter this life is like a dream and the hereafter like waking.",
+   "ar": "قيل إن هذا يقال للكافر. وقيل إنه يقال لكل أحد من بر وفاجر، لأن الدنيا بالنسبة إلى الآخرة كالمنام، والآخرة كاليقظة.",
+   "src": [
+    "K1",
+    "K2"
+   ]
+  },
+  "reflection": {
+   "en": "On a crowded day, what brings you back to what matters most?",
+   "ar": "في يوم مزدحم، ما الذي يعيدك إلى أهم الأمور؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "heedlessness, inattention",
+    "ar": "غفلة: سهو وعدم انتباه",
+    "src": [
+     "M1",
+     "B2"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "your covering",
+    "ar": "غطاءك: ما كان يحجب عنك الرؤية",
+    "src": [
+     "N1",
+     "B2"
+    ]
+   },
+   {
+    "w": 11,
+    "en": "sharp, strong",
+    "ar": "حديد: حاد قوي",
+    "src": [
+     "M1",
+     "K4"
+    ]
+   }
+  ]
+ },
+ "23": {
+  "theme": {
+   "en": "The angel in charge of the person will say: here is the record of their deeds that I have, ready and present, with nothing missing and nothing added.",
+   "ar": "يقول الملك الموكل بالإنسان: هذا ما عندي من سجل عمله، معد حاضر، دون نقص ولا زيادة.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "action": {
+   "en": "When you next pass on someone's words, add nothing to them and leave out nothing important.",
+   "ar": "حين تنقل كلام شخص في المرة القادمة، لا تزد عليه، ولا تترك منه شيئا مهما.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "his companion, here his angel",
+    "ar": "قرينه: صاحبه الملازم له، والمراد هنا ملك",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "prepared, present",
+    "ar": "عتيد: معد حاضر",
+    "src": [
+     "N1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "24": {
+  "theme": {
+   "en": "Allah will say: throw into Hell everyone who is persistent in disbelief and stubbornly opposes the truth.",
+   "ar": "يقول الله: ألقيا في جهنم كل كثير الكفر معاند للحق.",
+   "src": [
+    "M1",
+    "N1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "The command is in the dual form. Ibn Kathir prefers that it addresses the two angels, the driver and the witness. Another explanation is that the Arabs sometimes address one person in this form.",
+   "ar": "جاء الأمر بصيغة المثنى. ويرجح ابن كثير أنه خطاب للملكين السائق والشهيد. وقيل إن العرب قد تخاطب الواحد بهذه الصيغة.",
+   "src": [
+    "K2",
+    "B1"
+   ]
+  },
+  "reflection": {
+   "en": "What makes it easier to accept a true word when it comes in the middle of a disagreement?",
+   "ar": "ما الذي يسهل عليك قبول كلمة الحق وسط الخلاف؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "throw, said to two",
+    "ar": "ألقيا: ارميا",
+    "src": [
+     "M1",
+     "K2"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "persistent in disbelief",
+    "ar": "كفار: كثير الكفر",
+    "src": [
+     "S1",
+     "K2"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "stubbornly opposing the truth",
+    "ar": "عنيد: معاند للحق",
+    "src": [
+     "M1",
+     "K2"
+    ]
+   }
+  ]
+ },
+ "25": {
+  "theme": {
+   "en": "The one to be thrown into Hell is also described: they withhold what is due from them, overstep Allah's limits, and doubt His promise and His warning.",
+   "ar": "ومن وصف من يلقى في جهنم أنه يمنع ما عليه من الحقوق، ويتجاوز حدود الله، ويشك في وعده ووعيده.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "What good is meant? Al-Tabari understands every right due from one's wealth to Allah or to people. Al-Sa'di widens it: the greatest good withheld is faith, and then the benefit of one's wealth and body.",
+   "ar": "ما الخير المقصود؟ يرى الطبري أنه كل حق وجب في المال لله أو للناس. ويوسعه السعدي: فأعظم الخير الممنوع الإيمان، ثم نفع المال والبدن.",
+   "src": [
+    "S1",
+    "T3"
+   ]
+  },
+  "action": {
+   "en": "Offer someone an hour of your help with work they find heavy.",
+   "ar": "قدم لشخص ساعة من وقتك تعينه فيها على عمل يثقل عليه.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "one who often withholds",
+    "ar": "مناع: كثير المنع",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "transgressing, overstepping",
+    "ar": "معتد: متجاوز للحد",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "doubting",
+    "ar": "مريب: شاك داخل في الريب",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "26": {
+  "theme": {
+   "en": "The one to be thrown into Hell worshipped another god alongside Allah. The two angels are told to throw them into the severe punishment of Hell.",
+   "ar": "من يلقى في جهنم هو الذي عبد مع الله معبودا آخر. ويؤمر الملكان بإلقائه في عذاب جهنم الشديد.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di describes what was worshipped besides Allah: it has no power to harm or benefit even itself, and no power over death, life or resurrection.",
+   "ar": "يصف السعدي ما عبد من دون الله: فهو لا يقدر أن يضر نفسه ولا أن ينفعها، وليس بيده موت ولا حياة ولا بعث.",
+   "src": [
+    "S1"
+   ]
+  },
+  "prayer": {
+   "en": "Ask Allah to keep your worship sincerely for Him alone.",
+   "ar": "اسأل الله أن يجعل عبادتك خالصة له وحده.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "made, here set up as a partner",
+    "ar": "جعل: صير، والمراد هنا اتخذ شريكا",
+    "src": [
+     "M1",
+     "E1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "a god, something worshipped",
+    "ar": "إلها: معبودا",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "severe",
+    "ar": "الشديد: القوي البالغ",
+    "src": [
+     "S1",
+     "M1"
+    ]
+   }
+  ]
+ }
+}

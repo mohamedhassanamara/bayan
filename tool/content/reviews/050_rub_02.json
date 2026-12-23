@@ -1,0 +1,464 @@
+{
+ "27.theme.11ff6cccebc3da9b": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "27.note.-2af3fcd0157b50ba": {
+  "verdict": "supported",
+  "id": "T12"
+ },
+ "27.reflection.-1d1c1f2509f141cf": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "27.similar.6134fd7d0b743905": {
+  "verdict": "partly",
+  "id": "K2",
+  "why": "The link to 14:22 is in K2, but the quoted word range is off by one (pause marks are attached to words, not counted). Range 13-23 drops the opening negation word, so Satan appears to say that he did have authority over them, the opposite of the verse, and it ends on a stray word of the next sentence. The right range is 12-22. EN: \"Ibn Kathir recalls what Satan will say: {{ayah:14:22:12-22}}.\" AR: \"يستشهد ابن كثير بما يقوله الشيطان: {{ayah:14:22:12-22}}.\""
+ },
+ "27.vocab1.39eb552a71631c13": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "27.vocab4.2a653773bb1ae126": {
+  "verdict": "supported",
+  "id": "T9"
+ },
+ "27.vocab8.-7b43fbd6470dc24a": {
+  "verdict": "supported",
+  "id": "T11"
+ },
+ "28.theme.00abe31590c58b6a": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "28.note.-6c4b37b8413ed0aa": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "28.reflection.051e0c805e4ca77f": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "28.vocab2.-15e21ea317315a9c": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "28.vocab5.-405e8cc50520a2a": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "28.vocab7.035a99fe63440092": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "29.theme.-22d0571570f48eba": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "29.note.-25f2940b71bcd079": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "29.action.-3ad44ccb4d8bfae8": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "29.vocab1.-31e854ea0591f664": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "29.vocab6.-690102035423dd1d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "29.vocab7.03502d6474168042": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "30.theme.-241cea67bc38336a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "30.note.-1d8214b3d7056f07": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "30.prayer.-148b995e9366bcc0": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "30.vocab4.-4aeb35fdbd83e7de": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "30.vocab8.35b6db47c517eb0f": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "31.theme.-d4c87ca34af9ca4": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "31.note.4cab403fab732786": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "31.reflection.-b341c13cadaadcf": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "31.vocab0.-67a6db221a290a39": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "31.vocab2.-35c6ec20696bac8e": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "32.theme.330cabdc95b8e78a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "32.note.-53e0907bb665e35f": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "32.action.2392d05e8bca2265": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "32.vocab4.-aa8595d5312b2c0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "32.vocab5.3fc8a7148a3fda26": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "33.theme.-577de72642910eb1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "33.note.6c25f5becbef8d59": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "33.prayer.-7ee071b5829665f": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "33.vocab1.-20aa3d2215dfa0b6": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "33.vocab3.54ab0a6611482249": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "33.vocab6.761cd824f7efcf40": {
+  "verdict": "supported",
+  "id": "B5"
+ },
+ "34.theme.7406850142ca4d5f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "34.note.7af3cfc2a8749261": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "34.action.-68a0fe6bdf0f8464": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "34.vocab1.-46e4272576564d80": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "34.vocab4.-116096d73b67279a": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "35.theme.-11ce4041545b94ea": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "35.note.33f9ec9be93c9449": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "35.prayer.3b85da0b6fa28adb": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "35.similar.-7f17bfc329f41e61": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "35.vocab2.-7959f7661d1908c9": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "35.vocab5.-79e799e3af6ff7cb": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "36.theme.12c5ae62357ac6ef": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "36.note.3f59ffdedc187c80": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "36.reflection.78c9eace75693f4a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "36.vocab4.-71a432f476300f86": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "36.vocab8.-78d0481198cb98a1": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "36.vocab9.5cfc89bd8bc1775b": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "36.vocab14.-5386290247d0a64a": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "37.theme.-7e24a08cb27c9994": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "37.note.6b37aadd2fc67618": {
+  "verdict": "supported",
+  "id": "B4"
+ },
+ "37.action.-f30e558fd6b4c04": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "37.vocab3.-248e7a6ac5e0edbe": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "37.vocab9.-d20ede9599f1635": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "37.vocab12.-18f058bc1780cd4b": {
+  "verdict": "supported",
+  "id": "B4"
+ },
+ "38.theme.520da46c96411857": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "38.note.-74a673468e6c755c": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "38.reflection.-2b6afa220cc455c1": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "38.similar.52d3210ed7cc3316": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "38.vocab10.03ea4c925054b7ee": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "38.vocab12.-4644ff72aeb7137c": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "39.theme.73f35ac43d47f373": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "39.prayer.-39c143e3b26a6390": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "39.vocab0.48700adaf6dd9f62": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "39.vocab4.-5ceb8b0ee9130913": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "39.vocab8.7d38c1cbcdd01603": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "40.theme.56fb7c4b97f0d9a6": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "40.note.753f2665f4ebb123": {
+  "verdict": "supported",
+  "id": "B6"
+ },
+ "40.action.-605b02c640cac20b": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "40.vocab1.512e1f476fa8fe99": {
+  "verdict": "supported",
+  "id": "T9"
+ },
+ "40.vocab3.-e03b217a72d0f83": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "40.vocab4.-3910368f03ba3d0e": {
+  "verdict": "supported",
+  "id": "T12"
+ },
+ "41.theme.-32ca8d2a06a4a499": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "41.note.-58fa815746b87d8c": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "41.vocab0.-411a469fae72b9c5": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "41.vocab3.-7e9462433bc86aed": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "42.theme.-df93cb02b8f5c65": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "42.note.4cfe96dab0305061": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "42.vocab2.1c7f335b5e32618b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "42.vocab6.34676190d29b6bad": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "43.theme.454e07bd965553e0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "43.note.1042a77ca6da58c3": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "43.reflection.5846d56eb6a5ec24": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "43.vocab2.-72babd9b9ef574c1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "43.vocab3.72af0074d1a26961": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "43.vocab5.4e782f5770a0428d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "44.theme.-6882f230b7106d04": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "44.note.3b821c30b8c5a071": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "44.reflection.-df983818fd41060": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "44.similar.-755688cdae73e6a5": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "44.vocab1.-a6761c4314faa40": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "44.vocab4.-5cdeaa49c8bf7b03": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "44.vocab6.-3ea7031b3fa2003b": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "44.vocab8.-2eac8654ae878439": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "45.theme.-79af47270efdab70": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "45.note.613c18b59e811422": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "45.action.-413c20cdf4a948f7": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "45.similar.24e65dca216fb319": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "45.vocab7.45ebce8aba9962d4": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "45.vocab8.0dd7b59e83efc65a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "45.vocab12.-6f09062b39975e7d": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "27.similar.-27b9037b663fd643": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "28.reflection.2da3ba5325cc3d97": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "41.theme.0ca394f4360fb821": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "M1 and N1 say to listen on the day the angel calls; the card makes the day itself the thing listened for (\"listen for the day\", \"يستمع ليوم\"), which changes the meaning and is unnatural Arabic. EN: \"The Prophet, peace be upon him, is told to listen on the day when the angel in charge of the Horn calls out from a near place.\" AR: \"يؤمر النبي صلى الله عليه وسلم بأن يستمع في اليوم الذي ينادي فيه الملك الموكل بالنفخ في الصور من مكان قريب.\""
+ },
+ "43.reflection.-5e466207a9076253": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "41.theme.090082eb56cc3e36": {
+  "verdict": "supported",
+  "id": "M1"
+ }
+}
