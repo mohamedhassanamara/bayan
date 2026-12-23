@@ -1,0 +1,523 @@
+{
+ "1": {
+  "theme": {
+   "en": "Everything in the heavens and the earth declares Allah free of all that does not befit Him. He is the Almighty whom no one overcomes, the Wise in His creation, law and decree.",
+   "ar": "كل المخلوقات في السماء والأرض تنزه الله عما لا يليق به، وهو العزيز الذي لا يغالبه أحد، الحكيم في خلقه وشرعه وقدره.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "The surah is also called Surat Bani an-Nadir, after a large Jewish tribe that lived beside Madinah in the time of the Prophet, peace be upon him.",
+   "ar": "تسمى هذه السورة أيضا سورة بني النضير، وهم طائفة كبيرة من اليهود كانوا بجانب المدينة زمن النبي صلى الله عليه وسلم.",
+   "src": [
+    "S3",
+    "K1"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir compares it with the verse: {{ayah:17:44:0-6}}.",
+   "ar": "يشبهها ابن كثير بقوله تعالى: {{ayah:17:44:0-6}}.",
+   "src": [
+    "K5"
+   ]
+  },
+  "reflection": {
+   "en": "How does it feel to praise Allah along with everything in the heavens and the earth?",
+   "ar": "بماذا تشعر وأنت تسبح الله مع كل ما في السماء والأرض؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Step outside, look at the sky for a minute, and say \"Subhan Allah\".",
+   "ar": "اخرج وانظر إلى السماء دقيقة، وقل: سبحان الله.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "declared Him free of every imperfection",
+    "ar": "سبح: نزه عن كل نقص",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "the Wise, who puts things in their place",
+    "ar": "الحكيم: الذي يضع الأمور في مواضعها",
+    "src": [
+     "N1",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "2": {
+  "theme": {
+   "en": "Allah brought the Jews of Banu an-Nadir, who had denied the Prophet, out of their homes. The believers did not expect it, and Banu an-Nadir trusted their fortresses. Then Allah's might reached them from where they never imagined, and He cast fear into their hearts.",
+   "ar": "أخرج الله يهود بني النضير، الذين جحدوا نبوة النبي صلى الله عليه وسلم، من مساكنهم. لم يكن المؤمنون يتوقعون ذلك، وكان بنو النضير يثقون بحصونهم، فأتاهم بأس الله من جهة لم تخطر لهم، وألقى الخوف في قلوبهم.",
+   "src": [
+    "N1",
+    "E6"
+   ]
+  },
+  "note": {
+   "en": "\"The first gathering\" is explained in more than one way. One is that it was their first removal from Arabia to al-Sham. A report from Ibn Abbas calls it the first gathering to al-Sham, where people will be gathered on the Day of Resurrection.",
+   "ar": "ذكر في معنى أول الحشر أكثر من قول. فقيل هو أول إخراج لهم من جزيرة العرب إلى الشام. وفي رواية عن ابن عباس أنه أول حشر إلى الشام، وإليها يحشر الناس يوم القيامة.",
+   "src": [
+    "N1",
+    "B3"
+   ]
+  },
+  "reflection": {
+   "en": "What gives you a sense of safety, and how does trust in Allah fit beside it?",
+   "ar": "ما الذي يشعرك بالأمان، وأين مكان الثقة بالله إلى جانبه؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 19,
+    "en": "their fortresses",
+    "ar": "حصونهم: قلاعهم المنيعة",
+    "src": [
+     "N1",
+     "S2"
+    ]
+   },
+   {
+    "w": 28,
+    "en": "and He cast",
+    "ar": "وقذف: وألقى",
+    "src": [
+     "N1"
+    ]
+   },
+   {
+    "w": 31,
+    "en": "intense fear",
+    "ar": "الرعب: الخوف الشديد",
+    "src": [
+     "S2",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "3": {
+  "theme": {
+   "en": "Had Allah not decreed that they leave their homes, He would have punished them in this world with killing and captivity. In the Hereafter the punishment of the Fire awaits them.",
+   "ar": "لولا أن الله قضى عليهم بالخروج من ديارهم لعذبهم في الدنيا بالقتل والسبي، وينتظرهم عذاب النار في الآخرة.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di points out that Allah lightened matters for them in this world. Al-Tabari explains that exile was made their punishment here instead of being killed.",
+   "ar": "يبين السعدي أن الله خفف عنهم في الدنيا. ويوضح الطبري أن الجلاء جعل عقوبتهم فيها بدلا من القتل.",
+   "src": [
+    "S1",
+    "T8"
+   ]
+  },
+  "prayer": {
+   "en": "Ask Allah to protect you, your family and all believers from the Fire.",
+   "ar": "اسأل الله أن يقيك ويقي أهلك والمؤمنين جميعا من النار.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "decreed",
+    "ar": "كتب: قضى",
+    "src": [
+     "T1",
+     "N1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "leaving one's homeland, exile",
+    "ar": "الجلاء: الخروج من الوطن",
+    "src": [
+     "B1",
+     "T1"
+    ]
+   }
+  ]
+ },
+ "4": {
+  "theme": {
+   "en": "This happened to them because they set themselves against Allah and His Messenger through their disbelief and broken treaties. Whoever takes Allah as an enemy will face His severe punishment.",
+   "ar": "أصابهم ذلك لأنهم عادوا الله ورسوله بكفرهم ونقضهم للعهود. ومن عادى الله ناله عقابه الشديد.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir adds that they denied what Allah had revealed to earlier messengers foretelling Muhammad, peace be upon him, although they knew it well.",
+   "ar": "ويضيف ابن كثير أنهم كذبوا بما أنزل الله على الرسل السابقين في البشارة بمحمد صلى الله عليه وسلم، وهم يعرفون ذلك حق المعرفة.",
+   "src": [
+    "K2"
+   ]
+  },
+  "prayer": {
+   "en": "Ask Allah to make obeying Him and His Messenger dear to your heart.",
+   "ar": "اسأل الله أن يحبب إلى قلبك طاعته وطاعة رسوله.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "they opposed, took as an enemy",
+    "ar": "شاقوا: عادوا وخالفوا",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 11,
+    "en": "punishment",
+    "ar": "العقاب: الجزاء على الذنب",
+    "src": [
+     "M1",
+     "E2"
+    ]
+   }
+  ]
+ },
+ "5": {
+  "theme": {
+   "en": "Whatever palm trees the believers cut down, or left standing on their trunks, was by Allah's permission. It was also to humble those who had left His obedience.",
+   "ar": "ما قطعه المؤمنون من النخل وما تركوه قائما على جذوعه كان بإذن الله، وليذل به الخارجين عن طاعته.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "In the siege of Banu an-Nadir, the Muslims differed: some said not to cut the palms, others said to cut them. The verse affirmed those who held back and cleared of sin those who cut.",
+   "ar": "في حصار بني النضير اختلف المسلمون، فقال بعضهم لا تقطعوا النخل، وقال آخرون بل نقطعه. فصدقت الآية من نهى عن القطع، ورفعت الإثم عمن قطع.",
+   "src": [
+    "B2",
+    "B5",
+    "B6"
+   ]
+  },
+  "reflection": {
+   "en": "When have two people you respect chosen differently, both with a sincere aim?",
+   "ar": "متى اختلف اختيار شخصين تحترمهما، وكان قصد كل منهما صادقا؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "a palm tree; scholars differ on whether it covers every kind",
+    "ar": "لينة: نخلة، واختلف هل تشمل كل أنواع النخل",
+    "src": [
+     "T8",
+     "T2"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "standing",
+    "ar": "قائمة: واقفة غير مقطوعة",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 11,
+    "en": "and to humble, disgrace",
+    "ar": "وليخزي: وليذل",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "6": {
+  "theme": {
+   "en": "You did not ride horses or camels to win what Allah returned to His Messenger from the wealth of Banu an-Nadir. Allah gives His messengers power over whomever He wills, and He is able to do all things.",
+   "ar": "ما رده الله على رسوله من أموال بني النضير لم تركبوا في طلبه خيلا ولا إبلا، ولكن الله يجعل لرسله سلطانا على من أراد، وهو قادر على كل شيء.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Wealth like this is called fay': what is rightfully taken from the disbelievers without fighting.",
+   "ar": "يسمى هذا المال فيئا، وهو ما أخذ من الكفار بحق من غير قتال.",
+   "src": [
+    "K1",
+    "N1"
+   ]
+  },
+  "reflection": {
+   "en": "What good has reached you without any effort of your own?",
+   "ar": "أي خير وصل إليك دون جهد منك؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "returned, gave back",
+    "ar": "أفاء: رد",
+    "src": [
+     "B1",
+     "T1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "you made gallop, rode in haste",
+    "ar": "أوجفتم: أسرعتم السير",
+    "src": [
+     "B2",
+     "M1"
+    ]
+   },
+   {
+    "w": 12,
+    "en": "camels for riding",
+    "ar": "ركاب: إبل تركب",
+    "src": [
+     "B2",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "7": {
+  "theme": {
+   "en": "Wealth gained from the towns without fighting is for Allah and His Messenger, his relatives, orphans, the needy and the stranded traveller, so that it does not circulate among the rich alone. Take what the Messenger gives you and leave what he forbids.",
+   "ar": "ما جاء من أموال أهل القرى من غير قتال فهو لله ولرسوله، ولقرابته واليتامى والمساكين والمسافر المنقطع، حتى لا يبقى المال متداولا بين الأغنياء وحدهم. وخذوا ما أعطاكم الرسول واتركوا ما نهاكم عنه.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Muyassar takes the instruction to cover both wealth and law, and sees in this verse a foundation for the duty of acting by the Sunnah.",
+   "ar": "يرى التفسير الميسر أن الأمر هنا يشمل المال والشرع، وأن الآية أصل في وجوب العمل بالسنة.",
+   "src": [
+    "N2",
+    "N4"
+   ]
+  },
+  "reflection": {
+   "en": "How could money reach more people who need it in your own community?",
+   "ar": "كيف يمكن أن يصل المال في مجتمعك إلى عدد أكبر من المحتاجين؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 15,
+    "en": "the road; with the word before it, a stranded traveller",
+    "ar": "السبيل: الطريق، ويراد بالتركيب المسافر المنقطع",
+    "src": [
+     "N1",
+     "M1"
+    ]
+   },
+   {
+    "w": 19,
+    "en": "passed around among a group",
+    "ar": "دولة: متداولا بين جماعة",
+    "src": [
+     "N1",
+     "M1"
+    ]
+   },
+   {
+    "w": 30,
+    "en": "then refrain",
+    "ar": "فانتهوا: فاتركوا",
+    "src": [
+     "N1",
+     "N2"
+    ]
+   }
+  ]
+ },
+ "8": {
+  "theme": {
+   "en": "A share goes to the poor emigrants who were forced from their homes and wealth. They sought Allah's bounty and pleasure, and they supported Him and His Messenger. They are the truthful.",
+   "ar": "ولهم نصيب من هذا المال، الفقراء المهاجرون الذين أجبروا على ترك بيوتهم وأموالهم، يطلبون فضل الله ورضاه، وينصرون الله ورسوله، وهم الصادقون.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "They are called truthful because their actions proved what they said.",
+   "ar": "وصفوا بالصدق لأن أفعالهم صدقت أقوالهم.",
+   "src": [
+    "K1",
+    "S1"
+   ]
+  },
+  "action": {
+   "en": "Support someone who has had to leave their home, with time, goods or money.",
+   "ar": "ساند شخصا اضطر إلى ترك بلده، بوقتك أو بمتاع أو بمال.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 7,
+    "en": "they seek",
+    "ar": "يبتغون: يطلبون",
+    "src": [
+     "N1",
+     "M1"
+    ]
+   },
+   {
+    "w": 11,
+    "en": "and pleasure",
+    "ar": "ورضوانا: ورضا",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 17,
+    "en": "the truthful",
+    "ar": "الصادقون: الذين صدقوا قولهم بفعلهم",
+    "src": [
+     "K1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "9": {
+  "theme": {
+   "en": "The Ansar, settled in Madinah and in faith before the emigrants came, love those who emigrate to them. They do not envy the emigrants for what they are given, and put them before themselves even when in need. Whoever is saved from his own greed is successful.",
+   "ar": "الأنصار الذين سكنوا المدينة وآمنوا قبل قدوم المهاجرين يحبون المهاجرين إليهم، ولا يحسدونهم على ما أعطوا، ويقدمونهم على أنفسهم ولو كانوا محتاجين. ومن سلم من حرص نفسه على المال فهو من الفائزين.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi tells that the wealth of Banu an-Nadir was divided among the emigrants and the Ansar were not given from it, and the Ansar were content with that. They had shared their homes and wealth with the emigrants.",
+   "ar": "يذكر البغوي أن أموال بني النضير قسمت بين المهاجرين ولم يعط منها الأنصار، فطابت أنفسهم بذلك، وكانوا قد قاسموا المهاجرين ديارهم وأموالهم.",
+   "src": [
+    "B3"
+   ]
+  },
+  "reflection": {
+   "en": "What makes it easier to be glad when someone else receives something good?",
+   "ar": "ما الذي يسهل عليك أن تفرح بخير ناله غيرك؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Give someone else the better choice today: the seat, the portion or the first turn.",
+   "ar": "قدم غيرك اليوم في شيء تحبه: مقعد أو طعام أو دور.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 17,
+    "en": "and they give preference to others",
+    "ar": "ويؤثرون: ويقدمون غيرهم",
+    "src": [
+     "M1",
+     "B3"
+    ]
+   },
+   {
+    "w": 23,
+    "en": "poverty, need",
+    "ar": "خصاصة: فقر وحاجة",
+    "src": [
+     "B3",
+     "M1"
+    ]
+   },
+   {
+    "w": 26,
+    "en": "greed, stinginess",
+    "ar": "شح: حرص وبخل",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "10": {
+  "theme": {
+   "en": "Those who come after them pray: our Lord, forgive us and our brothers who believed before us, and leave no grudge in our hearts towards any believer. You are kind and merciful.",
+   "ar": "والمؤمنون الذين يأتون بعدهم يدعون ربهم أن يغفر لهم ولإخوانهم السابقين إلى الإيمان، وألا يبقي في قلوبهم حقدا على أحد من المؤمنين، فهو الرؤوف الرحيم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di says the verse shows that praying like this is one of the rights believers have over each other. Al-Muyassar learns from it to speak well of those who came before and pray for them.",
+   "ar": "يقول السعدي إن الآية تدل على أن مثل هذا الدعاء من حقوق المؤمنين بعضهم لبعض. ويؤخذ منها في التفسير الميسر أن يذكر المسلم سلفه بخير ويدعو لهم.",
+   "src": [
+    "S1",
+    "S2",
+    "N2"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir links the three groups, the emigrants, the Ansar and those who follow them well, to this verse: {{ayah:9:100:0-7}}.",
+   "ar": "يربط ابن كثير الأصناف الثلاثة، المهاجرين والأنصار والتابعين لهم بإحسان، بهذه الآية: {{ayah:9:100:0-7}}.",
+   "src": [
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "How does praying for someone change what you feel towards them?",
+   "ar": "كيف يغير الدعاء لشخص ما تشعر به نحوه؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Name three believers who came before you and helped you, and make duaa for them.",
+   "ar": "اذكر ثلاثة سبقوك إلى الإيمان وانتفعت بهم، وادع لهم.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 10,
+    "en": "they went before us",
+    "ar": "سبقونا: تقدموا علينا",
+    "src": [
+     "N1",
+     "E1"
+    ]
+   },
+   {
+    "w": 16,
+    "en": "a grudge, resentment",
+    "ar": "غلا: حقدا",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 21,
+    "en": "most kind",
+    "ar": "رءوف: شديد الرحمة",
+    "src": [
+     "S3",
+     "M1"
+    ]
+   }
+  ]
+ }
+}
