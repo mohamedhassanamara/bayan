@@ -1,0 +1,1729 @@
+{
+ "21": {
+  "theme": {
+   "en": "Those who do not expect to meet Allah asked why angels were not sent down to them, or why they could not see their Lord, to confirm Muhammad. Great pride had filled them, and they went far beyond all bounds in disbelief and transgression.",
+   "ar": "طلب الذين لا يتوقعون لقاء الله أن تأتيهم ملائكة، أو أن يشاهدوا ربهم عيانا، ليخبرهم ذلك بصدق محمد. لقد عظم الكبر في نفوسهم وتجاوزوا الحد في كفرهم وطغيانهم.",
+   "src": [
+    "M1",
+    "M2",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi quotes al-Farra that \"hope\" here carries the meaning of fear, as some Arabs used it, so these are people who do not fear being raised.",
+   "ar": "ينقل البغوي عن الفراء أن الرجاء هنا بمعنى الخوف، وهي لغة لبعض العرب، فالمراد أنهم لا يخافون البعث.",
+   "src": [
+    "B1"
+   ]
+  },
+  "reflection": {
+   "en": "When you are asked to accept something, what kind of proof do you think is fair to ask for?",
+   "ar": "حين يطلب منك التصديق بأمر، ما نوع الدليل الذي ترى طلبه منصفا؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "they hope for, they expect",
+    "ar": "يرجون: يؤملون",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "meeting Us",
+    "ar": "لقاءنا: الملاقاة معنا",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   },
+   {
+    "w": 13,
+    "en": "they were arrogant",
+    "ar": "استكبروا: تكبروا وتعظموا",
+    "src": [
+     "B3",
+     "N2"
+    ]
+   },
+   {
+    "w": 17,
+    "en": "going far past the limit in insolence",
+    "ar": "عتوا: طغيانا ومجاوزة للحد",
+    "src": [
+     "B4",
+     "M2"
+    ]
+   }
+  ]
+ },
+ "22": {
+  "theme": {
+   "en": "On the day they do see the angels, there will be no good news for those guilty of disbelief. In one explanation, the angels tell them that good tidings are strictly forbidden to them.",
+   "ar": "وحين يشاهدون الملائكة فعلا لن يكون للمجرمين الكافرين خبر سار، وفي أحد الأقوال تقول لهم الملائكة إن البشارة محرمة عليهم تماما.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Others read the last words as spoken by the disbelievers, seeking protection from the angels when they see them, as Arabs used these words on facing something dreaded.",
+   "ar": "وقيل إن الكفار هم القائلون ذلك حين يرون الملائكة استعاذة منهم، وكانت العرب تقول هذه العبارة عند رؤية ما تكره.",
+   "src": [
+    "B6",
+    "B7",
+    "B8"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir contrasts this with the good news angels bring to believers: {{ayah:41:30:7-15}}.",
+   "ar": "يقابل ابن كثير ذلك بالبشرى التي تحملها الملائكة للمؤمنين: {{ayah:41:30:7-15}}.",
+   "src": [
+    "K2",
+    "K3"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "good news",
+    "ar": "بشرى: خبر سار",
+    "src": [
+     "M1",
+     "B3"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "for those guilty of wrongdoing, here the disbelievers",
+    "ar": "للمجرمين: لأصحاب الجرم، والمراد الكافرون",
+    "src": [
+     "S1",
+     "B3"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "something forbidden",
+    "ar": "حجرا: حراما",
+    "src": [
+     "T4",
+     "M1"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "strictly made unlawful",
+    "ar": "محجورا: محرما ممنوعا",
+    "src": [
+     "T4",
+     "B4"
+    ]
+   }
+  ]
+ },
+ "23": {
+  "theme": {
+   "en": "Allah turns to the good deeds the disbelievers did in the world and makes them void, like scattered dust that brings no benefit, because of their disbelief.",
+   "ar": "يعمد الله إلى ما عمله الكافرون في الدنيا من أعمال الخير فيجعله باطلا لا ينفعهم، كالغبار المتفرق، بسبب كفرهم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "The tafsirs explain that a deed is accepted only from one who believes in Allah, is sincere to Him and follows His Messenger.",
+   "ar": "يبين المفسرون أن العمل إنما يقبل ممن آمن بالله وأخلص له واتبع رسوله.",
+   "src": [
+    "N1",
+    "S1"
+   ]
+  },
+  "action": {
+   "en": "Before your next good deed, pause for a moment and make your intention sincerely for Allah.",
+   "ar": "قبل عملك الصالح القادم، توقف لحظة واجعل نيتك خالصة لله.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "they did",
+    "ar": "عملوا: فعلوا",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "fine dust; in one explanation, what is seen in a ray of sunlight",
+    "ar": "هباء: غبار دقيق، وفي أحد الأقوال ما يرى في ضوء الشمس",
+    "src": [
+     "B2",
+     "B3"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "scattered",
+    "ar": "منثورا: مفرقا",
+    "src": [
+     "B2",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "24": {
+  "theme": {
+   "en": "On that day the people of Paradise have a better place to settle in and a finer place of rest than these disbelievers.",
+   "ar": "وأهل الجنة في ذلك اليوم أفضل مكانا يقيمون فيه من الكافرين، وأحسن موضعا للراحة.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi quotes al-Azhari: the word for rest means relaxing at midday, even without sleep, and there is no sleep in Paradise.",
+   "ar": "ينقل البغوي عن الأزهري أن المقيل هو الاستراحة وسط النهار ولو بلا نوم، والجنة لا نوم فيها.",
+   "src": [
+    "B3"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "Paradise, the Garden",
+    "ar": "الجنة: دار النعيم",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "as a place to settle",
+    "ar": "مستقرا: موضع إقامة",
+    "src": [
+     "B1",
+     "T2"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "as a place of midday rest",
+    "ar": "مقيلا: موضع الراحة وسط النهار",
+    "src": [
+     "B3",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "25": {
+  "theme": {
+   "en": "Mention the day when the sky splits open, showing thin white clouds, and the angels are sent down in great numbers to the place of gathering.",
+   "ar": "واذكر يوم تنفطر السماء عن سحاب أبيض رقيق، وتنزل الملائكة إلى أرض المحشر بأعداد عظيمة.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi reports from Ibn Abbas that the people of each heaven come down in turn, each group more numerous than the one before.",
+   "ar": "يروي البغوي عن ابن عباس أن أهل كل سماء ينزلون تباعا، وكل جمع منهم أكثر ممن قبله.",
+   "src": [
+    "B2"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir reports that Mujahid linked this to: {{ayah:2:210:0-10}}.",
+   "ar": "ينقل ابن كثير عن مجاهد ربطها بقوله تعالى: {{ayah:2:210:0-10}}.",
+   "src": [
+    "K2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "it splits open",
+    "ar": "تشقق: تنفطر وتنفتح",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "with clouds, the sky parting to show them",
+    "ar": "بالغمام: بالسحاب، إذ تنشق السماء عنه",
+    "src": [
+     "B1",
+     "N1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "a sending down, in great numbers",
+    "ar": "تنزيلا: إنزالا كثيرا",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "26": {
+  "theme": {
+   "en": "On that day the true rule belongs to the Most Merciful alone. It will be a hard day for the disbelievers, though easy for the believers.",
+   "ar": "الملك الحق يوم القيامة للرحمن وحده، وهو يوم صعب على الكافرين، سهل على المؤمنين.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di and al-Tabari say that no one else will then hold any rule; al-Sa'di adds that kings and their subjects will stand the same.",
+   "ar": "يبين السعدي والطبري أنه لا يبقى يومئذ لأحد من الخلق ملك، ويضيف السعدي أن الملوك ورعاياهم يستوون.",
+   "src": [
+    "S3",
+    "T3"
+   ]
+  },
+  "reflection": {
+   "en": "How does knowing that worldly ranks end on that day shape the way you treat people of high and low standing?",
+   "ar": "كيف يؤثر علمك بزوال مراتب الدنيا في ذلك اليوم على معاملتك لأصحاب المنزلة العالية والبسيطة؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "the true, the real",
+    "ar": "الحق: الثابت الذي لا زيف فيه",
+    "src": [
+     "B1",
+     "M1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "for the Most Merciful, for Allah alone",
+    "ar": "للرحمن: لله الرحمن وحده",
+    "src": [
+     "N1",
+     "S3"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "difficult, severe",
+    "ar": "عسيرا: صعبا شديدا",
+    "src": [
+     "M1",
+     "B3"
+    ]
+   }
+  ]
+ },
+ "27": {
+  "theme": {
+   "en": "On that day the wrongdoer will bite his hands in bitter regret and say: if only I had followed the Messenger and taken a path with him to safety.",
+   "ar": "ويومئذ يعض الظالم يديه ندما وحسرة ويقول: يا ليتني اتبعت الرسول وسلكت معه طريق النجاة.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "It is reported that this is about Uqba ibn Abi Muayt, but Ibn Kathir says its meaning covers every wrongdoer.",
+   "ar": "ورد أنها في عقبة بن أبي معيط، ويقول ابن كثير إن معناها عام في كل ظالم.",
+   "src": [
+    "B1",
+    "K2"
+   ]
+  },
+  "prayer": {
+   "en": "In your duaa after the prayer, ask Allah to help you follow the Messenger, peace be upon him.",
+   "ar": "في دعائك بعد الصلاة، اسأل الله أن يعينك على اتباع الرسول صلى الله عليه وسلم.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "he bites",
+    "ar": "يعض: يضغط بأسنانه",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "the wrongdoer, here an idolater who denied the truth",
+    "ar": "الظالم: من ظلم نفسه، وهو هنا المشرك المكذب",
+    "src": [
+     "S1",
+     "T1"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "a way, a path",
+    "ar": "سبيلا: طريقا",
+    "src": [
+     "S1",
+     "T2"
+    ]
+   }
+  ]
+ },
+ "28": {
+  "theme": {
+   "en": "The wrongdoer will cry out in grief on that day: woe to me, if only I had not taken that disbeliever as a friend.",
+   "ar": "ويصيح الظالم يومئذ من شدة الأسف: يا ويلي، ليتني لم أتخذ ذلك الكافر صديقا.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir says \"so-and-so\" covers whoever turned a person away from guidance to the path of error, whether a named individual or someone else.",
+   "ar": "يقول ابن كثير إن فلانا هو كل من صرف صاحبه عن الهدى إلى الضلال، أيا كان.",
+   "src": [
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "Which of your friendships help you move toward what is good?",
+   "ar": "أي صداقاتك تعينك على الاقتراب من الخير؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Thank a friend who draws you toward good, or spend some time with them.",
+   "ar": "اشكر صديقا يعينك على الخير، أو اقض معه بعض الوقت.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "woe to me",
+    "ar": "يا ويلتى: كلمة تحسر على النفس",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "so-and-so, an unnamed person",
+    "ar": "فلانا: شخصا لا يصرح باسمه",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "a close friend",
+    "ar": "خليلا: صديقا مقربا",
+    "src": [
+     "S1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "29": {
+  "theme": {
+   "en": "The wrongdoer will say that his disbelieving friend led him away from the Quran after it had reached him. Satan always abandons people when trouble comes.",
+   "ar": "سيقول الظالم إن صديقه الكافر أضله عن القرآن بعد أن بلغه. والشيطان دائما يتخلى عن الإنسان حين تنزل به الشدة.",
+   "src": [
+    "M1",
+    "M2",
+    "N1",
+    "N3"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi says \"Satan\" here covers every rebellious one among humans and jinn, and whoever turns others from Allah's way.",
+   "ar": "يقول البغوي إن الشيطان كل متمرد من الإنس والجن، وكل من صد عن سبيل الله.",
+   "src": [
+    "B1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "he led me astray",
+    "ar": "أضلني: صرفني عن الطريق",
+    "src": [
+     "M1",
+     "N2"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "the Reminder, here the Quran",
+    "ar": "الذكر: ما يذكر به، وهو هنا القرآن",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "one who lets down and abandons",
+    "ar": "خذولا: كثير التخلي والترك",
+    "src": [
+     "M2",
+     "B2"
+    ]
+   }
+  ]
+ },
+ "30": {
+  "theme": {
+   "en": "The Messenger says in complaint: my Lord, my people have turned away from this Quran and abandoned it.",
+   "ar": "ويقول الرسول شاكيا: يا رب، إن قومي أعرضوا عن هذا القرآن وتركوه.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir counts among the ways of abandoning it: not believing it, not pondering it, not acting on it, and turning to other things in its place.",
+   "ar": "يعد ابن كثير من صور هجره ترك الإيمان به، وترك تدبره، وترك العمل به، والعدول عنه إلى غيره.",
+   "src": [
+    "K2"
+   ]
+  },
+  "reflection": {
+   "en": "Where in your life would you like the Quran to have a larger place?",
+   "ar": "في أي جانب من حياتك تود أن يكون للقرآن حضور أكبر؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "the Messenger",
+    "ar": "الرسول: المبعوث من الله",
+    "src": [
+     "M1",
+     "B3"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "my people",
+    "ar": "قومي: الذين أرسلت إليهم",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "abandoned, left aside; in another explanation, spoken of with evil words",
+    "ar": "مهجورا: متروكا، وقيل: مقولا فيه القول السيئ",
+    "src": [
+     "B1",
+     "B2",
+     "T2"
+    ]
+   }
+  ]
+ },
+ "31": {
+  "theme": {
+   "en": "Just as the Messenger met harm from his people, every prophet before him had an enemy from among the wrongdoers of his people. Allah is enough for the Messenger as a guide and a helper.",
+   "ar": "كما لقي الرسول الأذى من قومه، كان لكل نبي قبله عدو من مجرمي قومه. وكفى بالله هاديا لرسوله محمد وناصرا له.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di adds that when falsehood opposes truth, the truth only becomes clearer and its proofs more complete.",
+   "ar": "يضيف السعدي أن معارضة الباطل للحق تزيده وضوحا وكمال استدلال.",
+   "src": [
+    "S2"
+   ]
+  },
+  "prayer": {
+   "en": "As you recite the end of this verse, ask Allah to be your guide and your helper.",
+   "ar": "حين تقرأ ختام الآية، اسأل الله أن يكون هاديك ونصيرك.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "an enemy",
+    "ar": "عدوا: خصما يعاديه",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "as a guide",
+    "ar": "هاديا: مرشدا إلى الحق",
+    "src": [
+     "M1",
+     "T8"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "as a helper",
+    "ar": "ونصيرا: معينا على العدو",
+    "src": [
+     "M1",
+     "N2"
+    ]
+   }
+  ]
+ },
+ "32": {
+  "theme": {
+   "en": "Those who disbelieved asked why the Quran was not sent down to the Messenger all at once. Allah was sending it down in parts, one after another, to make the Messenger's heart firm.",
+   "ar": "قال الكافرون: لماذا لم ينزل القرآن على الرسول دفعة واحدة؟ وإنما كان الله ينزله مفرقا شيئا بعد شيء ليقوي به قلب الرسول.",
+   "src": [
+    "M1",
+    "M2",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi gives reasons for sending it in parts: the Prophet did not read or write, some rulings replace others, and some verses answer questions that were asked.",
+   "ar": "يذكر البغوي من حكم تفريقه أن النبي أمي لا يقرأ ولا يكتب، وأن فيه الناسخ والمنسوخ، ومنه ما هو جواب عن أسئلة.",
+   "src": [
+    "B2"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir compares it with: {{ayah:17:106:0-8}}.",
+   "ar": "ويقرنه ابن كثير بقوله تعالى: {{ayah:17:106:0-8}}.",
+   "src": [
+    "K2"
+   ]
+  },
+  "action": {
+   "en": "Return to a few verses you know and take time over them, one by one.",
+   "ar": "عد إلى آيات تحفظها وتمهل معها آية آية.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 7,
+    "en": "all together, at once",
+    "ar": "جملة: دفعة",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "so that We make firm",
+    "ar": "لنثبت: لنقوي",
+    "src": [
+     "M2",
+     "N2"
+    ]
+   },
+   {
+    "w": 12,
+    "en": "your heart",
+    "ar": "فؤادك: قلبك",
+    "src": [
+     "N2",
+     "B2"
+    ]
+   },
+   {
+    "w": 14,
+    "en": "a measured setting out: clear and unhurried, or part after part",
+    "ar": "ترتيلا: تبيينا في تمهل، وقيل تفريقا شيئا بعد شيء",
+    "src": [
+     "B3",
+     "B6",
+     "T11"
+    ]
+   }
+  ]
+ },
+ "33": {
+  "theme": {
+   "en": "Whatever argument the idolaters bring to the Messenger, Allah brings him the true answer to it, and an even clearer explanation.",
+   "ar": "كلما أتى المشركون الرسول بحجة أو شبهة، جاءه الله بالجواب الحق عليها وبأوضح بيان.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "It is reported from Ibn Abbas that their \"example\" is whatever they sought in order to find fault with the Quran and the Messenger, and Jibril came with its answer.",
+   "ar": "يروى عن ابن عباس أن المثل هو ما يلتمسون به عيب القرآن والرسول، فينزل جبريل بجوابه.",
+   "src": [
+    "K2"
+   ]
+  },
+  "prayer": {
+   "en": "Name one matter you are unsure about, and ask Allah in your sujud to show you the truth in it.",
+   "ar": "اختر أمرا يلتبس عليك، واسأل الله في سجودك أن يبين لك الحق فيه.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "an example, here an argument they raise",
+    "ar": "بمثل: بمثال، والمراد هنا حجة أو شبهة",
+    "src": [
+     "K1",
+     "N1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "the truth, here the true answer",
+    "ar": "بالحق: بالصواب، وهو هنا الجواب الصحيح",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "explanation, making clear",
+    "ar": "تفسيرا: بيانا",
+    "src": [
+     "B1",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "34": {
+  "theme": {
+   "en": "Those who will be dragged to Hell on their faces are in the worst place, and their path is the furthest from the truth.",
+   "ar": "الذين يسحبون على وجوههم إلى جهنم هم في أسوأ مكان وأبعد الناس طريقا عن الحق.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "they are driven and gathered",
+    "ar": "يحشرون: يساقون ويجمعون",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "their faces",
+    "ar": "وجوههم: الجزء الأمامي من رؤوسهم",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "further astray",
+    "ar": "وأضل: أكثر ضياعا",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "35": {
+  "theme": {
+   "en": "Allah gave Musa the Torah and made his brother Harun a messenger alongside him, to be his helper.",
+   "ar": "ولقد أعطى الله موسى التوراة، وجعل معه أخاه هارون رسولا يعينه.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir and al-Tabari say these accounts warn those who rejected Muhammad, peace be upon him, of what befell earlier nations that rejected their messengers.",
+   "ar": "يبين ابن كثير والطبري أن هذه القصص تحذر مكذبي محمد صلى الله عليه وسلم مما أصاب الأمم المكذبة قبلهم.",
+   "src": [
+    "K1",
+    "T1"
+   ]
+  },
+  "action": {
+   "en": "Help someone who has taken on a good task.",
+   "ar": "أعن من يقوم بعمل من أعمال الخير.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "the Scripture, here the Torah",
+    "ar": "الكتاب: الكتاب المنزل، وهو هنا التوراة",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "his brother",
+    "ar": "أخاه: أي أخا موسى",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "a helper",
+    "ar": "وزيرا: معينا",
+    "src": [
+     "B1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "36": {
+  "theme": {
+   "en": "Allah told Musa and Harun to go to Pharaoh and his people, who denied His signs. The two went and called those people to the oneness of Allah, but were rejected, so Allah utterly destroyed Pharaoh's people.",
+   "ar": "أمر الله موسى وهارون بالذهاب إلى فرعون وقومه الذين كذبوا بآياته، فذهبا ودعوا القوم إلى توحيد الله، فكذبهما القوم فأهلكهم الله إهلاكا شديدا.",
+   "src": [
+    "M1",
+    "M2",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Tabari points out that something is left unsaid here because the rest of the verse shows it: the two went, and the people denied them.",
+   "ar": "يبين الطبري أن في الكلام حذفا يدل عليه المذكور في الآية، وهو أنهما ذهبا فكذبهما القوم.",
+   "src": [
+    "T2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "go, both of you",
+    "ar": "اذهبا: أمر لهما بالمضي",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "they denied",
+    "ar": "كذبوا: لم يصدقوا",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "Our signs, Our proofs",
+    "ar": "بآياتنا: بأدلتنا",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "and We destroyed them",
+    "ar": "فدمرناهم: أهلكناهم",
+    "src": [
+     "M2",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "37": {
+  "theme": {
+   "en": "When the people of Nuh rejected him, and with him all messengers, they were drowned and made a lesson for people. A painful punishment is prepared for the wrongdoers.",
+   "ar": "ولما كذب قوم نوح رسولهم، ومن كذب رسولا فقد كذب الرسل جميعا، أغرقهم الله وجعلهم عبرة، وأعد للظالمين عذابا موجعا.",
+   "src": [
+    "M1",
+    "N1",
+    "N2",
+    "N3"
+   ]
+  },
+  "note": {
+   "en": "The verse says \"messengers\" although Nuh was the one sent to them, because whoever rejects one messenger has rejected them all.",
+   "ar": "جاء لفظ الرسل بالجمع مع أن نوحا هو المرسل إليهم، لأن من كذب رسولا واحدا فقد كذب جميع الرسل.",
+   "src": [
+    "B1",
+    "K2"
+   ]
+  },
+  "reflection": {
+   "en": "Which lesson from the past has helped you change your course?",
+   "ar": "أي عبرة من الماضي ساعدتك على تغيير طريقك؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 5,
+    "en": "We drowned them",
+    "ar": "أغرقناهم: أهلكناهم بالغرق",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "a lesson, a sign",
+    "ar": "آية: عبرة وعظة",
+    "src": [
+     "B2",
+     "T2"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "and We have prepared",
+    "ar": "وأعتدنا: وأعددنا",
+    "src": [
+     "M1",
+     "T3"
+    ]
+   },
+   {
+    "w": 12,
+    "en": "painful",
+    "ar": "أليما: موجعا",
+    "src": [
+     "M1",
+     "N3"
+    ]
+   }
+  ]
+ },
+ "38": {
+  "theme": {
+   "en": "Also destroyed were Ad, the people of Hud, and Thamud, the people of Salih, and the people of the Well, and many nations between them.",
+   "ar": "وأهلك الله عادا قوم هود، وثمود قوم صالح، وأصحاب البئر، وأمما كثيرة بين هؤلاء.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Who the people of the Well were is reported differently: some say they were from Thamud, and others place the well in al-Yamama or in Antioch.",
+   "ar": "اختلفت الروايات في أصحاب الرس: فقيل هم من ثمود، وقيل إن البئر باليمامة، وقيل بأنطاكية.",
+   "src": [
+    "B3",
+    "B4",
+    "B6",
+    "T5"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "and the companions, the people of",
+    "ar": "وأصحاب: أهل",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "the well; also said to be the trench, or a town",
+    "ar": "الرس: البئر، وقيل: الأخدود، وقيل: قرية",
+    "src": [
+     "B2",
+     "B7",
+     "T5"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "and nations, peoples",
+    "ar": "وقرونا: وأمما وأقواما",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "39": {
+  "theme": {
+   "en": "For each of these nations the proofs and lessons were made clear. When they still did not believe, each one was completely destroyed.",
+   "ar": "أوضح الله لكل أمة من هذه الأمم الحجج والعبر، فلما لم تؤمن أهلكها إهلاكا تاما.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi and al-Tabari say that none of these peoples was destroyed until they had been warned and left with no excuse.",
+   "ar": "يبين البغوي والطبري أن الله لم يهلك هؤلاء الأقوام إلا بعد الإنذار والإعذار إليهم.",
+   "src": [
+    "B1",
+    "T3"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "the examples, likenesses used as proof",
+    "ar": "الأمثال: الأشباه المضروبة للحجة",
+    "src": [
+     "B1",
+     "T3"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "We broke to pieces, destroyed",
+    "ar": "تبرنا: أهلكنا وفتتنا",
+    "src": [
+     "B3",
+     "M1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "a complete destruction",
+    "ar": "تتبيرا: إهلاكا شديدا",
+    "src": [
+     "M1",
+     "T8"
+    ]
+   }
+  ]
+ },
+ "40": {
+  "theme": {
+   "en": "The deniers of Makkah passed by the town of the people of Lut, on which stones rained down, yet took no lesson, because they did not expect to be raised and called to account.",
+   "ar": "مر مكذبو مكة بقرية قوم لوط التي نزلت عليها الحجارة فلم يعتبروا، لأنهم لا يتوقعون بعثا يحاسبون بعده.",
+   "src": [
+    "M1",
+    "M2",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "These towns lay on their way to al-Sham, and they passed them on their journeys, morning and night.",
+   "ar": "كانت هذه القرى على طريقهم إلى الشام، وكانوا يمرون بها في أسفارهم صباحا وليلا.",
+   "src": [
+    "B1",
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "What do you pass by often that could teach you something if you stopped to think?",
+   "ar": "ما الذي تمر به كثيرا وقد يعلمك شيئا لو توقفت وتأملت؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "the town, here that of the people of Lut",
+    "ar": "القرية: البلدة، وهي هنا بلدة قوم لوط",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "it was rained upon, here with stones",
+    "ar": "أمطرت: أنزل عليها المطر، وهو هنا الحجارة",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "evil, harm",
+    "ar": "السوء: الشر والأذى",
+    "src": [
+     "T1",
+     "K1"
+    ]
+   },
+   {
+    "w": 14,
+    "en": "they expect, they hope for",
+    "ar": "يرجون: يتوقعون",
+    "src": [
+     "M2",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "41": {
+  "theme": {
+   "en": "When the deniers see the Messenger, they do nothing but mock him, saying: is this the one Allah has sent to us as a messenger?",
+   "ar": "إذا رأى المكذبون الرسول لم يفعلوا إلا أن يسخروا منه قائلين: أهذا الذي بعثه الله إلينا رسولا؟",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di answers that anyone who reflects on the life of Muhammad, peace be upon him, finds him foremost in reason, knowledge and good character.",
+   "ar": "يجيب السعدي بأن من تدبر أحوال محمد صلى الله عليه وسلم وجده مقدما في العقل والعلم ومكارم الأخلاق.",
+   "src": [
+    "S3"
+   ]
+  },
+  "action": {
+   "en": "Learn about one quality of the Prophet's character and practise it with someone.",
+   "ar": "تعرف على خلق من أخلاق النبي وطبقه مع أحد الناس.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "they saw you",
+    "ar": "رأوك: شاهدوك",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "a thing to mock",
+    "ar": "هزوا: سخرية",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "He sent",
+    "ar": "بعث: أرسل",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "as a messenger",
+    "ar": "رسولا: مبعوثا",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "42": {
+  "theme": {
+   "en": "The idolaters said that the Messenger had nearly led them away from their gods, had they not held firmly to them. When they see the punishment, they will know who was further from the right path.",
+   "ar": "قال المشركون إن الرسول كاد يصرفهم عن آلهتهم لولا ثباتهم على عبادتها، وسيعلمون حين يرون العذاب من كان أبعد عن طريق الحق.",
+   "src": [
+    "M1",
+    "N1",
+    "T1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di says they claimed that the oneness of Allah was error and that their idolatry was guidance, so they urged one another to hold to it patiently.",
+   "ar": "يقول السعدي إنهم زعموا أن التوحيد ضلال وأن ما هم عليه من الشرك هدى، فتواصوا بالصبر عليه.",
+   "src": [
+    "S2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "he would have led us astray",
+    "ar": "ليضلنا: ليصرفنا عن الطريق",
+    "src": [
+     "M1",
+     "B2"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "our gods",
+    "ar": "آلهتنا: معبوداتنا",
+    "src": [
+     "M1",
+     "N2"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "we held firm",
+    "ar": "صبرنا: ثبتنا",
+    "src": [
+     "M1",
+     "T7"
+    ]
+   },
+   {
+    "w": 15,
+    "en": "further astray",
+    "ar": "أضل: أكثر ضياعا",
+    "src": [
+     "M1",
+     "M2"
+    ]
+   }
+  ]
+ },
+ "43": {
+  "theme": {
+   "en": "The Messenger is asked: have you seen the one who takes his own desire as his god and obeys it? The Messenger is not a guardian over such a person, to bring him back to faith.",
+   "ar": "يسأل الله رسوله: أرأيت من جعل هواه إلها له فأطاعه؟ وليس الرسول وكيلا على مثل هذا حتى يرده إلى الإيمان.",
+   "src": [
+    "M1",
+    "N1",
+    "B3",
+    "B4"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi and al-Tabari describe how an idolater would worship a stone, then drop it for a finer one when he saw it.",
+   "ar": "يذكر البغوي والطبري أن الرجل من المشركين كان يعبد حجرا، فإذا رأى أحسن منه تركه وعبد الآخر.",
+   "src": [
+    "B1",
+    "T1"
+   ]
+  },
+  "reflection": {
+   "en": "When a wish pulls strongly at you, how do you check it before following it?",
+   "ar": "حين تشدك رغبة قوية، كيف تزنها قبل أن تتبعها؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "his god",
+    "ar": "إلهه: معبوده",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "his own desire",
+    "ar": "هواه: ما تشتهيه نفسه",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "a guardian",
+    "ar": "وكيلا: حافظا",
+    "src": [
+     "M1",
+     "B3"
+    ]
+   }
+  ]
+ },
+ "44": {
+  "theme": {
+   "en": "Most of the idolaters the Messenger calls do not truly listen or understand. They are only like cattle, gaining nothing from what they hear. Indeed, they are even further from the path.",
+   "ar": "أكثر المشركين الذين يدعوهم الرسول لا يسمعون سماع قبول ولا يفهمون. إنما هم كالبهائم لا ينتفعون بما يسمعون، بل هم أضل منها طريقا.",
+   "src": [
+    "M1",
+    "M2",
+    "N2",
+    "T1"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi and al-Tabari explain why they are worse: animals find their pasture and obey those who look after them, while these did not obey their Lord.",
+   "ar": "يبين البغوي والطبري وجه ذلك: فالبهائم تهتدي إلى مرعاها وتنقاد لأصحابها، وهؤلاء لا يطيعون ربهم.",
+   "src": [
+    "B1",
+    "T2"
+   ]
+  },
+  "prayer": {
+   "en": "Before you begin to recite, ask Allah to help you listen to His words and understand them.",
+   "ar": "قبل أن تبدأ التلاوة، اسأل الله أن يعينك على سماع كلامه وفهمه.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "they listen",
+    "ar": "يسمعون: يصغون سماع قبول",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "they understand",
+    "ar": "يعقلون: يفهمون",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "like grazing animals",
+    "ar": "كالأنعام: مثل البهائم",
+    "src": [
+     "M2",
+     "N2"
+    ]
+   },
+   {
+    "w": 13,
+    "en": "further astray",
+    "ar": "أضل: أبعد عن الهدى",
+    "src": [
+     "M2",
+     "N2"
+    ]
+   }
+  ]
+ },
+ "45": {
+  "theme": {
+   "en": "Have you not seen how your Lord stretched out the shade? Had He willed, He could have kept it still. Then He made the sun a sign by which it is known.",
+   "ar": "ألم تر كيف بسط ربك الظل على الأرض؟ ولو أراد لأبقاه ثابتا لا يتحرك، ثم جعل الشمس علامة يعرف بها.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi and Ibn Kathir explain that without the sun the shade would not be recognised, for things are known by their opposites.",
+   "ar": "يبين البغوي وابن كثير أنه لولا الشمس لما عرف الظل، فالأشياء تعرف بأضدادها.",
+   "src": [
+    "B4",
+    "K4"
+   ]
+  },
+  "action": {
+   "en": "Notice a shadow at two different times of the day and remember the One who moves it.",
+   "ar": "لاحظ ظلا في وقتين مختلفين من النهار، وتذكر من يحركه.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 5,
+    "en": "He spread out, extended",
+    "ar": "مد: بسط",
+    "src": [
+     "M1",
+     "N2"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "the shade",
+    "ar": "الظل: ما لا شمس فيه",
+    "src": [
+     "T2",
+     "B1"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "still, not moving",
+    "ar": "ساكنا: ثابتا",
+    "src": [
+     "M1",
+     "N2"
+    ]
+   },
+   {
+    "w": 15,
+    "en": "a sign by which something is known",
+    "ar": "دليلا: علامة يستدل بها",
+    "src": [
+     "S1",
+     "N2"
+    ]
+   }
+  ]
+ },
+ "46": {
+  "theme": {
+   "en": "Then He draws the shade back gradually, little by little, as the sun climbs higher.",
+   "ar": "ثم يقلص الله الظل قليلا قليلا كلما ارتفعت الشمس.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "The word describing this drawing back is explained in different ways: as quick, or as hidden and hard to notice.",
+   "ar": "اختلف في وصف هذا القبض: فقيل سريع، وقيل خفي لا يكاد يلاحظ.",
+   "src": [
+    "K3",
+    "K4",
+    "T12"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "We drew it in",
+    "ar": "قبضناه: قلصناه",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "easy; one explanation here is little by little",
+    "ar": "يسيرا: سهلا هينا، ومما قيل هنا: قليلا قليلا",
+    "src": [
+     "K2",
+     "K6",
+     "T15"
+    ]
+   }
+  ]
+ },
+ "47": {
+  "theme": {
+   "en": "Allah made the night like a garment that covers you, sleep a rest for you, and the day a time to get up and go about your work.",
+   "ar": "وقد جعل الله لكم الليل ساترا كاللباس، والنوم راحة، والنهار وقتا تنطلقون فيه إلى أعمالكم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir explains that limbs tire from moving about by day in search of a living, and in sleep both body and spirit find rest.",
+   "ar": "يبين ابن كثير أن الأعضاء تتعب من السعي نهارا في طلب المعاش، فيجد البدن والروح راحتهما في النوم.",
+   "src": [
+    "K2"
+   ]
+  },
+  "action": {
+   "en": "Give yourself proper rest tonight, and thank Allah for the gift of sleep.",
+   "ar": "امنح نفسك الليلة راحة كافية، واشكر الله على نعمة النوم.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 5,
+    "en": "a covering, like a garment",
+    "ar": "لباسا: سترا",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "a rest that halts movement",
+    "ar": "سباتا: راحة تقطع الحركة",
+    "src": [
+     "B1",
+     "K2"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "a time of rising and spreading out",
+    "ar": "نشورا: وقت يقظة وانتشار",
+    "src": [
+     "B2",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "48": {
+  "theme": {
+   "en": "He sends the winds to bring good news of rain, a mercy from Him, and He sends down pure water from the sky.",
+   "ar": "وهو سبحانه يرسل الرياح تبشر بالمطر رحمة منه، وينزل من السماء ماء طاهرا.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir describes different kinds of wind: some raise the clouds, some carry or drive them, and some go ahead of them as good news.",
+   "ar": "يذكر ابن كثير أن الرياح أنواع: منها ما يثير السحاب، ومنها ما يحمله أو يسوقه، ومنها ما يتقدمه مبشرا.",
+   "src": [
+    "K1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "bringing good news",
+    "ar": "بشرا: مبشرة",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "His mercy, here the rain",
+    "ar": "رحمته: رحمة الله بعباده، والمراد هنا المطر",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 12,
+    "en": "pure and purifying",
+    "ar": "طهورا: طاهرا يتطهر به",
+    "src": [
+     "B1",
+     "K1"
+    ]
+   }
+  ]
+ },
+ "49": {
+  "theme": {
+   "en": "With the water He sends down, Allah brings a dead land to life and gives drink to many of the animals and people He has created.",
+   "ar": "يحيي الله بالماء الذي ينزله أرضا لا نبات فيها، ويسقي منه كثيرا مما خلق من الأنعام والبشر.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir pictures a land that had long waited for rain, lifeless and bare, then coming alive and dressed in flowers of many colours.",
+   "ar": "يصور ابن كثير أرضا طال انتظارها للغيث وهي هامدة، فلما جاءها المطر عاشت واكتست بأزهار متنوعة الألوان.",
+   "src": [
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "Where have you seen something that seemed lifeless come back to life?",
+   "ar": "أين رأيت شيئا بدا بلا حياة ثم عادت إليه الحياة؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "a land, a place",
+    "ar": "بلدة: أرضا",
+    "src": [
+     "K1",
+     "N1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "dead, with nothing growing",
+    "ar": "ميتا: قاحلا لا ينبت",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "human beings, people",
+    "ar": "وأناسي: بشرا",
+    "src": [
+     "B1",
+     "T5"
+    ]
+   }
+  ]
+ },
+ "50": {
+  "theme": {
+   "en": "Allah has spread it among them so that they reflect, yet most people insisted on denial and ingratitude. It is explained as the rain, or as the proofs in the Quran.",
+   "ar": "وقد صرفه الله بين الناس ليتذكروا، فأبى أكثرهم إلا الجحود. وفسر ذلك بالمطر، وقيل بالحجج في القرآن.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi and Ibn Kathir explain that Allah directs the rain, sending it to one land at one time and to another at another; Ibn Kathir adds that there is wisdom in this.",
+   "ar": "يبين البغوي وابن كثير أن الله يصرف المطر، فينزله مرة ببلد ومرة ببلد آخر، ويضيف ابن كثير أن له في ذلك حكمة.",
+   "src": [
+    "B1",
+    "K1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "We distributed it, or set it out in varied ways",
+    "ar": "صرفناه: وزعناه أو نوعنا بيانه",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "so that they reflect and remember",
+    "ar": "ليذكروا: ليتذكروا ويتفكروا",
+    "src": [
+     "B5",
+     "T1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "but they refused",
+    "ar": "فأبى: امتنع",
+    "src": [
+     "M1",
+     "B5"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "denial, ingratitude",
+    "ar": "كفورا: جحودا",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   }
+  ]
+ },
+ "51": {
+  "theme": {
+   "en": "Had Allah willed, He could have sent a warner to every town. Instead He sent Muhammad, peace be upon him, to all people.",
+   "ar": "ولو أراد الله لأرسل إلى كل بلد رسولا ينذر أهله، لكنه أرسل محمدا صلى الله عليه وسلم إلى الناس جميعا.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi and al-Tabari say he was given the whole weight of warning, so that by patience he would reach the honour prepared for him.",
+   "ar": "يقول البغوي والطبري إن الله حمله عبء إنذار الجميع، ليستحق بصبره ما أعد له من الكرامة.",
+   "src": [
+    "B1",
+    "T1"
+   ]
+  },
+  "prayer": {
+   "en": "As you recite this, ask Allah to bless the Messenger who was sent to all people.",
+   "ar": "حين تقرأ هذه الآية، اسأل الله أن يصلي على الرسول الذي أرسل إلى الناس كافة.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "We would have sent",
+    "ar": "لبعثنا: لأرسلنا",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "a town",
+    "ar": "قرية: بلدة",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "a warner",
+    "ar": "نذيرا: رسولا ينذر",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "52": {
+  "theme": {
+   "en": "The Messenger is told not to give in to the disbelievers, but to strive greatly against them with the Quran, patiently bearing hardship as he calls them to Allah.",
+   "ar": "أمر الله رسوله ألا يساير الكافرين، وأن يجاهدهم بالقرآن جهادا عظيما، صابرا على المشقة في دعوتهم إلى الله.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di adds that the Messenger should not despair of the disbelievers' guidance, whatever rejection he sees, and should not stop conveying the message to them.",
+   "ar": "ويضيف السعدي أن على الرسول ألا ييأس من هداية الكافرين مهما رأى من تكذيبهم، وألا يترك تبليغهم الرسالة.",
+   "src": [
+    "S1"
+   ]
+  },
+  "action": {
+   "en": "Keep someone you hope will find guidance in your duaa, and stay kind to them.",
+   "ar": "خص بدعائك شخصا ترجو له الهداية، وداوم على الإحسان إليه.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "you obey, you give in to",
+    "ar": "تطع: توافق وتنقاد",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "and strive against them",
+    "ar": "وجاهدهم: ابذل جهدك في مقاومتهم",
+    "src": [
+     "M1",
+     "B2"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "with it, the Quran",
+    "ar": "به: بالقرآن",
+    "src": [
+     "K1",
+     "B2"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "great, strenuous",
+    "ar": "كبيرا: عظيما شديدا",
+    "src": [
+     "M1",
+     "B2"
+    ]
+   }
+  ]
+ }
+}

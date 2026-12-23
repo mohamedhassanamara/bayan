@@ -1,0 +1,1140 @@
+{
+ "1": {
+  "theme": {
+   "en": "Blessed is Allah, whose good is great and abundant. He sent down the Quran, which separates truth from falsehood, to His servant Muhammad, peace be upon him, so that he, or in another view the Quran, would warn humans and jinn.",
+   "ar": "تعاظم الله وكثر خيره، وهو الذي أنزل القرآن فارقا بين الحق والباطل على عبده محمد صلى الله عليه وسلم، ليكون محمد منذرا للإنس والجن، وقيل: المنذر هو القرآن.",
+   "src": [
+    "M1",
+    "N1",
+    "B6",
+    "B7",
+    "B8"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir explains that the verb for sending down here points to repeated sending: the Quran came in parts, verses and rulings one after another, while earlier scriptures used to come all at once.",
+   "ar": "يبين ابن كثير أن صيغة التنزيل هنا تدل على التكرار، فالقرآن نزل مفرقا، آيات بعد آيات وأحكاما بعد أحكام، أما الكتب المتقدمة فكانت تنزل جملة واحدة.",
+   "src": [
+    "K6",
+    "K7"
+   ]
+  },
+  "reflection": {
+   "en": "Where has the Quran helped you tell what is true from what is false?",
+   "ar": "في أي أمر ساعدك القرآن على التمييز بين الحق والباطل؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "blessed, great and abundant in good is He",
+    "ar": "تبارك: تعاظم وكثر خيره",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "the criterion that separates truth from falsehood",
+    "ar": "الفرقان: ما يفرق بين الحق والباطل",
+    "src": [
+     "N1",
+     "K7"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "a warner who makes people fear punishment",
+    "ar": "نذيرا: منذرا يخوف من العذاب",
+    "src": [
+     "M1",
+     "T7"
+    ]
+   }
+  ]
+ },
+ "2": {
+  "theme": {
+   "en": "The rule of the heavens and the earth is His alone. He has taken no child and has no partner in His rule. He created all things and gave each its fitting measure by His knowledge and wisdom.",
+   "ar": "له وحده ملك السماوات والأرض، لم يتخذ ولدا ولا شريك له في ملكه، وقد خلق جميع الأشياء وقدرها على ما يناسبها بعلمه وحكمته.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi says Allah shaped and readied each created thing for what suits it, with no flaw or unevenness. It is also said that He set for everything a measure of lifespan and provision.",
+   "ar": "يقول البغوي إن الله خلق كل مخلوق على هيئة تصلح له، بلا خلل ولا تفاوت. وقيل أيضا: جعل الله لكل شيء مقدارا من الأجل والرزق.",
+   "src": [
+    "B1"
+   ]
+  },
+  "reflection": {
+   "en": "Which living thing around you shows how well a creature can be fitted to its life?",
+   "ar": "أي كائن حي حولك يظهر لك كيف يهيأ المخلوق لما يصلح لحياته؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "rule, sovereign authority",
+    "ar": "ملك: السلطان ونفاذ الأمر",
+    "src": [
+     "M1",
+     "T4"
+    ]
+   },
+   {
+    "w": 11,
+    "en": "a partner who shares with another",
+    "ar": "شريك: من يشارك غيره في أمر",
+    "src": [
+     "N1",
+     "S1"
+    ]
+   },
+   {
+    "w": 17,
+    "en": "and He measured it to suit its purpose",
+    "ar": "فقدره: سواه على ما يناسبه",
+    "src": [
+     "N1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "3": {
+  "theme": {
+   "en": "Yet the idolaters took gods besides Allah that create nothing and are themselves created. These cannot keep harm from themselves or bring themselves benefit, and they have no power to give death or life or to raise the dead.",
+   "ar": "ومع ذلك اتخذ المشركون آلهة غير الله لا تخلق شيئا وهي مخلوقة، ولا تدفع عن نفسها ضرا ولا تجلب لها نفعا، ولا تقدر على إماتة ولا إحياء ولا بعث للموتى.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir draws the point out: if these idols cannot harm or benefit even themselves, how could they do so for those who worship them?",
+   "ar": "ويوضح ابن كثير المعنى: إذا كانت هذه الأصنام لا تملك لنفسها ضرا ولا نفعا، فكيف تملك ذلك لمن يعبدها؟",
+   "src": [
+    "K1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "gods, things that are worshipped",
+    "ar": "آلهة: معبودات",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 12,
+    "en": "harm",
+    "ar": "ضرا: أذى يطلب المرء دفعه",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 14,
+    "en": "benefit, good",
+    "ar": "نفعا: خيرا يطلب المرء جلبه",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 21,
+    "en": "rising again after death",
+    "ar": "نشورا: بعثا بعد الموت",
+    "src": [
+     "S3",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "4": {
+  "theme": {
+   "en": "The disbelievers claimed that the Quran was only a lie that Muhammad had invented with the help of other people. The verse answers that by saying this they themselves brought a terrible wrong and a falsehood.",
+   "ar": "زعم الكافرون أن القرآن ليس إلا كذبا اختلقه محمد وأعانه عليه قوم غيره، فرد الله بأنهم بهذا القول أتوا ظلما فظيعا وباطلا.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di says those who made this claim knew the Messenger's truthfulness and honesty better than anyone, and knew that neither he nor any other creature could produce such a Quran.",
+   "ar": "يقول السعدي إن قائلي هذا كانوا أعلم الناس بصدق الرسول وأمانته، ويعلمون أنه لا يقدر هو ولا غيره من الخلق على الإتيان بقرآن كهذا.",
+   "src": [
+    "S2"
+   ]
+  },
+  "action": {
+   "en": "Before you pass on a claim about someone, check what you actually know about it.",
+   "ar": "قبل أن تنقل كلاما عن أحد، تحقق مما تعرفه عنه حقا.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 6,
+    "en": "a lie",
+    "ar": "إفك: كذب",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "he invented it",
+    "ar": "افتراه: اختلقه",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 14,
+    "en": "a wrong, here calling Allah's speech an invented lie",
+    "ar": "ظلما: تعديا، والمراد هنا نسبة كلام الله إلى أنه إفك مفترى",
+    "src": [
+     "T8"
+    ]
+   },
+   {
+    "w": 15,
+    "en": "falsehood, a false statement",
+    "ar": "وزورا: قولا باطلا",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "5": {
+  "theme": {
+   "en": "They also said the Quran was nothing but the written tales of earlier peoples, which Muhammad had had copied, and that these were read out to him in the morning and in the evening.",
+   "ar": "وقالوا أيضا إن القرآن أحاديث السابقين المكتوبة، طلب محمد نسخها، فهي تلقى عليه قراءة في الصباح والمساء.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "It is reported that al-Nadr ibn al-Harith was the one who said this. He used to tell stories of Persian kings and claim that his talk was better.",
+   "ar": "ورد أن النضر بن الحارث هو قائل هذا، وكان يحدث الناس عن ملوك فارس ويزعم أن حديثه أحسن.",
+   "src": [
+    "T1",
+    "T3",
+    "T4",
+    "B1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "tales written down in books",
+    "ar": "أساطير: قصص مسطرة في الكتب",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "he had it copied for himself",
+    "ar": "اكتتبها: طلب أن تنسخ له",
+    "src": [
+     "B1",
+     "K2"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "early morning",
+    "ar": "بكرة: أول النهار",
+    "src": [
+     "B1",
+     "N1"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "evening, the end of the day",
+    "ar": "وأصيلا: آخر النهار",
+    "src": [
+     "B1",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "6": {
+  "theme": {
+   "en": "The Prophet is told to answer that the Quran was sent down by Allah, who knows everything in the heavens and the earth. He is Forgiving to those who repent and Merciful to them.",
+   "ar": "أمر الله النبي أن يجيبهم بأن القرآن أنزله الله الذي يعلم كل ما في السماوات والأرض، وهو غفور لمن تاب، رحيم بهم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir reads this ending as an invitation to those who rejected the Quran: despite their lies and stubbornness, Allah calls them to repent and turn to Islam, for His mercy is wide.",
+   "ar": "يرى ابن كثير في هذه الخاتمة دعوة للمكذبين بالقرآن: فمع كذبهم وعنادهم يدعوهم الله إلى التوبة والدخول في الإسلام، فرحمته واسعة.",
+   "src": [
+    "K2"
+   ]
+  },
+  "action": {
+   "en": "If there is something you regret, bring it to Allah in repentance, hoping in His wide mercy.",
+   "ar": "إن كان هناك ما تندم عليه، فتب إلى الله منه راجيا رحمته الواسعة.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "the secret, what is unseen",
+    "ar": "السر: الغيب وما خفي",
+    "src": [
+     "B1",
+     "K1"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "Forgiving to those who repent",
+    "ar": "غفورا: يغفر لمن تاب",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 11,
+    "en": "Merciful, whose mercy is wide",
+    "ar": "رحيما: واسع الرحمة",
+    "src": [
+     "M1",
+     "K2"
+    ]
+   }
+  ]
+ },
+ "7": {
+  "theme": {
+   "en": "The idolaters mocked: what sort of messenger eats food as other people do and walks in the markets to earn a living? Why, they asked, did Allah not send one of the angels with him to confirm him?",
+   "ar": "قال المشركون ساخرين: أي رسول هذا الذي يأكل الطعام كغيره من الناس ويمشي في الأسواق طلبا للرزق؟ ولماذا لم يرسل الله معه واحدا من الملائكة يصدقه؟",
+   "src": [
+    "M1",
+    "N1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi answers that the Prophet, peace be upon him, ate because he was human and walked in the markets out of humility, and that neither of these conflicts with prophethood.",
+   "ar": "يرد البغوي بأن النبي صلى الله عليه وسلم أكل الطعام لأنه آدمي، ومشى في الأسواق تواضعا، ولا ينافي شيء من ذلك النبوة.",
+   "src": [
+    "B2"
+   ]
+  },
+  "action": {
+   "en": "On your next errand or visit to the shops, treat the people there with humility and good manners.",
+   "ar": "في خروجك القادم لقضاء حاجة أو للتسوق، عامل من تلقاه بتواضع وحسن خلق.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 8,
+    "en": "the markets, places of buying and selling",
+    "ar": "الأسواق: أماكن البيع والشراء",
+    "src": [
+     "M1",
+     "K2"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "why not",
+    "ar": "لولا: هلا",
+    "src": [
+     "M1",
+     "S3"
+    ]
+   },
+   {
+    "w": 12,
+    "en": "an angel",
+    "ar": "ملك: واحد من الملائكة",
+    "src": [
+     "M1",
+     "N2"
+    ]
+   }
+  ],
+  "similar": {
+   "en": "Al-Sa'di answers this objection with what is said later about all the messengers sent before Muhammad, peace be upon him: {{ayah:25:20:5-11}}.",
+   "ar": "يجيب السعدي عن هذا الاعتراض بما يأتي لاحقا عن جميع المرسلين قبل محمد صلى الله عليه وسلم: {{ayah:25:20:5-11}}.",
+   "src": [
+    "S2"
+   ]
+  }
+ },
+ "8": {
+  "theme": {
+   "en": "They also asked why no treasure was sent down to him, or why he had no garden to eat from. And the wrongdoers told the believers that they were only following a man overcome by magic.",
+   "ar": "وسألوا أيضا لماذا لا ينزل عليه كنز، أو تكون له حديقة يأكل منها، وقال الظالمون للمؤمنين: إنما تتبعون رجلا غلب السحر على عقله.",
+   "src": [
+    "M1",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di says it was their wrongdoing, not any real doubt, that made them say this, for they knew how sound his mind was and how fine his speech.",
+   "ar": "يقول السعدي إن الذي حملهم على هذا القول ظلمهم لا شبهة حقيقية، فقد علموا كمال عقله وحسن حديثه.",
+   "src": [
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "When you judge whether someone speaks the truth, what matters more to you than their wealth?",
+   "ar": "حين تحكم على صدق إنسان، ما الذي يهمك أكثر من ماله؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "a treasure, stored wealth",
+    "ar": "كنز: مال مجموع",
+    "src": [
+     "S1",
+     "B1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "a garden",
+    "ar": "جنة: بستان",
+    "src": [
+     "B1",
+     "M1"
+    ]
+   },
+   {
+    "w": 11,
+    "en": "the wrongdoers",
+    "ar": "الظالمون: أهل الظلم",
+    "src": [
+     "M1",
+     "N2"
+    ]
+   },
+   {
+    "w": 16,
+    "en": "under the effect of magic; also explained as deceived",
+    "ar": "مسحورا: مغلوبا على عقله بالسحر، وقيل: مخدوعا",
+    "src": [
+     "M1",
+     "N2",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "9": {
+  "theme": {
+   "en": "See, O Messenger, what strange and false descriptions they gave you, calling you a magician, bewitched or mad. So they strayed from the truth and can find no way to it.",
+   "ar": "انظر أيها الرسول كيف وصفوك بأوصاف عجيبة باطلة، فقالوا ساحر ومسحور ومجنون، فابتعدوا بذلك عن الحق ولا يجدون إليه طريقا.",
+   "src": [
+    "M1",
+    "N1",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di says their claims contradicted one another, and none of them held even the slightest real objection to his message.",
+   "ar": "يقول السعدي إن أقوالهم متناقضة، وليس في شيء منها أدنى شبهة تطعن في الرسالة.",
+   "src": [
+    "S2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "the likenesses, here the false descriptions they gave the Prophet",
+    "ar": "الأمثال: الأشباه، والمراد هنا الأوصاف الباطلة التي وصفوا بها النبي",
+    "src": [
+     "B1",
+     "M1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "so they strayed, they lost the way",
+    "ar": "فضلوا: تاهوا وبعدوا",
+    "src": [
+     "M1",
+     "N2"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "a way, a path",
+    "ar": "سبيلا: طريقا",
+    "src": [
+     "M1",
+     "N2"
+    ]
+   }
+  ]
+ },
+ "10": {
+  "theme": {
+   "en": "Blessed is Allah, whose good is abundant. If He willed, O Messenger, He could give you in this world something better than what they spoke of: gardens with rivers flowing beneath them, and great palaces.",
+   "ar": "تبارك الله وكثر خيره، فلو شاء لأعطاك أيها الرسول في الدنيا أفضل مما ذكروا: بساتين تجري الأنهار من تحتها، وقصورا عظيمة.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains that this is well within Allah's power, but this world counts for very little with Him, so He gives His friends and messengers only as much of it as His wisdom requires.",
+   "ar": "يبين السعدي أن قدرة الله لا تقصر عن ذلك، لكن الدنيا عنده في غاية الحقارة، فيعطي أولياءه ورسله منها ما اقتضته حكمته.",
+   "src": [
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "If this world counts for so little with Allah, what would you measure a good life by?",
+   "ar": "إذا كانت الدنيا بهذه المنزلة عند الله، فبم تقيس الحياة الطيبة؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 9,
+    "en": "gardens",
+    "ar": "جنات: بساتين",
+    "src": [
+     "B1",
+     "T6"
+    ]
+   },
+   {
+    "w": 13,
+    "en": "the rivers",
+    "ar": "الأنهار: مجاري الماء",
+    "src": [
+     "M1",
+     "T6"
+    ]
+   },
+   {
+    "w": 16,
+    "en": "palaces, well built houses",
+    "ar": "قصورا: بيوتا مشيدة",
+    "src": [
+     "B1",
+     "T8"
+    ]
+   }
+  ]
+ },
+ "11": {
+  "theme": {
+   "en": "In truth, they spoke this way because they deny the Hour, the Day of Resurrection with its reward and punishment. For whoever denies it, Allah has prepared a fiercely blazing fire.",
+   "ar": "والحقيقة أنهم قالوا ذلك لأنهم يكذبون بيوم القيامة وما فيه من جزاء، وقد أعد الله لمن كذب به نارا شديدة الاشتعال.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di and Ibn Kathir explain that their objections were not a search for truth or proof. They came from stubbornness and rejection.",
+   "ar": "يبين السعدي وابن كثير أن اعتراضاتهم لم تكن طلبا للحق ولا بحثا عن برهان، بل صدرت عن عناد وتكذيب.",
+   "src": [
+    "S1",
+    "K2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "the Hour, the Day of Resurrection",
+    "ar": "بالساعة: بيوم القيامة",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "and We have prepared",
+    "ar": "وأعتدنا: وأعددنا",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "a blazing fire",
+    "ar": "سعيرا: نارا شديدة الاشتعال",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "12": {
+  "theme": {
+   "en": "When the Fire sees them from far away, they will hear it boiling fiercely and making a fearful sound, out of its rage against them.",
+   "ar": "إذا أبصرتهم النار من بعيد سمعوا غليانها الشديد وصوتها المفزع من شدة غضبها عليهم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Since anger itself cannot be heard, al-Tabari, and al-Baghawi as one explanation, say that what is heard is the sound of raging, from the Fire flaring and burning.",
+   "ar": "لأن الغيظ نفسه لا يسمع، يذكر الطبري، والبغوي في أحد الأقوال، أن المسموع هو صوت التغيظ الناشئ من تلهب النار وتوقدها.",
+   "src": [
+    "B10",
+    "B12",
+    "T5",
+    "T6"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "it sees them",
+    "ar": "رأتهم: أبصرتهم",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "far away",
+    "ar": "بعيد: غير قريب",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "a raging anger, boiling",
+    "ar": "تغيظا: غليان من الغضب",
+    "src": [
+     "B8",
+     "M1"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "a disturbing sound",
+    "ar": "وزفيرا: صوتا مزعجا",
+    "src": [
+     "M1",
+     "B9"
+    ]
+   }
+  ]
+ },
+ "13": {
+  "theme": {
+   "en": "When they are thrown into a narrow place in Hell, with their hands chained to their necks, they will call for destruction upon themselves, hoping to be rid of the torment.",
+   "ar": "وإذا رموا في موضع ضيق من جهنم وأيديهم مقيدة إلى أعناقهم بالسلاسل، نادوا على أنفسهم بالهلاك طلبا للخلاص.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "It is reported from Ibn Abbas that Hell will tighten around them, as a fitting is tight in a spear.",
+   "ar": "يروى عن ابن عباس أن جهنم تضيق عليهم كما يضيق الزج في الرمح.",
+   "src": [
+    "B1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "narrow, tight",
+    "ar": "ضيقا: غير واسع",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "bound, here hands chained to necks; another view: chained with devils",
+    "ar": "مقرنين: مقيدين، والمراد هنا أيديهم إلى أعناقهم، وقيل: مع الشياطين",
+    "src": [
+     "B1",
+     "B2",
+     "M1"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "destruction; also explained as woe",
+    "ar": "ثبورا: هلاكا، وقيل: ويلا",
+    "src": [
+     "B2",
+     "B3",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "14": {
+  "theme": {
+   "en": "They will be told not to call for destruction only once today, but many times. They will not be given what they ask, and there is no escape for them.",
+   "ar": "ويقال لهم: لا تنادوا اليوم بالهلاك مرة واحدة بل مرات كثيرة، فلن تجابوا إلى ما تطلبون ولا خلاص لكم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Tabari explains their cry as regret for having turned away from obeying Allah and from faith in what His Prophet brought, like someone crying out in sorrow.",
+   "ar": "يبين الطبري أن نداءهم ندم على انصرافهم عن طاعة الله وعن الإيمان بما جاءهم به نبيه، كقول القائل: واحسرتاه.",
+   "src": [
+    "T8"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "you call out",
+    "ar": "تدعوا: تنادوا",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "destruction; also explained as woe",
+    "ar": "ثبورا: هلاكا، وقيل: ويلا",
+    "src": [
+     "M1",
+     "T1",
+     "T4"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "one, a single one",
+    "ar": "واحدا: مفردا غير متعدد",
+    "src": [
+     "M1",
+     "K3"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "many",
+    "ar": "كثيرا: غير قليل",
+    "src": [
+     "M1",
+     "K3"
+    ]
+   }
+  ]
+ },
+ "15": {
+  "theme": {
+   "en": "Ask them which is better: that punishment, or the Garden of lasting bliss, which Allah has promised to those mindful of Him as their reward and the place they will return to.",
+   "ar": "قل لهم: أيهما أفضل، ذلك العذاب أم جنة النعيم الدائم التي وعدها الله أهل تقواه ثوابا لهم ومرجعا يرجعون إليه؟",
+   "src": [
+    "M1",
+    "M2",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di says mindfulness of Allah is the provision for this Garden: whoever lives by it has been promised the Garden by Allah.",
+   "ar": "يقول السعدي إن التقوى هي زاد الجنة، فمن قام بالتقوى فقد وعده الله الجنة.",
+   "src": [
+    "S2"
+   ]
+  },
+  "reflection": {
+   "en": "How could holding these two endings side by side guide a choice you face now?",
+   "ar": "كيف يمكن أن تعينك المقارنة بين هاتين العاقبتين على خيار تواجهه الآن؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 5,
+    "en": "lasting forever",
+    "ar": "الخلد: الدوام بلا انقطاع",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "those who are mindful of Allah",
+    "ar": "المتقون: أهل تقوى الله",
+    "src": [
+     "M2",
+     "N1"
+    ]
+   },
+   {
+    "w": 11,
+    "en": "a reward",
+    "ar": "جزاء: ثوابا",
+    "src": [
+     "B1",
+     "M2"
+    ]
+   },
+   {
+    "w": 12,
+    "en": "a place one comes to in the end",
+    "ar": "ومصيرا: مرجعا",
+    "src": [
+     "B1",
+     "T4"
+    ]
+   }
+  ]
+ },
+ "16": {
+  "theme": {
+   "en": "There they will have whatever delights they wish for, forever. This is a promise from your Lord that His mindful servants ask Him for, and Allah never breaks His promise.",
+   "ar": "لهم في الجنة كل ما يشتهون من النعيم بلا انقطاع، وهو وعد من ربك يسأله إياه عباده المتقون، والله لا يخلف وعده.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi mentions that the believers asked their Lord for this in the world, and it is also reported that the angels ask for it on their behalf.",
+   "ar": "يذكر البغوي أن المؤمنين سألوا ربهم ذلك في الدنيا، وورد أيضا أن الملائكة تسأله لهم.",
+   "src": [
+    "B1",
+    "B2"
+   ]
+  },
+  "similar": {
+   "en": "Al-Tabari links the asking to the prayer of the believers: {{ayah:3:194:0-5}}.",
+   "ar": "يربط الطبري هذا السؤال بدعاء المؤمنين: {{ayah:3:194:0-5}}.",
+   "src": [
+    "T5"
+   ]
+  },
+  "prayer": {
+   "en": "In your sujud, ask your Lord for the Garden He has promised those mindful of Him.",
+   "ar": "في سجودك، اسأل ربك الجنة التي وعدها أهل تقواه.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "they wish",
+    "ar": "يشاءون: يشتهون",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "staying forever",
+    "ar": "خالدين: ماكثين أبدا",
+    "src": [
+     "T3",
+     "N1"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "a promise, here one that Allah does not break",
+    "ar": "وعدا: عهدا، والمراد هنا عهد لا يخلفه الله",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "asked for; also explained as binding",
+    "ar": "مسئولا: مطلوبا، وقيل: واجبا",
+    "src": [
+     "B1",
+     "K2"
+    ]
+   }
+  ]
+ },
+ "17": {
+  "theme": {
+   "en": "On the day Allah gathers the idolaters and what they worshipped besides Him, He will ask those worshipped: did you lead these servants of Mine astray, or did they stray from the path on their own?",
+   "ar": "ويوم يجمع الله المشركين وما عبدوه من دونه، يسأل المعبودين: أأنتم صرفتم عبادي هؤلاء عن طريق الحق، أم ضلوا من تلقاء أنفسهم؟",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Views differ on who is asked. Mujahid named angels, jinn, humans, Isa and Uzayr, while others said the idols are meant.",
+   "ar": "اختلفوا في المسؤولين: فقال مجاهد هم الملائكة والجن والإنس وعيسى وعزير، وقال آخرون: المراد الأصنام.",
+   "src": [
+    "B1",
+    "B2"
+   ]
+  },
+  "reflection": {
+   "en": "When someone follows your example, where would you hope it leads them?",
+   "ar": "حين يقتدي بك أحد، إلى أين ترجو أن يقوده ذلك؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "He gathers them",
+    "ar": "يحشرهم: يجمعهم",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "you led astray",
+    "ar": "أضللتم: أبعدتم عن طريق الحق",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "My servants, here those who worshipped others besides Allah",
+    "ar": "عبادي: عبيدي، والمراد هنا من عبدوا غير الله",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 15,
+    "en": "the path",
+    "ar": "السبيل: الطريق",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "18": {
+  "theme": {
+   "en": "They will answer: glory be to You, it was not right for us to take protectors besides You. But You let these people and their forefathers enjoy worldly comforts until they forgot to remember You and became a ruined people.",
+   "ar": "فيقولون: تنزهت يا ربنا، ما يليق بنا أن نتولى غيرك، لكنك متعتهم وآباءهم بنعيم الدنيا حتى غفلوا عن ذكرك وصاروا قوما هالكين.",
+   "src": [
+    "M1",
+    "M2",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi lists long life, health and plenty among what they enjoyed. What they forgot is explained as admonition and faith in the Quran, and also as remembering Allah.",
+   "ar": "يذكر البغوي من نعيمهم طول العمر والصحة والنعمة. وفسر ما نسوه بالموعظة والإيمان بالقرآن، وقيل: هو ذكر الله.",
+   "src": [
+    "B4",
+    "B5"
+   ]
+  },
+  "action": {
+   "en": "When you enjoy a comfort today, pause and remember Allah, who gave it to you.",
+   "ar": "حين تنعم اليوم براحة أو نعمة، توقف واذكر الله الذي أعطاك إياها.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "glory be to You, You are far above that",
+    "ar": "سبحانك: ننزهك عما لا يليق بك",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 11,
+    "en": "protectors, those one is loyal to",
+    "ar": "أولياء: من يتولاهم المرء",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 13,
+    "en": "You let them enjoy",
+    "ar": "متعتهم: أعطيتهم ما يتمتعون به",
+    "src": [
+     "M2",
+     "N1"
+    ]
+   },
+   {
+    "w": 20,
+    "en": "ruined; also explained as having no good in them",
+    "ar": "بورا: هلكى، وقيل: لا خير فيهم",
+    "src": [
+     "B5",
+     "M2",
+     "K6"
+    ]
+   }
+  ]
+ },
+ "19": {
+  "theme": {
+   "en": "The idolaters will be told that those they worshipped have denied their claims, so they can neither turn away the punishment nor help themselves. Whoever worships others with Allah and dies that way, Allah will punish him severely.",
+   "ar": "ويقال للمشركين إن من عبدوهم أنكروا ما ادعوه عليهم، فلا يقدرون على دفع العذاب ولا على نصر أنفسهم. ومن أشرك بالله ومات على ذلك عذبه الله عذابا شديدا.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di and Ibn Kathir explain what is denied: the idolaters' claim that those they worshipped approved of this and would plead for them or bring them closer to Allah.",
+   "ar": "يبين السعدي وابن كثير ما أنكره المعبودون، وهو ادعاء المشركين أن معبوديهم رضوا بذلك وأنهم يشفعون للمشركين أو يقربونهم إلى الله.",
+   "src": [
+    "S1",
+    "K1"
+   ]
+  },
+  "prayer": {
+   "en": "As you recite this, ask Allah to keep your worship sincere for Him alone.",
+   "ar": "حين تقرأ هذه الآية، اسأل الله أن يجعل عبادتك خالصة له وحده.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "they have said you are lying",
+    "ar": "كذبوكم: نسبوكم إلى الكذب",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "turning something away; also explained as a scheme",
+    "ar": "صرفا: دفعا، وقيل: حيلة",
+    "src": [
+     "B2",
+     "B4",
+     "S2"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "help, support",
+    "ar": "نصرا: إعانة على النجاة",
+    "src": [
+     "M1",
+     "S2"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "does wrong, here by worshipping others with Allah",
+    "ar": "يظلم: يجور، والمراد هنا الشرك",
+    "src": [
+     "B4",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "20": {
+  "theme": {
+   "en": "All the messengers before Muhammad, peace be upon him, also ate food and walked in the markets. Allah made people a test for one another: will they be patient? Your Lord sees who is patient and who is not.",
+   "ar": "وكل الرسل قبل محمد صلى الله عليه وسلم كانوا بشرا يأكلون ويسعون في الأسواق. وجعل الله الناس اختبارا بعضهم لبعض، فهل يصبرون؟ وربك يرى من يصبر ومن لا يصبر.",
+   "src": [
+    "M1",
+    "M2",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi gives examples of this test: the rich are a test for the poor, who may ask why they are not the same, the healthy for the sick, and the noble for the humble.",
+   "ar": "يمثل البغوي لهذا الاختبار: الغني فتنة للفقير الذي قد يقول: لماذا لست مثله؟ والصحيح للمريض، والشريف للوضيع.",
+   "src": [
+    "B3",
+    "B4"
+   ]
+  },
+  "reflection": {
+   "en": "Who around you, living differently from you, calls on your patience?",
+   "ar": "من حولك ممن تختلف حاله عن حالك يحتاج منك إلى الصبر؟",
+   "from": "theme"
+  },
+  "action": {
+   "en": "Do one kindness for someone whose circumstances are harder than yours.",
+   "ar": "قدم معروفا لشخص حاله أصعب من حالك.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "those sent as messengers",
+    "ar": "المرسلين: الرسل",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 15,
+    "en": "a test, a trial",
+    "ar": "فتنة: اختبارا",
+    "src": [
+     "M1",
+     "N2"
+    ]
+   },
+   {
+    "w": 16,
+    "en": "will you be patient?",
+    "ar": "أتصبرون: هل تثبتون وتتحملون",
+    "src": [
+     "M1",
+     "N2"
+    ]
+   },
+   {
+    "w": 19,
+    "en": "All-Seeing",
+    "ar": "بصيرا: لا يخفى عليه حال أحد",
+    "src": [
+     "M2",
+     "N3"
+    ]
+   }
+  ]
+ }
+}
