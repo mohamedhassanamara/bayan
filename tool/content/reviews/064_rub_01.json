@@ -506,5 +506,13 @@
  "13.action.0fa0f1fed510defc": {
   "verdict": "follows",
   "id": ""
+ },
+ "1.theme.-3d5823768f8186a9": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "9.theme.0e3c57c57ead087d": {
+  "verdict": "supported",
+  "id": "N1"
  }
 }
