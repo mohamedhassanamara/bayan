@@ -31,6 +31,17 @@ void main() {
     expect(check(card({'verse_text': 'x'})), isNotEmpty);
   });
 
+  test('copied verse words are found in ordinary spelling, but not across sentences or for a stock phrase', () {
+    List<String> say(Iterable<String> w, [String join = ' ']) => check(card({'note': bi('x', w.join(join))}));
+    final w = [for (final x in q.words['41:34']!) bareLetters(x)];
+    expect(say(w.take(5).map((x) => x.replaceAll('ا', ''))).single, contains('verse text'));
+    expect(say(w.take(5), '. '), isEmpty);
+    final v = q.words['2:255']!, at = v.indexWhere((x) => bareLetters(x).replaceAll('ا', '') == 'السماوات'.replaceAll('ا', ''));
+    expect(at, greaterThan(1));
+    expect(say(v.sublist(at - 2, at + 3)), isEmpty);
+    expect(say(v.sublist(at - 2, at + 4)).single, contains('verse text'));
+  });
+
   test('a quote may not lose a negation, and a meaning sits on its own word', () {
     expect(check(card({'note': bi('{{ayah:14:22:13-17}}')})).single, contains('bad quote'));
     expect(check(card({'note': bi('{{ayah:14:22:12-17}}')})), isEmpty);

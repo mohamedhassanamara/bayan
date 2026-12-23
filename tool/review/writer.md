@@ -23,3 +23,5 @@ Most common fault so far: the last sentence of a theme rests on M2, M3 or N2, wh
 At most one "What helps you ..." question per surah. The similar field needs a quoted ayah; an occasion report belongs in note.
 
 Quotes in the short form are written {85:21:0-3}: the numbers only, never with a letter S.
+
+An ayah that is only opening letters needs a theme and one word meaning (word 0), or it does not ship.
