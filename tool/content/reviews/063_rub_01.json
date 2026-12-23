@@ -298,5 +298,14 @@
  "11.vocab6.-2c64edcc06db62af": {
   "verdict": "supported",
   "id": "N1"
+ },
+ "8.theme.-c77e2b264f2d1ba": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "Facts are supported, but the reworded Arabic \"فسيخرج الأعزاء الأذلاء منها\" reads two ways without vowels: \"the mighty will drive out the lowly\" or \"the lowly mighty will leave it\". Use a verb that can only mean driving out. EN: \"Their leader Abdullah ibn Ubayy said that on returning to Madinah the mighty would drive out the lowly, meaning himself and his people against the Prophet and his Companions. The answer: might belongs to Allah, His Messenger and the believers, but the hypocrites do not know.\" AR: \"قال رأسهم عبد الله بن أبي إنهم إذا عادوا إلى المدينة فإن الأعزاء سيطردون الأذلاء منها، يقصد بالأعزاء نفسه وقومه، وبالأذلاء النبي وأصحابه. فجاء الرد: العزة لله ولرسوله وللمؤمنين، غير أن المنافقين لا يعلمون ذلك.\""
+ },
+ "8.theme.66049c5e86c7d116": {
+  "verdict": "supported",
+  "id": "M1"
  }
 }
