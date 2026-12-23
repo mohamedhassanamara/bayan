@@ -1,0 +1,434 @@
+{
+ "1.theme.-140c86b6d5da7923": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "1.note.3e5ac0aaa1bc77c7": {
+  "verdict": "supported",
+  "id": "T6"
+ },
+ "1.reflection.2235bdefa45502f9": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "1.vocab4.-19d235d2d5b9984c": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "1.vocab9.53dbb47c80c6b7ea": {
+  "verdict": "partly",
+  "id": "E2",
+  "why": "The Arabic leaves out the basic meaning of the word and gives only its explanation (carry out commands, avoid prohibitions), while the English starts with \"be mindful\". EN: \"and be mindful, by obeying and avoiding what is forbidden\" AR: \"واتقوا: وخافوا الله بامتثال أوامره واجتناب نواهيه\" SRC: M1,N1,E2"
+ },
+ "2.theme.-2ae6836f48f7bd0c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "2.note.1ffaadeeca29765e": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "2.action.7e7281e577111429": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "2.vocab10.240e632197b96aa6": {
+  "verdict": "supported",
+  "id": "E2"
+ },
+ "2.vocab17.-6a045b80aa2007b3": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "2.vocab21.3b5dc2d988c2d460": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "3.theme.-504e4016d9edd218": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "3.note.-46b9063abb6d6f70": {
+  "verdict": "supported",
+  "id": "T8"
+ },
+ "3.reflection.-66f4134d9c924f21": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "3.vocab2.639acad8cdcb191d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "3.vocab9.-2138631dc1da9b64": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "4.theme.61701858c7a8d98c": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "4.note.0b58110a4f04c04a": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "4.reflection.-73db6fe78e027c4a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "4.vocab2.6b2e573c5720f21b": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "4.vocab5.-74eb0011f3ca4d3d": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "4.vocab8.-5d6dd95c95b18f54": {
+  "verdict": "supported",
+  "id": "E2"
+ },
+ "5.theme.7f5ea295e707d89d": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "5.note.13b225cd7d469862": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "5.action.1ec765b9bc5f40af": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "5.vocab2.-6889e8a9c1da2710": {
+  "verdict": "supported",
+  "id": "E2"
+ },
+ "5.vocab7.19dac427be01e9a2": {
+  "verdict": "supported",
+  "id": "E2"
+ },
+ "6.theme.-62c57df7e1e76458": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "6.note.3a9729e6e2a77310": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "6.action.18456d52225f2471": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "6.vocab6.4a4a82071ce8c2f5": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "6.vocab7.-483dbe2d6afefad5": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "6.vocab11.090150ea38b44baa": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "7.theme.56ea50268291de5b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "7.note.-4842263e70357f2c": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "7.prayer.-4df80b03c1d24a26": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "7.similar.1b69aeb5abfcb700": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "7.vocab11.-4e938a1a44c7fb5b": {
+  "verdict": "supported",
+  "id": "T5"
+ },
+ "7.vocab23.127dee382e281d66": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "7.vocab27.6a882137a68d0048": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "8.theme.-72df01b8a3470e83": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "8.note.-4a0e5e3dcbf3b5ce": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "8.reflection.-468cce35b9473ba7": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "8.vocab0.-22413770c765edda": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "8.vocab6.38b7b9637b987a27": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "9.theme.3f567fb20e85849f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "9.note.0ab6b97a03731b40": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "9.reflection.2db6c869912d54b5": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "9.vocab8.54da507990a4eb39": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "9.vocab16.-2b26cd68a7b227c1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "9.vocab25.-207059b4667eed08": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "10.theme.52ec075bd0556652": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "10.note.0860ba847787bd87": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "10.action.24fd91ff9fc4e9ad": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "10.vocab2.-668cfebc179dad3e": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "10.vocab3.2a5ec57c5739c9bf": {
+  "verdict": "supported",
+  "id": "E1"
+ },
+ "11.theme.-688ce947e31bdc2c": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The last sentence about those who do not repent is not in M1 or N1; it is in M2 and N2, which are not cited. It also drops what they fail to repent of. EN: \"Believing men must not mock other men, nor women other women, for those mocked may be better. Do not find fault with one another or use names people dislike. Wickedness is an evil trait after faith. Those who do not repent of these sins wrong themselves.\" AR: \"لا يسخر رجال مؤمنون من رجال، ولا نساء من نساء، فقد يكون المسخور منهم خيرا. ولا يعب بعضكم بعضا، ولا يناده بلقب يكرهه. وبئست صفة الفسق بعد الإيمان. والذين لا يتوبون من هذه الذنوب ظالمون لأنفسهم.\" SRC: M1,M2,N1"
+ },
+ "11.note.-362c26a1f8ec1a2a": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "11.action.-18604cf650240841": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "11.similar.-57d601461d55d77a": {
+  "verdict": "supported",
+  "id": "K4"
+ },
+ "11.vocab4.6609e87a992e7899": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "11.vocab23.-1326598b93c33961": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "11.vocab26.-495bf783df6d7f2d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "12.theme.-5185384d01710ff8": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "That Allah accepts repentance and is Merciful, and that people hate such an act, are in M2 and N3, not in the cited M1 and N1. \"That is like\" also seems to cover suspicion and prying, while M1 says it only of backbiting. EN: \"Believers must avoid much suspicion, for some of it is sin, and must not pry into hidden faults or say of an absent person what he would dislike. Such backbiting is like eating a dead brother's flesh, which you would hate. Allah accepts repentance and is Merciful.\" AR: \"على المؤمنين أن يجتنبوا كثيرا من ظن السوء، فإن بعضه إثم، وألا يفتشوا عن العيوب المستورة، وألا يذكروا الغائب بما يكره. فهذه الغيبة مثل أكل لحم الأخ الميت، وهو أمر تكرهونه. والله تواب رحيم.\" SRC: M1,M2,N1,N3"
+ },
+ "12.note.6649c361046eb773": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "12.action.-46d9ee8df8aece84": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "12.similar.256f8f04b69a177b": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "12.vocab6.-323128f0c605d54f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "12.vocab12.092976aaf4230403": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "12.vocab14.-407ae3fd941fd1e1": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "13.theme.14d7ebd1db5bd7c0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "13.note.59c1b3f9822ae079": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "13.action.521a489823eb56a5": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "13.vocab8.-65696ef02539569f": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "13.vocab10.-43b999a63f27fa95": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "13.vocab15.-424b2d59b81b7ecb": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "14.theme.7ad6bc74e8777ef2": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "14.note.594791e9b9be1e67": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "14.reflection.-11eb58bde13479f3": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "14.vocab8.73f896caa46fe189": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "14.vocab9.-3fb6c75b7798cfe0": {
+  "verdict": "supported",
+  "id": "E3"
+ },
+ "14.vocab19.-519c1386a6cb26d0": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "15.theme.0f678860b782678a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "15.note.1ca92fbecad290c4": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "15.action.-68edfe952b75cf00": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "15.vocab8.083b8088951b8af9": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "15.vocab9.6dc92088c5bbe069": {
+  "verdict": "supported",
+  "id": "E1"
+ },
+ "16.theme.-12d6d27778def76b": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "16.note.56f31f29109ff995": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "16.reflection.58282b1ae756c52a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "16.vocab1.42b90b35a5dc73a8": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "16.vocab15.-6eaf5ad4ea54687b": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "17.theme.-d5300abee70d424": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "17.note.-2246634b12a24127": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "17.prayer.096c1449047862ec": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "17.vocab0.-30e19af2629103a4": {
+  "verdict": "supported",
+  "id": "E2"
+ },
+ "17.vocab14.-1405aebcc0345101": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "18.theme.16c11a6944866173": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "18.note.3ecfde6be38c7bd0": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "18.similar.-53a5a0231b1ab9ab": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "18.vocab3.-1e74c772e0fc7371": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "18.vocab7.60146a4829555dbb": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "1.vocab9.-7297a78138c0bf5": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "The languages differ in strength and scope: Arabic says \"fear Allah\", English says only \"be mindful\" and never says of whom. The gloss should also cover only the printed word, which does not include the name Allah. EN: \"and fear: obey what is commanded and avoid what is forbidden\" AR: \"واتقوا: وخافوا، بامتثال الأوامر واجتناب النواهي\""
+ },
+ "10.action.-31efbc275997150a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "11.theme.-6f25aea83a63dbca": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "12.theme.2de75762b89b0c01": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "1.vocab9.-60f87caf5adca8fd": {
+  "verdict": "supported",
+  "id": "M1"
+ }
+}
