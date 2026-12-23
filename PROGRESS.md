@@ -1,6 +1,6 @@
 # Progress
 
-**Next action:** Phase 8, write surahs 29 and 28 (drafts may exist in tool/content, not yet reviewed), then on down to surah 2 (`dart run tool/content.dart next`, process in `tool/review/README.md`).
+**Next action:** Phase 8, finish surahs 27 and 26 (drafts may exist in tool/content, not yet reviewed), then on down to surah 2 (`dart run tool/content.dart next`, process in `tool/review/README.md`).
 
 ## Phase 0: migrate
 - [x] 0.1 Audit of the web project
@@ -62,4 +62,5 @@ Per unit (`dart run tool/content.dart next`): write from passages, `check` clean
 - [x] 34 (54 ayahs), reviewed, read whole, shipped in content pack 9
 - [x] 33 (73 ayahs), reviewed, read whole, shipped in content pack 10
 - [x] 32, 31, 30 (124 ayahs), reviewed, read whole, shipped in content pack 11
-- [ ] 29 back to 2 (3402 ayahs): see `dart run tool/content.dart status`
+- [x] 29, 28 (157 ayahs), reviewed, read whole, shipped in content pack 12
+- [ ] 27 back to 2 (3245 ayahs): see `dart run tool/content.dart status`
