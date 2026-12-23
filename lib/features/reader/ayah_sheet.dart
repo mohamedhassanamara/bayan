@@ -20,11 +20,13 @@ import '../../services/audio.dart';
 import '../lesson/commentary_view.dart';
 import '../lesson/word_sheets.dart';
 
-Future<void> showAyahSheet(BuildContext context, AyahRef r) => showBayanSheet(context, builder: (_) => _AyahSheet(r: r));
+/// [actions] leaves out what the ayah-by-ayah reader already shows below the verse.
+Future<void> showAyahSheet(BuildContext context, AyahRef r, {bool actions = false}) => showBayanSheet(context, builder: (_) => _AyahSheet(r: r, actions: actions));
 
 class _AyahSheet extends ConsumerStatefulWidget {
-  const _AyahSheet({required this.r});
+  const _AyahSheet({required this.r, required this.actions});
   final AyahRef r;
+  final bool actions;
   @override
   ConsumerState<_AyahSheet> createState() => _AyahSheetState();
 }
@@ -75,7 +77,7 @@ class _AyahSheetState extends ConsumerState<_AyahSheet> {
         if (q.sajda.contains(r)) Padding(padding: const EdgeInsets.only(top: 6), child: Align(alignment: AlignmentDirectional.centerStart, child: Pill(l.sajdaHere, color: c.goldInk, background: c.goldSoft))),
         VerseText(text, size: words.length > 40 ? 24 : 28, ayah: r.ayah, onWordTap: (w) => showWordSheet(context, r, w)),
         const SizedBox(height: 8),
-        TranslationLine(r: r),
+        if (!widget.actions) TranslationLine(r: r),
         const SizedBox(height: 18),
         BayanButton(l.memorizeThis, icon: Icons.spa_rounded, onTap: () {
           final router = GoRouter.of(context);
@@ -100,9 +102,7 @@ class _AyahSheetState extends ConsumerState<_AyahSheet> {
           duration: context.motion(Motion.base), curve: Motion.curve,
           child: _writing ? Padding(padding: const EdgeInsets.only(top: 16), child: TextField(controller: _note, minLines: 2, maxLines: 6, maxLength: 2000, decoration: InputDecoration(hintText: l.noteHint, counterText: ''))) : const SizedBox(width: double.infinity),
         ),
-        SectionTitle(l.commentary),
-        CommentaryView(ayah: r),
-        WordByWord(r: r),
+        if (!widget.actions) ...[SectionTitle(l.commentary), CommentaryView(ayah: r, reading: true), WordByWord(r: r)],
         const SizedBox(height: 18),
         BayanButton(l.reportIssue, kind: ButtonKind.text, icon: Icons.flag_outlined, onTap: () {
           final router = GoRouter.of(context);

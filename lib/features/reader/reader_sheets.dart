@@ -23,12 +23,13 @@ Future<void> showReaderOptions(BuildContext context) => showBayanSheet(
       return Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          Padding(padding: const EdgeInsets.only(bottom: 16), child: Segmented(values: {'pages': l.layoutPages, 'scroll': l.layoutScroll}, value: ref.pref(Prefs.readLayout), onChanged: (v) => ref.put(Prefs.readLayout, v))),
+          Padding(padding: const EdgeInsets.only(bottom: 16), child: Segmented(values: {'ayah': l.layoutAyah, 'pages': l.layoutPages, 'scroll': l.layoutScroll}, value: ref.pref(Prefs.readLayout), onChanged: (v) => ref.put(Prefs.readLayout, v))),
           block(l.readingTheme, Segmented(values: {'app': l.themeApp, 'sepia': l.themeSepia, 'dark': l.themeDark}, value: ref.pref(Prefs.readTheme), onChanged: (v) => ref.put(Prefs.readTheme, v))),
           block(l.textSize, Segmented(values: const {0: 'S', 1: 'M', 2: 'L', 3: 'XL'}, value: ref.pref(Prefs.readSize), onChanged: (v) => ref.put(Prefs.readSize, v))),
           RowGroup(
             children: [
-              SwitchRow(title: l.translation, value: ref.pref(Prefs.readTranslation), onChanged: (v) => ref.put(Prefs.readTranslation, v)),
+              // ayah by ayah always shows the English meaning in English
+              if (context.isArabic || ref.pref(Prefs.readLayout) != 'ayah') SwitchRow(title: l.translation, value: ref.pref(Prefs.readTranslation), onChanged: (v) => ref.put(Prefs.readTranslation, v)),
               SwitchRow(title: l.tajweedColours, value: ref.pref(Prefs.readTajweed), onChanged: (v) => ref.put(Prefs.readTajweed, v)),
               SwitchRow(title: l.keepAwake, value: ref.pref(Prefs.keepAwake), onChanged: (v) {
                 ref.put(Prefs.keepAwake, v);

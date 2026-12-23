@@ -46,6 +46,9 @@ class DayRows extends Table {
   IntColumn get lessons => integer().withDefault(const Constant(0))();
   IntColumn get reviews => integer().withDefault(const Constant(0))();
   IntColumn get pages => integer().withDefault(const Constant(0))();
+
+  /// Ayahs read one by one in the reader (version 4).
+  IntColumn get ayahs => integer().withDefault(const Constant(0))();
   IntColumn get nur => integer().withDefault(const Constant(0))();
   BoolColumn get excused => boolean().withDefault(const Constant(false))();
   @override
@@ -141,7 +144,7 @@ class AppDatabase extends _$AppDatabase {
   AppDatabase([QueryExecutor? e]) : super(e ?? driftDatabase(name: 'bayan'));
 
   @override
-  int get schemaVersion => 3;
+  int get schemaVersion => 4;
 
   @override
   MigrationStrategy get migration => MigrationStrategy(
@@ -154,6 +157,7 @@ class AppDatabase extends _$AppDatabase {
         await m.createTable(duaFavouriteRows);
       }
       if (from < 3) await m.createTable(reportRows);
+      if (from < 4) await m.addColumn(dayRows, dayRows.ayahs);
     },
   );
 

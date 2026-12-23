@@ -423,18 +423,20 @@ class AppLocalizationsEn extends AppLocalizations {
   String get suggestionTag => 'Suggestion';
 
   @override
-  String get aiLabel =>
-      'Written with AI from the tafsirs below. Found a mistake?';
+  String get foundMistake => 'Found a mistake?';
 
   @override
-  String get aiReport => 'Report it';
+  String get reportIt => 'Report it';
 
   @override
   String get sourcesLabel => 'Sources';
 
   @override
   String get noCardNote =>
-      'There is no commentary for this ayah yet. The lesson is complete without it.';
+      'Commentary for this ayah is coming soon. The lesson is complete without it.';
+
+  @override
+  String get commentarySoon => 'Commentary for this ayah is coming soon.';
 
   @override
   String get genericQ1 => 'Which word stays with you, and why?';
@@ -961,6 +963,14 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get readOptions => 'Reading options';
+
+  @override
+  String get layoutAyah => 'Ayah by ayah';
+
+  @override
+  String ayahOf(int n, int m) {
+    return '$n of $m';
+  }
 
   @override
   String get layoutPages => 'Pages';

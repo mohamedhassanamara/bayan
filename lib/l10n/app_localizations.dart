@@ -779,17 +779,17 @@ abstract class AppLocalizations {
   /// **'Suggestion'**
   String get suggestionTag;
 
-  /// No description provided for @aiLabel.
+  /// No description provided for @foundMistake.
   ///
   /// In en, this message translates to:
-  /// **'Written with AI from the tafsirs below. Found a mistake?'**
-  String get aiLabel;
+  /// **'Found a mistake?'**
+  String get foundMistake;
 
-  /// No description provided for @aiReport.
+  /// No description provided for @reportIt.
   ///
   /// In en, this message translates to:
   /// **'Report it'**
-  String get aiReport;
+  String get reportIt;
 
   /// No description provided for @sourcesLabel.
   ///
@@ -800,8 +800,14 @@ abstract class AppLocalizations {
   /// No description provided for @noCardNote.
   ///
   /// In en, this message translates to:
-  /// **'There is no commentary for this ayah yet. The lesson is complete without it.'**
+  /// **'Commentary for this ayah is coming soon. The lesson is complete without it.'**
   String get noCardNote;
+
+  /// No description provided for @commentarySoon.
+  ///
+  /// In en, this message translates to:
+  /// **'Commentary for this ayah is coming soon.'**
+  String get commentarySoon;
 
   /// No description provided for @genericQ1.
   ///
@@ -1696,6 +1702,18 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Reading options'**
   String get readOptions;
+
+  /// No description provided for @layoutAyah.
+  ///
+  /// In en, this message translates to:
+  /// **'Ayah by ayah'**
+  String get layoutAyah;
+
+  /// No description provided for @ayahOf.
+  ///
+  /// In en, this message translates to:
+  /// **'{n} of {m}'**
+  String ayahOf(int n, int m);
 
   /// No description provided for @layoutPages.
   ///

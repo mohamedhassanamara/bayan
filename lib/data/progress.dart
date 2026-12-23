@@ -26,13 +26,13 @@ class AyahProgress {
 }
 
 class DayActivity {
-  const DayActivity({this.lessons = 0, this.reviews = 0, this.pages = 0, this.nur = 0, this.excused = false});
-  final int lessons, reviews, pages, nur;
+  const DayActivity({this.lessons = 0, this.reviews = 0, this.pages = 0, this.ayahs = 0, this.nur = 0, this.excused = false});
+  final int lessons, reviews, pages, ayahs, nur;
   final bool excused;
-  bool get active => lessons + reviews + pages + nur > 0;
+  bool get active => lessons + reviews + pages + ayahs + nur > 0;
   int get goalSteps => lessons + reviews + pages;
-  DayActivity add({int lessons = 0, int reviews = 0, int pages = 0, int nur = 0}) => DayActivity(
-    lessons: this.lessons + lessons, reviews: this.reviews + reviews, pages: this.pages + pages, nur: this.nur + nur, excused: excused,
+  DayActivity add({int lessons = 0, int reviews = 0, int pages = 0, int ayahs = 0, int nur = 0}) => DayActivity(
+    lessons: this.lessons + lessons, reviews: this.reviews + reviews, pages: this.pages + pages, ayahs: this.ayahs + ayahs, nur: this.nur + nur, excused: excused,
   );
 }
 
@@ -130,7 +130,7 @@ Future<Progress> loadProgress(AppDatabase db) async {
     },
     days: {
       for (final r in await db.select(db.dayRows).get())
-        r.day: DayActivity(lessons: r.lessons, reviews: r.reviews, pages: r.pages, nur: r.nur, excused: r.excused),
+        r.day: DayActivity(lessons: r.lessons, reviews: r.reviews, pages: r.pages, ayahs: r.ayahs, nur: r.nur, excused: r.excused),
     },
     nurBase: kv['nurBase'] as int? ?? 0,
     longestBefore: kv['longestBefore'] as int? ?? 0,
@@ -261,9 +261,35 @@ class ProgressStore extends Notifier<Progress> {
     return true;
   }
 
+  /// An ayah read in the reader counts once per day and makes the day active.
+  /// When every ayah of a page has been read, also over several days, the page
+  /// counts as read, so the goal and the khatma move on as they do in pages.
+  bool readAyah(AyahRef r) {
+    final q = ref.read(quranProvider);
+    final today = _today, i = q.indexOf(r), page = q.pageOf(r);
+    final log = state.kv['ayahsToday'] as Map<String, dynamic>?;
+    final seen = log?['day'] == today ? (log!['ayahs'] as List).cast<int>() : const <int>[];
+    final open = {...?(state.kv['openPages'] as Map<String, dynamic>?)};
+    final got = {...?(open.remove('$page') as List?)?.cast<int>(), i};
+    final whole = q.page(page).every((x) => got.contains(q.indexOf(x)));
+    if (!whole) open['$page'] = got.toList();
+    while (open.length > ReadRules.openPages) {
+      open.remove(open.keys.first);
+    }
+    setKv('openPages', open);
+    if (whole) readPage(page);
+    if (seen.contains(i)) return false;
+    setKv('ayahsToday', {'day': today, 'ayahs': [...seen, i]});
+    final d = (state.days[today] ?? const DayActivity()).add(ayahs: 1);
+    state = state.copyWith(days: {...state.days, today: d});
+    _write(() => _putDay(today, d));
+    if (seen.isEmpty) _awardBadges();
+    return true;
+  }
+
   void setExcused(Day day, bool on) {
     final d = state.days[day] ?? const DayActivity();
-    final n = DayActivity(lessons: d.lessons, reviews: d.reviews, pages: d.pages, nur: d.nur, excused: on);
+    final n = DayActivity(lessons: d.lessons, reviews: d.reviews, pages: d.pages, ayahs: d.ayahs, nur: d.nur, excused: on);
     state = state.copyWith(days: {...state.days, day: n});
     _write(() => _putDay(day, n));
   }
@@ -344,7 +370,7 @@ Future<void> putAyahRow(AppDatabase db, AyahRef r, AyahProgress p) => db.into(db
 );
 
 Future<void> putDayRow(AppDatabase db, Day d, DayActivity a) => db.into(db.dayRows).insertOnConflictUpdate(
-  DayRow(day: d, lessons: a.lessons, reviews: a.reviews, pages: a.pages, nur: a.nur, excused: a.excused),
+  DayRow(day: d, lessons: a.lessons, reviews: a.reviews, pages: a.pages, ayahs: a.ayahs, nur: a.nur, excused: a.excused),
 );
 
 final streakProvider = Provider<StreakInfo>((ref) => ref.watch(progressProvider).streak(ref.watch(todayProvider)));

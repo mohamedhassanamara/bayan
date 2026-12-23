@@ -436,17 +436,20 @@ class AppLocalizationsAr extends AppLocalizations {
   String get suggestionTag => 'اقتراح';
 
   @override
-  String get aiLabel => 'كُتب بالذكاء الاصطناعي من التفاسير أدناه. وجدت خطأ؟';
+  String get foundMistake => 'وجدت خطأ؟';
 
   @override
-  String get aiReport => 'أبلغ عنه';
+  String get reportIt => 'أبلغ عنه';
 
   @override
   String get sourcesLabel => 'المصادر';
 
   @override
   String get noCardNote =>
-      'لا يوجد تعليق على هذه الآية بعد. الدرس كامل من دونه.';
+      'التعليق على هذه الآية قادم قريبا. الدرس كامل من دونه.';
+
+  @override
+  String get commentarySoon => 'التعليق على هذه الآية قادم قريبا.';
 
   @override
   String get genericQ1 => 'أي كلمة بقيت معك، ولماذا؟';
@@ -982,6 +985,14 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get readOptions => 'خيارات القراءة';
+
+  @override
+  String get layoutAyah => 'آية آية';
+
+  @override
+  String ayahOf(int n, int m) {
+    return '$n من $m';
+  }
 
   @override
   String get layoutPages => 'صفحات';

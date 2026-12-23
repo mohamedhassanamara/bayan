@@ -13,16 +13,17 @@ import '../../data/settings.dart';
 import '../../design/tokens.dart';
 import '../../design/verse.dart';
 import '../../design/widgets.dart';
+import '../../domain/config.dart';
+import '../../domain/quran/text.dart';
 import '../../domain/srs.dart';
 import '../../services/audio.dart';
+import '../lesson/commentary_view.dart';
+import '../lesson/word_sheets.dart';
 import 'ayah_sheet.dart';
 import 'mushaf_text.dart';
 import 'reader_sheets.dart';
 
 const readerSizes = [24.0, 28.0, 32.0, 38.0];
-
-/// Seconds a page must stay open before it counts as read.
-const pageReadSeconds = 20;
 
 class ReaderScreen extends ConsumerStatefulWidget {
   const ReaderScreen({super.key, required this.start});
@@ -39,6 +40,7 @@ class _ReaderState extends ConsumerState<ReaderScreen> {
   late int _page = _q.pageOf(widget.start);
   late PageController _pages = PageController(initialPage: _page - 1);
   final _list = GlobalKey<_ScrollLayoutState>();
+  final _single = GlobalKey<_AyahLayoutState>();
   AyahRef? _selected;
   var _chrome = true;
   Timer? _read;
@@ -60,21 +62,31 @@ class _ReaderState extends ConsumerState<ReaderScreen> {
     super.dispose();
   }
 
+  String get _layout => ref.read(settingsProvider)(Prefs.readLayout);
+
   void _arm() {
     _read?.cancel();
-    final p = _page;
-    _read = Timer(const Duration(seconds: pageReadSeconds), () => _store.readPage(p));
+    final p = _page, r = _here;
+    _read = _layout == 'ayah'
+        ? Timer(Duration(seconds: ReadRules.ayahSeconds(coreWords(_q.text(r)).length)), () => _store.readAyah(r))
+        : Timer(const Duration(seconds: ReadRules.pageSeconds), () => _store.readPage(p));
+  }
+
+  /// The new layout opens where the old one was.
+  void _relaid(String layout) {
+    if (layout == 'pages' && !_pages.hasClients) {
+      _pages.dispose();
+      _pages = PageController(initialPage: _page - 1);
+    }
+    _arm();
   }
 
   void _moved(AyahRef r, int page) {
+    final fresh = page != _page || (_layout == 'ayah' && r != _here);
     _here = r;
     Future.microtask(() => _store.setKv('lastRead', {'s': r.surah, 'a': r.ayah}));
-    if (page != _page) {
-      setState(() => _page = page);
-      _arm();
-    } else {
-      setState(() {});
-    }
+    setState(() => _page = page);
+    if (fresh) _arm();
   }
 
   void _jump(AyahRef r) {
@@ -86,12 +98,13 @@ class _ReaderState extends ConsumerState<ReaderScreen> {
       _pages = PageController(initialPage: page - 1);
     }
     _list.currentState?.jump(r);
+    _single.currentState?.jump(r);
     _moved(r, page);
   }
 
   Future<void> _ayah(AyahRef r) async {
     setState(() => _selected = r);
-    await showAyahSheet(context, r);
+    await showAyahSheet(context, r, actions: _layout == 'ayah');
     if (mounted) setState(() => _selected = null);
   }
 
@@ -99,12 +112,15 @@ class _ReaderState extends ConsumerState<ReaderScreen> {
   Widget build(BuildContext context) {
     final l = context.l;
     final ar = context.isArabic;
-    final pages = ref.pref(Prefs.readLayout) == 'pages';
+    final layout = ref.pref(Prefs.readLayout);
+    final pages = layout == 'pages';
     final play = ref.watch(recitationProvider);
+    ref.listen(settingsProvider.select((s) => s(Prefs.readLayout)), (_, v) => _relaid(v));
     ref.listen(recitationProvider.select((p) => p.mode == PlayMode.read ? p.ref : null), (_, r) {
       if (r == null) return;
       if (pages && _q.pageOf(r) != _page) _jump(r);
-      if (!pages) _list.currentState?.follow(r);
+      if (layout == 'ayah' && r != _here) _jump(r);
+      _list.currentState?.follow(r);
     });
     final paper = switch (ref.pref(Prefs.readTheme)) { 'sepia' => BayanColors.sepia, 'dark' => BayanColors.dark, _ => null };
     final theme = paper == null ? Theme.of(context) : buildTheme(paper, paper == BayanColors.dark ? Brightness.dark : Brightness.light, arabic: ar);
@@ -163,6 +179,8 @@ class _ReaderState extends ConsumerState<ReaderScreen> {
                                 itemBuilder: (_, i) => Directionality(textDirection: ar ? TextDirection.rtl : TextDirection.ltr, child: MushafPage(page: i + 1, selected: _selected, onAyah: _ayah, onBlank: () => setState(() => _chrome = !_chrome))),
                               ),
                             )
+                          : layout == 'ayah'
+                          ? _AyahLayout(key: _single, start: _here, onAyah: _ayah, onHere: (r) => _moved(r, _q.pageOf(r)))
                           : _ScrollLayout(key: _list, start: _here, selected: _selected, onAyah: _ayah, onHere: (r) => _moved(r, _q.pageOf(r))),
                     ),
                   ),
@@ -288,17 +306,20 @@ Future<void> _fromWord(WidgetRef ref, AyahRef r, int w) async {
 
 /// One ayah with its translation, for the scroll layout.
 class AyahBlock extends ConsumerWidget {
-  const AyahBlock({super.key, required this.r, required this.size, required this.onTap, this.selected = false});
+  const AyahBlock({super.key, required this.r, required this.size, required this.onTap, this.selected = false, this.translation});
   final AyahRef r;
   final double size;
   final bool selected;
+
+  /// Overrides the reading option.
+  final bool? translation;
   final void Function(AyahRef r) onTap;
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final q = ref.watch(quranProvider);
     final word = ref.watch(recitationProvider.select((p) => p.mode == PlayMode.read && p.ref == r ? p.word : -2));
     final spans = ref.pref(Prefs.readTajweed) ? ref.watch(spansProvider(r.surah)).value : null;
-    final en = ref.pref(Prefs.readTranslation) ? ref.watch(translationProvider).value : null;
+    final en = translation ?? ref.pref(Prefs.readTranslation) ? ref.watch(translationProvider).value : null;
     final mark = ref.watch(progressProvider.select((p) => p.marks[r]));
     final c = context.c;
     return Column(
@@ -325,6 +346,81 @@ class AyahBlock extends ConsumerWidget {
       ],
     );
   }
+}
+
+/// One ayah at a time with its commentary. Turns in the direction of the app's
+/// language, like the buttons below it.
+class _AyahLayout extends ConsumerStatefulWidget {
+  const _AyahLayout({super.key, required this.start, required this.onAyah, required this.onHere});
+  final AyahRef start;
+  final void Function(AyahRef r) onAyah, onHere;
+  @override
+  ConsumerState<_AyahLayout> createState() => _AyahLayoutState();
+}
+
+class _AyahLayoutState extends ConsumerState<_AyahLayout> {
+  late final Quran _q = ref.read(quranProvider);
+  late int _at = _q.indexOf(widget.start);
+  late final _pages = PageController(initialPage: _at);
+
+  void jump(AyahRef r) => _go(_q.indexOf(r));
+
+  void _go(int i) {
+    if (i < 0 || i >= ayahTotal || i == _at) return;
+    (i - _at).abs() == 1 && !context.reduceMotion ? _pages.animateToPage(i, duration: Motion.slow, curve: Motion.curve) : _pages.jumpToPage(i);
+  }
+
+  @override
+  void dispose() {
+    _pages.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final l = context.l, r = _q.refAt(_at);
+    return Column(
+      children: [
+        Expanded(
+          child: PageView.builder(
+            controller: _pages, itemCount: ayahTotal,
+            onPageChanged: (i) {
+              setState(() => _at = i);
+              widget.onHere(_q.refAt(i));
+            },
+            itemBuilder: (_, i) => AyahPage(r: _q.refAt(i), onTap: widget.onAyah),
+          ),
+        ),
+        Padding(
+          padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 4),
+          child: Row(
+            children: [
+              IconTap(Icons.arrow_back_rounded, label: l.previousAyah, onTap: _at == 0 ? null : () => _go(_at - 1)),
+              Expanded(child: Text(context.d(l.ayahOf(r.ayah, _q.surah(r.surah).count)), textAlign: TextAlign.center, style: context.t.labelLarge)),
+              IconTap(Icons.arrow_forward_rounded, label: l.nextAyahPlay, onTap: _at == ayahTotal - 1 ? null : () => _go(_at + 1)),
+            ],
+          ),
+        ),
+      ],
+    );
+  }
+}
+
+/// The verse, its meaning, the commentary and the words, on one scrolling page.
+class AyahPage extends ConsumerWidget {
+  const AyahPage({super.key, required this.r, required this.onTap});
+  final AyahRef r;
+  final void Function(AyahRef r) onTap;
+  @override
+  Widget build(BuildContext context, WidgetRef ref) => ListView(
+    padding: const EdgeInsets.fromLTRB(20, 4, 20, 24),
+    children: [
+      AyahBlock(r: r, size: readerSizes[ref.pref(Prefs.readSize).clamp(0, 3)], onTap: onTap, translation: !context.isArabic || ref.pref(Prefs.readTranslation)),
+      SectionTitle(context.l.commentary),
+      CommentaryView(ayah: r, reading: true),
+      WordByWord(r: r),
+    ],
+  );
 }
 
 /// Endless scroll in both directions from any ayah.

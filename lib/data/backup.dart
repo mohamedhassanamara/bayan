@@ -23,7 +23,7 @@ class BackupError implements Exception {
 
 /// Where the user is never leaves the device, not even in their own copy.
 const _private = {'lat', 'lon', 'place', 'placeAr', 'zone', 'devDays', 'onboarded'};
-const _progressKv = {'lastUnit', 'lastRead', 'khatma', 'nurBase', 'longestBefore', 'pagesToday'};
+const _progressKv = {'lastUnit', 'lastRead', 'khatma', 'nurBase', 'longestBefore', 'pagesToday', 'ayahsToday', 'openPages'};
 
 class BackupData {
   final ayahs = <AyahRow>[];
@@ -92,7 +92,7 @@ BackupData parseBackup(String source, List<int> counts) {
     need(jsonDecode(a.actions) is List, 'actions');
   }
   for (final d in out.days) {
-    need(_day.hasMatch(d.day) && d.nur >= 0 && d.lessons >= 0 && d.reviews >= 0 && d.pages >= 0, 'days');
+    need(_day.hasMatch(d.day) && d.nur >= 0 && d.lessons >= 0 && d.reviews >= 0 && d.pages >= 0 && d.ayahs >= 0, 'days');
   }
   need(out.marks.every((m) => valid(m.surah, m.ayah)) && out.drafts.every((m) => valid(m.surah, m.ayah) && jsonDecode(m.data) is Map), 'marks');
   return out;
@@ -103,7 +103,7 @@ BackupData _current(Map<String, dynamic> j) {
   final o = BackupData();
   o.ayahs.addAll(rows('ayahs').map(AyahRow.fromJson));
   o.reviews.addAll(rows('reviews').map((x) => ReviewRow.fromJson(x).toCompanion(true).copyWith(id: const Value.absent())));
-  o.days.addAll(rows('days').map(DayRow.fromJson));
+  o.days.addAll(rows('days').map((x) => DayRow.fromJson({'ayahs': 0, ...x})));
   o.badges.addAll(rows('badges').map(BadgeRow.fromJson));
   o.tests.addAll(rows('tests').map((x) => TestRow.fromJson(x).toCompanion(true).copyWith(id: const Value.absent())));
   o.drafts.addAll(rows('drafts').map(DraftRow.fromJson));
@@ -156,7 +156,7 @@ BackupData _legacy(Map<String, dynamic> s, Map<String, dynamic>? ui) {
     // a day the history no longer covers still counts as practised
     final keep = l + r == 0 && base > 0 ? 1 : 0;
     base -= keep;
-    o.days.add(DayRow(day: d, lessons: l + r + keep == 0 ? 1 : l, reviews: r, pages: 0, nur: keep, excused: false));
+    o.days.add(DayRow(day: d, lessons: l + r + keep == 0 ? 1 : l, reviews: r, pages: 0, ayahs: 0, nur: keep, excused: false));
   }
   o.kv['nurBase'] = base;
   o.kv['longestBefore'] = s['longestStreak'] as int? ?? 0;

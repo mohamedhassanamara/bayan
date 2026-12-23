@@ -37,3 +37,10 @@
 ## Release builds
 - **Android signing** reads `android/key.properties` (gitignored). Without it the APK is signed with the debug key and must not be published.
 - **A card may be a theme and vocabulary only.** Some short ayahs support no honest note or suggestion. What is there has passed review, so it ships; a theme alone does not.
+
+## Reading ayah by ayah
+- **The reader opens on one ayah with its commentary** (the owner's request). Pages and scroll stay as choices, and a layout someone already picked is kept.
+- **An ayah counts as read** after about a third of a second per word, between 3 and 20 seconds (`ReadRules`). One ayah makes the day active for the streak. It is not a step of the daily goal by itself: a page counts there, and in the khatma, once all its ayahs have been read, also over several days.
+- **The database is at version 4**: `day_rows.ayahs`. Older databases and backups open with 0.
+- **The AI wording is in About only**, not on each card (the owner's request). Every card keeps "Found a mistake? Report it". The landing page says where it is told.
+- **"Coming soon"** stands where an ayah has no commentary, including the ones whose card was dropped in review.

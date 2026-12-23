@@ -1,6 +1,6 @@
 # Progress
 
-**Next action:** Phase 8 is paused by the user after surah 26: do not start surah 25 or below until they ask. When they do, carry on down to surah 2 (`dart run tool/content.dart next`, process in `tool/review/README.md`).
+**Next action:** Phase 8 is paused by the user after surah 25: do not start surah 24 or below until they ask. When they do, carry on down to surah 2 (`dart run tool/content.dart next`, process in `tool/review/README.md`).
 
 ## Phase 0: migrate
 - [x] 0.1 Audit of the web project
@@ -64,4 +64,10 @@ Per unit (`dart run tool/content.dart next`): write from passages, `check` clean
 - [x] 32, 31, 30 (124 ayahs), reviewed, read whole, shipped in content pack 11
 - [x] 29, 28 (157 ayahs), reviewed, read whole, shipped in content pack 12
 - [x] 27, 26 (318 of 320 ayahs), reviewed, read whole, shipped in content pack 13. 27:42 and 26:198 show the general lesson: their theme was turned down three times and dropped
-- [ ] 25 back to 2 (2925 ayahs), paused by the user: see `dart run tool/content.dart status`
+- [x] 25 (77 ayahs), drafts from another model, reviewed again in full (84 of 479 fields corrected), shipped in content pack 14
+- [ ] 24 back to 2 (2848 ayahs), paused by the user
+
+## Reading with commentary
+- [x] Reader opens ayah by ayah with commentary, suggestions and word meanings; pages and scroll stay in the reading options
+- [x] Ayahs read count for the streak; a page finished ayah by ayah counts for the goal and the khatma
+- [x] "Coming soon" where there is no commentary; AI wording only in About, reporting stays on every card: see `dart run tool/content.dart status`

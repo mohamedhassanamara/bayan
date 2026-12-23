@@ -20,6 +20,20 @@ abstract final class Nur {
   static const firstActivityOfDay = 5;
 }
 
+abstract final class ReadRules {
+  /// Seconds a mushaf page must stay open before it counts as read.
+  static const pageSeconds = 20;
+
+  /// Seconds an ayah must stay open before it counts: longer for longer ayahs.
+  static const ayahMinSeconds = 3;
+  static const ayahMaxSeconds = 20;
+  static const wordsPerSecond = 3;
+  static int ayahSeconds(int words) => (words / wordsPerSecond).ceil().clamp(ayahMinSeconds, ayahMaxSeconds);
+
+  /// Pages read ayah by ayah and not finished yet that are remembered.
+  static const openPages = 10;
+}
+
 abstract final class StreakRules {
   static const graceDays = 2;
   static const windowDays = 14;

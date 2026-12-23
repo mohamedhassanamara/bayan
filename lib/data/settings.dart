@@ -31,7 +31,7 @@ abstract final class Prefs {
   static const sounds = Pref('sounds', true);
   static const volume = Pref('volume', 0.7);
   static const haptics = Pref('haptics', true);
-  static const readLayout = Pref('readLayout', 'pages'); // pages, scroll
+  static const readLayout = Pref('readLayout', 'ayah'); // ayah, pages, scroll
   static const readTheme = Pref('readTheme', 'app'); // app, sepia, dark
   static const readTranslation = Pref('readTranslation', false);
   static const readTajweed = Pref('readTajweed', false);

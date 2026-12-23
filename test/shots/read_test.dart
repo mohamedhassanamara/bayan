@@ -15,8 +15,10 @@ void main() {
   final p = sampleProgress(toDay(now));
   final screens = <String, (Widget Function(), Map<String, dynamic>)>{
     'tab': (() => const ReadTab(), {}),
-    'page': (() => const ReaderScreen(start: (surah: 18, ayah: 10)), {}),
-    'page604': (() => const ReaderScreen(start: (surah: 112, ayah: 1)), {'readTheme': 'sepia', 'readTajweed': true}),
+    'single': (() => const ReaderScreen(start: (surah: 67, ayah: 1)), {}),
+    'single_soon': (() => const ReaderScreen(start: (surah: 18, ayah: 10)), {}),
+    'page': (() => const ReaderScreen(start: (surah: 18, ayah: 10)), {'readLayout': 'pages'}),
+    'page604': (() => const ReaderScreen(start: (surah: 112, ayah: 1)), {'readLayout': 'pages', 'readTheme': 'sepia', 'readTajweed': true}),
     'scroll': (() => const ReaderScreen(start: (surah: 67, ayah: 1)), {'readLayout': 'scroll', 'readTranslation': true}),
     'search': (() => const SearchScreen(initial: 'الصلاة'), {}),
   };

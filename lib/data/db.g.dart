@@ -1334,6 +1334,16 @@ class $DayRowsTable extends DayRows with TableInfo<$DayRowsTable, DayRow> {
     requiredDuringInsert: false,
     defaultValue: const Constant(0),
   );
+  static const VerificationMeta _ayahsMeta = const VerificationMeta('ayahs');
+  @override
+  late final GeneratedColumn<int> ayahs = GeneratedColumn<int>(
+    'ayahs',
+    aliasedName,
+    false,
+    type: DriftSqlType.int,
+    requiredDuringInsert: false,
+    defaultValue: const Constant(0),
+  );
   static const VerificationMeta _nurMeta = const VerificationMeta('nur');
   @override
   late final GeneratedColumn<int> nur = GeneratedColumn<int>(
@@ -1365,6 +1375,7 @@ class $DayRowsTable extends DayRows with TableInfo<$DayRowsTable, DayRow> {
     lessons,
     reviews,
     pages,
+    ayahs,
     nur,
     excused,
   ];
@@ -1406,6 +1417,12 @@ class $DayRowsTable extends DayRows with TableInfo<$DayRowsTable, DayRow> {
         pages.isAcceptableOrUnknown(data['pages']!, _pagesMeta),
       );
     }
+    if (data.containsKey('ayahs')) {
+      context.handle(
+        _ayahsMeta,
+        ayahs.isAcceptableOrUnknown(data['ayahs']!, _ayahsMeta),
+      );
+    }
     if (data.containsKey('nur')) {
       context.handle(
         _nurMeta,
@@ -1443,6 +1460,10 @@ class $DayRowsTable extends DayRows with TableInfo<$DayRowsTable, DayRow> {
         DriftSqlType.int,
         data['${effectivePrefix}pages'],
       )!,
+      ayahs: attachedDatabase.typeMapping.read(
+        DriftSqlType.int,
+        data['${effectivePrefix}ayahs'],
+      )!,
       nur: attachedDatabase.typeMapping.read(
         DriftSqlType.int,
         data['${effectivePrefix}nur'],
@@ -1465,6 +1486,9 @@ class DayRow extends DataClass implements Insertable<DayRow> {
   final int lessons;
   final int reviews;
   final int pages;
+
+  /// Ayahs read one by one in the reader (version 4).
+  final int ayahs;
   final int nur;
   final bool excused;
   const DayRow({
@@ -1472,6 +1496,7 @@ class DayRow extends DataClass implements Insertable<DayRow> {
     required this.lessons,
     required this.reviews,
     required this.pages,
+    required this.ayahs,
     required this.nur,
     required this.excused,
   });
@@ -1482,6 +1507,7 @@ class DayRow extends DataClass implements Insertable<DayRow> {
     map['lessons'] = Variable<int>(lessons);
     map['reviews'] = Variable<int>(reviews);
     map['pages'] = Variable<int>(pages);
+    map['ayahs'] = Variable<int>(ayahs);
     map['nur'] = Variable<int>(nur);
     map['excused'] = Variable<bool>(excused);
     return map;
@@ -1493,6 +1519,7 @@ class DayRow extends DataClass implements Insertable<DayRow> {
       lessons: Value(lessons),
       reviews: Value(reviews),
       pages: Value(pages),
+      ayahs: Value(ayahs),
       nur: Value(nur),
       excused: Value(excused),
     );
@@ -1508,6 +1535,7 @@ class DayRow extends DataClass implements Insertable<DayRow> {
       lessons: serializer.fromJson<int>(json['lessons']),
       reviews: serializer.fromJson<int>(json['reviews']),
       pages: serializer.fromJson<int>(json['pages']),
+      ayahs: serializer.fromJson<int>(json['ayahs']),
       nur: serializer.fromJson<int>(json['nur']),
       excused: serializer.fromJson<bool>(json['excused']),
     );
@@ -1520,6 +1548,7 @@ class DayRow extends DataClass implements Insertable<DayRow> {
       'lessons': serializer.toJson<int>(lessons),
       'reviews': serializer.toJson<int>(reviews),
       'pages': serializer.toJson<int>(pages),
+      'ayahs': serializer.toJson<int>(ayahs),
       'nur': serializer.toJson<int>(nur),
       'excused': serializer.toJson<bool>(excused),
     };
@@ -1530,6 +1559,7 @@ class DayRow extends DataClass implements Insertable<DayRow> {
     int? lessons,
     int? reviews,
     int? pages,
+    int? ayahs,
     int? nur,
     bool? excused,
   }) => DayRow(
@@ -1537,6 +1567,7 @@ class DayRow extends DataClass implements Insertable<DayRow> {
     lessons: lessons ?? this.lessons,
     reviews: reviews ?? this.reviews,
     pages: pages ?? this.pages,
+    ayahs: ayahs ?? this.ayahs,
     nur: nur ?? this.nur,
     excused: excused ?? this.excused,
   );
@@ -1546,6 +1577,7 @@ class DayRow extends DataClass implements Insertable<DayRow> {
       lessons: data.lessons.present ? data.lessons.value : this.lessons,
       reviews: data.reviews.present ? data.reviews.value : this.reviews,
       pages: data.pages.present ? data.pages.value : this.pages,
+      ayahs: data.ayahs.present ? data.ayahs.value : this.ayahs,
       nur: data.nur.present ? data.nur.value : this.nur,
       excused: data.excused.present ? data.excused.value : this.excused,
     );
@@ -1558,6 +1590,7 @@ class DayRow extends DataClass implements Insertable<DayRow> {
           ..write('lessons: $lessons, ')
           ..write('reviews: $reviews, ')
           ..write('pages: $pages, ')
+          ..write('ayahs: $ayahs, ')
           ..write('nur: $nur, ')
           ..write('excused: $excused')
           ..write(')'))
@@ -1565,7 +1598,8 @@ class DayRow extends DataClass implements Insertable<DayRow> {
   }
 
   @override
-  int get hashCode => Object.hash(day, lessons, reviews, pages, nur, excused);
+  int get hashCode =>
+      Object.hash(day, lessons, reviews, pages, ayahs, nur, excused);
   @override
   bool operator ==(Object other) =>
       identical(this, other) ||
@@ -1574,6 +1608,7 @@ class DayRow extends DataClass implements Insertable<DayRow> {
           other.lessons == this.lessons &&
           other.reviews == this.reviews &&
           other.pages == this.pages &&
+          other.ayahs == this.ayahs &&
           other.nur == this.nur &&
           other.excused == this.excused);
 }
@@ -1583,6 +1618,7 @@ class DayRowsCompanion extends UpdateCompanion<DayRow> {
   final Value<int> lessons;
   final Value<int> reviews;
   final Value<int> pages;
+  final Value<int> ayahs;
   final Value<int> nur;
   final Value<bool> excused;
   final Value<int> rowid;
@@ -1591,6 +1627,7 @@ class DayRowsCompanion extends UpdateCompanion<DayRow> {
     this.lessons = const Value.absent(),
     this.reviews = const Value.absent(),
     this.pages = const Value.absent(),
+    this.ayahs = const Value.absent(),
     this.nur = const Value.absent(),
     this.excused = const Value.absent(),
     this.rowid = const Value.absent(),
@@ -1600,6 +1637,7 @@ class DayRowsCompanion extends UpdateCompanion<DayRow> {
     this.lessons = const Value.absent(),
     this.reviews = const Value.absent(),
     this.pages = const Value.absent(),
+    this.ayahs = const Value.absent(),
     this.nur = const Value.absent(),
     this.excused = const Value.absent(),
     this.rowid = const Value.absent(),
@@ -1609,6 +1647,7 @@ class DayRowsCompanion extends UpdateCompanion<DayRow> {
     Expression<int>? lessons,
     Expression<int>? reviews,
     Expression<int>? pages,
+    Expression<int>? ayahs,
     Expression<int>? nur,
     Expression<bool>? excused,
     Expression<int>? rowid,
@@ -1618,6 +1657,7 @@ class DayRowsCompanion extends UpdateCompanion<DayRow> {
       if (lessons != null) 'lessons': lessons,
       if (reviews != null) 'reviews': reviews,
       if (pages != null) 'pages': pages,
+      if (ayahs != null) 'ayahs': ayahs,
       if (nur != null) 'nur': nur,
       if (excused != null) 'excused': excused,
       if (rowid != null) 'rowid': rowid,
@@ -1629,6 +1669,7 @@ class DayRowsCompanion extends UpdateCompanion<DayRow> {
     Value<int>? lessons,
     Value<int>? reviews,
     Value<int>? pages,
+    Value<int>? ayahs,
     Value<int>? nur,
     Value<bool>? excused,
     Value<int>? rowid,
@@ -1638,6 +1679,7 @@ class DayRowsCompanion extends UpdateCompanion<DayRow> {
       lessons: lessons ?? this.lessons,
       reviews: reviews ?? this.reviews,
       pages: pages ?? this.pages,
+      ayahs: ayahs ?? this.ayahs,
       nur: nur ?? this.nur,
       excused: excused ?? this.excused,
       rowid: rowid ?? this.rowid,
@@ -1659,6 +1701,9 @@ class DayRowsCompanion extends UpdateCompanion<DayRow> {
     if (pages.present) {
       map['pages'] = Variable<int>(pages.value);
     }
+    if (ayahs.present) {
+      map['ayahs'] = Variable<int>(ayahs.value);
+    }
     if (nur.present) {
       map['nur'] = Variable<int>(nur.value);
     }
@@ -1678,6 +1723,7 @@ class DayRowsCompanion extends UpdateCompanion<DayRow> {
           ..write('lessons: $lessons, ')
           ..write('reviews: $reviews, ')
           ..write('pages: $pages, ')
+          ..write('ayahs: $ayahs, ')
           ..write('nur: $nur, ')
           ..write('excused: $excused, ')
           ..write('rowid: $rowid')
@@ -5095,6 +5141,7 @@ typedef $$DayRowsTableCreateCompanionBuilder = DayRowsCompanion Function({
   Value<int> lessons,
   Value<int> reviews,
   Value<int> pages,
+  Value<int> ayahs,
   Value<int> nur,
   Value<bool> excused,
   Value<int> rowid,
@@ -5104,6 +5151,7 @@ typedef $$DayRowsTableUpdateCompanionBuilder = DayRowsCompanion Function({
   Value<int> lessons,
   Value<int> reviews,
   Value<int> pages,
+  Value<int> ayahs,
   Value<int> nur,
   Value<bool> excused,
   Value<int> rowid,
@@ -5135,6 +5183,11 @@ class $$DayRowsTableFilterComposer
 
   ColumnFilters<int> get pages => $composableBuilder(
     column: $table.pages,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<int> get ayahs => $composableBuilder(
+    column: $table.ayahs,
     builder: (column) => ColumnFilters(column),
   );
 
@@ -5178,6 +5231,11 @@ class $$DayRowsTableOrderingComposer
     builder: (column) => ColumnOrderings(column),
   );
 
+  ColumnOrderings<int> get ayahs => $composableBuilder(
+    column: $table.ayahs,
+    builder: (column) => ColumnOrderings(column),
+  );
+
   ColumnOrderings<int> get nur => $composableBuilder(
     column: $table.nur,
     builder: (column) => ColumnOrderings(column),
@@ -5209,6 +5267,9 @@ class $$DayRowsTableAnnotationComposer
 
   GeneratedColumn<int> get pages =>
       $composableBuilder(column: $table.pages, builder: (column) => column);
+
+  GeneratedColumn<int> get ayahs =>
+      $composableBuilder(column: $table.ayahs, builder: (column) => column);
 
   GeneratedColumn<int> get nur =>
       $composableBuilder(column: $table.nur, builder: (column) => column);
@@ -5249,6 +5310,7 @@ class $$DayRowsTableTableManager
                 Value<int> lessons = const Value.absent(),
                 Value<int> reviews = const Value.absent(),
                 Value<int> pages = const Value.absent(),
+                Value<int> ayahs = const Value.absent(),
                 Value<int> nur = const Value.absent(),
                 Value<bool> excused = const Value.absent(),
                 Value<int> rowid = const Value.absent(),
@@ -5257,6 +5319,7 @@ class $$DayRowsTableTableManager
                 lessons: lessons,
                 reviews: reviews,
                 pages: pages,
+                ayahs: ayahs,
                 nur: nur,
                 excused: excused,
                 rowid: rowid,
@@ -5267,6 +5330,7 @@ class $$DayRowsTableTableManager
                 Value<int> lessons = const Value.absent(),
                 Value<int> reviews = const Value.absent(),
                 Value<int> pages = const Value.absent(),
+                Value<int> ayahs = const Value.absent(),
                 Value<int> nur = const Value.absent(),
                 Value<bool> excused = const Value.absent(),
                 Value<int> rowid = const Value.absent(),
@@ -5275,6 +5339,7 @@ class $$DayRowsTableTableManager
                 lessons: lessons,
                 reviews: reviews,
                 pages: pages,
+                ayahs: ayahs,
                 nur: nur,
                 excused: excused,
                 rowid: rowid,

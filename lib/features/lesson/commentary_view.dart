@@ -33,11 +33,14 @@ class QuotedText extends ConsumerWidget {
   }
 }
 
-/// The commentary of one ayah, honestly labelled.
+/// The commentary of one ayah. How it is written is told in About.
 class CommentaryView extends ConsumerWidget {
-  const CommentaryView({super.key, required this.ayah, this.showEmpty = true});
+  const CommentaryView({super.key, required this.ayah, this.reading = false});
   final AyahRef ayah;
-  final bool showEmpty;
+
+  /// In the reader: with the suggestions a lesson shows in its own steps, and
+  /// a plain note where nothing is written yet.
+  final bool reading;
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final l = context.l;
@@ -45,13 +48,20 @@ class CommentaryView extends ConsumerWidget {
     final async = ref.watch(cardProvider((surah: ayah.surah, ayah: ayah.ayah)));
     if (async.isLoading) return const SizedBox(height: 40);
     final card = async.value;
+    if (card == null && reading) {
+      return Container(
+        width: double.infinity, padding: const EdgeInsets.all(18),
+        decoration: BoxDecoration(color: context.c.card, borderRadius: BorderRadius.circular(Gap.card)),
+        child: Row(children: [Icon(Icons.hourglass_empty_rounded, color: context.c.goldInk), const SizedBox(width: 12), Expanded(child: Text(l.commentarySoon, style: context.t.bodyLarge))]),
+      );
+    }
     if (card == null) {
       final q = [l.genericQ1, l.genericQ2, l.genericQ3, l.genericQ4][(ayah.surah * 31 + ayah.ayah) % 4];
       return Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           _Thought(label: l.reflectionLabel, child: Text(q, style: context.t.titleMedium)),
-          if (showEmpty) Padding(padding: const EdgeInsets.only(top: 10), child: Text(l.noCardNote, style: context.t.bodySmall)),
+          Padding(padding: const EdgeInsets.only(top: 10), child: Text(l.noCardNote, style: context.t.bodySmall)),
         ],
       );
     }
@@ -68,14 +78,19 @@ class CommentaryView extends ConsumerWidget {
         part(l.languageNote, card.note),
         part(l.similarNote, card.similar),
         if (card.reflection != null) _Thought(label: '${l.reflectionLabel} · ${l.suggestionTag}', child: QuotedText(card.reflection!.of(ar), style: context.t.titleMedium)),
-        const SizedBox(height: 16),
+        if (reading && (card.action ?? card.prayer) != null) ...[
+          const SizedBox(height: 18),
+          part('${l.reportPAction} · ${l.suggestionTag}', card.action),
+          part('${l.reportPPrayer} · ${l.suggestionTag}', card.prayer),
+        ] else
+          const SizedBox(height: 16),
         Wrap(
           crossAxisAlignment: WrapCrossAlignment.center,
           children: [
-            Text(l.aiLabel, style: context.t.bodySmall),
+            Text(l.foundMistake, style: context.t.bodySmall),
             Pressable(
               onTap: () => context.push('/report?s=${ayah.surah}&a=${ayah.ayah}&field=commentary'),
-              child: Padding(padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 13), child: Text(l.aiReport, style: context.t.bodySmall!.copyWith(color: context.c.progress, fontWeight: FontWeight.w700))),
+              child: Padding(padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 13), child: Text(l.reportIt, style: context.t.bodySmall!.copyWith(color: context.c.progress, fontWeight: FontWeight.w700))),
             ),
           ],
         ),
