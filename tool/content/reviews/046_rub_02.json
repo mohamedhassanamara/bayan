@@ -426,5 +426,9 @@
  "32.theme.27346fe14209e2d2": {
   "verdict": "supported",
   "id": "T2"
+ },
+ "33.theme.4028cbc185119f39": {
+  "verdict": "supported",
+  "id": "M1"
  }
 }
