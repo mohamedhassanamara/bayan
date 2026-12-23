@@ -1,3 +1,5 @@
+import 'dart:ui';
+
 import 'package:bayan/data/progress.dart';
 import 'package:bayan/domain/dates.dart';
 import 'package:bayan/features/lesson/complete.dart';
@@ -32,6 +34,14 @@ void main() {
       await pumpLook(t, Look.light, () => const LessonScreen(r: long), now: now, progress: base.copyWith(drafts: {long: {...d.value, 'placed': <int>[]}}), settings: tunis);
       await shoot(t, 'lesson${d.key}_long');
       expect(t.takeException(), isNull);
+    });
+  }
+  // Cards of a surah split in parts live in their own asset folder.
+  for (final l in [const Look('tall', size: Size(390, 1500)), const Look('tall_ar', size: Size(390, 1500), ar: true)]) {
+    testWidgets('meaning 68:42 ${l.name}', (t) async {
+      await pumpLook(t, l, () => const LessonScreen(r: (surah: 68, ayah: 42)), now: now, settings: tunis);
+      expect(find.textContaining(l.ar ? 'السعدي' : "Al-Sa'di says"), findsWidgets);
+      await shoot(t, 'lesson_68_42_${l.name}');
     });
   }
   for (final l in Look.all) {

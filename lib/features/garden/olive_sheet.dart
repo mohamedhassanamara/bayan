@@ -10,6 +10,7 @@ import '../../design/widgets.dart';
 import '../../domain/orchard.dart';
 import '../../domain/srs.dart';
 import '../../services/audio.dart';
+import '../lesson/word_sheets.dart';
 import '../lesson/complete.dart' show dayText;
 
 Future<void> showOliveSheet(BuildContext context, int surah, OliveSlot x) => showBayanSheet(context, builder: (_) => _Olive(surah: surah, slot: x));
@@ -82,7 +83,7 @@ class _OliveState extends ConsumerState<_Olive> {
         ),
         VerseText(q.text(r), size: q.text(r).length > 220 ? 23 : 28, ayah: r.ayah, highlightWord: play.isOn(r) && play.word >= 0 ? play.word : null),
         const SizedBox(height: 8),
-        Text(ref.watch(translationProvider).value?[r.surah - 1][r.ayah - 1] ?? '', textDirection: TextDirection.ltr, style: context.t.bodyLarge),
+        TranslationLine(r: r, alone: true),
         const SizedBox(height: 16),
         Wrap(
           spacing: 8, runSpacing: 8,

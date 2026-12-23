@@ -53,9 +53,7 @@ class _AyahSheetState extends ConsumerState<_AyahSheet> {
     final q = ref.watch(quranProvider);
     final s = q.surah(r.surah);
     final text = q.text(r);
-    final en = ref.watch(translationProvider).value?[r.surah - 1][r.ayah - 1] ?? '';
     final mark = ref.watch(progressProvider.select((p) => p.marks[r]));
-    final info = ref.watch(wordInfoProvider(r.surah)).value?[r.ayah - 1];
     final words = coreWords(text);
     final saved = mark?.bookmarked ?? false;
     Widget action(IconData i, String t, VoidCallback f, {bool on = false}) => Expanded(
@@ -77,7 +75,7 @@ class _AyahSheetState extends ConsumerState<_AyahSheet> {
         if (q.sajda.contains(r)) Padding(padding: const EdgeInsets.only(top: 6), child: Align(alignment: AlignmentDirectional.centerStart, child: Pill(l.sajdaHere, color: c.goldInk, background: c.goldSoft))),
         VerseText(text, size: words.length > 40 ? 24 : 28, ayah: r.ayah, onWordTap: (w) => showWordSheet(context, r, w)),
         const SizedBox(height: 8),
-        Text(en, textDirection: TextDirection.ltr, style: context.t.bodyLarge),
+        TranslationLine(r: r),
         const SizedBox(height: 18),
         BayanButton(l.memorizeThis, icon: Icons.spa_rounded, onTap: () {
           final router = GoRouter.of(context);
@@ -104,23 +102,7 @@ class _AyahSheetState extends ConsumerState<_AyahSheet> {
         ),
         SectionTitle(l.commentary),
         CommentaryView(ayah: r),
-        SectionTitle(l.wordByWord),
-        Directionality(
-          textDirection: TextDirection.rtl,
-          child: Wrap(
-            spacing: 8, runSpacing: 10,
-            children: [
-              for (var i = 0; i < words.length; i++)
-                Pressable(
-                  onTap: () => showWordSheet(context, r, i),
-                  child: ConstrainedBox(
-                    constraints: const BoxConstraints(minWidth: 56, maxWidth: 140),
-                    child: Column(children: [Text(words[i], style: verseStyle(context, 23, height: 1.8)), Text(info?[i].gloss ?? '', textDirection: TextDirection.ltr, textAlign: TextAlign.center, maxLines: 2, style: context.t.bodySmall)]),
-                  ),
-                ),
-            ],
-          ),
-        ),
+        WordByWord(r: r),
         const SizedBox(height: 18),
         BayanButton(l.reportIssue, kind: ButtonKind.text, icon: Icons.flag_outlined, onTap: () {
           final router = GoRouter.of(context);

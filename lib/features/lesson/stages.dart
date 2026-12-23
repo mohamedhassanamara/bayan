@@ -80,10 +80,7 @@ class _MeaningState extends ConsumerState<MeaningStage> {
     final text = q.text(r);
     final colour = ref.pref(Prefs.tajweed);
     final spans = ref.watch(spansProvider(r.surah)).value?[r.ayah - 1] ?? const <TajweedSpan>[];
-    final en = ref.watch(translationProvider).value?[r.surah - 1][r.ayah - 1];
     final play = ref.watch(recitationProvider);
-    final info = ref.watch(wordInfoProvider(r.surah)).value?[r.ayah - 1];
-    final card = ref.watch(cardProvider((surah: r.surah, ayah: r.ayah))).value;
     final words = coreWords(text);
     final n = words.length;
     final base = verseSizes[ref.pref(Prefs.verseSize).clamp(0, 3)];
@@ -110,38 +107,13 @@ class _MeaningState extends ConsumerState<MeaningStage> {
           ),
         ),
         const SizedBox(height: 14),
-        Text(en ?? '', style: context.t.bodyLarge!.copyWith(fontSize: 17, height: 1.55), textDirection: TextDirection.ltr),
+        TranslationLine(r: r, style: context.t.bodyLarge!.copyWith(fontSize: 17, height: 1.55)),
         const SizedBox(height: 14),
         Pill(l.tajweedColours, icon: colour ? Icons.palette_rounded : Icons.palette_outlined, selected: colour, onTap: () => ref.put(Prefs.tajweed, !colour)),
         if (colour && spans.isNotEmpty) Padding(padding: const EdgeInsets.only(top: 14), child: _Legend(spans)),
         const SizedBox(height: 24),
         CommentaryView(ayah: r),
-        SectionTitle(l.wordByWord),
-        Directionality(
-          textDirection: TextDirection.rtl,
-          child: SizedBox(width: double.infinity, child: Wrap(
-            spacing: 6,
-            runSpacing: 12,
-            children: [
-              for (var i = 0; i < n; i++)
-                Pressable(
-                  onTap: () => showWordSheet(context, r, i),
-                  onLongPress: () => ref.read(recitationProvider.notifier).playAyah(r, fromWord: i),
-                  child: ConstrainedBox(
-                    constraints: const BoxConstraints(minWidth: 64, maxWidth: 150),
-                    child: Column(
-                      mainAxisSize: MainAxisSize.min,
-                      children: [
-                        Text(words[i], style: verseStyle(context, 25)),
-                        const SizedBox(height: 4),
-                        Text(card?.vocab.where((v) => v.word == i).firstOrNull?.meaning.of(context.isArabic) ?? info?[i].gloss ?? '', textDirection: context.isArabic ? TextDirection.rtl : TextDirection.ltr, textAlign: TextAlign.center, maxLines: 3, overflow: TextOverflow.ellipsis, style: context.t.bodySmall),
-                      ],
-                    ),
-                  ),
-                ),
-            ],
-          )),
-        ),
+        WordByWord(r: r),
       ],
     );
   }

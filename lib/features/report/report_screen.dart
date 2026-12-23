@@ -202,7 +202,7 @@ class _Words extends ConsumerWidget {
     final c = context.c;
     final words = coreWords(ref.watch(quranProvider).text(r));
     final all = ref.watch(wordInfoProvider(r.surah)).value;
-    final info = glosses && all != null ? all[r.ayah - 1] : null;
+    final info = glosses && !context.isArabic && all != null ? all[r.ayah - 1] : null;
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [

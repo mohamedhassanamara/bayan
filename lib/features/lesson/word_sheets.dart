@@ -8,6 +8,7 @@ import '../../data/settings.dart';
 import '../../design/tokens.dart';
 import '../../design/verse.dart';
 import '../../design/widgets.dart';
+import '../../domain/commentary.dart';
 import '../../domain/quran/text.dart';
 import '../../domain/srs.dart';
 import '../../domain/tajweed/tajweed.dart';
@@ -24,7 +25,7 @@ Future<void> showWordSheet(BuildContext context, AyahRef r, int word) => showBay
       final info = ref.watch(wordInfoProvider(r.surah)).value?[r.ayah - 1];
       final w = info != null && word < info.length ? info[word] : null;
       final note = ref.watch(cardProvider((surah: r.surah, ayah: r.ayah))).value?.vocab.where((v) => v.word == word).firstOrNull;
-      final meaning = note?.meaning.of(ar) ?? w?.gloss;
+      final meaning = note?.meaning.of(ar) ?? (ar ? null : w?.gloss);
       final timed = ref.watch(timingsProvider((reciter: ref.pref(Prefs.reciter), surah: r.surah))).value?.containsKey(r.ayah) ?? false;
       Widget line(String a, String? b, {bool verse = false}) => b == null || b.isEmpty
           ? const SizedBox()
@@ -46,6 +47,68 @@ Future<void> showWordSheet(BuildContext context, AyahRef r, int word) => showBay
     },
   ),
 );
+
+/// The words of an ayah with their meaning. The full word list exists only in
+/// English, so in Arabic this shows the words the commentary explains, or nothing.
+class WordByWord extends ConsumerWidget {
+  const WordByWord({super.key, required this.r});
+  final AyahRef r;
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final ar = context.isArabic;
+    final words = coreWords(ref.watch(quranProvider).text(r));
+    final info = ref.watch(wordInfoProvider(r.surah)).value?[r.ayah - 1];
+    final notes = {for (final v in ref.watch(cardProvider((surah: r.surah, ayah: r.ayah))).value?.vocab ?? const <VocabNote>[]) v.word: v.meaning.of(ar)};
+    final shown = [for (var i = 0; i < words.length; i++) if (!ar || notes.containsKey(i)) i];
+    if (shown.isEmpty) return const SizedBox(height: 8);
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        SectionTitle(context.l.wordByWord),
+        Directionality(
+          textDirection: TextDirection.rtl,
+          child: Wrap(
+            spacing: 6, runSpacing: 12,
+            children: [
+              for (final i in shown)
+                Pressable(
+                  onTap: () => showWordSheet(context, r, i),
+                  onLongPress: () => ref.read(recitationProvider.notifier).playAyah(r, fromWord: i),
+                  child: ConstrainedBox(
+                    constraints: const BoxConstraints(minWidth: 64, maxWidth: 150),
+                    child: Column(
+                      mainAxisSize: MainAxisSize.min,
+                      children: [
+                        Text(words[i], style: verseStyle(context, 25)),
+                        const SizedBox(height: 4),
+                        Text(notes[i] ?? info?[i].gloss ?? '', textDirection: ar ? TextDirection.rtl : TextDirection.ltr, textAlign: TextAlign.center, maxLines: 3, overflow: TextOverflow.ellipsis, style: context.t.bodySmall),
+                      ],
+                    ),
+                  ),
+                ),
+            ],
+          ),
+        ),
+      ],
+    );
+  }
+}
+
+/// The English translation. In Arabic it gives way to commentary that explains the ayah.
+class TranslationLine extends ConsumerWidget {
+  const TranslationLine({super.key, required this.r, this.style, this.alone = false});
+  final AyahRef r;
+
+  /// No commentary below it: in Arabic the meaning takes the translation's place.
+  final bool alone;
+  final TextStyle? style;
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final theme = context.isArabic ? ref.watch(cardProvider((surah: r.surah, ayah: r.ayah))).value?.theme : null;
+    if (theme != null) return alone ? Text(theme.of(true), style: style ?? context.t.bodyLarge) : const SizedBox();
+    return Text(ref.watch(translationProvider).value?[r.surah - 1][r.ayah - 1] ?? '', textDirection: TextDirection.ltr, style: style ?? context.t.bodyLarge);
+  }
+}
 
 /// The rule behind a coloured letter, with steps through the ayah's other rules.
 Future<void> showRuleSheet(BuildContext context, AyahRef r, List<TajweedSpan> spans, TajweedSpan first, {ValueChanged<TajweedSpan?>? onSelect}) async {
