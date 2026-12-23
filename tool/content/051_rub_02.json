@@ -1,0 +1,1400 @@
+{
+ "31": {
+  "theme": {
+   "en": "Ibrahim asked the angels: what is your concern, and what have you been sent to do?",
+   "ar": "سأل إبراهيم الملائكة: ما شأنكم؟ وبم أرسلكم الله؟",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains that Ibrahim sensed they were messengers whom Allah had sent for some important matter.",
+   "ar": "يوضح السعدي أن إبراهيم أحس بأنهم رسل أرسلهم الله لأمر مهم.",
+   "src": [
+    "S3"
+   ]
+  },
+  "action": {
+   "en": "When someone comes to you, ask what brought them and hear the whole answer.",
+   "ar": "إذا جاءك أحد، فاسأله عما جاء به، واستمع إلى جوابه كاملا.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "your matter, your business",
+    "ar": "خطبكم: شأنكم",
+    "src": [
+     "M1",
+     "K2"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "the messengers, here angels",
+    "ar": "المرسلون: المبعوثون، والمراد هنا الملائكة",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "32": {
+  "theme": {
+   "en": "The angels answered that Allah had sent them to a wrongdoing people. These were the people of Lut, who joined partners with Allah, denied their messenger, and did an indecency that no one had done before them.",
+   "ar": "أجابت الملائكة بأن الله أرسلهم إلى قوم مجرمين. وهم قوم لوط، أشركوا بالله، وكذبوا رسولهم، وفعلوا فاحشة لم يسبقهم إليها أحد.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "we have been sent",
+    "ar": "أرسلنا: بعثنا الله",
+    "src": [
+     "M1",
+     "N2"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "criminals, people of grave sin",
+    "ar": "مجرمين: مرتكبين للذنوب القبيحة",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "33": {
+  "theme": {
+   "en": "The angels say they were sent to destroy, with stones of hardened clay, a people who had disbelieved in Allah. Lut was in their town.",
+   "ar": "تقول الملائكة إنهم أرسلوا ليهلكوا بحجارة من طين متصلب قوما كفروا بالله، وكان لوط في قريتهم.",
+   "src": [
+    "M1",
+    "N2",
+    "K1"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir recalls what Ibrahim and the angels said about Lut: {{ayah:29:32:0-15}}.",
+   "ar": "يذكر ابن كثير ما قاله إبراهيم والملائكة عن لوط: {{ayah:29:32:0-15}}.",
+   "src": [
+    "K1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "so that we send",
+    "ar": "لنرسل: لنبعث",
+    "src": [
+     "M1",
+     "E1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "stones",
+    "ar": "حجارة: جمع حجر",
+    "src": [
+     "M1",
+     "E1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "clay",
+    "ar": "طين: تراب مخلوط بالماء",
+    "src": [
+     "M1",
+     "N2"
+    ]
+   }
+  ]
+ },
+ "34": {
+  "theme": {
+   "en": "The stones are marked in your Lord's presence, Ibrahim, for those who go beyond Allah's limits in disbelief and sin. They are the disbelievers among the people of Lut.",
+   "ar": "هذه الحجارة معلمة عند ربك يا إبراهيم، لمن تجاوزوا حدود الله في الكفر والمعاصي، وهم الكافرون من قوم لوط.",
+   "src": [
+    "M1",
+    "T5"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di recalls that Ibrahim pleaded about the people of Lut, hoping Allah would keep the punishment from them. He was told that his Lord's command had already come.",
+   "ar": "يذكر السعدي أن إبراهيم أخذ يجادل في قوم لوط لعل الله يدفع عنهم العذاب، فقيل له إن أمر ربه قد جاء.",
+   "src": [
+    "S2"
+   ]
+  },
+  "prayer": {
+   "en": "Make duaa for someone you care about, that Allah guides them and has mercy on them.",
+   "ar": "ادع لشخص يهمك أمره أن يهديه الله ويرحمه.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "marked",
+    "ar": "مسومة: عليها علامة",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "for those who go beyond the limits",
+    "ar": "للمسرفين: للمتجاوزين حدود الله",
+    "src": [
+     "M1",
+     "T5"
+    ]
+   }
+  ]
+ },
+ "35": {
+  "theme": {
+   "en": "Allah brought the believers out of the town of Lut's people, so that the punishment of the wrongdoers would not reach them.",
+   "ar": "أخرج الله المؤمنين من قرية قوم لوط، حتى لا يصيبهم عذاب المجرمين.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir explains that they were Lut and his household, except his wife.",
+   "ar": "يوضح ابن كثير أنهم لوط وأهل بيته إلا امرأته.",
+   "src": [
+    "K1"
+   ]
+  },
+  "similar": {
+   "en": "Al-Baghawi links this to the command given to Lut: {{ayah:11:81:8-12}}.",
+   "ar": "يربط البغوي هذا بالأمر الذي وجه إلى لوط: {{ayah:11:81:8-12}}.",
+   "src": [
+    "B1"
+   ]
+  },
+  "reflection": {
+   "en": "When did you feel that Allah had brought you safely out of something hard?",
+   "ar": "متى شعرت بأن الله أخرجك سالما من أمر صعب؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "so We brought out",
+    "ar": "فأخرجنا: فأبعدنا عن المكان",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "the believers",
+    "ar": "المؤمنين: أهل الإيمان بالله",
+    "src": [
+     "N1",
+     "T1"
+    ]
+   }
+  ]
+ },
+ "36": {
+  "theme": {
+   "en": "In that town there was only one house of Muslims, the household of Lut.",
+   "ar": "لم يكن في تلك القرية إلا بيت واحد من المسلمين، وهو بيت لوط.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "One explanation in al-Tabari says that if there had been more, Allah would have saved them too, so that people know that faith is kept safe with Allah and is not lost.",
+   "ar": "في قول نقله الطبري: لو كان فيها أكثر من ذلك لأنجاهم الله، ليعلم الناس أن الإيمان محفوظ عند الله لا يضيع.",
+   "src": [
+    "T2"
+   ]
+  },
+  "action": {
+   "en": "Do one small act of faith together at home, such as reading an ayah as a family.",
+   "ar": "افعلوا في البيت معا عملا صغيرا من أعمال الإيمان، كقراءة آية مع الأسرة.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "We found",
+    "ar": "وجدنا: لقينا",
+    "src": [
+     "M1",
+     "E1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "a house, here a household",
+    "ar": "بيت: مسكن، والمراد هنا أهله",
+    "src": [
+     "B1",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "37": {
+  "theme": {
+   "en": "Allah left in the town of Lut's people a trace of what befell them, a lesson for those who fear the painful punishment.",
+   "ar": "ترك الله في قرية قوم لوط أثرا مما أصابهم، عبرة لمن يخافون العذاب الموجع.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "One lesson al-Sa'di draws is the wisdom in Allah telling us the stories of the good and the wicked, so that people learn from where each path led.",
+   "ar": "من الدروس التي يستخلصها السعدي أن من الحكمة أن يقص الله على عباده أخبار الأخيار والفجار، ليعتبروا بما صارت إليه أحوالهم.",
+   "src": [
+    "S3"
+   ]
+  },
+  "reflection": {
+   "en": "Which place or story from the past has made you stop and think?",
+   "ar": "أي مكان أو قصة من الماضي جعلتك تتوقف وتفكر؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "and We left",
+    "ar": "وتركنا: وأبقينا",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "a sign, a lesson",
+    "ar": "آية: علامة وعبرة",
+    "src": [
+     "N1",
+     "B1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "painful",
+    "ar": "الأليم: الموجع",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "38": {
+  "theme": {
+   "en": "In the story of Musa too there is a sign for those who fear the painful punishment. Allah sent him to Pharaoh with clear proofs and miracles.",
+   "ar": "وفي قصة موسى أيضا آية لمن يخاف العذاب الموجع، حين أرسله الله إلى فرعون بحجج ومعجزات واضحة.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "action": {
+   "en": "Read a passage about Musa and Pharaoh with its meaning.",
+   "ar": "اقرأ مقطعا عن موسى وفرعون مع معناه.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "We sent him",
+    "ar": "أرسلناه: بعثناه",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "with an authority, a proof",
+    "ar": "بسلطان: بحجة قاطعة",
+    "src": [
+     "B1",
+     "K2"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "clear",
+    "ar": "مبين: ظاهر واضح",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "39": {
+  "theme": {
+   "en": "Pharaoh turned away from the truth, relying on his power and his troops. He said that Musa was a magician or a madman.",
+   "ar": "أعرض فرعون عن الحق معتدا بقوته وجنده، وقال عن موسى إنه ساحر أو إنه مجنون.",
+   "src": [
+    "M1",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi explains that the word for his support is used for the pillar that strengthens a building. Here it means the troops he relied on for strength.",
+   "ar": "يوضح البغوي أن الركن في الأصل ما يقوى به البنيان، والمراد به هنا جموعه وجنوده الذين كان يتقوى بهم.",
+   "src": [
+    "B1"
+   ]
+  },
+  "similar": {
+   "en": "Al-Sa'di says that Pharaoh knew Musa was truthful, and cites the words {{ayah:27:14:0-5}}.",
+   "ar": "يقول السعدي إن فرعون كان يعلم أن موسى صادق، ويستشهد بقوله تعالى: {{ayah:27:14:0-5}}.",
+   "src": [
+    "S2"
+   ]
+  },
+  "reflection": {
+   "en": "What helps a person stay open to the truth when they have power and support?",
+   "ar": "ما الذي يساعد الإنسان على قبول الحق وهو صاحب قوة وأنصار؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "so he turned away",
+    "ar": "فتولى: فأعرض",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 1,
+    "en": "with his support, his strength",
+    "ar": "بركنه: بقوته وجنوده",
+    "src": [
+     "B1",
+     "T5"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "a madman",
+    "ar": "مجنون: فاقد العقل",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "40": {
+  "theme": {
+   "en": "Allah seized Pharaoh and his troops and cast them into the sea, and they drowned. Pharaoh had done what deserves blame, with his denial and his claim to be a god.",
+   "ar": "أخذ الله فرعون وجنوده وألقاهم في البحر فغرقوا. وقد أتى فرعون ما يلام عليه من التكذيب وادعاء أنه إله.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "and his troops",
+    "ar": "وجنوده: وجيشه",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "so We threw them",
+    "ar": "فنبذناهم: فألقيناهم",
+    "src": [
+     "K1",
+     "T2"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "the sea",
+    "ar": "اليم: البحر",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "one who has done what he is blamed for",
+    "ar": "مليم: أتى بما يلام عليه",
+    "src": [
+     "T4",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "41": {
+  "theme": {
+   "en": "In the story of Ad, the people of Hud, there is also a sign. Allah sent on them a wind with no blessing in it. It carried no rain and pollinated no trees.",
+   "ar": "وفي قصة عاد، قوم هود، آية أيضا، حين أرسل الله عليهم ريحا لا بركة فيها، لا تحمل مطرا ولا تلقح شجرا.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Tabari reports a contrast: Allah sends other winds ahead of His mercy and gives life through them to trees, but this wind held no good at all.",
+   "ar": "ينقل الطبري مقارنة: فالله يرسل رياحا بين يدي رحمته فيحيي بها الشجر، أما هذه الريح فلم يكن فيها من الخير شيء.",
+   "src": [
+    "T11",
+    "T12"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 5,
+    "en": "the wind",
+    "ar": "الريح: الهواء المتحرك",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "barren, bringing no good",
+    "ar": "العقيم: التي لا خير فيها ولا بركة",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "42": {
+  "theme": {
+   "en": "The wind sent on Ad left nothing it came upon, neither people nor property, without destroying it and making it like something decayed and crumbling.",
+   "ar": "لم تترك الريح التي أرسلت على عاد شيئا مرت عليه من نفس أو مال إلا دمرته، وجعلته كالشيء البالي المتفتت.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "They were a strong people. Al-Sa'di says that the One who destroyed them despite their strength is perfect in power, and nothing is beyond His ability.",
+   "ar": "كانوا أهل قوة وبطش. ويقول السعدي إن إهلاكهم على قوتهم دليل على كمال قوة الله واقتداره، فلا يعجزه شيء.",
+   "src": [
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "How does remembering Allah's power change the way you see your own strength?",
+   "ar": "كيف يغير تذكر قوة الله نظرتك إلى قوتك أنت؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "it leaves",
+    "ar": "تذر: تترك",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "it came upon",
+    "ar": "أتت: مرت",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "like something decayed",
+    "ar": "كالرميم: كالشيء البالي المتفتت",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "43": {
+  "theme": {
+   "en": "In the story of Thamud, the people of Salih, there is also a sign. They were told to enjoy their life for three days, until their time ran out.",
+   "ar": "وفي قصة ثمود، قوم صالح، آية أيضا، حين قيل لهم أن يتمتعوا بحياتهم 3 أيام حتى تنتهي آجالهم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Allah had sent them the she-camel as a clear sign, but it only made them more defiant. After they killed it, they were given these three days.",
+   "ar": "كان الله قد بعث لهم الناقة آية واضحة، فلم يزدهم ذلك إلا عتوا. ولما عقروها أمهلوا هذه الأيام الثلاثة.",
+   "src": [
+    "S1",
+    "B1"
+   ]
+  },
+  "reflection": {
+   "en": "What good would you like to give your free time to?",
+   "ar": "في أي خير تحب أن تقضي وقت فراغك؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 5,
+    "en": "enjoy yourselves",
+    "ar": "تمتعوا: انتفعوا بحياتكم",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "a time, here a set term",
+    "ar": "حين: وقت، والمراد هنا انتهاء آجالهم",
+    "src": [
+     "B1",
+     "T2"
+    ]
+   }
+  ]
+ },
+ "44": {
+  "theme": {
+   "en": "Thamud were too proud to obey their Lord's command, so the blast of punishment seized them.",
+   "ar": "تكبرت ثمود عن أمر ربها، فأخذتها صاعقة العذاب.",
+   "src": [
+    "M1",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "The last word is explained in two ways: they were seeing their punishment with their own eyes, or they were waiting for it, having been warned of it three days before.",
+   "ar": "فسرت الكلمة الأخيرة على وجهين: أنهم كانوا يرون عقوبتهم بأعينهم، أو أنهم كانوا ينتظرونها بعد أن أنذروا بها قبل نزولها بثلاثة أيام.",
+   "src": [
+    "S1",
+    "M1"
+   ]
+  },
+  "action": {
+   "en": "When someone gives you fair advice, thank them before you reply.",
+   "ar": "إذا نصحك أحد نصيحة منصفة، فاشكره قبل أن ترد.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "so they were defiant",
+    "ar": "فعتوا: فتكبروا وعصوا",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "the blast, a destroying punishment",
+    "ar": "الصاعقة: العذاب المهلك",
+    "src": [
+     "B1",
+     "S1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "seeing, or waiting",
+    "ar": "ينظرون: يرون، أو ينتظرون",
+    "src": [
+     "S1",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "45": {
+  "theme": {
+   "en": "When the punishment came down on Thamud, they could not repel it, escape it or rise from it, and they had no power to defend themselves.",
+   "ar": "لما نزل العذاب بثمود لم يستطيعوا دفعه ولا الهرب منه ولا النهوض، ولم تكن لهم قوة يمتنعون بها.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "prayer": {
+   "en": "In your prayer, thank Allah for whatever strength He has given you.",
+   "ar": "في صلاتك، اشكر الله على ما أعطاك من قوة.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "they were able",
+    "ar": "استطاعوا: قدروا",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "standing, rising up",
+    "ar": "قيام: نهوض",
+    "src": [
+     "N1",
+     "K1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "able to defend themselves",
+    "ar": "منتصرين: قادرين على الدفاع عن أنفسهم",
+    "src": [
+     "N1",
+     "K1"
+    ]
+   }
+  ]
+ },
+ "46": {
+  "theme": {
+   "en": "Before all these, Allah destroyed the people of Nuh by drowning. They were a people who had left obedience to Him.",
+   "ar": "وقبل هؤلاء جميعا أهلك الله قوم نوح بالغرق، فقد كانوا قوما خارجين عن طاعته.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Those who came after them were Ad, Thamud and Pharaoh's people. Al-Sa'di says this is Allah's way with those who disobey Him.",
+   "ar": "والذين جاؤوا بعدهم هم عاد وثمود وقوم فرعون. ويقول السعدي إن هذه سنة الله فيمن عصاه.",
+   "src": [
+    "B2",
+    "S2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "and the people of",
+    "ar": "وقوم: وجماعة",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "before",
+    "ar": "قبل: في زمن سابق",
+    "src": [
+     "M1",
+     "B2"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "disobedient, outside Allah's obedience",
+    "ar": "فاسقين: خارجين عن طاعة الله",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "47": {
+  "theme": {
+   "en": "Allah built the sky with strength and great power, and perfected it. He is the One who widens its expanses.",
+   "ar": "بنى الله السماء بقوة وقدرة عظيمة وأتقنها، وهو الموسع لأرجائها.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "The end of the verse is also explained in other ways. Ibn Abbas is reported to have said it means that Allah is able, and also that He gives His creation ample provision.",
+   "ar": "ولآخر الآية تفسيرات أخرى. فقد نقل عن ابن عباس أن معناه أن الله قادر، ونقل عنه أيضا أن الله يوسع الرزق على خلقه.",
+   "src": [
+    "B1",
+    "B2",
+    "S1"
+   ]
+  },
+  "prayer": {
+   "en": "As you bow and glorify your Lord, bring to mind that He built the sky with strength.",
+   "ar": "حين تركع وتسبح ربك، استحضر أنه بنى السماء بقوة.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "We built it",
+    "ar": "بنيناها: أقمنا بناءها",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "with strength",
+    "ar": "بأيد: بقوة",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "surely widening",
+    "ar": "لموسعون: نجعل الشيء واسعا",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "48": {
+  "theme": {
+   "en": "Allah made the earth like a spread for its people, so that they can settle on it. How excellently He prepared it.",
+   "ar": "جعل الله الأرض ممهدة كالفراش للخلق ليستقروا عليها، فنعم من مهدها.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di lists what this makes possible: homes, planting and crops, sitting, and travelling the roads that lead people to where they want to go.",
+   "ar": "يعدد السعدي ما يتيسر للناس بذلك: المساكن والغرس والزرع والجلوس، وسلوك الطرق التي توصلهم إلى مقاصدهم.",
+   "src": [
+    "S1"
+   ]
+  },
+  "action": {
+   "en": "Walk outside for a few minutes, and count what the ground under you makes possible.",
+   "ar": "امش في الخارج بضع دقائق، وعدد ما تتيحه لك الأرض التي تمشي عليها.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "We spread it out",
+    "ar": "فرشناها: بسطناها ومهدناها",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "how excellent",
+    "ar": "فنعم: كلمة مدح",
+    "src": [
+     "M1",
+     "E2"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "those who smooth and prepare",
+    "ar": "الماهدون: الباسطون المهيئون",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "49": {
+  "theme": {
+   "en": "Of everything Allah created two kinds, such as male and female, sky and earth, land and sea, so that people remember His power and that He is One.",
+   "ar": "خلق الله من كل شيء صنفين، كالذكر والأنثى، والسماء والأرض، والبر والبحر، ليتذكر الناس قدرته ووحدانيته.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Pairs in creation point to the Creator: the One who made them is single, with no partner.",
+   "ar": "الأزواج في الخلق تدل على الخالق، فالذي خلقها فرد لا شريك له.",
+   "src": [
+    "B2",
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "Which pair in creation, such as night and day, makes you think most about its Creator?",
+   "ar": "أي زوجين في الخلق، كالليل والنهار، يجعلك تتفكر أكثر في خالقهما؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "two kinds, a pair",
+    "ar": "زوجين: صنفين مختلفين",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "you remember, take heed",
+    "ar": "تذكرون: تتعظون وتعتبرون",
+    "src": [
+     "M1",
+     "B2"
+    ]
+   }
+  ]
+ },
+ "50": {
+  "theme": {
+   "en": "People are told to flee from Allah's punishment to His mercy, by believing in Him and His Messenger and by obeying Him. The Messenger is a clear warner to them.",
+   "ar": "يؤمر الناس بأن يفروا من عقاب الله إلى رحمته، بالإيمان به وبرسوله وبطاعته. والرسول نذير لهم واضح الإنذار.",
+   "src": [
+    "N1",
+    "M1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains why turning to Allah is called fleeing. You flee from everything you fear, except Allah: the more you fear Him, the more you flee to Him.",
+   "ar": "يبين السعدي لماذا سمي الرجوع إلى الله فرارا. فكل من خفت منه فررت منه إلا الله، فبقدر خوفك منه يكون فرارك إليه.",
+   "src": [
+    "S2"
+   ]
+  },
+  "reflection": {
+   "en": "Which step towards what Allah loves would you like to take next?",
+   "ar": "أي خطوة نحو ما يحبه الله تود أن تخطوها الآن؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "so flee",
+    "ar": "ففروا: فاهربوا",
+    "src": [
+     "B1",
+     "T1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "a warner",
+    "ar": "نذير: منذر يخوف من العذاب",
+    "src": [
+     "S2",
+     "T2"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "clear",
+    "ar": "مبين: واضح",
+    "src": [
+     "M1",
+     "T4"
+    ]
+   }
+  ]
+ },
+ "51": {
+  "theme": {
+   "en": "Do not set up another god to be worshipped with Allah. The Messenger is a clear warner to you from Him.",
+   "ar": "لا تعبدوا مع الله معبودا سواه. والرسول نذير لكم من الله بين الإنذار.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di says this is the root of fleeing to Allah: to leave whatever is worshipped besides Him, and to give worship, fear, hope and duaa sincerely to Him.",
+   "ar": "يقول السعدي إن هذا أصل الفرار إلى الله: أن يترك العبد كل ما يعبد من دونه، ويخلص له العبادة والخوف والرجاء والدعاء.",
+   "src": [
+    "S1"
+   ]
+  },
+  "prayer": {
+   "en": "As you make duaa, direct your fear and your hope to Allah alone.",
+   "ar": "وأنت تدعو، وجه خوفك ورجاءك إلى الله وحده.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "you make, set up",
+    "ar": "تجعلوا: تتخذوا",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "a god, one who is worshipped",
+    "ar": "إلها: معبودا",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "52": {
+  "theme": {
+   "en": "As the people of Makkah denied Muhammad, earlier nations denied their messengers. No messenger came to them without their calling him a magician or a madman.",
+   "ar": "كما كذب أهل مكة محمدا كذبت الأمم السابقة رسلها، فما جاءهم رسول إلا قالوا عنه إنه ساحر أو إنه مجنون.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains that with these words Allah comforts His Messenger: such claims were always the habit of those who denied the messengers.",
+   "ar": "يوضح السعدي أن الله يسلي رسوله بهذا، فمثل هذه الأقوال كانت دائما عادة المكذبين للرسل.",
+   "src": [
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "How does it help you in a difficulty to know that others have been through the same?",
+   "ar": "كيف يعينك في الشدة أن تعلم أن غيرك مر بمثلها؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "came to",
+    "ar": "أتى: جاء",
+    "src": [
+     "M1",
+     "E2"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "a magician",
+    "ar": "ساحر: من يعمل السحر",
+    "src": [
+     "M1",
+     "E2"
+    ]
+   },
+   {
+    "w": 12,
+    "en": "a madman",
+    "ar": "مجنون: فاقد العقل",
+    "src": [
+     "M1",
+     "E2"
+    ]
+   }
+  ]
+ },
+ "53": {
+  "theme": {
+   "en": "Did the earlier and later disbelievers advise one another to deny the messengers? No. Their going beyond all bounds is what united them in it.",
+   "ar": "هل أوصى الكفار المتقدمون والمتأخرون بعضهم بعضا بتكذيب الرسل؟ لا، بل جمعهم على ذلك طغيانهم.",
+   "src": [
+    "M1",
+    "M2",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di notes the other side too. The hearts of the believers were alike in accepting the truth and seeking it, so they hurried to believe in their messengers and to honour them.",
+   "ar": "ويذكر السعدي الجانب الآخر أيضا: فالمؤمنون تشابهت قلوبهم في الإذعان للحق وطلبه، فبادروا إلى الإيمان برسلهم وتعظيمهم.",
+   "src": [
+    "S3"
+   ]
+  },
+  "action": {
+   "en": "Spend some time with a person whose love of good encourages yours.",
+   "ar": "اقض بعض الوقت مع شخص يشجعك حبه للخير على الخير.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "did they advise one another?",
+    "ar": "أتواصوا: هل أوصى بعضهم بعضا؟",
+    "src": [
+     "K2",
+     "B1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "going beyond the limits",
+    "ar": "طاغون: متجاوزون للحد",
+    "src": [
+     "T8",
+     "K2"
+    ]
+   }
+  ]
+ },
+ "54": {
+  "theme": {
+   "en": "The Messenger is told to turn away from those who deny him. He is not to blame, for he has conveyed what he was sent with.",
+   "ar": "يؤمر الرسول بأن يعرض عن المكذبين، فلا لوم عليه، لأنه بلغ ما أرسل به.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Commentators say that when this verse came down, the Prophet was grieved and it was hard on his Companions. They thought that revelation had stopped. Then Allah sent down the next verse.",
+   "ar": "يذكر المفسرون أن النبي حزن لما نزلت هذه الآية، واشتد ذلك على أصحابه، وظنوا أن الوحي قد انقطع، فأنزل الله الآية التالية.",
+   "src": [
+    "B2"
+   ]
+  },
+  "reflection": {
+   "en": "What changes for you when you do your part honestly and leave the result to Allah?",
+   "ar": "ما الذي يتغير فيك حين تؤدي ما عليك بصدق وتترك النتيجة لله؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "so turn away",
+    "ar": "فتول: فأعرض",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "one to be blamed",
+    "ar": "بملوم: بمن يقع عليه اللوم",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "55": {
+  "theme": {
+   "en": "The Messenger is told to keep on advising and reminding, for a reminder benefits people of faith.",
+   "ar": "يؤمر الرسول بأن يداوم على الوعظ والتذكير، فالتذكير ينتفع به أهل الإيمان.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains that some reminders are about things believers already know but have become distracted from. They are repeated so that they settle in the mind, are acted on, and bring new energy.",
+   "ar": "يوضح السعدي أن من التذكير ما يكون بأمر يعلمه المؤمنون لكن غفلوا عنه، فيكرر عليهم ليرسخ في أذهانهم، ويعملوا به، ويحدث لهم نشاطا.",
+   "src": [
+    "S2"
+   ]
+  },
+  "action": {
+   "en": "Kindly remind a friend of something good that you both know.",
+   "ar": "ذكر صديقا بلطف بأمر حسن تعرفانه معا.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "and remind, advise",
+    "ar": "وذكر: وعظ ونبه",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "the reminder",
+    "ar": "الذكرى: التذكير والموعظة",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "it benefits",
+    "ar": "تنفع: تفيد",
+    "src": [
+     "M1",
+     "S3"
+    ]
+   }
+  ]
+ },
+ "56": {
+  "theme": {
+   "en": "Allah created the jinn and human beings to worship Him alone.",
+   "ar": "خلق الله الجن والإنس لعبادته وحده.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains that this worship includes knowing Allah, loving Him and turning to Him. The more a person knows of their Lord, the more complete their worship is.",
+   "ar": "يوضح السعدي أن هذه العبادة تتضمن معرفة الله ومحبته والإنابة إليه، وكلما ازداد العبد معرفة بربه كانت عبادته أكمل.",
+   "src": [
+    "S1"
+   ]
+  },
+  "action": {
+   "en": "Learn the meaning of one of Allah's names, and call on Him by it.",
+   "ar": "تعلم معنى اسم من أسماء الله، وادعه به.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "I created",
+    "ar": "خلقت: أوجدت من العدم",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "and human beings",
+    "ar": "والإنس: والبشر",
+    "src": [
+     "M1",
+     "E1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "to worship Me",
+    "ar": "ليعبدون: ليعبدوني",
+    "src": [
+     "M1",
+     "K3"
+    ]
+   }
+  ]
+ },
+ "57": {
+  "theme": {
+   "en": "Allah wants no provision from His creation, and does not want them to feed Him. He is in no need of them. They are the ones in need of Him in all their states.",
+   "ar": "لا يريد الله من خلقه رزقا، ولا يريد منهم أن يطعموه. فهو غير محتاج إليهم، بل هم الفقراء إليه في جميع أحوالهم.",
+   "src": [
+    "M1",
+    "N2"
+   ]
+  },
+  "prayer": {
+   "en": "Bring your needs to Allah in duaa, the small ones too, knowing that He needs nothing.",
+   "ar": "ارفع حاجاتك إلى الله في دعائك، حتى الصغيرة منها، وأنت تعلم أنه لا يحتاج إلى شيء.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "I want",
+    "ar": "أريد: أطلب",
+    "src": [
+     "M1",
+     "E1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "provision",
+    "ar": "رزق: عطاء ينتفع به",
+    "src": [
+     "M1",
+     "E1"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "they feed Me",
+    "ar": "يطعمون: يقدموا لي الطعام",
+    "src": [
+     "M1",
+     "E1"
+    ]
+   }
+  ]
+ },
+ "58": {
+  "theme": {
+   "en": "Allah is the One who provides for all His creation. Everyone needs His provision. His is all power, and nothing can overcome Him.",
+   "ar": "الله هو الذي يرزق خلقه جميعا، وكلهم محتاجون إلى رزقه. له القوة كلها، ولا يغلبه شيء.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di points out that it is part of Allah's strength that He has brought His provision to the whole world.",
+   "ar": "ينبه السعدي إلى أن من قوة الله أنه أوصل رزقه إلى جميع العالم.",
+   "src": [
+    "S1"
+   ]
+  },
+  "action": {
+   "en": "At your next meal, pause for a moment and thank the One who provided it.",
+   "ar": "عند وجبتك القادمة، توقف لحظة واشكر من رزقك إياها.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "the Provider, who gives much",
+    "ar": "الرزاق: كثير الرزق لخلقه",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "strength, power",
+    "ar": "القوة: القدرة",
+    "src": [
+     "N1",
+     "S1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "the Firm, the Strong",
+    "ar": "المتين: الشديد القوة",
+    "src": [
+     "T2",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "59": {
+  "theme": {
+   "en": "Those who wronged themselves by denying the Messenger Muhammad have a share of punishment like the share of those before them. It is coming, so they should not ask for it early.",
+   "ar": "للذين ظلموا بتكذيبهم الرسول محمدا نصيب من العذاب مثل نصيب أصحابهم السابقين. وهو آتيهم، فلا يطلبوا تعجيله.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi explains that the word for share first meant a large bucket full of water. It then came to be used for a portion or share.",
+   "ar": "يوضح البغوي أن أصل كلمة الذنوب في اللغة الدلو العظيمة المملوءة ماء، ثم استعملت في الحظ والنصيب.",
+   "src": [
+    "B1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "they did wrong",
+    "ar": "ظلموا: وقعوا في الظلم، وهو هنا التكذيب",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "a share, originally a large bucket",
+    "ar": "ذنوبا: نصيبا، وأصلها الدلو العظيمة",
+    "src": [
+     "B1",
+     "T3"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "their companions, those like them before",
+    "ar": "أصحابهم: أمثالهم من السابقين",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "60": {
+  "theme": {
+   "en": "Ruin and loss await those who disbelieved in Allah and denied their messenger, on the day they are promised, when the punishment comes down on them. That is the Day of Resurrection.",
+   "ar": "هلاك وخسارة للذين كفروا بالله وكذبوا رسولهم، من اليوم الذي يوعدون فيه بنزول العذاب بهم، وهو يوم القيامة.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi also mentions the view that the promised day here is the day of Badr.",
+   "ar": "ويذكر البغوي قولا آخر، وهو أن اليوم المقصود هنا يوم بدر.",
+   "src": [
+    "B2"
+   ]
+  },
+  "prayer": {
+   "en": "Ask Allah for safety on the Day of Resurrection, for yourself and those you love.",
+   "ar": "اسأل الله الأمان يوم القيامة، لك ولمن تحب.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "so ruin, woe",
+    "ar": "فويل: فهلاك",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "their day",
+    "ar": "يومهم: المراد هنا يوم القيامة",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "they are promised",
+    "ar": "يوعدون: ينذرون به",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ }
+}

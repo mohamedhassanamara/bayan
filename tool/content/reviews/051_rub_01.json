@@ -1,0 +1,661 @@
+{
+ "1.theme.-719ebce9610204e8": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "1.note.20725e12e56598a0": {
+  "verdict": "supported",
+  "id": "K6"
+ },
+ "1.reflection.009cd6ddd7f49537": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "1.vocab0.-7bf38b3a57c1ed30": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "2.theme.-29120fdfe5fb826d": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "2.note.-2d1dc627009c00d1": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "2.action.0a30c5fa8f9b70c8": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "2.vocab0.67f764450a808228": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "2.vocab1.6eb7ee7e8bfa52ab": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "3.theme.4b087e2c3287f445": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "3.note.617797730d57dcb1": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "3.vocab0.484962859c0a5ccd": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "3.vocab1.-4c2ab8cf03325e4c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "4.theme.-1497f3ae8a996506": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "4.note.-4e62cb046ebeb6c1": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "4.reflection.-1d05b9dd2b40c272": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "4.vocab0.-29eb4474bf5b4c87": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "4.vocab1.-2f749abe74c97d29": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "The English offers two senses (matter, command) while the Arabic gives only \"matter\". EN: \"a matter, an affair\" AR: \"أمرا: شأنا من الشؤون\""
+ },
+ "5.theme.-2e6336989ab32253": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "5.note.-5dd93460c1eb8940": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "5.action.64afc3591cbdfc78": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "5.vocab1.-240d470463fb76fc": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "5.vocab2.-2c1d4b4d8ca97cab": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "6.theme.1cc7c4805057ea07": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "6.note.-6deeeb98b3a60381": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "6.prayer.69911a85538fe6b1": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "6.vocab1.2e99c7ba349f9387": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "6.vocab2.75fce62684be302f": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "7.theme.163eaf4463c54f75": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "7.note.-5b03d95419c8a16a": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "7.action.-4f5bbedd5aded4e2": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "7.vocab1.04e7aa28b1884eee": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "7.vocab2.3f10849f04d97b85": {
+  "verdict": "partly",
+  "id": "B1",
+  "why": "The languages differ: English says \"fine weave\", Arabic says perfection and beauty. The weaver in B1 is a comparison; the meaning given there is beautiful, even making. EN: \"beautiful, even making; also explained as paths\" AR: \"الحبك: حسن الخلق واستواؤه، وقيل: الطرائق\" SRC: B1,S1"
+ },
+ "8.theme.6320419c305a81be": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "8.note.1a40d15d6eb97f64": {
+  "verdict": "supported",
+  "id": "S4"
+ },
+ "8.action.-11ceddbbd6f3b84a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "8.vocab2.07ca911850f087c6": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "8.vocab3.-159d34919637a3f7": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "9.theme.-2ffd355f9097f19c": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "9.note.0e08bad88b7bf826": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "9.reflection.-5be091fd1b6d5523": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "9.vocab0.-9af1c6f106bf34b": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "10.theme.17005db5ac233b43": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "10.note.-6aa57c733eb8d465": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "10.action.5e0ddaf74a75d681": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "10.vocab0.-20018c01b497b016": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "10.vocab1.348097f0b497ec28": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "11.theme.-2f06701ac68688ac": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "11.note.-5e144becdd1e07d3": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "11.reflection.3dfd2f379ee17b39": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "11.vocab3.00-23af2cfef1e0c": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "11.vocab4.-7e647d4715de54c0": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "12.theme.680131affb759619": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "12.action.-1d80437cea7bc826": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "12.vocab1.-5f4b57e77671a9e1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "12.vocab3.1bb23cdeb1000ba5": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "13.theme.5272bca310e94e22": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "13.note.-259db3bc774aca77": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "13.vocab4.4cad43e9c97bed53": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "14.theme.-5c4f5720b2677683": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "14.note.-4a58c7c37f8f4189": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "14.vocab1.5b221764cfebf386": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "14.vocab6.7f736eb4667a9cd9": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "15.theme.25c372a37fbea0d7": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "15.note.047a49f034f93927": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "15.prayer.-3fb481b99dcff92": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "15.vocab1.01c2f3be9e6d592f": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "15.vocab3.124297226a287d83": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "15.vocab4.-74b1f563fc205bef": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "16.theme.388e860b194c43e5": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "16.note.4792130892af4bc0": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "16.reflection.-735c6463c6a8a144": {
+  "verdict": "misleading",
+  "id": "",
+  "why": "The Arabic is not a correct sentence (\"بأكثر قلبك سرورا\") and does not say what the English says. EN: \"Which command of Allah do you take up with the gladdest heart?\" AR: \"أي أمر من أوامر الله تقبل عليه بأعظم سرور في قلبك؟\""
+ },
+ "16.similar.-2a9bf09adf6277f8": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "16.vocab0.3bc7c2948ee09087": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "16.vocab2.7b1b50822df7228b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "16.vocab8.-7e3bf21289da9abb": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "17.theme.-3554d322e06a4ede": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "17.note.-133ff593b0ea1f36": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "17.action.-7049e2cfeef0a0f8": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "17.vocab1.4c08bed43572b762": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "17.vocab5.379bbdea62684654": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "18.theme.-9fe9af1ada6f0e0": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "18.note.-198ffaeda2f7837f": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "18.prayer.0-ed5454ce1747a3": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "18.similar.6ce8e5e2424f6891": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "18.vocab0.-d927f4676a0d12f": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "18.vocab2.0d3ebb9ce0938fb2": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "19.theme.4516ca3008064d04": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "19.note.298b559c23e18278": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "19.action.-6aa83103a224a3b7": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "19.vocab2.-d66d530acfb4765": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "19.vocab3.51a47067f017b8a6": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "19.vocab4.-776ed63cefbbed76": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "20.theme.-20c7544e52105cac": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "20.note.-58c759f2273983e5": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "20.action.-722805709b72c9a6": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "20.vocab2.5811b5db34ce1825": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "20.vocab3.-24cedfdd7551f74": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "21.theme.1e99bba1e78ca09a": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "21.note.08b8f9d72f7101ba": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "21.reflection.01eb6247fe55d21d": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "21.vocab1.33f3eadddcec1a70": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "21.vocab3.14d1739079bdd4cb": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "22.theme.-9576ced5d7b5ce3": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "22.note.13bc90e2492a5889": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "22.reflection.6b8636ba36cb55b1": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "22.vocab2.2accb338844e5709": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "22.vocab4.-35460b32da978ea": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "23.theme.2c567f8e0135323a": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "23.note.-52994e5dc0ae3049": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "23.reflection.-74f6595f1c3ebd26": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "23.vocab4.4911c8d5a81ceee8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "23.vocab8.3afdaf63b53bce3f": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "24.theme.6878df8d5f976945": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "24.note.7f27875334987e2d": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "24.action.7f851acc71655ccf": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "24.vocab2.6e87b99fd2c0989e": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "24.vocab3.2efe799f998d484b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "24.vocab5.50829a8cb57fa9c8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "25.theme.24abf4aae1ccca77": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "25.note.-e0dd36dd3de7ade": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "25.action.528f2261f988f511": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "25.similar.-3503cd89aad8406e": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "25.vocab1.07b2d6e88158a3df": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The Arabic gloss covers the neighbouring word and an added detail (\"عليه في بيته\") that the printed word and the English do not have. EN: \"they came in\" AR: \"دخلوا: جاؤوا إلى الداخل\""
+ },
+ "25.vocab8.-7210870587700e76": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "26.theme.-39b83ffc9fb97aa6": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "26.note.57c067a28e40da26": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "26.reflection.61a257031c2faa04": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "26.similar.-6e96597a9f310ffe": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "26.vocab0.-f032251dc1f3ffb": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "26.vocab4.6ff9eb887d1c0922": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "27.theme.06a23b6ae8571a77": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "27.note.-4b939acd5073d3c5": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "27.action.-71fb35f2aa91e467": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "27.vocab0.-3286e40b11efc03c": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "27.vocab4.-486c71a789143bcd": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "28.theme.-71c45a731408232d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "28.note.-23729d7d41ff4b08": {
+  "verdict": "supported",
+  "id": "K4"
+ },
+ "28.action.2e52b05ed57ebbef": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "28.vocab0.-1f964e17a5ad09a2": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "28.vocab2.-677e23f9b34fa90d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "28.vocab6.-47a9f1b166964f27": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "28.vocab7.6d97f349a22db964": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "29.theme.-318a0d04003fa5f7": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "29.note.11306d50efe066fe": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "29.reflection.6ed92d7ae8fdfb5f": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "29.similar.-64dcfa004319eee7": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "The two obstacles and the third one mentioned in Surah Hud are in S2; the cited S1 does not say this. EN: \"Al-Sa'di says she names two obstacles here, and recalls a third that she mentions in Surah Hud: {{ayah:11:72:5-7}}.\" AR: \"يقول السعدي إنها ذكرت هنا مانعين، ويستشهد بمانع ثالث ذكرته في سورة هود: {{ayah:11:72:5-7}}.\" SRC: S2"
+ },
+ "29.vocab3.-3eda3d9db9dcc3e5": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "29.vocab4.-5db7a5c60bab724c": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "29.vocab8.0b362b57734b0646": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "30.theme.0d29ad77a2c2cf95": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "The wording is right but \"puts everything in its right place\" stands only in N2, which is not cited. EN: \"The angels told Ibrahim's wife that this is what her Lord had said, and He is able to do it. He is the All-Wise, who puts everything in its right place, and the All-Knowing, who knows what is good for His servants.\" AR: \"قالت الملائكة لزوجة إبراهيم إن هذا ما قاله ربها، وهو القادر عليه. وهو الحكيم الذي يضع الأشياء مواضعها، العليم بمصالح عباده.\" SRC: M1,N1,N2"
+ },
+ "30.note.04584883c69697c5": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "S1 says to submit to His judgement (لحكمه) and the Arabic says so, but the English says \"accept Allah's wisdom\". EN: \"Al-Sa'di draws from this a call to submit to Allah's judgement and to thank Him for His blessing.\" AR: \"يستخلص السعدي من ذلك دعوة إلى التسليم لحكم الله، وشكره على نعمته.\""
+ },
+ "30.prayer.-49cc456136f7aee1": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "30.vocab6.-45a39812c548a180": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "30.vocab7.0fe0bcb3cd2200ba": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "4.vocab1.-3955d612b1c6f5e3": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "7.vocab2.108d35c1568e8252": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "14.theme.-79e080e57e9ef965": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "16.reflection.66251523469a1dc1": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "25.vocab1.-4fcb78276153cc5c": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "29.similar.3d605c0815083b4e": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "30.theme.28114eb2e9ea6dc3": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "30.note.-1b3884c73f4abb24": {
+  "verdict": "supported",
+  "id": "S1"
+ }
+}
