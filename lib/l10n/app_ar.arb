@@ -269,6 +269,7 @@
  "khatmaStopBody": "يبقى موضعك في القرآن محفوظًا.",
  "readOptions": "خيارات القراءة",
  "layoutAyah": "آية آية",
+ "ayahActions": "علامة أو ملاحظة أو مشاركة",
  "ayahOf": "{n} من {m}",
  "layoutPages": "صفحات",
  "layoutScroll": "تمرير",

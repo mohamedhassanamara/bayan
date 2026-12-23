@@ -601,6 +601,7 @@
  "khatmaStopBody": "Your place in the Quran stays saved.",
  "readOptions": "Reading options",
  "layoutAyah": "Ayah by ayah",
+ "ayahActions": "Bookmark, note or share",
  "ayahOf": "{n} of {m}",
  "@ayahOf": {"placeholders": {"n": {"type": "int"}, "m": {"type": "int"}}},
  "layoutPages": "Pages",

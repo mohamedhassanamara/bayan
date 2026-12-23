@@ -6,6 +6,7 @@ import 'package:bayan/data/progress.dart';
 import 'package:bayan/data/quran.dart';
 import 'package:bayan/data/clock.dart';
 import 'package:bayan/data/settings.dart';
+import 'package:bayan/design/verse.dart';
 import 'package:bayan/domain/config.dart';
 import 'package:bayan/domain/dates.dart';
 import 'package:bayan/features/reader/reader_screen.dart';
@@ -113,6 +114,29 @@ void main() {
   testWidgets('an ayah without commentary says it is coming soon', (t) async {
     await pumpLook(t, Look.light, () => const ReaderScreen(start: (surah: 2, ayah: 2)));
     expect(find.text('Commentary for this ayah is coming soon.'), findsOneWidget);
+    await t.pumpWidget(const SizedBox());
+    await t.pump(const Duration(seconds: 1));
+  });
+
+  testWidgets('tajweed colours are on, and a coloured letter opens its rule', (t) async {
+    final app = await pumpLook(t, Look.light, () => const ReaderScreen(start: (surah: 67, ayah: 2)));
+    VerseText verse() => t.widget<VerseText>(find.byType(VerseText).first);
+    expect(verse().spans, isNotEmpty);
+    verse().onSpanTap!(verse().spans.first);
+    await settle(t);
+    expect(verse().selectedSpan, isNotNull);
+    expect(find.byType(BottomSheet), findsOneWidget);
+    Navigator.pop(t.element(find.byType(BottomSheet)));
+    await settle(t);
+    expect(verse().selectedSpan, isNull);
+    await t.tap(find.bySemanticsLabel(RegExp('Bookmark, note or share')));
+    await settle(t);
+    expect(find.text('Memorize this'), findsOneWidget);
+    Navigator.pop(t.element(find.byType(BottomSheet)));
+    await settle(t);
+    app.container.read(settingsProvider.notifier).put(Prefs.readTajweed, false);
+    await settle(t);
+    expect(verse().spans, isEmpty);
     await t.pumpWidget(const SizedBox());
     await t.pump(const Duration(seconds: 1));
   });

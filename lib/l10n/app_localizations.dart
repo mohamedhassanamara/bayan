@@ -1709,6 +1709,12 @@ abstract class AppLocalizations {
   /// **'Ayah by ayah'**
   String get layoutAyah;
 
+  /// No description provided for @ayahActions.
+  ///
+  /// In en, this message translates to:
+  /// **'Bookmark, note or share'**
+  String get ayahActions;
+
   /// No description provided for @ayahOf.
   ///
   /// In en, this message translates to:

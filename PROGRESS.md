@@ -70,4 +70,5 @@ Per unit (`dart run tool/content.dart next`): write from passages, `check` clean
 ## Reading with commentary
 - [x] Reader opens ayah by ayah with commentary, suggestions and word meanings; pages and scroll stay in the reading options
 - [x] Ayahs read count for the streak; a page finished ayah by ayah counts for the goal and the khatma
-- [x] "Coming soon" where there is no commentary; AI wording only in About, reporting stays on every card: see `dart run tool/content.dart status`
+- [x] "Coming soon" where there is no commentary; AI wording only in About, reporting stays on every card
+- [x] Tajweed colours on in the reader; a coloured letter opens its rule: see `dart run tool/content.dart status`

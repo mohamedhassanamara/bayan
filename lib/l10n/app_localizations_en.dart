@@ -968,6 +968,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get layoutAyah => 'Ayah by ayah';
 
   @override
+  String get ayahActions => 'Bookmark, note or share';
+
+  @override
   String ayahOf(int n, int m) {
     return '$n of $m';
   }

@@ -990,6 +990,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String get layoutAyah => 'آية آية';
 
   @override
+  String get ayahActions => 'علامة أو ملاحظة أو مشاركة';
+
+  @override
   String ayahOf(int n, int m) {
     return '$n من $m';
   }

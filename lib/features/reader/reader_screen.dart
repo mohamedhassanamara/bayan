@@ -16,6 +16,7 @@ import '../../design/widgets.dart';
 import '../../domain/config.dart';
 import '../../domain/quran/text.dart';
 import '../../domain/srs.dart';
+import '../../domain/tajweed/tajweed.dart';
 import '../../services/audio.dart';
 import '../lesson/commentary_view.dart';
 import '../lesson/word_sheets.dart';
@@ -306,13 +307,17 @@ Future<void> _fromWord(WidgetRef ref, AyahRef r, int w) async {
 
 /// One ayah with its translation, for the scroll layout.
 class AyahBlock extends ConsumerWidget {
-  const AyahBlock({super.key, required this.r, required this.size, required this.onTap, this.selected = false, this.translation});
+  const AyahBlock({super.key, required this.r, required this.size, required this.onTap, this.selected = false, this.translation, this.onRule, this.rule});
   final AyahRef r;
   final double size;
   final bool selected;
 
   /// Overrides the reading option.
   final bool? translation;
+
+  /// Opens the rule behind a coloured letter; [rule] is the one being read about.
+  final void Function(List<TajweedSpan> spans, TajweedSpan s)? onRule;
+  final TajweedSpan? rule;
   final void Function(AyahRef r) onTap;
   @override
   Widget build(BuildContext context, WidgetRef ref) {
@@ -320,6 +325,7 @@ class AyahBlock extends ConsumerWidget {
     final word = ref.watch(recitationProvider.select((p) => p.mode == PlayMode.read && p.ref == r ? p.word : -2));
     final spans = ref.pref(Prefs.readTajweed) ? ref.watch(spansProvider(r.surah)).value : null;
     final en = translation ?? ref.pref(Prefs.readTranslation) ? ref.watch(translationProvider).value : null;
+    final mine = spans?[r.ayah - 1] ?? const <TajweedSpan>[];
     final mark = ref.watch(progressProvider.select((p) => p.marks[r]));
     final c = context.c;
     return Column(
@@ -336,7 +342,7 @@ class AyahBlock extends ConsumerWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
-                VerseText(q.text(r), size: size, ayah: r.ayah, align: TextAlign.start, spans: spans?[r.ayah - 1] ?? const [], highlightWord: word >= 0 ? word : null, onWordTap: (_) => onTap(r), onWordLongPress: (w) => _fromWord(ref, r, w)),
+                VerseText(q.text(r), size: size, ayah: r.ayah, align: TextAlign.start, spans: mine, underline: onRule != null && ref.pref(Prefs.underline), selectedSpan: rule, onSpanTap: onRule == null || mine.isEmpty ? null : (s) => onRule!(mine, s), highlightWord: word >= 0 ? word : null, onWordTap: (_) => onTap(r), onWordLongPress: (w) => _fromWord(ref, r, w)),
                 if (en != null) Text(en[r.surah - 1][r.ayah - 1], textDirection: TextDirection.ltr, style: context.t.bodyLarge!.copyWith(color: c.inkSoft, height: 1.5)),
                 if (mark?.bookmarked ?? false) Align(alignment: AlignmentDirectional.centerEnd, child: Icon(Icons.bookmark_rounded, size: 18, color: c.gold)),
               ],
@@ -396,7 +402,22 @@ class _AyahLayoutState extends ConsumerState<_AyahLayout> {
           child: Row(
             children: [
               IconTap(Icons.arrow_back_rounded, label: l.previousAyah, onTap: _at == 0 ? null : () => _go(_at - 1)),
-              Expanded(child: Text(context.d(l.ayahOf(r.ayah, _q.surah(r.surah).count)), textAlign: TextAlign.center, style: context.t.labelLarge)),
+              Expanded(
+                child: Pressable(
+                  label: '${l.ayahOf(r.ayah, _q.surah(r.surah).count)}. ${l.ayahActions}', onTap: () => widget.onAyah(r),
+                  child: ConstrainedBox(
+                    constraints: const BoxConstraints(minHeight: 48),
+                    child: Row(
+                      mainAxisAlignment: MainAxisAlignment.center,
+                      children: [
+                        Flexible(child: Text(context.d(l.ayahOf(r.ayah, _q.surah(r.surah).count)), style: context.t.labelLarge)),
+                        const SizedBox(width: 8),
+                        Icon(Icons.more_horiz_rounded, size: 20, color: context.c.inkSoft),
+                      ],
+                    ),
+                  ),
+                ),
+              ),
               IconTap(Icons.arrow_forward_rounded, label: l.nextAyahPlay, onTap: _at == ayahTotal - 1 ? null : () => _go(_at + 1)),
             ],
           ),
@@ -407,18 +428,33 @@ class _AyahLayoutState extends ConsumerState<_AyahLayout> {
 }
 
 /// The verse, its meaning, the commentary and the words, on one scrolling page.
-class AyahPage extends ConsumerWidget {
+class AyahPage extends ConsumerStatefulWidget {
   const AyahPage({super.key, required this.r, required this.onTap});
   final AyahRef r;
   final void Function(AyahRef r) onTap;
   @override
-  Widget build(BuildContext context, WidgetRef ref) => ListView(
+  ConsumerState<AyahPage> createState() => _AyahPageState();
+}
+
+class _AyahPageState extends ConsumerState<AyahPage> {
+  TajweedSpan? _rule;
+
+  void _explain(List<TajweedSpan> spans, TajweedSpan s) {
+    setState(() => _rule = s);
+    showRuleSheet(context, widget.r, spans, s, onSelect: (x) => mounted ? setState(() => _rule = x) : null);
+  }
+
+  @override
+  Widget build(BuildContext context) => ListView(
     padding: const EdgeInsets.fromLTRB(20, 4, 20, 24),
     children: [
-      AyahBlock(r: r, size: readerSizes[ref.pref(Prefs.readSize).clamp(0, 3)], onTap: onTap, translation: !context.isArabic || ref.pref(Prefs.readTranslation)),
+      AyahBlock(
+        r: widget.r, size: readerSizes[ref.pref(Prefs.readSize).clamp(0, 3)], onTap: widget.onTap, translation: !context.isArabic || ref.pref(Prefs.readTranslation),
+        onRule: _explain, rule: _rule,
+      ),
       SectionTitle(context.l.commentary),
-      CommentaryView(ayah: r, reading: true),
-      WordByWord(r: r),
+      CommentaryView(ayah: widget.r, reading: true),
+      WordByWord(r: widget.r),
     ],
   );
 }

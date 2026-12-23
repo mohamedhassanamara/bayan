@@ -44,3 +44,4 @@
 - **The database is at version 4**: `day_rows.ayahs`. Older databases and backups open with 0.
 - **The AI wording is in About only**, not on each card (the owner's request). Every card keeps "Found a mistake? Report it". The landing page says where it is told.
 - **"Coming soon"** stands where an ayah has no commentary, including the ones whose card was dropped in review.
+- **Tajweed colours are on by default in the reader** (the owner's request), in all three layouts, with the switch still in the reading options. Ayah by ayah, a coloured letter opens its rule as in lessons, so the bar below the ayah opens bookmark, note and share.

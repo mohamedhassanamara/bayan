@@ -34,7 +34,7 @@ abstract final class Prefs {
   static const readLayout = Pref('readLayout', 'ayah'); // ayah, pages, scroll
   static const readTheme = Pref('readTheme', 'app'); // app, sepia, dark
   static const readTranslation = Pref('readTranslation', false);
-  static const readTajweed = Pref('readTajweed', false);
+  static const readTajweed = Pref('readTajweed', true);
   static const readSize = Pref('readSize', 0);
   static const keepAwake = Pref('keepAwake', true);
   static const latitude = Pref<double?>('lat', null);
