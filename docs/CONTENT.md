@@ -38,6 +38,8 @@ Rules
 - Learned from the pilot: attribute disputed views in both languages ("one explanation", "مما قيل"). Do not add your own conclusion to a reported explanation. Use the same strength in both languages (fear is خوف, not awe). A vocabulary gloss gives the basic meaning of the printed word first, in both languages, then at most a short addition. If a word's sense is disputed, say "here". In the Arabic, avoid literal copies of English idioms. Do not put "today" in every action, and do not mention "every rak'ah" more than once in a surah.
 - Do not rank views ("most", "the clearest") unless a cited sentence does. Do not soften or generalise what a sentence says about unbelief, worship or punishment: keep its scope. Reflections are open questions that never presume a failing ("Has anyone...", not "Whom did you..."). Actions and prayer lines never state a religious rule or merit. A gloss covers only the printed word, not its neighbours (the word after "not" is glossed without "not"), and is a complete phrase.
 - Arabic is unvowelled, so avoid words that read two ways.
+- Prophets and people keep their Arabic names in English too: Ibrahim, Musa, Isa, Maryam, Nuh, Lut, Yusuf, Dawud, Sulayman, Yunus. Places keep their usual English names (Madinah, Makkah, Egypt).
+- A ruling is told with its conditions and who it is about, and is never advice on the reader's own case.
 - Limits in English words: theme 48, note 55, similar 50, reflection 45, action 30, prayer 30, vocab 14.
 
 ## Reviewing
