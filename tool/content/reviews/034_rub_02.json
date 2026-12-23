@@ -1,0 +1,304 @@
+{
+ "10.theme.-5a1d5081d30205c5": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "10.note.-20b22504d7e86751": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "10.action.-6b7aa19b02722233": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "10.vocab6.68d793fbe252dafd": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "10.vocab9.-524aae55170bcbd": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "11.theme.47b3f821ec14a022": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "11.note.-4fdc6c28096734ab": {
+  "verdict": "supported",
+  "id": "T8"
+ },
+ "11.action.5e6776134bdd6082": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "11.vocab2.1ed579560950078b": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "11.vocab5.-3d72d5d7d315e9c4": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "12.theme.-1e6874cca696ccec": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "12.vocab2.-554b62b853d9bfaf": {
+  "verdict": "supported",
+  "id": "T5"
+ },
+ "12.vocab4.178e974542a2e677": {
+  "verdict": "supported",
+  "id": "T5"
+ },
+ "12.vocab9.-2ad4c70059cb31e5": {
+  "verdict": "supported",
+  "id": "B4"
+ },
+ "12.vocab19.-334007407efc567": {
+  "verdict": "supported",
+  "id": "K6"
+ },
+ "13.theme.-66fffeb3c8348075": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "13.note.3d01dcb569bebac3": {
+  "verdict": "supported",
+  "id": "S6"
+ },
+ "13.prayer.-2eb98d7313b3de40": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "13.vocab5.-6f6da71fb2a90b35": {
+  "verdict": "supported",
+  "id": "K4"
+ },
+ "13.vocab6.2cee08d4749a85ab": {
+  "verdict": "supported",
+  "id": "K6"
+ },
+ "13.vocab7.0b1a39fd21e2edac": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "13.vocab10.-7e55ee253490f14f": {
+  "verdict": "supported",
+  "id": "K12"
+ },
+ "14.theme.-9584cac45bec45f": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "14.note.-38115ea4cd7ee3a6": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "14.reflection.-5d4c697bae56cfc8": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "14.vocab9.40c1819cfa2d5315": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "14.vocab12.3f3700a835e1dc35": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "14.vocab14.-3b534d05064e9510": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "14.vocab26.5f078804969ea575": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "15.theme.-752133526eed99c0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "15.note.-762308b61f31b16c": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "15.reflection.-409aec26dd4dd132": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "15.vocab5.41dec624ffc61f65": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "15.vocab6.1565c6eb715b8968": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "15.vocab17.733e71903b62fba3": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "16.theme.-1a8e412a4572cf07": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "16.note.6f98864e91dfd61f": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "16.vocab4.04d36b2228b5ad75": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "16.vocab10.6d594421fb3776f1": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "16.vocab11.-3c86465e1065e958": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "17.theme.75de4e5ca34a5c4d": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "17.vocab1.-18cc618a40370ebd": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "17.vocab7.7af2e272e2118bc4": {
+  "verdict": "partly",
+  "id": "N2",
+  "why": "English and Arabic differ: \"persistently\" speaks of repetition, while \"شديد\" and the source (المبالغ) speak of intensity. EN: \"the one who is extreme in denying Allah's blessings\" AR: \"الكفور: شديد الجحود لنعم الله\""
+ },
+ "18.theme.61ef0f3a6a1dffb5": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "18.note.-3ab1dd60c3a766aa": {
+  "verdict": "supported",
+  "id": "K4"
+ },
+ "18.action.7268ec9307d4c5eb": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "18.vocab8.-31c79744c4124cff": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "18.vocab16.1699d6a82ee1c16e": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "19.theme.7f412845c69a75b9": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "19.note.-5c0cfa00cd15f1bf": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "19.reflection.-1e05bd2e602669cb": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "19.vocab2.-3856a540ab3a970d": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "19.vocab8.-48ca23f6cbfeadcd": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "19.vocab9.6356e34a3d28e5e3": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "19.vocab17.7b260cfe4518ecae": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "20.theme.1b29db7a5ff18654": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "20.note.18c2ac981c3338e7": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "20.similar.0af393b4fb1df6fe": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "The second quote (38:83, the exception) stands in S2, which is not cited; S1 only holds 38:82. Same text, wider citation. EN: \"Al-Sa'di recalls the words of Iblis to his Lord: {{ayah:38:82:1-3}} {{ayah:38:83:0-3}}.\" AR: \"يذكر السعدي قول إبليس لربه: {{ayah:38:82:1-3}} {{ayah:38:83:0-3}}.\" SRC: S1,S2"
+ },
+ "20.vocab4.14b3eb05c05cf5be": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "20.vocab7.727e83b17c3ecee8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "21.theme.5e1bf3fb42991362": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "21.note.-59f51789b4d28d43": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "21.prayer.-4da88deb6112cb4a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "21.vocab5.1f5ce942c67a3b5f": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "21.vocab20.-22df9e26ab0ea51f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "22.theme.490eba16d42a71bc": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "22.note.-33b6e62858b67fb8": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "22.vocab20.-456dd70e9d8eb842": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "22.vocab25.-573986e5c501347e": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "23.theme.6f561b90b16382ed": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "23.note.-75e94d27d1e2537a": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "23.vocab10.6213e9cd4d2feb33": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "23.vocab21.-545e2e709a9f5dbb": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "17.vocab7.-3354a3480ed93731": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "20.similar.-728a102558ad0dab": {
+  "verdict": "supported",
+  "id": "S1"
+ }
+}

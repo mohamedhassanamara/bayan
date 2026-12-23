@@ -1,0 +1,179 @@
+{
+ "46.theme.-6a5ce0787d2f2d07": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "46.note.0fdea83b8f6cc936": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "46.action.5dcf667045227dd5": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "46.vocab2.1ebff1a448ee5cb7": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "46.vocab7.4807c0c2cd324db5": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "46.vocab8.-b22075fa6d7d8c7": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "46.vocab14.-673a101e9fe07975": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "47.theme.047fc4a0459b33f7": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "47.note.03715db4367beac4": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "47.action.3b4dd6afb7d7d950": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "47.vocab4.-46157f6eac33f1e2": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "47.vocab16.1de55d1fbbaeeed4": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "48.theme.4cb52ee95a26c7c4": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "48.note.-3a12cd9c812da9f4": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "48.vocab3.1f9ed2d7486110d9": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "48.vocab6.75b7c310a2a9ffc7": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "49.theme.064b8b27f2568a34": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "49.note.0bfd6ce36d110243": {
+  "verdict": "partly",
+  "id": "B1",
+  "why": "Only the narrower views on falsehood are given, although the packet has Ibn Kathir saying that Iblis is not what is meant here (K3) and the theme itself takes falsehood in its general sense; the learner is left with a disputed view that looks unopposed. EN: \"The truth is explained here as the Quran and Islam. As for falsehood, Qatadah said that it means Iblis, but Ibn Kathir holds that this is not what is meant here. It was also said that it means the idols.\" AR: \"فسر الحق هنا بالقرآن والإسلام. أما الباطل فقال قتادة إنه إبليس، لكن ابن كثير يرى أن هذا ليس المراد هنا. وقيل أيضا إنه الأصنام.\" SRC: B1,K3"
+ },
+ "49.vocab4.454ab1e0a3aa2d35": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "50.theme.5e1f0e8403a89490": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "50.note.-43f0f5a19d4a9cf5": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "50.prayer.326e5055e95904b3": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "50.vocab2.-a9d3b508467a84e": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "50.vocab8.55ff547aaec304cb": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "51.theme.-50dc3efdaef789ae": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "51.note.1ae09b57ea7b41fd": {
+  "verdict": "supported",
+  "id": "K5"
+ },
+ "51.vocab3.-7f537f876d4b5928": {
+  "verdict": "supported",
+  "id": "E1"
+ },
+ "51.vocab5.-2fc7f26aa72006eb": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "52.theme.5da3717b746a4d2f": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "52.note.606f68fc0439ec42": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "52.action.-143cc9be2d779fac": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "52.vocab3.762d5f8523ec6aea": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "52.vocab5.-7ee15283edcffc37": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "53.theme.6c7c00a3c4e7b90c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "53.note.0ebf3bfe55513c76": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "53.vocab5.-6a2a8ba07dc9788c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "53.vocab6.1e40afb5d7fb4ca8": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "54.theme.76c3030be1ca0aa2": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "54.note.-3f6ced4056c0c157": {
+  "verdict": "supported",
+  "id": "K4"
+ },
+ "54.reflection.-5de8095cd216cc20": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "54.vocab0.-49e4d167922861d7": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "54.vocab7.7d2a021d17cff453": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "54.vocab14.12e1ee9f9d169a86": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "49.note.186e9f8c20032c02": {
+  "verdict": "supported",
+  "id": "K3"
+ }
+}

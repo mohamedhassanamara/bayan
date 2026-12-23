@@ -1,0 +1,191 @@
+{
+ "1.theme.56d7fd8fd4c18810": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "1.note.619f86b3838bc9ad": {
+  "verdict": "supported",
+  "id": "S5"
+ },
+ "1.action.-580532dd2dfe6042": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "1.vocab0.-338fea7cd27242e5": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "1.vocab16.-1dc0dfbb5c52ac9e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "2.theme.-59b4be3bcc697a6e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "2.note.253ddd80e6a38400": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "2.prayer.6f76401955836cc4": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "2.vocab2.-63e9512b7a010f4": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "2.vocab13.-38557fc111cc5b34": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "3.theme.-13fb519fdec16ab": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "3.similar.-2ca758924e643d98": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "3.vocab5.-787dca750600052": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "3.vocab13.-249268b071555217": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "3.vocab15.26b36dbca0c8f04a": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "4.theme.50a36b85a7748f6e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "4.note.10fb42dd1d5f565d": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "4.vocab0.-3d303036b02ec445": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "4.vocab7.-c188e81d63dcc3e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "4.vocab9.305eec0fa06931f8": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "5.theme.-79852a1190338a0e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "5.note.-1728263b15f608a4": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "5.vocab1.18329705403466e1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "5.vocab4.70c6b6c8acc1da2f": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "5.vocab9.1b8c6eb583fbd57f": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "5.vocab10.0941bbcbb8a7b6cc": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "6.theme.1b645b30c9a9f28d": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "6.note.0286130309f639e2": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "6.reflection.75e4c1426df89b9b": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "6.vocab0.-5ea6168703da76d9": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "6.vocab13.-5302d6a07449f29f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "6.vocab14.-4b3d60603c332ded": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "7.theme.-123c188f5d5bb1bd": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "7.vocab7.-18695baa74eb0762": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "7.vocab9.4ae5a56eb39d2b8c": {
+  "verdict": "partly",
+  "id": "B1",
+  "why": "The Arabic gloss \"قطعتم\" without vowels also reads as active (\"you cut\"), and the printed word does not settle it for a learner; the English is passive. EN: \"you are torn to pieces and your bodies scattered\" AR: \"مزقتم: تقطعت أجسامكم وتفرقت\""
+ },
+ "8.theme.58d936779e9bfee3": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "8.note.-24c3101d725b1b5b": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "8.action.5c7f303d4608f9b5": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "8.vocab0.115cb7d9a1b2c74c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "8.vocab6.3513491dcf173b7c": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "9.theme.-78cd3c4b89f5029e": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "9.reflection.-2c60d45aab00db21": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "9.similar.08c363667f1ecba7": {
+  "verdict": "supported",
+  "id": "K4"
+ },
+ "9.vocab17.-28717671e76814a8": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "9.vocab19.-274b24508fefd9a0": {
+  "verdict": "supported",
+  "id": "T7"
+ },
+ "9.vocab28.-5fe058a69ab69071": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "7.vocab9.-28cfc6d1bd33c744": {
+  "verdict": "supported",
+  "id": "N1"
+ }
+}

@@ -1,0 +1,657 @@
+{
+ "10": {
+  "theme": {
+   "en": "Allah gave Dawud a favour from Himself, and prophethood was part of it. He told the mountains and the birds to glorify Him together with Dawud, and He made iron soft for him, so that he could shape it as he wished.",
+   "ar": "أعطى الله داود فضلا منه، ومن ذلك النبوة. وأمر الجبال والطير أن تسبح معه، وجعل له الحديد لينا يشكله كما يشاء.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di says that when people see mountains and birds answering with the praise of their Lord, this stirs them to remember Allah.",
+   "ar": "يقول السعدي إن الناس إذا رأوا الجبال والطيور تتجاوب بتسبيح ربها، هيجهم ذلك على ذكر الله.",
+   "src": [
+    "S2"
+   ]
+  },
+  "action": {
+   "en": "When you hear birds in the morning, glorify Allah with them for a moment.",
+   "ar": "حين تسمع الطيور في الصباح، سبح الله معها لحظة.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 6,
+    "en": "echo the glorification",
+    "ar": "أوبي: رددي التسبيح",
+    "src": [
+     "S2",
+     "K5"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "and We made soft, like dough",
+    "ar": "وألنا: وجعلناه لينا كالعجين",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "11": {
+  "theme": {
+   "en": "Allah told Dawud to make full, wide coats of armour and to weave them in due measure. Dawud and his family were told to do good deeds, for Allah sees all that they do and nothing of it is hidden from Him.",
+   "ar": "أمر الله داود أن يصنع دروعا تامة واسعة وأن ينسجها بقدر مناسب. وأمره هو وأهله بالعمل الصالح، فالله بصير بكل ما يعملون، لا يخفى عليه منه شيء.",
+   "src": [
+    "M1",
+    "B1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "What was to be measured? Some said the rivets that go into the rings of the armour, neither too thin nor too thick. Others said the rings themselves.",
+   "ar": "ما الذي طلب تقديره؟ قال بعضهم: المسامير التي تدخل في حلق الدرع، فلا تكون دقيقة ولا غليظة أكثر من اللازم. وقال آخرون: الحلق نفسها.",
+   "src": [
+    "T8",
+    "T11",
+    "K4"
+   ]
+  },
+  "action": {
+   "en": "Finish one piece of your work with care, giving each part its right measure.",
+   "ar": "أتم عملا من أعمالك بعناية، وأعط كل جزء منه قدره المناسب.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "complete, wide coats of armour",
+    "ar": "سابغات: دروعا تامة واسعة",
+    "src": [
+     "N1",
+     "T2"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "the weaving of armour; also explained as its rivets or its rings",
+    "ar": "السرد: نسج الدروع، وقيل: مساميرها، وقيل: حلقها",
+    "src": [
+     "B1",
+     "T8",
+     "T11"
+    ]
+   }
+  ]
+ },
+ "12": {
+  "theme": {
+   "en": "Allah made the wind serve Sulayman, covering a month's distance each morning and each evening. He made copper flow for him. Jinn worked before him by his Lord's permission. Any of them who turned from Allah's command would taste the punishment of the blazing Fire.",
+   "ar": "سخر الله الريح لسليمان، تقطع مسافة شهر في الصباح ومسافة شهر في المساء. وأسال له النحاس. وكان من الجن من يعمل أمامه بإذن ربه. ومن مال منهم عن أمر الله ذاق عذاب النار الملتهبة.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "its course in the first half of the day",
+    "ar": "غدوها: سيرها من أول النهار إلى منتصفه",
+    "src": [
+     "T5",
+     "S1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "its course from midday to evening",
+    "ar": "رواحها: سيرها من منتصف النهار إلى المساء",
+    "src": [
+     "T5",
+     "S1"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "copper",
+    "ar": "القطر: النحاس",
+    "src": [
+     "K3",
+     "B4"
+    ]
+   },
+   {
+    "w": 19,
+    "en": "turns away, deviates",
+    "ar": "يزغ: يميل وينحرف",
+    "src": [
+     "M1",
+     "K6"
+    ]
+   }
+  ]
+ },
+ "13": {
+  "theme": {
+   "en": "The jinn made for Sulayman whatever he wished: places of prayer, images, bowls as large as water basins, and cooking pots too big to be moved. The family of Dawud were told to act in thanks to Allah, for few of His servants thank Him much.",
+   "ar": "كان الجن يصنعون لسليمان ما يشاء: مساجد وصورا وقصاعا كبيرة كحياض الماء وقدورا ثابتة لا تحرك لعظمها. وأمر الله آل داود أن يعملوا شكرا له، فقليل من عباده من يشكره كثيرا.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "How does al-Sa'di describe thankfulness? The heart acknowledges Allah's favour and receives it as one in need of it. Then the favour is used in obeying Allah and kept from being used in disobedience.",
+   "ar": "كيف يصف السعدي الشكر؟ أن يعترف القلب بنعمة الله ويتلقاها مفتقرا إليها، ثم تصرف في طاعة الله وتصان عن صرفها في المعصية.",
+   "src": [
+    "S6"
+   ]
+  },
+  "prayer": {
+   "en": "In your duaa, ask Allah to make you one of His thankful servants.",
+   "ar": "اسأل الله في دعائك أن يجعلك من عباده الشاكرين.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 5,
+    "en": "here explained as places of prayer, as palaces or as grand buildings",
+    "ar": "محاريب: فسرت هنا بالمساجد وبالقصور وبالأبنية الفخمة",
+    "src": [
+     "K3",
+     "K4",
+     "S1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "images, figures",
+    "ar": "تماثيل: صور وأشكال",
+    "src": [
+     "M1",
+     "K6"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "large bowls for food",
+    "ar": "جفان: قصاع كبيرة للطعام",
+    "src": [
+     "M1",
+     "S3"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "fixed in their places",
+    "ar": "راسيات: ثابتات في أماكنها",
+    "src": [
+     "M1",
+     "K12"
+    ]
+   }
+  ]
+ },
+ "14": {
+  "theme": {
+   "en": "When Allah decreed death for Sulayman, he was leaning on his staff. Only a woodworm eating the staff showed the jinn that he had died. When he fell, it became clear that if they had known the unseen, they would not have stayed in that humiliating, heavy work.",
+   "ar": "لما قضى الله الموت على سليمان كان متكئا على عصاه. ولم يدل الجن على أنه مات إلا الأرضة وهي تأكل العصا. فلما سقط تبين أنهم لو كانوا يعلمون الغيب لما بقوا في ذلك العمل الشاق المذل.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "The jinn had told people that they knew the unseen, and Allah willed to show that this claim was a lie. It is said that they went on working in this way for a whole year.",
+   "ar": "كان الجن قد أخبروا الناس أنهم يعلمون الغيب، فأراد الله أن يظهر كذبهم في هذه الدعوى. ومما قيل إنهم ظلوا يعملون على هذه الحال سنة كاملة.",
+   "src": [
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "How does it help you to know that the jinn do not know the unseen?",
+   "ar": "كيف يفيدك أن تعلم أن الجن لا يعلمون الغيب؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 9,
+    "en": "a crawling creature, here the woodworm",
+    "ar": "دابة: كائن يدب على الأرض، والمراد هنا الأرضة",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 12,
+    "en": "his staff",
+    "ar": "منسأته: عصاه",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   },
+   {
+    "w": 14,
+    "en": "he fell down",
+    "ar": "خر: سقط",
+    "src": [
+     "M1",
+     "S2"
+    ]
+   },
+   {
+    "w": 26,
+    "en": "humiliating",
+    "ar": "المهين: المذل",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "15": {
+  "theme": {
+   "en": "The tribe of Saba in Yemen had a sign of Allah's power and favour where they lived: two gardens, on the right and the left. They were told to eat of their Lord's provision and thank Him, for their land was good and their Lord forgiving.",
+   "ar": "كان لقبيلة سبأ في اليمن علامة على قدرة الله وإنعامه في المكان الذي سكنوه: بستانان عن اليمين وعن الشمال. وقيل لهم أن يأكلوا من رزق ربهم ويشكروه، فبلدتهم طيبة وربهم غفور.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains that floods ran into a great valley of theirs. They had built a strong dam to collect the water, and they shared it out among their gardens on both sides of the valley.",
+   "ar": "يوضح السعدي أنه كان لهم واد عظيم تأتيه السيول، وأنهم بنوا سدا محكما يجتمع فيه الماء، ثم يفرقونه على بساتينهم عن يمين الوادي وشماله.",
+   "src": [
+    "S3"
+   ]
+  },
+  "reflection": {
+   "en": "Which good things in the place where you live would you like to thank Allah for?",
+   "ar": "أي الأشياء الطيبة في المكان الذي تسكنه تود أن تشكر الله عليها؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 5,
+    "en": "a sign, a clear proof",
+    "ar": "آية: علامة ودلالة واضحة",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "two gardens",
+    "ar": "جنتان: بستانان",
+    "src": [
+     "N1",
+     "B3"
+    ]
+   },
+   {
+    "w": 17,
+    "en": "good, with fine soil and pleasant air",
+    "ar": "طيبة: كريمة التربة حسنة الهواء",
+    "src": [
+     "N1",
+     "S5"
+    ]
+   }
+  ]
+ },
+ "16": {
+  "theme": {
+   "en": "The people of Saba turned away from thanking Allah and believing in His messengers. So He sent a sweeping flood that broke their dam and drowned their gardens. In their place He gave them two gardens with bitter fruit, fruitless tamarisks and a few lote trees.",
+   "ar": "أعرض أهل سبأ عن شكر الله والإيمان برسله. فأرسل عليهم سيلا جارفا خرب سدهم وأغرق بساتينهم. وأبدلهم بها بستانين فيهما ثمر مر وشجر أثل لا يثمر وقليل من شجر السدر.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di points out that the punishment was of the same kind as the deed: they had exchanged thankfulness for disbelief, and so that blessing of theirs was exchanged.",
+   "ar": "ينبه السعدي إلى أن العقاب كان من جنس العمل: فقد بدلوا الشكر بالكفر، فبدلت تلك النعمة.",
+   "src": [
+    "S2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "the dam that holds back water; also explained as an overwhelming flood",
+    "ar": "العرم: السد الذي يحبس الماء، وقيل: السيل الذي لا يطاق",
+    "src": [
+     "B1",
+     "B2"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "bitter, unpleasant fruit",
+    "ar": "خمط: ثمر مر كريه الطعم",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 11,
+    "en": "tamarisk, a tree without fruit",
+    "ar": "أثل: شجر لا ثمر له",
+    "src": [
+     "N1",
+     "E2"
+    ]
+   }
+  ]
+ },
+ "17": {
+  "theme": {
+   "en": "This change in the fortune of Saba was the return for their disbelief and for not thanking Allah for His blessings. Allah punishes so severely only one who denies His blessings and goes to extremes in disbelief.",
+   "ar": "كان هذا التبديل في حال سبأ جزاء كفرهم وعدم شكرهم نعم الله. ولا يعاقب الله هذا العقاب الشديد إلا من جحد نعمه وبالغ في الكفر.",
+   "src": [
+    "M1",
+    "N2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "We punished them in return for what they did",
+    "ar": "جزيناهم: عاقبناهم جزاء على ما فعلوا",
+    "src": [
+     "K1",
+     "T2"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "the one who is extreme in denying Allah's blessings",
+    "ar": "الكفور: شديد الجحود لنعم الله",
+    "src": [
+     "M1",
+     "N2"
+    ]
+   }
+  ]
+ },
+ "18": {
+  "theme": {
+   "en": "Between Saba and the towns that Allah had blessed, He placed towns close to one another. He measured out the journey, so that they went from town to town without hardship. They were told to travel there by night or by day, safe from enemies, hunger and thirst.",
+   "ar": "جعل الله بين سبأ والقرى التي بارك فيها قرى متقاربة. وقدر السير بينها، فكانوا ينتقلون من قرية إلى قرية بلا مشقة. وقيل لهم أن يسيروا فيها ليلا أو نهارا، آمنين من العدو والجوع والعطش.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Which were the blessed towns? Mujahid, Qatadah and others said the towns of al-Sham. Ibn Abbas is reported to have named Jerusalem, and Wahb said towns in Sanaa.",
+   "ar": "ما القرى المباركة؟ قال مجاهد وقتادة وغيرهما إنها قرى الشام. وروي عن ابن عباس أنها بيت المقدس، وقال وهب إنها قرى بصنعاء.",
+   "src": [
+    "K2",
+    "K3",
+    "K4"
+   ]
+  },
+  "action": {
+   "en": "Make duaa for someone who is travelling, that they arrive safely.",
+   "ar": "ادع لشخص مسافر، واسأل الله أن يصل سالما.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 8,
+    "en": "clearly visible, each seen from the next",
+    "ar": "ظاهرة: واضحة يرى بعضها من بعض",
+    "src": [
+     "K4",
+     "N1"
+    ]
+   },
+   {
+    "w": 16,
+    "en": "safe, without fear",
+    "ar": "آمنين: مطمئنين لا تخافون",
+    "src": [
+     "N1",
+     "S2"
+    ]
+   }
+  ]
+ },
+ "19": {
+  "theme": {
+   "en": "The people of Saba grew tired of their comfort and asked their Lord to lengthen their journeys. They wronged themselves, so He made them stories that later people tell and scattered them completely. In this are lessons for everyone who is very patient and very thankful.",
+   "ar": "سئم أهل سبأ الراحة وسألوا ربهم أن يباعد بين أسفارهم. وظلموا أنفسهم، فجعلهم الله أخبارا يتحدث بها من بعدهم، وفرقهم كل تفريق. وفي ذلك عبر لكل كثير الصبر كثير الشكر.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di describes the two: the patient person bears hardship for the sake of Allah, and the thankful person acknowledges Allah's blessing, praises Him for it and uses it in obeying Him.",
+   "ar": "يصف السعدي الاثنين: فالصبار يتحمل الشدائد لوجه الله، والشكور يعترف بنعمة الله ويثني عليه بها ويصرفها في طاعته.",
+   "src": [
+    "S2"
+   ]
+  },
+  "reflection": {
+   "en": "Whom do you know who is both patient and thankful, and what can you learn from them?",
+   "ar": "من تعرف ممن يجمع بين الصبر والشكر، وماذا يمكنك أن تتعلم منه؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "make the distance long",
+    "ar": "باعد: اجعل المسافة بعيدة",
+    "src": [
+     "N1",
+     "B1"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "stories that people tell",
+    "ar": "أحاديث: أخبارا يتحدث بها الناس",
+    "src": [
+     "M1",
+     "B5"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "and We scattered them",
+    "ar": "ومزقناهم: وفرقناهم",
+    "src": [
+     "M1",
+     "B5"
+    ]
+   },
+   {
+    "w": 17,
+    "en": "very patient in hardship",
+    "ar": "صبار: كثير الصبر على الشدائد",
+    "src": [
+     "N1",
+     "S2"
+    ]
+   }
+  ]
+ },
+ "20": {
+  "theme": {
+   "en": "Iblis supposed, without being certain, that he could lead people astray. His supposition came true with those who followed him in disbelief and error. But a group of the believers did not follow him and stayed firm in obeying Allah.",
+   "ar": "ظن إبليس ظنا غير يقين أنه يستطيع إضلال الناس. وتحقق ظنه فيمن اتبعوه في الكفر والضلال. لكن فريقا من المؤمنين لم يتبعوه وثبتوا على طاعة الله.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Of whom is this said? One explanation is that it speaks of the people of Saba. Mujahid said that it speaks of all people except those who obey Allah.",
+   "ar": "عمن تتحدث الآية؟ مما قيل إنها في أهل سبأ. وقال مجاهد إنها في الناس كلهم إلا من أطاع الله.",
+   "src": [
+    "B2",
+    "B3",
+    "S2",
+    "S3"
+   ]
+  },
+  "similar": {
+   "en": "Al-Sa'di recalls the words of Iblis to his Lord: {{ayah:38:82:1-3}} {{ayah:38:83:0-3}}.",
+   "ar": "يذكر السعدي قول إبليس لربه: {{ayah:38:82:1-3}} {{ayah:38:83:0-3}}.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "his supposition, held without certainty",
+    "ar": "ظنه: ما توقعه بلا يقين",
+    "src": [
+     "N1",
+     "S2"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "a group",
+    "ar": "فريقا: طائفة",
+    "src": [
+     "M1",
+     "E1"
+    ]
+   }
+  ]
+ },
+ "21": {
+  "theme": {
+   "en": "Iblis had no power to force into error those who followed him. He only made it look attractive. Allah allowed this so that it would become clear who believes in the Hereafter and who doubts it. Your Lord watches over everything, keeps people's deeds and repays them.",
+   "ar": "لم يكن لإبليس سلطان يقهر به من اتبعوه على الضلال، وإنما كان يزينه لهم. وأذن الله في ذلك ليظهر من يؤمن بالآخرة ومن يشك فيها. وربك حفيظ على كل شيء، يحفظ أعمال العباد ويجازيهم عليها.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Hasan al-Basri said that Iblis did not strike them with a stick or force them to anything. There was only deception and false hopes, to which he called them, and they answered him.",
+   "ar": "قال الحسن البصري إن إبليس لم يضربهم بعصا ولم يكرههم على شيء. وما كان إلا غرورا وأماني دعاهم إليها فأجابوه.",
+   "src": [
+    "K2"
+   ]
+  },
+  "prayer": {
+   "en": "In sujud, ask Allah to fill your heart with certainty about the Hereafter.",
+   "ar": "اسأل الله في سجودك أن يملأ قلبك يقينا بالآخرة.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 5,
+    "en": "power to compel; Ibn Abbas said: proof",
+    "ar": "سلطان: تسلط وقهر، وقال ابن عباس: حجة",
+    "src": [
+     "S1",
+     "K1"
+    ]
+   },
+   {
+    "w": 20,
+    "en": "Watchful, keeping the deeds of His servants",
+    "ar": "حفيظ: رقيب يحفظ أعمال عباده",
+    "src": [
+     "B1",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "22": {
+  "theme": {
+   "en": "The Prophet is told to say to the idolaters: call on those you claimed as gods besides Allah. They do not own even a speck's weight in the heavens or in the earth. They have no share in either, and Allah has no helper from among them.",
+   "ar": "أمر الله النبي أن يقول للمشركين: ادعوا الذين زعمتم أنهم آلهة من دون الله. فهم لا يملكون حتى وزن ذرة لا في السماوات ولا في الأرض. وليس لهم نصيب فيهما، وليس لله معين منهم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di shows how each reason for calling on them is removed in turn: they own nothing by themselves, they have no share in ownership, and they are not helpers of the Owner.",
+   "ar": "يبين السعدي كيف ينتفي كل سبب لدعائهم واحدا بعد آخر: فهم لا يملكون شيئا استقلالا، وليست لهم شركة في الملك، وليسوا أعوانا للمالك.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 20,
+    "en": "a share, a partnership",
+    "ar": "شرك: نصيب وشركة",
+    "src": [
+     "N1",
+     "B1"
+    ]
+   },
+   {
+    "w": 25,
+    "en": "a helper, a supporter",
+    "ar": "ظهير: معاون ومساعد",
+    "src": [
+     "S3",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "23": {
+  "theme": {
+   "en": "Intercession with Allah is of no benefit except by His permission. When terror is lifted from the hearts of those described here, they ask what their Lord has said. The answer is: the truth. He is the High, the Great.",
+   "ar": "لا تنفع الشفاعة عند الله إلا بإذنه. وإذا زال الفزع عن قلوب الموصوفين هنا سألوا عما قال ربهم. فيكون الجواب: الحق. وهو العلي الكبير.",
+   "src": [
+    "M1",
+    "M2",
+    "N1",
+    "K1"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi mentions that scholars differed about who is described here. Some said the angels, and some of these explained that a faintness comes over them when they hear the words of Allah.",
+   "ar": "يذكر البغوي أن العلماء اختلفوا في الموصوفين هنا. فقال قوم إنهم الملائكة، وفسر بعض هؤلاء ذلك بغشية تصيبهم عند سماع كلام الله.",
+   "src": [
+    "B3"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 10,
+    "en": "the terror was removed",
+    "ar": "فزع: كشف الفزع وأزيل",
+    "src": [
+     "B2",
+     "M1"
+    ]
+   },
+   {
+    "w": 21,
+    "en": "the Great, with everything below Him",
+    "ar": "الكبير: الذي كل شيء دونه",
+    "src": [
+     "M2"
+    ]
+   }
+  ]
+ }
+}

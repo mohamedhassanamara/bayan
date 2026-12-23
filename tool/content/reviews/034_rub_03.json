@@ -1,0 +1,436 @@
+{
+ "24.theme.-7948f73fb9558024": {
+  "verdict": "partly",
+  "id": "M2",
+  "why": "The Arabic opening \"يسأل المشركون:\" without vowels reads naturally as \"the idolaters ask\", the opposite of what is meant. EN: \"The Prophet is told to ask the idolaters who provides for them from the heavens and the earth. The answer is: Allah. He then tells them that one of the two sides is on guidance and the other in clear error. The believers are the guided and the idolaters are astray.\" AR: \"أمر الله النبي أن يسأل المشركين: من يرزقكم من السماوات ومن الأرض؟ والجواب: الله. ثم يقول لهم إن أحد الفريقين على هداية والآخر في ضلال واضح. فالمؤمنون هم أهل الهدى، والمشركون هم أهل الضلال.\""
+ },
+ "24.note.2f5e7dc97b22e7a5": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "24.action.-58e122d084357161": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "24.vocab15.-425010fc40803dfb": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "24.vocab16.-339cec4669436d36": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "25.theme.-3bd1be5482b1ddfd": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "25.note.21680656208a1c53": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "25.vocab4.575e6ef4e186ad1e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "26.theme.3df5a5edc8a3fb4f": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "26.reflection.-295fa93e5e755293": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "26.vocab5.4be7e567e4ee2314": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "26.vocab7.36da9608c0fa6a7a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "26.vocab9.2fe7558db20de32e": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "27.theme.-f33a99136c24de1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "27.note.-7f9745a98ee57e28": {
+  "verdict": "supported",
+  "id": "S7"
+ },
+ "27.vocab5.22c32405b6ae9a79": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "27.vocab6.-6f1912d346445618": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "28.theme.-6cdd37fcec3376f3": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "28.note.4a0e3d6c51df06a7": {
+  "verdict": "supported",
+  "id": "K4"
+ },
+ "28.action.-46ab286efeb24562": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "28.similar.16adb667a6fea280": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "28.vocab3.-1509dcec41fe4bbd": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "28.vocab6.-268b54eaeddd87d7": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "29.theme.306b1c9fa5efa264": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "29.note.-6463e8eff7c117ad": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "29.vocab1.4ade74ab4ff56f3d": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "29.vocab3.-14c72ad85dba68d8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "30.theme.-11f91b3260db01f3": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "30.vocab2.79f2dde0ae5d5877": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "30.vocab5.79b3c3654f1a4d8c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "31.theme.-3a02f436d2da2dd0": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "31.note.-40ae22adfa9fbcbc": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "31.vocab15.-5e589b8fa0015af6": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "31.vocab25.-31ecca5f13e2bdd5": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "31.vocab27.13efc44fcf9b4330": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "32.theme.2c8c14c733779070": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "32.note.-271e46f47b051fc2": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "32.vocab6.5a00fe862954c668": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The English gloss takes in the next word (عن, \"from\") and so breaks off as an incomplete phrase; the Arabic covers only the printed word. EN: \"we kept you back, prevented you\" AR: \"صددناكم: منعناكم\""
+ },
+ "32.vocab14.-4ac26d334577611e": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "33.theme.-2d9305e7874323fc": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "33.note.277c13f0e8448831": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "33.reflection.-73600ab169cb4654": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "33.vocab6.7630c994605a6bca": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "33.vocab16.-623d72661b1c6ef6": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "33.vocab17.31f62de415f42994": {
+  "verdict": "supported",
+  "id": "B4"
+ },
+ "33.vocab23.3c15782d8b6f8b4f": {
+  "verdict": "supported",
+  "id": "K4"
+ },
+ "34.theme.-5db7a70ff922344c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "34.note.-38dd50781f20f2b9": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "34.vocab5.-d726957efe17a54": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "34.vocab8.72ad53392fa7630a": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "35.theme.555dabed1622d825": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "35.note.-412034f5292f0d13": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "35.vocab7.404caeac4cb0ac2b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "36.theme.-6f94ab3def6d6c4": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "36.note.-1ffb49001f1f7569": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "36.reflection.-16d8c7d9f2a0dea8": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "36.vocab3.-1a3cdbadb301b272": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "36.vocab4.-33bd5da583d8d175": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "36.vocab7.-4457a242c3d93c72": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "37.theme.-5f9a8dd26cf7abf8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "37.note.09a2b681509ce03a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "37.action.1d5054a601a8e68c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "37.vocab7.4aae165213f0e48b": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "37.vocab16.-a3841f0e7f573a8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "37.vocab21.-45fc040c0533c33a": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "38.theme.-772d59ddd6b2a8e0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "38.vocab1.-5fa276c682ed84c": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "38.vocab4.-75f5d1d9270fad9a": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "38.vocab8.3c2fb90b56e815b8": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "39.theme.-33458e28c2edea46": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "39.note.-7308194974de90a": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "39.action.049aabccd4533543": {
+  "verdict": "misleading",
+  "id": "",
+  "why": "\"just to make them happy\" (لمجرد) makes pleasing people the only aim, while the verse and its claim are about spending in the way of Allah; it could mislead about intention. EN: \"Give something small to a neighbour or a relative, for the sake of Allah.\" AR: \"أعط جارا أو قريبا شيئا بسيطا لوجه الله.\""
+ },
+ "39.vocab12.06f5a762ef542bc1": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "39.vocab16.0-4baf1f4389b529": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "40.theme.4d4a843f949098a1": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "40.similar.-78b491835240044c": {
+  "verdict": "partly",
+  "id": "K2",
+  "why": "\"On that Day\" is not in K2, the only cited sentence, and the Arabic \"يسأل عيسى\" without vowels also reads as \"Isa asks\". EN: \"Ibn Kathir compares this question with what Allah says to Isa: {{ayah:5:116:6-14}}.\" AR: \"يقارن ابن كثير هذا السؤال بما يقوله الله لعيسى: {{ayah:5:116:6-14}}.\""
+ },
+ "40.vocab1.-32d7a2191e6277de": {
+  "verdict": "supported",
+  "id": "E1"
+ },
+ "41.theme.54be0d76252bf2c1": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "41.note.205600b930ea68e1": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "41.vocab1.-5c506d05e7f58b79": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "41.vocab9.71ed2f122a81f9a8": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "41.vocab12.3b316a2cf3e09374": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "42.theme.457af9749afd29d5": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "42.vocab2.-69b4fbccd98257e8": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "42.vocab10.-7dd84ccda781ee03": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "43.theme.0-2ce4e4cd79497e": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "43.note.0-a58d960a3f932f": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "43.vocab1.-47670f02feb4283a": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The Arabic gloss \"تقرأ\" without vowels reads as active (\"you read\" or \"she reads\"), while the printed word and the English are passive. EN: \"are recited, read aloud\" AR: \"تتلى: تتم قراءتها\""
+ },
+ "43.vocab12.798289101cdd58b6": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "43.vocab21.3ea964ea923c548a": {
+  "verdict": "supported",
+  "id": "T5"
+ },
+ "43.vocab22.17cfb08e89fc3b09": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "44.theme.4770186bdf521054": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "44.note.4846374ff4de352b": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "44.reflection.4d5880f1b927f93c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "44.vocab4.5c270d6050739441": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "44.vocab10.0c7954a03c74731e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "45.theme.-99972a66ce6b050": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "45.note.045e542e8b09c7b2": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "45.vocab5.-1a77672ca30505d5": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "45.vocab6.-73196a91573668e9": {
+  "verdict": "partly",
+  "id": "B1",
+  "why": "The Arabic gloss \"عشر\" alone and without vowels reads as \"ten\" as easily as \"a tenth\". EN: \"a tenth of\" AR: \"معشار: جزء من عشرة أجزاء\""
+ },
+ "45.vocab13.4e121627a74bbc2a": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "24.theme.-1049bdfbc19ab69d": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "32.vocab6.-7e9c526e47529f24": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "39.action.0f6bcea5aa72f778": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "40.similar.-5c2817060e721ee8": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "43.vocab1.-1ad784fa1bf7850e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "45.vocab6.-7542798e258becf9": {
+  "verdict": "supported",
+  "id": "B1"
+ }
+}
