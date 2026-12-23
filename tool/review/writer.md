@@ -27,3 +27,14 @@ Quotes in the short form are written {85:21:0-3}: the numbers only, never with a
 An ayah that is only opening letters needs a theme and one word meaning (word 0), or it does not ship.
 
 In Arabic write "أمر الله النبي", never "أمر النبي", and avoid "حذروا" and a bare "ملك": without vowels they read two ways. A gloss gives the meaning first, then examples.
+
+## Last pass: the faults reviewers find most
+Go through every field once for exactly these before you finish.
+1. English and Arabic of different strength, or one with a detail more. Compare phrase by phrase, glosses included.
+2. A gloss that gives the context but not the basic meaning of the printed word, takes in a neighbouring word, or is not a complete phrase.
+3. Unvowelled Arabic that reads two ways: passives ("يسأل المشركون", "تقرأ"), "وعد", "يعد", "زوجها الله", "خير النبي", "عشر", "صدقوا", and unclear pronouns. Reword it.
+4. One of several views given as settled, or a view that a cited tafsir rejects given without saying so.
+5. Suggestions that presume a failing in the reader, take Paradise for granted, or make pleasing people the aim.
+6. A softened threat, command or attribute ("calls" for a command, "annoy" for يؤذون, "idolatry" for الشرك).
+7. A name, detail or quote whose sentence id is not cited.
+8. Themes over 48 words, and Arabic that copies the words of the verse: `check` finds both.
