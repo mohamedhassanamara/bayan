@@ -7,7 +7,18 @@
     "K5",
     "N1"
    ]
-  }
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "Ha Mim, two of the separate letters",
+    "ar": "حم: حرفان من الحروف المقطعة",
+    "src": [
+     "K5",
+     "N1"
+    ]
+   }
+  ]
  },
  "2": {
   "theme": {
