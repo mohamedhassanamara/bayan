@@ -1,0 +1,230 @@
+{
+ "1.theme.4e4a94fd726313f7": {
+  "verdict": "partly",
+  "id": "K1",
+  "why": "K1 only tells of those who left the meaning to Allah; that others gave explanations stands in K2, which is not cited. EN: \"Alif Lam Mim are separate letters like those that open some other surahs. Commentators differed about them. Some said that Allah alone knows what they mean, so they did not explain them, and others gave explanations.\" AR: \"ألف لام ميم من الحروف المقطعة التي تفتتح بها بعض السور. وقد اختلف المفسرون فيها، فمنهم من قال إن علمها عند الله وحده فلم يفسرها، ومنهم من فسرها.\" SRC: K1,K2,N1"
+ },
+ "1.note.1e8f0200fcd5e0e5": {
+  "verdict": "supported",
+  "id": "K4"
+ },
+ "1.vocab0.-2d1c5ae28c77172d": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "2.theme.3baa840a878ddb64": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "In the Arabic \"أنزله الله عليه، وهو رب الخلائق\" the pronoun can be read as the Prophet, which would call him the Lord of creatures. The English is clear. EN: \"This Quran that Muhammad, peace be upon him, brought was sent down to him from Allah, the Lord of all creatures. There is no doubt about that.\" AR: \"هذا القرآن الذي جاء به محمد صلى الله عليه وسلم منزل عليه من عند الله رب الخلائق كلهم، ولا شك في ذلك.\""
+ },
+ "2.note.5b1dd36ebfd5996f": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "2.reflection.2aec248c2381f1f9": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "2.vocab0.5c87cb99f7c4fd0d": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "2.vocab3.-58fe3d9b6f323519": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "2.vocab7.-12f0ee89a6188ecd": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "3.theme.-6ecc72cd35caf7f4": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "3.note.58ff313434f51b26": {
+  "verdict": "supported",
+  "id": "T6"
+ },
+ "3.vocab2.-5419745fb4185454": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "3.vocab8.745744203ced20cd": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "3.vocab13.-2d1613f3e67dc983": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "Unvowelled \"من يخوف من عذاب الله\" also reads as one who is himself made to fear, the opposite role. EN: \"a warner, one who warns of the punishment of Allah\" AR: \"نذير: من يحذر الناس من عذاب الله\""
+ },
+ "4.theme.-19cd20e856d103f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "4.note.-5a17c70d681c8e45": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "4.prayer.-3902eefc7b01a867": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "4.vocab11.-1ad3bbf17a964ecc": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "4.vocab19.69b31d67ebdf4ede": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "4.vocab21.-2f45cc5f96c77a7c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "5.theme.6fff01f76baca6c8": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "5.note.-212c99d67e2bba2c": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "5.similar.-663466ebfba0398": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "5.vocab0.-3362f40fb97fafe8": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "5.vocab7.-6d0ee892f0f594ae": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "5.vocab12.27a316c623a22e96": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "6.theme.0ef9108f9ee2c758": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "6.note.-3d39f61706abc9a8": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "6.reflection.1c3b1f39db405754": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "6.vocab2.-631830a737138a7d": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "6.vocab3.17a8f07f7e55d00d": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "6.vocab4.5d320f50d90916a7": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "7.theme.-5d286852d382a611": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "7.note.63bb4f9bf2412d10": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "7.action.608ae5a9409953c0": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "7.vocab1.-25024f9b471516d": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "7.vocab5.-1bb57cf02c2d7ea2": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "8.theme.-12ddf6d42d4ade8b": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "8.note.7dabfdbe1c24eab9": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "8.vocab2.-5441f54fe0b887f8": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "8.vocab4.591ea74c490ce779": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "8.vocab7.-69e6d6c78f30f274": {
+  "verdict": "supported",
+  "id": "T9"
+ },
+ "9.theme.-2b4ceff84cc1d79c": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "9.note.-7353509705b73ad9": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "9.reflection.-5ae8c80b6d20aee7": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "9.vocab1.6250e74b0d61b549": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "9.vocab10.-7754942bd1ddba62": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "10.theme.-80b9f36bd6b8e41": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "10.note.5978c0bb743b8836": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "10.vocab2.-3faeeb8dacd2aa87": {
+  "verdict": "partly",
+  "id": "K1",
+  "why": "The languages differ: English says \"decayed\", Arabic says \"تفرقت\" (scattered), and K1 says torn apart, scattered and gone. \"غبنا\" also reads as \"we were cheated\". EN: \"we were lost; here, our bodies scattered in the earth and vanished\" AR: \"ضللنا: ضعنا، والمراد هنا تفرقت أجسامنا في الأرض وذهبت\""
+ },
+ "10.vocab8.-163a3511e290530a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "10.vocab11.6d8b712f245ca672": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "1.theme.-6e5df7adf7888f02": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "2.theme.-13d7e5316afa0817": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "3.vocab13.-7ee73bb79c5f8db": {
+  "verdict": "supported",
+  "id": "T6"
+ },
+ "10.vocab2.343fb625296dbbaf": {
+  "verdict": "supported",
+  "id": "K1"
+ }
+}

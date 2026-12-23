@@ -1,0 +1,496 @@
+{
+ "11.theme.416e918276b677e1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "11.note.76aac45b8bda2bd8": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "11.action.7e40700b98eab430": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "11.vocab1.24b2163280ebe138": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "11.vocab5.472722bf54ecad65": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "11.vocab10.5042acd714bd1343": {
+  "verdict": "partly",
+  "id": "T5",
+  "why": "Unvowelled \"تردون\" also reads as \"you give back\" or \"you reply\", so the passive sense is lost. EN: \"you will be brought back after death\" AR: \"ترجعون: يعيدكم الله بعد الموت\""
+ },
+ "12.theme.00c31a703fb081af": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "12.note.31cc5f59f070a8ef": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "12.vocab3.6739cc0fb48c855f": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "12.vocab4.-403024ae738158b2": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "12.vocab15.-3068ace01517e4ec": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "13.theme.-508b6ecacd05f7fe": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "13.prayer.71898cc91f442c8f": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "13.similar.17a724aea4fce760": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "13.vocab5.-1107f3e605e96a9b": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "13.vocab7.3e69485b0d17f2fc": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "13.vocab13.01a30d3c9bf8fd05": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "14.theme.-11fa681aff8c8e49": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "14.note.-1b2730820562e67": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "14.similar.0a73c73f43648f63": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "14.vocab2.744509ceea7c5e35": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "14.vocab7.-736620975774fbf5": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "14.vocab10.09ed580ca2a4fd8a": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "15.theme.737fa2f7f4e11bfb": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "15.note.1fa7ada5d764b0b4": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "15.prayer.-58bbc269e1c5e49f": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "15.vocab5.-799586766f53604e": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "Unvowelled \"وعظوا\" also reads as \"they admonished others\", the opposite of the passive in the verse. EN: \"they were reminded, admonished\" AR: \"ذكروا: جاءهم التذكير والموعظة\""
+ },
+ "15.vocab7.2c58f2b13799dae6": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "15.vocab14.14adec19fdb9154d": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "16.theme.-6091d92aa0cdc35f": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "16.note.-486e1b4c0c3be7fd": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "16.action.-37db8bf385825bbd": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "16.vocab0.5d5c32315aae5ef6": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "16.vocab3.-15de56a7f4288c4f": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "16.vocab7.0-33d025241ad519": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "17.theme.-3a71684c8876889": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "17.note.65c0ba238b675423": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "17.reflection.-56bbc2ad9e5b5180": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "17.vocab4.-35283de63e776bea": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "17.vocab7.28e6289e671e03c7": {
+  "verdict": "supported",
+  "id": "E1"
+ },
+ "17.vocab9.-4188d09bdf587bf9": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "18.theme.-101c3fcf90d57925": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "18.note.-44e97c8ecf99eb7f": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "18.similar.-4d451888579aa20d": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "18.vocab5.5bf4d199c5f234f7": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "18.vocab7.-5fa054e7ca5face8": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "19.theme.-4c19064b3c702f0b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "19.note.4a97b1820519a5c5": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "19.action.75676554d6facf4a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "19.vocab7.74b488a40754ad05": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "19.vocab8.64d134e0b64d94f2": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "20.theme.-242b5c3efb134c5b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "20.note.-7c08ea237efa4dc1": {
+  "verdict": "supported",
+  "id": "T5"
+ },
+ "20.similar.-1a8825d4fce1cb27": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "20.vocab2.6cca3fa67daab82c": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "20.vocab10.-1d648b78ca8ae6b1": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "Unvowelled \"ردوا\" also reads as a command, \"give back\". EN: \"they are returned, sent back\" AR: \"أعيدوا: تمت إعادتهم\""
+ },
+ "21.theme.495dc320ff941833": {
+  "verdict": "partly",
+  "id": "B1",
+  "why": "The meaning of the nearer punishment is disputed (B1, K3, T1, T15, T17: calamities, legal punishments, hunger, Badr, the grave), yet the theme gives trials in this world as settled. EN: \"Allah will surely make these disobedient deniers taste a nearer punishment before the greater one in the Hereafter, so that they may turn back and repent. One explanation is that the nearer punishment is trials and afflictions in this world.\" AR: \"سيذيق الله هؤلاء المكذبين الخارجين عن طاعته عذابا قريبا قبل العذاب الأعظم في الآخرة، لعلهم يرجعون ويتوبون. ومما قيل في معنى العذاب القريب أنه البلاء والمحن في الدنيا.\" SRC: M1,N1,B1"
+ },
+ "21.note.-532512c0a2fab00d": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "21.prayer.65e2c3d5bcade46d": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "21.vocab0.-198d428e37f7437d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "21.vocab3.-5c10bbcea4a4688b": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "21.vocab8.-403ec57d7131f8b7": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "22.theme.23ce70cf51417510": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "22.note.37c7507b1a696022": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "22.action.-760601519b562f94": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "22.vocab1.1fed4a27894c4052": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "22.vocab7.-dd43d2ba9572cec": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "22.vocab12.-187fa61c198886bf": {
+  "verdict": "partly",
+  "id": "K2",
+  "why": "Unvowelled \"معاقبون\" also reads as \"being punished\", which reverses the meaning in a word about Allah. EN: \"taking retribution, punishing for the wrong done\" AR: \"منتقمون: منزلون العقوبة بالمذنبين\""
+ },
+ "23.theme.4be40c41d973be74": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "Unvowelled \"ونهي النبي عن الشك\" also reads as a noun phrase, \"the Prophet's forbidding of doubt\". The English is clear. EN: \"Allah gave Musa the Torah and made it a guide for the Children of Israel. The Prophet, peace be upon him, is told not to be in doubt. One explanation is that this is about his meeting Musa on the Night Journey.\" AR: \"أنزل الله التوراة على موسى وجعلها هداية لبني إسرائيل. وأمر الله النبي صلى الله عليه وسلم ألا يكون في شك، ومما قيل في معناه: لا تشك في أنك لقيت موسى ليلة الإسراء.\""
+ },
+ "23.note.-5a0478cec78c5198": {
+  "verdict": "supported",
+  "id": "B4"
+ },
+ "23.vocab3.-6b29d89838ba625d": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "23.vocab7.3e9f327b6e818949": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "23.vocab11.361bfe4f89a56df3": {
+  "verdict": "supported",
+  "id": "T6"
+ },
+ "24.theme.72db1e89012ed66a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "24.note.4c082c96216b803a": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "24.reflection.1bfabad66ac20b60": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "24.vocab2.66fae6065f3969fe": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "24.vocab6.4cb233ab7d3d3da0": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "24.vocab9.5a203e6d65d428b5": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "25.theme.4129015dd5d97b59": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "25.note.3ce36a0a46ce983e": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "25.vocab10.-1a327e17776b5742": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "26.theme.-34005bb98abf9fa3": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "26.note.6dbcdbdaf88ea2f1": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "26.reflection.70e80e7898fcf11b": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "26.vocab1.-6fe1ba1ff19088b3": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "26.vocab8.-38fe4b4a9e13e977": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "26.vocab11.52b04248ff57e4c1": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "27.theme.-df6cf71a4ab8b91": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "The languages differ: English says \"water\" (as N1), Arabic narrows it to \"المطر\", rain. EN: \"Do those who deny the resurrection not see that Allah drives water to dry land without plants, and brings out crops from which their animals and they themselves eat? The One who does this is able to give life to the dead.\" AR: \"ألم ينظر المنكرون للبعث كيف يسوق الله الماء إلى أرض يابسة لا نبات فيها، فيخرج به زرعا تأكل منه مواشيهم ويأكلون منه هم؟ إن الذي فعل ذلك قادر على إحياء الموتى.\""
+ },
+ "27.note.1b9b13ce3a96a3e5": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "27.reflection.-15a6c57939a51fb1": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "27.vocab3.225110ee057c5f05": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "27.vocab7.-5043b548f92b70a0": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "27.vocab10.-5b4e936c59d92b9f": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "28.theme.-4d526be22e2bbfc6": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "28.note.-4a3b3527faff2b9": {
+  "verdict": "supported",
+  "id": "T6"
+ },
+ "28.similar.69d9e45f3dfb3f41": {
+  "verdict": "supported",
+  "id": "K4"
+ },
+ "28.vocab3.44e7d5f1999e7a77": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "28.vocab6.-792d8bb14a1ef75c": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "29.theme.56a8795c7ff25861": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "29.note.3a1042ed924f71fd": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "29.vocab2.-369739df9241d0ba": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "29.vocab4.755cb517f35616e3": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "29.vocab10.7ec285d478dc0cf0": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "Unvowelled \"يمهلون ويؤخرون\" also reads as active, \"they give respite and delay\". EN: \"they are given more time\" AR: \"ينظرون: تكون لهم مهلة\""
+ },
+ "30.theme.5a12b2ab4c2f44b2": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "30.note.3ec5593030556b0e": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "30.reflection.-1e25200bf80dc1d0": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "30.similar.2d20dd413d27c87b": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "30.vocab0.-38fb8bb22d82ae35": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "30.vocab2.47d763c6870d106e": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "11.vocab10.2ea36b0248017067": {
+  "verdict": "supported",
+  "id": "T5"
+ },
+ "15.vocab5.111dc7b424ccfad0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "20.vocab10.-462296c922183f95": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "The Arabic gloss is circular: it explains the word with its own noun, so it gives no meaning, and \"تمت\" suggests one completed act where the verse says every time. The English has \"sent back\", which the Arabic lacks. S1 gives the plain meaning. EN: \"they are returned, sent back\" AR: \"أعيدوا: ردوا إليها\""
+ },
+ "21.theme.0-78e8c744b407d1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "22.vocab12.72fa1cbf034cc8cc": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "23.theme.-6b1c933c327b54bc": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "A disputed point is given as settled: that the guide is the Torah. B5 reports from Qatada that it is Musa, and al-Tabari (T5) explains it that way. EN: \"Allah gave Musa the Torah. The Book, or Musa by another explanation, was made a guide for the Children of Israel. The Prophet, peace be upon him, is told not to be in doubt. One explanation is that this means his meeting Musa on the Night Journey.\" AR: \"أنزل الله التوراة على موسى وجعلها هداية لبني إسرائيل، وقيل إن موسى نفسه هو الذي جعل هداية لهم. وأمر الله النبي صلى الله عليه وسلم ألا يكون في شك، ومما قيل في معناه: لا تشك في أنك لقيت موسى ليلة الإسراء.\" SRC: M1,N1,B5,T5"
+ },
+ "25.vocab3.-1ce9ae3bc79ae857": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "27.theme.528b2358589ea0b6": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "29.vocab10.-4f59a83bb2b9bd32": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "20.vocab10.2786508ad56e9327": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "23.theme.37023d60087fead5": {
+  "verdict": "supported",
+  "id": "N1"
+ }
+}
