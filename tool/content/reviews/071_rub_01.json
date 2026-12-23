@@ -752,5 +752,18 @@
  "25.similar.09c3c8d3ca06df3e": {
   "verdict": "supported",
   "id": "K1"
+ },
+ "15.theme.2b22d0e1eb372049": {
+  "verdict": "partly",
+  "id": "N3",
+  "why": "Neither M1 nor N3 names Nuh as the speaker; T1 does, so it must be cited. The Arabic \"إلى النظر كيف أوجد\" is also clipped and reads better with a verb. EN: \"Nuh asked them to look at how Allah created seven heavens, one above another.\" AR: \"دعاهم نوح إلى أن ينظروا كيف أوجد الله سبع سماوات بعضها فوق بعض.\" SRC: M1,N3,T1"
+ },
+ "26.theme.-3deb2499a8a908fb": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "15.theme.-2a8fa93f94b6db03": {
+  "verdict": "supported",
+  "id": "T1"
  }
 }

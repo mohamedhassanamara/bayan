@@ -710,10 +710,11 @@
  "15": {
   "theme": {
    "en": "Nuh asked them to look at how Allah created seven heavens, one above another.",
-   "ar": "دعاهم نوح إلى النظر كيف خلق الله سبع سماوات بعضها فوق بعض.",
+   "ar": "دعاهم نوح إلى أن ينظروا كيف أوجد الله سبع سماوات بعضها فوق بعض.",
    "src": [
     "M1",
-    "N3"
+    "N3",
+    "T1"
    ]
   },
   "note": {
@@ -1315,7 +1316,7 @@
  "26": {
   "theme": {
    "en": "Once Allah had told Nuh that no more of his people would believe, he asked his Lord not to leave a single disbeliever alive on the earth.",
-   "ar": "لما أخبر الله نوحا أنه لن يؤمن من قومه إلا من قد آمن، سأل ربه ألا يترك على الأرض أحدا حيا من الكافرين.",
+   "ar": "لما أخبر الله نوحا أن أحدا من قومه لن يؤمن بعد الذين آمنوا، سأل ربه ألا يترك على الأرض أحدا حيا من الكافرين.",
    "src": [
     "M1",
     "N1"
