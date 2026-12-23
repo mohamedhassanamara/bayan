@@ -1,0 +1,331 @@
+{
+ "76.theme.-217c2dc5c48cd318": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "76.note.-16a8bb4b1332a26a": {
+  "verdict": "supported",
+  "id": "K4"
+ },
+ "76.reflection.390ac4721530e0ae": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "76.vocab6.2a9124176764251e": {
+  "verdict": "partly",
+  "id": "T13",
+  "why": "\"Wronged them\" and \"الظلم\" are not in the cited sentences (B1 gives wronging as one reported view among several), and \"them\" belongs to the next word. EN: \"then he went beyond the limit in arrogance\" AR: \"فبغى: فتجاوز حده في التكبر والتجبر\""
+ },
+ "76.vocab14.4d3b2b6686b1468b": {
+  "verdict": "supported",
+  "id": "K7"
+ },
+ "76.vocab15.1b03ef9e4f3eef86": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "77.theme.-393354309ace09f2": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "77.note.-7b2a5b65fed5c54a": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "77.action.163aeb22e377c523": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "77.vocab0.-2f4661440202919c": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "77.vocab8.-3786e048a8c2a5f4": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "77.vocab18.481119dbc837276e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "78.theme.-318465f8d895215e": {
+  "verdict": "partly",
+  "id": "B4",
+  "why": "The last sentence gives one view as settled. B3 reports others: they enter the Fire without any questioning, or the angels do not ask about them. The note does not mention this. EN: \"Qarun said that he was given this wealth only because of knowledge he had. Did he not know that Allah had destroyed stronger and richer people before him? One explanation of the ending: the guilty will be questioned only in rebuke, because Allah knows their sins.\" AR: \"قال قارون إن هذا المال لم يصل إليه إلا بسبب علم عنده. أولم يعلم أن الله أهلك قبله أمما كانت أقوى منه وأكثر مالا؟ ومما قيل في خاتمة الآية إن المجرمين لن يسألوا إلا سؤال توبيخ، لأن الله يعلم ذنوبهم.\" SRC: M1,M2,M3,B3,B4"
+ },
+ "78.note.-35bdcecb95a7d2fb": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "78.action.5521fede1d7c11a3": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "78.vocab2.1bbaa8afad2a0c30": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "78.vocab15.-41ce2df891fa3bad": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "78.vocab22.7567ad353cefce9c": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "79.theme.7a96f2058af2cef5": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "79.note.605480322b057a79": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "79.action.61829e504753bd8d": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "79.vocab4.33fd6261eeee896a": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "79.vocab18.58975a13b03bc4b8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "80.theme.56772303e63a5909": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "80.note.148a84fe8860a730": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "80.vocab4.35d4d67d3ae2f34d": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "80.vocab5.-3fb08ee1012a444c": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "80.vocab13.4911cf7a13e78bff": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "81.theme.13e24273397f4d76": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "81.note.2bed2fcaa5874f6b": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "81.vocab0.-507fbee8b54f26fc": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "81.vocab8.-15c6c116fd1d1e3f": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "81.vocab16.01611617720f5107": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "82.theme.4adf85c85216628e": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "82.note.-a769e106fc4fe2e": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "82.vocab2.-549bcc181940a754": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "82.vocab6.-62c94ca040084831": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "82.vocab14.-404b5ef10aca62b1": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "83.theme.72ca0ef74a1c7163": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "83.note.439d784d3ef5d476": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "83.action.485ba2ba86323506": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "83.vocab7.2f4a01be1a4d723a": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "83.vocab12.-12c635eb902f521c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "84.theme.-66f9422d268fee33": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "84.note.-1bf75fd70027e2ac": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "84.similar.-641b3d10d870272e": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "84.vocab2.-617e6eaf5e21bae8": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "84.vocab10.025de176e701f115": {
+  "verdict": "supported",
+  "id": "T5"
+ },
+ "85.theme.085d3e9b5db0f103": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "85.note.-6bbf43a8e9ffc4e": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "85.vocab2.0b292595710897da": {
+  "verdict": "partly",
+  "id": "B1",
+  "why": "The sense here is disputed, and B1 says most commentators take it as \"sent down\"; the gloss gives the other view as settled. EN: \"made it a duty; here most commentators explain it as sent down\" AR: \"فرض: أوجب، وفسره أكثر المفسرين هنا بمعنى أنزل\" SRC: M1,B1"
+ },
+ "85.vocab5.-234494b59501a814": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "Unvowelled \"لمرجعك\" also reads \"for your return\", a noun, and loses \"will surely return you\". EN: \"will surely return you\" AR: \"لرادك: سيرجعك حتما\""
+ },
+ "85.vocab7.-20fcb5980bd10b95": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "86.theme.-76ed474021f471bd": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "86.note.71e0caf3aa872cec": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "86.action.-36ddb408eec300fe": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "86.vocab2.-5c860a22bf2e9d51": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "Unvowelled \"تأمل\" also reads \"reflect\", and \"expect\" is missing from the Arabic. EN: \"you hope, expect\" AR: \"ترجو: تؤمل وتتوقع\" SRC: N1,K1"
+ },
+ "86.vocab4.3c0f5da10e7ed61a": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "86.vocab13.0ff9979b83aae457": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "87.theme.7b9af592aa19c075": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "87.note.0b0ce80e8ae8750b": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "87.action.60974d7f1bee7c0b": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "87.vocab1.27021525656c7bc3": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "87.vocab9.6daab27fdb5a1088": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The Arabic explains the word by itself (\"وادع: وادع\") and adds conveying, which the English lacks. EN: \"and call, invite\" AR: \"وادع: ووجه الدعوة\""
+ },
+ "88.theme.5a9c50c72ebd61dc": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "88.note.71ca5b40558241c0": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "88.reflection.6824e198158b462f": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "88.similar.-1362272283e98dd0": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "88.vocab1.-34cf029d5f95e67b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "88.vocab12.7f005f66d68cd76d": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "Unvowelled \"فان\" is easily read as \"فإن\" (for, indeed), which breaks the gloss. EN: \"perishing, coming to an end\" AR: \"هالك: زائل لا يبقى\" SRC: N1,K9"
+ },
+ "88.vocab16.23b4f0b049184ac8": {
+  "verdict": "supported",
+  "id": "T10"
+ },
+ "76.vocab6.25f4b85ea1e1b096": {
+  "verdict": "partly",
+  "id": "T13",
+  "why": "The languages differ: Arabic gives both arrogance and tyranny (التكبر والتجبر), as T13 does, but English gives only arrogance and loses the sense of oppressing others. EN: \"then he went beyond his limit in arrogance and tyranny\" AR: \"فبغى: فتجاوز حده في التكبر والتجبر\""
+ },
+ "78.theme.17d5689c752e7eba": {
+  "verdict": "supported",
+  "id": "M3"
+ },
+ "85.vocab2.1b30cb5f07b4b3cc": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "85.vocab5.-2551143b4dd6e6f3": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "86.vocab2.-53ce21b2ee655d9e": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "87.vocab9.7954a48afb5571bf": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The unvowelled Arabic \"ووجه الدعوة\" reads two ways: \"and direct the call\" or, as a noun phrase, \"and the face (or manner) of the call\". The command in the printed word is lost. EN: \"and call, invite\" AR: \"وادع: وقم بالدعوة\""
+ },
+ "88.vocab12.7f9b417570c56b9d": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "76.vocab6.-75d000feaf59c3c7": {
+  "verdict": "supported",
+  "id": "T13"
+ },
+ "87.vocab9.-71d77eafc91a8129": {
+  "verdict": "supported",
+  "id": "M1"
+ }
+}

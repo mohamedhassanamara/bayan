@@ -1,0 +1,231 @@
+{
+ "1.theme.-6ef23ecbe6b329e4": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "1.vocab0.370b11261fdc9b5b": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "2.theme.0aa243a866f376e8": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "2.note.4dba62b7a220cc02": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "2.vocab1.-6f4533926fc2cc6e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "2.vocab3.-a15d75d1cfbccb7": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "3.theme.-6db1cf9a5f7975f0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "3.note.16fb6b86e5beca42": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "3.similar.-1872717e015db4bc": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "3.vocab0.-64fbb14958fa3c6e": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "3.vocab3.-1dfdbc12b9cafa71": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "4.theme.-33fa33ae8bdb121e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "4.note.0-38097577332749": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "4.vocab2.2c7e93ee67460f4c": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "4.vocab7.78aee395b5c3de31": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "4.vocab13.-10d5c95da773b8b6": {
+  "verdict": "supported",
+  "id": "T8"
+ },
+ "5.theme.29bf84d0ed637e87": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "5.note.-38c8dcbb2ad7d020": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "5.similar.-ecc8a8d57db6386": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "5.vocab2.-4ac494042c3d75fd": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "5.vocab9.0a3e3c0bb4a3c764": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "5.vocab11.6c34a0f3ec413f31": {
+  "verdict": "supported",
+  "id": "T13"
+ },
+ "6.theme.-2f2fe20bb0bc2ed5": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "6.note.71cfd3bbc72f2105": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "6.vocab0.-2a24fa0e25be22e5": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "6.vocab11.61ce94a6e9f2c8e3": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "7.theme.-17affdcd7e6fe22b": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "7.note.221f647875208c6e": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "7.action.-28134966ccf69d94": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "7.vocab0.571dcb710851cd32": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "7.vocab5.1fe14ccb4e23fde7": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "7.vocab11.1806561c9fbd7b37": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "7.vocab17.-61973b65ade1d900": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "8.theme.-1b18afd5cc4b33f8": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "8.note.2458540fdf475d9e": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "8.vocab0.0-63dfc88be38e24": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "8.vocab6.-1f9ed2ef5f458b41": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "8.vocab12.0fa39fde5fc1f344": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "9.theme.-7d60065a730a728f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "9.note.2b0a670e115c10b9": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "9.action.05af2d699462eb75": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "9.vocab3.0af0ad8c422fe6b1": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "The cited sentences speak only of joy and the eye being gladdened. \"Coolness\" is not in them, and the Arabic instead says \"what the eye rests in\", so the two glosses differ. EN: \"joy, delight; with the word 'eye': what gladdens it\" AR: \"قرت: القرة ما تفرح به العين وتسر\""
+ },
+ "9.vocab11.5828afb82e0ebff0": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "9.vocab17.10ce9038a20086bf": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "10.theme.2dba09af75568e05": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "10.note.46d9bb4d9684c9c7": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "10.prayer.-2e019a70fdb1bb08": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "10.vocab4.-278995b4d491c7a3": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "10.vocab7.-764ceba9d88892e": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "10.vocab11.-682df0e4df4e28fa": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "11.theme.23133394a5352534": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "11.note.-7188c25697891ef0": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "11.reflection.-50c4fc4d0e03ef60": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "11.vocab2.514a1e0a1ae1d877": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "11.vocab3.-6cb2f14bfb106c78": {
+  "verdict": "supported",
+  "id": "T18"
+ },
+ "11.vocab6.2678523a6be72809": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "9.vocab3.-59e070dc9432e782": {
+  "verdict": "supported",
+  "id": "S1"
+ }
+}

@@ -1,0 +1,506 @@
+{
+ "1": {
+  "theme": {
+   "en": "The surah opens with separate letters. The commentators differed about them: some left their meaning to the knowledge of Allah, and others explained them, for example as names of surahs.",
+   "ar": "تبدأ السورة بحروف مقطعة. واختلف المفسرون فيها: فمنهم من رد علمها إلى الله، ومنهم من فسرها، كمن قال إنها أسماء للسور.",
+   "src": [
+    "N1",
+    "K1",
+    "K2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "separate letters that open the surah",
+    "ar": "طسم: حروف مقطعة في أول السورة",
+    "src": [
+     "N1",
+     "K1"
+    ]
+   }
+  ]
+ },
+ "2": {
+  "theme": {
+   "en": "These are the verses of the clear Quran, which Allah sent down to His Messenger. It makes plain all that people need in this life and the next.",
+   "ar": "هذه آيات القرآن الواضح الذي أنزله الله على رسوله، وفيه بيان كل ما يحتاج إليه العباد في دنياهم وأخراهم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di gives examples of what it makes clear: knowing the Lord and what is due to Him, knowing His friends and His enemies, and knowing the reward of deeds.",
+   "ar": "يذكر السعدي أمثلة مما بينه القرآن: معرفة الرب وحقوقه، ومعرفة أوليائه وأعدائه، ومعرفة ثواب الأعمال.",
+   "src": [
+    "S1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "verses",
+    "ar": "آيات: جمع آية، والمراد آيات القرآن",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "clear, making things clear",
+    "ar": "المبين: الواضح الكاشف عن الحقائق",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   }
+  ]
+ },
+ "3": {
+  "theme": {
+   "en": "Allah relates to His Messenger part of the story of Musa and Pharaoh, in truth and without any doubt, for people who believe, because they are the ones who benefit from it.",
+   "ar": "يقص الله على رسوله من خبر موسى وفرعون بالصدق الذي لا شك فيه، لقوم يؤمنون، فهم الذين ينتفعون بما فيه.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains why believers are named here: their faith makes them turn to the story, reflect on it and find its lessons, and so they grow in faith and certainty.",
+   "ar": "يوضح السعدي سبب ذكر المؤمنين هنا: فإيمانهم يجعلهم يقبلون على تدبر القصة ويهتدون إلى مواضع العبرة فيها، فيزدادون إيمانا ويقينا.",
+   "src": [
+    "S1"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir compares this with the words {{ayah:12:3:0-4}}.",
+   "ar": "يقارن ابن كثير هذا بقوله تعالى: {{ayah:12:3:0-4}}.",
+   "src": [
+    "K1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "We recite, We relate",
+    "ar": "نتلو: نقرأ ونقص",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "news, story",
+    "ar": "نبإ: خبر",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "4": {
+  "theme": {
+   "en": "Pharaoh was a tyrant in the land of Egypt and split its people into groups. He oppressed one group, the Children of Israel, slaughtering their sons and keeping their women alive to serve. He was one of those who spread corruption.",
+   "ar": "طغى فرعون في أرض مصر وفرق أهلها جماعات. واستضعف جماعة منهم، وهم بنو إسرائيل، فكان يقتل الذكور من أولادهم ويبقي نساءهم للخدمة. وكان من أهل الفساد في الأرض.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di says that Pharaoh did this out of fear: he feared that they would grow in number, overwhelm him in his land and come to rule.",
+   "ar": "يقول السعدي إن فرعون فعل ذلك خوفا من أن يكثر بنو إسرائيل فيغلبوه في بلاده ويصير الحكم لهم.",
+   "src": [
+    "S2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "he was arrogant and a tyrant",
+    "ar": "علا: تكبر وطغى",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "groups, factions",
+    "ar": "شيعا: طوائف وفرقا",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 13,
+    "en": "and he leaves alive",
+    "ar": "ويستحيي: ويبقي على قيد الحياة",
+    "src": [
+     "M1",
+     "T8"
+    ]
+   }
+  ]
+ },
+ "5": {
+  "theme": {
+   "en": "Allah willed to show favour to the Children of Israel, whom Pharaoh had oppressed in the land of Egypt: to make them leaders whom others follow in what is right, and to make them inherit the land after Pharaoh was destroyed.",
+   "ar": "أراد الله أن يتفضل على بني إسرائيل الذين استضعفهم فرعون في أرض مصر، فيجعلهم قادة يقتدى بهم في الحق، ويورثهم الأرض بعد هلاك فرعون.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "The word for leaders was explained in more than one way: leaders in good whom others follow, rulers and kings, as Qatadah said, or people who call others to good, as Mujahid said.",
+   "ar": "تعددت أقوال المفسرين في معنى الأئمة هنا: فقيل قادة في الخير يقتدى بهم، وقال قتادة: ولاة وملوك، وقال مجاهد: دعاة إلى الخير.",
+   "src": [
+    "B1",
+    "B2"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir says that Allah did this for them, and cites the words {{ayah:7:137:0-10}}.",
+   "ar": "يذكر ابن كثير أن الله قد فعل ذلك بهم، ويستشهد بقوله تعالى: {{ayah:7:137:0-10}}.",
+   "src": [
+    "K1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "We show favour",
+    "ar": "نمن: نتفضل وننعم",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "leaders whom others follow",
+    "ar": "أئمة: قادة يقتدى بهم",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 11,
+    "en": "the inheritors, those who take over after others",
+    "ar": "الوارثين: الذين يرثون الأرض بعد غيرهم",
+    "src": [
+     "N1",
+     "T13"
+    ]
+   }
+  ]
+ },
+ "6": {
+  "theme": {
+   "en": "Allah willed to give the Children of Israel authority in the land, and to make Pharaoh, Haman and their soldiers see the very thing they feared: the loss of their kingdom through a boy born among the Children of Israel.",
+   "ar": "أراد الله أن يجعل لبني إسرائيل سلطانا في الأرض، وأن يرى فرعون وهامان وجنودهما ما كانوا يخافونه: ذهاب ملكهم على يد مولود من بني إسرائيل.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "When Allah wills something, al-Sa'di says, He makes its causes easy. Here He set in motion causes that led to this aim, and neither His friends nor His enemies noticed them.",
+   "ar": "يقول السعدي إن الله إذا أراد أمرا سهل أسبابه. وقد أجرى هنا أسبابا توصل إلى هذا المقصود، ولم ينتبه لها أولياؤه ولا أعداؤه.",
+   "src": [
+    "S2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "and We establish, give a firm place",
+    "ar": "ونمكن: ونثبت ونجعل لهم سلطانا",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 11,
+    "en": "they fear and guard against",
+    "ar": "يحذرون: يخافون ويتوقون",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "7": {
+  "theme": {
+   "en": "Allah inspired the mother of Musa to nurse him and, if she feared he would be killed, to put him in a chest and cast it into the Nile, without fear and without grief. He would return him to her and make him a messenger.",
+   "ar": "ألهم الله أم موسى أن ترضعه، فإذا خافت عليه من القتل وضعته في صندوق وألقته في النيل، من غير خوف ومن غير حزن. فالله سيرجعه إليها ويجعله رسولا.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi explains that this was inspiration, not the revelation given to prophets. Qatadah said it was cast into her heart. Al-Sa'di adds that she was given the good news first so that her heart would be calm.",
+   "ar": "يوضح البغوي أن هذا وحي إلهام لا وحي نبوة، وقال قتادة: قذف في قلبها. ويضيف السعدي أن البشارة قدمت لها ليطمئن قلبها.",
+   "src": [
+    "B1",
+    "S2",
+    "S3"
+   ]
+  },
+  "action": {
+   "en": "When you fear for someone you love, do what you can for them, and entrust them to Allah.",
+   "ar": "حين تخاف على شخص تحبه، ابذل له ما تستطيع، واستودعه الله.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "and We inspired",
+    "ar": "وأوحينا: وألهمنا",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "nurse him, feed him your milk",
+    "ar": "أرضعيه: غذيه من لبنك",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 11,
+    "en": "the sea; here, the Nile",
+    "ar": "اليم: البحر، والمراد هنا النيل",
+    "src": [
+     "B3",
+     "M1"
+    ]
+   },
+   {
+    "w": 17,
+    "en": "We will return him",
+    "ar": "رادوه: مرجعوه",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "8": {
+  "theme": {
+   "en": "She did as she was inspired, and Pharaoh's household found Musa and took him in. The outcome was that he became an enemy to them and a cause of grief. Pharaoh, Haman and their soldiers were sinners.",
+   "ar": "فعلت أم موسى ما ألهمها الله، فعثر آل فرعون على موسى وأخذوه، فكانت العاقبة أن صار عدوا لهم وسببا لحزنهم. وكان فرعون وهامان وجنودهما آثمين.",
+   "src": [
+    "M1",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi explains that they did not take him in for this purpose; it is only how things turned out. Ibn Kathir adds that Allah led them to pick him up in order to make him an enemy to them, so their caution was of no use.",
+   "ar": "يوضح البغوي أنهم لم يأخذوه لهذا الغرض، وإنما آل أمرهم إليه. ويضيف ابن كثير أن الله ساقهم إلى التقاطه ليجعله عدوا لهم، فلم ينفعهم حذرهم.",
+   "src": [
+    "B1",
+    "K1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "then they came upon him and picked him up",
+    "ar": "فالتقطه: فوجده من غير طلب وأخذه",
+    "src": [
+     "B1",
+     "T1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "and a grief",
+    "ar": "وحزنا: وسببا للغم والأسى",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 12,
+    "en": "sinners",
+    "ar": "خاطئين: آثمين عاصين",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "9": {
+  "theme": {
+   "en": "When Pharaoh wanted to kill the child, his wife said: he is a joy to me and to you, do not kill him. He may benefit us, or we may take him as a son. They did not know that their ruin would come through him.",
+   "ar": "لما أراد فرعون قتل الطفل قالت له امرأته: هو مصدر سرور لي ولك، فلا تقتلوه، فربما نفعنا أو اتخذناه ولدا. ولم يكونوا يعلمون أن هلاكهم سيكون على يديه.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di names her as Asiyah, a noble believing woman. Her hope came true: when Musa grew up and Allah sent him as a prophet, she hastened to believe in him.",
+   "ar": "يذكر السعدي أنها آسية، وهي امرأة فاضلة مؤمنة. وقد تحقق رجاؤها، فلما كبر موسى وأرسله الله بادرت إلى الإيمان به.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "action": {
+   "en": "Give a child near you a few minutes of your full attention.",
+   "ar": "امنح طفلا قريبا منك بضع دقائق من اهتمامك الكامل.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "joy, delight; with the word 'eye': what gladdens it",
+    "ar": "قرت: القرة ما تفرح به العين وتسر",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 11,
+    "en": "he benefits us, brings us good",
+    "ar": "ينفعنا: نصيب منه خيرا",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 17,
+    "en": "they are aware, they know",
+    "ar": "يشعرون: يعلمون ويدركون",
+    "src": [
+     "M1",
+     "K5"
+    ]
+   }
+  ]
+ },
+ "10": {
+  "theme": {
+   "en": "The heart of Musa's mother became empty of everything but him. She almost revealed that he was her son, but Allah made her heart firm, so she was patient, that she might be one of those who believe in His promise.",
+   "ar": "صار قلب أم موسى خاليا من كل شيء إلا من أمر موسى. وكادت تكشف أنه ابنها، لكن الله ثبت قلبها فصبرت، لتكون من المؤمنين بما وعد الله به.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi says that most commentators explain \"empty\" in this way. He also reports from al-Hasan that it means she forgot the promise that her son would be returned to her.",
+   "ar": "يذكر البغوي أن هذا المعنى للفراغ هو قول أكثر المفسرين. وينقل عن الحسن معنى آخر: أنها نسيت العهد الذي أعطي لها بأن يرجع ابنها إليها.",
+   "src": [
+    "B1"
+   ]
+  },
+  "prayer": {
+   "en": "In your sujud, ask Allah to make your heart firm in whatever weighs on it.",
+   "ar": "في سجودك، اسأل الله أن يثبت قلبك فيما يثقل عليه.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "empty",
+    "ar": "فارغا: خاليا",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "she surely reveals, makes known",
+    "ar": "لتبدي: لتظهر وتكشف",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 11,
+    "en": "We bound; here, We made firm",
+    "ar": "ربطنا: شددنا، والمراد هنا ثبتنا",
+    "src": [
+     "M1",
+     "S2"
+    ]
+   }
+  ]
+ },
+ "11": {
+  "theme": {
+   "en": "Musa's mother told his sister to follow his trail and find out what would happen to him. She saw him from a distance, while Pharaoh's people did not know that she was his sister.",
+   "ar": "قالت أم موسى لأخته: تتبعي أثره لتعرفي ما يحدث له. فرأته من بعيد، وقوم فرعون لا يعرفون أنها أخته.",
+   "src": [
+    "M1",
+    "N1",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di praises her good sense: she looked at him as if she were just passing by. Had she come straight to them, they would have suspected that she was the one who had cast him into the water.",
+   "ar": "يثني السعدي على حزمها، فقد نظرت إليه كأنها مارة لا تقصده. ولو جاءت إليهم مباشرة لظنوا أنها هي التي ألقته.",
+   "src": [
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "What has a brother, a sister or someone as close as that quietly done for you?",
+   "ar": "ما الذي فعله لك بهدوء أخ أو أخت أو شخص في منزلتهما؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "follow his trail",
+    "ar": "قصيه: تتبعي أثره",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "then she saw",
+    "ar": "فبصرت: فأبصرت ورأت",
+    "src": [
+     "M1",
+     "T18"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "side; here, from a distance",
+    "ar": "جنب: ناحية، والمراد هنا البعد",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ }
+}

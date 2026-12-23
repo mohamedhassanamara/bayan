@@ -1,0 +1,535 @@
+{
+ "29.theme.-217be3429fc04924": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "29.note.-6568f9ed63b34666": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "29.action.1730f3443f221b60": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "29.vocab6.1d66244f757f56de": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "29.vocab13.-6e311931fd0da323": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "29.vocab22.16753bbb3e80c378": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "29.vocab26.4b8685d66fbdea97": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "30.theme.-dbb2999d4d91c81": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "30.note.36dffbfafd5e8bae": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "30.vocab2.-2fc15a6d67dc75c5": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The printed word is passive and the English is passive, but the Arabic gloss is active and adds a subject and object. EN: \"he was called\" AR: \"نودي: جاءه النداء\""
+ },
+ "30.vocab4.555f55ecea4c9046": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "30.vocab8.4ea921f8ef0677ce": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "31.theme.5875ee929cc095f8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "31.note.518f8d137f1e4fb6": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "31.vocab1.-2dc1ed10b2541ea4": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "31.vocab5.-7d9aa5f6613491a0": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "31.vocab7.-33f19198a9e77c23": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "31.vocab11.26917b3a0370ddf2": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "32.theme.2d47fa14ec87944a": {
+  "verdict": "supported",
+  "id": "M4"
+ },
+ "32.note.1986637dfbf4e1eb": {
+  "verdict": "partly",
+  "id": "K4",
+  "why": "The cited sentence names two men, one of them Ibn Jarir; it does not call them early scholars (\"السلف\"). EN: \"One explanation is that this fear was the fear Musa felt from the snake. Ibn Kathir sees the meaning as wider: he was to draw his hand to himself whenever he feared something.\" AR: \"مما قيل إن هذا الخوف هو ما أصاب موسى من الحية. ويرى ابن كثير أن المعنى أعم من ذلك: أن يضم موسى يده إليه كلما خاف من شيء.\""
+ },
+ "32.vocab3.-eb83d3a46f7c03f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "32.vocab11.686dfa37cc3b91e9": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "32.vocab13.-29c9d14e55dc62a2": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "32.vocab15.-72d57ff0c462f446": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "33.theme.761316a2129ef8a9": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "33.note.-28c0a8fcfd3fc896": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "33.vocab5.-3ed79e07def04fe1": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "33.vocab6.25209c2df36b1fbb": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "34.theme.5170ebdd19e640ff": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "34.note.71c64ba0029fbb7d": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "34.action.-55357b9b2450881a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "34.vocab3.-28bacb652fd22864": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "34.vocab8.-66d3419dd4c70477": {
+  "verdict": "supported",
+  "id": "T14"
+ },
+ "34.vocab9.4b40f9d7dacbacab": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "35.theme.-7c803a8ff15be478": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "35.note.-82127a60a247b2e": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "35.reflection.-6b539b49cf08dea9": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "35.vocab1.-63fb5f4a4c89b6f2": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "35.vocab6.-23e402aab67f74ba": {
+  "verdict": "partly",
+  "id": "B1",
+  "why": "The languages differ: \"authority\" is only in the English, and the cited sentences give proof. EN: \"a proof, clear evidence\" AR: \"سلطانا: حجة وبرهانا\""
+ },
+ "35.vocab14.-4452c2b69ef4f11f": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "36.theme.-5486de9cef7a3fe1": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "36.note.760d1c1d1bedf645": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "36.similar.764a7d84f9499cf9": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "36.vocab4.-65f0b037cdb236e9": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "36.vocab10.-575b546b3941ba10": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "37.theme.-13d41830bc59a489": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "37.note.-62dc406559f07ea7": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "37.action.43bb737e6d52b5ae": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "37.vocab6.69ad43aac318ed96": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "37.vocab12.-4a4a4bd39138b099": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "37.vocab16.436aebc14c94086e": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "38.theme.-b16bb7dde22c55a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "38.note.60993b492c35c5b2": {
+  "verdict": "supported",
+  "id": "S6"
+ },
+ "38.vocab10.-20ef23003066b06c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "38.vocab14.-33d8acb075be8660": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "38.vocab17.30bcf4fc672671e1": {
+  "verdict": "supported",
+  "id": "S5"
+ },
+ "39.theme.33f787b133368e32": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "39.note.-3116e4b492290941": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "39.vocab0.5d08faed30aaee35": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "39.vocab7.-41299846510b2316": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "40.theme.1d4e5e9c02272bca": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "40.note.-7e46eefd212530a8": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "40.vocab0.613498a1aaf4c8f1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "40.vocab2.38e2742ad0914da5": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "40.vocab5.-21ee8948fe99f3c7": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The English gives the basic meaning (look) and then the sense here; the Arabic leaves the basic meaning out. EN: \"so look; here, reflect\" AR: \"فانظر: وجه نظرك، والمراد هنا التأمل\""
+ },
+ "41.theme.40b5b486f3b376ff": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "41.note.03340646e81339dd": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "41.reflection.2fd96d41946d359c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "41.vocab2.-601454c1d7159bbf": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "41.vocab8.2e4ecdf4c8670e1b": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "42.theme.7a3b26fcf7ff9744": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "42.note.46a606e1a34db846": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "42.vocab0.343631b0f11e4699": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "42.vocab4.-ea1e348c52d9cbb": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "43.theme.43a3b47f4384310d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "43.note.01faa33665d85ba5": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "43.vocab3.3161f4b74f3dbf94": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "43.vocab8.2020f1bef87e0b0c": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "43.vocab10.-39ae983bf3ada1f2": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "44.theme.406c81b335e2586b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "44.note.000872469a7ee37d": {
+  "verdict": "partly",
+  "id": "K1",
+  "why": "\"نبوته\" and \"his prophethood\" have no named owner, and Musa is the last person named in the theme, so it can be read as proof of the prophethood of Musa. EN: \"Ibn Kathir sees here a proof of the prophethood of Muhammad: he told of the past as if he had witnessed it, though he did not read any books. Al-Sa'di says that revelation was his only way to know this.\" AR: \"يرى ابن كثير في هذا برهانا على نبوة محمد، فقد أخبر بالماضي كأنه شاهده، وهو لم يقرأ شيئا من الكتب. ويقول السعدي إنه لا طريق له إلى علم ذلك إلا الوحي.\""
+ },
+ "44.action.-23544ff664a0076e": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "44.vocab3.49513dc7ce464ca3": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "44.vocab5.378805f79acca2bf": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "44.vocab12.-2eaca5bc327b0137": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "45.theme.11223548671ce8cc": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "45.note.-2644e84639eb5ae4": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "45.vocab2.-3c39e36487b39aa1": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "45.vocab3.2a8e4b9513eb1c25": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "45.vocab8.536e108327cc8398": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "46.theme.6f72fa1a1d1ee339": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "46.note.73fc857123562479": {
+  "verdict": "partly",
+  "id": "S3",
+  "why": "The Arabic says \"the people to whom the Messenger was sent are the Arabs and Quraysh\", which can mislead a learner into thinking his message was for them alone; the English says only \"the people to be warned\". Tie it to the words of the verse in both. EN: \"Al-Tabari also reports another explanation: that the call was to the nation of Muhammad. Ibn Kathir finds it more fitting that Musa was the one called. Al-Sa'di says that the people to whom no warner had come are the Arabs and Quraysh.\" AR: \"ينقل الطبري أيضا قولا آخر: أن النداء كان لأمة محمد. ويرى ابن كثير أن الأشبه أن النداء كان لموسى. ويقول السعدي إن القوم الذين لم يأتهم نذير قبله هم العرب وقريش.\""
+ },
+ "46.reflection.659efb7b5a6add5d": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "46.vocab5.7b91492ffc73e726": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "The gloss goes beyond the printed word to its object, which the note shows is disputed, and the Arabic turns the verb into a noun without its basic meaning. EN: \"We called\" AR: \"نادينا: وجهنا النداء\""
+ },
+ "46.vocab10.-2fea4e2ac0a51953": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "\"Of the punishment\" is not in the cited sentences, and \"لتخوف\" reads two ways without vowels. EN: \"so that you warn others\" AR: \"لتنذر: لكي تحذر غيرك\""
+ },
+ "46.vocab15.-2b213e6be51dc398": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The Arabic adds \"of the punishment\", which is not in the English or the cited sentences, and leaves out the basic meaning. EN: \"a warner; here, a messenger\" AR: \"نذير: من ينذر الناس، والمراد هنا رسول\""
+ },
+ "47.theme.-4c98de37221b4f85": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "47.note.53e814a25beeed9d": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "47.similar.00a473e72e90259a": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "47.vocab3.-1c5d3d4a79227fa4": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "47.vocab5.3fb33c200b9d8ce0": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "47.vocab13.1fff8eeb25778d32": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The Arabic explains the neighbouring words (\"what came in them\") and not only the printed word; the English does not. EN: \"so that we follow\" AR: \"فنتبع: فننقاد ونعمل\""
+ },
+ "48.theme.24a6f5c8569c396c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "48.note.-5caf4498a2149999": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "48.vocab20.51e81c7ce5a16df2": {
+  "verdict": "partly",
+  "id": "B2",
+  "why": "The languages differ: the Arabic says what the two are (the Torah and the Quran) and gives only the grammar of the word; the English gives only its meaning. EN: \"two works of magic\" AR: \"سحران: عملان من السحر\""
+ },
+ "48.vocab21.-4efdd259f5b1ac13": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "48.vocab24.05d1ed0123a24b0b": {
+  "verdict": "supported",
+  "id": "N3"
+ },
+ "49.theme.-785c27f29a6088e1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "49.note.5a182750b7c2736c": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "49.vocab1.-64b26f43605d6d2b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "49.vocab7.-3c088045bd436c7a": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "50.theme.4d9be43bbeb72fb0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "50.note.-21cfd0153411a6ed": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "50.prayer.-2a4986a8ff268fe9": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "50.vocab2.20f7ec243bba56eb": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "50.vocab7.-dc712933504a2a5": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "50.vocab9.79e308c843358295": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "30.vocab2.-4e87a7cce9e676c4": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "32.note.-65acd0604d2dd05b": {
+  "verdict": "supported",
+  "id": "K4"
+ },
+ "35.vocab6.016e0dba6bbf8521": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "40.vocab5.09bc9d5ba8877747": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "44.note.2f9b6eba4526db84": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "46.note.77d0f93cde7ce598": {
+  "verdict": "partly",
+  "id": "S3",
+  "why": "In \"لم يأتهم نذير قبله\" the pronoun follows \"السعدي\" and can be read as \"before al-Sa'di\"; the English has no \"before him\" at all, so the languages also differ. EN: \"Al-Tabari also reports another explanation: that the call was to the nation of Muhammad. Ibn Kathir finds it more fitting that Musa was the one called. Al-Sa'di says that the people to whom no warner had come before the Prophet are the Arabs and Quraysh.\" AR: \"ينقل الطبري أيضا قولا آخر: أن النداء كان لأمة محمد. ويرى ابن كثير أن الأشبه أن النداء كان لموسى. ويقول السعدي إن القوم الذين لم يأتهم نذير قبل النبي هم العرب وقريش.\""
+ },
+ "46.vocab5.-1bfd330be7cf7254": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "46.vocab10.-6759b2907ddf9002": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "Unvowelled \"تحذر غيرك\" also reads \"tahdhar\", that is \"so that you beware of others\", the opposite of the intended meaning. EN: \"so that you give warning to people\" AR: \"لتنذر: لكي توجه الإنذار إلى الناس\""
+ },
+ "46.vocab15.-11b3cce9b34f70fa": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "47.vocab13.-4594b7f61f25d36f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "48.vocab20.-50a69e4b54b390cf": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "46.note.-1bda18052f5ab992": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "46.vocab10.3c6305f9ce4be78a": {
+  "verdict": "supported",
+  "id": "M1"
+ }
+}
