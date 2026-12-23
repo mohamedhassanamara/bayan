@@ -929,5 +929,14 @@
  "25.action.-3f1167defc135ea4": {
   "verdict": "follows",
   "id": ""
+ },
+ "37.theme.29738cb4813aebdc": {
+  "verdict": "partly",
+  "id": "K2",
+  "why": "The languages differ: English opens with \"The Giver\", which is not in the Arabic nor in M1 or K2. English \"then\" is also vague where Arabic has \"يومئذ\"; the Day of Resurrection is stated in T5, which should be cited. EN: \"He is the Most Merciful, Lord of the heavens and the earth and all between them. No one will be able to address Him on that Day without His permission.\" AR: \"هو الرحمن، رب السماوات والأرض وما بينهما، ولا يقدر أحد يومئذ أن يخاطبه إلا بإذنه.\" SRC: M1,K2,T5"
+ },
+ "37.theme.42333d6044aeda89": {
+  "verdict": "supported",
+  "id": "K2"
  }
 }

@@ -1520,11 +1520,12 @@
  },
  "37": {
   "theme": {
-   "en": "The Giver is Lord of the heavens and the earth and all between, the Most Merciful. No one can address Him then without His permission.",
-   "ar": "هو رب السماوات والأرض وما بينهما، الرحمن، ولا يقدر أحد يومئذ أن يخاطبه إلا بإذنه.",
+   "en": "He is the Most Merciful, Lord of the heavens and the earth and all between them. No one will be able to address Him on that Day without His permission.",
+   "ar": "هو الرحمن، رب السماوات والأرض وما بينهما، ولا يقدر أحد يومئذ أن يخاطبه إلا بإذنه.",
    "src": [
     "M1",
-    "K2"
+    "K2",
+    "T5"
    ]
   },
   "note": {
