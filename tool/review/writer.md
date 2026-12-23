@@ -25,3 +25,5 @@ At most one "What helps you ..." question per surah. The similar field needs a q
 Quotes in the short form are written {85:21:0-3}: the numbers only, never with a letter S.
 
 An ayah that is only opening letters needs a theme and one word meaning (word 0), or it does not ship.
+
+In Arabic write "أمر الله النبي", never "أمر النبي", and avoid "حذروا" and a bare "ملك": without vowels they read two ways. A gloss gives the meaning first, then examples.
