@@ -1,0 +1,493 @@
+{
+ "32.theme.-59cea4bb667a6889": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "32.note.-6f7891cb179f5dc4": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "32.action.-56749ff11ef343a4": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "32.vocab1.45903c01836d844e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "32.vocab7.2153d89b7da0bb5b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "32.vocab13.197b5b37aebba485": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "33.theme.-3cf2c2d5bc4f572f": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "33.note.-274d24997765537b": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "33.reflection.-3335c15fc12483aa": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "33.vocab2.207fe011b81d0d80": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "33.vocab7.1915c8a68932a995": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "34.theme.-442939eec58a3dd9": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "34.note.642bd3fd8e6d795b": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "34.action.0-6b40628764889c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "34.vocab2.-23b54f0f64829433": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "34.vocab7.-1fbffe94f09aec9c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "35.theme.5f7007e6ad1ef278": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "35.note.-43f6eb9f9f7739e1": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "35.prayer.1964e0b8f853dbb0": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "35.similar.-762f76e3320b2563": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "35.vocab0.5443cb55a7daea23": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "35.vocab6.28b09674296c8f5e": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "36.theme.-57f4b9b6b60ff28f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "36.note.3cbc728561b2d084": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "36.reflection.6cea81b9963125ff": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "36.vocab2.63725c2b1e6482d8": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "36.vocab4.10a852b831321722": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "37.theme.5b02afa0416529d3": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "37.note.093275878e77ac17": {
+  "verdict": "supported",
+  "id": "K4"
+ },
+ "37.prayer.475af79ddf15b84b": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "37.vocab6.-5e4d537b0941e050": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "37.vocab9.-5f3720d803d98e9d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "37.vocab11.67e3416a587bac07": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "38.theme.340ca76cc43ec51c": {
+  "verdict": "supported",
+  "id": "M4"
+ },
+ "38.note.00966c7db97cccbe": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "38.action.-39a925b515e81125": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "38.vocab21.2464f64393415801": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "38.vocab28.55774e3a2acce55b": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "38.vocab31.7d5098988e149f16": {
+  "verdict": "supported",
+  "id": "N6"
+ },
+ "38.vocab34.-6525facf468e6b13": {
+  "verdict": "supported",
+  "id": "N6"
+ },
+ "39.theme.76f9d884de0d0da0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "39.note.1cc5517ca6274ccd": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "39.reflection.5bef68178efe483f": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "39.vocab4.-739f666d5140ddb6": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "39.vocab6.-467cb26dfae2f3a1": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "40.theme.5297bd9c7be215ee": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "40.note.4f7c87ac01ef0551": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "40.vocab3.-6d9a7d38e64747ce": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "40.vocab4.-751cca95a0c08b78": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "40.vocab7.-339a739692b43604": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "41.theme.5ed51d18d068639b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "41.action.-2cb405f09fad60d9": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "41.similar.196c47edda18354d": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "41.vocab7.7ee06e3d4762d8bc": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "41.vocab17.-5049d25ebf1706ca": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "42.theme.-12d3b849328c8b0e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "42.note.7dfb08d0282c0f66": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "42.prayer.5b45f550d9037e58": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "42.similar.-3247c3a2bf1a6f67": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "42.vocab1.-74fec9c1306b8e1a": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The gloss takes in the next printed word (the souls); this word only means \"takes\". EN: \"He takes\" AR: \"يتوفى: يقبض\""
+ },
+ "42.vocab9.-cf9420baa379903": {
+  "verdict": "supported",
+  "id": "E2"
+ },
+ "42.vocab10.-1157d62713d2d8eb": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "42.vocab18.-52f1a68c06fb8517": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "43.theme.4611d8ed36789829": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "43.note.-1c384ff5ed7e7af9": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "43.vocab5.-1fa7be1d85c65401": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "43.vocab10.23616f68f6668912": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The Arabic gloss is an incomplete phrase that ends on a preposition, and it lacks the sense \"own\" given in English. EN: \"they own, they have power over something\" AR: \"يملكون: لهم ملك شيء وقدرة عليه\""
+ },
+ "43.vocab13.3a5145739e8f38d4": {
+  "verdict": "supported",
+  "id": "E2"
+ },
+ "44.theme.-159650d4afc11dce": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "44.note.-6a63d4e5fa388538": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "44.prayer.411607a1718b4ace": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "44.similar.2ede359db24e65c4": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "44.vocab3.-32c2db666bee0553": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "44.vocab5.-3f285e193fff35b3": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "45.theme.-44ac156a69ba53fc": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "45.note.-6232d485559b4f4": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "45.reflection.208eb9246647ff5f": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "45.similar.-5685189f862c3652": {
+  "verdict": "supported",
+  "id": "K5"
+ },
+ "45.vocab4.5c01ae1e66ba0987": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "45.vocab17.6b9f8f4af9a7fa0d": {
+  "verdict": "supported",
+  "id": "B4"
+ },
+ "46.theme.-51cd34ce26298827": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "46.note.4fbf678620f01c26": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "46.prayer.-7ab2253769366fe7": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "46.vocab2.11bb530cc9b26a4b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "46.vocab6.-3ff3a1b0881206c0": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "46.vocab7.1ad9b562e8eae5f8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "47.theme.62a934ad28937a25": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "47.note.-5e8fa18c1f31fd4f": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "47.prayer.5f2d9752c1ee3056": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "47.vocab10.-70281764f0a7a2f3": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "47.vocab17.48d51c020873a3a4": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "47.vocab24.-19feb54c54f61579": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "48.theme.-5ed4f7b05d9a009a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "48.vocab5.-3c855198c3dc9be": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "48.vocab10.30250bd1a0ce981e": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "49.theme.2086d0c52840bc0d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "49.note.-37eedb51fb558805": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "49.reflection.-18ca521ff5bdc497": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "49.vocab7.02c208b7a3bcea59": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "49.vocab12.-1fe4c615eed5a5ed": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "49.vocab17.-7ead56cd9c030c33": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "50.theme.1bd47ecf3b4efd20": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "50.action.-10e6a0530c958f76": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "50.similar.-5ad5352f001ddb04": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "50.vocab6.-78ae11e774afd3c5": {
+  "verdict": "supported",
+  "id": "E1"
+ },
+ "50.vocab10.-61da25006f7e080e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "51.theme.55444e7f557e1a74": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "51.note.-19f1cd77d274c45d": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "51.vocab0.-d3ab0576b5923d3": {
+  "verdict": "supported",
+  "id": "E1"
+ },
+ "51.vocab14.5bbbb038b0ea0745": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "The Arabic adds \"from the punishment\", which is not in the cited sentences (they say escaping Allah) and not in the English. EN: \"able to escape Allah\" AR: \"بمعجزين: بفائتين الله\""
+ },
+ "52.theme.03c48299fda0cfb7": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "52.note.74f74f2cc6d864be": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "52.action.0ec3945466add6f9": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "52.vocab4.1409cd713db3bbb1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "52.vocab5.1b79746817abcb5d": {
+  "verdict": "supported",
+  "id": "E1"
+ },
+ "52.vocab8.77577ecf1f0641c4": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "34.action.-582917e54ac30153": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "42.vocab1.-5074ae518e608089": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "43.vocab10.200337db23aa10b6": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "45.reflection.1610040696902beb": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "47.theme.-2dfe1705f62da3a0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "51.vocab14.-1b2ae5ebc58d3d35": {
+  "verdict": "supported",
+  "id": "N1"
+ }
+}

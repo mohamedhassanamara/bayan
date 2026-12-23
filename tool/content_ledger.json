@@ -22968,8 +22968,9 @@
   ]
  },
  "39:68": {
-  "state": "written",
+  "state": "accepted",
   "fields": [
+   "theme",
    "note",
    "vocab2",
    "vocab3",
@@ -23016,11 +23017,12 @@
   ]
  },
  "39:73": {
-  "state": "written",
+  "state": "accepted",
   "fields": [
    "theme",
    "note",
    "action",
+   "similar",
    "vocab0",
    "vocab17"
   ]
