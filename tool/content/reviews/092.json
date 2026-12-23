@@ -552,5 +552,13 @@
  "5.note.-4602b297079d5228": {
   "verdict": "supported",
   "id": "S1"
+ },
+ "13.prayer.-6f37a8ed3bee90c1": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "15.action.091a744f89302d95": {
+  "verdict": "follows",
+  "id": ""
  }
 }

@@ -1026,5 +1026,37 @@
  "41.reflection.1e2fecda8bd822a5": {
   "verdict": "follows",
   "id": ""
+ },
+ "15.theme.1dab969d290d6e7f": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "15.note.-37a3883b015dcb2b": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "15.action.3174336884440df7": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "17.theme.22b0416700e50f37": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "18.theme.040a0f74ed8f1e68": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "20.theme.06d78e983b5cfc73": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "22.note.3bda269cd7062e6d": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "23.theme.-7f0e961f3364bb65": {
+  "verdict": "supported",
+  "id": "M1"
  }
 }

@@ -196,5 +196,13 @@
  "7.vocab2.-39775b0dd913aabe": {
   "verdict": "supported",
   "id": "S1"
+ },
+ "2.action.-3841156fcc8a2289": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "2.action.-1473e1bcb8a51abc": {
+  "verdict": "follows",
+  "id": ""
  }
 }
