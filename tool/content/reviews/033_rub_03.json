@@ -1,0 +1,515 @@
+{
+ "31.theme.33324a0b5f9707cb": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "31.note.-517d9e8daac3e928": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "31.vocab1.-3d8f84932f910717": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "31.vocab9.2d218e70f6ea8630": {
+  "verdict": "partly",
+  "id": "B1",
+  "why": "The Arabic brings in the neighbouring word (reward) and the other women, while the English glosses only the number; unvowelled مثلي also reads \"like me\". EN: \"twice, double\" AR: \"مرتين: ضعفين\""
+ },
+ "31.vocab10.-23bcefe04a9cb22": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "32.theme.-42cc72ceccd3ddb2": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The Arabic clause \"فلا تبلغ منزلتهن غيرهن\" can be read with their rank as the subject (their rank does not reach others), the reverse of the English. EN: \"If the Prophet's wives are mindful of Allah, no other women reach their rank. They are told not to soften their speech with unrelated men, so that no one with sickness in his heart begins to desire, and to speak in a way that is clear of suspicion.\" AR: \"إذا كانت زوجات النبي متقيات لله، فلا أحد من النساء يصل إلى منزلتهن. وأمرهن الله ألا يلن الكلام مع الرجال الأجانب، حتى لا يطمع من في قلبه مرض، وأن يقلن قولا بعيدا عن الريبة.\""
+ },
+ "32.note.18fc62a0c0e173b5": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "32.prayer.5f2d9752c1ee3056": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "32.vocab9.-48e34d2e35ec2e9": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "32.vocab15.10e19991d7d3ccd7": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "32.vocab18.-1dbe62771639b498": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "33.theme.2d84ca4379d2e2ec": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "33.note.-5bcc56eb342855c5": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "33.vocab0.31cbbdbac3150607": {
+  "verdict": "partly",
+  "id": "B2",
+  "why": "B2 gives \"calm and dignified\" only for the reading with kasra, not for the printed word with fatha; also unvowelled والزمن reads as \"and time\". EN: \"and stay, settle\" AR: \"وقرن: واثبتن\" SRC: M1,B1"
+ },
+ "33.vocab4.-10fb0337a18f33bd": {
+  "verdict": "supported",
+  "id": "B4"
+ },
+ "33.vocab20.-127b213d708459f1": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "34.theme.-64e88e809b0564d8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "34.note.30ba4e9b5f44edf5": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "34.action.52f2b454c3d8f637": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "34.vocab8.2fb1b0f2398c2d8e": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "34.vocab12.2e29f76ee458d468": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "34.vocab13.0ec3b1040118945d": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "35.theme.-3c368f946574223c": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "Unvowelled وصدقوا right after وآمنوا can be read as \"believed\" instead of \"were truthful\". EN: \"Men and women alike who submit to Allah, believe, obey, are truthful in speech, patient and humbly fear Him, give charity, fast, guard their chastity and remember Allah often: for all of them He has prepared forgiveness of their sins and a great reward, which is Paradise.\" AR: \"الرجال والنساء على السواء ممن أسلموا لله وآمنوا وأطاعوا وكانوا صادقين في أقوالهم، وصبروا وخشعوا خوفا منه، وتصدقوا وصاموا وحفظوا فروجهم وذكروا الله كثيرا: أعد الله لهم جميعا مغفرة لذنوبهم وثوابا عظيما، وهو الجنة.\""
+ },
+ "35.note.753f9d63d9c8bbf9": {
+  "verdict": "supported",
+  "id": "K4"
+ },
+ "35.reflection.-3bb33cb5f02fe898": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "35.vocab5.-52aacc848467ebe4": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "35.vocab11.3b673ab974c3e266": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "35.vocab13.1ece001d0d0ba637": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "36.theme.52aa999119ee1aa8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "36.note.2619d68991aa9b74": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "36.vocab6.-656e9c28334eb010": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "36.vocab13.-d630f4df68822c1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "36.vocab21.-2e1a6677b6389058": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "37.theme.-2c7f193b79951c57": {
+  "verdict": "partly",
+  "id": "M2",
+  "why": "In \"طلق زيد زينب زوجها الله للنبي\" the unvowelled زوجها reads first as \"her husband\", which breaks the sentence and puts a wrong phrase beside the name of Allah. EN: \"The Prophet asked Zayd, whom Allah had blessed with Islam and he had freed, to keep his wife and fear Allah. After Zayd divorced Zaynab, Allah married her to the Prophet, so believers would bear no sin in marrying their adopted sons' former wives after the waiting period.\" AR: \"طلب النبي من زيد، الذي أنعم الله عليه بالإسلام وأنعم عليه النبي بالعتق، أن يمسك زوجته ويتقي الله. وبعد أن طلق زيد زينب، جعلها الله زوجة للنبي، حتى لا يكون على المؤمنين إثم في الزواج من مطلقات أبنائهم بالتبني بعد انقضاء العدة.\""
+ },
+ "37.note.-6d203898ca78159c": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "M1 and N1 support the content, but the passages do not all explain what he kept to himself in this way, and the card states it as plain fact; mark it as an explanation without hinting at the other reports. EN: \"What did the Prophet keep to himself? It is explained as what Allah had revealed to him: that Zayd would divorce Zaynab and that he would marry her. He feared that the hypocrites would say he had married the divorced wife of his adopted son, while Allah has more right to be feared.\" AR: \"ما الذي أخفاه النبي في نفسه؟ فسر ذلك بما أوحى الله إليه: أن زيدا سيطلق زينب وأنه سيتزوجها. وخاف أن يقول المنافقون إنه تزوج مطلقة متبناه، والله أحق أن يخافه.\""
+ },
+ "37.vocab8.5dfb36c831745a3d": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "37.vocab18.1e1cd483908c3b26": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "37.vocab29.-766df94cdddb2b19": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "The English adds \"a desire\", which is neither in the cited sentences nor in the Arabic, and it colours a sensitive verse. EN: \"a need\" AR: \"وطرا: حاجة\""
+ },
+ "37.vocab39.-746faeac0959cb23": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "38.theme.-785f146c0c7d0506": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "38.note.5ddeb97d3c77a79b": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "38.vocab5.-59245a0f236cceb2": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "38.vocab7.-7bddfb6c59c4e979": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "38.vocab21.52cea66d3b89c4d1": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "39.theme.-6e782d2737668fef": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "39.note.786e68bf01f447a9": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "39.reflection.-2f7692a16a88267f": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "39.vocab1.-476fe51d8b715f2f": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "39.vocab4.640145b6da731a85": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "39.vocab12.172fa12ddadbbcc5": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "40.theme.1fc5f8f4df149a51": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "40.note.737fac4f2d694be9": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "40.vocab3.19e3b5d98c827552": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "40.vocab10.22b88e8520c75098": {
+  "verdict": "partly",
+  "id": "B5",
+  "why": "The Arabic \"آخر من ختم الله به النبوة\" says the last of those by whom prophethood was sealed, as if there were several; the English does not. EN: \"and the seal, the last\" AR: \"وخاتم: والآخر الذي ختم الله به النبوة\""
+ },
+ "41.theme.09aa615a35178ce5": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The verse is a command and the Arabic says يأمر, but the English only says \"calls\". EN: \"Allah commands those who believe in Him and act on what He laid down for them to remember Him abundantly, with their hearts, their tongues and their limbs.\" AR: \"يأمر الله الذين آمنوا به وعملوا بما شرعه لهم أن يذكروه كثيرا بقلوبهم وألسنتهم وجوارحهم.\""
+ },
+ "41.note.-311432d6c2e57e08": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "41.action.-3fa4b2f941d0f1ec": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "41.vocab3.-57444337ebf34447": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "41.vocab6.-152966ffc936923f": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "42.theme.-77cba3bb99c36411": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "42.note.34f351263868b859": {
+  "verdict": "partly",
+  "id": "B2",
+  "why": "Unvowelled \"وعد الكلبي\" reads as \"al-Kalbi's promise\"; and العشاءين are two prayers, which the English leaves unclear. EN: \"One explanation is that glorifying here means the prayer at dawn and in the afternoon, and al-Kalbi added the noon prayer and the two evening prayers. Mujahid took it to mean words of remembrance such as Subhan Allah, Alhamdulillah and Allahu Akbar.\" AR: \"مما قيل إن التسبيح هنا هو صلاة الصبح وصلاة العصر، وأضاف الكلبي إليهما الظهر والعشاءين. ورأى مجاهد أن المراد كلمات الذكر مثل سبحان الله والحمد لله والله أكبر.\""
+ },
+ "42.vocab0.7223d9410792d824": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "42.vocab1.29bde17155eb64c0": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "42.vocab2.-6e68a4c0317f31d1": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "43.theme.174bc166e4dec60d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "43.note.-22f7f5a267a99b93": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "43.reflection.35e7bec17c0c1e84": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "43.similar.-63c731e2cffff42d": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "43.vocab2.068d8f38ccac1278": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "43.vocab5.32ff5dc577cee156": {
+  "verdict": "supported",
+  "id": "T6"
+ },
+ "43.vocab7.61ffea6331a6ffb7": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "43.vocab9.-5fe1a1731e9b6de5": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "44.theme.191934d98951d140": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "44.note.5c4f16e1d235fe71": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "44.action.324e13e139d0e8b3": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "44.similar.-65a5c62bfac1106": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "44.vocab0.109d70a64b9fb9ae": {
+  "verdict": "partly",
+  "id": "B1",
+  "why": "Unvowelled يحيون reads as \"they live\" as easily as \"they are greeted\". EN: \"their greeting\" AR: \"تحيتهم: السلام الذي يقال لهم\""
+ },
+ "44.vocab3.-45ad0a8b972d5d45": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "44.vocab7.4a9b5de254cbe912": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "45.theme.64569e4c1b23ec28": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "45.note.3fad76fd225718d4": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "45.vocab4.6068d42b76c7acd8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "45.vocab5.6264936b13931f2e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "45.vocab6.0e3e62cd6ebdda85": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "46.theme.1f6bfb64143006a0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "46.note.72c9718223408889": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "46.reflection.4607c5b098661b8a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "46.vocab3.-4a5c7dde3c51f6d8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "46.vocab4.2b3d546afb7e0765": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "46.vocab5.-477a3a4c9db5d402": {
+  "verdict": "supported",
+  "id": "T6"
+ },
+ "47.theme.7765bbc821b44575": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "In \"أمر الله النبي أن يبشر المؤمنين به\" the pronoun can refer to the Prophet or to the news; the English and M1 say believers in Allah. EN: \"The Prophet is told to give good news to those who believe in Allah and act on what He laid down: they will have great bounty from Him. It includes His help in this world and success in the Hereafter by entering Paradise.\" AR: \"أمر الله النبي أن يبشر المؤمنين بالله، العاملين بما شرعه لهم، بأن لهم منه فضلا عظيما. ويشمل ذلك نصرهم في الدنيا وفوزهم في الآخرة بدخول الجنة.\""
+ },
+ "47.note.5890b7518f26322e": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "47.action.292e1924dcb08f6f": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "47.vocab0.46e4ddb21710f377": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "47.vocab6.-7b36260a5b053b7c": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "48.theme.-37d81aa6c3f401e8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "48.note.-5220f444253c1646": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "48.reflection.-49d683800d9fa2ec": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "48.vocab4.1f0a3143049f1a8b": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "48.vocab6.-2d128cf24718eaf6": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "48.vocab11.-437f7a05273f2d00": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "49.theme.-2316d9acb07cc9d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "49.note.4183114a3ac5c0b5": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "49.vocab16.-5ab7dfe0fb4c7543": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "49.vocab18.11617f6c6064eb65": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "49.vocab19.7c355c4346a1316a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "50.theme.-5140c1912f46dc10": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "50.note.1dfad3eafa67f40a": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "50.vocab8.-6dfb312a037b46ec": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "50.vocab30.-5023341d85e4f6ea": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "50.vocab38.47a88592f223f771": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "50.vocab56.3286de5c6fd8656d": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "31.vocab9.-6bb0e1e166b445d5": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "32.theme.-5ccd312fe9d23826": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "33.vocab0.0065b544f7b09d68": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "35.theme.-1301e0ac08ad1688": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "37.theme.6f8e143a323964a8": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "37.note.-843f4de2ed94901": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "37.vocab29.-73cfd0da9f2453d8": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "40.vocab10.-140117f6e97a1682": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "Unvowelled \"والآخر\" also reads as \"and the other\", which spoils the meaning on a point of belief, and the Arabic names prophethood while the English does not. EN: \"and the seal, the last, with no prophet after him\" AR: \"وخاتم: ومن به الختام، فلا نبي بعده\""
+ },
+ "41.theme.-956ec32823d7434": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "42.note.-19e49cde6e472448": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "44.vocab0.669d9bdcda1b280b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "47.theme.03e31552d4336e7a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "40.vocab10.02a27e83d45215ab": {
+  "verdict": "supported",
+  "id": "B5"
+ }
+}

@@ -1,0 +1,292 @@
+{
+ "60.theme.-69e4684638ade92e": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "60.note.05be74fa35e6936b": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "60.vocab7.-3d735ce1acb7ab05": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "60.vocab8.0-1a8fe61dedc375": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "60.vocab11.1cbde1e6e456ce80": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "60.vocab15.-695a2ac041714bdc": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "61.theme.5905566c1ca1ae98": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "61.note.-2847c577ead243c4": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "61.vocab0.2123fddc0a59034c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "61.vocab2.-471f407462fa84d4": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "62.theme.3ee67134ec07db6b": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "62.note.5b084e177e48dc38": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "62.vocab0.40bff10e45db0c92": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "62.vocab4.2ae13e688b43665f": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "62.vocab11.455bb1ad85825978": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "63.theme.040b408e370f322d": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "63.reflection.3c3fb4c610d3dc64": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "63.similar.5d78d9f15a2b83ac": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "63.vocab3.-6896c5d338a3bb4d": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "63.vocab10.48104ec9159574d1": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "64.theme.-282e5533deeb9071": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "64.note.0689b3e56aebcaf4": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "64.vocab2.-2ee6848ce236322": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "64.vocab6.7dfc20ba3454958c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "65.theme.73349e7b5cbb9bc7": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "65.vocab0.-3216aa756657ed97": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "65.vocab5.-2036648b2dbc49cc": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "65.vocab7.2a6c0ba73ef19a5f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "66.theme.5839a614945cce14": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "66.note.-f43649346929944": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "66.vocab1.-463d7578d80ef51a": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "66.vocab6.3d3311f943049457": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "67.theme.3f81a0554db166b9": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "67.note.760dc9ea4fbc52e9": {
+  "verdict": "supported",
+  "id": "N3"
+ },
+ "67.reflection.0863cab6c32cb589": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "67.vocab4.32d898c0e93f2579": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "67.vocab5.-706a438b64d003c8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "67.vocab6.505c96ded3d431c5": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "68.theme.4102442dfc2a5ff8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "68.note.-3809bbbbfe531f83": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "68.vocab2.12623d1f09f2af43": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "68.vocab5.-7bba37c3e682415f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "68.vocab7.7bb7dccc41be8193": {
+  "verdict": "supported",
+  "id": "T9"
+ },
+ "69.theme.-5a45f3b916ba51aa": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "69.note.-bb48f6289261584": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "69.vocab6.-30746fcb7e3e9e01": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "69.vocab8.-5b6dd26c6e3797f4": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "69.vocab15.2e2b5dd18a892c9c": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "70.theme.772b876f795d979b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "70.note.-4aac1e2504ed1e24": {
+  "verdict": "partly",
+  "id": "S2",
+  "why": "Unvowelled \"يعد السعدي\" reads as \"al-Sa'di promises\". EN: \"Al-Sa'di counts gentle, kind speech and sincere advice as part of right speech. Qatadah explained right speech as just speech, and Ikrimah as the words \"there is no god but Allah\".\" AR: \"يرى السعدي أن لين الكلام ولطفه مع الناس والنصح لهم من القول السديد. وفسره قتادة بالقول العدل، وعكرمة بقول لا إله إلا الله.\""
+ },
+ "70.action.37d64c961f0aeec0": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "70.vocab3.684b8973e40bc061": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "70.vocab7.-7a4064de91057c25": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "71.theme.0864bb09504a69a7": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "71.note.-1e92285128af7211": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "71.prayer.-38b4d15bf911a742": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "71.vocab0.-3c346271786155c7": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "71.vocab11.4bc1ce3fdb11f98f": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "72.theme.284bf765f78e9ea3": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "72.note.41eeaf9825135d92": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "Unvowelled \"وعد ابن مسعود\" reads as \"Ibn Mas'ud's promise\". EN: \"Al-Sa'di explains that this was an offer to choose, and that they declined out of fear of not fulfilling it, not out of disobedience. Ibn Mas'ud counted prayer, zakat, truthful speech, paying debts and things left in one's keeping as part of the trust.\" AR: \"يوضح السعدي أن هذا كان عرض تخيير، وأنها امتنعت خوفا من ألا تقوم به، لا عصيانا. وذكر ابن مسعود أن من الأمانة الصلاة والزكاة وصدق الحديث وقضاء الدين والودائع.\""
+ },
+ "72.action.-5c06595c4598699": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "72.vocab2.77c8c223b9b64dd8": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "72.vocab7.-2f7cab4b0beac86": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "72.vocab10.5bd2466734c37f00": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "72.vocab16.-3f3ade8c8677492c": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "73.theme.-59741798c2e73462": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "73.note.-a1c96b97d46b047": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "73.reflection.-26a0a0820fc46635": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "73.vocab6.-72e6a102374fd943": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "73.vocab13.-55dcba967593e33a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "70.note.-7394c4a78f1cf0a3": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "72.note.-66c132e7db231629": {
+  "verdict": "supported",
+  "id": "S1"
+ }
+}

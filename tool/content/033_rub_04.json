@@ -1,0 +1,484 @@
+{
+ "51": {
+  "theme": {
+   "en": "One explanation is that Allah let the Prophet arrange his wives' turns as he chose: putting off whom he wished, taking in whom he wished and returning to one put off. This was likelier to leave them all glad, not grieving, and content. Allah is All-Knowing, Forbearing.",
+   "ar": "مما قيل إن الله جعل للنبي الخيار في القسم بين زوجاته: أن يؤخر من يشاء، ويضم إليه من يشاء، ويعود إلى من أخرها. وهذا أقرب إلى أن يفرحن كلهن ولا يحزن ويرضين. والله عليم حليم.",
+   "src": [
+    "M1",
+    "N1",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "Another explanation is that this is about women who offered themselves in marriage to the Prophet: he could accept or decline. Ibn Kathir mentions that, although he had this choice about turns, the Prophet still gave his wives their turns.",
+   "ar": "ومما قيل إن الآية في النساء اللاتي وهبن أنفسهن للنبي: فله أن يقبل وله أن يرد. ويذكر ابن كثير أن النبي، مع هذا التخيير في القسم، كان يقسم لزوجاته.",
+   "src": [
+    "K2",
+    "K4"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "you put off, postpone",
+    "ar": "ترجي: تؤخر",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "and you take in, bring close",
+    "ar": "وتؤوي: وتضم",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 18,
+    "en": "are comforted, find joy",
+    "ar": "تقر: تهدأ وتفرح",
+    "src": [
+     "N1",
+     "M1"
+    ]
+   },
+   {
+    "w": 34,
+    "en": "Forbearing, not hastening to punish",
+    "ar": "حليما: لا يعجل بالعقوبة",
+    "src": [
+     "M2",
+     "N2"
+    ]
+   }
+  ]
+ },
+ "52": {
+  "theme": {
+   "en": "One explanation is that the Prophet could no longer marry women besides the wives he had, nor divorce any of them to take another in her place, even if another's beauty pleased him. The bondwomen he possessed were excepted. Allah watches over everything.",
+   "ar": "مما قيل إنه لم يعد يحل للنبي أن يتزوج غير زوجاته اللاتي عنده، ولا أن يطلق إحداهن ليأخذ غيرها مكانها، ولو أعجبه حسن غيرهن. ويستثنى من ذلك ما ملك من الإماء. والله رقيب على كل شيء.",
+   "src": [
+    "N1",
+    "N2",
+    "M1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir reports from several scholars that this rewarded the Prophet's wives for choosing Allah, His Messenger and the Hereafter. Another explanation is that only the kinds of women named earlier were lawful for him. Reports also differ on whether other women were made lawful for him before he died.",
+   "ar": "ينقل ابن كثير عن عدد من العلماء أن هذا جزاء لزوجات النبي على اختيارهن الله ورسوله والدار الآخرة. ومما قيل إنه لا يحل له إلا الأصناف المذكورة من قبل. واختلفت الروايات هل أحل الله له غيرهن قبل وفاته.",
+   "src": [
+    "K1",
+    "B5",
+    "B3",
+    "B4"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 8,
+    "en": "take others in exchange",
+    "ar": "تبدل: تأخذ غيرهن بدلا منهن",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 14,
+    "en": "their beauty",
+    "ar": "حسنهن: جمالهن",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 24,
+    "en": "ever watchful",
+    "ar": "رقيبا: مراقبا لا يغيب عنه شيء",
+    "src": [
+     "S3",
+     "N2"
+    ]
+   }
+  ]
+ },
+ "53": {
+  "theme": {
+   "en": "Believers may enter the Prophet's houses only when invited to a meal, without sitting to wait for it to cook, and must leave after eating. They must ask his wives for things from behind a screen, not hurt him, and never marry his wives after his death.",
+   "ar": "لا يدخل المؤمنون بيوت النبي إلا إذا دعاهم إلى طعام، من غير أن يجلسوا منتظرين نضجه، وعليهم أن ينصرفوا بعد الأكل. وإذا طلبوا من زوجاته حاجة فليطلبوها من وراء ستر. ولا يجوز لهم أن يؤذوه، ولا أن يتزوجوا زوجاته بعد موته أبدا.",
+   "src": [
+    "M1",
+    "M2",
+    "N1",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi says that most commentators link this verse to the wedding meal of Zaynab bint Jahsh. Some of the guests stayed on for a long time after eating. This was hard on the Prophet, but he was too shy to ask them to leave.",
+   "ar": "يذكر البغوي أن أكثر المفسرين على أن الآية نزلت في وليمة زواج النبي من زينب بنت جحش. فقد أطال بعض الضيوف المكث بعد الطعام. وكان ذلك يشق على النبي، لكنه استحيا أن يطلب منهم الخروج.",
+   "src": [
+    "B2",
+    "B3",
+    "S3"
+   ]
+  },
+  "action": {
+   "en": "Before you visit someone, ask which time suits them and how long they are free.",
+   "ar": "قبل أن تزور أحدا، اسأله عن الوقت الذي يناسبه وعن المدة التي يتسع لها وقته.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 15,
+    "en": "its being ready, fully cooked",
+    "ar": "إناه: نضجه وبلوغه",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 22,
+    "en": "then disperse, go on your way",
+    "ar": "فانتشروا: فتفرقوا وانصرفوا",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 24,
+    "en": "lingering to enjoy company",
+    "ar": "مستأنسين: متمتعين بالمؤانسة",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 44,
+    "en": "a screen, a curtain",
+    "ar": "حجاب: ستر يحول دون الرؤية",
+    "src": [
+     "M2",
+     "N2"
+    ]
+   }
+  ]
+ },
+ "54": {
+  "theme": {
+   "en": "Whether people show something they do or keep it hidden within themselves, none of it is hidden from Allah. He knows everything and will repay people for their deeds, good with good and evil with evil.",
+   "ar": "سواء أظهر الناس شيئا من أعمالهم أم ستروه في أنفسهم، فلا يخفى على الله منه شيء. وهو عليم بكل شيء، وسيجازيهم على أعمالهم، إن خيرا فخير، وإن شرا فشر.",
+   "src": [
+    "M1",
+    "E1",
+    "E2"
+   ]
+  },
+  "note": {
+   "en": "Al-Muyassar explains that this is about showing or hiding something that hurts the Messenger of Allah. Al-Tabari includes other things that Allah has forbidden as well.",
+   "ar": "يوضح التفسير الميسر أن المراد إظهار ما يؤذي رسول الله أو إخفاؤه. ويضم الطبري إلى ذلك أيضا غيره مما نهى الله عنه.",
+   "src": [
+    "N1",
+    "T1",
+    "T2"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir explains this with the words {{ayah:40:19:0-5}}.",
+   "ar": "يفسر ابن كثير هذا بقوله تعالى: {{ayah:40:19:0-5}}.",
+   "src": [
+    "K1"
+   ]
+  },
+  "action": {
+   "en": "Do one small good deed that only Allah knows about.",
+   "ar": "اعمل عملا صالحا صغيرا لا يعلم به إلا الله.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "you show, make known",
+    "ar": "تبدوا: تظهروا",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "you keep it hidden",
+    "ar": "تخفوه: تستروه في أنفسكم",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "55": {
+  "theme": {
+   "en": "The Prophet's wives bear no sin if they do not screen themselves from their fathers, sons, brothers, brothers' sons and sisters' sons, from their women, or from those they own. They must be mindful of Allah, for He is a witness over everything.",
+   "ar": "لا إثم على زوجات النبي في ترك الاحتجاب من آبائهن وأبنائهن وإخوانهن وأبناء إخوانهن وأبناء أخواتهن، ولا من نسائهن، ولا مما ملكت أيمانهن. وعليهن أن يتقين الله، فهو شهيد على كل شيء.",
+   "src": [
+    "T1",
+    "T7",
+    "M1",
+    "N3"
+   ]
+  },
+  "note": {
+   "en": "One explanation of \"their women\" is Muslim women; another also includes women of the People of the Book. Views also differ on whether \"those they own\" includes male slaves. Al-Sa'di explains that uncles, though not named here, are all the more included.",
+   "ar": "مما قيل في نسائهن إنهن المسلمات، وقيل: هو عام في المسلمات والكتابيات. واختلفوا أيضا هل يدخل العبيد الذكور فيما ملكت أيمانهن. ويوضح السعدي أن الأعمام والأخوال، وإن لم تذكرهم الآية، داخلون من باب أولى.",
+   "src": [
+    "B1",
+    "B3",
+    "B4",
+    "S1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "sin, blame",
+    "ar": "جناح: إثم",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 21,
+    "en": "and be mindful of Allah, fearing to disobey Him",
+    "ar": "واتقين: وخفن أن تعصين",
+    "src": [
+     "N2",
+     "S2"
+    ]
+   },
+   {
+    "w": 29,
+    "en": "a witness who sees everything",
+    "ar": "شهيدا: شاهدا على الأعمال ظاهرها وباطنها",
+    "src": [
+     "N3",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "56": {
+  "theme": {
+   "en": "Allah and His angels send blessings on the Prophet. One explanation is that Allah praises him before the angels, and that the angels make duaa for him. The believers are commanded to send blessings on him and to greet him with peace.",
+   "ar": "يصلي الله على النبي، وتصلي عليه الملائكة. ومما قيل إن الله يثني عليه عند الملائكة، وإن الملائكة تدعو له. وأمر الله المؤمنين أن يصلوا عليه ويسلموا عليه.",
+   "src": [
+    "M1",
+    "N1",
+    "B4"
+   ]
+  },
+  "note": {
+   "en": "It is also said that Allah's blessing is His mercy, and that the angels' blessing is asking forgiveness. Ibn Kathir says that the believers are commanded to do the same so that praise of the Prophet comes together from the higher world and the lower world.",
+   "ar": "وقيل أيضا إن الصلاة من الله هي الرحمة، ومن الملائكة الاستغفار. ويقول ابن كثير إن المؤمنين مأمورون بذلك ليجتمع الثناء على النبي من العالم العلوي والعالم السفلي.",
+   "src": [
+    "B1",
+    "B2",
+    "B3",
+    "K4"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "send blessings; explained as praise, mercy or duaa",
+    "ar": "يصلون: من الصلاة، وفسرت بالثناء وبالرحمة وبالدعاء",
+    "src": [
+     "M1",
+     "B1",
+     "B3"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "send blessings, ask for mercy on him",
+    "ar": "صلوا: ادعوا له بالرحمة",
+    "src": [
+     "B4",
+     "T6"
+    ]
+   },
+   {
+    "w": 11,
+    "en": "and greet with peace",
+    "ar": "وسلموا: وحيوه بالسلام",
+    "src": [
+     "B4",
+     "T7"
+    ]
+   }
+  ],
+  "action": {
+   "en": "When you hear or read the Prophet's name, pause and send blessings on him with love.",
+   "ar": "حين تسمع اسم النبي أو تقرؤه، توقف قليلا وصل عليه بمحبة.",
+   "from": "theme"
+  }
+ },
+ "57": {
+  "theme": {
+   "en": "Allah has cursed those who offend Him and hurt His Messenger, and has driven them out of His mercy in this world and the Hereafter. He has prepared for them in the Hereafter a punishment that humiliates them.",
+   "ar": "لعن الله من يؤذونه ويؤذون رسوله، وطردهم من رحمته في الدنيا والآخرة. وأعد لهم في الآخرة عذابا يذلهم ويهينهم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "How is offending Allah explained? One explanation is associating partners with Him and other sins. Others are deviating about His names and attributes, or hurting those close to Him. Hurting the Messenger covers every hurt in word or deed, such as insulting him or belittling him or his religion.",
+   "ar": "كيف فسر إيذاء الله؟ مما قيل إنه الشرك به وغيره من المعاصي، وقيل: الإلحاد في أسمائه وصفاته، وقيل: إيذاء أوليائه. وإيذاء الرسول يشمل كل أذى بالقول أو الفعل، كسبه أو التنقص له أو لدينه.",
+   "src": [
+    "N1",
+    "B5",
+    "B7",
+    "S1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "offend or hurt, by word or deed",
+    "ar": "يؤذون: يسيئون بالقول أو الفعل",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "cursed them, drove them from His mercy",
+    "ar": "لعنهم: طردهم وأبعدهم من رحمته",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 13,
+    "en": "humiliating",
+    "ar": "مهينا: مذلا",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "58": {
+  "theme": {
+   "en": "Those who hurt believing men and believing women by word or deed, without any wrong they have done to deserve it, have taken on themselves the burden of a lie and a clear sin.",
+   "ar": "الذين يؤذون المؤمنين والمؤمنات بقول أو فعل، بغير ذنب عملوه يوجب ذلك، قد تحملوا كذبا وإثما ظاهرا.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir explains the great slander here: to tell or pass on about believing men and women something they did not do, in order to find fault with them and belittle them.",
+   "ar": "يوضح ابن كثير البهتان الكبير هنا: أن يحكى أو ينقل عن المؤمنين والمؤمنات ما لم يفعلوه، على سبيل العيب والتنقص لهم.",
+   "src": [
+    "K1"
+   ]
+  },
+  "action": {
+   "en": "When you hear a story about someone, make sure that it is true before you repeat it.",
+   "ar": "حين تسمع كلاما عن أحد، تأكد من صحته قبل أن تنقله.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 6,
+    "en": "they did, they earned",
+    "ar": "اكتسبوا: عملوا",
+    "src": [
+     "N1",
+     "T5"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "they have loaded on their backs, taken on as a burden",
+    "ar": "احتملوا: حملوا على ظهورهم حملا ثقيلا",
+    "src": [
+     "S1",
+     "E2"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "slander, the ugliest kind of lie",
+    "ar": "بهتانا: كذبا فاحشا على الغير",
+    "src": [
+     "T10",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "59": {
+  "theme": {
+   "en": "The Prophet is told to tell his wives, his daughters and the believers' women to draw their outer garments over themselves. This makes it likelier that they are recognised and not harmed. Allah is Forgiving and Merciful.",
+   "ar": "أمر الله النبي أن يقول لزوجاته وبناته ونساء المؤمنين أن يرخين عليهن من جلابيبهن. وذلك أقرب إلى أن يعرفهن الناس فلا يتعرض لهن أحد بأذى. والله غفور رحيم.",
+   "src": [
+    "M1",
+    "N1",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "Views differ on how the garment was drawn. One, reported from Ibn Abbas, is that they covered their faces, leaving one eye. Ikrimah said that a woman covers the base of her neck. \"Recognised\" is explained as known to be free women, or as marked out by covering and modesty.",
+   "ar": "اختلفوا في صفة هذا الإدناء. فمما روي عن ابن عباس أن يغطين وجوههن ويبدين عينا واحدة. وقال عكرمة إن المرأة تغطي ثغرة نحرها. وفسرت معرفتهن بأن يعلم الناس أنهن حرائر، وقيل: أن يتميزن بالستر والصيانة.",
+   "src": [
+    "T3",
+    "K5",
+    "K7",
+    "B3",
+    "N1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 7,
+    "en": "they bring a garment close and let it hang down",
+    "ar": "يدنين: يقربن الثوب ويرخينه",
+    "src": [
+     "M1",
+     "N1",
+     "T6"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "their outer garments, worn over the other clothes",
+    "ar": "جلابيبهن: أرديتهن التي تلبس فوق الثياب",
+    "src": [
+     "B1",
+     "K1"
+    ]
+   },
+   {
+    "w": 12,
+    "en": "nearer, more likely",
+    "ar": "أدنى: أقرب",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ }
+}

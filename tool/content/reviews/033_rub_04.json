@@ -1,0 +1,256 @@
+{
+ "51.theme.3c5dda20cec2cc7a": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "Unvowelled \"إن الله خير النبي\" can be read as \"Allah is better\" instead of \"gave the Prophet the choice\". EN: \"One explanation is that Allah let the Prophet arrange his wives' turns as he chose: putting off whom he wished, taking in whom he wished and returning to one put off. This was likelier to leave them all glad, not grieving, and content. Allah is All-Knowing, Forbearing.\" AR: \"مما قيل إن الله جعل للنبي الخيار في القسم بين زوجاته: أن يؤخر من يشاء، ويضم إليه من يشاء، ويعود إلى من أخرها. وهذا أقرب إلى أن يفرحن كلهن ولا يحزن ويرضين. والله عليم حليم.\""
+ },
+ "51.note.73f51d811bdef674": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "51.vocab0.70ac4a57d43ca763": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "51.vocab4.17926accbc5519f5": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "51.vocab18.1a788d073f02d71d": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "51.vocab34.44ae6bea4d5b15b4": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "52.theme.-61a5e99db4b83868": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "52.note.-64bc2bec3c95878": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "52.vocab8.2e39475b42c32b4d": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "52.vocab14.6b7b9ac7e27ff35d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "52.vocab24.19108e8d7c9806e8": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "53.theme.211b54342a11f6af": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "53.note.2bef2fe572bd25b5": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "53.action.-5583d148a5635239": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "53.vocab15.2b635ccd34fd1ed2": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "53.vocab22.-37a4aeba2a3c80d6": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "53.vocab24.2fd8df2a5be4217a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "53.vocab44.-4af48462e3870c8d": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "54.theme.6190816abf51e10d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "54.note.-242ae0e480095c94": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "N1 does not say that it links this to the verse before it; that is the card's own inference. Also unvowelled \"ويدخل الطبري فيه\" reads as \"al-Tabari enters into it\". EN: \"Al-Muyassar explains that this is about showing or hiding something that hurts the Messenger of Allah. Al-Tabari includes other things that Allah has forbidden as well.\" AR: \"يوضح التفسير الميسر أن المراد إظهار ما يؤذي رسول الله أو إخفاؤه. ويضم الطبري إلى ذلك أيضا غيره مما نهى الله عنه.\""
+ },
+ "54.action.-61d704b2e049f493": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "54.similar.6d5a815f3895efa6": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "54.vocab1.0548e52a8988fc4a": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "54.vocab4.02381cbc3557d728": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "55.theme.-14088a2b18ac138": {
+  "verdict": "supported",
+  "id": "T7"
+ },
+ "55.note.1d6fe5ccd8a32c0f": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "55.vocab1.348c41a5d0d6c33a": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "55.vocab21.6b8b95cf7d1118ab": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "55.vocab29.-44aa17dd25d87bcb": {
+  "verdict": "supported",
+  "id": "N3"
+ },
+ "56.theme.282c3eb930f4cc7a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "56.note.-1434480ed1ddf12c": {
+  "verdict": "supported",
+  "id": "K4"
+ },
+ "56.action.-26ced99c62caf8ec": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "56.vocab3.283aad8123e8f318": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "56.vocab9.-12b9b73944e86988": {
+  "verdict": "partly",
+  "id": "B4",
+  "why": "The Arabic says to ask mercy for him (B4), the English only says to make duaa. EN: \"send blessings, ask for mercy on him\" AR: \"صلوا: ادعوا له بالرحمة\""
+ },
+ "56.vocab11.-7be81e291063ed07": {
+  "verdict": "supported",
+  "id": "B4"
+ },
+ "57.theme.-33c011a0d4baf47e": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "\"Annoy\" is much weaker than the Arabic and could suggest that a trifle brings the curse; \"offend\" also avoids implying that Allah is harmed. EN: \"Allah has cursed those who offend Him and hurt His Messenger, and has driven them out of His mercy in this world and the Hereafter. He has prepared for them in the Hereafter a punishment that humiliates them.\" AR: \"لعن الله من يؤذونه ويؤذون رسوله، وطردهم من رحمته في الدنيا والآخرة. وأعد لهم في الآخرة عذابا يذلهم ويهينهم.\""
+ },
+ "57.note.46408d8854a1f619": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "\"Annoying\" is weaker than the Arabic, and the English runs separate views together while the Arabic marks them with وقيل. EN: \"How is offending Allah explained? One explanation is idolatry and other sins. Others are deviating about His names and attributes, or hurting those close to Him. Hurting the Messenger covers every hurt in word or deed, such as insulting him or belittling him or his religion.\" AR: \"كيف فسر إيذاء الله؟ بالشرك وغيره من المعاصي، وقيل: بالإلحاد في أسمائه وصفاته، وقيل: بإيذاء أوليائه. وإيذاء الرسول يشمل كل أذى بالقول أو الفعل، كسبه أو التنقص له أو لدينه.\""
+ },
+ "57.vocab2.73a3f1f819029de1": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "\"Annoy\" is too weak for the word and for the Arabic gloss. EN: \"offend or hurt, by word or deed\" AR: \"يؤذون: يسيئون بالقول أو الفعل\""
+ },
+ "57.vocab5.-4d7a4d89286ae494": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "57.vocab13.61d146472f76c045": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "58.theme.31d6e5d2da47aae9": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "58.note.5eea82a976b9370e": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "58.action.-136d42792956305": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "58.vocab6.-39ebac275ae53af2": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "58.vocab8.70a4b0ea26ed1cfd": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "58.vocab9.2e6629b5c7805864": {
+  "verdict": "supported",
+  "id": "T10"
+ },
+ "59.theme.-3da244cf26b4e6c9": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "59.note.-757371b1723b0486": {
+  "verdict": "supported",
+  "id": "K7"
+ },
+ "59.vocab7.-7dd309d5ed1587bf": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "Unvowelled يقربن reads as \"they come near\" instead of \"they bring near\". EN: \"they draw close, let down over themselves\" AR: \"يدنين: يرخين الثوب ويقربنه\""
+ },
+ "59.vocab10.-23a0b22bafcd7290": {
+  "verdict": "partly",
+  "id": "B1",
+  "why": "\"الواسعة\" (loose, wide) is not in B1 or K1 and not in the English; it adds a detail about the garment. EN: \"their outer garments, worn over the other clothes\" AR: \"جلابيبهن: أرديتهن التي تلبس فوق الثياب\""
+ },
+ "59.vocab12.-643e7e95c5c7486a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "51.theme.2a8e97387ef1d349": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "54.note.-617022f23e5e7329": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "56.vocab9.-1b2895e7b5fd67eb": {
+  "verdict": "supported",
+  "id": "B4"
+ },
+ "57.theme.7ecfb5053f1c0adc": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "57.note.-5a162069cdbbf291": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "\"Idolatry\" is narrower than \"الشرك\" in N1 and in the Arabic card, so the two languages differ in scope on a point of belief. The Arabic also gives the first view without marking it as one explanation, as the English does. EN: \"How is offending Allah explained? One explanation is associating partners with Him and other sins. Others are deviating about His names and attributes, or hurting those close to Him. Hurting the Messenger covers every hurt in word or deed, such as insulting him or belittling him or his religion.\" AR: \"كيف فسر إيذاء الله؟ مما قيل إنه الشرك به وغيره من المعاصي، وقيل: الإلحاد في أسمائه وصفاته، وقيل: إيذاء أوليائه. وإيذاء الرسول يشمل كل أذى بالقول أو الفعل، كسبه أو التنقص له أو لدينه.\""
+ },
+ "57.vocab2.-edd7a5cdbd2c17a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "59.vocab7.-54a3ec3b795c96e7": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "\"They draw close\" reads in English as \"they come near\": no garment is mentioned, so the gloss gives a wrong sense, while the Arabic names the garment. EN: \"they bring a garment close and let it hang down\" AR: \"يدنين: يقربن الثوب ويرخينه\" SRC: M1,N1,T6"
+ },
+ "59.vocab10.0b32307ce19e7c64": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "57.note.-6c848489bfb0a69f": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "59.vocab7.-24bdcc37354530ae": {
+  "verdict": "supported",
+  "id": "T6"
+ }
+}
