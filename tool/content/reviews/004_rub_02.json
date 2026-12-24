@@ -303,5 +303,14 @@
   "verdict": "partly",
   "id": "M2",
   "why": "The exception is attached to the wrong thing. In M2, E2 and N1 what is forbidden is keeping a wife and harming her so that she gives up part of what she was given, and clear indecency is the exception to that. The card instead makes a general rule that a husband may take gifts back \"only if\" she commits indecency (AR: \"ولا يحق له أن يسترده منها إلا إذا\"). No cited sentence limits every return of gifts to that case, so a return she freely agrees to would seem forbidden. It also leaves out that what the exception allows is keeping and pressing her until she ransoms herself (M2), not simply taking the gifts. EN: \"Widows are not property to inherit. A husband may not keep and pressure his wife to make her return bridal or other gifts, unless she commits clear indecency, like zina. He must be kind, and patient if he dislikes her for worldly reasons: Allah may bring much good.\" AR: \"الأرملة ليست مالا يورث. ولا يجوز للزوج أن يمسك زوجته ويضيق عليها لترد إليه شيئا مما أعطاها من مهر وغيره، إلا إذا ارتكبت فاحشة واضحة كالزنى. وعليه أن يحسن معاملتها، وأن يصبر إن كرهها لسبب دنيوي، فقد يأتي الله بخير كثير.\" SRC: M1,M2,E2,E3,E4,E5,E6,N1"
+ },
+ "19.theme.411651220049a73e": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "19.note.1c08ed835d28c22e": {
+  "verdict": "partly",
+  "id": "S4",
+  "why": "The first two sentences are supported by S1. The last sentence is not exact: S4 permits the husband to withhold his wife so that she ransoms herself, on condition that this withholding is done justly. The note leaves out what is permitted and turns the condition into a general demand to act justly, so the ruling is not told with its scope. It also names al-Sa'di, who is not named in the cited sentence or anywhere in the packet, against the rule on scholars' names. EN: \"Before Islam, when a man died, a relative would claim more right to his widow than anyone, whether she liked it or not. He married her, or let her marry only a man he chose. After clear indecency, one explanation allows a husband to press his wife to ransom herself only if done justly.\" AR: \"في الجاهلية كان الرجل إذا مات رأى قريبه أنه أحق بأرملته من كل أحد، رضيت أم كرهت. فإما أن يتزوجها، وإما ألا يزوجها إلا بمن يختاره هو. أما بعد الفاحشة المبينة، ففي أحد التفاسير أن تضييق الزوج على زوجته لتفتدي منه لا يجوز إلا إذا كان بالعدل.\""
  }
 }

@@ -34946,8 +34946,9 @@
   ]
  },
  "4:19": {
-  "state": "dropped",
+  "state": "accepted",
   "fields": [
+   "theme",
    "note",
    "action",
    "vocab9",
