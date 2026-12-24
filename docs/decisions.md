@@ -45,3 +45,8 @@
 - **The AI wording is in About only**, not on each card (the owner's request). Every card keeps "Found a mistake? Report it". The landing page says where it is told.
 - **"Coming soon"** stands where an ayah has no commentary, including the ones whose card was dropped in review.
 - **Tajweed colours are on by default in the reader** (the owner's request), in all three layouts, with the switch still in the reading options. Ayah by ayah, a coloured letter opens its rule as in lessons, so the bar below the ayah opens bookmark, note and share.
+
+## Surah 3
+- 3:7: the saved passages only hold the reading that Allah alone knows the true meaning of the less clear verses, so the note names the two tafsirs that say it and does not present it as the only view.
+- 3:28: the note on the exception follows al-Sa'di alone. Quoting only half of al-Mukhtasar's sentence would have been misleading.
+- 3:112 and 3:78 are told in the past tense, about the people the tafsirs name.
