@@ -1,6 +1,6 @@
 # Progress
 
-**Next action:** surahs 2 and 3 are done. The user goes upwards, one surah at a time: wait until they name the next one (4). `tool/content.dart next` still counts down from 24, so choose the units yourself (`4/rub_01` ...); process in `tool/review/README.md`.
+**Next action:** surahs 2 and 3 are done, and 4 except 4:19 (its main text was turned down three times; rewrite it from scratch only when the user says so). The user goes upwards, one surah at a time: wait until they name the next one (5). `tool/content.dart next` still counts down from 24, so choose the units yourself (`5/rub_01` ...); process in `tool/review/README.md`.
 
 ## Phase 0: migrate
 - [x] 0.1 Audit of the web project
@@ -67,7 +67,8 @@ Per unit (`dart run tool/content.dart next`): write from passages, `check` clean
 - [x] 25 (77 ayahs), drafts from another model, reviewed again in full (84 of 479 fields corrected), shipped in content pack 14
 - [x] 2 (all 286 ayahs), content packs 15 and 16. 107 of 1434 fields corrected after the first review, then rechecked; read whole once. 2:184 and 2:196 failed three times and were rewritten from scratch, shorter, at the user's request; both passed
 - [x] 3 (all 200 ayahs), content pack 17. 57 of 1055 fields corrected after the first review; read whole once (57 edits), then rechecked twice until all passed
-- [ ] 4 to 24 (2362 ayahs), one surah at a time when the user asks
+- [x] 4 (175 of 176 ayahs), content pack 18. 53 of 975 fields corrected after the first review; read whole once (36 edits), then rechecked. 4:19 left out: its main text was turned down three times (how to word the exception about holding a wife back in marriage)
+- [ ] 5 to 24 (2186 ayahs), one surah at a time when the user asks
 
 ## Reading with commentary
 - [x] Reader opens ayah by ayah with commentary, suggestions and word meanings; pages and scroll stay in the reading options

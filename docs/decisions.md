@@ -50,3 +50,13 @@
 - 3:7: the saved passages only hold the reading that Allah alone knows the true meaning of the less clear verses, so the note names the two tafsirs that say it and does not present it as the only view.
 - 3:28: the note on the exception follows al-Sa'di alone. Quoting only half of al-Mukhtasar's sentence would have been misleading.
 - 3:112 and 3:78 are told in the past tense, about the people the tafsirs name.
+
+## Surah 4
+- 4:19 is left out for now: three reviews turned down the wording of the exception for clear indecency. The last fault was small ("held" can sound like detention), but the rule of three turn-downs holds.
+- 4:34 names all three steps, each only if the one before fails, with the limit the tafsirs set on the last (no harm) and the ban on wronging her. No suggestion on this ayah.
+- 4:11-12 and 4:176 do not list the inheritance shares, so that no reader works out a real estate from half a list.
+- 4:29 has one gentle line about reaching out to someone trusted or a doctor. It is not from a tafsir, like every suggestion.
+- 4:88-91 are told in the past tense about particular hypocrites of that time, with the exceptions for treaty and peace beside them.
+- 4:93 names which tafsir says what about eternity in Hell. 4:159 gives both views on whose death is meant.
+- 4:105 tells the theft as a report from Ibn Abbas and leaves out the reports on what the Prophet intended.
+- "Bridal gift" is the word for mahr in this surah; seven places in other surahs still say "dowry".
