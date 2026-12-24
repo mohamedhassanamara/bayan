@@ -65,7 +65,7 @@ Per unit (`dart run tool/content.dart next`): write from passages, `check` clean
 - [x] 29, 28 (157 ayahs), reviewed, read whole, shipped in content pack 12
 - [x] 27, 26 (318 of 320 ayahs), reviewed, read whole, shipped in content pack 13. 27:42 and 26:198 show the general lesson: their theme was turned down three times and dropped
 - [x] 25 (77 ayahs), drafts from another model, reviewed again in full (84 of 479 fields corrected), shipped in content pack 14
-- [x] 2 (284 of 286 ayahs), content pack 15. 107 of 1434 fields corrected after the first review, then rechecked; read whole once. 2:184 and 2:196 left out: their main text was turned down three times (conditions of long rulings)
+- [x] 2 (all 286 ayahs), content packs 15 and 16. 107 of 1434 fields corrected after the first review, then rechecked; read whole once. 2:184 and 2:196 failed three times and were rewritten from scratch, shorter, at the user's request; both passed
 - [ ] 3 to 24 (2562 ayahs), one surah at a time when the user asks
 
 ## Reading with commentary
