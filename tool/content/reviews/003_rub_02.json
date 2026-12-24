@@ -1,0 +1,452 @@
+{
+ "15.theme.209c1dbdb5c317c2": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "15.reflection.14ce1af964ebd0cb": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "15.similar.-65a0f249cd757301": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "15.vocab1.17584a332c48928e": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "15.vocab17.-3da8ba18e593e1b4": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "15.vocab18.-3a91b68e7c5f1810": {
+  "verdict": "supported",
+  "id": "E3"
+ },
+ "16.theme.0af5d3a5534e8ecd": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "16.note.-6dfbc7c7c0b92b94": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "16.prayer.1c29b461f74de68e": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "16.vocab5.653b22fe6783da2f": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "16.vocab8.-d900df69e16be8e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "17.theme.10b7cb6998b37450": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "17.note.27ec6f8c0c19707a": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "17.action.-5208cbf9c72b9f95": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "17.similar.11d66ead046bdc55": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "17.vocab2.-44258c90b2f3dd12": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The Arabic adds humble submission (\"الخاضعين\"), which the English lacks and the cited M1 and T4 do not say; it is in K1. EN: \"and those who obey Allah humbly\" AR: \"والقانتين: والمطيعين الخاضعين لله\" SRC: M1,T4,K1"
+ },
+ "17.vocab5.1f82779a8e90e23c": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "18.theme.-2f9f7a1d8c2ba60d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "18.note.-fafea1213a3cd9b": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "18.reflection.1b7bb9dd2d910ac7": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "18.vocab8.638d4f8611ba029c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "18.vocab11.669ba21187bb4afe": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "19.theme.-274f0f9b15b35ded": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "19.similar.5f2bbdebda114553": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "19.vocab4.786597f5c148943e": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "19.vocab16.-52b10092d320ad1a": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "20.theme.-348371714151b73f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "20.note.6cdd3dcc50f9d162": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "20.prayer.64b92f174ab56932": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "20.similar.-8c0495c4b297daa": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "20.vocab1.-78029dfa3f8939c1": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "20.vocab12.7d41d4ebeb35bb69": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "20.vocab22.2daa18e62115d8dc": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "21.theme.067b40c7ac4871a4": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "21.note.168decb187d607fc": {
+  "verdict": "partly",
+  "id": "T6",
+  "why": "Unvowelled \"الأنبياء الذين قتلوا\" can be read as prophets who killed, and \"فقتلوا أيضا\" as they killed too, the opposite of the English. The facts are supported. EN: \"Al-Tabari names Zakariyya and his son Yahya among the prophets who were killed. Ibn Jurayj tells of men from the Children of Israel who believed their prophets and reminded their people after them, and were killed as well.\" AR: \"يذكر الطبري زكريا وابنه يحيى من الأنبياء الذين قتلهم قومهم. ويروي ابن جريج أن رجالا من بني إسرائيل صدقوا أنبياءهم، فقاموا بعدهم يذكرون قومهم، فكان مصيرهم القتل أيضا.\""
+ },
+ "21.reflection.-57707fc5b579e907": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "21.vocab12.1d4ef9c21489c517": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "21.vocab17.2a13deafe9964da5": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "22.theme.4ab26b004534e5f5": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "22.vocab2.62e2ece40855cb5b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "22.vocab10.39bc9f5ace8adc1f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "23.theme.-5b755811c6b526c0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "23.note.-4d7d4ef10efcfc13": {
+  "verdict": "partly",
+  "id": "T3",
+  "why": "The English says they \"accepted\" the Torah's judgements, while the verse is about their turning away from its judgement; T3 and the Arabic only say they acknowledged it and what is in it as Allah's judgements. Also K1 takes the verse to be about Jews and Christians, called to the Torah and the Gospel; the card gives only the Jews, so this view should be told. EN: \"Which Book were they called to? Qatadah said that it was the Quran. Others said that it was the Torah, which they themselves acknowledged as Allah's judgements. Ibn Kathir takes the verse to speak of the Christians as well, called to what is in the Torah and the Gospel.\" AR: \"إلى أي كتاب دعوا؟ قال قتادة إنه القرآن. وقال آخرون إنه التوراة، وهم أنفسهم يقرون بأن ما فيها أحكام الله. ويرى ابن كثير أن الآية في النصارى أيضا، وأنهم دعوا إلى ما في التوراة والإنجيل.\" SRC: B1,B2,T3,K1"
+ },
+ "23.reflection.6e2a6ac7684cb62c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "23.vocab5.6e33fdb5898cdafb": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "23.vocab15.-46958f94f5184d98": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "23.vocab19.6629b4fa005e248d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "24.theme.-49f1910a4810315b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "24.note.45f257f5c598fa58": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "24.similar.1d05b0cd1d7fbf80": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "24.vocab9.-50bdabc06a1292a1": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "24.vocab14.2801267fa587025f": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "25.theme.08d7b6ab332e10a0": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "25.action.12620c78bc2eb9a9": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "25.vocab7.6d213c36900a0ac7": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "25.vocab11.49d4001ade23eb43": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "26.theme.41b2d941078838a6": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "26.note.2fc33cafb2809b66": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "26.prayer.07f7eae065e2fa68": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "26.vocab8.587980c7e6de5134": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "26.vocab15.0225bcc5091c891c": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "The Arabic gloss is an unfinished phrase: it ends in the preposition \"على\" with nothing after it. EN: \"and You bring low, humiliate\" AR: \"وتذل: وتخفض وتلحق الذل\""
+ },
+ "26.vocab18.-c0a1669ac6cdcb5": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "27.theme.486a88e167ef4e51": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "27.note.1f95d3425b302c7d": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "27.action.-7337dd07b9e7d2cd": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "27.similar.-6c20a8e6eb8e869": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "27.vocab0.-28378ef0c605fcbf": {
+  "verdict": "partly",
+  "id": "T2",
+  "why": "Unvowelled \"تدخل\" is naturally read as \"you enter\", not \"You make enter\", so the Arabic gloss can teach the wrong meaning and differ from the English. EN: \"You make one thing enter another\" AR: \"تولج: تجعل الشيء يدخل في غيره\""
+ },
+ "27.vocab16.-1c8cb7dbc5ec8509": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "27.vocab20.3ec8ca6359505a23": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "28.theme.-7e31951ef29f7360": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "28.note.-78c9b1d1fd7ab980": {
+  "verdict": "partly",
+  "id": "S2",
+  "why": "The concession is told without its condition. M1 limits it to those under the disbelievers' power who fear them for themselves, and S2 to those who fear for themselves; standing alone, the note could be read as a general way to treat non-Muslims. EN: \"What does the exception allow those who are under the disbelievers' power and fear for themselves? Al-Mukhtasar says: gentle words and kind behaviour, while the enmity stays hidden within. Al-Sa'di says it allows peace and truce, but not the alliance forbidden here: love in the heart, followed by support.\" AR: \"ماذا يبيح هذا الاستثناء لمن كان تحت سلطان الكافرين وخافهم على نفسه؟ يذكر المختصر أنه إظهار اللين في الكلام واللطف في الفعل، مع إضمار العداوة. ويذكر السعدي أنه رخصة في المسالمة والمهادنة، لا في التولي المنهي عنه، وهو محبة القلب التي تتبعها النصرة.\""
+ },
+ "28.action.-5b508a767e01f46c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "28.similar.-13992c5159ad7358": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "28.vocab4.-49daba467691c96": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The Arabic \"حلفاء يحبون وينصرون\" reads as allies who love and support, while the English and M1 mean allies whom one loves and supports. EN: \"allies, whom you love and support\" AR: \"أولياء: حلفاء تحبونهم وتنصرونهم\""
+ },
+ "28.vocab18.-25564d25d6a8d81a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "28.vocab21.6ffbd29551ef13c8": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "29.theme.-e874440acfd22d2": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "29.note.155db9fdbcd7e31d": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "29.prayer.-182d7d952a9eb806": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "29.vocab2.-2de0290c698b31b": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "29.vocab7.53d30e6645c90809": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "30.theme.66c245f02e8a6aeb": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "\"A long time\" is given as settled, but B3 reports a different view (al-Suddi: a distant place; Muqatil: as between east and west) and E2 says a great distance. Use wording that does not choose. EN: \"On the Day of Resurrection every soul will find all the good it did, brought before it with nothing missing. As for the evil it did, it will wish to be very far from it. Allah warns you of Himself, and He has vast mercy for His servants.\" AR: \"في يوم القيامة تلقى كل نفس عملها من الخير وقد أتي به كاملا. أما ما عملته من الشر فتود لو كانت بعيدة عنه بعدا شديدا. ويحذركم الله نفسه، وهو ذو رحمة واسعة بعباده.\" SRC: M1,M2,B3,E2"
+ },
+ "30.note.07609b280b4c6d87": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "30.reflection.-724744048f8c8c5f": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "30.similar.12d0036ad0e04022": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "30.vocab8.-64c1390a2e9780b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "30.vocab18.23ccae26cf7d087f": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "30.vocab24.-58a76d7246ff26a1": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "31.theme.1000ddcf2793130c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "31.note.1d68396cbaff20b9": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "31.action.226e063baa031aa9": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "31.vocab5.-6669c24fc9ab623b": {
+  "verdict": "partly",
+  "id": "B3",
+  "why": "The glosses differ: the English gives \"follow me\", the Arabic only \"act on what I have brought\" and never explains the basic sense of following him. EN: \"then follow me, keeping to my law and my sunnah\" AR: \"فاتبعوني: فسيروا على شريعتي وسنتي\" SRC: M1,B3"
+ },
+ "31.vocab8.5b303200f3f4048a": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "32.theme.64b93d2edd2dbe67": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "32.note.-201457b1bfc8bca8": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "32.reflection.-2e45bc132d851387": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "32.vocab1.-5fbf67dba4be16ed": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "32.vocab5.62e4ed97f6dc3f47": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "17.vocab2.-5d5adeaa60b31704": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "19.theme.-3e6032f4344815ad": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "21.note.-2138d784d3797b97": {
+  "verdict": "supported",
+  "id": "T6"
+ },
+ "23.note.72f23a416f37bc96": {
+  "verdict": "partly",
+  "id": "T3",
+  "why": "T3 says they acknowledged that the Torah \"had been\" Allah's judgements before parts of it were abrogated. The card drops that limit, and the Arabic puts it in the present (بأن ما فيها أحكام الله), so it reads as if its rulings still stand unchanged. EN: \"Which Book were they called to? Qatadah said that it was the Quran. Others said that it was the Torah, which they themselves acknowledged as Allah's judgements before some of it was abrogated. Ibn Kathir takes the verse to speak of the Christians as well, called to what is in the Torah and the Gospel.\" AR: \"إلى أي كتاب دعوا؟ قال قتادة إنه القرآن. وقال آخرون إنه التوراة، وهم أنفسهم يقرون بأنها كانت أحكام الله قبل أن ينسخ بعضها. ويرى ابن كثير أن الآية في النصارى أيضا، وأنهم دعوا إلى ما في التوراة والإنجيل.\""
+ },
+ "24.note.737f11b56ac45954": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "26.vocab15.313a514a4e37dd89": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "27.vocab0.-295ae18bce27af16": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "28.note.672870dca92b9492": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "28.vocab4.79800322d5a78f13": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "30.theme.-6c4db967bfd6b043": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "31.vocab5.-624d9bd41c487988": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "23.note.59a012e4dbb2f502": {
+  "verdict": "supported",
+  "id": "T3"
+ }
+}

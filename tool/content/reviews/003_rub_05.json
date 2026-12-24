@@ -1,0 +1,452 @@
+{
+ "75.theme.-333309e2c440901c": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "75.note.-7d0d6cb974a2d195": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "75.action.-2fdf59569e38bdb0": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "75.vocab5.-7770575ad2e4a4ed": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "75.vocab6.168699baa85e99cd": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "75.vocab21.-771470ba7dc7af85": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "75.vocab28.-7860955654b71a9d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "76.theme.-7cd7016503cdd2b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "76.note.1c44eccb2c5327f6": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "76.reflection.1a4687c6f2c13253": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "76.vocab0.56856af7afe2b0a8": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "76.vocab2.-1fefe5cf07e1027f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "76.vocab4.-7665baf9332dfe6": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "77.theme.1239f2fb05809d21": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "77.note.-5f09025ae9994564": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "77.action.-62b99d183cdd6530": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "77.vocab2.2156275a13a2e1ce": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "77.vocab5.23093cf38778a25a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "77.vocab10.-611d053bb08f97c9": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "77.vocab23.25fb8975df58b430": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "78.theme.0-adf082acfcd094": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "78.note.-352f9422a2a50e59": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "78.action.5fd462777d434057": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "78.vocab2.1e0f7e8f08d3c1c7": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "78.vocab3.-38168f8db7f3b437": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "78.vocab6.-66f730642735f7b1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "79.theme.2a210abb299fc679": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "79.note.701df75bc8961086": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "79.action.441c82fcf6963bf6": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "79.vocab2.1efb08f144fec99f": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "79.vocab7.739c3a21a20aedad": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "79.vocab20.-5470dde34e145c35": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "79.vocab27.-1f87d6008d65d30f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "80.theme.170e8834fa9ef8f8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "80.note.-5afba5f209cfc31b": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "80.similar.-3cd9b123f3b01df1": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "80.vocab6.7594e4e2cba218ec": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "80.vocab8.-4c0a4e5190f5079d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "80.vocab12.-6fe2272e529de066": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "81.theme.7aeacf2337c82b5f": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "81.note.17ef5925b0e0fa6c": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "81.reflection.14c8ad2a8b69fb79": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "81.vocab3.77b74c40bb285b5c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "81.vocab13.-32105a7ce7358232": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "81.vocab18.-7c998e9a7be5248e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "81.vocab24.-7f7ff2d73b482352": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "82.theme.-2153c34039c6b5b0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "82.note.07a4192504b79857": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "82.vocab1.0fed2fb9d1690a9d": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "82.vocab6.-69f006d7ba039c86": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "83.theme.6b7c0ce2b1c475c2": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "In both languages the clause about Islam is attached to the wrong place. The Arabic \"دينا غيره، وهو الإسلام\" can be read as saying that the OTHER religion is Islam, the opposite of M1, and the English \"something other than it, when it is Islam\" is unclear in the same way. The English also leaves out the Day of Resurrection, which the Arabic has. EN: \"Do those who leave Allah's religion, which is Islam, seek another religion? All in the heavens and the earth have submitted to Him, willingly like the believers or unwillingly like the disbelievers, and to Him they will all return on the Day of Resurrection for judgement.\" AR: \"أيطلب الخارجون عن دين الله، وهو الإسلام، دينا سواه؟ وقد استسلم لله كل من في السماوات والأرض، طائعين كالمؤمنين أو كارهين كالكافرين، وإليه يعود الجميع يوم القيامة للحساب.\""
+ },
+ "83.note.67dead44edcff094": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "83.prayer.63518f3cdf08cd6a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "83.similar.6511f08d872bf8f2": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "83.vocab3.264401edd8956a21": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "83.vocab10.-79c60b765b99040": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "83.vocab11.147ad255ff3e5447": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "84.theme.-4ffd94054e6e0c2a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "84.note.-43eaecb5bb33f9aa": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "84.action.55da26ccc99e8147": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "84.vocab13.64813eec2e47009a": {
+  "verdict": "partly",
+  "id": "K1",
+  "why": "The languages differ: the English gives the basic meaning \"tribes\" first, the Arabic leaves it out and gives only \"descendants of Yaqub\", which is an explanation and not the sense of the word (K1: \"بطون بني إسرائيل\"). EN: \"and the tribes; here, the descendants of Yaqub\" AR: \"والأسباط: والقبائل، والمراد هنا ذرية يعقوب\""
+ },
+ "84.vocab15.-433c7e4bdd1604fa": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "84.vocab22.71a50e8a47d7b1b8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "85.theme.12baa3a478d6887e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "85.note.-569d0a12bdb08906": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "85.prayer.-29b5b4ac7644ebd8": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "85.vocab1.-3316c9f7ae0bf53f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "85.vocab6.-7696fce968c030c0": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "85.vocab12.-2b3137891740435b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "86.theme.0a7348cdf4491219": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "86.note.-307591f846aac62b": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "86.vocab1.-3b080378ca57e1af": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "86.vocab12.68adcad5dd505b95": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "86.vocab17.-7db4bfea060b9703": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "87.theme.638b2aa3c6fe833a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "87.vocab1.09817c662f0261fe": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "87.vocab4.79595e09b03eff94": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "87.vocab8.377f31ef2ab06408": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "88.theme.-4711811fa1e8a3cb": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "88.note.6e19c0749ddd7b10": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "88.vocab0.7ea2307cc5f17e72": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "88.vocab3.75960333f79162b0": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "88.vocab8.-586603ce9888938c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "89.theme.1c9150da9a4e756e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "89.note.-617903cd24e2f3df": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "89.reflection.51ba4b79ed22a785": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "89.vocab2.5d8d05e86a7b5024": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "89.vocab6.7253920979defbdd": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "89.vocab9.06e853d8fb4ae120": {
+  "verdict": "supported",
+  "id": "T5"
+ },
+ "90.theme.-159c57016c7b9fec": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "90.note.-24f746694f447af3": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "90.action.-1724c8fc820c4839": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "90.similar.-488a729efb140cf5": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "90.vocab6.-3988bbc8af6e7863": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "90.vocab10.-370901f1a8d96f87": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "90.vocab13.631bd3657498b9d2": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "91.theme.37e637f05112db4e": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "91.note.2c7f6c180f31eeb0": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "91.vocab10.73fa18a16ee89455": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "91.vocab14.4f23c6ba7649ba5a": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "91.vocab23.16a12b3879eca392": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "92.theme.6c017d2a51d40330": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "92.note.7d13056a0948b4b0": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "92.action.25a8e0fdc23d8e71": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "92.vocab1.-302c17a34c0151a9": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "92.vocab2.38aeb17a58663d67": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "92.vocab4.-33446fc465ee8554": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "75.theme.2c2378d4618dda76": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "75.note.-1cdb00ab34b94def": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "78.theme.7ce969e76e71fd29": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "83.theme.-6782c3c9217c22d2": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "84.vocab13.578d1f38d03f5e28": {
+  "verdict": "supported",
+  "id": "K1"
+ }
+}

@@ -1,0 +1,823 @@
+{
+ "113": {
+  "theme": {
+   "en": "The People of the Book are not all alike. Among them is a group upright in Allah's religion, who keep His commands, recite His verses in the hours of the night and pray to Him. Those of them who lived to see the Prophet Muhammad's mission entered Islam.",
+   "ar": "ليس أهل الكتاب على حال واحدة. فمنهم جماعة مستقيمة على دين الله، تلتزم أوامره، وتقرأ آياته في ساعات الليل وتصلي له. ومن أدرك منها بعثة النبي محمد صلى الله عليه وسلم دخل في الإسلام.",
+   "src": [
+    "M1",
+    "E3"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir says that, as is well known among many commentators, these verses came down about scholars of the People of the Book who believed, such as Abdullah ibn Salam. In another view, reported from Ibn Mas'ud, the People of the Book are compared here with the community of Muhammad.",
+   "ar": "يذكر ابن كثير أن المشهور عند كثير من المفسرين أن هذه الآيات نزلت في علماء من أهل الكتاب آمنوا، مثل عبد الله بن سلام. وفي قول آخر يروى عن ابن مسعود أن المقارنة هنا بين أهل الكتاب وأمة محمد.",
+   "src": [
+    "K2",
+    "K3"
+   ]
+  },
+  "action": {
+   "en": "If you happen to wake in the night, pray two short rak'ahs and recite in them verses you love.",
+   "ar": "إذا استيقظت في الليل، فصل ركعتين خفيفتين، واقرأ فيهما آيات تحبها.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 6,
+    "en": "upright, firm on the right way",
+    "ar": "قائمة: مستقيمة ثابتة على الحق",
+    "src": [
+     "M1",
+     "K4"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "hours, periods of time",
+    "ar": "آناء: ساعات وأوقات",
+    "src": [
+     "M1",
+     "E2"
+    ]
+   }
+  ]
+ },
+ "114": {
+  "theme": {
+   "en": "These believers from the People of the Book have firm faith in Allah and the Last Day. They enjoin all that is good, forbid all that is evil, and are quick to do good deeds. They are among Allah's righteous servants.",
+   "ar": "هؤلاء المؤمنون من أهل الكتاب إيمانهم بالله واليوم الآخر جازم، يأمرون بكل خير، وينهون عن كل شر، ويبادرون إلى الأعمال الصالحة، وهم من عباد الله الصالحين.",
+   "src": [
+    "M1",
+    "N1",
+    "K2"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di points out that hastening to good is something more than simply doing it: they start it promptly, and complete it with everything that perfects it, whether obligatory or recommended.",
+   "ar": "يبين السعدي أن المسارعة إلى الخير أمر زائد على مجرد فعله، فهم يبادرون إليه، ويكملونه بكل ما يتم به من واجب ومستحب.",
+   "src": [
+    "S1"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir says that these are the same people who are mentioned at the end of this surah: {{ayah:3:199:0-6}}",
+   "ar": "يقول ابن كثير إن هؤلاء هم أنفسهم المذكورون في آخر هذه السورة: {{ayah:3:199:0-6}}",
+   "src": [
+    "K2"
+   ]
+  },
+  "reflection": {
+   "en": "Who has encouraged you towards something good in a way that made it easy to accept?",
+   "ar": "من شجعك على أمر من الخير بطريقة سهلت عليك قبوله؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 5,
+    "en": "what is right, all that is good",
+    "ar": "بالمعروف: بالخير كله",
+    "src": [
+     "S1",
+     "N1"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "and they hasten, act promptly",
+    "ar": "ويسارعون: ويبادرون",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "115": {
+  "theme": {
+   "en": "Whatever good this believing group does, little or much, its reward will not be lost with Allah. He knows the mindful, who keep His commands and avoid what He forbade. None of their deeds is hidden from Him, and He will repay them.",
+   "ar": "كل خير تعمله هذه الجماعة المؤمنة، قليلا كان أو كثيرا، لا يضيع ثوابه عند الله. وهو يعلم المتقين الذين يلتزمون أوامره ويبتعدون عما نهى عنه، ولا تخفى عليه أعمالهم، وسيجازيهم عليها.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "The verse is recited in two ways. With \"they\", it speaks of the upright group just described. With \"you\", it addresses the believers: whatever good you do, your Lord will not leave it unrewarded.",
+   "ar": "للآية قراءتان: فبالياء هي خبر عن الجماعة المستقيمة التي سبق وصفها، وبالتاء هي خطاب للمؤمنين، أي إن ما تعملونه من خير لا يترككم ربكم بلا ثواب عليه.",
+   "src": [
+    "B1",
+    "T2",
+    "T3"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 5,
+    "en": "they are denied its reward",
+    "ar": "يكفروه: يحرموا ثوابه",
+    "src": [
+     "S1",
+     "B1"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "the mindful, who obey Allah and avoid what He forbade",
+    "ar": "بالمتقين: بمن يطيعون الله ويجتنبون ما نهى عنه",
+    "src": [
+     "M1",
+     "N2"
+    ]
+   }
+  ]
+ },
+ "116": {
+  "theme": {
+   "en": "Those who disbelieve in Allah and reject His messengers will find that neither their wealth nor their children can keep any of Allah's punishment from them, in this world or in the Hereafter. They are the people of the Fire, and they will not leave it.",
+   "ar": "الذين كفروا بالله وكذبوا رسله لن تدفع أموالهم ولا أولادهم عنهم شيئا من عذاب الله، لا في دنياهم ولا في آخرتهم. وهم أهل النار الذين لا يخرجون منها.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi explains why wealth and children are named: a person defends himself at times by paying a ransom, and at times by turning to his children for help.",
+   "ar": "يوضح البغوي سبب ذكر الأموال والأولاد خاصة: فالإنسان يدافع عن نفسه مرة بدفع المال فداء، ومرة بالاستعانة بأولاده.",
+   "src": [
+    "B1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "avert, ward off",
+    "ar": "تغني: تدفع",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 13,
+    "en": "companions, those who do not part from someone or something",
+    "ar": "أصحاب: ملازمون لا يفارقون الشيء أو الشخص",
+    "src": [
+     "M1",
+     "B2"
+    ]
+   }
+  ]
+ },
+ "117": {
+  "theme": {
+   "en": "What the disbelievers spend on good causes, hoping for reward, is like the crop of people who wronged themselves by sin: a bitterly cold wind struck and ruined it, though they had hoped for good from it. Allah did not wrong them; they wronged themselves by their disbelief.",
+   "ar": "ما ينفقه الكافرون في وجوه البر راجين ثوابه يشبه زرع قوم ظلموا أنفسهم بالمعاصي، هبت عليه ريح شديدة البرد فأتلفته، وقد كانوا يرجون منه خيرا. والله لم يظلمهم، بل ظلموا هم أنفسهم بكفرهم.",
+   "src": [
+    "M1",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "Whose spending is meant? Mujahid said all that the disbelievers spend and give in charity. Others said what Abu Sufyan and his companions spent at Badr and Uhud against the Messenger of Allah, or what is spent only to be seen by people.",
+   "ar": "أي نفقة هي المقصودة؟ قال مجاهد: كل نفقات الكفار وصدقاتهم. وقيل: ما أنفقه أبو سفيان وأصحابه في بدر وأحد على عداوة رسول الله، وقيل: ما ينفقه المرائي الذي لا يريد به وجه الله.",
+   "src": [
+    "B1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 10,
+    "en": "bitter cold, according to most commentators",
+    "ar": "صر: برد شديد عند أكثر المفسرين",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 12,
+    "en": "crops",
+    "ar": "حرث: زرع",
+    "src": [
+     "N1",
+     "B2"
+    ]
+   }
+  ]
+ },
+ "118": {
+  "theme": {
+   "en": "Allah forbids the believers to take confidants from outside the believers and share their secrets with them. The people spoken of here spare no effort to harm the believers and wish hardship on them. Hatred has shown in their words, and what their hearts hide is greater.",
+   "ar": "ينهى الله المؤمنين عن اتخاذ أصفياء من غير المؤمنين يطلعونهم على أسرارهم. فالمذكورون هنا لا يقصرون في الإضرار بالمؤمنين، ويحبون ما يشق عليهم. وقد ظهر البغض في كلامهم، وما في قلوبهم منه أعظم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Two occasions are reported. Ibn Abbas said that some Muslims kept close ties with Jews because of kinship, friendship and alliance. Mujahid said that it came down about believers who were close to the hypocrites.",
+   "ar": "نقلت في سبب النزول روايتان: فعن ابن عباس أن رجالا من المسلمين كانوا يواصلون اليهود لما بينهم من قرابة وصداقة وحلف، وعن مجاهد أنها نزلت في مؤمنين كانوا يصافون المنافقين.",
+   "src": [
+    "B1",
+    "B2"
+   ]
+  },
+  "action": {
+   "en": "Guard with care something that was told to you in confidence.",
+   "ar": "احفظ بعناية سرا ائتمنك عليه أحد.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 5,
+    "en": "close confidants, who know one's private affairs",
+    "ar": "بطانة: خاصة الرجل المطلعون على أسراره",
+    "src": [
+     "B2",
+     "K3"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "harm and ruin",
+    "ar": "خبالا: ضررا وفسادا",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 13,
+    "en": "you suffered hardship",
+    "ar": "عنتم: أصابتكم المشقة",
+    "src": [
+     "M1",
+     "K2"
+    ]
+   }
+  ]
+ },
+ "119": {
+  "theme": {
+   "en": "The believers love those they were told not to take as confidants, but are not loved back. Believers accept all the scriptures; those people claim faith falsely, and when by themselves bite their fingertips in rage. Say, Prophet: die in your rage. Allah knows what hearts hold.",
+   "ar": "يحب المؤمنون هؤلاء الذين نهاهم الله عن اتخاذهم أصفياء، ولا يجدون منهم حبا. والمؤمنون يصدقون بالكتب كلها، أما هؤلاء فيدعون الإيمان نفاقا، فإذا انفردوا عضوا أطراف أصابعهم غيظا. فقل لهم أيها النبي: موتوا بغيظكم. والله يعلم ما في القلوب.",
+   "src": [
+    "M1",
+    "M2",
+    "N2",
+    "N3",
+    "T3"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi says that biting the fingertips is an expression for intense rage, used even where no actual biting takes place.",
+   "ar": "يقول البغوي إن عض الأنامل تعبير عن شدة الغيظ، وإن لم يكن هناك عض في الواقع.",
+   "src": [
+    "B2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 16,
+    "en": "the fingertips",
+    "ar": "الأنامل: أطراف الأصابع",
+    "src": [
+     "B2",
+     "K3"
+    ]
+   },
+   {
+    "w": 18,
+    "en": "intense anger, rage",
+    "ar": "الغيظ: الغضب الشديد",
+    "src": [
+     "N2",
+     "N3"
+    ]
+   }
+  ]
+ },
+ "120": {
+  "theme": {
+   "en": "When good comes to the believers, such as victory or plenty, it saddens these enemies, and when misfortune strikes, they rejoice. If the believers are patient and mindful of Allah, their enemies' scheming will not harm them at all. Allah encompasses all that these enemies do.",
+   "ar": "إذا نال المؤمنين خير من نصر أو سعة، أحزن ذلك هؤلاء الأعداء، وإذا نزلت بهم مصيبة فرحوا. فإن صبر المؤمنون واتقوا الله، لم يضرهم مكر أعدائهم أبدا، والله محيط بكل ما يعمله هؤلاء الأعداء.",
+   "src": [
+    "M1",
+    "S2"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir says that Allah shows the believers here the way to be safe from the harm of evil people: patience, mindfulness of Allah, and reliance on Him, for He encompasses their enemies.",
+   "ar": "يقول ابن كثير إن الله يرشد المؤمنين هنا إلى ما يسلمون به من شر الأشرار، وهو الصبر والتقوى والتوكل عليه، فهو محيط بأعدائهم.",
+   "src": [
+    "K2"
+   ]
+  },
+  "prayer": {
+   "en": "As you recite this, ask Allah to give you patience and mindfulness of Him together.",
+   "ar": "حين تقرأ هذه الآية، اسأل الله أن يجمع لك بين الصبر والتقوى.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "it saddens them",
+    "ar": "تسؤهم: تحزنهم",
+    "src": [
+     "B1",
+     "M1"
+    ]
+   },
+   {
+    "w": 14,
+    "en": "their scheming",
+    "ar": "كيدهم: مكرهم",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "121": {
+  "theme": {
+   "en": "Remember, Prophet, when you left Madinah early in the day to fight the idolaters at Uhud. You placed the believers in their positions for battle and showed each one his place. Allah hears what you all say and knows what you all do.",
+   "ar": "اذكر أيها النبي حين خرجت من المدينة أول النهار لقتال المشركين في أحد، فأخذت توزع المؤمنين على مواقعهم في القتال، وبينت لكل واحد مكانه. والله يسمع أقوالكم ويعلم أفعالكم.",
+   "src": [
+    "M1",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "Most commentators say that this was the day of Uhud, and al-Baghawi gives the reason: what follows, until near the end of the surah, is about that battle. Muqatil said the day of the Confederates, and Badr is reported from al-Hasan.",
+   "ar": "أكثر المفسرين على أن هذا يوم أحد، ويذكر البغوي السبب: أن ما بعده إلى قرب نهاية السورة يتحدث عن تلك الغزوة. وقال مقاتل إنه يوم الأحزاب، ونقل عن الحسن أنه يوم بدر.",
+   "src": [
+    "B1",
+    "K2"
+   ]
+  },
+  "reflection": {
+   "en": "When has knowing exactly what your part was helped you work well with others?",
+   "ar": "متى ساعدتك معرفة دورك بالضبط على العمل الجيد مع الآخرين؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "you set out early in the day",
+    "ar": "غدوت: خرجت أول النهار",
+    "src": [
+     "M1",
+     "E1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "you assign to each a place",
+    "ar": "تبوئ: تنزل كل واحد في مكانه",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "positions, posts",
+    "ar": "مقاعد: مواقع",
+    "src": [
+     "M1",
+     "E1"
+    ]
+   }
+  ]
+ },
+ "122": {
+  "theme": {
+   "en": "Two groups of the believers, Banu Salimah and Banu Harithah, weakened on the way to Uhud and were about to turn back when the hypocrites did. But Allah was their helper: He kept them firm and they did not leave. On Allah alone let the believers rely.",
+   "ar": "ضعفت طائفتان من المؤمنين، هما بنو سلمة وبنو حارثة، في الطريق إلى أحد، وأوشكتا على الرجوع حين رجع المنافقون. لكن الله كان ناصرهما، فثبتهما ولم تنصرفا. فليعتمد المؤمنون على الله وحده.",
+   "src": [
+    "M1",
+    "B2",
+    "B3"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains that reliance on Allah means depending on Him to gain what benefits and to keep away what harms, and that a person's reliance is in keeping with his faith.",
+   "ar": "يوضح السعدي أن التوكل هو اعتماد العبد على ربه في نيل ما ينفعه ودفع ما يضره، وأن توكل العبد يكون بحسب إيمانه.",
+   "src": [
+    "S2"
+   ]
+  },
+  "action": {
+   "en": "When something good feels bigger than your courage, rely on Allah and take its first step.",
+   "ar": "إذا بدا لك عمل صالح أكبر من شجاعتك، فتوكل على الله وابدأ بأول خطوة فيه.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 5,
+    "en": "the two lose courage and weaken",
+    "ar": "تفشلا: تجبنا وتضعفا",
+    "src": [
+     "B1",
+     "M1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "the helper and protector of them both",
+    "ar": "وليهما: ناصرهما وحافظهما",
+    "src": [
+     "B3"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "so let them rely, depend",
+    "ar": "فليتوكل: فليعتمد",
+    "src": [
+     "M1",
+     "S2"
+    ]
+   }
+  ]
+ },
+ "123": {
+  "theme": {
+   "en": "Allah gave you victory over the idolaters at Badr when you were weak, with few people and little equipment. So be mindful of Allah, that you may thank Him for His favours to you.",
+   "ar": "نصركم الله على المشركين في بدر وأنتم ضعفاء، قليل عددكم وعتادكم. فاتقوه لعلكم تشكرون نعمه عليكم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di notes the place of this reminder. While speaking of what befell them at Uhud, Allah reminds them of His help at Badr, so that they would be thankful and so that the one would lighten the other.",
+   "ar": "يلفت السعدي إلى موضع هذا التذكير: ففي أثناء الحديث عن مصيبتهم في أحد يذكرهم الله بنصره لهم في بدر، ليشكروا ربهم، وليخفف هذا هذا.",
+   "src": [
+    "S1"
+   ]
+  },
+  "action": {
+   "en": "Recall a time when Allah helped you though you had little in hand, and thank Him for it.",
+   "ar": "تذكر وقتا أعانك الله فيه وما بيدك إلا القليل، واشكره عليه.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "at Badr, a place between Makkah and Madinah",
+    "ar": "ببدر: موضع بين مكة والمدينة",
+    "src": [
+     "B1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "weak; here, few in number",
+    "ar": "أذلة: ضعفاء، والمراد هنا قلة العدد",
+    "src": [
+     "M1",
+     "B2"
+    ]
+   }
+  ]
+ },
+ "124": {
+  "theme": {
+   "en": "Remember, Prophet, when you strengthened the believers by asking: is it not enough for you that your Lord supports you with 3000 angels sent down? Al-Mukhtasar says this was at Badr, after they heard that help was coming to the idolaters.",
+   "ar": "اذكر أيها النبي حين كنت تثبت المؤمنين بقولك لهم: ألا تكفيكم معونة ربكم بأن ينزل 3000 من الملائكة عونا لكم؟ وفي المختصر أن ذلك كان في بدر، بعدما سمعوا بمدد يأتي للمشركين.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Commentators differ on whether this promise was made at Badr or at Uhud. That it was at Badr is reported from al-Hasan al-Basri, al-Sha'bi and others, and it is what al-Tabari chose.",
+   "ar": "اختلف المفسرون: هل كان هذا الوعد في بدر أم في أحد؟ والقول بأنه في بدر مروي عن الحسن البصري والشعبي وغيرهما، وهو اختيار الطبري.",
+   "src": [
+    "K2",
+    "K3",
+    "K4",
+    "T1"
+   ]
+  },
+  "action": {
+   "en": "Offer a calm, encouraging word to someone who is facing something difficult.",
+   "ar": "قل كلمة هادئة مشجعة لشخص يواجه أمرا صعبا.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 6,
+    "en": "He supports you, sends you help",
+    "ar": "يمدكم: يعينكم",
+    "src": [
+     "M1",
+     "E1"
+    ]
+   },
+   {
+    "w": 12,
+    "en": "sent down from the sky",
+    "ar": "منزلين: ينزلهم الله من السماء",
+    "src": [
+     "N1",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "125": {
+  "theme": {
+   "en": "Yes, that help is enough. And there is more good news: if the believers are patient and mindful of Allah, and the enemy comes rushing at them at once, their Lord will support them with 5000 angels who bear clear marks.",
+   "ar": "نعم، يكفيهم ذلك المدد. ولهم بشارة أخرى: إن صبر المؤمنون واتقوا الله، وجاءهم العدو مسرعا في الحال، فإن ربهم يعينهم بـ 5000 من الملائكة عليهم علامات واضحة.",
+   "src": [
+    "M1",
+    "M2",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "The commentators differ about this promise. One explanation is that the believers were patient at Badr and Allah sent them the 5000. Others say that the promise was at Uhud, and that the 5000 were not sent.",
+   "ar": "اختلف المفسرون في هذا الوعد. فمما قيل إن المؤمنين صبروا في بدر فأمدهم الله بالـ 5000. وقال آخرون إن الوعد كان في أحد، وإن الإمداد بالـ 5000 لم يحصل.",
+   "src": [
+    "B1",
+    "K9"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 6,
+    "en": "their very moment, at once; also said: their anger",
+    "ar": "فورهم: ساعتهم من غير تأخير، وقيل: غضبهم",
+    "src": [
+     "M2",
+     "K4"
+    ]
+   },
+   {
+    "w": 14,
+    "en": "bearing a mark",
+    "ar": "مسومين: عليهم علامة",
+    "src": [
+     "M2",
+     "K7"
+    ]
+   }
+  ]
+ },
+ "126": {
+  "theme": {
+   "en": "Allah made this support of angels only good news for the believers, so that their hearts would be at rest. Victory comes from Allah alone, the Almighty whom none can overcome, the Wise in what He decrees and legislates.",
+   "ar": "لم يجعل الله هذا الإمداد بالملائكة إلا خبرا سارا للمؤمنين، تسكن به قلوبهم. فالنصر من الله وحده، العزيز الذي لا يغالبه أحد، الحكيم في قدره وشرعه.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di draws from this that a servant of Allah does not depend on means, but on Allah. Having the means at hand brings the heart calm and firmness in what is good.",
+   "ar": "يستفيد السعدي من هذا أن العبد لا يعتمد على الأسباب، بل يعتمد على الله، وأن توفر الأسباب فيه طمأنينة للقلب وثبات على الخير.",
+   "src": [
+    "S2"
+   ]
+  },
+  "reflection": {
+   "en": "How do you prepare carefully for something while keeping your heart's trust in Allah?",
+   "ar": "كيف تستعد لأمر ما بعناية ويبقى قلبك معتمدا على الله؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "good news",
+    "ar": "بشرى: خبر سار",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "and so that they become calm",
+    "ar": "ولتطمئن: ولتسكن",
+    "src": [
+     "B1",
+     "T3"
+    ]
+   }
+  ]
+ },
+ "127": {
+  "theme": {
+   "en": "Al-Mukhtasar explains that by the victory at Badr Allah willed to destroy a part of the disbelievers through killing, and to disgrace others and enrage them through defeat, so that they would go back in failure and humiliation.",
+   "ar": "في المختصر أن الله أراد بنصر بدر أن يهلك فريقا من الكفار بالقتل، وأن يخزي فريقا آخر ويغيظهم بالهزيمة، فيعودوا بالفشل والذل.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di says that Allah's help to the believers takes one of two forms: either a part of the disbelievers is cut off, or they go back in their rage having gained nothing, as happened on the day of the Trench.",
+   "ar": "يذكر السعدي أن نصر الله للمؤمنين لا يخرج عن أمرين: أن يقطع طرفا من الكفار، أو أن يرجعوا بغيظهم لم ينالوا خيرا، كما حدث يوم الخندق.",
+   "src": [
+    "S1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "a part, a group",
+    "ar": "طرفا: طائفة",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "here, He disgraces them",
+    "ar": "يكبتهم: هنا يخزيهم",
+    "src": [
+     "M1",
+     "K2"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "disappointed, without what they had hoped for",
+    "ar": "خائبين: لم يحصلوا على ما أملوا",
+    "src": [
+     "K3"
+    ]
+   }
+  ]
+ },
+ "128": {
+  "theme": {
+   "en": "The affairs of people are not in the Messenger's hands, peace be upon him, but are wholly Allah's alone. Of those who fought him, Allah may open the hearts of some to Islam and accept their repentance; whoever stays in disbelief He will punish for his wrongdoing.",
+   "ar": "أمر العباد ليس بيد الرسول صلى الله عليه وسلم، بل هو كله لله وحده. فمن الذين قاتلوه من قد يشرح الله صدره للإسلام ويتوب عليه، ومن بقي على كفره عذبه الله بسبب ظلمه.",
+   "src": [
+    "N1",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "Different occasions are reported: that the Prophet prayed against leaders of the idolaters after Uhud, or against a group from some tribes after the killing of 70 reciters sent to Bi'r Ma'unah to teach. Al-Sa'di, who links the verse to Uhud, notes that Allah guided most of those people and they accepted Islam.",
+   "ar": "رويت في سبب النزول أكثر من رواية: أن النبي دعا على رؤساء من المشركين بعد أحد، أو دعا على جماعة من بعض القبائل بعد مقتل 70 من القراء أرسلهم إلى بئر معونة للتعليم. والسعدي، وهو يربط الآية بأحد، يذكر أن أكثر أولئك هداهم الله فأسلموا.",
+   "src": [
+    "M1",
+    "B1",
+    "B2",
+    "S1",
+    "S2"
+   ]
+  },
+  "reflection": {
+   "en": "How do you see people differently when you remember that Allah may open any heart to faith?",
+   "ar": "كيف تتغير نظرتك إلى الناس حين تتذكر أن الله قد يشرح أي صدر للإيمان؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 6,
+    "en": "He grants repentance",
+    "ar": "يتوب: يوفق إلى التوبة",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "129": {
+  "theme": {
+   "en": "All that is in the heavens and the earth belongs to Allah; He creates it and directs it. He forgives whom He wills by His mercy and punishes whom He wills by His justice. He is Forgiving and Merciful to those who repent.",
+   "ar": "كل ما في السماوات والأرض لله، هو خالقه ومدبره. يغفر لمن أراد من عباده برحمته، ويعذب من أراد بعدله، وهو غفور رحيم بمن تاب.",
+   "src": [
+    "M1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di says that perfect forgiveness and mercy belong to Allah always: He forgives those who repent, and shows mercy to those who take up the means that lead to mercy.",
+   "ar": "يبين السعدي أن كمال المغفرة والرحمة صفة لازمة لله، فهو يغفر للتائبين، ويرحم من أخذ بالأسباب الموصلة إلى الرحمة.",
+   "src": [
+    "S1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 7,
+    "en": "He forgives, covers sins and pardons them",
+    "ar": "يغفر: يستر الذنوب ويعفو عنها",
+    "src": [
+     "T1"
+    ]
+   }
+  ]
+ },
+ "130": {
+  "theme": {
+   "en": "Believers, stay away from riba in all its kinds. Take no increase over what you lent, even a small one; how much worse when it multiplies each time the debt falls due? Be mindful of Allah, so that you may succeed in this world and the next.",
+   "ar": "يا أيها المؤمنون، اجتنبوا الربا بجميع أنواعه، ولا تأخذوا أي زيادة على ما أقرضتم ولو كانت قليلة، فكيف إذا تضاعفت كلما حل موعد السداد؟ واتقوا الله لتفوزوا في الدنيا والآخرة.",
+   "src": [
+    "N1",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "'Doubled and multiplied' describes what people did before Islam: when a debt fell due, the debtor paid, or was given more time for a larger sum, year after year, so a little might grow into much. It does not permit a smaller increase, for al-Muyassar says none may be taken, however small.",
+   "ar": "وصف الربا بالمضاعفة يصور ما كان يفعله الناس قبل الإسلام: إذا حل الدين قضاه المدين، أو زيد له في المدة مقابل زيادة في المبلغ، وهكذا كل عام، فربما صار القليل كثيرا. وليس فيه إذن بزيادة أقل، ففي التفسير الميسر النهي عن أي زيادة وإن قلت.",
+   "src": [
+    "K2",
+    "N1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 5,
+    "en": "riba, here an increase taken over the amount lent",
+    "ar": "الربا: هنا الزيادة على أصل القرض",
+    "src": [
+     "N1",
+     "M1"
+    ]
+   },
+   {
+    "w": 11,
+    "en": "you succeed and gain the good you seek",
+    "ar": "تفلحون: تفوزون وتنالون ما تطلبون من الخير",
+    "src": [
+     "M1",
+     "N2"
+    ]
+   }
+  ]
+ },
+ "131": {
+  "theme": {
+   "en": "Shield yourselves from the Fire that Allah has prepared for those who disbelieve in Him, by doing righteous deeds and leaving what He has forbidden.",
+   "ar": "احموا أنفسكم من النار التي هيأها الله لمن كفر به، وذلك بعمل الصالحات وترك المحرمات.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Tabari links this to the verse before it. The believers are not to take riba after Allah has forbidden it to them, so that they do not enter the Fire He prepared for those who disbelieve in Him.",
+   "ar": "يربط الطبري هذه الآية بما قبلها: فعلى المؤمنين ألا يأكلوا الربا بعد أن نهاهم الله عنه، حتى لا يدخلوا النار التي أعدها لمن كفر به.",
+   "src": [
+    "T1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "and shield yourselves from, guard against",
+    "ar": "واتقوا: واجعلوا لأنفسكم وقاية",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "it was prepared",
+    "ar": "أعدت: هيئت",
+    "src": [
+     "N1",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "132": {
+  "theme": {
+   "en": "Obey Allah and His Messenger, by doing what you are commanded and keeping away from what you are forbidden, so that you may receive mercy in this world and the Hereafter.",
+   "ar": "أطيعوا الله ورسوله، بفعل ما تؤمرون به والابتعاد عما تنهون عنه، لعلكم تنالون الرحمة في الدنيا والآخرة.",
+   "src": [
+    "M1",
+    "E1"
+   ]
+  },
+  "similar": {
+   "en": "Al-Sa'di says that obeying Allah and His Messenger is one of the causes of receiving mercy, and he links this to Allah's words about His mercy: {{ayah:7:156:17-25}}",
+   "ar": "يقول السعدي إن طاعة الله ورسوله من أسباب حصول الرحمة، ويربط ذلك بقول الله عن رحمته: {{ayah:7:156:17-25}}",
+   "src": [
+    "S2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "you are shown mercy and not punished",
+    "ar": "ترحمون: تنالون الرحمة فلا تعذبون",
+    "src": [
+     "T3",
+     "N1"
+    ]
+   }
+  ]
+ }
+}

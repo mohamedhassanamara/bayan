@@ -1,0 +1,655 @@
+{
+ "1": {
+  "theme": {
+   "en": "The surah opens with separate letters, like those that open Surah al-Baqarah. One explanation, given by al-Mukhtasar, is that they point to the inability of the Arabs to bring anything like this Quran, although it is made of letters like those from which they form their own speech.",
+   "ar": "تبدأ السورة بحروف مقطعة كالتي افتتحت بها سورة البقرة. ومما قيل فيها، وهو ما يذكره المختصر، أنها تشير إلى عجز العرب عن الإتيان بمثل هذا القرآن، مع أنه مؤلف من حروف كالتي يركبون منها كلامهم.",
+   "src": [
+    "M1",
+    "E1",
+    "E2",
+    "K4"
+   ]
+  },
+  "note": {
+   "en": "Al-Kalbi, al-Rabi' ibn Anas and others said that these verses were revealed about the delegation of Najran, 60 riders who came to the Prophet, peace be upon him.",
+   "ar": "قال الكلبي والربيع بن أنس وغيرهما إن هذه الآيات نزلت في وفد نجران، وكانوا 60 راكبا قدموا على النبي صلى الله عليه وسلم.",
+   "src": [
+    "B3"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "Alif, Lam, Mim: separate letters; al-Sa'di says only Allah knows their meaning",
+    "ar": "ألف لام ميم: حروف مقطعة، ويقول السعدي إن معناها لا يعلمه إلا الله",
+    "src": [
+     "M1",
+     "S2"
+    ]
+   }
+  ]
+ },
+ "2": {
+  "theme": {
+   "en": "Allah alone is truly worthy of worship. His life is perfect, with no death and no deficiency in it. He exists by Himself and needs none of His creation, while all creatures exist through Him and always need Him.",
+   "ar": "الله وحده هو المستحق للعبادة. حياته كاملة لا يلحقها موت ولا نقص. وهو قائم بنفسه، غني عن خلقه كلهم، وبه تقوم المخلوقات كلها، فهي محتاجة إليه دائما.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir explains that nothing can stand without Allah's command, and recalls: {{ayah:30:25:0-6}}.",
+   "ar": "يوضح ابن كثير أنه لا قوام للموجودات بدون أمر الله، ويستشهد بقوله تعالى: {{ayah:30:25:0-6}}.",
+   "src": [
+    "K3"
+   ]
+  },
+  "prayer": {
+   "en": "In your prostration, bring one of your needs to the One whom all creation needs.",
+   "ar": "ارفع في سجودك حاجة من حاجاتك إلى من تحتاج إليه المخلوقات كلها.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 5,
+    "en": "the Ever-Living",
+    "ar": "الحي: ذو الحياة الكاملة التي لا موت فيها",
+    "src": [
+     "M1",
+     "E2"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "the One who exists by Himself and sustains all others",
+    "ar": "القيوم: القائم بنفسه المقيم لغيره",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "3": {
+  "theme": {
+   "en": "Allah sent the Quran down to the Prophet with the truth, in agreement with the divine books before it. Before the Quran, He sent down the Torah to Musa and the Gospel to Isa.",
+   "ar": "أنزل الله القرآن على نبيه بالحق، موافقا لما سبقه من الكتب الإلهية. وأنزل من قبله التوراة على موسى والإنجيل على عيسى عليهما السلام.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "The verse uses one verb for the Quran and another for the Torah and the Gospel. Al-Baghawi explains that the Quran came down in parts, while each of those two came down all at once.",
+   "ar": "عبرت الآية بلفظ \"نزل\" في القرآن وبلفظ \"أنزل\" في التوراة والإنجيل. ويوضح البغوي أن القرآن نزل مفرقا، أما التوراة والإنجيل فنزل كل منهما جملة واحدة.",
+   "src": [
+    "B1"
+   ]
+  },
+  "action": {
+   "en": "Tell a child about the three books named in this verse, and which prophet received each one.",
+   "ar": "حدث طفلا عن الكتب الثلاثة المذكورة في الآية، وعن النبي الذي أنزل عليه كل منها.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "with the truth",
+    "ar": "بالحق: بالصدق",
+    "src": [
+     "B1",
+     "T2"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "confirming, bearing witness to the truth of",
+    "ar": "مصدقا: شاهدا بالصدق وموافقا",
+    "src": [
+     "S1",
+     "T2"
+    ]
+   }
+  ]
+ },
+ "4": {
+  "theme": {
+   "en": "These divine books guide people to what is good for their religion and worldly life. Allah also sent down what separates truth from falsehood. Those who disbelieve in His verses will have a severe punishment. He is Mighty and takes vengeance on those who deny His messengers.",
+   "ar": "في هذه الكتب الإلهية هداية للناس إلى صلاح دينهم ودنياهم. وأنزل الله أيضا ما يفرق بين الحق والباطل. وللكافرين بآياته عذاب شديد. وهو عزيز ينتقم ممن كذب رسله.",
+   "src": [
+    "M1",
+    "M2",
+    "M3"
+   ]
+  },
+  "note": {
+   "en": "What is meant by the Furqan here? Qatadah and al-Rabi' ibn Anas said it is the Quran. Al-Tabari explains it as the separation of truth from falsehood in what the groups differed over about Isa and other matters.",
+   "ar": "ما المراد بالفرقان هنا؟ قال قتادة والربيع بن أنس إنه القرآن. وفسره الطبري بالفصل بين الحق والباطل فيما اختلفت فيه الأحزاب من أمر عيسى وغيره.",
+   "src": [
+    "K4",
+    "T6"
+   ]
+  },
+  "reflection": {
+   "en": "On which question has the Quran helped you tell what is true from what is false?",
+   "ar": "في أي مسألة أعانك القرآن على التمييز بين الحق والباطل؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 5,
+    "en": "what separates truth from falsehood",
+    "ar": "الفرقان: الفارق بين الحق والباطل",
+    "src": [
+     "M1",
+     "K2"
+    ]
+   },
+   {
+    "w": 15,
+    "en": "Mighty, never overcome",
+    "ar": "عزيز: غالب لا يغلبه شيء",
+    "src": [
+     "M3",
+     "N3"
+    ]
+   },
+   {
+    "w": 17,
+    "en": "vengeance, punishment for wrong",
+    "ar": "انتقام: معاقبة على الذنب",
+    "src": [
+     "K6",
+     "M3"
+    ]
+   }
+  ]
+ },
+ "5": {
+  "theme": {
+   "en": "Nothing on earth or in heaven is hidden from Allah, whether little or much. His knowledge takes in all things, their outside and their inside.",
+   "ar": "لا يغيب عن الله شيء في السماء ولا في الأرض، قل أو كثر. فعلمه محيط بالأشياء كلها، ظاهرها وباطنها.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di adds that this includes even what is in the wombs of expectant mothers.",
+   "ar": "يضيف السعدي أن هذا يشمل حتى ما في بطون الحوامل.",
+   "src": [
+    "S1"
+   ]
+  },
+  "action": {
+   "en": "Talk to Allah in your own words about something you find hard to explain to people.",
+   "ar": "حدث الله بكلماتك عن أمر يصعب عليك أن تشرحه للناس.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "is hidden",
+    "ar": "يخفى: يغيب ويستتر",
+    "src": [
+     "N1",
+     "T1"
+    ]
+   }
+  ]
+ },
+ "6": {
+  "theme": {
+   "en": "Allah alone creates you in the wombs of your mothers in different forms, as He wills, male or female. None but Him is truly worthy of worship. He is Mighty and cannot be overcome, and Wise in His creation, planning and law.",
+   "ar": "الله وحده يخلقكم في بطون أمهاتكم على صور مختلفة كما يريد، ذكورا أو إناثا. فلا معبود بحق سواه، وهو العزيز الذي لا يغلبه أحد، الحكيم في خلقه وتدبيره وشرعه.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi says this answers the Christian delegation of Najran, who called Isa a child of Allah. Ibn Kathir explains that Isa was shaped in the womb like other people, so he is a created servant.",
+   "ar": "يذكر البغوي أن هذا رد على وفد نجران من النصارى الذين قالوا إن عيسى ولد الله. ويوضح ابن كثير أن عيسى صور في الرحم كسائر البشر، فهو عبد مخلوق.",
+   "src": [
+    "B1",
+    "K2"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir recalls what another verse says about the stages of creation: {{ayah:39:6:14-24}}.",
+   "ar": "يستشهد ابن كثير بما جاء في آية أخرى عن أطوار الخلق: {{ayah:39:6:14-24}}.",
+   "src": [
+    "K3"
+   ]
+  },
+  "reflection": {
+   "en": "What do you feel when you think that it was Allah who gave you your form?",
+   "ar": "بماذا تشعر حين تتأمل أن الله هو الذي صورك؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "He shapes you, gives you form",
+    "ar": "يصوركم: يجعل لكم صوركم وأشكالكم",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "the wombs",
+    "ar": "الأرحام: مواضع الأجنة في بطون الأمهات",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "7": {
+  "theme": {
+   "en": "The Quran has clear verses, its foundation, and others that may carry several meanings. Those whose hearts lean away from the truth follow only the others, to spread doubt and mislead people. Those firm in knowledge believe in it all, because it is from their Lord.",
+   "ar": "في القرآن آيات واضحة هي أصله، وأخرى تحتمل أكثر من معنى. فأصحاب القلوب المائلة عن الحق يتبعون الأخرى وحدها لإثارة الشبهات وإضلال الناس. أما المتمكنون في العلم فيؤمنون به كله لأنه من عند ربهم.",
+   "src": [
+    "M1",
+    "M3",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Mukhtasar and al-Muyassar explain that only Allah knows the true meaning of these less clear verses. Those firm in knowledge say that they believe in the whole Quran, and they understand the less clear verses in the light of the clear ones.",
+   "ar": "يوضح المختصر والتفسير الميسر أن حقيقة معاني هذه الآيات المتشابهة لا يعلمها إلا الله. أما المتمكنون في العلم فيقولون إنهم آمنوا بالقرآن كله، ويفهمون المتشابه في ضوء المحكم.",
+   "src": [
+    "M2",
+    "M3",
+    "N2",
+    "N3"
+   ]
+  },
+  "action": {
+   "en": "When a verse is unclear to you, write your question down and take it to someone with knowledge.",
+   "ar": "إذا أشكل عليك معنى آية، فاكتب سؤالك واعرضه على أحد أهل العلم.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 7,
+    "en": "clear, precise in meaning",
+    "ar": "محكمات: واضحات الدلالة لا التباس فيها",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   },
+   {
+    "w": 12,
+    "en": "less clear, open to more than one meaning",
+    "ar": "متشابهات: تحتمل أكثر من معنى",
+    "src": [
+     "M1",
+     "K2"
+    ]
+   },
+   {
+    "w": 17,
+    "en": "a leaning away from the truth",
+    "ar": "زيغ: ميل عن الحق وانحراف",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 31,
+    "en": "and those firmly grounded",
+    "ar": "والراسخون: والمتمكنون الثابتون",
+    "src": [
+     "M3",
+     "N3"
+    ]
+   }
+  ]
+ },
+ "8": {
+  "theme": {
+   "en": "Those firm in knowledge ask their Lord not to let their hearts turn from the truth after He guided them to it. They ask Him for mercy from Himself, for He is the One who gives abundantly.",
+   "ar": "يدعو أهل العلم الراسخون ربهم ألا يميل قلوبهم عن الحق بعد أن هداهم إليه، ويسألونه رحمة من عنده، فهو كثير العطاء.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir explains the mercy they ask for: through it Allah makes their hearts firm, brings them together, and increases them in faith and certainty.",
+   "ar": "يوضح ابن كثير الرحمة التي يسألونها: بها يثبت الله قلوبهم ويجمع شملهم ويزيدهم إيمانا ويقينا.",
+   "src": [
+    "K1"
+   ]
+  },
+  "similar": {
+   "en": "Al-Sa'di points out that other verses tell why some hearts turn away: it is because of what those people themselves did. He quotes: {{ayah:61:5:13-17}}.",
+   "ar": "ينبه السعدي إلى أن آيات أخرى تذكر سبب زيغ بعض القلوب، وهو ما كسبه أصحابها. ويستشهد بقوله تعالى: {{ayah:61:5:13-17}}.",
+   "src": [
+    "S3"
+   ]
+  },
+  "prayer": {
+   "en": "Learn this duaa by heart, and ask Allah with it for a heart that stays firm.",
+   "ar": "احفظ هذا الدعاء، واسأل الله به قلبا ثابتا على الحق.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "turn away, make lean",
+    "ar": "تزغ: تجعل الشيء يميل عن الحق",
+    "src": [
+     "M1",
+     "S2"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "and grant",
+    "ar": "وهب: وأعط وامنح",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 14,
+    "en": "the One who gives abundantly",
+    "ar": "الوهاب: كثير العطاء والفضل",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "9": {
+  "theme": {
+   "en": "Those firm in knowledge go on: our Lord, You will gather all people for their reckoning on a day that is certain to come, the Day of Resurrection. You do not break Your promise.",
+   "ar": "يتابع الراسخون في العلم دعاءهم: يا ربنا، إنك ستجمع الخلق كلهم للحساب في يوم آت لا محالة، هو يوم القيامة، وأنت لا تخلف وعدك.",
+   "src": [
+    "M1",
+    "N1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "Al-Tabari finds a request here that is left unspoken: forgive us and pardon us on that day, for You do not break Your promise to forgive those who believe in You, follow Your Messenger and do what You commanded.",
+   "ar": "يرى الطبري أن في الكلام طلبا لم يصرح به: فاغفر لنا يومئذ واعف عنا، فإنك لا تخلف وعدك بالمغفرة لمن آمن بك واتبع رسولك وعمل بما أمرته به.",
+   "src": [
+    "T2",
+    "T3"
+   ]
+  },
+  "reflection": {
+   "en": "What calm do you find in knowing that Allah never breaks His promise?",
+   "ar": "أي طمأنينة تجدها في أن الله لا يخلف وعده أبدا؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "the One who will gather",
+    "ar": "جامع: الذي يجمع ويحشر",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "doubt",
+    "ar": "ريب: شك",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 12,
+    "en": "the promise",
+    "ar": "الميعاد: الوعد",
+    "src": [
+     "N1",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "10": {
+  "theme": {
+   "en": "Neither wealth nor children will protect those who disbelieve in Allah and His messengers from His punishment, in this world or in the next. They are the fuel of the Fire on the Day of Resurrection.",
+   "ar": "الذين كفروا بالله ورسله لن تدفع عنهم أموالهم عذاب الله، ولن يدفعه عنهم أولادهم، في هذه الدنيا أو في الدار الآخرة. وهم حطب جهنم يوم القيامة.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir explains this with another verse about that day: {{ayah:40:52:0-9}}.",
+   "ar": "يفسر ابن كثير هذا بآية أخرى عن ذلك اليوم: {{ayah:40:52:0-9}}.",
+   "src": [
+    "K2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "avail, protect",
+    "ar": "تغني: تنفع وتدفع",
+    "src": [
+     "B2",
+     "M1"
+    ]
+   },
+   {
+    "w": 14,
+    "en": "fuel",
+    "ar": "وقود: حطب توقد به النار",
+    "src": [
+     "M1",
+     "K4"
+    ]
+   }
+  ]
+ },
+ "11": {
+  "theme": {
+   "en": "The case of these disbelievers is like that of the people of Pharaoh and the disbelievers before them. They denied Allah's signs, so He punished them for their sins, and their wealth and children did not help them. Allah is severe in punishment.",
+   "ar": "حال هؤلاء الكافرين كحال قوم فرعون والكافرين من قبلهم. فقد أنكروا آيات الله، فعذبهم بذنوبهم، ولم تنفعهم الأموال ولا الأولاد. وعقاب الله شديد.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "like the way, the habit",
+    "ar": "كدأب: كعادة وشأن",
+    "src": [
+     "K2",
+     "B1"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "so He seized them, punished them",
+    "ar": "فأخذهم: فعاقبهم",
+    "src": [
+     "M1",
+     "B2"
+    ]
+   },
+   {
+    "w": 13,
+    "en": "the punishment",
+    "ar": "العقاب: الجزاء بالعذاب",
+    "src": [
+     "M1",
+     "K7"
+    ]
+   }
+  ]
+ },
+ "12": {
+  "theme": {
+   "en": "Allah commands His Prophet to say to the disbelievers that they will be defeated in this world, and will be gathered to the fire of Hell. What an evil resting place it is.",
+   "ar": "أمر الله نبيه أن يقول للكافرين إنهم سيهزمون في الدنيا، وسيجمعون إلى نار جهنم، وما أسوأها من فراش.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Reports differ on who is addressed. Muqatil said the idolaters of Makkah, whose defeat came at Badr. Others said the Jews. In one report, the Prophet warned the Jews of Madinah after Badr to accept Islam before they met what Quraysh had met. They answered with defiance, and this verse came down.",
+   "ar": "اختلفت الروايات في المخاطبين هنا. قال مقاتل إنهم مشركو مكة، وقد كانت هزيمتهم يوم بدر. وقال آخرون إنهم اليهود. وفي إحدى الروايات أن النبي صلى الله عليه وسلم دعا يهود المدينة بعد بدر إلى الإسلام قبل أن يصيبهم ما أصاب قريشا، فردوا عليه بتحد، فنزلت هذه الآية.",
+   "src": [
+    "B2",
+    "B3",
+    "K1",
+    "K2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "you will be defeated",
+    "ar": "ستغلبون: ستهزمون",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "and you will be gathered",
+    "ar": "وتحشرون: وتجمعون",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "the resting place, the bed",
+    "ar": "المهاد: الفراش",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "13": {
+  "theme": {
+   "en": "There was a sign and a lesson in the two groups that met at Badr: the Prophet and his Companions, a little over 310, fighting in Allah's way, and the disbelievers of Makkah, nearly 1000. Allah supported the believers with His help. He supports whom He wills.",
+   "ar": "كان في الجماعتين اللتين التقتا يوم بدر دلالة وعبرة: النبي وأصحابه، وهم أكثر من 310 بقليل، يقاتلون في سبيل الله، وكفار مكة وهم قريب من 1000. فأيد الله المؤمنين بنصره، وهو يؤيد من يشاء.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "Who saw whom as twice their number? Al-Mukhtasar explains that the believers saw the disbelievers as double their own number. Al-Muyassar says that the disbelievers saw the believers as double, and that Allah made this a cause of the Muslims' victory.",
+   "ar": "من الذي رأى الآخر مثليه؟ يذكر المختصر أن المؤمنين رأوا الكافرين ضعفي عددهم. ويذكر التفسير الميسر أن الكافرين هم الذين رأوا المؤمنين مثليهم، وأن الله جعل ذلك سببا لنصر المسلمين.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 5,
+    "en": "two groups",
+    "ar": "فئتين: جماعتين",
+    "src": [
+     "M1",
+     "B3"
+    ]
+   },
+   {
+    "w": 19,
+    "en": "supports, strengthens",
+    "ar": "يؤيد: يقوي وينصر",
+    "src": [
+     "S1",
+     "M1"
+    ]
+   },
+   {
+    "w": 26,
+    "en": "truly a lesson",
+    "ar": "لعبرة: لعظة",
+    "src": [
+     "M1",
+     "N3"
+    ]
+   }
+  ]
+ },
+ "14": {
+  "theme": {
+   "en": "Love of desirable things has been made attractive to people as a test: women, children, heaped-up gold and silver, fine horses, livestock and farmland. These are enjoyments of this world that pass away. With Allah is the best return, Paradise.",
+   "ar": "زينت للناس محبة ما يشتهونه ابتلاء لهم: النساء والأولاد والأموال الكثيرة المجتمعة من الذهب والفضة والخيل الحسان والأنعام والزروع. وهذا كله متاع في الدنيا يزول، وعند الله أحسن مرجع، وهو الجنة.",
+   "src": [
+    "M1",
+    "N3"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir looks at the aim: love of children may be for boasting, or it may be for increasing those who worship Allah alone, and then it is praiseworthy.",
+   "ar": "ينظر ابن كثير إلى القصد: فحب الأولاد قد يكون للتفاخر، وقد يكون لتكثير من يعبدون الله وحده، فيكون محمودا.",
+   "src": [
+    "K1",
+    "K3"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "the desires, the things the self longs for",
+    "ar": "الشهوات: ما تميل إليه النفس وتشتهيه",
+    "src": [
+     "B1",
+     "T2"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "and great heaps of wealth",
+    "ar": "والقناطير: والأموال الكثيرة",
+    "src": [
+     "M1",
+     "B2"
+    ]
+   },
+   {
+    "w": 15,
+    "en": "and farmland, crops",
+    "ar": "والحرث: والأرض المزروعة",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 23,
+    "en": "the return",
+    "ar": "المآب: المرجع",
+    "src": [
+     "M1",
+     "N3"
+    ]
+   }
+  ]
+ }
+}

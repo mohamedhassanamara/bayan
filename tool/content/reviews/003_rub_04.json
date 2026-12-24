@@ -1,0 +1,512 @@
+{
+ "52.theme.4387e5a4f374d673": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "52.note.-10c9c4f5a3222c35": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "52.reflection.5e8b04fca408f4a5": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "52.vocab1.-16320b222ae7fc0f": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "52.vocab7.-256d9a83d67e4c5d": {
+  "verdict": "supported",
+  "id": "T9"
+ },
+ "52.vocab11.-2ee27e656212ca59": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "53.theme.-1b95d850ab1f4cf": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "53.note.059baa93acc79cae": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "53.prayer.-2dbaf0538ca48999": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "53.vocab6.-737bed6da2a6f8d7": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "53.vocab8.5a0eca1209288196": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "54.theme.205f6d18d1d5c43c": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "54.note.2169582dfea27c63": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "54.vocab0.78b27ce45c2877a8": {
+  "verdict": "partly",
+  "id": "B1",
+  "why": "The gloss gives scheming with deceit as the plain meaning of the word, although the same verb is used of Allah in this verse. B1 limits the deceit to created beings, and the card must say so. The Arabic also adds \"harm\" (الأذى), which the English lacks. EN: \"and they plotted; from created beings this is deceit and trickery\" AR: \"ومكروا: واحتالوا، والمكر من المخلوقين خديعة وحيلة\" SRC: B1"
+ },
+ "55.theme.-5194c1b9fac66dd1": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The languages differ on the disputed point. English says neutrally \"take him\", but the Arabic \"سيتوفاه\", unexplained, is ordinarily read as causing him to die, while both cited sentences say he was taken without death (M1) and without harm (N1). Use a neutral Arabic verb as in the English and leave the word itself to the note. EN: \"Allah told Isa that He would take him and raise him to Himself, and free him from those who disbelieved. He would place those who truly follow him above the disbelievers until the Day of Resurrection. Then all return to Him, and He judges what they differed over.\" AR: \"أخبر الله عيسى أنه سيأخذه ويرفعه إليه ويخلصه من الذين كفروا به. ويجعل من اتبعوه على الدين الحق فوق من كفروا به إلى يوم القيامة. ثم يرجع الجميع إليه، فيحكم بينهم فيما اختلفوا فيه.\""
+ },
+ "55.note.-4642f30b135ad3c3": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "55.reflection.-3087a779550aed0f": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "55.vocab8.49bf4e0a84d3bf10": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The basic meaning of the printed word (purifying; M1 \"منزهك من رجس\") is missing in both languages; only the explanation is given. EN: \"and purifying you, here by taking you away from the disbelievers\" AR: \"ومطهرك: ومنزهك، والمراد هنا إبعادك عن الكافرين\""
+ },
+ "55.vocab23.-1569769697e860e3": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "56.theme.-28e0a879fd9110c5": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "56.note.108d90f7475b3cbd": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "56.prayer.257d96b9a83f1313": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "56.vocab5.-19366f11d6c09816": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "56.vocab12.-7f8cd5c69896d0f2": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "57.theme.22b4600922733372": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "57.note.-15afa480022e24c3": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "57.reflection.4c49d100c37a9aaf": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "57.vocab5.4f4d978e2a1643e4": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "57.vocab6.2c8087632b0709fd": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "58.theme.24e46d8f58b219e4": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "58.note.-6e11a98a0eb1f47a": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "58.action.61acc022f7f6ec1b": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "58.vocab1.-40c2083c2142a821": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "58.vocab5.-7a9bbb24dacd6068": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "58.vocab6.-43657b4e7a3ff904": {
+  "verdict": "partly",
+  "id": "B1",
+  "why": "The languages differ: English has \"the wise\", the Arabic leaves it out, though B1 gives it (ذي الحكمة). EN: \"the wise, precise and free of falsehood\" AR: \"الحكيم: ذي الحكمة، المحكم الممنوع من الباطل\""
+ },
+ "59.theme.-215dd56fdc88a84e": {
+  "verdict": "partly",
+  "id": "N2",
+  "why": "The last sentence, that all agree Adam was a servant of Allah, stands in N2, which is not cited; M1 only says that they admit Adam was human. The wording is right, the citation must be added. EN: \"Allah created Isa without a father, just as He created Adam from dust, without father or mother: He said to him “Be”, and he was. So having no father does not make Isa a god. All agree that Adam was a servant of Allah.\" AR: \"خلق الله عيسى من غير أب، كما خلق آدم من تراب من غير أب ولا أم: قال له «كن» فكان. فليس كون عيسى بلا أب دليلا على أنه إله، والجميع متفقون على أن آدم عبد لله.\" SRC: M1,N1,N2"
+ },
+ "59.note.344683c0fd172987": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "59.similar.-30bcee3d34b68266": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "59.vocab1.-6738d5fc62a18a4a": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "60.theme.00b80ebf510245d0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "60.note.-7c6c7ae3c250b20d": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "60.prayer.7093c1c8a550ab81": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "60.vocab6.64e7b11540973dd4": {
+  "verdict": "supported",
+  "id": "T5"
+ },
+ "61.theme.-4a31dce44e638b4": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "61.note.4892cf5031e9db92": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "S1 says they knew they would perish if they took part, not only that they \"feared ruin\" / \"خافوا\", and it says they offered the jizya, which the account of the peace leaves out. EN: \"Al-Sa'di relates that the delegation consulted one another and declined, because they knew that he was truly a prophet and that they and their families would perish if they accepted. They made peace with him, offered the jizya and asked for a truce, and he agreed.\" AR: \"يذكر السعدي أن الوفد تشاوروا فاتفقوا على ألا يجيبوه، لأنهم عرفوا أنه نبي حقا، وأنهم سيهلكون هم وأهلوهم إن قبلوا. فصالحوه وبذلوا له الجزية وطلبوا منه المهادنة، فأجابهم.\""
+ },
+ "61.vocab1.6606f50953991002": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "61.vocab19.2191db2577c8e41b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "62.theme.-5f1542f99cdd18d6": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "62.note.2cff20d7c8c45e23": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "62.action.1ac35dc1dda3ddc1": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "62.vocab3.49cc3743c5ce4dee": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "62.vocab13.143b26852ba76051": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "63.theme.-40094886bff956a5": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "63.note.3d095468518e4888": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "63.action.5262fa0187ef3a06": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "63.vocab1.-75060890c378ff7": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "63.vocab5.-672ad7c3590fafc": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "64.theme.37d47155fe21a6a7": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "64.note.5ec81b330efb4a20": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "64.reflection.-30c7ae319786d675": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "64.similar.6742021e76fda2b0": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "64.vocab6.-5a131432ecb3ffa3": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "64.vocab21.-602dd552ccc510f5": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "65.theme.5e782f1e07d0e7bb": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "65.action.-7123c8ee4979effc": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "65.vocab3.-2de68240a55dae7f": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "65.vocab14.5cf502a9b488cf77": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "66.theme.-47d5cbc2d8330953": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "66.note.-1db92e3d44c9996d": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "66.action.-648706ade0a0207b": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "66.vocab2.3d1704fd60db0392": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "66.vocab6.-45f4c2f3bc0291d4": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "67.theme.-54288687b5991cc4": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "67.reflection.-5dbeb45ca2aca92b": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "67.similar.2ae65f8c187f7e84": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "67.vocab8.721f095a53c78082": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "67.vocab9.0ceca2f579883cca": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "68.theme.-7c3455c4239b2160": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "68.note.-32e32bde8bd7552a": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "68.prayer.-304ce6f80dc4b003": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "68.vocab1.04f4e0d299d6d8b3": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "68.vocab11.-6de8044c20c8be59": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "69.theme.-1fbf1a50e9867278": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "69.note.10bb24ec4ebdbc94": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "69.reflection.3a76e57200e9d79a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "69.vocab12.1dda6d8fbb5b8511": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "70.theme.248f910e71169424": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "70.note.21654c91998dfb61": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "70.vocab3.-7db83c9ab982cef2": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "70.vocab7.5162f0dffcf131e1": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "71.theme.-4f541f37df370216": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "71.note.1c77ae4ed49ab1ae": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "71.action.780504d6a13fc7a0": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "71.vocab3.-5f5bba25f9b4d623": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "71.vocab6.186a26fb1b2a66ef": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "72.theme.66b419151d603620": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "72.note.-16e0a03df2b26831": {
+  "verdict": "supported",
+  "id": "B4"
+ },
+ "72.vocab11.5027c3cb61459dfb": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "\"The first part\" is the sense of the word only in this phrase (the start of the day), but both glosses give it as the general meaning of the printed word. EN: \"here: the first part of\" AR: \"وجه: المراد هنا أول\""
+ },
+ "72.vocab16.-61a63bc0080a6651": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "73.theme.770ec3a80531c4be": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "A disputed reading is given as settled. That these words state their fear is the reading of M1 and S2, but B2 says the commentators differed and reports another (do not believe that anyone will be given the like), T12 also says they differed, and the card has no note on it. EN: \"Some Jews told one another to believe only followers of their religion. One view: they feared others might receive what they had, or argue against them before their Lord. The Prophet is to answer: guidance is Allah's, and bounty is in His hand, given to whom He wills.\" AR: \"تواصى جماعة من اليهود بألا يصدقوا إلا من تبع دينهم. ومن التفسيرات أنهم خشوا أن ينال غيرهم مثل ما نالوا، أو أن يحتج عليهم عند ربهم. وعلى النبي أن يجيبهم: الهدى من الله، والفضل بيده يعطيه من يشاء.\" SRC: M1,N3,B2"
+ },
+ "73.action.5bbdce386ab0b908": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "73.similar.499099c1db2080c7": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "73.vocab23.-26f78e5972b174c4": {
+  "verdict": "supported",
+  "id": "N3"
+ },
+ "73.vocab30.-4f52a9788b495cfc": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "74.theme.-2661b60439d95460": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "74.note.4ff8bb7214b86b35": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "74.prayer.-5ca9c1447c066a7a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "74.vocab0.-3277b0b716a9d987": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "74.vocab1.004238fbfcf52573": {
+  "verdict": "partly",
+  "id": "T2",
+  "why": "English gives \"His mercy\", the Arabic replaces it with \"إنعامه\" (His favouring), which is not in B1 or T2 and turns the mercy into something else. EN: \"with His mercy, here explained as prophethood, or also Islam and the Quran\" AR: \"برحمته: وفسرت الرحمة هنا بالنبوة، أو بها مع الإسلام والقرآن\""
+ },
+ "53.theme.-1cfff9a640143377": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "54.vocab0.-2e209fc8f45a7c6d": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "55.theme.35daf1cc2056fba0": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "M1 and N1 both limit who is placed above: those who follow Isa on the true religion, which includes believing in Muhammad. The card leaves this limit out, so a learner may take it as anyone who claims to follow Isa. The languages also differ: \"truly follow him\" speaks of sincerity, \"على الدين الحق\" of the true religion. EN: \"Allah told Isa that He would take him, raise him to Himself and free him from the disbelievers. Those following him in the true religion, including belief in Muhammad, stay above the disbelievers until the Day of Resurrection. Then all return to Him, and He judges their differences.\" AR: \"أخبر الله عيسى أنه سيأخذه ويرفعه إليه ويخلصه من الكافرين. ويبقى من اتبعوه على الدين الحق، ومنه الإيمان بمحمد، فوق الكافرين إلى يوم القيامة. ثم يرجع الجميع إليه، فيحكم بينهم فيما اختلفوا فيه.\""
+ },
+ "55.note.07eacf48bfcbad4b": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "55.vocab8.-79b82aa85f2fd74d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "58.vocab6.72089cad34a08adf": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "59.theme.7406a018b9fc5dc1": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "61.note.0cc1e84cea9d567c": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "64.note.1f455b192accacf6": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "65.theme.-228553a7a5cdc13d": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "66.action.43835318d097286c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "72.vocab11.5af5fc0f59d128ec": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "73.theme.-5255269e2845bf24": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "74.vocab1.-7183c18c95484da": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "55.theme.2db05c1d74f480f9": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "69.vocab0.-240da1d11a3c62cc": {
+  "verdict": "supported",
+  "id": "T1"
+ }
+}

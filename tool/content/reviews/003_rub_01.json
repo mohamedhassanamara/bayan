@@ -1,0 +1,325 @@
+{
+ "1.theme.-e8b37dfcc062b20": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The meaning or purpose of the separate letters is disputed in the packet (K4, K5: some leave their meaning to Allah alone; S2 says the same), yet the card states one explanation as settled, and it sits next to a gloss saying only Allah knows their meaning. Attribute it. EN: \"The surah opens with separate letters, like those that open Surah al-Baqarah. One explanation, given by al-Mukhtasar, is that they point to the inability of the Arabs to bring anything like this Quran, although it is made of letters like those from which they form their own speech.\" AR: \"تبدأ السورة بحروف مقطعة كالتي افتتحت بها سورة البقرة. ومما قيل فيها، وهو ما يذكره المختصر، أنها تشير إلى عجز العرب عن الإتيان بمثل هذا القرآن، مع أنه مؤلف من حروف كالتي يركبون منها كلامهم.\" SRC: M1,E1,E2,K4"
+ },
+ "1.note.15725e9e548ac2e6": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "1.vocab0.12606bc74b34a5ac": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "2.theme.4540fc9ff32e5a1c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "2.prayer.-524fc77be820ece8": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "2.similar.11b0c4d6e5c6ede6": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "2.vocab5.-15f47ed53d744027": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "2.vocab6.729f08ed5c72135d": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "3.theme.-29b9677e3d2a0017": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "3.note.18881102e27d1e21": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "3.action.-288c142763ece287": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "3.vocab3.584621dc9c7f6fd5": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "3.vocab4.-50fa6573e6df818a": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "4.theme.663775d0d0d9b37f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "4.note.-66f7b7e1e942c269": {
+  "verdict": "supported",
+  "id": "K4"
+ },
+ "4.reflection.565bdde3b0ddaec1": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "4.vocab5.5eaf8459759e64b3": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "4.vocab15.-47a734879b33edab": {
+  "verdict": "supported",
+  "id": "M3"
+ },
+ "4.vocab17.-748b5944e53a172d": {
+  "verdict": "supported",
+  "id": "M3"
+ },
+ "5.theme.278a241edb35d127": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "5.note.-44f24ac7ba79bc7b": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "5.action.-72c717334ec744fb": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "5.vocab3.20b8146081c3fb62": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "6.theme.244ecd4782a9bc91": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "6.note.2ce48e02c4c22276": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "6.reflection.082787f191ccfbd8": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "6.similar.62320a48d3de9f6d": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "6.vocab2.1cb96d6c4edb214e": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "6.vocab4.-761d59a364be3304": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "7.theme.6296d58b7ac784eb": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "7.note.77b2cd3f140a55e8": {
+  "verdict": "supported",
+  "id": "M3"
+ },
+ "7.action.516650d28358d065": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "7.vocab7.47184387bb1328ae": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "7.vocab12.-322d7f6960cb256": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "7.vocab17.-1d6ea77f1a46c988": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "7.vocab31.-20db7f4a58d8f21e": {
+  "verdict": "supported",
+  "id": "M3"
+ },
+ "8.theme.6525ed25aae2e6db": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "8.note.65e80351c3a955c5": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "8.prayer.1dca830802b1580d": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "8.similar.6edfa54a9747bbf9": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "8.vocab2.-54c43eba559305c1": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "8.vocab7.7d31503a97e85670": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "8.vocab14.345e2c2372ac3e4a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "9.theme.06616ee8817b0587": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "9.note.46037bbe58e06591": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "9.reflection.514b3e7786922880": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "9.vocab2.47ced2f34e17fd85": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "9.vocab6.744f2f65a75fec5f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "9.vocab12.-7c067baf0b30df19": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "10.theme.-5654135cfa591d88": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "10.similar.-785f019a99a36124": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "10.vocab4.-77a22eeafab53145": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "10.vocab14.3d857c6ba5a0f4f0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "11.theme.04e86b4bb2d0b2b0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "11.similar.4b916c93ab378a58": {
+  "verdict": "supported",
+  "id": "T9"
+ },
+ "11.vocab0.6bdd90ab0aaa3881": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "11.vocab8.5435db1fff56a65f": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "11.vocab13.2a3d50be0a19a8a3": {
+  "verdict": "supported",
+  "id": "K7"
+ },
+ "12.theme.-56783ed9aa090ea1": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "12.note.6dffcc467f524e76": {
+  "verdict": "partly",
+  "id": "B2",
+  "why": "Two problems. The Arabic \"الذين غلبوا يوم بدر\" can be read as those who won at Badr, the opposite of the English. And the report about the market is told without its point: the warning about what had struck Quraysh, their defiant answer, and that the verse was sent down about it (K1, K2); \"called them to Islam\" alone softens it and does not show why it bears on who is addressed. EN: \"Reports differ on who is addressed. Muqatil said the idolaters of Makkah, whose defeat came at Badr. Others said the Jews. In one report, the Prophet warned the Jews of Madinah after Badr to accept Islam before they met what Quraysh had met. They answered with defiance, and this verse came down.\" AR: \"اختلفت الروايات في المخاطبين هنا. قال مقاتل إنهم مشركو مكة، وقد كانت هزيمتهم يوم بدر. وقال آخرون إنهم اليهود. وفي إحدى الروايات أن النبي صلى الله عليه وسلم دعا يهود المدينة بعد بدر إلى الإسلام قبل أن يصيبهم ما أصاب قريشا، فردوا عليه بتحد، فنزلت هذه الآية.\" SRC: B2,B3,K1,K2"
+ },
+ "12.vocab3.-122884eab2df868d": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "12.vocab4.6e77b013cf522059": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "12.vocab8.2794115f1dc28d33": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "13.theme.0-f94165c5cb5e7a": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "13.note.-3f12ee9c8b2a6085": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "13.reflection.-28190822f1a6d0e3": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "13.vocab5.319998488ae116fe": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "13.vocab19.352a69fa7494e9eb": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "13.vocab26.23981f3512405def": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "14.theme.66468d4096e58001": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The Arabic opening \"حسنت للناس محبة ما يشتهونه\" reads two ways: \"was made attractive\" or \"became good for people\". The second would mislead and differs from the English. Only that word needs changing. EN: \"Love of desirable things has been made attractive to people as a test: women, children, heaped-up gold and silver, fine horses, livestock and farmland. These are enjoyments of this world that pass away. With Allah is the best return, Paradise.\" AR: \"زينت للناس محبة ما يشتهونه ابتلاء لهم: النساء والأولاد والأموال الكثيرة المجتمعة من الذهب والفضة والخيل الحسان والأنعام والزروع. وهذا كله متاع في الدنيا يزول، وعند الله أحسن مرجع، وهو الجنة.\""
+ },
+ "14.note.-635e6e69571b56cd": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "14.action.-7086e159172e9b79": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "14.vocab3.-59b3cf27fcc13ecb": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "14.vocab7.-115a7947211f7ca6": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "14.vocab15.-25d6c3cfeef5f219": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "14.vocab23.-e6a05a5f7e61201": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "1.theme.6609e7f9b7e2ef47": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "12.note.398b30cd551d19c0": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "14.theme.-2ebdac720b64997c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "14.note.-64afeebe2af80703": {
+  "verdict": "supported",
+  "id": "K3"
+ }
+}

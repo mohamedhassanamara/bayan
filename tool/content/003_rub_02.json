@@ -1,0 +1,837 @@
+{
+ "15": {
+  "theme": {
+   "en": "There is something better than those desires. Those who are mindful of Allah, obeying Him and leaving disobedience, will have gardens where rivers flow, to live in forever, with purified spouses and the pleasure of Allah. He sees all His servants and will repay them.",
+   "ar": "هناك ما هو خير من تلك الشهوات. فلمن اتقى الله بطاعته وترك معصيته جنات تجري فيها الأنهار، يعيشون فيها أبدا، ولهم أزواج مطهرات، ورضوان الله. وهو بصير بأحوال عباده كلها، وسيجازيهم.",
+   "src": [
+    "M1",
+    "M2"
+   ]
+  },
+  "similar": {
+   "en": "Allah's pleasure is greater than the lasting delight He gave them. Ibn Kathir recalls: {{ayah:9:72:16-19}}.",
+   "ar": "رضوان الله أعظم مما أعطاهم من النعيم المقيم. ويستشهد ابن كثير بقوله تعالى: {{ayah:9:72:16-19}}.",
+   "src": [
+    "K2"
+   ]
+  },
+  "reflection": {
+   "en": "What does it mean to you to seek the pleasure of Allah?",
+   "ar": "ماذا يعني لك أن تطلب رضوان الله؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "shall I tell you",
+    "ar": "أؤنبئكم: أأخبركم",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   },
+   {
+    "w": 17,
+    "en": "purified, free from defects",
+    "ar": "مطهرة: منزهة من كل سوء",
+    "src": [
+     "M2",
+     "K2"
+    ]
+   },
+   {
+    "w": 18,
+    "en": "pleasure, being pleased",
+    "ar": "رضوان: رضا",
+    "src": [
+     "M2",
+     "E3"
+    ]
+   }
+  ]
+ },
+ "16": {
+  "theme": {
+   "en": "These mindful servants say in their duaa: our Lord, we believe in You and have followed Your law, so forgive us our sins and save us from the punishment of the Fire.",
+   "ar": "يقول هؤلاء المتقون في دعائهم: يا ربنا، إننا آمنا بك واتبعنا شريعتك، فامح عنا ذنوبنا ونجنا من عذاب النار.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di notices that they ask by means of their faith. Allah loves that a servant draws near to Him by the faith and good deeds He granted, asking Him to complete His blessings.",
+   "ar": "يلفت السعدي النظر إلى أنهم يتوسلون بإيمانهم. فالله يحب أن يتوسل إليه العبد بما من به عليه من الإيمان والعمل الصالح، سائلا إياه تكميل نعمه.",
+   "src": [
+    "S1"
+   ]
+  },
+  "prayer": {
+   "en": "When you ask for forgiveness, begin as they do: tell your Lord that you believe in Him.",
+   "ar": "حين تطلب المغفرة، ابدأ كما بدؤوا: قل لربك إنك آمنت به.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 5,
+    "en": "so forgive, cover and pardon",
+    "ar": "فاغفر: فاستر وتجاوز",
+    "src": [
+     "B1",
+     "T7"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "and protect us",
+    "ar": "وقنا: وادفع عنا وجنبنا",
+    "src": [
+     "M1",
+     "T7"
+    ]
+   }
+  ]
+ },
+ "17": {
+  "theme": {
+   "en": "They are patient in obeying Allah, in leaving sins and in hardship. They are truthful in word and deed, fully obedient, and they spend in Allah's way. In the last part of the night they ask for forgiveness, a time when duaa is closer to being answered.",
+   "ar": "هم صابرون على الطاعات وعن المعاصي وعلى البلاء، صادقون في القول والعمل، مطيعون لله طاعة تامة، ينفقون أموالهم في سبيله. وفي آخر الليل يستغفرونه، وهو وقت الدعاء فيه أقرب إلى الإجابة.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Who are those who ask forgiveness before dawn? Mujahid and others said they are the ones who pray at that time. Al-Hasan said that they prolonged their prayer until then, and then asked for forgiveness.",
+   "ar": "من المستغفرون بالأسحار؟ قال مجاهد وغيره إنهم المصلون في ذلك الوقت. وقال الحسن إنهم أطالوا الصلاة إلى السحر ثم استغفروا.",
+   "src": [
+    "B2"
+   ]
+  },
+  "similar": {
+   "en": "It has been said that when Yaqub told his sons {{ayah:12:98:1-4}}, he was putting this off until the time before dawn. Ibn Kathir mentions it here.",
+   "ar": "مما قيل إن يعقوب عليه السلام حين قال لبنيه {{ayah:12:98:1-4}} أخرهم إلى وقت السحر. ذكر ابن كثير ذلك هنا.",
+   "src": [
+    "K1",
+    "K2"
+   ]
+  },
+  "action": {
+   "en": "Set aside a few quiet minutes before Fajr one night this week, and ask Allah for forgiveness.",
+   "ar": "خصص دقائق هادئة قبل الفجر في إحدى ليالي هذا الأسبوع، واستغفر الله فيها.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "and those who obey Allah humbly",
+    "ar": "والقانتين: والمطيعين الخاضعين لله",
+    "src": [
+     "M1",
+     "T4",
+     "K1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "in the last part of the night, just before dawn",
+    "ar": "بالأسحار: في أواخر الليل قبيل الفجر",
+    "src": [
+     "M1",
+     "B2"
+    ]
+   }
+  ]
+ },
+ "18": {
+  "theme": {
+   "en": "Allah bears witness that He alone is truly worthy of worship and that He upholds justice. The angels and the people of knowledge bear witness to it too. He is Mighty, never overcome, and Wise.",
+   "ar": "شهد الله أنه وحده المعبود بحق، وأنه يقوم بالعدل. وشهدت بذلك الملائكة، وشهد به أهل العلم. وهو العزيز الذي لا يغالب، الحكيم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir sees a great distinction here for the people of knowledge: Allah joined their witness, and that of His angels, to His own.",
+   "ar": "يرى ابن كثير هنا خصوصية عظيمة للعلماء، فقد قرن الله شهادتهم وشهادة ملائكته بشهادته.",
+   "src": [
+    "K1",
+    "K2"
+   ]
+  },
+  "reflection": {
+   "en": "From which teacher have you learned something that brought you closer to knowing Allah?",
+   "ar": "من المعلم الذي تعلمت منه شيئا زادك معرفة بالله؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 8,
+    "en": "and those who possess",
+    "ar": "وأولو: وأصحاب",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   },
+   {
+    "w": 11,
+    "en": "with justice",
+    "ar": "بالقسط: بالعدل",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "19": {
+  "theme": {
+   "en": "The religion accepted by Allah is Islam: submitting to Him alone and believing in all His messengers, up to the last, Muhammad. Jews and Christians given the Book before split only after knowledge came, out of envy and worldly greed. Allah swiftly reckons with whoever rejects His verses.",
+   "ar": "الدين المقبول عند الله هو الإسلام: الانقياد له وحده والإيمان برسله جميعا إلى خاتمهم محمد. ولم يفترق من أوتوا الكتاب من قبل، من اليهود والنصارى، إلا بعدما جاءهم العلم، حسدا وحرصا على الدنيا. والله سريع الحساب لمن كفر بآياته.",
+   "src": [
+    "M1",
+    "M2",
+    "M3"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir reads this together with another verse of this surah: {{ayah:3:85:0-7}}.",
+   "ar": "يقرن ابن كثير هذا بآية أخرى من السورة نفسها: {{ayah:3:85:0-7}}.",
+   "src": [
+    "K2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "submission and obedience to Allah",
+    "ar": "الإسلام: الانقياد لله وطاعته",
+    "src": [
+     "M1",
+     "B2"
+    ]
+   },
+   {
+    "w": 16,
+    "en": "out of envy and wrong",
+    "ar": "بغيا: حسدا وظلما",
+    "src": [
+     "M2",
+     "N2"
+    ]
+   }
+  ]
+ },
+ "20": {
+  "theme": {
+   "en": "Allah commands His Messenger to answer those who argue: I and my followers have submitted to Allah. He is to ask the People of the Book and the idolaters whether they submit too. If they do, they are guided. If they turn away, he need only convey.",
+   "ar": "أمر الله رسوله أن يجيب من يجادله: أسلمت لله أنا ومن تبعني. وأن يسأل أهل الكتاب والمشركين هل أسلموا كذلك. فإن فعلوا فهم على الهدى، وإن أعرضوا فما عليه إلا التبليغ.",
+   "src": [
+    "M1",
+    "M2"
+   ]
+  },
+  "note": {
+   "en": "Why is the face mentioned? Al-Baghawi explains that it is the noblest part of the human body, so when the face submits, all the other limbs submit too.",
+   "ar": "لماذا ذكر الوجه؟ يوضح البغوي أنه أكرم الجوارح في الإنسان، فإذا خضع الوجه خضعت معه الجوارح كلها.",
+   "src": [
+    "B1"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir compares this with the words {{ayah:12:108:0-10}}.",
+   "ar": "يشبه ابن كثير هذا بقوله تعالى: {{ayah:12:108:0-10}}.",
+   "src": [
+    "K1"
+   ]
+  },
+  "prayer": {
+   "en": "As you lay your face on the ground in prostration, let your heart submit to Allah with it.",
+   "ar": "حين تضع وجهك على الأرض في السجود، ليخضع قلبك لله معه.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "they argue with you",
+    "ar": "حاجوك: جادلوك",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   },
+   {
+    "w": 12,
+    "en": "and those without a scripture, Arabs and others",
+    "ar": "والأميين: ومن ليس لهم كتاب من العرب وغيرهم",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "w": 22,
+    "en": "conveying the message",
+    "ar": "البلاغ: تبليغ الرسالة",
+    "src": [
+     "M2",
+     "E3"
+    ]
+   }
+  ]
+ },
+ "21": {
+  "theme": {
+   "en": "Allah warns of a painful punishment for those who reject His proofs, kill His prophets wrongfully and in aggression, and kill the people who command justice.",
+   "ar": "يتوعد الله بعذاب موجع الذين يكفرون بحججه، ويقتلون أنبياءه ظلما وعدوانا، ويقتلون الآمرين بالعدل من الناس.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Tabari names Zakariya and his son Yahya among the prophets who were killed. Ibn Jurayj tells of men from the Children of Israel who believed their prophets and reminded their people after them, and were killed as well.",
+   "ar": "يذكر الطبري أن زكريا وابنه يحيى كانا من الأنبياء الذين كان مصيرهم القتل. ويروي ابن جريج أن رجالا من بني إسرائيل صدقوا أنبياءهم، فقاموا بعدهم يذكرون قومهم، فلقوا المصير نفسه.",
+   "src": [
+    "T6",
+    "B1"
+   ]
+  },
+  "reflection": {
+   "en": "How can you stand beside someone who speaks up for justice?",
+   "ar": "كيف تستطيع أن تقف إلى جانب من يدعو إلى العدل؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 12,
+    "en": "justice",
+    "ar": "بالقسط: بالعدل",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 17,
+    "en": "painful",
+    "ar": "أليم: موجع",
+    "src": [
+     "N1"
+    ]
+   }
+  ]
+ },
+ "22": {
+  "theme": {
+   "en": "The deeds of those who do such things come to nothing. They will not benefit from them in this world or the next, because they did not believe in Allah. They have no helpers to keep the punishment from them.",
+   "ar": "أصحاب هذه الأفعال بطلت أعمالهم، فلا ينتفعون بها في هذه الدنيا أو في الدار الآخرة، لعدم إيمانهم بالله. وليس لهم من ينصرهم فيدفع عنهم العذاب.",
+   "src": [
+    "M1",
+    "N1",
+    "B1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "came to nothing, were lost",
+    "ar": "حبطت: بطلت وضاعت",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "helpers",
+    "ar": "ناصرين: أعوان يدفعون العذاب",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "23": {
+  "theme": {
+   "en": "This verse speaks of Jews who were given a share of knowledge of the Torah. They were called to the Book of Allah to judge between them in their disagreements. A group of their scholars and leaders turned away, because its judgement did not suit their desires.",
+   "ar": "تتحدث الآية عن يهود أوتوا حظا من العلم بالتوراة. فقد دعوا إلى كتاب الله ليفصل بينهم فيما اختلفوا فيه، فانصرف فريق من علمائهم ورؤسائهم، لأن حكمه لم يوافق أهواءهم.",
+   "src": [
+    "M1"
+   ]
+  },
+  "note": {
+   "en": "Which Book were they called to? Qatadah said that it was the Quran. Others said that it was the Torah, which they themselves acknowledged as Allah's judgements before some of it was abrogated. Ibn Kathir takes the verse to speak of the Christians as well, called to what is in the Torah and the Gospel.",
+   "ar": "إلى أي كتاب دعوا؟ قال قتادة إنه القرآن. وقال آخرون إنه التوراة، وهم أنفسهم يقرون بأنها كانت أحكام الله قبل أن ينسخ بعضها. ويرى ابن كثير أن الآية في النصارى أيضا، وأنهم دعوا إلى ما في التوراة والإنجيل.",
+   "src": [
+    "B1",
+    "B2",
+    "T3",
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "How do you keep your heart open when guidance differs from what you were hoping for?",
+   "ar": "كيف تبقي قلبك منفتحا حين يأتي الهدى بغير ما كنت ترجوه؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 5,
+    "en": "a share, a portion",
+    "ar": "نصيبا: حظا",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 15,
+    "en": "turns away",
+    "ar": "يتولى: ينصرف",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 19,
+    "en": "turning away, refusing",
+    "ar": "معرضون: منصرفون عن الحق",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "24": {
+  "theme": {
+   "en": "Those who turned away when they were called to the Book of Allah claimed that the Fire would touch them only for a few days. This belief, which they had made up, deceived them, so they became bold against Allah and His religion.",
+   "ar": "الذين انصرفوا حين دعوا إلى كتاب الله زعموا أن النار لن تصيبهم إلا أياما قليلة. فخدعهم هذا الظن الذي اختلقوه، وتجرؤوا على الله ودينه.",
+   "src": [
+    "M1",
+    "T1"
+   ]
+  },
+  "note": {
+   "en": "How many days did they mean? Ibn Kathir mentions 7 days, one for every 1000 years of this world. Al-Tabari mentions 40 days, the days of the worship of the calf.",
+   "ar": "كم يوما قصدوا؟ يذكر ابن كثير 7 أيام، عن كل 1000 سنة من الدنيا يوم. ويذكر الطبري 40 يوما، وهي أيام عبادة العجل.",
+   "src": [
+    "K1",
+    "T2"
+   ]
+  },
+  "similar": {
+   "en": "Al-Sa'di connects this with another claim, made by Jews and Christians: {{ayah:2:111:0-9}}.",
+   "ar": "يربط السعدي هذا بقول آخر لليهود والنصارى: {{ayah:2:111:0-9}}.",
+   "src": [
+    "S2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 9,
+    "en": "and it deceived them",
+    "ar": "وغرهم: وخدعهم",
+    "src": [
+     "N1",
+     "K2"
+    ]
+   },
+   {
+    "w": 14,
+    "en": "they make up lies",
+    "ar": "يفترون: يختلقون الكذب",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "25": {
+  "theme": {
+   "en": "How will it be for them when Allah gathers them for the reckoning on the Day of Resurrection, about which there is no doubt? Every soul will be repaid for what it did. No one will be wronged: no good deeds taken away and no bad deeds added.",
+   "ar": "كيف يكون حالهم حين يجمعهم الله للحساب يوم القيامة الذي لا شك فيه؟ وتعطى كل نفس جزاء ما عملت، من غير ظلم بنقص حسناتها أو زيادة سيئاتها.",
+   "src": [
+    "M1",
+    "M2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 7,
+    "en": "and is paid in full",
+    "ar": "ووفيت: وأعطيت الجزاء كاملا",
+    "src": [
+     "M2",
+     "B1"
+    ]
+   },
+   {
+    "w": 11,
+    "en": "it earned, it did",
+    "ar": "كسبت: عملت",
+    "src": [
+     "M2",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "26": {
+  "theme": {
+   "en": "Allah commands His Prophet to praise Him: all dominion is His, in this world and the next. He gives it to whom He wills and takes it from whom He wills, honours whom He wills and brings low whom He wills. In His Hand alone is all good.",
+   "ar": "أمر الله نبيه أن يثني عليه بأنه مالك الملك كله في الدنيا والآخرة. يعطيه لمن يريد ويسلبه ممن يريد، ويرفع بالعز من يريد ويخفض بالذل من يريد. وبيده وحده الخير كله.",
+   "src": [
+    "M1"
+   ]
+  },
+  "note": {
+   "en": "Qatadah said it was mentioned that the Prophet, peace be upon him, had asked his Lord to grant his community the rule of Persia and Rome, and that Allah then sent down this verse.",
+   "ar": "قال قتادة: ذكر أن النبي صلى الله عليه وسلم سأل ربه أن يجعل ملك فارس والروم في أمته، فأنزل الله هذه الآية.",
+   "src": [
+    "B1"
+   ]
+  },
+  "prayer": {
+   "en": "Before you ask Allah for something, praise Him first as the Owner of all dominion.",
+   "ar": "قبل أن تسأل الله حاجة، أثن عليه أولا بأنه مالك الملك كله.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 8,
+    "en": "and You take away",
+    "ar": "وتنزع: وتسلب",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 15,
+    "en": "and You bring low, humiliate",
+    "ar": "وتذل: وتخفض وتلحق الذل",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 18,
+    "en": "in Your Hand, as befits Him",
+    "ar": "بيدك: في يدك، على ما يليق به سبحانه",
+    "src": [
+     "M1",
+     "N2"
+    ]
+   }
+  ]
+ },
+ "27": {
+  "theme": {
+   "en": "Among the signs of Allah's power: He makes night enter day and day enter night, so one grows longer as the other shortens. He brings the living from the dead and the dead from the living, and provides abundantly for whom He wills, without count.",
+   "ar": "من مظاهر قدرة الله أنه يدخل الليل في النهار ويدخل النهار في الليل، فيطول أحدهما ويقصر الآخر. ويخرج الحي من الميت والميت من الحي، ويرزق من يريد رزقا واسعا بلا عد.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir gives examples of this: the crop from the seed and the seed from the crop, the palm tree from the date stone, the hen from the egg, and the believer from the disbeliever.",
+   "ar": "يذكر ابن كثير أمثلة على ذلك: الزرع من الحب والحب من الزرع، والنخلة من النواة، والدجاجة من البيضة، والمؤمن من الكافر.",
+   "src": [
+    "K2"
+   ]
+  },
+  "similar": {
+   "en": "Al-Sa'di says that other verses mention means of gaining Allah's provision, and quotes: {{ayah:65:3:5-10}}.",
+   "ar": "يذكر السعدي أن آيات أخرى بينت أسبابا ينال بها رزق الله، ويستشهد بقوله تعالى: {{ayah:65:3:5-10}}.",
+   "src": [
+    "S3"
+   ]
+  },
+  "action": {
+   "en": "Hold a seed or a date stone in your hand for a moment, and think about what Allah brings out of it.",
+   "ar": "أمسك بذرة أو نواة تمر في يدك لحظة، وتأمل ما يخرجه الله منها.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "You make one thing enter another",
+    "ar": "تولج: تجعل الشيء يدخل في غيره",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 16,
+    "en": "and You provide",
+    "ar": "وترزق: وتعطي من الرزق",
+    "src": [
+     "M1",
+     "K2"
+    ]
+   },
+   {
+    "w": 20,
+    "en": "count, limit",
+    "ar": "حساب: عد وإحصاء",
+    "src": [
+     "M1",
+     "E3"
+    ]
+   }
+  ]
+ },
+ "28": {
+  "theme": {
+   "en": "Allah forbids believers to take disbelievers as allies, loving and supporting them, instead of the believers. Allah disowns whoever does this. Those under their power who fear for their lives may guard against their harm. Allah warns you of Himself, and to Him is the return.",
+   "ar": "نهى الله المؤمنين أن يتخذوا الكافرين أولياء يحبونهم وينصرونهم بدلا من المؤمنين. والله بريء ممن يفعل ذلك. أما من كان تحت سلطانهم وخافهم على نفسه، فله أن يتقي أذاهم. ويحذركم الله نفسه، وإليه المرجع.",
+   "src": [
+    "M1",
+    "S1",
+    "S2"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains the exception: those who fear for themselves may make peace and truce with the disbelievers. It does not allow the alliance forbidden here, which is love in the heart, followed by support.",
+   "ar": "يوضح السعدي هذا الاستثناء: من خاف على نفسه فله أن يسالم الكافرين ويهادنهم. ولا يبيح ذلك التولي المنهي عنه هنا، وهو محبة القلب التي تتبعها النصرة.",
+   "src": [
+    "S2"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir recalls the same prohibition in {{ayah:4:144:3-9}}.",
+   "ar": "يستشهد ابن كثير بالنهي نفسه في قوله تعالى: {{ayah:4:144:3-9}}.",
+   "src": [
+    "K2"
+   ]
+  },
+  "action": {
+   "en": "Ask a fellow believer how you can support them this week.",
+   "ar": "اسأل أحد إخوانك المؤمنين كيف يمكنك أن تعينه هذا الأسبوع.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "allies, whom you love and support",
+    "ar": "أولياء: حلفاء تحبونهم وتنصرونهم",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 18,
+    "en": "you guard yourselves out of fear",
+    "ar": "تتقوا: تحترسوا خوفا من الأذى",
+    "src": [
+     "M1",
+     "S2"
+    ]
+   },
+   {
+    "w": 21,
+    "en": "and He warns you",
+    "ar": "ويحذركم: وينبهكم ويخوفكم",
+    "src": [
+     "M1",
+     "S2"
+    ]
+   }
+  ]
+ },
+ "29": {
+  "theme": {
+   "en": "Whether people hide what is in their hearts, such as the alliance with disbelievers that Allah forbade, or show it, Allah knows it. He knows all that is in the heavens and on earth, and He has power over everything.",
+   "ar": "سواء أخفى الناس ما في قلوبهم، كموالاة الكفار التي نهى الله عنها، أم أظهروه، فالله يعلمه. ويعلم كل ما في السماوات والأرض، وهو قادر على كل شيء لا يعجزه شيء.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir explains that this reminds Allah's servants to fear Him, so that they do not do what He forbade, for He knows all their affairs.",
+   "ar": "يوضح ابن كثير أن في هذا تنبيها للعباد على خوف الله وخشيته، لئلا يرتكبوا ما نهى عنه، فإنه عالم بجميع أمورهم.",
+   "src": [
+    "K1"
+   ]
+  },
+  "prayer": {
+   "en": "Ask Allah, who knows what your heart holds, to fill it with what He loves.",
+   "ar": "اسأل الله الذي يعلم ما في قلبك أن يملأه بما يحبه.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "you hide",
+    "ar": "تخفوا: تكتموا",
+    "src": [
+     "N1",
+     "T1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "you show it",
+    "ar": "تبدوه: تظهروه",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "30": {
+  "theme": {
+   "en": "On the Day of Resurrection every soul will find all the good it did, brought before it with nothing missing. As for the evil it did, it will wish to be very far from it. Allah warns you of Himself, and He has vast mercy for His servants.",
+   "ar": "في يوم القيامة تلقى كل نفس عملها من الخير وقد أتي به كاملا. أما ما عملته من الشر فتود لو كانت بعيدة عنه بعدا شديدا. ويحذركم الله نفسه، وهو ذو رحمة واسعة بعباده.",
+   "src": [
+    "M1",
+    "M2",
+    "B3",
+    "E2"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir says the last words give hope, so that people do not despair of Allah's mercy. Al-Hasan al-Basri said: it is from His kindness that He warned them of Himself.",
+   "ar": "يذكر ابن كثير أن ختام الآية يبعث الرجاء لئلا ييأس العباد من رحمة الله. وقال الحسن البصري: من رأفته بهم أنه حذرهم نفسه.",
+   "src": [
+    "K2"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir links this to the words {{ayah:75:13:0-5}}.",
+   "ar": "يربط ابن كثير هذا بقوله تعالى: {{ayah:75:13:0-5}}.",
+   "src": [
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "When has a warning turned out to be a kindness to you?",
+   "ar": "متى تبين لك أن تحذيرا ما كان رحمة بك؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 8,
+    "en": "brought, present",
+    "ar": "محضرا: حاضرا قد أتي به",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   },
+   {
+    "w": 18,
+    "en": "a span of time, a distant end",
+    "ar": "أمدا: زمنا وغاية",
+    "src": [
+     "M1",
+     "T3"
+    ]
+   },
+   {
+    "w": 24,
+    "en": "full of kindness and mercy",
+    "ar": "رءوف: ذو رأفة ورحمة",
+    "src": [
+     "M2",
+     "E4"
+    ]
+   }
+  ]
+ },
+ "31": {
+  "theme": {
+   "en": "Allah commands His Prophet to say: if you truly love Allah, follow what I have brought, outwardly and inwardly. Then you will gain Allah's love, and He will forgive you your sins. He forgives those who repent and is merciful to them.",
+   "ar": "أمر الله نبيه أن يقول: إن كان حبكم لله صادقا فاتبعوا ما جئت به ظاهرا وباطنا، فتنالوا محبته ويغفر لكم خطاياكم. والله غفور لمن تاب من عباده، رحيم بهم.",
+   "src": [
+    "M1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir points out that those who follow the Prophet receive more than they sought. They sought to love Allah, and they are given His love for them, which is greater.",
+   "ar": "يلفت ابن كثير النظر إلى أن من يتبع النبي يحصل له فوق ما طلب. فقد طلب أن يحب الله، فأعطي محبة الله له، وهي أعظم.",
+   "src": [
+    "K1"
+   ]
+  },
+  "action": {
+   "en": "Learn about one sunnah of the Prophet, peace be upon him, and begin to practise it.",
+   "ar": "تعرف على سنة من سنن النبي صلى الله عليه وسلم، وابدأ بالعمل بها.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 5,
+    "en": "then follow me, keeping to my law and my sunnah",
+    "ar": "فاتبعوني: فسيروا على شريعتي وسنتي",
+    "src": [
+     "M1",
+     "B3"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "and He will forgive",
+    "ar": "ويغفر: ويمح الذنوب ويسترها",
+    "src": [
+     "N1",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "32": {
+  "theme": {
+   "en": "Allah commands His Prophet to say: obey Allah and His Messenger, doing what they command and avoiding what they forbid. If people turn away from this, then Allah does not love the disbelievers, who go against His command and that of His Messenger.",
+   "ar": "أمر الله نبيه أن يقول: أطيعوا الله ورسوله بفعل ما أمرا به وترك ما نهيا عنه. فإن أعرض الناس عن ذلك فالله لا يحب الكافرين المخالفين لأمره وأمر رسوله.",
+   "src": [
+    "M1"
+   ]
+  },
+  "note": {
+   "en": "Al-Tabari says that these words were addressed to the delegation of Christians from Najran. Ibn Kathir says that the command is for everyone.",
+   "ar": "يذكر الطبري أن هذا الخطاب موجه إلى وفد نصارى نجران. ويذكر ابن كثير أن الأمر عام لكل أحد.",
+   "src": [
+    "T1",
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "Which command of Allah has become dear to you over the years?",
+   "ar": "أي أمر من أوامر الله صار محببا إليك مع مرور السنين؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "obey",
+    "ar": "أطيعوا: امتثلوا الأمر واجتنبوا النهي",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "they turn away",
+    "ar": "تولوا: أعرضوا",
+    "src": [
+     "B1",
+     "T1"
+    ]
+   }
+  ]
+ }
+}

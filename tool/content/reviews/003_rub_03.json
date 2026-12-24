@@ -1,0 +1,474 @@
+{
+ "33.theme.14e02aaa71a4ef3b": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "33.note.-5da4ec90daa65fe5": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "33.action.-8c36dd4498fc710": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "33.vocab2.-7f5c49a918a69596": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "33.vocab10.-4c6863e6d3b0aa4f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "34.theme.-75f8fad410314a13": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "34.note.096877ab66d8b899": {
+  "verdict": "supported",
+  "id": "T5"
+ },
+ "34.reflection.-2c1d71a4af1df105": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "34.vocab0.-6c6b69676324b797": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "35.theme.-75578c4e8c1e549e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "35.note.142256d0f4df205b": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "35.action.-378150acf09c5f2a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "35.vocab6.453e9bc1dad0f70c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "35.vocab11.-58d2f6dc1fb6ae8e": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "36.theme.2f5f4f1098cdadbe": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "36.note.-32da0970f7edec36": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "36.prayer.-6b4961692477533b": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "36.vocab1.-4ad6949afa1fb37c": {
+  "verdict": "supported",
+  "id": "T5"
+ },
+ "36.vocab18.09c04964c41cdf11": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "36.vocab23.2891aa1e7e36baac": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "37.theme.-7bc34ca4a663e7fb": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "37.note.-c42dfe4471d0e7d": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "37.reflection.1c714cdf33d761e1": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "37.vocab7.4534809a63a86f2d": {
+  "verdict": "partly",
+  "id": "K1",
+  "why": "The Arabic \"في رعايته\" has no named owner, so it reads as if the care were Allah's own or an unnamed man's, and the English stops at \"of\" and is not a complete phrase. The word means that Allah appointed a guardian for her (K1). EN: \"and He gave her a guardian to care for her\" AR: \"وكفلها: وجعل لها كافلا يرعاها\""
+ },
+ "37.vocab13.-4f28a1708be5e796": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "37.vocab19.-5796eb8bb0c3bb32": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "38.theme.-13fd54371770f7e5": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "38.note.121a16dda48936f4": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "38.prayer.-52d2419311617b9c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "38.similar.-1000628818c3933f": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "38.vocab6.273d655c9fe2041a": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "38.vocab9.-6aecaae1161cc783": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "38.vocab11.-7f00eb7dcbaa568c": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "39.theme.-20b45f879d5ef88": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "39.note.-1b15e9fed3a14dc8": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "39.action.5d40a3bbd8017feb": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "39.vocab9.-23a38b509d42212c": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "39.vocab15.7101d7214827a7e6": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The languages differ: the English gives \"leader\", the Arabic only high standing, so the basic sense in M1 (leader over his people) is missing in Arabic. EN: \"and a leader of high standing among his people\" AR: \"وسيدا: ومقدما على قومه، عالي المكانة فيهم\""
+ },
+ "39.vocab16.-24acdda70f57991": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "40.theme.-1dd696819ef6a263": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "40.note.-6ad96ecff5c04a52": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "40.vocab8.644536c968b23dfb": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "40.vocab10.74cd015b60f45dc1": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "41.theme.-413c0f7c07e321e7": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "41.note.-7cecc851e30735d0": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "41.action.57f86508f1cddc5b": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "41.vocab4.4623a6c1e2182bef": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "41.vocab13.50c65283e86c4486": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "41.vocab18.-12e417703eea85af": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "41.vocab19.-26e7f976f635ee06": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "42.theme.344410f63f5f2781": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "42.note.0ff4919c6a5b32a6": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "42.reflection.-6a1483a12fc21897": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "42.vocab6.-140401ef20a92bb6": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "42.vocab7.-381f041fd0d4f085": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "43.theme.-60394b641c9ad3b7": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "43.note.0298d0dd7a05c45f": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "43.prayer.-3823d243b18669cc": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "43.vocab1.-32472131e49cbfcf": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "A disputed sense is given as settled: M1 explains this word as standing long in prayer, and the card's own note lists several meanings. EN: \"obey with humility; also explained as: stand long in prayer\" AR: \"اقنتي: أطيعي بخضوع، وقيل: أطيلي القيام في الصلاة\" SRC: N1,S1,M1,B1"
+ },
+ "43.vocab6.-89a7ca9bad99715": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "44.theme.5a3b1db15f00c360": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "44.note.-11ff3974127d94c9": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "44.action.53dd54cd300583dd": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "44.vocab2.13047a8ba4e0136f": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "44.vocab13.3076dc97b8f2f57d": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "45.theme.-70a1a6d75952a602": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "45.note.519f94770fd693de": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "45.vocab6.308207f46e7c16e6": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "45.vocab14.-124f7ba5f99a0d65": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "45.vocab19.2dc59ff2e1460eb5": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "46.theme.-4e0a0f1c22479996": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "46.note.-27d3b85deeee8ae1": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "46.action.-712c8b1c4686f0f9": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "46.vocab3.7016bd851da104e4": {
+  "verdict": "supported",
+  "id": "T6"
+ },
+ "46.vocab4.-34a4211b3313db97": {
+  "verdict": "supported",
+  "id": "T8"
+ },
+ "47.theme.-16117281e8800867": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "47.note.232ca6bb84fc0f7f": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "47.vocab2.0a975e7d2dd2d495": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "47.vocab16.-75942e522d91b44e": {
+  "verdict": "partly",
+  "id": "M2",
+  "why": "M2 and N2 explain the word only as willing; \"decrees\" / \"وقدر\" is not in the cited sentences. EN: \"here: He wills\" AR: \"قضى: أراد، في هذا الموضع\""
+ },
+ "48.theme.5a0088d516cc6f92": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "48.note.-5cb6a6fc092dbe73": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "48.prayer.1aeb2cfd9b22ec90": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "48.vocab2.-7771d1bc3c95d9a5": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The strength differs: the English limits this sense with \"here\", the Arabic gives it as the plain meaning of the word, although B1 and K1 report others. EN: \"and wisdom, here being right in word and deed\" AR: \"والحكمة: والمراد بها هنا الإصابة في القول والعمل\""
+ },
+ "48.vocab4.78146e394df0d90f": {
+  "verdict": "supported",
+  "id": "K4"
+ },
+ "49.theme.5699ae9b2ebd6c64": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "49.note.-2f02e6ccf6ef4fa3": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "49.vocab11.-10e327b6eaea1588": {
+  "verdict": "partly",
+  "id": "B2",
+  "why": "The English limits the sense with \"here\", the Arabic does not. The limit matters, because the learner must see that in this verse the word means shaping clay, not creating as Allah creates. EN: \"here: I shape, form\" AR: \"أخلق: المراد هنا أصور وأشكل\""
+ },
+ "49.vocab24.-552d35f59bbd9f67": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "49.vocab34.-499fce384ed46ad1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "50.theme.52af48d51fafdbd6": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "The Arabic limits the obedience to what Isa conveys (as N1 does), the English has no limit and its \"him\" straight after \"Allah\" is unclear. EN: \"Isa told the Children of Israel that he confirmed the Torah before him and made lawful some of what had been forbidden to them, as an easing from Allah. He brought proof from their Lord, and told them to fear Allah and obey him in what he conveyed.\" AR: \"أخبر عيسى بني إسرائيل أنه جاء مصدقا للتوراة التي نزلت قبله، وليبيح لهم بعض ما كان محرما عليهم، تخفيفا من الله. وجاءهم بحجة من ربهم، وأمرهم بتقوى الله وبطاعته هو فيما يبلغهم.\""
+ },
+ "50.note.3ab386a173ad6f0d": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "50.reflection.206e87f273100c4c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "50.vocab0.-25e0de8930d399a9": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "50.vocab6.3d838b790c7c3b63": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "51.theme.-7b970ea9c8c9fe08": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "51.note.7130cdb933778d7b": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "51.prayer.-4131e564b5578fba": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "51.vocab6.-475b268d6b1ee16a": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "51.vocab7.-22e7752c4ac617b6": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "37.vocab7.5bb7a414d47dbb8b": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "39.vocab15.-2a6301b9f0ecd8df": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "42.note.46a9740c7dbabf11": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "43.vocab1.-7abcb1bf7194fa3b": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "45.theme.-2150364a62211133": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "47.theme.5a53fe65f0892584": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "47.note.1340651ed448dc21": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "47.vocab16.4e65d9d74bb51577": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "48.theme.-27a84fbd39bc4370": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "48.note.295b9761586b7f95": {
+  "verdict": "partly",
+  "id": "K1",
+  "why": "The word being explained is al-kitab, which is word 1. \"The first word here\" / \"الكلمة الأولى هنا\" points to word 0, وَيُعَلِّمُهُ (\"and He teaches him\"), so a learner attaches the explanation to the wrong word. Name the word. EN: \"Al-Sa'di explains \"the Book\" here as the earlier scriptures in general, while Ibn Kathir finds that writing is the apparent meaning. He adds that Isa knew both the Torah and the Gospel by heart.\" AR: \"يفسر السعدي كلمة \"الكتاب\" هنا بجنس الكتب السابقة، ويرى ابن كثير أن الظاهر أن المراد بها الكتابة. ويضيف أن عيسى كان يحفظ التوراة والإنجيل كليهما.\""
+ },
+ "48.prayer.-2a4de99155a3be92": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "48.vocab2.48c71948b03859a7": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "48.vocab4.-272defe9ea393503": {
+  "verdict": "supported",
+  "id": "K4"
+ },
+ "49.note.-6c66bc6eb46ba9fe": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "49.vocab11.0b02b041c3e344bd": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "50.theme.3c20360846cab40c": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "48.note.-1d12692c0aa08fbd": {
+  "verdict": "supported",
+  "id": "K1"
+ }
+}
