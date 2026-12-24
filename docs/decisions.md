@@ -52,7 +52,9 @@
 - 3:112 and 3:78 are told in the past tense, about the people the tafsirs name.
 
 ## Surah 4
-- 4:19 is left out for now: three reviews turned down the wording of the exception for clear indecency. The last fault was small ("held" can sound like detention), but the rule of three turn-downs holds.
+- 4:19 is left out for now: three reviews turned down the wording of the exception for clear indecency. The last fault was small ("held" can sound like detention), but the rule of three turn-downs holds. A rewrite on the user's request was turned down three times as well: "gifts" hid the bridal gift; "what he dislikes" could point to Allah in Arabic and patience was missing; "only if ... may he reclaim them" turned the ban on pressuring a wife into a general rule about returning gifts. Starting point for another try, suggested by the last reviewer and not reviewed (cites M1, M2, E2, E3, E4, E5, E6, N1):
+  - EN: "Widows are not property to inherit. A husband may not keep and pressure his wife to make her return bridal or other gifts, unless she commits clear indecency, like zina. He must be kind, and patient if he dislikes her for worldly reasons: Allah may bring much good."
+  - AR: "الأرملة ليست مالا يورث. ولا يجوز للزوج أن يمسك زوجته ويضيق عليها لترد إليه شيئا مما أعطاها من مهر وغيره، إلا إذا ارتكبت فاحشة واضحة كالزنى. وعليه أن يحسن معاملتها، وأن يصبر إن كرهها لسبب دنيوي، فقد يأتي الله بخير كثير."
 - 4:34 names all three steps, each only if the one before fails, with the limit the tafsirs set on the last (no harm) and the ban on wronging her. No suggestion on this ayah.
 - 4:11-12 and 4:176 do not list the inheritance shares, so that no reader works out a real estate from half a list.
 - 4:29 has one gentle line about reaching out to someone trusted or a doctor. It is not from a tafsir, like every suggestion.
