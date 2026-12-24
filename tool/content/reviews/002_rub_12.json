@@ -314,5 +314,18 @@
  "197.note.-19fd117a195a6d98": {
   "verdict": "supported",
   "id": "N4"
+ },
+ "196.theme.-f8a4a1a9bf79222": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "196.note.59c1c190dcc7fad6": {
+  "verdict": "partly",
+  "id": "M3",
+  "why": "\"Joining Umrah to Hajj\" / \"ضم العمرة إلى الحج\" drops the conditions that define this ruling in M3: Umrah in the Hajj months, enjoying what ihram forbids afterwards, then ihram for Hajj the same year. As written it reads as anyone who combines the two. Also \"this last rule\" can be read as the fasting alone, while M4 limits the sacrifice as well to people not of the Sanctuary or near it. EN: \"Shaving in ihram for illness or head trouble requires ransom: fasting three days, feeding six needy people, or slaughtering a sheep. Anyone not living in or near the Sanctuary who performs Umrah in Hajj months, leaves ihram, then performs Hajj that year owes a sacrifice; if unable, fasting three days in Hajj, seven at home.\" AR: \"من حلق وهو محرم بسبب مرض أو أذى في رأسه فعليه فدية: صيام 3 أيام، أو إطعام 6 مساكين، أو ذبح شاة. ومن كان لا يسكن الحرم ولا قريبا منه، فأدى العمرة في أشهر الحج وتحلل من إحرامه ثم حج من عامه، فعليه هدي، فإن عجز عنه صام 3 أيام في الحج و7 بعد رجوعه إلى أهله.\""
+ },
+ "196.note.73412d5c599db63b": {
+  "verdict": "supported",
+  "id": "M4"
  }
 }

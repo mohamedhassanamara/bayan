@@ -36557,8 +36557,9 @@
   ]
  },
  "2:184": {
-  "state": "dropped",
+  "state": "accepted",
   "fields": [
+   "theme",
    "note",
    "action",
    "vocab1",
@@ -36673,8 +36674,9 @@
   ]
  },
  "2:196": {
-  "state": "dropped",
+  "state": "accepted",
   "fields": [
+   "theme",
    "note",
    "reflection",
    "vocab5",

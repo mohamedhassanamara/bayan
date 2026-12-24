@@ -293,12 +293,12 @@
  },
  "184": {
   "theme": {
-   "en": "The fast is a few set days. Travellers, and the ill for whom fasting is hard, may break it and make up the days. One group, about whom explanations differ, gives a ransom: feeding a needy person per day. Giving more is good; fasting is better than ransom.",
-   "ar": "الصوم أيام قليلة محددة. وللمسافر وللمريض الذي يشق عليه الصوم أن يفطرا، ثم يقضيا تلك الأيام. وعلى فئة اختلف المفسرون في تحديدها فدية، هي إطعام محتاج عن كل يوم. ومن زاد فيها فذلك خير له، والصوم أفضل من الفدية.",
+   "en": "The fast is a few days. A traveller, or someone ill for whom fasting is hard, may break it but must make up as many days later. For some people, about whom explanations differ, there is a ransom for each day not fasted: feeding someone in need.",
+   "ar": "الصوم أيام قليلة. وللمسافر، وللمريض الذي يشق عليه الصوم، أن يفطرا، وعليهما أن يقضيا بعدد الأيام التي أفطراها. وعلى فئة اختلف المفسرون في تحديدها فدية عن كل يوم تفطره، وهي إطعام محتاج.",
    "src": [
     "M1",
     "M2",
-    "M3",
+    "N2",
     "N3"
    ]
   },

@@ -277,22 +277,22 @@
  },
  "196": {
   "theme": {
-   "en": "Complete Hajj and Umrah for Allah. If prevented, sacrifice an available animal, not shaving until it reaches its place. Shaving for illness or head trouble requires ransom. When safe, non-locals who leave ihram between Umrah and that year's Hajj sacrifice, or if unable fast ten days. Fear Allah.",
-   "ar": "أدوا الحج والعمرة تامين لله. ومن منع من إتمامهما فليذبح ما تيسر من الأنعام، ولا يحلق قبل أن يبلغ الهدي موضعه. ومن حلق لمرض أو أذى في رأسه فعليه فدية. وفي حال الأمن، من لم يكن من أهل الحرم ولا من المقيمين قربه، وتحلل من إحرامه بين العمرة وحج السنة نفسها، فعليه هدي، فإن عجز صام 10 أيام. واتقوا الله.",
+   "en": "Complete Hajj and Umrah, for Allah alone. Someone kept from completing them sacrifices an animal that is easy to find, then leaves ihram. The verse also rules on shaving the head and on Umrah joined to Hajj, and calls for fear of Allah, severe in punishment.",
+   "ar": "أدوا الحج والعمرة تامين خالصين لله. ومن منع من إتمامهما ذبح ما تيسر له من الأنعام، ثم تحلل من إحرامه. وفي الآية أيضا أحكام حلق الرأس وضم العمرة إلى الحج، وفيها أمر بخوف الله، فعقابه شديد.",
    "src": [
     "M1",
-    "M2",
     "M3",
-    "M4"
+    "M4",
+    "N1",
+    "N6"
    ]
   },
   "note": {
-   "en": "The ransom for shaving is a choice: fasting three days, feeding six needy people, or slaughtering a sheep. The ten days are divided, three in Hajj and seven after going home. The sacrifice for joining the two is for those who do not live by the Sacred Mosque.",
-   "ar": "فدية الحلق فيها تخيير بين صيام 3 أيام، وإطعام 6 مساكين، وذبح شاة. والأيام 10 مقسمة: 3 في الحج و7 بعد الرجوع إلى الأهل. وهدي التمتع على من ليس أهله من سكان الحرم.",
+   "en": "Shaving in ihram for illness or head trouble requires ransom: fasting three days, feeding six needy people, or slaughtering a sheep. Anyone not living in or near the Sanctuary who performs Umrah in Hajj months, leaves ihram, then performs Hajj that year owes a sacrifice; if unable, fasting three days in Hajj, seven at home.",
+   "ar": "من حلق وهو محرم بسبب مرض أو أذى في رأسه فعليه فدية: صيام 3 أيام، أو إطعام 6 مساكين، أو ذبح شاة. ومن كان لا يسكن الحرم ولا قريبا منه، فأدى العمرة في أشهر الحج وتحلل من إحرامه ثم حج من عامه، فعليه هدي، فإن عجز عنه صام 3 أيام في الحج و7 بعد رجوعه إلى أهله.",
    "src": [
     "M3",
-    "M4",
-    "N6"
+    "M4"
    ]
   },
   "reflection": {

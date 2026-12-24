@@ -282,5 +282,14 @@
   "verdict": "partly",
   "id": "M2",
   "why": "The ransom is stated without its condition: M2 says it is due if they do not fast, for each day not fasted. As written, in both languages, the group pays per day whether or not it fasts. \"Set\" also rests on N1, which is not cited. EN: \"The fast is a few days. Travellers, and the ill for whom fasting is hard, may break it and make up the days. One group, about whom explanations differ, gives a ransom for each day not fasted: feeding a needy person. Giving more is good; fasting is better.\" AR: \"الصوم أيام قليلة. وللمسافر وللمريض الذي يشق عليه الصوم أن يفطرا، ثم يقضيا تلك الأيام. وعلى فئة اختلف المفسرون في تحديدها فدية عن كل يوم تفطره، هي إطعام محتاج. ومن زاد فيها فذلك خير له، والصوم أفضل.\""
+ },
+ "184.theme.-1991b76171c08b1e": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "Making up the days is an obligation (M1 \"ثم عليه أن يقضي\", N2 \"وعليه صيام عدد من أيام أخر\"), but both languages put it under the permission: \"may break it and make up\", \"وللمسافر ... أن يفطرا ثم يقضيا\". Only breaking the fast is optional. EN: \"The fast is a few days. A traveller, or someone ill for whom fasting is hard, may break it but must make up as many days later. For some people, about whom explanations differ, there is a ransom for each day not fasted: feeding someone in need.\" AR: \"الصوم أيام قليلة. وللمسافر، وللمريض الذي يشق عليه الصوم، أن يفطرا، وعليهما أن يقضيا بعدد الأيام التي أفطراها. وعلى فئة اختلف المفسرون في تحديدها فدية عن كل يوم تفطره، وهي إطعام محتاج.\""
+ },
+ "184.theme.002e051bcefdcb65": {
+  "verdict": "supported",
+  "id": "N3"
  }
 }
