@@ -1,0 +1,307 @@
+{
+ "135.theme.01dc8b837965a2c2": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "135.note.-4cbb7c7a8d4bdc84": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "135.action.-44d3ab856bd9dc41": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "135.similar.35ea638cc764814c": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "135.vocab4.-6a48b99a8eebb3ed": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "135.vocab5.-3abb54ac54be9faf": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "135.vocab28.-558046699316527b": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "136.theme.08e5e67c1d12b9b3": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "136.note.-1179f277c4a04b99": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "136.prayer.644377471d6c98bb": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "136.similar.0c84e99d123328fb": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "136.vocab3.519e57511f9ad8a0": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "136.vocab25.-480e906498c4691c": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "137.theme.5e9a9279f0f88c74": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "137.note.-4e6062568ba084fb": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "137.vocab10.-442b8483aa94e556": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "The Arabic gloss \"تمادوا\" means they persisted; it does not give the basic meaning of the printed word (they increased) and so differs from the English. EN: \"they increased\" AR: \"ازدادوا: زادوا على ما كانوا عليه\""
+ },
+ "137.vocab19.45012286b4445992": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "138.theme.0-2d0063b629801f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "138.note.41c416c73c19e435": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "138.vocab0.-4156dd0ddd284080": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "138.vocab1.-5e0df0c555a7c9d1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "138.vocab5.-4251a788a99963de": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "139.theme.-705e8dc49d9f4b28": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "139.note.-1b638ea299f78b71": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "139.reflection.-2237ce8b91a41de8": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "139.similar.-295fb8464cda5e5b": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "139.vocab3.3809f154e90c9a62": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "139.vocab7.-19b09ad88498f77e": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "139.vocab9.-61bfa6d1e5193f8e": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "140.theme.-5e0ac8248818869f": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "\"You are like them\" stands without the limit that the cited M1 gives (like them in going against Allah's command), so a learner may take it as a verdict of disbelief on whoever sits there. EN: \"Allah has commanded the believers in the Quran: when you hear His ayahs denied and mocked, do not sit with those people until they turn to other talk. If you do, you are like them in disobeying Allah. He will gather hypocrites and disbelievers together in Hell.\" AR: \"أمر الله المؤمنين في القرآن أنهم إذا سمعوا من يكفر بآياته ويسخر منها فلا يجلسوا معه حتى ينتقل إلى كلام آخر. فإن جلسوا معه في تلك الحال كانوا مثله في مخالفة أمر الله. وسيجمع الله المنافقين والكفار معا في نار جهنم.\""
+ },
+ "140.note.542ac2ece06786b8": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "140.action.-77580ff6d1bf3c1d": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "140.similar.-3f8dae40f7ab7953": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "140.vocab15.42bfcbfce188ff7f": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "140.vocab18.7641f6e7b2f0b67c": {
+  "verdict": "supported",
+  "id": "T5"
+ },
+ "141.theme.-61141707124cee6f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "141.note.-5fbc1b5e5ec4d608": {
+  "verdict": "supported",
+  "id": "N3"
+ },
+ "141.reflection.-2204f5e5280b4307": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "141.vocab1.-35d61fddadc85b7a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "141.vocab16.-7237329540958ecf": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "141.vocab19.-2a4838ef0ba804f": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "142.theme.-21dea3a0962d829b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "142.note.-3b5701601a397dc0": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "142.action.-386916efd4f1e3ce": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "142.vocab2.11f6e9e0c6074722": {
+  "verdict": "partly",
+  "id": "E1",
+  "why": "The languages differ: English gives \"try to deceive\", while the Arabic only says they show other than what they hide and never gives the basic meaning of the word. EN: \"they try to deceive\" AR: \"يخادعون: يحاولون الخداع\""
+ },
+ "142.vocab11.-44caa943fc124cfd": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "142.vocab12.5325f58475bfd007": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "143.theme.-3a9209b5734446e8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "143.note.49dd7ac0b49bcbb6": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "143.prayer.22467fbe9b812e01": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "143.vocab0.-7c6b3f6de92bc0e8": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "144.theme.-2f2df71990808ee6": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "144.note.1d67df718c1f2b5e": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "144.vocab15.76b4b01d31fbac7d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "144.vocab16.29d9cf301bb3041c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "145.theme.6593e25e0a233cf6": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "145.note.-723c964a8a925aaf": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "145.vocab3.-54b37f1284ac873e": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "145.vocab10.28a1203b5350948a": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "146.theme.-6a4f0607739f9b2d": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "146.note.-5a64e74cf47846fd": {
+  "verdict": "supported",
+  "id": "S4"
+ },
+ "146.reflection.-aa5257745e8e5b7": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "146.vocab3.-1cc4e7373937ffa9": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "Without vowels \"وقوموا\" reads first as \"and stand up\" or as a command, not \"and they corrected\", so the gloss can be misread. EN: \"and they set right\" AR: \"وأصلحوا: وأزالوا ما أفسدوه من أحوالهم\""
+ },
+ "146.vocab4.0d7ef8712a24651b": {
+  "verdict": "supported",
+  "id": "T5"
+ },
+ "146.vocab6.52c09ecaae614da9": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "147.theme.11a9204ab35f0bd2": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "147.note.-7d08c2e7dcdc7441": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "147.action.3d377e2bd1c22c99": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "147.vocab5.-455cdbcde4dbb4bd": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "147.vocab9.79bc781993eabd18": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "137.vocab10.3a0ee5c85be5e2ee": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "140.theme.2a9bd76b47aea705": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "142.vocab2.2449aca7c8c04240": {
+  "verdict": "supported",
+  "id": "E1"
+ },
+ "146.vocab3.733baf7921711072": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "The two glosses differ: English says \"set right\", Arabic says \"وأزالوا ما أفسدوه\", they removed what they had spoiled. Removing is not setting right (N1: \"أصلحوا ما أفسدوا\"), and the object is only in the Arabic. EN: \"and they set right what was spoiled\" AR: \"وأصلحوا: وجعلوا الفاسد صالحا\""
+ },
+ "146.vocab3.7a37794819c6a4dd": {
+  "verdict": "supported",
+  "id": "N1"
+ }
+}

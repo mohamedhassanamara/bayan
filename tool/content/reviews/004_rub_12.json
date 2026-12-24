@@ -1,0 +1,322 @@
+{
+ "163.theme.-537fa867979bc548": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "163.note.-42678e67fbaeaa6b": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "163.action.-5765c020ae3e8ce7": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "163.vocab16.5f731f605155efb8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "163.vocab24.78220313641def51": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "164.theme.-4938539054b76e37": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "164.note.7c492f79a42906c1": {
+  "verdict": "partly",
+  "id": "B1",
+  "why": "English calls al-Farra \"the linguist\", which is neither in the cited sentences nor in the Arabic; and both languages say \"a verb\" in general, while B1 speaks about naming something speech, so real speech cannot be the meaning of every strengthened verb. EN: \"Al-Baghawi reports from al-Farra that when the Arabs strengthen the verb for speaking with its own noun, as at the end of this ayah, only real speech is meant. Al-Sa'di adds that the untold stories show how many the messengers were.\" AR: \"ينقل البغوي عن الفراء أن العرب إذا أكدت فعل الكلام بمصدره، كما في آخر هذه الآية، لم يكن المراد إلا حقيقة الكلام. ويضيف السعدي أن وجود رسل لم تذكر قصصهم يدل على كثرة الرسل.\""
+ },
+ "164.reflection.7599c8cb16115c54": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "164.vocab2.4eccb6cc78531403": {
+  "verdict": "supported",
+  "id": "E1"
+ },
+ "164.vocab13.7534618cb80c8f57": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "165.theme.662ec4441b737132": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "165.note.-331a675423439526": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "165.prayer.7a65e7714f3c1991": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "165.similar.1e67db9be329a6d9": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "165.vocab1.7198ca2005f1a736": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "165.vocab2.0a6154eda6f1a3c9": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "165.vocab8.-effb403df8ec27d": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "166.theme.66844bd0ede688cb": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "166.note.35ab3de7606d6ba0": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "166.reflection.2169cc31a8b86444": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "166.vocab2.022947fa69808080": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "166.vocab10.28b2a29f9c3e17bd": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "167.theme.-21f49abbd308e26b": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "167.note.-464ec064ff31c92c": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "167.vocab3.-56ad3cd4ea82648d": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "167.vocab8.3e5da412670e5b1c": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "168.theme.583ffa13588f476f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "168.note.-22f27de73b35f973": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "168.vocab3.-48fd5323907bdcb0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "168.vocab11.-34ebef7952bb0671": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "169.theme.-3b11a315ee38de4b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "169.note.0571319662cee8cd": {
+  "verdict": "partly",
+  "id": "T4",
+  "why": "T4 says only that \"path\" is used to refer to religion; the explanation \"the way a person follows\" is added and placed under al-Tabari's name. EN: \"Al-Tabari says that the word \"path\" is used here to refer to religion.\" AR: \"يقول الطبري إن ذكر الطريق هنا كناية عن الدين.\""
+ },
+ "169.prayer.-14dd520d6ded3c8a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "169.vocab3.-246d3c645d0ff661": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "169.vocab5.-6b78bd7d0ecd8f98": {
+  "verdict": "supported",
+  "id": "E1"
+ },
+ "169.vocab10.50efb9a3c0df08c8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "170.theme.-1a5b9d6a242df9ef": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "170.note.580a5a9fc49e34e5": {
+  "verdict": "supported",
+  "id": "S4"
+ },
+ "170.reflection.-9cd046cd9dc6812": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "170.similar.-79562e7fd1ed2970": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "170.vocab5.65672bc905fd103c": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "170.vocab9.70055c392c852000": {
+  "verdict": "supported",
+  "id": "T6"
+ },
+ "171.theme.68de8972d631eed4": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "171.note.-226282242237fe59": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The languages differ on a delicate point: English explains the phrase \"A spirit from Him\", while the Arabic says only \"والروح نفخة\", without naming the phrase or its link to Isa, and \"الروح\" can be read as Jibril or as the spirit in general. EN: \"Isa is called \"His word\" because Allah created him by the word \"Be\", which He sent with Jibril to Maryam. \"A spirit from Him\" is a breath from Allah that Jibril breathed by His command. Al-Sa'di adds: Isa came to be through that word; he was not the word itself.\" AR: \"سمي عيسى كلمة الله لأن الله خلقه بكلمة \"كن\" التي أرسل بها جبريل إلى مريم. ومعنى وصفه بأنه \"روح منه\" أنه نفخة من الله نفخها جبريل بأمره. ويضيف السعدي أن عيسى كان بتلك الكلمة، ولم يكن هو الكلمة نفسها.\""
+ },
+ "171.action.227c6a8354b20fb0": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "171.vocab3.-6f76b1735e0016b8": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "171.vocab19.1fdc0a5729621955": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "171.vocab52.-63efd963a6bba46a": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "172.theme.-783a4e9ceb6f688e": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "172.note.-26ce27dbc563a284": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "172.reflection.2b208d77622beba8": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "172.similar.3259ad1f7b32fbc3": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "172.vocab1.3dfdd13e3bb883c7": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "172.vocab9.7c871984ab816ec0": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The Arabic gives only \"whose rank Allah raised\" and leaves out the basic meaning of the word, brought near, which the English has. EN: \"those brought near, whose rank Allah raised\" AR: \"المقربون: الذين قربهم الله ورفع منزلتهم\""
+ },
+ "172.vocab15.05c04db85f4f2972": {
+  "verdict": "supported",
+  "id": "K4"
+ },
+ "173.theme.7f9ef6de9749f6b5": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "173.note.-d0d69401535b777": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "173.similar.-f95a4025e369895": {
+  "verdict": "supported",
+  "id": "K4"
+ },
+ "173.vocab5.69e3a6443a431f67": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "173.vocab23.-2c25738ecb6ff799": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "174.theme.4e51e8877ef0c04a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "174.note.-58625e011c2ffd01": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "174.action.-1ed2e3b7d1be408d": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "174.vocab4.-5b777fb6795189fb": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "174.vocab9.606d2366c258983b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "175.theme.2e88a2d648556d10": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "175.note.-4af916ae6fd4fe5e": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "175.prayer.-d10e1efe967bd07": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "175.vocab13.209d60ba7af8da95": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "175.vocab14.-5c23495066ea95d9": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "176.theme.-be9cd3da8332cfe": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "176.note.6b4951d0bf618546": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "176.vocab0.-601e16540204e407": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "176.vocab5.10f9563802bc6855": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "176.vocab8.3e35ba37a722bdba": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "164.note.-458ceb84232f340f": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "169.note.37a9d74e489a13da": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "171.note.68e95f37e9740928": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "172.vocab9.-400c3ed36f73f061": {
+  "verdict": "supported",
+  "id": "T6"
+ }
+}

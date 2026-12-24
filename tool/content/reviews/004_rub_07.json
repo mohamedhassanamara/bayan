@@ -1,0 +1,320 @@
+{
+ "88.theme.-771ce7043e92e0a3": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "88.note.4423c57d065cd707": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "88.vocab4.0c78867f8af259a6": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "88.vocab6.2e32c6acdfe9f004": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "89.theme.-23194ec4bfb44520": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "89.note.-e4a60d1dce8af32": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "89.vocab0.-54c60da4232d1c2c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "89.vocab10.-9f79a2d14afa09f": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "89.vocab12.-773d99c3cc30cb66": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "90.theme.22e430df65d0e717": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The key limit is clear only in Arabic (إلى قتلهم أو أسرهم, to kill or capture them); the English \"no way against them\" leaves out what is forbidden, although the source names it. EN: \"Excepted from this fighting were those who joined a people bound to Muslims by treaty, and those who came unwilling to fight the Muslims or their people. If they stay away, do not fight you and offer peace, Allah gives you no right to kill or capture them.\" AR: \"يستثنى من هذا القتال من انضم إلى قوم بينهم وبين المسلمين عهد، ومن جاء كارها لقتال المسلمين ولقتال قومه. فإن تركوكم ولم يقاتلوكم وعرضوا الصلح، فلم يجعل الله لكم طريقا إلى قتلهم أو أسرهم.\""
+ },
+ "90.note.-36f5753da1417bdd": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "90.action.2e11152c7edfcb23": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "90.vocab7.-d80549b2a820bea": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "90.vocab10.06608431e9332a05": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "90.vocab29.-5e285313ebc24e37": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "91.theme.-3d6c892bec59e080": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "91.note.5bf15736aa60dbc8": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "91.vocab11.105835e686904a79": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "91.vocab25.-6d666635bd1fd9e5": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "91.vocab30.-15ce9dd49612bc5a": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "92.theme.6c55a2ac3638f2e7": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "92.note.-2fa473ea47efa168": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The rulings are listed without their governing condition: all of them are for killing by mistake (على وجه الخطأ), which the note never says. Read alone, it presents them as the ruling for any killing. EN: \"This is for killing by mistake. A believer: freeing a believing slave, and blood money to the family unless they waive it. A believer from a people at war with the Muslims: the freeing only. Someone from a people with a treaty: both. The killer who cannot free a slave fasts two consecutive months.\" AR: \"هذا في القتل الخطأ. فإن كان القتيل مؤمنا وجب عتق رقبة مؤمنة، ودية لأهله إلا أن يعفوا عنها. وإن كان مؤمنا من قوم محاربين للمسلمين وجب العتق فقط. وإن كان من قوم لهم عهد وجب الأمران. والقاتل الذي لا يستطيع العتق يصوم شهرين بلا انقطاع.\""
+ },
+ "92.vocab7.1c115ac9ba9c458a": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "92.vocab12.0a4dba98f1245b2c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "92.vocab15.403ee26887945c08": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "92.vocab52.-1e02e88566811ee0": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "93.theme.64e636c77503671d": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "Both cited sentences qualify the threat and the card drops it: M1 speaks of one who holds the killing lawful (مستحلا لقتله), and N1 says \"if He recompenses him for his sin\" (إن جازاه على ذنبه), going on in N2 that people of faith are not kept in Hell forever. Stated flat, eternity in Hell reads as settled for every such killer. EN: \"Whoever kills a believer deliberately and without right, his recompense, if Allah punishes him for his sin, is Hell, abiding in it forever, with Allah's anger and removal from His mercy. Allah has prepared a great punishment for him because of this grave crime.\" AR: \"من قتل مؤمنا عمدا بغير حق، فعقوبته، إن جازاه الله على ذنبه، جهنم يخلد فيها، مع غضب الله عليه وإبعاده من رحمته. وقد هيأ الله له عذابا عظيما بسبب هذه الجريمة الكبيرة.\""
+ },
+ "93.note.-646e203a9257b9e3": {
+  "verdict": "supported",
+  "id": "S4"
+ },
+ "93.prayer.59c63dbabbe22832": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "93.vocab3.-28f28f200d05ffc6": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "93.vocab6.-5605fb52f899ef3e": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "93.vocab11.5dc4585dc45c366d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "94.theme.-21ed14b1987c7375": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The cited sentence calls the gain paltry (الزهيد), not passing (زائل); no cited sentence says \"passing\". EN: \"When you go out in Allah's cause, make sure first. Do not deny the faith of one who shows a sign of Islam, killing him for paltry worldly gain. Allah has many gains. You too once hid your faith, then Allah favoured you. He knows all you do.\" AR: \"إذا خرجتم في سبيل الله فتأكدوا أولا. ولا تنفوا الإيمان عمن أظهر علامة على إسلامه، فتقتلوه من أجل مكسب دنيوي زهيد. فعند الله مكاسب كثيرة. وأنتم أيضا كنتم تخفون إيمانكم، ثم أنعم الله عليكم. وهو يعلم كل ما تعملون.\""
+ },
+ "94.note.55283a40d9de0d65": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "94.reflection.-159909fe9c6f1984": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "94.vocab8.0b232f4b41f40f37": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "94.vocab14.-6a2598ff48dc46c2": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "94.vocab18.-7d58d110da6c03cf": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The cited sentences gloss the word as goods or enjoyment (متاع), paltry in M1; neither says \"that pass away\" (زائل). EN: \"goods, here paltry worldly goods\" AR: \"عرض: متاع، والمراد هنا متاع زهيد\""
+ },
+ "94.vocab23.2d524ffeeb21d61f": {
+  "verdict": "partly",
+  "id": "T2",
+  "why": "The Arabic فضائل means virtues, not bounties; the source has فواضل نعمه and the English says \"bounties\", so the languages differ and the Arabic gloss is wrong. EN: \"gains, gifts\" AR: \"مغانم: مكاسب وعطايا\" SRC: M1,N1"
+ },
+ "95.theme.-14e3fbb36ceea61a": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "95.note.-226f20453b5c7a8b": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "95.action.-7d8e0f854dbdf538": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "95.vocab2.-51da9258f2166c58": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "95.vocab7.77d180598e07671b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "95.vocab21.-23cb258c843b1f0f": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "95.vocab25.-74444536cce7c6ff": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "96.theme.6d21956dc83fbdab": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "96.note.0fea7948f52715fc": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "96.vocab0.0-c76238fbb61ea0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "97.theme.-edf057622efa3c5": {
+  "verdict": "partly",
+  "id": "M3",
+  "why": "The threat is told without its condition: the theme never says from what, or why, they had to emigrate. The source limits it to people who could have left a land of disbelief for a place where their religion was safe. As written it can be read as blame on anyone who does not emigrate. EN: \"Angels rebuke the dying who wronged themselves by not emigrating, though able, to where their religion would be safe: what state were you in? They reply that they were weak. The angels ask: was Allah's earth not wide enough to emigrate? Their home is Hell, an evil end.\" AR: \"توبخ الملائكة عند الموت من ظلموا أنفسهم بترك الهجرة، مع قدرتهم عليها، إلى مكان يأمنون فيه على دينهم، وتسألهم عن حالهم التي كانوا عليها. فيقولون إنهم كانوا ضعفاء. فتسألهم الملائكة: أما كانت بلاد الله واسعة لتهاجروا إليها؟ فمسكنهم النار، وما أسوأ هذا المصير.\""
+ },
+ "97.note.-6e069a8cc92f3a61": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "97.reflection.-819ff45e23d6393": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "97.vocab2.-588eb34cbf57759a": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "97.vocab11.-45183bb840732f3a": {
+  "verdict": "supported",
+  "id": "S4"
+ },
+ "97.vocab23.-67006075c953e929": {
+  "verdict": "supported",
+  "id": "M4"
+ },
+ "98.theme.-6a15f1b236fb791f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "98.note.424fe7fe5bd17c6f": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "98.action.31bf669cfc371f33": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "98.vocab7.-b24b8d12498a3de": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "98.vocab8.3d8ae5f04ea9159e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "98.vocab10.-4bbff6fca74ba02": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "99.theme.01dd565e61679e2a": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "99.note.-4d3745a2476ff790": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "99.action.0cae7c211d4a19df": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "99.vocab4.5de6e0c7ec36dd6b": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "99.vocab8.61305ef552d9cd68": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "90.theme.5ba3654ba71a39ef": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "In the English, \"unwilling to fight the Muslims or their people\" reads most naturally as the Muslims' people. The source and the Arabic mean that these men were unwilling to fight their own people. The Arabic is fine and is kept. EN: \"Excepted from this fighting were those joining a people bound to Muslims by treaty, and those who came unwilling to fight the Muslims or their own people. If they stay away, do not fight you and offer peace, Allah gives you no right to kill or capture them.\" AR: \"يستثنى من هذا القتال من انضم إلى قوم بينهم وبين المسلمين عهد، ومن جاء كارها لقتال المسلمين ولقتال قومه. فإن تركوكم ولم يقاتلوكم وعرضوا الصلح، فلم يجعل الله لكم طريقا إلى قتلهم أو أسرهم.\""
+ },
+ "92.note.-5b50b2752cb7352d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "93.theme.464585cb19b0f694": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The cited M1 ties abiding in Hell to one who deems the killing lawful, and the card drops this condition. It also says that if Allah punishes the killer he abides in Hell forever, while al-Muyassar goes on (N2) to say that Allah does not punish people of faith with eternity there. A disputed point of belief is given as settled in the main text. EN: \"Whoever kills a believer deliberately, without right and, al-Mukhtasar adds, deeming it lawful: his recompense is Hell, abiding in it forever, with Allah's anger, removal from His mercy and a great punishment. Al-Muyassar adds that Allah does not punish people of faith with eternity in Hell.\" AR: \"من قتل مؤمنا عمدا بغير حق، ويضيف المختصر: مستحلا لقتله، فجزاؤه جهنم خالدا فيها، مع غضب الله عليه وإبعاده من رحمته وعذاب عظيم. ويضيف الميسر أن الله لا يجازي أهل الإيمان بالخلود في جهنم.\" SRC: M1,N1,N2"
+ },
+ "93.note.-22da4ec0a5f627dc": {
+  "verdict": "supported",
+  "id": "S4"
+ },
+ "94.theme.-1c9cc4cf5f50e81a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "94.vocab18.30d1fb1de57a1428": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The English adds \"worldly\", which the Arabic gloss does not have and which belongs to the next words of the verse, not to the printed word. EN: \"goods, here paltry goods\" AR: \"عرض: متاع، والمراد هنا متاع زهيد\""
+ },
+ "94.vocab23.-4952d0d0a519e1f1": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "97.theme.1fd6056510f162a4": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "90.theme.-3f2299d100b12374": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "93.theme.-6ea2b265f6975a29": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "94.vocab18.2c1c73eda9cf8c1b": {
+  "verdict": "supported",
+  "id": "M1"
+ }
+}

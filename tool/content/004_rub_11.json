@@ -1,0 +1,689 @@
+{
+ "148": {
+  "theme": {
+   "en": "Allah does not love that evil words be spoken openly; He hates it. But someone who was wronged may speak of the evil done by the one who wronged him, to complain and make the wrong known. Allah hears what you say and knows your intentions.",
+   "ar": "لا يحب الله إعلان الكلام السيئ، بل يبغضه. لكن من وقع عليه ظلم يباح له أن يذكر سوء من ظلمه، ليشتكي ويبين مظلمته. والله سميع لأقوالكم، عليم بنياتكم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di understands from this that Allah loves good speech, such as remembrance of Him and kind, gentle words. The wronged person may complain, but without lying, exaggerating the wrong or insulting anyone else. Pardoning is still better.",
+   "ar": "يفهم السعدي من الآية أن الله يحب الحسن من القول، كالذكر والكلام الطيب اللين. وللمظلوم أن يشتكي، من غير أن يكذب أو يزيد على مظلمته أو يشتم غير ظالمه. ومع ذلك فالعفو أولى.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "similar": {
+   "en": "On pardoning, al-Sa'di quotes the words {{ayah:42:40:4-9}}.",
+   "ar": "يستشهد السعدي في العفو بقوله تعالى: {{ayah:42:40:4-9}}.",
+   "src": [
+    "S2"
+   ]
+  },
+  "action": {
+   "en": "Say one gentle, kind word to someone in your home.",
+   "ar": "قل كلمة طيبة لينة لأحد أهل بيتك.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "saying openly, making public",
+    "ar": "الجهر: الإعلان بالقول",
+    "src": [
+     "E1",
+     "N2"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "of evil, of what is ugly",
+    "ar": "بالسوء: بالقبيح",
+    "src": [
+     "B1",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "149": {
+  "theme": {
+   "en": "You may show a good word or deed or hide it, or pardon someone who did you wrong, and pardoning is better. Allah is ever Pardoning though He has full power over His servants, so let pardon be part of your character.",
+   "ar": "قد تظهرون الخير من قول أو فعل وقد تخفونه، وقد تعفون عمن أساء إليكم، والعفو أفضل. فالله يعفو عن عباده مع قدرته عليهم، فليكن العفو من أخلاقكم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di sees here a call to understand the meanings of Allah's names. After mentioning good deeds and pardoning, the ayah turns us to knowing His names, and this spares the need to state a particular reward.",
+   "ar": "يرى السعدي هنا إرشادا إلى التفقه في معاني أسماء الله. فبعد ذكر عمل الخير والعفو أحالتنا الآية على معرفة أسمائه، وهذا يغني عن ذكر ثواب خاص.",
+   "src": [
+    "S3"
+   ]
+  },
+  "reflection": {
+   "en": "Is there a small hurt that you feel ready to let go of for Allah's sake?",
+   "ar": "هل هناك إساءة صغيرة تشعر أنك مستعد للصفح عنها لوجه الله؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "you show",
+    "ar": "تبدوا: تظهروا",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "you pardon",
+    "ar": "تعفوا: تصفحوا وتتجاوزوا",
+    "src": [
+     "M1",
+     "T4"
+    ]
+   },
+   {
+    "w": 13,
+    "en": "powerful, with full power over His servants",
+    "ar": "قديرا: ذا قدرة كاملة على عباده",
+    "src": [
+     "T5",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "150": {
+  "theme": {
+   "en": "This ayah speaks of those who disbelieve in Allah and His messengers and want to separate Him from them: claiming faith in Allah while denying His messengers, or accepting some and rejecting others. They want a way between faith and disbelief, imagining that it will save them.",
+   "ar": "تتحدث الآية عمن يكفرون بالله ورسله، ويريدون الفصل بينه وبينهم: يدعون الإيمان بالله ويكذبون رسله، أو يقبلون بعضهم ويرفضون بعضهم. ويريدون طريقا وسطا بين الإيمان والكفر، ويتوهمون أنه ينجيهم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir names those Jews and Christians who accepted some prophets and rejected others. Al-Baghawi names Jews who believed in Musa but rejected Isa and Muhammad. Ibn Kathir concludes that whoever disbelieves in one prophet has disbelieved in all of them.",
+   "ar": "يذكر ابن كثير من فرقوا من اليهود والنصارى فآمنوا ببعض الأنبياء وكفروا ببعض. ويذكر البغوي يهودا آمنوا بموسى وكفروا بعيسى وبمحمد. ويخلص ابن كثير إلى أن من كفر بنبي واحد فقد كفر بجميع الأنبياء.",
+   "src": [
+    "K1",
+    "K2",
+    "B1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 7,
+    "en": "they separate, make a distinction",
+    "ar": "يفرقوا: يفصلوا ويميزوا",
+    "src": [
+     "E1",
+     "T2"
+    ]
+   }
+  ]
+ },
+ "151": {
+  "theme": {
+   "en": "Those who take this course are truly disbelievers, without doubt, for whoever rejects even some of the messengers has disbelieved in Allah and His messengers. Allah has prepared for the disbelievers a punishment that humiliates them.",
+   "ar": "من يسلك هذا المسلك كافر حقا بلا شك، لأن من كفر ببعض الرسل فقد كفر بالله وبرسله. وقد أعد الله للكافرين عذابا يذلهم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di says the word \"truly\" keeps anyone from imagining that they stand halfway between faith and disbelief. The proof that led them to believe in one prophet, he adds, exists, or its like or greater, for the prophet they rejected.",
+   "ar": "يقول السعدي إن كلمة \"حقا\" تمنع توهم أنهم في منزلة وسط بين الإيمان والكفر. ويضيف أن الدليل الذي دلهم على الإيمان بنبي موجود هو أو مثله أو أقوى منه للنبي الذي كفروا به.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "truly, with certainty",
+    "ar": "حقا: يقينا بلا شك",
+    "src": [
+     "N1",
+     "T2"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "and We have prepared",
+    "ar": "وأعتدنا: وهيأنا",
+    "src": [
+     "M1",
+     "E2"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "humiliating",
+    "ar": "مهينا: مذلا",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "152": {
+  "theme": {
+   "en": "Those who believe in Allah and in all His messengers, without accepting some and rejecting others, will be given reward by Allah for their faith and good deeds. Allah is Forgiving to those who repent, and Merciful to them.",
+   "ar": "الذين يؤمنون بالله وبجميع رسله، فلا يقبلون بعضهم ويرفضون بعضهم، سيعطيهم الله ثواب إيمانهم وأعمالهم الصالحة. والله غفور لمن تاب، رحيم به.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains that the reward is for their faith and for what grew out of it: good deeds, good words and beautiful character, each person according to his state.",
+   "ar": "يوضح السعدي أن الأجر على إيمانهم وعلى ما نتج عنه من عمل صالح وقول حسن وخلق جميل، كل واحد بحسب حاله.",
+   "src": [
+    "S3"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir links this to what the believers say: {{ayah:2:285:14-19}}.",
+   "ar": "يربط ابن كثير هذا بقول المؤمنين: {{ayah:2:285:14-19}}.",
+   "src": [
+    "K1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 12,
+    "en": "their rewards",
+    "ar": "أجورهم: ثوابهم وجزاءهم",
+    "src": [
+     "N1",
+     "T4"
+    ]
+   },
+   {
+    "w": 15,
+    "en": "ever forgiving",
+    "ar": "غفورا: يستر الذنوب ويترك العقوبة عليها",
+    "src": [
+     "T5",
+     "S4"
+    ]
+   }
+  ]
+ },
+ "153": {
+  "theme": {
+   "en": "Jews in the Prophet's time asked him to bring down a book from heaven. Their forefathers had asked Musa for something greater: to see Allah openly. They were struck down for their wrong, then worshipped the calf after clear signs. Allah pardoned them and gave Musa clear proof.",
+   "ar": "طلب يهود في زمن النبي منه أن ينزل عليهم كتابا من السماء. وقد طلب أسلافهم من موسى ما هو أعظم: أن يروا الله عيانا. فصعقوا بسبب ظلمهم، ثم عبدوا العجل بعد الآيات الواضحة. فعفا الله عنهم، وأعطى موسى حجة واضحة.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi says their question was a demand, not a request made in order to submit. The pardon for worshipping the calf came because the forefathers repented. One explanation sees in this an invitation: they repented and were pardoned, so repent and you will be pardoned.",
+   "ar": "يقول البغوي إنهم سألوا سؤال تحكم لا سؤال انقياد. وكان العفو عن عبادة العجل بسبب توبة أولئك الأسلاف. ومما قيل إن في هذا دعوة إلى التوبة: فقد تابوا فعفا الله عنهم، فتوبوا يعف عنكم.",
+   "src": [
+    "B2",
+    "B3",
+    "N2"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir says this is explained in Surah al-Baqarah: {{ayah:2:55:0-9}}.",
+   "ar": "يقول ابن كثير إن هذا مفسر في سورة البقرة: {{ayah:2:55:0-9}}.",
+   "src": [
+    "K3",
+    "K4"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 18,
+    "en": "openly, for the eyes to see",
+    "ar": "جهرة: عيانا",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 29,
+    "en": "the clear signs",
+    "ar": "البينات: الآيات الواضحة",
+    "src": [
+     "M1",
+     "E4"
+    ]
+   },
+   {
+    "w": 30,
+    "en": "so We pardoned",
+    "ar": "فعفونا: فتجاوزنا",
+    "src": [
+     "M1",
+     "E5"
+    ]
+   }
+  ]
+ },
+ "154": {
+  "theme": {
+   "en": "When Musa's people refused to commit to the Torah's rulings, Allah raised the mountain above them. He commanded them to enter the gate of Jerusalem bowing down, and not to transgress by fishing on the Sabbath. He took a firm covenant from them, and they broke it.",
+   "ar": "لما امتنع قوم موسى من الالتزام بأحكام التوراة، رفع الله الجبل فوقهم. وأمرهم أن يدخلوا باب بيت المقدس ساجدين، وألا يعتدوا بالصيد يوم السبت. وأخذ عليهم عهدا مؤكدا، فنقضوه.",
+   "src": [
+    "M1",
+    "N1",
+    "K1"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir links the raising of the mountain to the words {{ayah:7:171:0-9}}.",
+   "ar": "يربط ابن كثير رفع الجبل بقوله تعالى: {{ayah:7:171:0-9}}.",
+   "src": [
+    "K1"
+   ]
+  },
+  "action": {
+   "en": "Recall a promise you have made to someone, and take one step towards keeping it.",
+   "ar": "تذكر وعدا قطعته لأحد، واخط خطوة نحو الوفاء به.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "the mountain",
+    "ar": "الطور: الجبل",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   },
+   {
+    "w": 12,
+    "en": "you transgress, go beyond what is allowed",
+    "ar": "تعدوا: تتجاوزوا المباح إلى الممنوع",
+    "src": [
+     "B1",
+     "T3"
+    ]
+   },
+   {
+    "w": 17,
+    "en": "a covenant",
+    "ar": "ميثاقا: عهدا مؤكدا",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 18,
+    "en": "firm, strong",
+    "ar": "غليظا: شديدا",
+    "src": [
+     "M1",
+     "K2"
+    ]
+   }
+  ]
+ },
+ "155": {
+  "theme": {
+   "en": "Allah cast out of His mercy those of the People of the Book who broke their covenant, denied His signs, killed prophets unjustly and said their hearts were covered. Rather, He sealed their hearts because of their disbelief, so they do not believe, except a little.",
+   "ar": "طرد الله من رحمته من نقضوا العهد من أهل الكتاب، وكفروا بآياته، وقتلوا الأنبياء ظلما، وقالوا إن قلوبهم مغطاة. والحق أن الله ختم على قلوبهم بسبب كفرهم، فلا يقع منهم الإيمان إلا في القليل.",
+   "src": [
+    "M1",
+    "N1",
+    "T1"
+   ]
+  },
+  "note": {
+   "en": "What does \"a little\" mean? One explanation is a small amount of faith that does not benefit them. Another is a small number of people, Abdullah ibn Salam and his companions, whose hearts were not sealed.",
+   "ar": "ما المراد بالقليل؟ من الأقوال أنه إيمان يسير لا ينفعهم. ومنها أنه عدد يسير من الناس، وهم عبد الله بن سلام وأصحابه، ممن لم يختم الله على قلوبهم.",
+   "src": [
+    "M1",
+    "B1"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir compares their words about their hearts to what the idolaters said: {{ayah:41:5:0-6}}.",
+   "ar": "يشبه ابن كثير كلامهم عن قلوبهم بقول المشركين: {{ayah:41:5:0-6}}.",
+   "src": [
+    "K3"
+   ]
+  },
+  "prayer": {
+   "en": "As you recite this, ask Allah to keep your heart open to His ayahs.",
+   "ar": "عند تلاوة هذه الآية، اسأل الله أن يبقي قلبك مفتوحا لآياته.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "their breaking",
+    "ar": "نقضهم: نكثهم وعدم وفائهم",
+    "src": [
+     "E1",
+     "T1"
+    ]
+   },
+   {
+    "w": 12,
+    "en": "covered, wrapped",
+    "ar": "غلف: عليها أغطية",
+    "src": [
+     "N1",
+     "K2"
+    ]
+   },
+   {
+    "w": 14,
+    "en": "He set a seal",
+    "ar": "طبع: ختم",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "156": {
+  "theme": {
+   "en": "Those who slandered Maryam were cast out of Allah's mercy for their disbelief and for this great lie. They accused her of zina, and she was innocent of it.",
+   "ar": "الذين افتروا على مريم طردهم الله من رحمته بسبب كفرهم وبسبب هذا الكذب العظيم. فقد رموها بالزنى، وهي بريئة منه.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Tabari explains why it is called a great slander: they accused her with no evidence and no proof, though she was innocent.",
+   "ar": "يوضح الطبري سبب تسميته بهتانا عظيما: فقد رموها بذلك من غير دليل ولا برهان، وهي بريئة.",
+   "src": [
+    "T1"
+   ]
+  },
+  "action": {
+   "en": "If you hear talk against someone's honour, let it stop with you, and mention something good about them.",
+   "ar": "إذا سمعت كلاما يمس عرض أحد، فلا تنقله، واذكر عنه شيئا حسنا.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "a slander, a false accusation",
+    "ar": "بهتانا: افتراء على بريء",
+    "src": [
+     "T1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "157": {
+  "theme": {
+   "en": "Some Jews falsely boasted of killing al-Masih Isa, son of Maryam, the messenger of Allah. They did not kill him, and they did not crucify him; it was only made to appear so to them. Those who differed about him are in doubt, without knowledge, following only conjecture.",
+   "ar": "افتخر بعض اليهود كذبا بأنهم قتلوا رسول الله المسيح عيسى ابن مريم. وهم لم يقتلوه ولم يصلبوه، وإنما خيل إليهم ذلك. والمختلفون فيه في شك، ليس عندهم علم، وإنما يتبعون الظن.",
+   "src": [
+    "M1",
+    "M2",
+    "M3"
+   ]
+  },
+  "note": {
+   "en": "How it was made to appear so is told differently. In one report, the likeness of Isa was cast on the man who had led them to him; in another, on a guard set over him. Other accounts are reported too.",
+   "ar": "تختلف الروايات في كيفية ذلك. ففي رواية أن شبه عيسى ألقي على الرجل الذي دلهم عليه، وفي أخرى على رقيب جعلوه عليه. ونقل غير ذلك أيضا.",
+   "src": [
+    "B1",
+    "T5"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 14,
+    "en": "it was made to look alike, confused",
+    "ar": "شبه: جعل ملتبسا بغيره",
+    "src": [
+     "N1",
+     "E2"
+    ]
+   },
+   {
+    "w": 21,
+    "en": "doubt",
+    "ar": "شك: حيرة وعدم يقين",
+    "src": [
+     "M3",
+     "N2"
+    ]
+   },
+   {
+    "w": 30,
+    "en": "conjecture, guessing",
+    "ar": "الظن: التخمين من غير علم",
+    "src": [
+     "M3",
+     "E4"
+    ]
+   }
+  ]
+ },
+ "158": {
+  "theme": {
+   "en": "Allah saved Isa from their plot and raised him to Himself, body and spirit. Allah is Almighty, and no one can overcome Him; He is Wise in His planning and His decree.",
+   "ar": "نجى الله عيسى من مكرهم، ورفعه إليه ببدنه وروحه. والله عزيز لا يغلبه أحد، حكيم في تدبيره وقضائه.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Tabari reads this as the answer to the claim before it: they did not kill him and they did not crucify him, but Allah raised him to Himself and purified him from those who disbelieved.",
+   "ar": "يرى الطبري في هذا ردا على الدعوى السابقة: فهم لم يقتلوه ولم يصلبوه، ولكن الله رفعه إليه وطهره من الذين كفروا.",
+   "src": [
+    "T2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 6,
+    "en": "Almighty, never overcome",
+    "ar": "عزيزا: قويا لا يغالبه أحد",
+    "src": [
+     "M1",
+     "E2"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "Wise in all He decrees",
+    "ar": "حكيما: ذا حكمة في كل ما يقدره ويقضيه",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   }
+  ]
+ },
+ "159": {
+  "theme": {
+   "en": "Most say each of the People of the Book will believe in Isa before \"his death\". They differ on whose death: Isa's, after he descends near the end of time, or that person's, when faith no longer helps. On Resurrection Day, Isa will be a witness over them.",
+   "ar": "يقول أكثر المفسرين إن كل واحد من أهل الكتاب سيؤمن بعيسى قبل \"موته\". واختلفوا في المقصود بالموت: أهو موت عيسى بعد نزوله في آخر الزمان، أم موت ذلك الشخص نفسه حين لا ينفعه الإيمان. ويوم القيامة يكون عيسى شاهدا عليهم.",
+   "src": [
+    "M1",
+    "B1",
+    "S1",
+    "S2"
+   ]
+  },
+  "note": {
+   "en": "One view: the death of Isa, after he descends near the end of time. Another: the death of each person from the People of the Book, who will see the truth at that moment, when faith no longer benefits him.",
+   "ar": "من الأقوال أنه موت عيسى، بعد نزوله قرب آخر الزمان. ومنها أنه موت كل كتابي، إذ يرى الحقيقة في تلك اللحظة، حين لا ينفعه الإيمان.",
+   "src": [
+    "S1",
+    "S2",
+    "B1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 5,
+    "en": "he will surely believe",
+    "ar": "ليؤمنن: ليصدقن حتما",
+    "src": [
+     "K1",
+     "T4"
+    ]
+   },
+   {
+    "w": 13,
+    "en": "a witness, one who testifies to what they did",
+    "ar": "شهيدا: شاهدا يخبر بما عملوه",
+    "src": [
+     "M1",
+     "S2"
+    ]
+   }
+  ]
+ },
+ "160": {
+  "theme": {
+   "en": "Because of the wrongdoing of those Jews who broke their covenant, and because they turned themselves and others away from Allah's path, Allah forbade them some good foods that had been lawful to them.",
+   "ar": "بسبب ظلم اليهود الذين نقضوا عهدهم، وبسبب صرفهم أنفسهم وغيرهم عن طريق الله، حرم الله عليهم بعض المآكل الطيبة التي كانت حلالا لهم.",
+   "src": [
+    "M1",
+    "N1",
+    "T1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains that this was a prohibition by way of punishment. Ibn Kathir mentions the possibility that it was laid down in the Torah, making things unlawful to them that had been lawful before it.",
+   "ar": "يوضح السعدي أن هذا كان تحريم عقوبة. ويذكر ابن كثير احتمال أن يكون ذلك مما شرعه الله في التوراة، فحرم عليهم فيها أشياء كانت حلالا لهم من قبل.",
+   "src": [
+    "S1",
+    "K2"
+   ]
+  },
+  "similar": {
+   "en": "What was forbidden is mentioned in Surah al-An'am, beginning with {{ayah:6:146:0-6}}.",
+   "ar": "ما حرم عليهم مذكور في سورة الأنعام، وأوله: {{ayah:6:146:0-6}}.",
+   "src": [
+    "B1",
+    "K3"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 6,
+    "en": "good, pure foods",
+    "ar": "طيبات: مآكل نقية حسنة",
+    "src": [
+     "M1",
+     "E1"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "and their turning away",
+    "ar": "وبصدهم: وبصرفهم ومنعهم",
+    "src": [
+     "B2",
+     "E2"
+    ]
+   }
+  ]
+ },
+ "161": {
+  "theme": {
+   "en": "Allah also forbade those Jews some good foods as a punishment for taking riba, though He had forbidden it to them, and for consuming people's wealth without right. For the disbelievers among them He has prepared a painful punishment.",
+   "ar": "حرم الله أيضا على أولئك اليهود بعض الطيبات عقوبة لهم على أخذ الربا مع أنه نهاهم عنه، وعلى أخذ أموال الناس بغير حق. وأعد للكافرين منهم عذابا موجعا.",
+   "src": [
+    "M1",
+    "N1",
+    "T9"
+   ]
+  },
+  "note": {
+   "en": "Al-Tabari gives examples of the wealth they took without right: bribes for a judgement, and the price of books they wrote with their own hands and then said were from Allah.",
+   "ar": "يذكر الطبري أمثلة لما أخذوه بغير حق: الرشوة على الحكم، وثمن كتب كانوا يكتبونها بأيديهم ثم يقولون إنها من عند الله.",
+   "src": [
+    "T6",
+    "T7"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "riba: an increase over the original wealth, taken for more delay",
+    "ar": "الربا: زيادة على رأس المال مقابل تأخير الأجل",
+    "src": [
+     "T2"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "without right",
+    "ar": "بالباطل: بغير حق",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "162": {
+  "theme": {
+   "en": "Not all of the People of the Book are like this. The Jews firmly grounded in knowledge, and the believers, believe in what was revealed to the Prophet and before him, establish prayer, give zakah and believe in Allah and the Last Day. A great reward awaits them.",
+   "ar": "ليس كل أهل الكتاب على هذه الصفة. فالمتمكنون في العلم من اليهود، والمؤمنون، يصدقون بالوحي الذي نزل على النبي وبما نزل قبله، ويقيمون الصلاة، ويعطون الزكاة، ويؤمنون بالله واليوم الآخر. وينتظرهم ثواب عظيم.",
+   "src": [
+    "M1",
+    "N1",
+    "T2"
+   ]
+  },
+  "note": {
+   "en": "Ibn Abbas said this was revealed about Abdullah ibn Salam and others with him who entered Islam. Al-Sa'di explains that knowledge settled in their hearts, and its fruit was complete faith and good deeds.",
+   "ar": "قال ابن عباس إن هذه الآية نزلت في عبد الله بن سلام وآخرين معه دخلوا في الإسلام. ويوضح السعدي أن العلم ثبت في قلوبهم، فأثمر لهم إيمانا تاما وأعمالا صالحة.",
+   "src": [
+    "K2",
+    "S1"
+   ]
+  },
+  "reflection": {
+   "en": "In whom have you seen knowledge bear fruit as good deeds?",
+   "ar": "فيمن رأيت العلم يثمر عملا صالحا؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "those firmly grounded",
+    "ar": "الراسخون: الثابتون المتمكنون",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   },
+   {
+    "w": 16,
+    "en": "and those who give",
+    "ar": "والمؤتون: والمعطون",
+    "src": [
+     "M1",
+     "E2"
+    ]
+   }
+  ]
+ }
+}

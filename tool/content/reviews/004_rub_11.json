@@ -1,0 +1,364 @@
+{
+ "148.theme.-4017c48738aff64f": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "148.note.-2d1bde97402d42e6": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "148.action.-49f96988dfa1a633": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "148.similar.-654864da5c10cbea": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "148.vocab3.2e9ddc11aab4f80a": {
+  "verdict": "supported",
+  "id": "E1"
+ },
+ "148.vocab4.5c8523c7a985923e": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "149.theme.-57e32715cd700313": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "149.note.495c96c24ebd876e": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "149.reflection.-7925b46b5504227b": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "149.vocab1.723dbf8b743b8c93": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "149.vocab6.-145833eaedb5f7bf": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "149.vocab13.27795b28dce653ea": {
+  "verdict": "supported",
+  "id": "T5"
+ },
+ "150.theme.-342df5c2c6ce14ae": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "150.note.-3cd1ae230b74f936": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "150.vocab7.-72704f0f8ddeac04": {
+  "verdict": "supported",
+  "id": "E1"
+ },
+ "151.theme.3d3eda63940fe7ea": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "151.note.1a6be79c71c582e3": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "151.vocab3.67a935c13597a1db": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "151.vocab4.2d3e026fb0306cda": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "151.vocab7.030c16b06bbec842": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "152.theme.-1dabc2b0c98fa6a4": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "152.note.-4e293d5c7b7adaf6": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "152.similar.-4e7a3af2128fb7d": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "152.vocab12.52487ddf035a91ff": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "152.vocab15.47246e57b9dc2b52": {
+  "verdict": "supported",
+  "id": "T5"
+ },
+ "153.theme.-4b9bb9deb279751a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "153.note.3d88c1a3befbb6c3": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "153.similar.772aa554dd5c04d6": {
+  "verdict": "partly",
+  "id": "K4",
+  "why": "The statement that this is explained in Surah al-Baqarah stands in K3, which is not cited; K4 holds only the quoted words. EN: \"Ibn Kathir says this is explained in Surah al-Baqarah: {{ayah:2:55:0-9}}.\" AR: \"يقول ابن كثير إن هذا مفسر في سورة البقرة: {{ayah:2:55:0-9}}.\" SRC: K3,K4"
+ },
+ "153.vocab18.0ef612558c6c896e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "153.vocab29.667e2925c12d5859": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "153.vocab30.4892184a1218babe": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "154.theme.5f7eb3abe7452f2e": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "154.action.-adbc9f5cb2f899c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "154.similar.038ef763f38c7e75": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "154.vocab2.-4c89ea986c7a36e5": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "154.vocab12.-182640e6c66caf5a": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "154.vocab17.-3b6c6aaee3800c22": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "154.vocab18.-1c322b20a3692766": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "155.theme.3f9dd240cf68797b": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "155.note.-1a0e3a4c36866091": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "155.prayer.-59272303b1505b2b": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "155.similar.7f57b6741fe97b7f": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "155.vocab1.4d9b4ed90f1f7920": {
+  "verdict": "supported",
+  "id": "E1"
+ },
+ "155.vocab12.-5b82aa6cd252d881": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "155.vocab14.-6d580219ce064f8b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "156.theme.-7031fdaf7650357a": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "156.note.6c08bd6c198e0fcc": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "156.action.5efc87b4ca4f0def": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "156.vocab4.5c62ee80e0df418a": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "157.theme.07a345cdb6410549": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "157.note.-136ddde6cbd6bdf2": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "157.reflection.37fa1ed4491b8c06": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "157.vocab14.-686683417013b024": {
+  "verdict": "supported",
+  "id": "E2"
+ },
+ "157.vocab21.-6d1bb69a2f087c24": {
+  "verdict": "supported",
+  "id": "M3"
+ },
+ "157.vocab30.4e9aefccd623e03b": {
+  "verdict": "supported",
+  "id": "M3"
+ },
+ "158.theme.-20dd69b2f024ef9c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "158.note.-297bfaad766bbca6": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "158.vocab6.5377199bf469bc07": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "158.vocab7.-aed23735d3615e6": {
+  "verdict": "partly",
+  "id": "K1",
+  "why": "The languages differ: English says \"Wise\", while the Arabic says \"متقنا\" (one who does things with perfection), a word none of the cited sentences uses. EN: \"Wise in all He decrees\" AR: \"حكيما: ذا حكمة بالغة في كل ما يقدره ويقضيه\""
+ },
+ "159.theme.50f2ef7728bcb574": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "159.note.-1fa9b55a94156b8e": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "159.vocab5.2787358f85894d5a": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "159.vocab13.4aaaa28042734d6d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "160.theme.11e8450cd547e0c4": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "160.note.3fba405730e1a61a": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "160.similar.3a56b7bd089323b3": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "160.vocab6.-68125a427a7dc278": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "160.vocab9.-6a2c2c453d3e7def": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "161.theme.2b94ef0c3d2ce656": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "161.note.19faa84d0bbdaacd": {
+  "verdict": "supported",
+  "id": "T7"
+ },
+ "161.vocab1.3a03b9aa65166518": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "161.vocab8.-4beab9acb59865f6": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "162.theme.466429ba215efbd1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "162.note.0-7a21858b9fd8e1": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "162.reflection.59438d95b8201ddd": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "162.vocab1.-17e525b7c33a5155": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "162.vocab16.25821b3d3246565f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "153.note.1cc9168655c36bbb": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "153.similar.37c5df2f789b7326": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "156.theme.-4107cc8ed58ab30": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "157.theme.-38d21177d52c31cd": {
+  "verdict": "supported",
+  "id": "M3"
+ },
+ "158.vocab7.-59ebf866a6b64e5b": {
+  "verdict": "partly",
+  "id": "K1",
+  "why": "The strength differs: the Arabic says \"حكمة بالغة\" (consummate wisdom), the English only \"Wise\". The added word is not part of the plain gloss of the printed word. EN: \"Wise in all He decrees\" AR: \"حكيما: ذا حكمة في كل ما يقدره ويقضيه\""
+ },
+ "159.theme.3ce1935c682e27bb": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "The card says without limit that each of the People of the Book will believe in Isa, and only hints at \"more than one view\". It leaves out what the views are: belief after Isa descends (M1, S2), or a forced belief at the person's own death that does not benefit him (S1, B1). A learner could take it that all of them end as accepted believers. EN: \"Most say each of the People of the Book will believe in Isa before “his death”: Isa's, after he descends near the end of time, or, in another view, that person's, when faith no longer helps. On the Day of Resurrection, Isa will be a witness over them.\" AR: \"يقول أكثر المفسرين إن كل واحد من أهل الكتاب سيؤمن بعيسى قبل “موته”، أي موت عيسى بعد نزوله في آخر الزمان، وفي قول آخر موت ذلك الشخص نفسه حين لا ينفعه الإيمان. ويوم القيامة يكون عيسى شاهدا عليهم.\""
+ },
+ "161.note.-67fe7e889971ec40": {
+  "verdict": "supported",
+  "id": "T7"
+ },
+ "162.theme.-20ae5323a64eb6f3": {
+  "verdict": "partly",
+  "id": "T2",
+  "why": "In unvowelled Arabic \"بالمنزل على النبي وبالمنزل قبله\" reads first as \"المنزل\", the house, so a statement of what they believe in is unclear; the English is clear. The rules ask to avoid words that read two ways. EN: \"Not all of the People of the Book are like this. The Jews firmly grounded in knowledge, and the believers, believe in what was revealed to the Prophet and before him, establish prayer, give zakah and believe in Allah and the Last Day. A great reward awaits them.\" AR: \"ليس كل أهل الكتاب على هذه الصفة. فالمتمكنون في العلم من اليهود، والمؤمنون، يصدقون بالوحي الذي نزل على النبي وبما نزل قبله، ويقيمون الصلاة، ويعطون الزكاة، ويؤمنون بالله واليوم الآخر. وينتظرهم ثواب عظيم.\""
+ },
+ "158.vocab7.07a0342d3834b1f2": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "159.theme.-40a1f2d5a595ce16": {
+  "verdict": "partly",
+  "id": "B1",
+  "why": "The Arabic and English attach \"most\" to the wrong point. In B1 the majority view is only that the one believed in is Isa; on \"before his death\" B1 says they differed, and it names those who say it is the death of the person from the People of the Book. S1 and S2 give both readings as possible without ranking them. The card reads as if most commentators hold that it is Isa's death and the other is a side view. EN: \"Most say each of the People of the Book will believe in Isa before \"his death\". They differ on whose death: Isa's, after he descends near the end of time, or that person's, when faith no longer helps. On Resurrection Day, Isa will be a witness over them.\" AR: \"يقول أكثر المفسرين إن كل واحد من أهل الكتاب سيؤمن بعيسى قبل \"موته\". واختلفوا في المقصود بالموت: أهو موت عيسى بعد نزوله في آخر الزمان، أم موت ذلك الشخص نفسه حين لا ينفعه الإيمان. ويوم القيامة يكون عيسى شاهدا عليهم.\""
+ },
+ "162.theme.-1b47b7595d041446": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "159.theme.-50f8a83208bd4616": {
+  "verdict": "supported",
+  "id": "B1"
+ }
+}

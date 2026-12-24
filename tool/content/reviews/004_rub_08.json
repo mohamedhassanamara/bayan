@@ -1,0 +1,382 @@
+{
+ "100.theme.4fef772b839a78ef": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "100.note.62a30413ea002e46": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "100.reflection.-71960bc71d20afec": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "100.vocab1.-5804c54048267fab": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "100.vocab8.-4bd769d9440d8543": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "100.vocab10.-3dd937a7f8e5b4b9": {
+  "verdict": "supported",
+  "id": "K8"
+ },
+ "100.vocab23.4b14467f27b7d831": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "101.theme.-122106f805ea6239": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "101.note.0958fee6268a3400": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "101.action.5a5b659d0803db79": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "101.vocab1.7e90e698c827c081": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "101.vocab6.-433ce895ce664ec3": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "101.vocab8.005b29c6b3718722": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "102.theme.-6dc86b19051f6eaa": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The verse is an instruction to the Prophet for when he leads prayer in battle (M1, N1). The English turns it into a past narrative (\"When the Prophet led... they swapped\"), the Arabic is a general conditional, so the two differ, and the permission to lay weapons down is told as history instead of \"no sin\" when rain troubles them or they are ill (M2). EN: \"Allah teaches His Messenger to lead prayer before the enemy: one group prays armed with him while another guards, then they swap. The disbelievers hope to surprise them. Troubled by rain or illness, they may disarm but stay alert. A humiliating punishment is prepared for the disbelievers.\" AR: \"يعلم الله رسوله كيف يصلي بأصحابه في مواجهة العدو: تصلي معه جماعة تحمل سلاحها وتحرسهم جماعة أخرى، ثم تتبادلان. ويتمنى الكافرون أن يباغتوهم. فإن تأذوا بمطر أو مرض فلهم أن يضعوا السلاح مع بقاء الحذر. وقد أعد للكافرين عذاب مذل.\""
+ },
+ "102.note.-7b7be75788f34bcc": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "102.action.6c61513d245f8de2": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "102.vocab7.04350a3007712f16": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "102.vocab25.1d811df4cbeadff7": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "102.vocab34.7cc7eeea28c391a9": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "102.vocab61.635a792e2395b677": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "103.theme.-3c5d32c35b8cd6fc": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "A ruling without its condition: M1 limits \"may not be delayed without an excuse\" to residence and adds that in travel joining and shortening are allowed. The card drops this, so a traveller would be misled. EN: \"When you finish the prayer, remember Allah standing, sitting and lying down. When fear has gone, perform the prayer in full. Prayer is an obligation on the believers at set times, not to be delayed without an excuse when resident; in travel, joining and shortening prayers are allowed.\" AR: \"إذا فرغتم من الصلاة فاذكروا الله قائمين وقاعدين ومضطجعين. فإذا ذهب الخوف فأدوا الصلاة تامة. فالصلاة فريضة على المؤمنين في أوقات محددة، لا يجوز تأخيرها عنها إلا لعذر في حال الإقامة، أما في السفر فيجوز الجمع والقصر.\""
+ },
+ "103.note.-24a08539776e6fbd": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "103.action.-ce60e8529b0418c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "103.prayer.04ebf9cb32516083": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "103.similar.-2c12a30eafed52d7": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "103.vocab1.2d7aab14113c00e2": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "103.vocab8.59ee5842d7ddc5af": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "103.vocab10.36d456217db07f00": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "103.vocab19.6f9cb89651334221": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "104.theme.-6656dc9363deb324": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "104.note.-1932fb64cc31081f": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "104.similar.6d27205099cf2457": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "104.vocab1.-415e5c095ac8a601": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "104.vocab3.02a6a9d8e73c473e": {
+  "verdict": "supported",
+  "id": "T5"
+ },
+ "104.vocab7.07ec52e9fa6a281f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "104.vocab12.430d1f55af5f4bd5": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "105.theme.-4614c1972fa64ead": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "105.note.2670dac68c6af720": {
+  "verdict": "partly",
+  "id": "T2",
+  "why": "\"His people asked the Prophet to argue for him\" (AR: سأل قومه... يجادل عنه) follows directly on \"a Jewish man\", so in both languages it can be read as the Jewish man's people asking for him; B2 says it was the thief's own people. Also T2 speaks of defending the betrayer against the one claiming his right, a limit the English drops (\"no one is to be defended who...\"). EN: \"A report from Ibn Abbas says that a man of the Ansar stole his neighbour's armour and hid it with a Jewish man. The thief's people then asked the Prophet to argue for the thief. Al-Tabari explains: do not defend one who betrayed a Muslim or person under covenant against whoever claims his right.\" AR: \"في رواية عن ابن عباس أن رجلا من الأنصار سرق درعا من جاره وخبأها عند رجل من اليهود. ثم سأل قوم السارق النبي أن يجادل عن السارق. ويوضح الطبري النهي: لا تدافع عمن خان مسلما أو معاهدا أمام من يطالبه بحقه.\""
+ },
+ "105.action.20fd9a1879bd2056": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "105.vocab5.-4208edc89a6d385b": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "105.vocab9.2556cad28d77232c": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "105.vocab13.-7aa1288aab127f57": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "105.vocab14.6620de875a0afbdb": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "106.theme.1b16a580a7a40355": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "106.note.05c85393d3b134e4": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "106.prayer.-12d4bf654210b963": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "106.vocab0.-447eee2aa2569827": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "106.vocab5.-45c3def8b1c49aa7": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "107.theme.2695ef2e073316e1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "107.note.-534b9ad3b3a6e710": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "107.vocab1.75d64634926e86c3": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "107.vocab4.7ef37b1ae9894eaf": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "107.vocab12.53625fcb3649291b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "107.vocab13.-1ac9cec302e44f68": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "108.theme.-3fb439feec6c4ebb": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "108.note.4d094ee07a538295": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "108.reflection.0d915455f193ab86": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "108.vocab0.-39b54257f6f0360c": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "108.vocab10.18330ba2e42f09ca": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "108.vocab20.-2b6cc26e56c609f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "109.theme.-4ef01e3987b63d14": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "109.note.-5ca4e4dee5f0f7ec": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "109.vocab2.1799ef62e1776de4": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "109.vocab17.-1470132d80d4b745": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "110.theme.4a3a8e6eea9911b4": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "110.note.01b665ebd40e00f8": {
+  "verdict": "partly",
+  "id": "K2",
+  "why": "K2 ties the promise to asking Allah's forgiveness (\"ثم يستغفر الله\"). The card says \"This is for a sin small or great\" / \"وهذا لمن أذنب ذنبا\" with no such condition, which could mislead about forgiveness. EN: \"Ibn Abbas said of this verse that Allah tells His servants of His pardon, forbearance, generosity and vast mercy. Whoever commits a sin, small or great, then asks Allah for forgiveness finds Him Forgiving and Merciful, even if his sins were greater than the heavens, the earth and the mountains.\" AR: \"قال ابن عباس في هذه الآية إن الله أخبر عباده بعفوه وحلمه وكرمه وسعة رحمته. فمن أذنب ذنبا صغيرا أو كبيرا ثم طلب المغفرة من الله وجده غفورا رحيما، ولو كانت ذنوبه أعظم من السماوات والأرض والجبال.\""
+ },
+ "110.reflection.-2fa68e96fcc1e3c3": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "110.vocab2.527d7fff82562a59": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "110.vocab9.19162eb56d63099c": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "111.theme.4a230cb41cc1d880": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "111.note.-1414e4504c87af82": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "111.action.5c3e067cc72f30ea": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "111.similar.-3831773fb04f637f": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "111.vocab1.50088237af058be6": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "111.vocab2.-15d3cbb1f69c6e3f": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "112.theme.-68a9dd71ce650754": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "112.note.6fbe50c0000a8c0e": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "112.action.5e4996abd53fa618": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "112.vocab6.7bd79031db16c7df": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "112.vocab8.-6e8cde332f3e59e2": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "112.vocab10.-76c1d6d122a44095": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "112.vocab11.217d96f391d53cc5": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "113.theme.-d673201607cf910": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "113.note.19b4566cf6b9885d": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "113.reflection.-4095222dfb34f8bb": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "113.vocab5.685c95597b5cc090": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "113.vocab9.-196374be987dd7f0": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "113.vocab22.5a6b1b10e33fc70f": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "102.theme.6bb695f615c59e9a": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "103.theme.5ea07919e95ee9ff": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "105.note.-37deac47a54c4ac0": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "106.prayer.-1e71b8023855791b": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "110.note.5a4acb6abccc09bf": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "111.note.0939fcee4ea83cbc": {
+  "verdict": "supported",
+  "id": "T2"
+ }
+}

@@ -1,0 +1,274 @@
+{
+ "1.theme.-3aa12f6f58594313": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "1.note.-78919d56d82355a8": {
+  "verdict": "supported",
+  "id": "T5"
+ },
+ "1.reflection.-476b19200ab4dc62": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "1.vocab12.144229159e109551": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "1.vocab22.26dea0fd69b51e6b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "1.vocab27.-57046049d1fa1c6d": {
+  "verdict": "supported",
+  "id": "S4"
+ },
+ "2.theme.-5e3cb779760a10b0": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "2.note.5c9677ec4b0095ed": {
+  "verdict": "supported",
+  "id": "K6"
+ },
+ "2.action.05e673a9faaad568": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "2.vocab1.-52921f0bd47d2b5": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "2.vocab5.1ed2c4a2f497b27d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "2.vocab14.-6ea928a1f31bfd05": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "3.theme.-2c35938fc7e22052": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "3.note.05397ce7cf7c3431": {
+  "verdict": "supported",
+  "id": "B4"
+ },
+ "3.similar.-1e9d64f7c1a9ecb3": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "3.vocab3.606c4c11818181b4": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "3.vocab8.588e8b59e8794576": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "The printed word is the verb طاب alone, but the gloss \"what you choose\" / \"ما وقع عليه اختياركم\" also takes in its neighbour ما, so it does not fit the word. EN: \"was pleasing, here was chosen by you\" AR: \"طاب: حسن، والمراد هنا وقع عليه اختياركم\""
+ },
+ "3.vocab27.4d209d056726ed83": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "4.theme.0a7df74ac9a4e54c": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "4.note.66d0f4e8161a03d2": {
+  "verdict": "partly",
+  "id": "S3",
+  "why": "The same sentence (S3) makes the woman's giving valid only if she is of sound judgement; the card states the exception for what she gives without that condition. EN: \"Al-Sa'di draws two points from this. The bridal gift becomes the woman's own property by the marriage contract. And her guardian has no share in it, except what she willingly gives, provided she is of sound judgement.\" AR: \"يستخلص السعدي من هذا أمرين: أن المهر يصير ملكا للمرأة بعقد الزواج، وأن وليها ليس له منه شيء إلا ما أعطته برضاها، بشرط أن تكون رشيدة.\""
+ },
+ "4.vocab2.61e80ed04fb28d7b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "4.vocab3.-299800c212d8e4a8": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "4.vocab12.-eb0be467e68f5a3": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "5.theme.-104e5b91d13df922": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "5.note.0d6a5987ea1d579e": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "5.action.-12171deaafb58d82": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "5.vocab2.1ab25e2f5ce66801": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "5.vocab8.29ecfa79162f2302": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "5.vocab15.0e6e4920dc976d75": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "6.theme.-61d04e9a30744aa8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "6.note.-60c740e4bf2e9108": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "6.vocab0.-5a6879615e7860ed": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "6.vocab9.2c35d780adedf217": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "6.vocab16.-21fc81368cc6ac8d": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "6.vocab22.-17d25dc2e11fac00": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "7.theme.599f52b34744626a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "7.note.79269692abeb4f42": {
+  "verdict": "supported",
+  "id": "S5"
+ },
+ "7.vocab1.1681c695d31914a3": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "7.vocab5.-bded9dc26a19098": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "7.vocab18.55c9d4aa32e5bd9e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "8.theme.376882e82d35622d": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The languages differ in strength on a disputed ruling: English says two tafsirs explain the giving as recommended, while Arabic states as fact that it is recommended (\"وهذا العطاء مستحب\"). English also joins the three groups with \"and\" where Arabic has \"or\" (N1: أو). EN: \"When relatives who do not inherit, or orphans, or the poor are present as an estate is divided, let something be given to them from it before the division, and let kind words be spoken to them. Al-Mukhtasar and al-Muyassar explain this giving as recommended.\" AR: \"إذا حضر تقسيم التركة أقارب لا يرثون، أو يتامى، أو فقراء، فليعطوا شيئا منها قبل القسمة، وليسمعوا قولا حسنا. ويفسر المختصر والميسر هذا العطاء بأنه على سبيل الاستحباب.\""
+ },
+ "8.note.5ea35ace73b9ef05": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "8.action.-1007779efad8d1a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "8.vocab2.-65d914077f3f6670": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "8.vocab6.-3c9449a99730b1e2": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "8.vocab7.-76b6426d98de4fb7": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "9.theme.-b1f54586bb523d1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "9.note.-1b6faebb4b928992": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "9.reflection.-20aec1fb79eb099f": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "9.vocab6.-3cbf27cef9e703fb": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "9.vocab7.2fca813e011c2d4e": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "Arabic says more than English: it adds \"young and helpless\" as the meaning here, while English has only \"weak\"; and \"helpless\" is in B2, not in the cited sentences. EN: \"weak, here young and helpless\" AR: \"ضعافا: جمع ضعيف، والمراد هنا صغار عاجزون\" SRC: N1,B2"
+ },
+ "9.vocab14.067ba5b911023045": {
+  "verdict": "supported",
+  "id": "B4"
+ },
+ "10.theme.-5dabd1f86c87f91c": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "10.note.5a6e4fc2c4c163c7": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "10.prayer.-616fb184f7b373be": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "10.vocab5.2c8b97fc5835382b": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "10.vocab11.753a3faaea678e80": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "10.vocab12.1ad18523e43e14e8": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "11.theme.12ff8489f322b658": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "11.note.-4a15f02da8c78538": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "11.vocab0.-1fa95ddf19979e60": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "11.vocab6.471996a551432acb": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "11.vocab63.76c71a99226340b1": {
+  "verdict": "supported",
+  "id": "M3"
+ },
+ "3.vocab8.6c3c4af01880a1ae": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "4.note.-428b985a427bde90": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "8.theme.4c217fc1e2a1d312": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "9.vocab7.0e6bd9d9e48a3e18": {
+  "verdict": "supported",
+  "id": "B2"
+ }
+}

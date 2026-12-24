@@ -1,0 +1,518 @@
+{
+ "36.theme.-1e2765a308705009": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "36.note.-5d30fd81a2c21e1f": {
+  "verdict": "supported",
+  "id": "B6"
+ },
+ "36.action.-666ee40f19c86b7d": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "36.similar.54c996b74333bdba": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "36.vocab16.-465eea6aceffcb6d": {
+  "verdict": "supported",
+  "id": "B4"
+ },
+ "36.vocab30.-bdfa9fcca2cd245": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "36.vocab31.-d6e6e7e99619c29": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "37.theme.6fc6b0cf3dec3954": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "37.note.-514d20b2adaf7df7": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "37.reflection.-6a987de5d5bc7043": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "37.vocab1.-4ee2a2724f8c0747": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "37.vocab5.-443c90cd2bd3a1c5": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "37.vocab14.4c7ff6aaedeeb1b3": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "38.theme.1ae83b507e9e688d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "38.note.-78f8c18f0f42cdd6": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "38.action.4cd264274b92bdba": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "38.similar.-37027d96c7a676d7": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "38.vocab3.5aa720d82eb203a3": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "38.vocab15.-2b575d94f5356743": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "39.theme.6cbca1e9f2c0f7cb": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "39.note.-17076c70c07b755": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "39.vocab9.732eed5c484d3163": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "39.vocab14.-3a213555b16a5f55": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "40.theme.5c3e289faf5b809d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "40.note.-3a5182145d35a5c6": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "40.action.3d39821ab7aab1d9": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "40.similar.64bc552f38a795aa": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "The lead-in says the quoted words are about \"the good and evil\" a person does, but 99:7 speaks only of good; the words on evil are 99:8, which stands in S2 and is neither quoted nor cited. EN: \"To show that not even the smallest good deed is lost, al-Sa'di quotes {{ayah:99:7:0-5}}.\" AR: \"لبيان أن أصغر حسنة لا تضيع، يستشهد السعدي بقوله تعالى: {{ayah:99:7:0-5}}.\""
+ },
+ "40.vocab4.4ac902b0a06ce409": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "40.vocab9.73da58090b51bbc3": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "40.vocab12.-346597464b7283c0": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "41.theme.079b4e30e7ecd7ce": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "41.note.-a980cd27c4b32e6": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "41.action.-5d69da9c28ff08df": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "41.similar.-d3d86fff46ca023": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "41.vocab5.53f21dd6793f06db": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "41.vocab6.3f78d881300146d7": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "42.theme.-55e28ebe23d5ded0": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "42.note.7ab0d38981101f31": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "42.similar.65d8366556fb73fd": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "42.vocab1.55f52e5c8db09602": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "42.vocab7.-599ee607a8ddbfc2": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "43.theme.-7c1d6a0f993bccd7": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "In the English, \"ill, travelling or impure without usable water\" can be read as if illness or travel alone allowed wiping with earth, with the lack of water tied only to \"impure\"; \"impure\" is also loose, since what is meant is ritual impurity. M1 and N2 speak of an illness in which water cannot be used, and of finding no water. The Arabic ties the condition to all cases but should name the illness as clearly. EN: \"Do not pray while drunk, until you know what you say; this preceded wine's complete prohibition. Nor in major impurity until bathing, though mosques may be passed through. If illness prevents using water, or travellers or the ritually impure find none, wipe face and hands with clean earth.\" AR: \"لا تصلوا في حال السكر حتى تميزوا كلامكم، وكان هذا قبل تحريم الخمر تحريما تاما. ولا تصلوا في حال الجنابة حتى تغتسلوا، ويجوز فيها المرور في المساجد دون بقاء. ومن منعه المرض من استعمال الماء، أو كان مسافرا أو محدثا فلم يجد ماء، فليمسح وجهه ويديه من تراب طاهر.\""
+ },
+ "43.note.-14e595c400975858": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "43.prayer.-69649aac5f9ceaac": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "43.similar.6722afca71b839cd": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "43.vocab7.-2471ecf28a8d1a9b": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "43.vocab13.3ea65eafbbb8563b": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "43.vocab37.582acd73890aad22": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "43.vocab38.38899e7a2cfe8a2b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "44.theme.771e9f90b6cc2aa5": {
+  "verdict": "supported",
+  "id": "T7"
+ },
+ "44.note.22f7aa8140eac1ae": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "44.vocab8.-7c55bc9b20d7e27b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "44.vocab9.-5d513238be2bac07": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "45.theme.47bd2340a31ea1e7": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "45.note.-996b914cfd8763f": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "45.reflection.6c9905dabb6df13b": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "45.vocab5.389bb8807b4274fc": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "45.vocab8.652fc96fd6b20df3": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "46.theme.7c345108a3ac0cd4": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "46.note.1fff95e7ff57ffcd": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "46.action.60d2d447c488d647": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "46.similar.-38a2159891cdfbd4": {
+  "verdict": "supported",
+  "id": "K4"
+ },
+ "46.vocab3.-15c01755fc47583e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "46.vocab14.7c4bd3b64e3e74fd": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "46.vocab16.01aef7564ed203f8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "46.vocab29.-71f72f3c53af2777": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "47.theme.-3cd443dca555f980": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "47.note.-4e5217e0462f3eec": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "47.vocab7.281a8c24d2438731": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "47.vocab13.-57c2165e44601d3c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "47.vocab27.38ebcffec356d9d0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "48.theme.102df0abec3bd34e": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "\"Sins below it\" leaves out disbelief. M1 says what is forgiven to whom He wills is what is below shirk and disbelief, and N1 says major disbelief is not forgiven either. A learner could take disbelief without idol-worship to be among the forgivable sins. EN: \"Allah does not forgive that partners be associated with Him, for whoever dies upon that. Sins below shirk and disbelief He forgives for whom He wills by His bounty, or punishes whom He wills by His justice. Whoever associates others with Allah has invented a tremendous sin.\" AR: \"لا يغفر الله أن يجعل له شريك، لمن مات على ذلك. وما كان دون الشرك والكفر من الذنوب يغفره لمن أراد بفضله، أو يعذب به من أراد بعدله. ومن أشرك بالله غيره فقد اختلق ذنبا عظيما.\""
+ },
+ "48.note.-1b124c72f7375186": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "48.prayer.-2224c817c4da77e7": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "48.vocab5.-22d86122dbcd6058": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "48.vocab17.79670eaa319cd118": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "49.theme.0465be74128f6736": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "49.note.61d31f6f94e747bf": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "49.reflection.29d666bc60490d08": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "49.similar.40728ad425adf45a": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "49.vocab4.-63c7d563ea45daa": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "49.vocab13.-79e5e61925238435": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "50.theme.-461ca2dcdb8b96e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "50.note.2f6adbc46569bbcb": {
+  "verdict": "partly",
+  "id": "K1",
+  "why": "English says \"their righteous forefathers\"; K1 and the Arabic call the deeds righteous, not the forefathers, so the English adds a claim. EN: \"Ibn Kathir mentions among their claims that they relied on the good deeds of their forefathers, though Allah has judged that the deeds of fathers do not avail their children at all.\" AR: \"يذكر ابن كثير من دعاواهم أنهم اعتمدوا على أعمال آبائهم الصالحة، مع أن الله قضى بأن أعمال الآباء لا تنفع الأبناء شيئا.\""
+ },
+ "50.vocab2.4e43abb2ad9c39d5": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "50.vocab8.425bf7f799c296cb": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "50.vocab9.3196b1c7e02ab586": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "51.theme.5172cd50b784327a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "51.note.4a8c3f2df6bb84fd": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "51.vocab15.-5bedf8053e91cd0d": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "51.vocab19.6d7f016aab1734aa": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "52.theme.-6d0c956672ea1bfe": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "52.note.6ee56884fcfd579e": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "52.similar.4a8f34eb9e837d59": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "52.vocab2.60bcac6d859bd12e": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "53.theme.-278087a277a2a92f": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "53.note.5d7187d8a470e8c9": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "53.similar.0667243517b317fa": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "53.vocab2.1ef0aa96219eb44a": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "53.vocab9.-5d3156388467e721": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "54.theme.-4b5e34507e68eff5": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "54.note.-10cd2a4769bf5592": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "54.reflection.7b1e11788e914498": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "54.vocab1.06a9e644835216e0": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "54.vocab11.3106de27914dceab": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "54.vocab14.5d08a29fe54af4eb": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "55.theme.-9a058263f08b979": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "55.note.-378682143a3fc6b9": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "55.vocab6.-23f37ba2ed9fa628": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "55.vocab10.-2f2494d572e269ef": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "56.theme.-405ebd187d191f8e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "56.note.-1c1433f37ad54e08": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "56.prayer.-b99f5cc9952ede3": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "56.vocab8.-2096de66547f0713": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "56.vocab18.5f246f133328e3e8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "57.theme.-21fd595215af1188": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "57.note.71bcd105820d5072": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "57.action.59e50f96d6949024": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "57.vocab10.-281b307183f18ecc": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "57.vocab16.-4fed076b7986290d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "57.vocab19.-3d42e4a9c60047d9": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "40.similar.-6bfe2b96aeffbfa1": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "43.theme.-2484f932695e5a73": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "43.prayer.-3cd0928c077e2072": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "45.note.-650ef4866d2b5cb8": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "48.theme.-149f521957b38b47": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "49.similar.-58210f8de8b1bdea": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "50.note.182a39eb95275ca5": {
+  "verdict": "supported",
+  "id": "K1"
+ }
+}

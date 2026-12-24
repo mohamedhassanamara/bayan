@@ -1,0 +1,364 @@
+{
+ "58.theme.-129959edd5d55c36": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "58.note.-67a4f0f3e3f81bb2": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "58.action.593f1e9922e57329": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "58.vocab5.0c2d0703c3b3b5c4": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "58.vocab13.35929e6510a8b2d4": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "58.vocab14.53cc05460acc4785": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "59.theme.0af044ab63a65c2a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "59.note.6ef1d8bc5d058a74": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "59.reflection.-2163c074a4f36790": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "59.vocab11.42e17f1f072aa2fc": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "59.vocab14.-7844570ba3d01eb0": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "59.vocab27.2dbb4290ed08fb1a": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "60.theme.758e0dfbccb52078": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "60.note.51a5db9fa59d386a": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "60.reflection.-27bdf170cad78bf0": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "60.vocab4.-3c707d4b98baf59": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "60.vocab16.4cf4d23d6abdc34f": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "60.vocab18.48884e8d8c8e55c6": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "61.theme.-7bd9cf93e410c304": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "61.note.413bb74dabfb785b": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "61.similar.-1e0dbf2bd582dc54": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "61.vocab3.55439a828e9ad4c3": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "61.vocab12.6023f4c0cdf7f515": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "62.theme.-2b375da34159acc9": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "62.note.313e55a68c8982d1": {
+  "verdict": "supported",
+  "id": "T5"
+ },
+ "62.vocab3.-1af97b509a517f0": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "62.vocab9.5522c2e7da6d2891": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "62.vocab15.000ed1c5d4e57850": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "63.theme.-47940f3e0b16a396": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "63.note.5c81ec717c710e92": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "63.action.-42cb8ed11ce5102e": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "63.vocab7.345862b7f2bc6c95": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "63.vocab9.1078a6f1bb223f1f": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "63.vocab15.516ac19d8d9c2169": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "64.theme.-4a842144d823f866": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "64.note.1b244c4bb2b5d833": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "64.prayer.4de5072ce6e2e1c9": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "64.vocab5.-44467c42dc5846aa": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "64.vocab14.-1fd92746f280ad93": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "64.vocab21.-40db2775ec4388f7": {
+  "verdict": "supported",
+  "id": "S4"
+ },
+ "65.theme.7bc5dd65260a20de": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "65.note.-566774bfb64b9fca": {
+  "verdict": "supported",
+  "id": "B4"
+ },
+ "65.prayer.6b7ac15f01471640": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "65.vocab5.-3ee00a3611e0f0a0": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "65.vocab7.-137d456feb6c6fe1": {
+  "verdict": "supported",
+  "id": "T5"
+ },
+ "65.vocab14.10316a8fa1d0ddc6": {
+  "verdict": "supported",
+  "id": "T6"
+ },
+ "66.theme.6fb6c603d3362d08": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "66.note.22fa36cee824b9f6": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "66.action.2aead71ddee5bdfb": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "66.vocab2.-2dae3bc747363a2": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "66.vocab20.-2413de39233c4253": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "66.vocab26.2f930dd62258850c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "67.theme.-77f6422868501773": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "67.note.-6b8950c7f9a5c17d": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "67.vocab3.-64ec44869e777e81": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The English adds \"from\", which belongs to the separate word before it (word 2), while the Arabic gloss rightly gives only the printed word; the two do not match. EN: \"Our own presence, with Us\" AR: \"لدنا: عندنا\""
+ },
+ "67.vocab4.720f71571ef41066": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "68.theme.-11fbce19b70d4665": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "68.note.75e52579a7f14250": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "68.prayer.2c017fc1e281a3c8": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "68.vocab0.-e08e9809417a1c4": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "68.vocab1.34dfba76deac1e36": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "69.theme.0-670b2d4e23a07f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "69.note.6793075088ada7a7": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "69.reflection.-2c0f55341e4d3f86": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "69.vocab12.-45268b44734e72ab": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "69.vocab13.-14177e45e85dde3b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "69.vocab17.7feb7c9b3c30e8bd": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "70.theme.71e9b2230060acef": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "70.note.4118406f73beb1dd": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "70.action.5eba79670ef95fed": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "70.vocab1.722a13eb1112036d": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "70.vocab4.-15f9f732639f79e": {
+  "verdict": "supported",
+  "id": "T5"
+ },
+ "71.theme.4537a502f6382e6e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "71.note.45cd8415c63a2dae": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "71.similar.43890111449f19a6": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "71.vocab4.-b6bd06dbf464259": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "71.vocab5.-3f8c3090bbaa9f49": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "71.vocab6.-814586275674e70": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "72.theme.-cb8952db94026b0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "72.note.-5690b626462e05f5": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "72.vocab3.57dcce4d34a09172": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "72.vocab16.-1171eb15c5a01830": {
+  "verdict": "supported",
+  "id": "B5"
+ },
+ "73.theme.03659d9c08b0c524": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The languages differ: the English has him wish to win \"the great things\" they won, as the source does (بعظيم ما ظفروا به), but the Arabic only says \"the like of what they won\" and leaves out the greatness. EN: \"But if a favour from Allah reached the believers, victory or gains, the one who had stayed behind spoke as if there had been no affection between him and them: if only he had been with them, to win the great things they won.\" AR: \"أما إذا نال المؤمنين فضل من الله بنصر أو غنيمة، فإن الذي تخلف عنهم يتكلم كأنه لم تجمعه بهم محبة، فيتمنى لو كان معهم ليظفر بالخير العظيم الذي ظفروا به.\""
+ },
+ "73.note.425e2255f90e1a4d": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "73.action.661e70a1db2e4820": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "73.vocab11.758838ac97e852f2": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "73.vocab15.48fc875dcb7888da": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "67.note.-1e7858291c0e3048": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "67.vocab3.-31fe97e6e5acac70": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "73.theme.-43255a66ec84702a": {
+  "verdict": "supported",
+  "id": "M1"
+ }
+}

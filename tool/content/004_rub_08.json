@@ -1,0 +1,765 @@
+{
+ "100": {
+  "theme": {
+   "en": "Whoever emigrates from the land of disbelief to the land of Islam, seeking Allah's pleasure, will find a place to move to, with honour and ample provision. If death comes on the way, the reward is still established with Allah, who is Forgiving and Merciful.",
+   "ar": "من يهاجر من بلد الكفر إلى بلد الإسلام طلبا لرضا الله يجد مكانا يتحول إليه، فيه العزة وسعة الرزق. وإن أدركه الموت في الطريق فأجره ثابت عند الله، والله غفور رحيم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi passes on a report about a sick old man of Banu Layth. When he heard this verse he swore he would not spend the night in Makkah. He was carried out on a bed, and death reached him at al-Tan'im.",
+   "ar": "ينقل البغوي رواية عن شيخ كبير مريض من بني ليث، أقسم حين سمع هذه الآية ألا يبيت ليلته في مكة، فخرجوا به محمولا على سرير، فأدركه الموت في التنعيم.",
+   "src": [
+    "B2"
+   ]
+  },
+  "reflection": {
+   "en": "The one who died on the way did not lose the reward. Which good work would you like to begin, even if you do not know whether you will finish it?",
+   "ar": "من مات في الطريق لم يفته الأجر. فأي عمل صالح تحب أن تبدأه، حتى لو لم تعرف هل ستتمه؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "he emigrates, leaves one land for another",
+    "ar": "يهاجر: يترك أرضا إلى أرض أخرى",
+    "src": [
+     "T1",
+     "M1"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "a place to move to; Mujahid said: a way out of what one dislikes",
+    "ar": "مراغما: مكانا يتحول إليه، وقال مجاهد: مبتعدا عما يكره",
+    "src": [
+     "B1",
+     "K5"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "and ampleness, here in provision",
+    "ar": "وسعة: واتساعا، والمراد هنا في الرزق",
+    "src": [
+     "K8",
+     "N1"
+    ]
+   },
+   {
+    "w": 23,
+    "en": "has become established",
+    "ar": "وقع: ثبت",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "101": {
+  "theme": {
+   "en": "When you travel, there is no sin in shortening the prayers of four units to two if you fear harm from the disbelievers, whose enmity towards you is plain. The authentic Sunnah establishes that shortening is allowed in safe travel too.",
+   "ar": "إذا سافرتم فلا إثم عليكم في قصر الصلاة الرباعية إلى ركعتين إن خفتم أذى الكافرين، وعداوتهم لكم ظاهرة. وقد ثبت بالسنة الصحيحة أن القصر جائز في السفر الآمن أيضا.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Why is fear mentioned? Al-Muyassar explains that most journeys of the Muslims in early Islam were dangerous. Al-Sa'di adds that \"no sin\" removes a worry people may have, and does not prevent shortening from being the better choice.",
+   "ar": "لماذا ذكر الخوف؟ يوضح التفسير الميسر أن أغلب أسفار المسلمين في بداية الإسلام كانت مخوفة. ويضيف السعدي أن نفي الإثم يزيل وهما قد يقع في النفوس، ولا يمنع أن يكون القصر هو الأفضل.",
+   "src": [
+    "N1",
+    "S2",
+    "S3"
+   ]
+  },
+  "action": {
+   "en": "Before your next trip, read from a source you trust how the traveller prays.",
+   "ar": "قبل سفرك القادم، اقرأ في مصدر تثق به كيف يصلي المسافر.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "you travelled",
+    "ar": "ضربتم: سافرتم",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "sin, blame",
+    "ar": "جناح: إثم وحرج",
+    "src": [
+     "S2",
+     "N1"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "you shorten; here, from four units to two",
+    "ar": "تقصروا: تجعلوا الشيء أقصر، والمراد هنا من أربع ركعات إلى ركعتين",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "102": {
+  "theme": {
+   "en": "Allah teaches His Messenger to lead prayer before the enemy: one group prays armed with him while another guards, then they swap. The disbelievers hope to surprise them. Troubled by rain or illness, they may disarm but stay alert. A humiliating punishment is prepared for the disbelievers.",
+   "ar": "يعلم الله رسوله كيف يصلي بأصحابه في مواجهة العدو: تصلي معه جماعة تحمل سلاحها وتحرسهم جماعة أخرى، ثم تتبادلان. ويتمنى الكافرون أن يباغتوهم. فإن تأذوا بمطر أو مرض فلهم أن يضعوا السلاح مع بقاء الحذر. وقد أعد للكافرين عذاب مذل.",
+   "src": [
+    "M1",
+    "M2",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "This is one form of the prayer in danger. Al-Sa'di says that it is authentically reported from the Prophet in many forms, all of them allowed. Ibn Kathir explains that situations differ: where the enemy stands, for example, and how many units the prayer has.",
+   "ar": "هذه إحدى صور صلاة الخوف. ويذكر السعدي أنها صحت عن النبي على وجوه كثيرة كلها جائزة. ويوضح ابن كثير أن الأحوال تختلف، كموقع العدو وعدد ركعات الصلاة.",
+   "src": [
+    "S3",
+    "K1"
+   ]
+  },
+  "action": {
+   "en": "Some guarded while others prayed. Look after the children or the phone for a while, so that someone at home can pray in calm.",
+   "ar": "كان بعضهم يحرس وبعضهم يصلي. تول أمر الأطفال أو الهاتف قليلا، ليصلي أحد أهل بيتك في هدوء.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 7,
+    "en": "a group",
+    "ar": "طائفة: جماعة",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 25,
+    "en": "their caution, their guard",
+    "ar": "حذرهم: احترازهم وانتباههم",
+    "src": [
+     "M2",
+     "N1"
+    ]
+   },
+   {
+    "w": 34,
+    "en": "and your belongings",
+    "ar": "وأمتعتكم: وما معكم من زاد وأغراض",
+    "src": [
+     "N2",
+     "E6"
+    ]
+   },
+   {
+    "w": 61,
+    "en": "humiliating",
+    "ar": "مهينا: مذلا مخزيا",
+    "src": [
+     "M2",
+     "N3"
+    ]
+   }
+  ]
+ },
+ "103": {
+  "theme": {
+   "en": "When you finish the prayer, remember Allah standing, sitting and lying down. When fear has gone, perform the prayer in full. Prayer is an obligation on the believers at set times, not to be delayed without an excuse when resident; in travel, joining and shortening prayers are allowed.",
+   "ar": "إذا فرغتم من الصلاة فاذكروا الله قائمين وقاعدين ومضطجعين. فإذا ذهب الخوف فأدوا الصلاة تامة. فالصلاة فريضة على المؤمنين في أوقات محددة، لا يجوز تأخيرها عنها إلا لعذر في حال الإقامة، أما في السفر فيجوز الجمع والقصر.",
+   "src": [
+    "M1"
+   ]
+  },
+  "note": {
+   "en": "Remembrance is encouraged after every prayer, but Ibn Kathir says it is stressed more after the prayer in danger, because that prayer is lightened. Al-Sa'di adds that fear occupies the heart and body then, and that remembering Allah is among the greatest things that strengthen the heart.",
+   "ar": "الذكر مرغب فيه بعد كل صلاة، لكن ابن كثير يذكر أنه آكد بعد صلاة الخوف لما فيها من التخفيف. ويضيف السعدي أن الخوف يشغل فيها القلب والبدن، وأن ذكر الله من أعظم ما يقوي القلب.",
+   "src": [
+    "K1",
+    "S3",
+    "S5"
+   ]
+  },
+  "similar": {
+   "en": "Al-Tabari compares this to the words addressed to the believers when they meet an enemy: {{ayah:8:45:6-11}}.",
+   "ar": "يشبه الطبري هذا بما خوطب به المؤمنون عند لقاء العدو: {{ayah:8:45:6-11}}.",
+   "src": [
+    "T3"
+   ]
+  },
+  "action": {
+   "en": "Remember Allah once while standing at a chore, once while sitting, and once as you lie down to sleep.",
+   "ar": "اذكر الله مرة وأنت واقف في عمل، ومرة وأنت جالس، ومرة حين تستلقي للنوم.",
+   "from": "theme"
+  },
+  "prayer": {
+   "en": "As you get ready for the next prayer, recall that Allah has given it its own time, and come to it calmly within that time.",
+   "ar": "حين تستعد للصلاة القادمة، تذكر أن الله جعل لها وقتا خاصا بها، وأقبل عليها في وقتها بهدوء.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "you finished, completed",
+    "ar": "قضيتم: فرغتم وأتممتم",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "your sides, that is, while lying down",
+    "ar": "جنوبكم: جمع جنب، أي وأنتم مضطجعون",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "you became calm and safe",
+    "ar": "اطمأننتم: سكنتم وأمنتم",
+    "src": [
+     "M1",
+     "B2"
+    ]
+   },
+   {
+    "w": 19,
+    "en": "with a fixed time",
+    "ar": "موقوتا: محدد الوقت",
+    "src": [
+     "M1",
+     "B2"
+    ]
+   }
+  ]
+ },
+ "104": {
+  "theme": {
+   "en": "In that fighting, Allah tells the believers not to weaken in pursuing their enemy among the idolaters. If they feel pain, the enemy feels it too, but they hope for reward and victory from Allah, which the enemy does not. Allah is All-Knowing and Wise.",
+   "ar": "في ذلك القتال ينهى الله المؤمنين عن الضعف في طلب عدوهم من المشركين. فإن كانوا يتألمون فعدوهم يتألم مثلهم، غير أنهم يرجون من الله ثوابا ونصرا لا يرجوه عدوهم. والله عليم حكيم.",
+   "src": [
+    "M1",
+    "T5"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi gives the occasion: when Abu Sufyan and his companions returned from the day of Uhud, the Prophet sent a group after them, and they complained of the pain of their wounds.",
+   "ar": "يذكر البغوي سبب النزول: لما رجع أبو سفيان وأصحابه يوم أحد، بعث النبي جماعة في أثرهم، فشكوا ألم جراحهم.",
+   "src": [
+    "B1"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir recalls the words {{ayah:3:140:0-7}}.",
+   "ar": "يستشهد ابن كثير بقوله تعالى: {{ayah:3:140:0-7}}.",
+   "src": [
+    "K1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "you weaken",
+    "ar": "تهنوا: تضعفوا",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "seeking, pursuing",
+    "ar": "ابتغاء: طلب",
+    "src": [
+     "M1",
+     "T5"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "you feel pain",
+    "ar": "تألمون: تتوجعون",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 12,
+    "en": "and you hope for",
+    "ar": "وترجون: وتأملون",
+    "src": [
+     "B2",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "105": {
+  "theme": {
+   "en": "Allah sent down the Quran to His Messenger, containing the truth, so that he judges between all people by what Allah has taught him and not by personal desire. He is not to be a defender of those who betray, against those who claim their right from them.",
+   "ar": "أنزل الله القرآن على رسوله مشتملا على الحق، ليحكم بين الناس جميعا بما علمه الله لا بالهوى. ونهاه أن يدافع عن الخائنين أمام من يطالبهم بحقه.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "A report from Ibn Abbas says that a man of the Ansar stole his neighbour's armour and hid it with a Jewish man. The thief's people then asked the Prophet to argue for the thief. Al-Tabari explains: do not defend one who betrayed a Muslim or person under covenant against whoever claims his right.",
+   "ar": "في رواية عن ابن عباس أن رجلا من الأنصار سرق درعا من جاره وخبأها عند رجل من اليهود. ثم سأل قوم السارق النبي أن يجادل عن السارق. ويوضح الطبري النهي: لا تدافع عمن خان مسلما أو معاهدا أمام من يطالبه بحقه.",
+   "src": [
+    "B1",
+    "B2",
+    "T2"
+   ]
+  },
+  "action": {
+   "en": "When two people disagree in front of you, listen to both fully before you say who is right.",
+   "ar": "حين يختلف اثنان أمامك، استمع إلى كل منهما كاملا قبل أن تقول من المحق.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 5,
+    "en": "so that you judge",
+    "ar": "لتحكم: لتقضي وتفصل",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "He showed you; here, taught you",
+    "ar": "أراك: جعلك ترى، والمراد هنا علمك",
+    "src": [
+     "M1",
+     "S3"
+    ]
+   },
+   {
+    "w": 13,
+    "en": "for those who betray a trust",
+    "ar": "للخائنين: لمن يخونون الأمانة",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 14,
+    "en": "one who argues in defence of another",
+    "ar": "خصيما: مخاصما يدافع عن غيره",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   }
+  ]
+ },
+ "106": {
+  "theme": {
+   "en": "Allah commands His Prophet to seek His forgiveness, and al-Muyassar adds: in all circumstances. Allah is Forgiving to those who turn to Him in repentance, and Merciful to them.",
+   "ar": "يأمر الله نبيه بطلب المغفرة منه، ويضيف التفسير الميسر: في جميع الأحوال. والله غفور لمن تاب إليه، رحيم به.",
+   "src": [
+    "N1",
+    "M1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di describes how far this mercy goes: Allah forgives even a great sin for the one who asks forgiveness and returns to Him, and then guides that person to good deeds that bring reward.",
+   "ar": "يصف السعدي سعة هذه الرحمة: يغفر الله الذنب ولو كان عظيما لمن استغفره وأناب إليه، ثم يوفقه بعد ذلك لعمل صالح يثاب عليه.",
+   "src": [
+    "S2"
+   ]
+  },
+  "prayer": {
+   "en": "In your sujud, ask Allah for forgiveness slowly and in your own words.",
+   "ar": "في سجودك، اطلب المغفرة من الله على مهل وبكلماتك أنت.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "and ask for forgiveness",
+    "ar": "واستغفر: واطلب المغفرة",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "Forgiving, One who pardons sins",
+    "ar": "غفورا: يغفر الذنوب ويعفو عنها",
+    "src": [
+     "S2",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "107": {
+  "theme": {
+   "en": "Do not argue on behalf of those who betray themselves by disobeying Allah and take pains to hide their betrayal. Allah does not love anyone whose betrayal and sin are many.",
+   "ar": "لا تجادل دفاعا عن الذين يخونون أنفسهم بمعصية الله ويبالغون في إخفاء خيانتهم. فالله لا يحب من كثرت خيانته وكثر إثمه.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "One view that al-Baghawi passes on is that the Prophet is addressed here while others are meant. Al-Sa'di explains that the verse forbids arguing to deny what a guilty person did, or to turn away the lawful punishment due for it.",
+   "ar": "مما ينقله البغوي أن الخطاب هنا للنبي والمراد به غيره. ويوضح السعدي أن الآية تنهى عن الجدال لإنكار ما فعله المذنب، أو لدفع العقوبة الشرعية المترتبة عليه.",
+   "src": [
+    "B1",
+    "S1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "you argue, dispute",
+    "ar": "تجادل: تخاصم وتحاج",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "they betray",
+    "ar": "يختانون: يخونون",
+    "src": [
+     "T1",
+     "N1"
+    ]
+   },
+   {
+    "w": 12,
+    "en": "one who betrays often",
+    "ar": "خوانا: كثير الخيانة",
+    "src": [
+     "M1",
+     "S2"
+    ]
+   },
+   {
+    "w": 13,
+    "en": "one who sins much",
+    "ar": "أثيما: كثير الإثم",
+    "src": [
+     "M1",
+     "S2"
+    ]
+   }
+  ]
+ },
+ "108": {
+  "theme": {
+   "en": "Those betrayers hide from people out of fear and shame, but do not hide from Allah. He is with them by His knowledge when they secretly plan words He is not pleased with, such as accusing the innocent. He encompasses all that they do.",
+   "ar": "يستتر أولئك الخائنون من الناس خوفا وحياء، ولا يستترون من الله. وهو معهم بعلمه حين يدبرون في الخفاء كلاما لا يرضاه، كاتهام البريء. وهو محيط بكل ما يعملون.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di says it is a sign of weak faith to fear people more than Allah. Yet Allah did not hurry to punish them. He gave them time, offered them repentance and warned them against persisting in their sin.",
+   "ar": "يذكر السعدي أن من ضعف الإيمان أن يخاف المرء الناس أكثر من خوفه من الله. ومع ذلك لم يعاجلهم الله بالعقوبة، بل أمهلهم وعرض عليهم التوبة وحذرهم من الإصرار على ذنبهم.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "reflection": {
+   "en": "How does it change a private moment to remember that Allah knows it fully?",
+   "ar": "ماذا يتغير في لحظة خلوة إذا تذكرت أن الله يعلمها كلها؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "they hide themselves",
+    "ar": "يستخفون: يستترون",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "they plan by night",
+    "ar": "يبيتون: يدبرون ليلا",
+    "src": [
+     "N1",
+     "B1"
+    ]
+   },
+   {
+    "w": 20,
+    "en": "encompassing, with nothing hidden from Him",
+    "ar": "محيطا: لا يخفى عليه شيء",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "109": {
+  "theme": {
+   "en": "You who argued for these betrayers defended them in this worldly life. Who will argue with Allah for them on the Day of Resurrection, when He knows what they truly are? Who will be their representative then? No one will be able to.",
+   "ar": "يا من جادلتم عن هؤلاء الخائنين، لقد دافعتم عنهم في الحياة الدنيا. فمن الذي يجادل عنهم عند الله يوم القيامة وهو يعلم حقيقتهم؟ ومن يكون وكيلا لهم يومئذ؟ لا أحد يقدر على ذلك.",
+   "src": [
+    "M1",
+    "M2",
+    "M3",
+    "T2"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir points out that judges in this world rule by what appears to them, and that this is what they are charged with. Before Allah it is different, because He knows what is secret and what is more hidden still.",
+   "ar": "ينبه ابن كثير إلى أن الحكام في الدنيا يحكمون بالظاهر، وهذا ما كلفوا به. أما بين يدي الله فالأمر مختلف، لأنه يعلم السر وما هو أخفى منه.",
+   "src": [
+    "K1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "you argued",
+    "ar": "جادلتم: خاصمتم وحاججتم",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 17,
+    "en": "a representative who takes charge of their case",
+    "ar": "وكيلا: من يتولى أمرهم ويدافع عنهم",
+    "src": [
+     "B2",
+     "K2"
+    ]
+   }
+  ]
+ },
+ "110": {
+  "theme": {
+   "en": "Whoever does evil or wrongs himself by sinning, then asks Allah for forgiveness, admitting the sin, regretting it and leaving it, will always find Allah Forgiving and Merciful.",
+   "ar": "من عمل سوءا أو ظلم نفسه بالمعصية، ثم طلب المغفرة من الله مقرا بذنبه نادما عليه تاركا له، يجد الله دائما غفورا رحيما.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Abbas said of this verse that Allah tells His servants of His pardon, forbearance, generosity and vast mercy. Whoever commits a sin, small or great, then asks Allah for forgiveness finds Him Forgiving and Merciful, even if his sins were greater than the heavens, the earth and the mountains.",
+   "ar": "قال ابن عباس في هذه الآية إن الله أخبر عباده بعفوه وحلمه وكرمه وسعة رحمته. فمن أذنب ذنبا صغيرا أو كبيرا ثم طلب المغفرة من الله وجده غفورا رحيما، ولو كانت ذنوبه أعظم من السماوات والأرض والجبال.",
+   "src": [
+    "K2"
+   ]
+  },
+  "reflection": {
+   "en": "Allah's pardon is wider than any sin a person repents of. What hope does this give you?",
+   "ar": "عفو الله أوسع من كل ذنب يتوب منه صاحبه. فأي أمل يعطيك هذا؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "an evil, ugly deed",
+    "ar": "سوءا: عملا سيئا قبيحا",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "he finds",
+    "ar": "يجد: يلقى",
+    "src": [
+     "M1",
+     "T3"
+    ]
+   }
+  ]
+ },
+ "111": {
+  "theme": {
+   "en": "Whoever commits a sin, small or great, harms only himself. Its punishment falls on him alone and does not pass to anyone else. Allah knows what His servants do and is Wise in His planning and His law.",
+   "ar": "من ارتكب ذنبا صغيرا أو كبيرا فإنما يضر نفسه وحدها، وعقوبته عليه لا تتجاوزه إلى غيره. والله عليم بأعمال عباده، حكيم في تدبيره وشرعه.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Tabari draws this out for those who argued for the betrayers. They were the betrayers' clan, relatives and neighbours, yet they were clear of that sin. But if they defended the betrayers, they would become like them.",
+   "ar": "يوضح الطبري ما يعنيه هذا لمن جادلوا عن الخائنين: فهم عشيرة الخائنين وأقاربهم وجيرانهم، ومع ذلك هم أبرياء من ذلك الذنب. لكنهم إن دافعوا عن الخائنين صاروا مثلهم.",
+   "src": [
+    "T2"
+   ]
+  },
+  "similar": {
+   "en": "The same truth, Ibn Kathir notes, is stated in Surah Fatir: {{ayah:35:18:0-4}}.",
+   "ar": "ويذكر ابن كثير أن هذا المعنى نفسه جاء في سورة فاطر: {{ayah:35:18:0-4}}.",
+   "src": [
+    "K2"
+   ]
+  },
+  "action": {
+   "en": "If something goes wrong through you, say simply that it was you, and offer to put it right.",
+   "ar": "إذا وقع خطأ منك، فقل ببساطة إنك أنت من أخطأ، واعرض أن تصلحه.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "he earns; here, commits",
+    "ar": "يكسب: يجني، والمراد هنا يرتكب",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "a sin",
+    "ar": "إثما: ذنبا",
+    "src": [
+     "S1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "112": {
+  "theme": {
+   "en": "Whoever does a wrong without intending it, or a sin on purpose, then accuses an innocent person of it, has taken upon himself a severe lie and a clear sin.",
+   "ar": "من ارتكب خطأ من غير قصد، أو ذنبا متعمدا، ثم اتهم به إنسانا بريئا منه، فقد حمل على نفسه كذبا شديدا وإثما واضحا.",
+   "src": [
+    "M1"
+   ]
+  },
+  "note": {
+   "en": "Reports differ on who was wrongly accused by the people of Ubayriq. Some name Labid ibn Sahl, a righteous man, others Zayd ibn al-Samin, a Jew. He was innocent, and Allah made this known to His Messenger. Ibn Kathir adds that the rebuke covers everyone who does the same.",
+   "ar": "اختلفت الروايات فيمن اتهمه بنو أبيرق ظلما: فقيل لبيد بن سهل، وهو رجل صالح، وقيل زيد بن السمين اليهودي. وكان بريئا، وأطلع الله رسوله على ذلك. ويضيف ابن كثير أن التوبيخ عام في كل من فعل مثل فعلهم.",
+   "src": [
+    "K1"
+   ]
+  },
+  "action": {
+   "en": "If someone is blamed without proof in front of you, speak up kindly for them, whoever they are, and ask what is known for certain.",
+   "ar": "إذا اتهم أحد أمامك بلا دليل، فدافع عنه بلطف أيا كان، واسأل عما هو ثابت حقا.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 6,
+    "en": "he throws; here, he accuses",
+    "ar": "يرم: يلقي، والمراد هنا يتهم",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "an innocent person",
+    "ar": "بريئا: من لم يرتكب الذنب",
+    "src": [
+     "S1",
+     "M1"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "he has taken on as a burden",
+    "ar": "احتمل: حمل على نفسه",
+    "src": [
+     "M1",
+     "S2"
+    ]
+   },
+   {
+    "w": 11,
+    "en": "a lie so great that it bewilders",
+    "ar": "بهتانا: كذبا عظيما يحير",
+    "src": [
+     "B1",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "113": {
+  "theme": {
+   "en": "Without Allah's grace and mercy in protecting His Messenger, some of those betrayers would have resolved to mislead him from the truth. They mislead only themselves and cannot harm him. Allah sent him the Quran and the Sunnah and taught him what he did not know.",
+   "ar": "لولا فضل الله على رسوله ورحمته به إذ عصمه، لعزمت جماعة من أولئك الخائنين أن تبعده عن الحق. وهم لا يضلون إلا أنفسهم ولا يقدرون على ضرره. وقد أنزل الله عليه القرآن والسنة وعلمه ما لم يكن يعلم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir explains the wisdom sent down here as the Sunnah, while al-Baghawi explains it as judging by revelation. Ibn Kathir says that Allah settled the case, made it clear to His Messenger, and reminded him of His support and protection.",
+   "ar": "يفسر ابن كثير الحكمة هنا بالسنة، ويفسرها البغوي بالقضاء بالوحي. ويذكر ابن كثير أن الله فصل في القضية وبينها لرسوله، وذكره بفضله عليه في تأييده وعصمته.",
+   "src": [
+    "K2",
+    "B1"
+   ]
+  },
+  "reflection": {
+   "en": "Which meaning from the Quran do you know now that you did not know a year ago?",
+   "ar": "أي معنى من القرآن تعرفه الآن ولم تكن تعرفه قبل عام؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 5,
+    "en": "would surely have resolved",
+    "ar": "لهمت: لعزمت",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "they lead you away from the truth",
+    "ar": "يضلوك: يبعدوك عن طريق الحق",
+    "src": [
+     "N1",
+     "T4"
+    ]
+   },
+   {
+    "w": 22,
+    "en": "and the wisdom; explained here as the Sunnah, or as judging by revelation",
+    "ar": "والحكمة: فسرت هنا بالسنة، أو بالقضاء بالوحي",
+    "src": [
+     "K2",
+     "B1"
+    ]
+   }
+  ]
+ }
+}

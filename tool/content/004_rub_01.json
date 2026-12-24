@@ -1,0 +1,572 @@
+{
+ "1": {
+  "theme": {
+   "en": "Allah commands all people to fear Him. He created them from one father, Adam, created from him his wife Hawwa, and spread many men and women from the two. They must fear Allah, by whom they ask each other, and avoid cutting family ties. He watches over them.",
+   "ar": "أمر الله الناس جميعا بتقواه. فقد خلقهم من أب واحد هو آدم، وخلق من آدم زوجه حواء، ونشر منهما كثيرا من الرجال والنساء. وعليهم أن يتقوا الله الذي يسأل به بعضهم بعضا، وأن يحذروا قطع أرحامهم. وهو رقيب عليهم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Why mention one origin? Al-Sa'di says it is so that people feel for one another and are tender with one another. Al-Tabari adds that they have rights over each other like the right of a brother over his brother.",
+   "ar": "لماذا ذكر الأصل الواحد؟ يقول السعدي: ليعطف الناس بعضهم على بعض ويرق بعضهم لبعض. ويضيف الطبري أن لبعضهم على بعض حقا كحق الأخ على أخيه.",
+   "src": [
+    "S4",
+    "T5"
+   ]
+  },
+  "reflection": {
+   "en": "Who feels far from you, and how would you see them if you thought of them as family?",
+   "ar": "من الذي تشعر أنه بعيد عنك، وكيف تراه لو نظرت إليه على أنه من أسرتك؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 12,
+    "en": "and He spread",
+    "ar": "وبث: ونشر",
+    "src": [
+     "N1",
+     "B3"
+    ]
+   },
+   {
+    "w": 22,
+    "en": "the wombs, meaning the ties of kinship",
+    "ar": "الأرحام: جمع رحم، والمراد روابط القرابة",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 27,
+    "en": "ever watchful",
+    "ar": "رقيبا: مطلعا على جميع الأحوال",
+    "src": [
+     "N2",
+     "S4"
+    ]
+   }
+  ]
+ },
+ "2": {
+  "theme": {
+   "en": "Allah commands guardians to give orphans their full wealth once they are mature and of sound judgement. They must not take what is unlawful from it in place of their own lawful wealth, nor join it to their own to consume it. That is a grave sin.",
+   "ar": "أمر الله الأوصياء على اليتامى أن يعطوهم أموالهم كاملة إذا بلغوا وكانوا راشدين. ولا يجوز لهم أن يأخذوا الحرام منها بدلا من مالهم الحلال، ولا أن يضموها إلى مالهم ليأكلوها. وذلك ذنب عظيم.",
+   "src": [
+    "M1",
+    "N1",
+    "T2"
+   ]
+  },
+  "note": {
+   "en": "One explanation of this exchange: some guardians would take the fat sheep from an orphan's flock and put a thin one in its place, saying, \"a sheep for a sheep\". They would do the same with good and bad coins.",
+   "ar": "مما قيل في معنى هذا التبديل: كان بعض الأوصياء يأخذ الشاة السمينة من غنم اليتيم ويضع مكانها شاة هزيلة، ويقول: شاة بشاة. وكان يفعل مثل ذلك بالدرهم الجيد والدرهم الرديء.",
+   "src": [
+    "K6",
+    "T5"
+   ]
+  },
+  "action": {
+   "en": "If something that belongs to someone else is with you, check that it is safe and in good condition.",
+   "ar": "إن كان عندك شيء يملكه غيرك، فتأكد من أنه محفوظ وبحالة جيدة.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "the orphans, children who lost their fathers before maturity",
+    "ar": "اليتامى: من فقدوا آباءهم قبل البلوغ",
+    "src": [
+     "M1",
+     "S2"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "the bad, here the unlawful",
+    "ar": "الخبيث: الرديء، والمراد هنا الحرام",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 14,
+    "en": "a sin",
+    "ar": "حوبا: إثما",
+    "src": [
+     "K8",
+     "S3"
+    ]
+   }
+  ]
+ },
+ "3": {
+  "theme": {
+   "en": "One explanation: if guardians fear being unjust to the orphan girls in their care by marrying them, let them marry other women: two, three or four. If they fear being unjust between wives, then only one, or the slave women they own. That is closer to avoiding injustice.",
+   "ar": "مما قيل في التفسير: إن خاف الأولياء ألا يعدلوا مع اليتيمات اللاتي تحت ولايتهم إذا تزوجوهن، فليتزوجوا غيرهن: اثنتين أو ثلاثا أو أربعا. وإن خافوا ألا يعدلوا بين الزوجات، فواحدة فقط، أو ما يملكون من الإماء. وذلك أقرب إلى ترك الجور.",
+   "src": [
+    "M1",
+    "N1",
+    "T2"
+   ]
+  },
+  "note": {
+   "en": "The scholars explained the opening words in more than one way. Aisha explained that some guardians wished to marry an orphan girl for her beauty or wealth without completing her bridal gift. They may not marry her unless they give her all that is due to her.",
+   "ar": "اختلف العلماء في تفسير أول الآية. وقد بينت عائشة أن بعض الأولياء كانوا يرغبون في الزواج من اليتيمة لجمالها أو مالها من غير أن يكملوا لها المهر. فليس لهم أن يتزوجوها إلا أن يعطوها حقها كاملا.",
+   "src": [
+    "B2",
+    "B3",
+    "B4"
+   ]
+  },
+  "similar": {
+   "en": "Aisha links this to a later ayah in the same surah, which speaks of orphan women: {{ayah:4:127:0-6}}.",
+   "ar": "تربط عائشة هذا بآية لاحقة في السورة نفسها تتحدث عن يتامى النساء: {{ayah:4:127:0-6}}.",
+   "src": [
+    "K3"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "you act justly",
+    "ar": "تقسطوا: تعدلوا",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "was pleasing, here was chosen by you",
+    "ar": "طاب: حسن، والمراد هنا وقع عليه اختياركم",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "w": 27,
+    "en": "you act unjustly, lean to one side",
+    "ar": "تعولوا: تجوروا وتميلوا",
+    "src": [
+     "M2",
+     "N2"
+    ]
+   }
+  ]
+ },
+ "4": {
+  "theme": {
+   "en": "Allah commands that women be given their bridal gifts, as an obligatory gift made with a willing heart. If they gladly give up some of it, without any pressure, then it may be taken and used, and it is lawful and good.",
+   "ar": "أمر الله بإعطاء النساء مهورهن عطية واجبة عن طيب نفس. فإن تنازلن عن شيء منها برضاهن من غير إكراه، جاز أخذه والانتفاع به، وهو حلال طيب.",
+   "src": [
+    "M1",
+    "N1",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di draws two points from this. The bridal gift becomes the woman's own property by the marriage contract. And her guardian has no share in it, except what she willingly gives, provided she is of sound judgement.",
+   "ar": "يستخلص السعدي من هذا أمرين: أن المهر يصير ملكا للمرأة بعقد الزواج، وأن وليها ليس له منه شيء إلا ما أعطته برضاها، بشرط أن تكون رشيدة.",
+   "src": [
+    "S1",
+    "S3"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "their bridal gifts",
+    "ar": "صدقاتهن: مهورهن",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "a gift, here an obligatory one",
+    "ar": "نحلة: عطية، والمراد هنا عطية واجبة",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 12,
+    "en": "with ease and enjoyment",
+    "ar": "هنيئا: سائغا لا تنغيص فيه",
+    "src": [
+     "M1"
+    ]
+   }
+  ]
+ },
+ "5": {
+  "theme": {
+   "en": "Guardians are forbidden to hand over wealth to those who do not manage it well, for Allah made wealth a means by which people's lives stand. They are to spend on them from it, clothe them, and speak kind words to them.",
+   "ar": "نهى الله الأولياء عن تسليم المال إلى من لا يحسن التصرف فيه، لأنه جعل المال سببا تقوم به حياة الناس. وعلى الأولياء أن ينفقوا منه على هؤلاء ويكسوهم ويقولوا لهم كلاما طيبا.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Scholars differ over who is meant. Al-Sa'di explains it as whoever does not manage wealth well, for lack of reason or of sound judgement, such as a young child. Kind words, he says, include a promise to hand it over once they have sound judgement, to comfort their hearts.",
+   "ar": "اختلف العلماء في المقصود بهم. ويفسرهم السعدي بكل من لا يحسن التصرف في المال، لفقد العقل أو لعدم الرشد، كالصغير. ومن الكلام الطيب عنده أن يعدوهم بتسليمه إليهم بعد رشدهم، جبرا لخواطرهم.",
+   "src": [
+    "S2",
+    "S3",
+    "T2"
+   ]
+  },
+  "action": {
+   "en": "When you have to say \"not yet\" to a child or someone in your care, say it gently and explain when.",
+   "ar": "إذا اضطررت إلى أن تقول \"ليس الآن\" لطفل أو لمن ترعاه، فقلها بلطف وبين له متى.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "those of poor judgement, who do not manage wealth well",
+    "ar": "السفهاء: من لا يحسنون التصرف في المال",
+    "src": [
+     "S2",
+     "M1"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "a support by which life stands",
+    "ar": "قياما: ما تقوم به معايش الناس",
+    "src": [
+     "M1",
+     "K1"
+    ]
+   },
+   {
+    "w": 15,
+    "en": "kind, good",
+    "ar": "معروفا: طيبا حسنا",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "6": {
+  "theme": {
+   "en": "Guardians must test orphans, and give them their wealth once mature and of sound judgement. They must not consume it wastefully, nor hastily before the orphans grow up. A wealthy guardian abstains; a poor one takes only what he needs. The handover is witnessed. Allah takes account.",
+   "ar": "على الأولياء أن يختبروا اليتامى، وأن يعطوهم أموالهم إذا بلغوا وتبين رشدهم. ولا يجوز لهم أن يأكلوها مسرفين، ولا أن يسارعوا إلى أكلها قبل أن يكبر اليتامى. فالولي الغني يمتنع، والفقير يأخذ بقدر حاجته فقط. ويكون التسليم بحضور شهود. والله هو المحاسب.",
+   "src": [
+    "M1",
+    "M2",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di describes the test: an orphan who is close to sound judgement is given some of his wealth to handle, and so his judgement becomes clear. As for the witnesses, they are there to protect rights and prevent disputes.",
+   "ar": "يصف السعدي هذا الاختبار: يعطى اليتيم الذي قارب الرشد شيئا من ماله ليتصرف فيه، فيتبين بذلك رشده. أما الشهود فلحفظ الحقوق ومنع أسباب الاختلاف.",
+   "src": [
+    "S1",
+    "M2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "and test",
+    "ar": "وابتلوا: واختبروا",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "sound judgement",
+    "ar": "رشدا: صلاحا وحسن تصرف",
+    "src": [
+     "N1",
+     "B3"
+    ]
+   },
+   {
+    "w": 16,
+    "en": "in haste",
+    "ar": "وبدارا: ومسارعة",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 22,
+    "en": "let him abstain, hold back from taking",
+    "ar": "فليستعفف: فليمتنع عن الأخذ",
+    "src": [
+     "M1",
+     "N2"
+    ]
+   }
+  ]
+ },
+ "7": {
+  "theme": {
+   "en": "Men have a share in what parents and close relatives leave when they die, and women have a share in it too, whether the wealth is little or much. It is a share of known measure, made obligatory by Allah.",
+   "ar": "للرجال نصيب مما يتركه الآباء والأمهات والأقارب بعد موتهم، وللنساء نصيب منه كذلك، سواء كان المال قليلا أم كثيرا. وهو نصيب معلوم المقدار فرضه الله.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Before Islam, the Arabs did not let the weak inherit, such as women and children. Al-Sa'di adds that the mention of little and much removes another thought: that women and children have a share only when the wealth is great.",
+   "ar": "كان العرب في الجاهلية لا يورثون الضعفاء كالنساء والأطفال. ويضيف السعدي أن ذكر القليل والكثير يزيل ظنا آخر، وهو أن النساء والأطفال ليس لهم نصيب إلا من المال الكثير.",
+   "src": [
+    "S1",
+    "S5"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "a share, a portion",
+    "ar": "نصيب: حظ وحصة",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "and the close relatives",
+    "ar": "والأقربون: والأقارب",
+    "src": [
+     "M1",
+     "S2"
+    ]
+   },
+   {
+    "w": 18,
+    "en": "made obligatory, of fixed measure",
+    "ar": "مفروضا: واجبا محدد المقدار",
+    "src": [
+     "M1",
+     "S3"
+    ]
+   }
+  ]
+ },
+ "8": {
+  "theme": {
+   "en": "When relatives who do not inherit, or orphans, or the poor are present as an estate is divided, let something be given to them from it before the division, and let kind words be spoken to them. Al-Mukhtasar and al-Muyassar explain this giving as recommended.",
+   "ar": "إذا حضر تقسيم التركة أقارب لا يرثون، أو يتامى، أو فقراء، فليعطوا شيئا منها قبل القسمة، وليسمعوا قولا حسنا. ويفسر المختصر والميسر هذا العطاء بأنه على سبيل الاستحباب.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Scholars differ on this ruling. Some said it was replaced by the ayahs of inheritance, others that it still stands, and some of these held the giving to be obligatory. Al-Sa'di sees in it a comfort for hearts that are looking on with hope.",
+   "ar": "اختلف العلماء في هذا الحكم: فقيل إن آيات الميراث نسخته، وقيل إنه باق، ومن هؤلاء من رأى العطاء واجبا. ويرى السعدي فيه جبرا لقلوب الحاضرين المتطلعة إليه.",
+   "src": [
+    "B2",
+    "B3",
+    "K5",
+    "S1"
+   ]
+  },
+  "action": {
+   "en": "When you share out something good, notice who is looking on, and set a little aside for them.",
+   "ar": "حين توزع شيئا طيبا، انتبه إلى من ينظر إليه، واجعل له منه شيئا.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "the division, here of an estate",
+    "ar": "القسمة: التوزيع، والمراد هنا توزيع الميراث",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "and the poor, who lack enough for their needs",
+    "ar": "والمساكين: ومن لا يملكون ما يكفيهم",
+    "src": [
+     "N1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "then give them, provide for them",
+    "ar": "فارزقوهم: فأعطوهم",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "9": {
+  "theme": {
+   "en": "Let those be fearful who, if they died and left young, weak children behind, would be afraid of them being lost. Let them fear Allah in the orphans under their care, and let them say what is right and just.",
+   "ar": "ليخف من لو مات وترك أولادا صغارا ضعافا لخاف عليهم الضياع. فليتق الله في اليتامى الذين تحت رعايته، وليقل قولا صوابا موافقا للعدل.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di gives two explanations. It speaks to those with a person near death, who should urge him to be fair in his will. Or it speaks to guardians, who should treat those in their care as they would like their own weak children to be treated after them.",
+   "ar": "يذكر السعدي تفسيرين: أن الخطاب لمن يحضر إنسانا عند موته، فيأمره بالعدل في وصيته. أو أنه للأولياء، فيعاملون من تحت ولايتهم بما يحبون أن يعامل به أولادهم الضعاف من بعدهم.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "reflection": {
+   "en": "If you could choose how people treat the children you love when you are not there, what would you ask for?",
+   "ar": "لو كان لك أن تختار كيف يعامل الناس الأطفال الذين تحبهم في غيابك، فماذا تطلب؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 6,
+    "en": "offspring, children",
+    "ar": "ذرية: أولادا",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "weak, here young and helpless",
+    "ar": "ضعافا: جمع ضعيف، والمراد هنا صغار عاجزون",
+    "src": [
+     "N1",
+     "B2"
+    ]
+   },
+   {
+    "w": 14,
+    "en": "right, just",
+    "ar": "سديدا: صوابا وعدلا",
+    "src": [
+     "M1",
+     "B4"
+    ]
+   }
+  ]
+ },
+ "10": {
+  "theme": {
+   "en": "Those who consume the wealth of orphans unjustly are only consuming a fire that will blaze in their bellies on the Day of Resurrection. They will enter a Fire and suffer its heat.",
+   "ar": "الذين يأكلون مال اليتيم بغير حق إنما يأكلون نارا تتأجج في أجوافهم يوم القيامة. وسيدخلون نارا يقاسون حرها.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di points out that the word \"unjustly\" leaves out what was allowed before, such as a poor guardian eating within what is right. He says this is the gravest threat given about sins, and shows that consuming orphans' wealth is among the greatest of the major sins.",
+   "ar": "ينبه السعدي إلى أن قيد الظلم يخرج ما أبيح من قبل، مثل أكل الولي الفقير بالمعروف. ويقول إن هذا أعظم وعيد ورد في الذنوب، وإنه يدل على أن أكل أموال اليتامى من أكبر الكبائر.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "prayer": {
+   "en": "Ask Allah to protect every orphan, and to keep all that reaches your hands lawful.",
+   "ar": "اسأل الله أن يحفظ كل يتيم، وأن يجعل كل ما يصل إلى يدك حلالا.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 5,
+    "en": "unjustly, without right",
+    "ar": "ظلما: بغير حق",
+    "src": [
+     "S1",
+     "T2"
+    ]
+   },
+   {
+    "w": 11,
+    "en": "and they will enter and burn in",
+    "ar": "وسيصلون: وسيدخلون ويحترقون",
+    "src": [
+     "N1",
+     "B2"
+    ]
+   },
+   {
+    "w": 12,
+    "en": "a blazing fire",
+    "ar": "سعيرا: نارا متوقدة",
+    "src": [
+     "S1"
+    ]
+   }
+  ]
+ },
+ "11": {
+  "theme": {
+   "en": "Allah sets fixed shares for children and parents in what a person leaves. Among sons and daughters together, a son has the share of two daughters. The division comes after debts and any bequest, which is limited to a third. Allah, All-Knowing and Wise, made this obligatory.",
+   "ar": "جعل الله للأولاد والوالدين أنصبة محددة مما يتركه الميت. فإذا اجتمع الأبناء والبنات كان للابن مثل نصيب بنتين. وتكون القسمة بعد قضاء الديون وتنفيذ الوصية إن وجدت، وهي محدودة بالثلث. وقد فرض ذلك الله العليم الحكيم.",
+   "src": [
+    "M1",
+    "M2",
+    "M3",
+    "N1",
+    "N6"
+   ]
+  },
+  "note": {
+   "en": "Al-Mukhtasar explains why Allah divided the estate Himself: people do not know which of their parents or children is nearer to them in benefit. Someone may think well of one heir and give him everything, or think ill of him and leave him out, and be mistaken. Allah knows all of that.",
+   "ar": "يبين المختصر لماذا تولى الله قسمة الميراث: فالناس لا يعلمون من الأقرب إليهم نفعا من آبائهم وأبنائهم. فقد يحسن أحدهم الظن بوارث فيعطيه المال كله، أو يسيء الظن به فيحرمه، ويكون الأمر خلاف ما ظن. والله يعلم ذلك كله.",
+   "src": [
+    "M2",
+    "M3"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "He enjoins upon you, commands you",
+    "ar": "يوصيكم: يعهد إليكم ويأمركم",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "share, portion",
+    "ar": "حظ: نصيب",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 63,
+    "en": "an obligation",
+    "ar": "فريضة: أمرا واجبا",
+    "src": [
+     "M3",
+     "N8"
+    ]
+   }
+  ]
+ }
+}

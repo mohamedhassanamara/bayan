@@ -1,0 +1,608 @@
+{
+ "135": {
+  "theme": {
+   "en": "Allah commands the believers to uphold justice and to testify truthfully for His sake, even against themselves, parents or relatives, be the person rich or poor. They must not follow desire in this, distort testimony or refuse to give it. Allah is fully aware of what they do.",
+   "ar": "أمر الله المؤمنين بأن يقوموا بالعدل ويؤدوا الشهادة بصدق لوجهه، ولو كانت على أنفسهم أو والديهم أو أقاربهم، غنيا كان الشخص أو فقيرا. ونهاهم عن اتباع الهوى في ذلك، وعن تحريف الشهادة، وعن الامتناع من أدائها. والله مطلع على كل ما يعملونه.",
+   "src": [
+    "M1",
+    "M2",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains that justice also covers how we judge between opinions and between people in dispute: no side is favoured because of belonging or liking. The rich are not favoured for their wealth, nor the poor out of supposed mercy.",
+   "ar": "يوضح السعدي أن العدل يشمل أيضا الحكم بين الأقوال وبين المتنازعين: فلا يقدم طرف بسبب الانتساب إليه أو الميل له. ولا يراعى الغني لغناه، ولا الفقير بدعوى الرحمة به.",
+   "src": [
+    "S2"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir links this to the words {{ayah:65:2:12-14}}.",
+   "ar": "يربط ابن كثير هذا بقوله تعالى: {{ayah:65:2:12-14}}.",
+   "src": [
+    "K1"
+   ]
+  },
+  "action": {
+   "en": "When someone asks you about something you saw, tell it just as it was, without adding to it or twisting it.",
+   "ar": "إذا سألك أحد عن أمر رأيته، فاذكره كما كان، من غير زيادة ولا تحريف.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "those who constantly uphold something",
+    "ar": "قوامين: مداومين على القيام بالأمر",
+    "src": [
+     "S1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "with justice",
+    "ar": "بالقسط: بالعدل",
+    "src": [
+     "S1",
+     "B1"
+    ]
+   },
+   {
+    "w": 28,
+    "en": "you distort, twist",
+    "ar": "تلووا: تحرفوا الكلام عن حقيقته",
+    "src": [
+     "N1",
+     "E4"
+    ]
+   }
+  ]
+ },
+ "136": {
+  "theme": {
+   "en": "Allah commands the believers to stay firm in faith in Him, His Messenger, the Quran He sent down to him and the books before it. Whoever disbelieves in Allah, His angels, books and messengers and the Last Day has strayed very far from the right path.",
+   "ar": "أمر الله المؤمنين بالثبات على الإيمان به وبرسوله، وبالقرآن الذي نزله عليه، وبالكتب المنزلة قبله. أما الكافر بالله وملائكته وكتبه ورسله وباليوم الآخر فقد ابتعد كثيرا عن الطريق المستقيم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Why are believers told to believe? Ibn Kathir explains that this is to complete their faith, make it firm and keep them in it. Al-Sa'di adds that it includes the knowledge and deeds of faith that a believer does not yet have.",
+   "ar": "لماذا يؤمر المؤمنون بالإيمان؟ يوضح ابن كثير أن المراد إكمال إيمانهم وتثبيته والاستمرار عليه. ويضيف السعدي أنه يشمل ما لم يحصله المؤمن بعد من علوم الإيمان وأعماله.",
+   "src": [
+    "K1",
+    "S2"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir compares this to what the believer says in every prayer, {{ayah:1:6:0-2}}, asking for more guidance and for firmness in it.",
+   "ar": "يشبه ابن كثير هذا بقول المؤمن في كل صلاة: {{ayah:1:6:0-2}}، أي طلب المزيد من الهدى والثبات عليه.",
+   "src": [
+    "K1"
+   ]
+  },
+  "prayer": {
+   "en": "As you recite this, ask Allah to keep your faith firm.",
+   "ar": "عند تلاوة هذه الآية، اسأل الله أن يثبتك على الإيمان.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "have faith; here, stay firm in it",
+    "ar": "آمنوا: صدقوا بقلوبكم، والمراد هنا اثبتوا على ذلك",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 25,
+    "en": "he strayed, left the right way",
+    "ar": "ضل: خرج عن طريق الهدى",
+    "src": [
+     "M1",
+     "K3"
+    ]
+   }
+  ]
+ },
+ "137": {
+  "theme": {
+   "en": "This ayah speaks of people who believed, then disbelieved, then believed, then disbelieved again, and persisted in disbelief until they died. Allah will not forgive them, nor guide them to the way that leads to Him.",
+   "ar": "تتحدث الآية عن قوم دخلوا في الإيمان ثم تركوه، ثم رجعوا إليه ثم تركوه مرة أخرى، وأصروا على الكفر حتى ماتوا. فلا يغفر الله لهم، ولا يهديهم إلى الطريق الموصل إليه.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Views differ on who is meant: Jews who worshipped the calf, then rejected Isa, then Muhammad; the People of the Book more widely; or people who left Islam repeatedly. Al-Sa'di infers that whoever returns to faith is forgiven, even if he had left it more than once.",
+   "ar": "تختلف الأقوال في المقصودين: فقيل يهود عبدوا العجل، ثم كفروا بعيسى، ثم بمحمد؛ وقيل أهل الكتاب عامة؛ وقيل قوم تكررت ردتهم عن الإسلام. ويستنبط السعدي أن من رجع إلى الإيمان غفر الله له، ولو تكرر منه تركه.",
+   "src": [
+    "B1",
+    "B2",
+    "B3",
+    "S2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 10,
+    "en": "they increased",
+    "ar": "ازدادوا: زادوا على ما كانوا عليه",
+    "src": [
+     "S1",
+     "N1"
+    ]
+   },
+   {
+    "w": 19,
+    "en": "a way",
+    "ar": "سبيلا: طريقا",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "138": {
+  "theme": {
+   "en": "The Messenger is commanded to announce to the hypocrites, who show faith and hide disbelief, that a painful punishment awaits them on the Day of Resurrection.",
+   "ar": "أمر الله الرسول بأن يخبر المنافقين، وهم من يظهرون الإيمان ويخفون الكفر، بأن عذابا موجعا ينتظرهم يوم القيامة.",
+   "src": [
+    "M1",
+    "T2"
+   ]
+  },
+  "note": {
+   "en": "The verb used here is the one for giving glad news. Al-Sa'di explains that it may also be used for bad news when the wording makes this clear, as in this ayah. Al-Baghawi says it covers any news whose effect shows on the face, happy or not.",
+   "ar": "الفعل المستعمل هنا هو فعل البشارة. ويوضح السعدي أنه يستعمل في الشر أيضا إذا قيد بما يبين ذلك، كما في هذه الآية. ويقول البغوي إنه يشمل كل خبر يظهر أثره على الوجه، سارا كان أو غير سار.",
+   "src": [
+    "S1",
+    "B1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "announce, give news",
+    "ar": "بشر: أخبر بما يظهر أثره على الوجه",
+    "src": [
+     "B1",
+     "E1"
+    ]
+   },
+   {
+    "w": 1,
+    "en": "the hypocrites, who show faith and hide disbelief",
+    "ar": "المنافقين: من يظهرون الإيمان ويخفون الكفر",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "painful",
+    "ar": "أليما: موجعا",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "139": {
+  "theme": {
+   "en": "These hypocrites took the disbelievers as allies and supporters instead of the believers. Were they seeking strength and protection with them? All strength and might belong to Allah alone.",
+   "ar": "هؤلاء المنافقون جعلوا الكفار أنصارا وأعوانا لهم وتركوا المؤمنين. فهل كانوا يطلبون عندهم القوة والحماية؟ إن القوة والعزة كلها لله وحده.",
+   "src": [
+    "M1",
+    "M2",
+    "N3"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di describes what lay behind this: they thought ill of Allah, had weak certainty that He helps His believing servants, and saw some means the disbelievers possessed without looking beyond them.",
+   "ar": "يصف السعدي ما وراء ذلك: ساء ظنهم بالله، وضعف يقينهم بنصره لعباده المؤمنين، ورأوا بعض الأسباب التي عند الكفار ولم ينظروا إلى ما وراءها.",
+   "src": [
+    "S3"
+   ]
+  },
+  "similar": {
+   "en": "Another ayah says the same about might, and Ibn Kathir cites it here: {{ayah:35:10:0-6}}.",
+   "ar": "جاء المعنى نفسه عن العزة في آية أخرى يذكرها ابن كثير هنا: {{ayah:35:10:0-6}}.",
+   "src": [
+    "K1"
+   ]
+  },
+  "reflection": {
+   "en": "What does it change in you to know that all might belongs to Allah?",
+   "ar": "ماذا يغير فيك أن تعلم أن العزة كلها لله؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "allies, supporters",
+    "ar": "أولياء: أنصارا وأعوانا",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "do they seek",
+    "ar": "أيبتغون: هل يطلبون",
+    "src": [
+     "N2",
+     "T4"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "might, strength",
+    "ar": "العزة: القوة والغلبة",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "140": {
+  "theme": {
+   "en": "Allah has commanded the believers in the Quran: when you hear His ayahs denied and mocked, do not sit with those people until they turn to other talk. If you do, you are like them in disobeying Allah. He will gather hypocrites and disbelievers together in Hell.",
+   "ar": "أمر الله المؤمنين في القرآن أنهم إذا سمعوا من يكفر بآياته ويسخر منها فلا يجلسوا معه حتى ينتقل إلى كلام آخر. فإن جلسوا معه في تلك الحال كانوا مثله في مخالفة أمر الله. وسيجمع الله المنافقين والكفار معا في نار جهنم.",
+   "src": [
+    "M1",
+    "M2",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "The prohibition has a limit: it ends when the talk moves away from denying and mocking Allah's ayahs. One explanation of the likeness is that whoever sits with them during such talk has accepted it, and the one who accepts a sin is like the one who does it.",
+   "ar": "لهذا النهي حد ينتهي عنده: أن ينتقل الكلام عن الكفر بآيات الله والاستهزاء بها. ومما قيل في وجه المماثلة أن من جالسهم أثناء ذلك فقد رضي به، والراضي بالمعصية كفاعلها.",
+   "src": [
+    "S3",
+    "N2"
+   ]
+  },
+  "similar": {
+   "en": "This points back to what was revealed in Surah al-An'am: {{ayah:6:68:0-12}}.",
+   "ar": "تشير الآية إلى ما نزل في سورة الأنعام: {{ayah:6:68:0-12}}.",
+   "src": [
+    "B2",
+    "K3"
+   ]
+  },
+  "action": {
+   "en": "Think of a calm sentence with which you could excuse yourself if talk around you turned to mocking Allah's ayahs.",
+   "ar": "فكر في عبارة هادئة تستأذن بها للانصراف لو تحول الكلام حولك إلى السخرية من آيات الله.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 15,
+    "en": "you sit",
+    "ar": "تقعدوا: تجلسوا",
+    "src": [
+     "N1",
+     "M1"
+    ]
+   },
+   {
+    "w": 18,
+    "en": "they engage in talk",
+    "ar": "يخوضوا: يتحدثوا",
+    "src": [
+     "M1",
+     "T5"
+    ]
+   }
+  ]
+ },
+ "141": {
+  "theme": {
+   "en": "The hypocrites watch what befalls the believers. If Allah grants the believers victory, they claim they were with them. If the disbelievers gain something, they claim they protected them. Allah will judge between all on the Day of Resurrection, and will never give disbelievers a way over believers.",
+   "ar": "يترقب المنافقون ما يحل بالمؤمنين. فإن نصر الله المؤمنين ادعوا أنهم كانوا معهم، وإن نال الكفار شيئا ادعوا أنهم حموهم. والله يقضي بين الجميع يوم القيامة، ولن يكون للكفار على المؤمنين سبيل أبدا.",
+   "src": [
+    "M1",
+    "M2",
+    "M3"
+   ]
+  },
+  "note": {
+   "en": "What is this \"way\"? One explanation: an argument against the believers on the Day of Resurrection. Another: a path to overcoming Allah's righteous servants, for the final outcome belongs to those mindful of Him, in this world and the Hereafter.",
+   "ar": "ما المراد بهذا السبيل؟ من الأقوال أنه الحجة على المؤمنين يوم القيامة. ومنها أنه طريق الغلبة على عباد الله الصالحين، فالعاقبة للمتقين في الدنيا والآخرة.",
+   "src": [
+    "M3",
+    "N3"
+   ]
+  },
+  "reflection": {
+   "en": "Whom do you know who stands by others in hard times just as in easy ones?",
+   "ar": "من تعرف ممن يقف مع غيره في الشدة كما يقف معه في الرخاء؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "they wait and watch",
+    "ar": "يتربصون: ينتظرون ويترقبون",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 16,
+    "en": "a share, a portion",
+    "ar": "نصيب: حظ",
+    "src": [
+     "M2",
+     "T3"
+    ]
+   },
+   {
+    "w": 19,
+    "en": "we gain control, prevail",
+    "ar": "نستحوذ: نستولي ونغلب",
+    "src": [
+     "S2",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "142": {
+  "theme": {
+   "en": "The hypocrites try to deceive Allah by showing faith and hiding disbelief, and He deceives them. When they stand for prayer they stand lazily, wanting people to see them, and they remember Allah only a little.",
+   "ar": "يخادع المنافقون الله بما يظهرونه من الإيمان ويخفونه من الكفر، وهو خادعهم. وهم يؤدون الصلاة بكسل، ويريدون أن يراهم الناس، وذكرهم لله قليل.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir says there is no doubt that Allah cannot be deceived, for He knows all secrets. The hypocrites, in their ignorance, thought their case would pass with Him as it passed with people. Another tafsir says that Allah repays them with the like of their deed.",
+   "ar": "يقول ابن كثير إنه لا شك في أن الله لا يخادع، فهو العالم بالسرائر. لكن المنافقين لجهلهم ظنوا أن أمرهم يروج عنده كما راج عند الناس. وفي تفسير آخر أن الله يجازيهم بمثل عملهم.",
+   "src": [
+    "K1",
+    "N1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "they try to deceive",
+    "ar": "يخادعون: يحاولون الخداع",
+    "src": [
+     "N1",
+     "E1"
+    ]
+   },
+   {
+    "w": 11,
+    "en": "lazy, sluggish",
+    "ar": "كسالى: متثاقلين",
+    "src": [
+     "B1",
+     "E4"
+    ]
+   },
+   {
+    "w": 12,
+    "en": "they show off",
+    "ar": "يراءون: يقصدون الرياء والسمعة",
+    "src": [
+     "N1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "143": {
+  "theme": {
+   "en": "The hypocrites waver in confusion between two groups, belonging to neither: outwardly they are with the believers, inwardly with the disbelievers. Whoever Allah leads astray, you will find no way to guide him.",
+   "ar": "يتردد المنافقون في حيرة بين فريقين، ولا ينتمون حقا إلى أي منهما: فظاهرهم مع المؤمنين وباطنهم مع الكافرين. ومن أضله الله فلن تجد طريقا لهدايته.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di says these blamed traits point to their opposites in the believers: truthfulness outside and inside, sincerity, energy in prayer and worship, and much remembrance of Allah.",
+   "ar": "يقول السعدي إن هذه الصفات المذمومة تدل على أن المؤمنين متصفون بضدها: الصدق في الظاهر والباطن، والإخلاص، والنشاط في الصلاة والعبادة، وكثرة ذكر الله.",
+   "src": [
+    "S2"
+   ]
+  },
+  "prayer": {
+   "en": "Let this ayah be a quiet duaa: that Allah make your heart and your words agree.",
+   "ar": "اجعل هذه الآية مناسبة لدعاء هادئ: أن يوافق قلبك لسانك.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "wavering, unsettled",
+    "ar": "مذبذبين: مترددين مضطربين",
+    "src": [
+     "S1",
+     "T2"
+    ]
+   }
+  ]
+ },
+ "144": {
+  "theme": {
+   "en": "Allah forbids the believers to take disbelievers as allies instead of the believers. Do they want, by doing so, to give Allah a clear argument against them, showing that they deserve punishment?",
+   "ar": "نهى الله المؤمنين عن موالاة الكافرين وترك موالاة المؤمنين. فهل يريدون بذلك أن تقوم لله عليهم حجة ظاهرة على أنهم يستحقون العقاب؟",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Tabari explains that believers are forbidden here to take on the conduct of the hypocrites, who allied with the disbelievers. Al-Sa'di sees in the ayah a sign of Allah's perfect justice: He punishes no one before the proof against him is established.",
+   "ar": "يوضح الطبري أن المؤمنين منهيون هنا عن التخلق بأخلاق المنافقين الذين والوا الكافرين. ويرى السعدي في الآية دليلا على كمال عدل الله: فهو لا يعذب أحدا قبل قيام الحجة عليه.",
+   "src": [
+    "T1",
+    "S1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 15,
+    "en": "here: an argument, a proof",
+    "ar": "سلطانا: المراد هنا حجة ودليلا",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 16,
+    "en": "clear, evident",
+    "ar": "مبينا: ظاهرا واضحا",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "145": {
+  "theme": {
+   "en": "On the Day of Resurrection the hypocrites will be in the lowest level of the Fire, and you will find no helper for them to keep the punishment away.",
+   "ar": "يكون المنافقون يوم القيامة في أسفل منازل النار، ولن تجد لهم من يدفع عنهم العذاب.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains why: they shared with the disbelievers in disbelief in Allah and enmity to His messengers, and added scheming, deceit and many kinds of hostility to the believers that went unnoticed.",
+   "ar": "يوضح السعدي السبب: فقد شاركوا الكفار في الكفر بالله ومعاداة رسله، وزادوا عليهم المكر والخديعة وأنواعا كثيرة من العداوة للمؤمنين لا يشعر بها أحد.",
+   "src": [
+    "S1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "the level, the layer",
+    "ar": "الدرك: الطبقة",
+    "src": [
+     "T1",
+     "T2"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "a helper, a defender",
+    "ar": "نصيرا: معينا يدفع الأذى",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "146": {
+  "theme": {
+   "en": "The exception is those who repent of hypocrisy, set right what they had spoiled, hold fast to Allah's covenant and religion, and are sincere to Him alone. They are with the believers in this world and the Hereafter, and Allah will give the believers a great reward.",
+   "ar": "يستثنى من ذلك من تاب من النفاق، وأصلح ما أفسده، وتمسك بعهد الله ودينه، وأخلص له وحده. فهؤلاء مع المؤمنين في الدنيا والآخرة، وسيعطي الله المؤمنين ثوابا عظيما.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Holding fast and sincerity are part of setting things right, so why name them? Al-Sa'di says they are greatly needed here: hypocrisy settled in the heart leaves only by firmly holding to Allah and always turning to Him, and sincerity is its complete opposite.",
+   "ar": "الاعتصام والإخلاص داخلان في الإصلاح، فلماذا ذكرا؟ يقول السعدي إن الحاجة إليهما هنا شديدة: فالنفاق إذا تمكن من القلب لا يزيله إلا شدة الاعتصام بالله ودوام اللجوء إليه، والإخلاص ضده تماما.",
+   "src": [
+    "S4"
+   ]
+  },
+  "reflection": {
+   "en": "Repentance, setting right, holding fast, sincerity: which of these four speaks to you most now?",
+   "ar": "التوبة والإصلاح والاعتصام والإخلاص: أي هذه الأربعة أقرب إلى قلبك الآن؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "and they set right what was spoiled",
+    "ar": "وأصلحوا: وجعلوا الفاسد صالحا",
+    "src": [
+     "N1",
+     "T3"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "and they held fast",
+    "ar": "واعتصموا: وتمسكوا",
+    "src": [
+     "M1",
+     "T5"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "and they were sincere",
+    "ar": "وأخلصوا: ونقوا أعمالهم من الرياء",
+    "src": [
+     "M1",
+     "S3"
+    ]
+   }
+  ]
+ },
+ "147": {
+  "theme": {
+   "en": "Allah has no need to punish you if you thank Him and believe in Him; He punishes only for sins. He is Appreciative, giving abundant reward to those who acknowledge His blessings, and He knows everything.",
+   "ar": "لا حاجة لله في تعذيبكم إن شكرتموه وآمنتم به، فهو لا يعذب إلا بالذنوب. وهو شاكر يجزل الثواب لمن اعترف بنعمه، وعليم بكل شيء.",
+   "src": [
+    "M1",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di describes what thanks is: the heart humbles itself and acknowledges Allah's blessing, the tongue praises Him, the body acts in obedience to Him, and His blessings are not used to disobey Him.",
+   "ar": "يصف السعدي حقيقة الشكر: أن يخضع القلب ويعترف بنعمة الله، ويثني اللسان عليه، وتعمل الجوارح بطاعته، وألا يستعان بنعمه على معصيته.",
+   "src": [
+    "S2"
+   ]
+  },
+  "action": {
+   "en": "Choose one blessing you have. Thank Allah for it aloud, then use it to do something good.",
+   "ar": "اختر نعمة عندك، واشكر الله عليها بلسانك، ثم استعملها في عمل نافع.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 5,
+    "en": "you gave thanks",
+    "ar": "شكرتم: اعترفتم بالنعمة وأثنيتم على المنعم",
+    "src": [
+     "S2"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "appreciative, giving much reward for little",
+    "ar": "شاكرا: يرضى بالقليل ويضاعف الثواب عليه",
+    "src": [
+     "B2",
+     "M1"
+    ]
+   }
+  ]
+ }
+}

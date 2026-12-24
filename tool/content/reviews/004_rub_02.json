@@ -1,0 +1,292 @@
+{
+ "12.theme.4d97256fbf4cd057": {
+  "verdict": "supported",
+  "id": "M3"
+ },
+ "12.note.-2fca7c6cf2b635cb": {
+  "verdict": "supported",
+  "id": "K4"
+ },
+ "12.vocab53.5b3cb2f5a3ef42f6": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "12.vocab81.-6154fa778db3b77c": {
+  "verdict": "supported",
+  "id": "M3"
+ },
+ "12.vocab87.-5896eb48b885a1d7": {
+  "verdict": "supported",
+  "id": "M4"
+ },
+ "13.theme.637f8444c533afee": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "13.note.0086dc716941e241": {
+  "verdict": "supported",
+  "id": "T10"
+ },
+ "13.prayer.-5746f401377ab264": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "13.vocab1.7035eae2d09f8e2c": {
+  "verdict": "supported",
+  "id": "T10"
+ },
+ "13.vocab13.4442d75281db51e4": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "13.vocab16.1930fb71ca54ba75": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "14.theme.30f5a60196f92b2e": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "14.note.-4ec7db353d81d774": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "14.vocab1.72fe44a5f017dac7": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "14.vocab4.1d1ebe837508de26": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "14.vocab12.4e3f653e07f0e59c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "15.theme.455d8475217ae772": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "15.note.42fc0bd86091fbb2": {
+  "verdict": "supported",
+  "id": "S6"
+ },
+ "15.vocab2.32f9d9ef0e7f94da": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "15.vocab5.-4b294c57a5c42a3e": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "15.vocab21.-3dbd7989ce50d036": {
+  "verdict": "supported",
+  "id": "S5"
+ },
+ "16.theme.473698274006fd36": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "16.note.769184bef9b8ab9a": {
+  "verdict": "supported",
+  "id": "K6"
+ },
+ "16.vocab3.2983f515faa7a0dd": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "16.vocab6.-7685cd8a5a15d7d0": {
+  "verdict": "supported",
+  "id": "K6"
+ },
+ "16.vocab12.-6fe80b94de4253a7": {
+  "verdict": "supported",
+  "id": "S6"
+ },
+ "17.theme.-318dc96e5ffa6bee": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "17.note.12335a177d102984": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "17.action.-6756c8bb763dbc12": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "17.vocab1.3edb69d64aaef860": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "17.vocab7.-7a745195618d4ffe": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "17.vocab11.3ca3d724cbe3808e": {
+  "verdict": "supported",
+  "id": "K6"
+ },
+ "18.theme.-34875d71dd435d3c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "18.note.-2fb575606ee2879a": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "18.prayer.-3b3c9e160371c7c7": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "18.similar.433a37707f510365": {
+  "verdict": "partly",
+  "id": "K1",
+  "why": "English says \"earlier peoples\"; \"earlier\" is not in K1 and not in the Arabic (\"أقوام\"). EN: \"Ibn Kathir compares this with the words about people who believed only when they saw the punishment: {{ayah:40:85:0-6}}.\" AR: \"يشبه ابن كثير هذا بقوله تعالى عن أقوام لم يؤمنوا إلا حين رأوا العذاب: {{ayah:40:85:0-6}}.\""
+ },
+ "18.vocab4.1a1343fc82282678": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "18.vocab20.-c764a39b067f8e6": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "18.vocab23.-3120d5d3f64b3208": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "19.theme.-33ca186da19d5bf4": {
+  "verdict": "partly",
+  "id": "M2",
+  "why": "In English \"unless they commit clear indecency\" follows \"what they gave them\", where \"they\" is the husbands, so the exception can be read as the husbands' indecency; and English drops the harm that Arabic and M2 state (للإضرار بهن). EN: \"Believers may not inherit relatives' widows against their will, nor hold back their own wives to harm them and regain part of what they gave, unless the wives commit clear indecency. They must live with them kindly. Allah may place much good in what they dislike.\" AR: \"لا يجوز للمؤمنين أن يرثوا أرامل أقاربهم وهن كارهات، ولا أن يمسكوا زوجاتهم للإضرار بهن حتى يتنازلن عن بعض ما أعطوهن، إلا إذا ارتكبت الزوجات فاحشة واضحة. وعليهم أن يحسنوا عشرتهن. وقد يجعل الله فيما يكرهون خيرا كثيرا.\""
+ },
+ "19.note.78baae86ef8d3a55": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "19.action.-3dcef0f47bc7e8d": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "19.vocab9.4b949f80704a88d6": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "19.vocab11.-2538181e6b977d5f": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "19.vocab21.-6f07893729065b9": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "20.theme.-37f24136cb4053e9": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "20.note.1bde5bae29d37b11": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "20.vocab8.3bea90de6b0cc795": {
+  "verdict": "partly",
+  "id": "T4",
+  "why": "English \"a very large amount\" is stronger than the Arabic and the sources, which say only \"much wealth\". EN: \"a great deal of wealth\" AR: \"قنطارا: مالا كثيرا\""
+ },
+ "20.vocab14.6512acf36ec3df02": {
+  "verdict": "partly",
+  "id": "T8",
+  "why": "The added sense differs: English \"a wrongful claim\", Arabic \"taking it unjustly\", and the Arabic brings in the neighbouring verb. EN: \"falsehood, here a wrong done without right\" AR: \"بهتانا: كذبا وافتراء، والمراد هنا ظلم بغير حق\""
+ },
+ "20.vocab16.084e15718e2b2abd": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "21.theme.-608abd5d8cf8405b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "21.note.3abf003d09b7e6dd": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "21.vocab3.15de38d09c02a92c": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "21.vocab9.-47d24558a7034d0a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "21.vocab10.-5a459bb38a9bbdac": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "22.theme.-72437653645bd6a4": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "22.note.-52ec3c11f83ad13": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "22.vocab3.-7967d7d2f3258809": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "22.vocab10.-30b21e3db0e7e07d": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "22.vocab14.-687259213f0dbc53": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "23.theme.-77d211a1d41713a8": {
+  "verdict": "supported",
+  "id": "N3"
+ },
+ "23.note.7a3864e0939a8944": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "23.vocab13.-56031e822beddd5c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "23.vocab19.219d4577d912f9be": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "23.vocab36.607c48310627826e": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "18.similar.5db20be508376f84": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "19.theme.34b151a7a360e30b": {
+  "verdict": "partly",
+  "id": "M2",
+  "why": "The exception is attached to holding wives back \"to harm them\", so it reads as an open permission to harm a wife for an undefined \"clear indecency\". The cited M2 and N1 name the kind of act (such as zina) and limit what becomes allowed to holding her until she gives back what she was given. The ruling is stated without these limits in both languages. EN: \"Believers may not inherit relatives' widows against their will, nor harm their wives to regain part of their gifts. Only for clear indecency, like zina, may wives be held until they return them. They must treat them kindly. Allah may put much good in what they dislike.\" AR: \"لا يجوز للمؤمنين أن يرثوا أرامل أقاربهم وهن كارهات، ولا أن يضاروا زوجاتهم ليستردوا بعض ما أعطوهن. ولا يجوز إمساك الزوجة حتى ترد ذلك إلا إذا ارتكبت فاحشة واضحة كالزنى. وعليهم أن يحسنوا عشرتهن. وقد يجعل الله فيما يكرهون خيرا كثيرا.\""
+ },
+ "20.vocab8.5ca01b601fae01ff": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "20.vocab14.142369676ac8a3bb": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "19.theme.-578f15053c44959": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "19.theme.7e3d065d9c779f85": {
+  "verdict": "partly",
+  "id": "M2",
+  "why": "\"may a wife be held until she returns them\" reads in plain English as physical detention. The sources mean keeping her in the marriage (E2 \"retain your wives\", M2 \"إمساك أزواجكم\"), and the Arabic card says that, so the two languages differ on a ruling and the English could mislead about practice. Everything else is supported. EN: \"Believers may not inherit relatives' widows against their will, nor harm their wives to regain some gifts. Only for clear indecency, like zina, may they keep a wife in marriage until she returns them. Husbands must treat wives kindly. Allah may put much good in what they dislike.\" AR: \"لا يجوز للمؤمنين أن يجعلوا أرامل أقاربهم ميراثا لهم وهن كارهات، ولا أن يضروا زوجاتهم ليستردوا بعض ما أعطوهن. ولا يجوز إبقاء الزوجة في الزواج حتى ترد ذلك إلا إذا ارتكبت فاحشة واضحة كالزنى. وعلى الأزواج أن يحسنوا عشرة زوجاتهم. وقد يجعل الله فيما يكرهون خيرا كثيرا.\""
+ }
+}
