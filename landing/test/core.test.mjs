@@ -31,6 +31,11 @@ test('every local link and file exists', () => {
     for (const [, u] of read(p).matchAll(/(?:src|href|poster)="(\/[^"#?]*)/g)) assert.ok([u, `${u}.html`, `${u}/index.html`].some((x) => existsSync(dist(x.slice(1) || 'index.html'))), `${p}: ${u}`);
   }
 });
+test('every picture is used, and the pages have no broken placeholders', () => {
+  const pages = ['index.html', 'ar/index.html'].map(read).join('');
+  for (const f of readdirSync(dist('media/'))) assert.ok(pages.includes(`/media/${f}`), f);
+  assert.ok(!/undefined|NaN|\[object/.test(pages.replace(/<script type="application\/json".*?<\/script>/gs, '')));
+});
 test('no secrets', () => {
   for (const f of readdirSync(dist(''), { recursive: true })) if (/\.(html|m?js|json|css)$/.test(f)) assert.ok(!/BEGIN PRIVATE KEY|client_secret|APINEX|QF_PRO/i.test(read(f)), f);
 });

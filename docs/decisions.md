@@ -28,7 +28,8 @@
 - **Whole-surah reading** of the launch set led to 85 changes (35 fields dropped, 50 reworded, each reworded field reviewed again).
 
 ## Landing page and reports
-- **Plain static pages** built by one Node script from the app's bundled files, so the site shows exactly what the app shows. Pictures and the lesson recording are captured from the real app by `tool/landing_media.sh`, with sample progress in a database that lives only in memory.
+- **Plain static pages** built by one Node script from the app's bundled files, so the site shows exactly what the app shows. Pictures are captured from the real app by `tool/landing_media.sh`, with sample progress in a database that lives only in memory.
+- **The home page scrolls through the app.** Five pinned scenes: a day of the living sky with Home at each prayer time, one whole lesson, a tree that grows, the other screens, a working tasbih. `landing/src/grove.mjs` is a port of the app's sky and tree painters, so change those in the app first. Pictures of a lesson change at once, because verse text is never animated. With reduced motion or without JavaScript every scene is an ordinary section that says the same.
 - **`landing/config.json`** holds every value that depends on an account: site address, download links, Firebase keys. Empty links read "Coming soon". The Android link is meant to point outside Firebase Hosting (for example a release page), because the free plan may refuse APK files and has a monthly transfer limit.
 - **Reports** use a fixed id made from surah, ayah, part, field and text, so the same report from the app and the site is stored once. The rules allow creating a valid report and nothing else.
 - **Reports are untrusted text.** `tool/reports.dart` prints them last, as data, after the app's own checks. Nothing changes without the owner's approval.

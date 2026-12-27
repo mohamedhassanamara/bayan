@@ -1,10 +1,6 @@
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 const script = (o) => JSON.stringify(o).replace(/</g, '\\u003c');
 
-const hills = `<svg class="hills" viewBox="0 0 1200 340" preserveAspectRatio="none" aria-hidden="true">
-<path fill="var(--far,#8dbb95)" d="M0 96C260 20 500 92 720 62S1080 78 1200 48V340H0Z"/>
-<path fill="var(--grove)" d="M0 190C340 130 600 250 860 186 1030 146 1140 150 1200 174V340H0Z"/></svg>`;
-
 export function page(lang, t, info, kind) {
   const { config, media } = info, ar = lang === 'ar', root = ar ? '/ar' : '/', to = kind === 'report' ? '/report' : '';
   const shot = (name, alt, eager) => `<div class="phone"><img src="/media/${name}-${lang}.webp" alt="${esc(alt)}" width="1206" height="2622"${eager ? ' fetchpriority="high"' : ' loading="lazy"'}></div>`;
@@ -16,18 +12,26 @@ export function page(lang, t, info, kind) {
   function home() {
     const c = info.sample.card;
     const item = (k, v) => `<div class="c-item"><b>${t.parts[k]}</b><p>${esc(v[lang])}</p></div>`;
-    const video = media(`lesson-${lang}.mp4`)
-      ? `<div class="phone"><video src="/media/lesson-${lang}.mp4" poster="/media/lesson-${lang}.webp" autoplay muted loop playsinline preload="metadata" width="1206" height="2622" aria-label="${esc(t.altLesson)}"></video></div>`
-      : shot('lesson', t.altLesson);
-    return `<header class="hero"><div class="sun" hidden></div>${hills}${nav}<div class="wrap in"><div class="say"><h1>${t.h1}</h1><p>${t.p}</p><div class="get">${get(config.androidUrl, t.android, t.soonA)}${get(config.iosUrl, t.ios, t.soonI)}</div></div>${shot('home', t.altHome, true)}</div></header>
+    const stack = (names, alt, eager) => `<div class="phone stack">${names.map((n, i) => `<img src="/media/${n}-${lang}.webp" alt="${i ? '' : esc(alt)}"${i ? ' aria-hidden="true"' : ' class="on"'} width="1206" height="2622"${eager && !i ? ' fetchpriority="high"' : ' loading="lazy"'}>`).join('')}</div>`;
+    const stores = `<div class="get">${get(config.androidUrl, t.android, t.soonA)}${get(config.iosUrl, t.ios, t.soonI)}</div>`;
+    const lesson = Array.from({ length: 13 }, (_, i) => `lesson-${String(i).padStart(2, '0')}`);
+    const { bead } = info, beads = Array.from({ length: bead.target }, (_, i) => { const a = i / bead.target * Math.PI * 2 - Math.PI / 2; return `<circle class="bead" cx="${(100 + Math.cos(a) * 88).toFixed(1)}" cy="${(100 + Math.sin(a) * 88).toFixed(1)}" r="6.6"/>`; }).join('');
+    return `<header class="scene hero" id="day"><div class="pin"><canvas aria-hidden="true"></canvas>${nav}<div class="wrap in"><div class="says">
+<div class="moment on say"><h1>${t.h1}</h1><p>${t.p}</p>${stores}</div>
+${t.day.slice(1).map(([, name, h, p]) => `<div class="moment"><b class="when">${name}</b><h2>${h}</h2><p>${p}</p></div>`).join('')}</div>
+${stack(t.day.map(([k]) => `home-${k}`), t.altHome, true)}</div><p class="hint" aria-hidden="true"><span>${t.scroll}</span><b class="clock">06:20</b></p></div></header>
 <main id="main">
-<section id="lesson" style="padding-top:clamp(150px,14vw,190px)"><div class="wrap two"><div><h2>${t.lessonH}</h2><p class="lead" style="margin-top:18px">${t.lessonP}</p><ol class="steps">${t.steps.map(([a, b]) => `<li class="rise"><h3>${a}</h3><p>${b}</p></li>`).join('')}</ol></div>${video}</div></section>
-<section class="grove"><div class="wrap two"><div class="phones">${shot('garden', t.altGarden)}${shot('tree', t.altTree)}</div><div><h2>${t.growH}</h2><p class="lead" style="margin-top:20px">${t.growP}</p></div></div></section>
-<section class="day"><div class="wrap"><h2>${t.dayH}</h2><div class="row">${t.day.map(([h, p, f, alt]) => `<figure class="rise">${shot(f, alt)}<figcaption><b>${h}</b>${p}</figcaption></figure>`).join('')}</div></div></section>
-<section class="made" id="commentary"><div class="wrap two"><div><h2>${t.madeH}</h2><p class="lead" style="margin-top:18px">${t.madeP}</p><ol class="how">${t.how.map(([a, b]) => `<li><b>${a}</b><span>${b}</span></li>`).join('')}</ol><p class="count">${t.count(info.total)}</p></div>
+<section class="scene" id="lesson"><div class="pin"><div class="wrap two"><div class="tell"><h2>${t.lessonH}</h2><p class="lead">${t.lessonP}</p><ol class="branch" aria-hidden="true">${t.steps.slice(0, 5).map(([a]) => `<li><svg viewBox="-8 -18 40 26"><path d="M0 0Q10-13 26-5 13 7 0 0Z"/></svg><span>${a}</span></li>`).join('')}</ol><ol class="steps">${t.steps.map(([a, b]) => `<li><h3>${a}</h3><p>${b}</p></li>`).join('')}</ol></div>${stack(lesson, t.altLesson)}</div></div></section>
+<section class="scene" id="grove" aria-labelledby="grow"><div class="pin"><canvas aria-hidden="true"></canvas><div class="wrap in"><h2 id="grow">${t.growH}</h2><div class="says">${t.grow.map(([h, p]) => `<div class="moment"><h3>${h}</h3><p>${p}</p></div>`).join('')}</div>
+<dl class="tally" aria-hidden="true"><div><dd><b id="learned">0</b>/7</dd><dt>${t.learned}</dt></div><div><dd><b id="golden">0</b>/7</dd><dt>${t.mastered}</dt></div></dl></div></div></section>
+<section class="scene" id="beside"><div class="pin"><div class="wrap"><h2>${t.besideH}</h2></div><div class="rail"><div class="track">${t.beside.map(([h, p, f, alt]) => `<figure>${shot(f, alt)}<figcaption><b>${h}</b>${p}</figcaption></figure>`).join('')}</div></div></div></section>
+<section class="tasbih"><div class="wrap two"><div class="rise"><h2>${t.beadH}</h2><p class="lead">${t.beadP}</p><p class="dhikr" lang="ar" dir="rtl">${bead.ar}</p><p class="fine">${ar ? '' : `${esc(bead.tr)}. ${esc(bead.en)}<br>`}${bead.source[lang]} ${bead.number}</p></div>
+<button type="button" id="beads" aria-label="${t.beadTap}" aria-describedby="bead-state"><svg viewBox="0 0 200 200" aria-hidden="true"><circle class="ripple" cx="100" cy="100" r="88"/>${beads}</svg><span id="bead-state" aria-live="polite"><b id="bead-n">0</b><span id="bead-of" data-done="${t.beadDone}">${t.beadOf(bead.target)}</span></span></button></div></section>
+<section class="made" id="commentary"><div class="wrap two"><div><h2>${t.madeH}</h2><p class="lead" style="margin-top:18px">${t.madeP}</p><ol class="how">${t.how.map(([a, b]) => `<li class="rise"><b>${a}</b><span>${b}</span></li>`).join('')}</ol><p class="count">${t.count(`<b data-count="${info.total}">${info.total}</b>`)}</p></div>
 <figure class="card"><figcaption class="fine">${t.sampleRef}</figcaption><p class="verse" lang="ar">${info.sample.verse}</p>${ar ? '' : `<p class="tr">${esc(info.sample.en)}</p>`}<div style="height:18px"></div>${['theme', 'note', 'reflection', 'action', 'prayer'].filter((k) => c[k]).map((k) => item(k, c[k])).join('')}<div class="label"><b>${t.ai}</b><ul>${c.sources.map((s) => `<li>${esc(s.name[lang])} (${s.ref})</li>`).join('')}</ul></div></figure></div></section>
 ${report('h2')}
 <section id="privacy" style="padding-top:0"><div class="wrap plain"><div><h2>${t.privacyH}</h2><ul>${t.privacy.map((p) => `<li>${p}</li>`).join('')}</ul></div><div id="sources"><h2>${t.sourcesH}</h2><dl>${t.sources.map(([a, b, u]) => `<div><dt>${a}</dt><dd><a href="${u}">${b}</a></dd></div>`).join('')}</dl></div></div></section>
+<section class="end"><div class="wrap rise"><h2>${t.endH}</h2>${stores}</div></section>
 </main>`;
   }
 

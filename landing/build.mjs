@@ -40,7 +40,7 @@ quran.forEach((s, i) => {
   write(`data/${String(s.n).padStart(3, '0')}.json`, JSON.stringify({ v: s.ayahs, t: en[i], w: s.ayahs.map(words), c }));
 });
 write('data/index.json', JSON.stringify(quran.map((s) => [s.n, s.ar, s.tr, s.ayahs.length])));
-for (const f of ['style.css', 'page.mjs', 'report.mjs', 'report-core.mjs']) cpSync(new URL(`./src/${f}`, import.meta.url), new URL(f, out));
+for (const f of ['style.css', 'grove.mjs', 'page.mjs', 'report.mjs', 'report-core.mjs']) cpSync(new URL(`./src/${f}`, import.meta.url), new URL(f, out));
 cpSync(new URL('../assets/icon.png', import.meta.url), new URL('icon.png', out));
 
 const sample = { verse: quran[113].ayahs[3], en: en[113][3], card: cards[114][4] };
@@ -48,8 +48,11 @@ const surahs = Object.entries(cards).filter(([s, c]) => Object.keys(c).length ==
 // The file's own hash in its address: a new picture is seen at once, an old one stays cached.
 const stamp = (html) => html.replace(/\/media\/([a-z0-9-]+\.(?:webp|mp4))/g, (all, f) => existsSync(new URL(`./public/media/${f}`, import.meta.url))
   ? `${all}?v=${createHash('sha256').update(readFileSync(new URL(`./public/media/${f}`, import.meta.url))).digest('hex').slice(0, 8)}` : all);
+// The dhikr on the page comes from the app's data with its reference, like everything else.
+const books = { bukhari: { en: 'Sahih al-Bukhari', ar: 'صحيح البخاري' } }, first = read('../assets/duas/duas.json').beads.find((b) => b.id === 'subhan');
+const bead = { ...first, source: books[first.book] };
 const info = {
-  config, sample, total, surahs, version: read('../assets/commentary/version.json').version,
+  config, sample, bead, total, surahs, version: read('../assets/commentary/version.json').version,
   media: (f) => existsSync(new URL(`./public/media/${f}`, import.meta.url)),
 };
 for (const lang of ['en', 'ar']) {
