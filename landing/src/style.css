@@ -1,8 +1,8 @@
-@font-face { font-family: Jakarta; src: url(/fonts/jakarta.woff2) format("woff2"); font-weight: 200 800; font-display: swap; }
-@font-face { font-family: Plex; src: url(/fonts/plex-Regular.woff2) format("woff2"); font-weight: 400; font-display: swap; }
-@font-face { font-family: Plex; src: url(/fonts/plex-Medium.woff2) format("woff2"); font-weight: 500 600; font-display: swap; }
-@font-face { font-family: Plex; src: url(/fonts/plex-Bold.woff2) format("woff2"); font-weight: 700 800; font-display: swap; }
-@font-face { font-family: Amiri; src: url(/fonts/amiri-quran.woff2) format("woff2"); font-display: swap; }
+@font-face { font-family: Jakarta; src: url(fonts/jakarta.woff2) format("woff2"); font-weight: 200 800; font-display: swap; }
+@font-face { font-family: Plex; src: url(fonts/plex-Regular.woff2) format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: Plex; src: url(fonts/plex-Medium.woff2) format("woff2"); font-weight: 500 600; font-display: swap; }
+@font-face { font-family: Plex; src: url(fonts/plex-Bold.woff2) format("woff2"); font-weight: 700 800; font-display: swap; }
+@font-face { font-family: Amiri; src: url(fonts/amiri-quran.woff2) format("woff2"); font-display: swap; }
 :root {
   --page: #fdfcf8; --card: #f6f2e8; --raised: #fff; --line: #e6dfcf; --ink: #193326; --soft: #56685d; --primary: #193326; --on: #fdfcf8;
   --progress: #237350; --progress-soft: #ddebe1; --gold-ink: #845606; --gold-soft: #faefd2; --clay: #a84a32; --clay-soft: #f8e3db; --highlight: #f7e3ae;

@@ -26,6 +26,8 @@ cd landing && firebase deploy --only firestore:rules,hosting --project YOUR_PROJ
 
 After changing `config.json` (a store link, for example), build and deploy again.
 
+GitHub Pages: `.github/workflows/landing.yml` builds and publishes the page on every push to `main` that changes it or its data. It takes the site address from the Pages settings, not from `config.json`. Pages ignores the headers in `firebase.json`.
+
 ## 3. App builds
 
 The app gets its Firebase values and the site address at build time. Without them it still works: reports wait on the phone and no content updates are looked for. Put them in a file outside git, for example `tool/release.env`:

@@ -6,7 +6,7 @@ const C = JSON.parse(document.querySelector('#report-config').textContent);
 const ar = document.documentElement.lang === 'ar';
 const $ = (s) => form.querySelector(s);
 const el = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
-const json = (u) => fetch(u).then((r) => { if (!r.ok) throw Error(u); return r.json(); });
+const json = (u) => fetch(new URL(u, import.meta.url)).then((r) => { if (!r.ok) throw Error(u); return r.json(); });
 const strip = (s) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f\u064b-\u065f\u0670\u06d6-\u06ed\u0640'’-]/g, '').replace(/[\u0671أإآ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه').replace(/\s+/g, ' ').trim();
 
 const st = { kind: 'content', surah: null, ayah: null, app: null, content: C.content, data: null };
@@ -39,7 +39,7 @@ function surahs() {
 
 async function pickSurah(n) {
   st.surah = n; st.ayah = null;
-  st.data = await json(`/data/${String(n).padStart(3, '0')}.json`);
+  st.data = await json(`./data/${String(n).padStart(3, '0')}.json`);
   $('#find').value = '';
   $('#find-label').textContent = `${name(n)}: ${T.ayahOf.replace('{n}', st.data.v.length)}`;
   $('#back').hidden = false;
@@ -60,7 +60,7 @@ function ayahs() {
 const name = (n) => (ar ? index[n - 1][1] : index[n - 1][2]);
 
 async function choose(s, a, field, part) {
-  if (st.surah !== s || !st.data) st.data = await json(`/data/${String(s).padStart(3, '0')}.json`);
+  if (st.surah !== s || !st.data) st.data = await json(`./data/${String(s).padStart(3, '0')}.json`);
   st.surah = s; st.ayah = a;
   const card = st.data.c[a];
   const box = $('#chosen');
@@ -151,7 +151,7 @@ form.addEventListener('submit', async (e) => {
   } catch { say(T.failed); } finally { button.disabled = false; }
 });
 
-index = await json('/data/index.json');
+index = await json('./data/index.json');
 form.hidden = false;
 form.addEventListener('change', sync);
 $('#find').addEventListener('input', () => (st.data ? ayahs() : surahs()));

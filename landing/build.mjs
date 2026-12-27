@@ -8,6 +8,10 @@ const read = (p) => JSON.parse(readFileSync(new URL(p, import.meta.url)));
 const out = new URL('./dist/', import.meta.url);
 const write = (p, s) => { mkdirSync(new URL('.', new URL(p, out)), { recursive: true }); writeFileSync(new URL(p, out), s); };
 const config = read('./config.json');
+// SITE_URL wins over config.json. A site in a folder (GitHub Pages: /bayan) needs that folder before every address in the HTML.
+if (process.env.SITE_URL) config.site = process.env.SITE_URL.replace(/\/+$/, '');
+const folder = new URL(config.site).pathname.replace(/\/+$/, '');
+const inFolder = (html) => html.replace(/ (href|src|poster)="\/(?!\/)/g, (_, k) => ` ${k}="${folder}/`);
 if (process.argv.includes('--emulator')) Object.assign(config, { firebase: { project: 'demo-bayan', apiKey: '', appId: '', recaptchaKey: '' }, endpoint: 'http://127.0.0.1:8085' });
 
 if (process.argv.includes('--emulator')) // same headers as production, plus the local database
@@ -50,10 +54,10 @@ const info = {
 };
 for (const lang of ['en', 'ar']) {
   const t = { ...strings[lang], parts: parts[lang] }, base = lang === 'ar' ? 'ar/' : '';
-  write(`${base}index.html`, stamp(page(lang, t, info, 'home')));
-  write(`${base}report.html`, page(lang, t, info, 'report'));
+  write(`${base}index.html`, inFolder(stamp(page(lang, t, info, 'home'))));
+  write(`${base}report.html`, inFolder(page(lang, t, info, 'report')));
 }
-write('404.html', page('en', strings.en && { ...strings.en, parts: parts.en }, info, 'missing'));
+write('404.html', inFolder(page('en', strings.en && { ...strings.en, parts: parts.en }, info, 'missing')));
 write('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${config.site}/sitemap.xml\n`);
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${['', '/ar', '/report', '/ar/report'].map((p) => `<url><loc>${config.site}${p}</loc></url>`).join('')}</urlset>`);
 console.log(`dist/ ready: ${total} ayahs with commentary, ${surahs} complete surahs, content version ${info.version}`);
