@@ -14,7 +14,6 @@ import 'package:bayan/data/progress.dart';
 import 'package:bayan/router.dart';
 import 'package:bayan/services/audio.dart';
 import 'package:drift/native.dart';
-import 'package:flutter/material.dart' show Locale, UniqueKey;
 import 'package:flutter/widgets.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';

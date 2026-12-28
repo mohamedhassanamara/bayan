@@ -146,7 +146,7 @@ Future<Progress> loadProgress(AppDatabase db) async {
     longestBefore: kv['longestBefore'] as int? ?? 0,
     badges: {
       for (final r in await db.select(db.badgeRows).get())
-        if (BadgeId.values.asNameMap()[r.badge] case final b?) b: r.day,
+        ?BadgeId.values.asNameMap()[r.badge]: r.day,
     },
     tests: tests,
     drafts: {for (final r in await db.select(db.draftRows).get()) (surah: r.surah, ayah: r.ayah): jsonDecode(r.data) as Map<String, dynamic>},

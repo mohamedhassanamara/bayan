@@ -122,7 +122,7 @@ final reasonsProvider = FutureProvider<Map<AyahRef, SourceText>>((ref) async {
   final (src, j) = await (ref.watch(sourcesProvider.future), _file(ref, 'reasons.json')).wait;
   return {
     for (final e in (j['texts'] as Map<String, dynamic>).entries)
-      if (src.text('reasons', e.key, e.value) case final t?) (surah: int.parse(e.key.split(':')[0]), ayah: int.parse(e.key.split(':')[1])): t,
+      (surah: int.parse(e.key.split(':')[0]), ayah: int.parse(e.key.split(':')[1])): ?src.text('reasons', e.key, e.value),
   };
 });
 

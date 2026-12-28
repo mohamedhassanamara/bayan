@@ -132,4 +132,10 @@ void main() {
     await t.pumpWidget(const SizedBox());
     await t.pump(const Duration(seconds: 1));
   });
+
+  testWidgets('6236 pages fit a screen of a broken width, as on many Android phones', (t) async {
+    await pumpLook(t, const Look('pixel', size: Size(1080 / 2.625, 900)), () => const ReaderScreen(start: (surah: 2, ayah: 158)), settings: {'readLayout': 'ayah'});
+    await settle(t, 4);
+    expect(t.takeException(), isNull);
+  });
 }

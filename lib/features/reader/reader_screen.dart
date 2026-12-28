@@ -394,13 +394,21 @@ class _AyahLayoutState extends ConsumerState<_AyahLayout> {
     return Column(
       children: [
         Expanded(
-          child: PageView.builder(
-            controller: _pages, itemCount: ayahTotal,
-            onPageChanged: (i) {
-              setState(() => _at = i);
-              widget.onHere(_q.refAt(i));
-            },
-            itemBuilder: (_, i) => AyahPage(r: _q.refAt(i), onTap: widget.onAyah),
+          // A whole width: 6236 pages of a broken one add up to a rounding error that Flutter rejects.
+          child: LayoutBuilder(
+            builder: (_, box) => Center(
+              child: SizedBox(
+                width: box.maxWidth.floorToDouble(),
+                child: PageView.builder(
+                  controller: _pages, itemCount: ayahTotal,
+                  onPageChanged: (i) {
+                    setState(() => _at = i);
+                    widget.onHere(_q.refAt(i));
+                  },
+                  itemBuilder: (_, i) => AyahPage(r: _q.refAt(i), onTap: widget.onAyah),
+                ),
+              ),
+            ),
           ),
         ),
         Padding(
