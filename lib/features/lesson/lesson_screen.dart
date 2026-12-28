@@ -3,6 +3,7 @@ import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../data/course.dart';
+import '../../data/lesson.dart';
 import '../../data/progress.dart';
 import '../../data/quran.dart';
 import '../../data/settings.dart';
@@ -13,6 +14,8 @@ import '../../domain/srs.dart';
 import '../../services/audio.dart';
 import '../../services/feedback.dart';
 import '../learn/path.dart';
+import '../understand/surah_intro.dart';
+import 'check.dart';
 import 'complete.dart';
 import 'draft.dart';
 import 'stages.dart';
@@ -30,6 +33,13 @@ class _LessonState extends ConsumerState<LessonScreen> {
   late final Recitation _audio;
   Gain? _gain;
   var _forward = true;
+
+  /// Before the first lesson of a surah: what the sources say about it.
+  late var _intro = _first;
+  bool get _first {
+    final p = ref.read(progressProvider), s = widget.r.surah;
+    return p.learnedIn(s) == 0 && !p.drafts.containsKey(widget.r) && !((p.kv['introSeen'] as List?)?.contains(s) ?? false);
+  }
 
   @override
   void initState() {
@@ -61,8 +71,21 @@ class _LessonState extends ConsumerState<LessonScreen> {
         Feel.play(Sfx.stage);
         Feel.medium();
       }
-      _d.stage = stage;
+      _d
+        ..stage = stage
+        ..part = 0;
     });
+    _save();
+    if (_scroll.hasClients) _scroll.jumpTo(0);
+  }
+
+  void _part(int part) {
+    _audio.stop();
+    setState(() {
+      _forward = part > _d.part;
+      _d.part = part;
+    });
+    Feel.light();
     _save();
     if (_scroll.hasClients) _scroll.jumpTo(0);
   }
@@ -83,14 +106,27 @@ class _LessonState extends ConsumerState<LessonScreen> {
     final l = context.l;
     final s = ref.watch(quranProvider).surah(widget.r.surah);
     if (_gain case final g?) return LessonComplete(r: widget.r, gain: g, next: _next());
+    if (_intro) {
+      return SurahIntroScreen(surah: widget.r.surah, onStart: () {
+        final store = ref.read(progressProvider.notifier);
+        store.setKv('introSeen', [...?(ref.read(progressProvider).kv['introSeen'] as List?), widget.r.surah]);
+        setState(() => _intro = false);
+      });
+    }
     final p = ref.watch(recitationProvider);
+    final plan = ref.watch(lessonPlanProvider((r: widget.r, ar: context.isArabic, attempt: 0))).value;
+    final challenge = plan?.challenge;
     final names = [l.stageMeaning, l.stageOrder, l.stageMemory, l.stageListen, l.stageLive];
     final playing = p.isOn(widget.r) && p.active;
     final (label, ready) = switch (_d.stage) {
-      0 => (l.toOrder, true),
+      0 when _d.part == 0 => (l.toMeaning, true),
+      0 when _d.part == 1 => (l.toWords, true),
+      0 when _d.part == 2 => (l.toCheck, true),
+      0 => (l.toOrder, _d.check.done || _d.reached > 0 || plan != null && !plan.hasCheck),
       1 => (l.toMemory, _d.ordered || _d.reached > 1),
       2 => (l.toListen, _d.ratings.containsKey(100) || _d.reached > 2),
-      3 => (l.toLive, true),
+      3 when _d.part == 0 && challenge != null => (l.toChallenge, true),
+      3 => (l.toLive, _d.part == 0 || _d.challenged || _d.reached > 3),
       _ => (l.finishLesson, true),
     };
     return Scaffold(
@@ -114,11 +150,15 @@ class _LessonState extends ConsumerState<LessonScreen> {
                 child: context.reduceMotion ? w : SlideTransition(position: Tween(begin: Offset((_forward ? .06 : -.06) * (context.isArabic ? -1 : 1), 0), end: Offset.zero).animate(a), child: w),
               ),
               child: SingleChildScrollView(
-                key: ValueKey(_d.stage), controller: _scroll, padding: const EdgeInsets.fromLTRB(20, 10, 20, 24),
+                key: ValueKey((_d.stage, _d.part)), controller: _scroll, padding: const EdgeInsets.fromLTRB(20, 10, 20, 24),
                 child: switch (_d.stage) {
-                  0 => MeaningStage(r: widget.r),
+                  0 => MeaningStage(r: widget.r, d: _d, save: _saveAndShow),
                   1 => OrderStage(r: widget.r, d: _d, save: _saveAndShow),
                   2 => MemoryStage(r: widget.r, d: _d, save: _saveAndShow, onDone: () => _go(3)),
+                  3 when _d.part == 1 && challenge != null => ChallengeView(r: widget.r, challenge: challenge, done: _d.challenged, onDone: () {
+                    _d.challenged = true;
+                    _saveAndShow();
+                  }),
                   3 => ListenStage(r: widget.r),
                   _ => LiveStage(r: widget.r, d: _d, save: _save),
                 },
@@ -128,7 +168,7 @@ class _LessonState extends ConsumerState<LessonScreen> {
           AnimatedSize(
             duration: context.motion(Motion.base), curve: Motion.curve, alignment: Alignment.topCenter,
             child: ready
-                ? SafeArea(top: false, child: Padding(padding: const EdgeInsets.fromLTRB(20, 8, 20, 12), child: BayanButton(label, onTap: () => _d.stage == 4 ? _finish() : _go(_d.stage + 1))))
+                ? SafeArea(top: false, child: Padding(padding: const EdgeInsets.fromLTRB(20, 8, 20, 12), child: BayanButton(label, onTap: () => _d.stage == 4 ? _finish() : (_d.stage == 0 && _d.part < MeaningStage.parts - 1 || _d.stage == 3 && _d.part == 0 && challenge != null ? _part(_d.part + 1) : _go(_d.stage + 1)))))
                 : const SizedBox(width: double.infinity),
           ),
         ],

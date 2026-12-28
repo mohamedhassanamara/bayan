@@ -2653,4 +2653,100 @@ class AppLocalizationsAr extends AppLocalizations {
   String nOfM(int n, int m) {
     return '$n من $m';
   }
+
+  @override
+  String get toMeaning => 'اقرأ المعنى';
+
+  @override
+  String get toWords => 'استكشف الكلمات';
+
+  @override
+  String get toCheck => 'اختبار قصير';
+
+  @override
+  String get toChallenge => 'آية متشابهة';
+
+  @override
+  String get hearTitle => 'استمع أولا';
+
+  @override
+  String get hearHelp => 'تابع الكلمات وأنت تسمعها.';
+
+  @override
+  String get wordsTitle => 'كلمة كلمة';
+
+  @override
+  String get wordsHelp => 'اسحب أو المس لتنتقل من كلمة إلى كلمة.';
+
+  @override
+  String get checkTitle => 'اختبار قصير';
+
+  @override
+  String get checkNone => 'لا يوجد لهذه الآية سؤال منصف، فلا سؤال.';
+
+  @override
+  String get matchTitle => 'صِل الكلمات بمعانيها';
+
+  @override
+  String get matchHelp => 'المس الكلمة ثم معناها.';
+
+  @override
+  String get pickTitle => 'أي معنى لهذه الآية؟';
+
+  @override
+  String get pickHelp => 'واحد منها لهذه الآية، والبقية لآيات أخرى من السورة.';
+
+  @override
+  String belongsTo(int n) {
+    return 'هذا معنى الآية $n';
+  }
+
+  @override
+  String get checkPassed => 'فهمت هذه الآية';
+
+  @override
+  String get checkAgainBody => 'اقرأ المعنى مرة أخرى متى شئت. الدرس مستمر.';
+
+  @override
+  String get checkAgain => 'أسئلة أخرى';
+
+  @override
+  String get checkMe => 'اختبر فهمي';
+
+  @override
+  String get checkDone => 'مفهومة. اختبر مرة أخرى';
+
+  @override
+  String get challengeTitle => 'آيات تشبه هذه الآية';
+
+  @override
+  String get challengeWords => 'أي الكلمات موضعها هنا؟';
+
+  @override
+  String get challengeNext => 'تتكرر هذه الكلمات في القرآن. ماذا يليها هنا؟';
+
+  @override
+  String get cueShow => 'اقرأ من المعنى';
+
+  @override
+  String get cueHide => 'أخفِ المعنى';
+
+  @override
+  String get understoodLabel => 'مفهومة';
+
+  @override
+  String understoodOf(int n, int m) {
+    return 'فُهمت $n من $m';
+  }
+
+  @override
+  String get statsUnderstood => 'آيات مفهومة';
+
+  @override
+  String understoodCount(int n) {
+    return 'فُهمت $n';
+  }
+
+  @override
+  String get chooseMeaning => 'اختر هذا المعنى';
 }

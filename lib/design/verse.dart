@@ -282,8 +282,14 @@ class _HighlightPainter extends CustomPainter {
     }
 
     if (over) {
+      // neighbours share one tile, so it does not tell how many words it hides
       for (final i in w.covers) {
-        _draw(canvas, para, start(i), start(i) + words[i].length, color);
+        if (w.covers.contains(i - 1)) continue;
+        var to = i;
+        while (w.covers.contains(to + 1)) {
+          to++;
+        }
+        _draw(canvas, para, start(i), start(to) + words[to].length, color);
       }
       return;
     }

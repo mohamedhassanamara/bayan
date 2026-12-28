@@ -31,6 +31,9 @@ import '../home/home_screen.dart' show clockText, prayerName;
 import '../reminders/reminders_screen.dart' show setReminders;
 import 'draft.dart';
 import '../reader/reader_sheets.dart' show ReciterList;
+import '../understand/meaning.dart';
+import '../understand/words.dart';
+import 'check.dart';
 import 'word_sheets.dart';
 
 /// Larger ayahs get smaller tiles, so the board fits the screen.
@@ -61,9 +64,13 @@ class StageTitle extends StatelessWidget {
 
 // ---- 1 meaning -------------------------------------------------------------
 
+/// One thing at a time: listen, the published meaning, the words, a short check.
 class MeaningStage extends ConsumerStatefulWidget {
-  const MeaningStage({super.key, required this.r});
+  const MeaningStage({super.key, required this.r, required this.d, required this.save});
   final AyahRef r;
+  final LessonDraft d;
+  final VoidCallback save;
+  static const parts = 4;
   @override
   ConsumerState<MeaningStage> createState() => _MeaningState();
 }
@@ -72,45 +79,62 @@ class _MeaningState extends ConsumerState<MeaningStage> {
   TajweedSpan? _sel;
   @override
   Widget build(BuildContext context) {
-    final l = context.l;
-    final r = widget.r;
-    final q = ref.watch(quranProvider);
-    final text = q.text(r);
+    final l = context.l, r = widget.r;
+    final text = ref.watch(quranProvider).text(r), n = splitWords(text).length;
+    return switch (widget.d.part) {
+      0 => _listen(context, text, n),
+      1 => Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          VerseText(text, size: n > 40 ? 22 : 27, ayah: r.ayah),
+          const SizedBox(height: 10),
+          if (!context.isArabic) ...[TranslationLine(r: r), const SizedBox(height: 14), Divider(height: 1, color: context.c.line), const SizedBox(height: 14)],
+          MeaningView(r: r),
+        ],
+      ),
+      2 => Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [StageTitle(l.wordsTitle, l.wordsHelp), WordExplorer(r: r)]),
+      _ => CheckView(r: r, d: widget.d.check, save: widget.save),
+    };
+  }
+
+  Widget _listen(BuildContext context, String text, int n) {
+    final l = context.l, r = widget.r, c = context.c;
     final colour = ref.pref(Prefs.tajweed);
     final spans = ref.watch(spansProvider(r.surah)).value?[r.ayah - 1] ?? const <TajweedSpan>[];
     final play = ref.watch(recitationProvider);
-    final words = coreWords(text);
-    final n = words.length;
     final base = verseSizes[ref.pref(Prefs.verseSize).clamp(0, 3)];
+    final on = play.isOn(r) && play.active;
     return Column(
-      crossAxisAlignment: CrossAxisAlignment.start,
+      crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
+        StageTitle(l.hearTitle, l.hearHelp),
+        VerseText(
+          text,
+          size: n > 40 ? math.min(base, 26) : base,
+          ayah: r.ayah,
+          spans: colour ? spans : const [],
+          underline: ref.pref(Prefs.underline),
+          selectedSpan: _sel,
+          highlightWord: play.isOn(r) && play.word >= 0 ? play.word : null,
+          onSpanTap: colour
+              ? (s) {
+                  setState(() => _sel = s);
+                  showRuleSheet(context, r, spans, s, onSelect: (x) => mounted ? setState(() => _sel = x) : null);
+                }
+              : null,
+          onWordLongPress: (w) => ref.read(recitationProvider.notifier).playAyah(r, fromWord: w, speed: ref.readPref(Prefs.speed)),
+        ),
+        const SizedBox(height: 22),
         Center(
-          child: VerseText(
-            text,
-            size: n > 40 ? math.min(base, 26) : base,
-            ayah: r.ayah,
-            spans: colour ? spans : const [],
-            underline: ref.pref(Prefs.underline),
-            selectedSpan: _sel,
-            highlightWord: play.isOn(r) && play.word >= 0 ? play.word : null,
-            onSpanTap: colour
-                ? (s) {
-                    setState(() => _sel = s);
-                    showRuleSheet(context, r, spans, s, onSelect: (x) => mounted ? setState(() => _sel = x) : null);
-                  }
-                : null,
-            onWordTap: (w) => showWordSheet(context, r, w),
-            onWordLongPress: (w) => ref.read(recitationProvider.notifier).playAyah(r, fromWord: w, speed: ref.readPref(Prefs.speed)),
+          child: Pressable(
+            label: on ? l.stopListening : l.listenAyah, scale: .94, sound: false,
+            onTap: () => on ? ref.read(recitationProvider.notifier).stop() : ref.read(recitationProvider.notifier).playAyah(r, speed: ref.readPref(Prefs.speed)),
+            child: Container(width: 72, height: 72, decoration: BoxDecoration(color: c.progressSoft, shape: BoxShape.circle), child: Icon(on ? Icons.stop_rounded : Icons.play_arrow_rounded, size: 38, color: c.progress)),
           ),
         ),
-        const SizedBox(height: 14),
-        TranslationLine(r: r, style: context.t.bodyLarge!.copyWith(fontSize: 17, height: 1.55)),
-        const SizedBox(height: 14),
-        Pill(l.tajweedColours, icon: colour ? Icons.palette_rounded : Icons.palette_outlined, selected: colour, onTap: () => ref.put(Prefs.tajweed, !colour)),
+        const SizedBox(height: 22),
+        Align(alignment: AlignmentDirectional.centerStart, child: Pill(l.tajweedColours, icon: colour ? Icons.palette_rounded : Icons.palette_outlined, selected: colour, onTap: () => ref.put(Prefs.tajweed, !colour))),
         if (colour && spans.isNotEmpty) Padding(padding: const EdgeInsets.only(top: 14), child: _Legend(spans)),
-        const SizedBox(height: 24),
-        WordByWord(r: r),
       ],
     );
   }
@@ -484,16 +508,15 @@ class _FillState extends ConsumerState<FillBoard> {
 
 /// Recite aloud, look, then say honestly how it went.
 class ReciteCard extends ConsumerStatefulWidget {
-  const ReciteCard({super.key, required this.r, required this.onRate, this.cue});
+  const ReciteCard({super.key, required this.r, required this.onRate});
   final AyahRef r;
   final ValueChanged<Rating> onRate;
-  final String? cue;
   @override
   ConsumerState<ReciteCard> createState() => _ReciteState();
 }
 
 class _ReciteState extends ConsumerState<ReciteCard> {
-  var _shown = false;
+  var _shown = false, _cue = false;
   @override
   Widget build(BuildContext context) {
     final l = context.l;
@@ -524,7 +547,14 @@ class _ReciteState extends ConsumerState<ReciteCard> {
                   ),
                 ),
         ),
-        const SizedBox(height: 26),
+        const SizedBox(height: 16),
+        // reciting with only the published meaning in sight
+        if (!_shown) Center(child: Pill(_cue ? l.cueHide : l.cueShow, icon: Icons.menu_book_rounded, selected: _cue, onTap: () => setState(() => _cue = !_cue))),
+        AnimatedSize(
+          duration: context.motion(Motion.base), curve: Motion.curve, alignment: Alignment.topCenter,
+          child: _cue && !_shown ? Padding(padding: const EdgeInsets.only(top: 12), child: MeaningView(r: widget.r)) : const SizedBox(width: double.infinity),
+        ),
+        const SizedBox(height: 18),
         AnimatedSwitcher(
           duration: context.motion(Motion.base),
           child: !_shown

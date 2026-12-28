@@ -105,7 +105,7 @@ class StatsScreen extends ConsumerWidget {
           Wrap(
             runSpacing: 18,
             children: [
-              for (final (n, t) in [(p.ayahs.length, l.statsAyahs), (mastered.fold(0, (a, b) => a + b), l.statsMastered), (surahs, l.statsSurahs), (pages, l.statsPages)])
+              for (final (n, t) in [(p.understood.length, l.statsUnderstood), (p.ayahs.length, l.statsAyahs), (mastered.fold(0, (a, b) => a + b), l.statsMastered), (surahs, l.statsSurahs), (pages, l.statsPages)])
                 FractionallySizedBox(widthFactor: .5, child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [CountUp(n, from: 0, style: context.t.displayMedium), Text(t, style: context.t.bodySmall)])),
             ],
           ),

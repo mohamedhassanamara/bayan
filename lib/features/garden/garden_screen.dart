@@ -33,9 +33,10 @@ class _SurahTreeState extends ConsumerState<SurahTree> {
   Widget build(BuildContext context) {
     final s = ref.watch(quranProvider).surah(widget.surah);
     final slots = slotsFor(s.n, s.count, s.units);
-    final ayahs = ref.watch(progressProvider.select((p) => p.ayahs));
+    ref.watch(progressProvider.select((p) => (p.ayahs, p.understood)));
+    final p = ref.read(progressProvider);
     final states = [
-      for (final x in slots) slotState(x, (a) => ayahs.containsKey((surah: s.n, ayah: a)), (a) => ayahs[(surah: s.n, ayah: a)]?.schedule.isMastered ?? false),
+      for (final x in slots) p.slot(s.n, x),
     ];
     if (widget.bloomNew && _blooming == null) {
       // olives that opened or turned golden since the last visit bloom once,
@@ -64,6 +65,7 @@ class GardenScreen extends ConsumerWidget {
     final q = ref.watch(quranProvider);
     final learned = ref.watch(learnedCountsProvider);
     final mastered = ref.watch(masteredCountsProvider);
+    final known = ref.watch(progressProvider.select((p) => p.understood)).keys.map((r) => r.surah).toSet();
     final started = learned.where((x) => x > 0).length;
     // the tree being tended: where the last work happened, else the next lesson
     final next = ref.watch(nextStepProvider.select((n) => n.ref?.surah)) ?? 1;
@@ -124,7 +126,7 @@ class GardenScreen extends ConsumerWidget {
                 itemBuilder: (_, i) {
                   final s = courseOrder[i];
                   final x = q.surah(s);
-                  final has = learned[s - 1] > 0;
+                  final has = learned[s - 1] > 0 || known.contains(s);
                   return Pressable(
                     label: '${x.name(context.isArabic)}. ${l.learnedOf(learned[s - 1], x.count)}', onTap: () => context.push('/garden/$s'),
                     child: Column(
@@ -175,8 +177,8 @@ class TreeScreen extends ConsumerWidget {
                   Row(
                     mainAxisAlignment: MainAxisAlignment.spaceEvenly,
                     children: [
-                      for (final (n, t, c) in [(learned, l.oliveLearned, context.c.progress), (mastered, l.oliveMastered, context.c.goldInk)])
-                        Flexible(child: Column(children: [Text.rich(TextSpan(children: [TextSpan(text: '$n', style: TextStyle(color: c)), TextSpan(text: ' / ${s.count}', style: context.t.bodyLarge!.copyWith(color: context.c.inkSoft))]), textDirection: TextDirection.ltr, style: context.t.displayMedium), Text(t, style: context.t.bodySmall)])),
+                      for (final (n, t, c) in [(ref.watch(progressProvider.select((p) => p.understoodIn(surah))), l.understoodLabel, context.c.ink), (learned, l.oliveLearned, context.c.progress), (mastered, l.oliveMastered, context.c.goldInk)])
+                        Flexible(child: Column(children: [Text.rich(TextSpan(children: [TextSpan(text: '$n', style: TextStyle(color: c)), TextSpan(text: ' / ${s.count}', style: context.t.bodyLarge!.copyWith(color: context.c.inkSoft))]), textDirection: TextDirection.ltr, style: context.t.titleLarge), Text(t, textAlign: TextAlign.center, style: context.t.bodySmall)])),
                     ],
                   ),
                   const SizedBox(height: 10),
@@ -201,7 +203,7 @@ class TreeScreen extends ConsumerWidget {
           children: [
             for (final x in slots)
               RowItem(
-                title: x.isGroup ? context.l.ayahRange(x.from, x.to) : context.l.ayahN(x.from), subtitle: oliveLabel(context, slotState(x, (a) => p.isLearned(surah, a), (a) => p.isMastered(surah, a))), chevron: true,
+                title: x.isGroup ? context.l.ayahRange(x.from, x.to) : context.l.ayahN(x.from), subtitle: oliveLabel(context, p.slot(surah, x)), chevron: true,
                 onTap: () {
                   Navigator.pop(sheet);
                   showOliveSheet(context, surah, x);
@@ -216,5 +218,5 @@ class TreeScreen extends ConsumerWidget {
 
 String oliveLabel(BuildContext context, SlotState s) => s.golden
     ? context.l.oliveMastered
-    : (s.learned == 0 ? context.l.oliveEmpty : (s.total == 1 ? context.l.oliveLearned : context.l.learnedOf(s.learned, s.total)));
+    : (s.learned == 0 ? (s.understood > 0 ? context.l.understoodLabel : context.l.oliveEmpty) : (s.total == 1 ? context.l.oliveLearned : context.l.learnedOf(s.learned, s.total)));
 

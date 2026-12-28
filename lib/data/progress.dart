@@ -8,6 +8,7 @@ import '../domain/config.dart';
 import '../domain/dates.dart';
 import '../domain/gamification.dart';
 import '../domain/khatma.dart';
+import '../domain/orchard.dart';
 import '../domain/srs.dart';
 import '../domain/streak.dart';
 import 'clock.dart';
@@ -53,7 +54,7 @@ class Mark {
 class Progress {
   const Progress({
     this.ayahs = const {}, this.days = const {}, this.nurBase = 0, this.badges = const {}, this.tests = const {}, this.drafts = const {},
-    this.marks = const {}, this.bloomed = const {}, this.kv = const {}, this.longestBefore = 0,
+    this.marks = const {}, this.bloomed = const {}, this.kv = const {}, this.longestBefore = 0, this.understood = const {},
   });
   final Map<AyahRef, AyahProgress> ayahs;
   final Map<Day, DayActivity> days;
@@ -67,6 +68,9 @@ class Progress {
   final Map<AyahRef, Map<String, dynamic>> drafts;
   final Map<AyahRef, Mark> marks;
   final Set<String> bloomed;
+
+  /// Ayahs whose check was passed. Apart from what is memorized.
+  final Map<AyahRef, Day> understood;
 
   /// Last read position, last unit, khatma plan and other small documents.
   final Map<String, dynamic> kv;
@@ -83,6 +87,12 @@ class Progress {
     return n;
   }
 
+  bool isUnderstood(int s, int a) => understood.containsKey((surah: s, ayah: a));
+  int understoodIn(int s, [int from = 1, int to = 286]) => understood.keys.where((k) => k.surah == s && k.ayah >= from && k.ayah <= to).length;
+
+  /// What the olive [x] on the tree of surah [s] shows.
+  SlotState slot(int s, OliveSlot x) => slotState(x, (a) => isLearned(s, a), (a) => isMastered(s, a), (a) => isUnderstood(s, a));
+
   List<AyahRef> due(Day today) => dueRefs({for (final e in ayahs.entries) e.key: e.value.schedule}, today);
   StreakInfo streak(Day today) => computeStreak(
     [for (final e in days.entries) if (e.value.active) e.key], today,
@@ -91,10 +101,10 @@ class Progress {
 
   Progress copyWith({
     Map<AyahRef, AyahProgress>? ayahs, Map<Day, DayActivity>? days, Map<BadgeId, Day>? badges, Map<String, TestAttempt>? tests,
-    Map<AyahRef, Map<String, dynamic>>? drafts, Map<AyahRef, Mark>? marks, Set<String>? bloomed, Map<String, dynamic>? kv,
+    Map<AyahRef, Map<String, dynamic>>? drafts, Map<AyahRef, Mark>? marks, Set<String>? bloomed, Map<String, dynamic>? kv, Map<AyahRef, Day>? understood,
   }) => Progress(
     ayahs: ayahs ?? this.ayahs, days: days ?? this.days, nurBase: nurBase, badges: badges ?? this.badges, tests: tests ?? this.tests,
-    drafts: drafts ?? this.drafts, marks: marks ?? this.marks, bloomed: bloomed ?? this.bloomed, kv: kv ?? this.kv, longestBefore: longestBefore,
+    drafts: drafts ?? this.drafts, marks: marks ?? this.marks, bloomed: bloomed ?? this.bloomed, kv: kv ?? this.kv, longestBefore: longestBefore, understood: understood ?? this.understood,
   );
 }
 
@@ -108,7 +118,7 @@ class Gain {
   bool get leveledUp => levelAfter > levelBefore;
 }
 
-const _kvKeys = ['lastUnit', 'lastRead', 'khatma', 'nurBase', 'longestBefore', 'pagesToday', 'adhkar'];
+const _kvKeys = ['lastUnit', 'lastRead', 'khatma', 'nurBase', 'longestBefore', 'pagesToday', 'ayahsToday', 'openPages', 'introSeen', 'adhkar'];
 
 Future<Progress> loadProgress(AppDatabase db) async {
   final kv = <String, dynamic>{
@@ -142,6 +152,7 @@ Future<Progress> loadProgress(AppDatabase db) async {
     drafts: {for (final r in await db.select(db.draftRows).get()) (surah: r.surah, ayah: r.ayah): jsonDecode(r.data) as Map<String, dynamic>},
     marks: {for (final r in await db.select(db.markRows).get()) (surah: r.surah, ayah: r.ayah): Mark(bookmarked: r.bookmarked, note: r.note, updated: r.updated)},
     bloomed: {for (final r in await db.select(db.bloomRows).get()) r.slot},
+    understood: {for (final r in await db.select(db.understoodRows).get()) (surah: r.surah, ayah: r.ayah): r.day},
     kv: kv,
   );
 }
@@ -186,6 +197,21 @@ class ProgressStore extends Notifier<Progress> {
       }
     });
     return gain;
+  }
+
+  /// The check of an ayah was passed. The first time gives points and makes the
+  /// day active. Nothing about memorizing changes.
+  bool markUnderstood(AyahRef r) {
+    final today = _today, first = !state.understood.containsKey(r);
+    state = state.copyWith(understood: {...state.understood, r: state.understood[r] ?? today});
+    if (!first) return false;
+    final d = (state.days[today] ?? const DayActivity()).add(nur: Nur.understood);
+    state = state.copyWith(days: {...state.days, today: d});
+    _write(() => _db.transaction(() async {
+      await _db.into(_db.understoodRows).insertOnConflictUpdate(UnderstoodRow(surah: r.surah, ayah: r.ayah, day: today));
+      await _putDay(today, d);
+    }));
+    return true;
   }
 
   Gain review(AyahRef r, Rating rating) {

@@ -81,7 +81,7 @@ class _TreeViewState extends State<TreeView> with TickerProviderStateMixin {
   double get _mastery {
     var m = 0.0, total = 0;
     for (final s in widget.states) {
-      m += s.mastered + (s.learned - s.mastered) * .45;
+      m += s.mastered + (s.learned - s.mastered) * .45 + math.max(0, s.understood - s.learned) * .15;
       total += s.total;
     }
     return total == 0 ? 0 : m / total;
@@ -232,6 +232,19 @@ class TreePainter extends CustomPainter {
       final (x, y) = olivePosition(surah, i, n);
       final s = states[i];
       final o = Offset(x, y);
+      if (s.learned == 0 && s.understood > 0) {
+        // a flower opens on its own sprig where the canopy has not grown yet
+        final held = leaves.any((l) => math.pow((x - l.cx) / (l.r * 1.05), 2) + math.pow((y - l.cy) / (l.r * .75), 2) < 1);
+        if (!held) {
+          final d = (Offset(canopyCx, canopyCy + 14) - o), to = o + d * .55;
+          canvas.drawLine(o, to, Paint()..color = colors.bark..strokeWidth = 1.8..strokeCap = StrokeCap.round);
+          for (var k = 0; k < 5; k++) {
+            _leaf(canvas, Offset.lerp(o, to, .12 + k * .16)!, d.direction + (k.isEven ? .8 : -.8), 13, k.isEven ? colors.leaf : colors.leafLight);
+          }
+        }
+        drawBlossom(canvas, o, r * .62, colors);
+        continue;
+      }
       if (s.learned == 0) {
         // a bud needs a leaf to sit on: the canopy grows out to meet the rest
         final held = leaves.any((l) => math.pow((x - l.cx) / (l.r * 1.05), 2) + math.pow((y - l.cy) / (l.r * .75), 2) < 1);
@@ -253,6 +266,17 @@ class TreePainter extends CustomPainter {
 
   @override
   bool shouldRepaint(TreePainter o) => o.mastery != mastery || o.states != states || o.colors != colors || o.selected != selected || o.blooming != blooming;
+}
+
+/// The small white flower of an olive tree: understood, and not memorized yet.
+void drawBlossom(Canvas canvas, Offset o, double r, GroveColors c) {
+  final p = Paint()..color = const Color(0xFFFFF9E8), shade = Paint()..color = c.leafDark.withValues(alpha: .35);
+  for (var i = 0; i < 4; i++) {
+    final a = math.pi / 4 + i * math.pi / 2, d = Offset(math.cos(a), math.sin(a)) * r * .62;
+    canvas.drawCircle(o + d + Offset(0, r * .12), r * .56, shade);
+    canvas.drawCircle(o + d, r * .54, p);
+  }
+  canvas.drawCircle(o, r * .36, Paint()..color = c.gold);
 }
 
 /// An olive: green when learned, filling with gold as it is mastered.

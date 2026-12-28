@@ -17,6 +17,7 @@ import '../../design/widgets.dart';
 import '../../domain/quran/text.dart';
 import '../../domain/srs.dart';
 import '../../services/audio.dart';
+import '../lesson/check.dart';
 import '../lesson/word_sheets.dart';
 import '../understand/meaning.dart';
 import '../understand/more.dart';
@@ -99,7 +100,7 @@ class _AyahSheetState extends ConsumerState<_AyahSheet> {
           child: KeyedSubtree(
             key: ValueKey(_tab),
             child: switch (_tab) {
-              AyahTab.meaning => Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [if (!context.isArabic) ...[TranslationLine(r: r), const SizedBox(height: 14), Divider(height: 1, color: context.c.line), const SizedBox(height: 14)], MeaningView(r: r)]),
+              AyahTab.meaning => Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [if (!context.isArabic) ...[TranslationLine(r: r), const SizedBox(height: 14), Divider(height: 1, color: context.c.line), const SizedBox(height: 14)], MeaningView(r: r), const SizedBox(height: 6), BayanButton(ref.watch(progressProvider.select((p) => p.understood.containsKey(r))) ? l.checkDone : l.checkMe, kind: ButtonKind.soft, icon: ref.watch(progressProvider.select((p) => p.understood.containsKey(r))) ? Icons.local_florist_rounded : Icons.extension_outlined, onTap: () => openCheck(context, r))]),
               AyahTab.words => WordExplorer(key: ValueKey(_word), r: r, start: _word),
               AyahTab.more => MoreView(r: r),
               AyahTab.notes => Column(

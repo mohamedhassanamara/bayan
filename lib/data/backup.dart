@@ -8,8 +8,8 @@ import '../domain/srs.dart';
 import 'db.dart';
 import 'settings.dart';
 
-/// 1 to 4 are files from the web app, 5 is this app.
-const backupVersion = 5;
+/// 1 to 4 are files from the web app, 5 and 6 this app. 6 adds the understood ayahs.
+const backupVersion = 6;
 
 enum BackupProblem { notBayan, newer, damaged }
 
@@ -23,7 +23,7 @@ class BackupError implements Exception {
 
 /// Where the user is never leaves the device, not even in their own copy.
 const _private = {'lat', 'lon', 'place', 'placeAr', 'zone', 'devDays', 'onboarded'};
-const _progressKv = {'lastUnit', 'lastRead', 'khatma', 'nurBase', 'longestBefore', 'pagesToday', 'ayahsToday', 'openPages'};
+const _progressKv = {'lastUnit', 'lastRead', 'khatma', 'nurBase', 'longestBefore', 'pagesToday', 'ayahsToday', 'openPages', 'introSeen'};
 
 class BackupData {
   final ayahs = <AyahRow>[];
@@ -34,6 +34,7 @@ class BackupData {
   final drafts = <DraftRow>[];
   final marks = <MarkRow>[];
   final blooms = <BloomRow>[];
+  final understood = <UnderstoodRow>[];
   final prayers = <PrayerRow>[];
   final dhikr = <DhikrRowsCompanion>[];
   final customDhikr = <CustomDhikrRowsCompanion>[];
@@ -55,6 +56,7 @@ Future<String> exportBackup(AppDatabase db, Map<String, dynamic> settings, DateT
     'ayahs': await all(db.ayahRows), 'reviews': await all(db.reviewRows), 'days': await all(db.dayRows), 'badges': await all(db.badgeRows),
     'tests': await all(db.testRows), 'drafts': await all(db.draftRows), 'marks': await all(db.markRows), 'blooms': await all(db.bloomRows),
     'prayers': await all(db.prayerRows), 'dhikr': await all(db.dhikrRows), 'customDhikr': await all(db.customDhikrRows), 'favourites': await all(db.duaFavouriteRows),
+    'understood': await all(db.understoodRows),
   });
 }
 
@@ -73,7 +75,7 @@ BackupData parseBackup(String source, List<int> counts) {
   final legacy = raw['state'];
   final v = legacy is Map ? legacy['version'] : raw['version'];
   if (v is! int || v < 1) throw const BackupError(BackupProblem.damaged, 'version');
-  if (v > (legacy is Map ? backupVersion - 1 : backupVersion)) throw const BackupError(BackupProblem.newer);
+  if (v > (legacy is Map ? 4 : backupVersion)) throw const BackupError(BackupProblem.newer);
   final BackupData out;
   try {
     out = legacy is Map<String, dynamic> ? _legacy(legacy, raw['ui'] as Map<String, dynamic>?) : _current(raw);
@@ -94,6 +96,7 @@ BackupData parseBackup(String source, List<int> counts) {
   for (final d in out.days) {
     need(_day.hasMatch(d.day) && d.nur >= 0 && d.lessons >= 0 && d.reviews >= 0 && d.pages >= 0 && d.ayahs >= 0, 'days');
   }
+  need(out.understood.every((u) => valid(u.surah, u.ayah) && _day.hasMatch(u.day)), 'understood');
   need(out.marks.every((m) => valid(m.surah, m.ayah)) && out.drafts.every((m) => valid(m.surah, m.ayah) && jsonDecode(m.data) is Map), 'marks');
   return out;
 }
@@ -109,6 +112,7 @@ BackupData _current(Map<String, dynamic> j) {
   o.drafts.addAll(rows('drafts').map(DraftRow.fromJson));
   o.marks.addAll(rows('marks').map(MarkRow.fromJson));
   o.blooms.addAll(rows('blooms').map(BloomRow.fromJson));
+  o.understood.addAll(rows('understood').map(UnderstoodRow.fromJson));
   o.prayers.addAll(rows('prayers').map(PrayerRow.fromJson));
   o.dhikr.addAll(rows('dhikr').map((x) => DhikrRow.fromJson(x).toCompanion(true).copyWith(id: const Value.absent())));
   o.customDhikr.addAll(rows('customDhikr').map((x) => CustomDhikrRow.fromJson(x).toCompanion(true)));
@@ -195,7 +199,7 @@ BackupData _legacy(Map<String, dynamic> s, Map<String, dynamic>? ui) {
 
 Future<void> _clear(AppDatabase db) async {
   for (final t in <TableInfo>[
-    db.ayahRows, db.reviewRows, db.dayRows, db.badgeRows, db.testRows, db.draftRows, db.markRows, db.bloomRows, db.prayerRows, db.dhikrRows, db.customDhikrRows, db.duaFavouriteRows,
+    db.ayahRows, db.reviewRows, db.dayRows, db.badgeRows, db.testRows, db.draftRows, db.markRows, db.bloomRows, db.prayerRows, db.dhikrRows, db.customDhikrRows, db.duaFavouriteRows, db.understoodRows,
   ]) {
     await db.delete(t).go();
   }
@@ -214,6 +218,7 @@ Future<void> restoreBackup(AppDatabase db, BackupData b) => db.transaction(() as
     ..insertAll(db.draftRows, b.drafts)
     ..insertAll(db.markRows, b.marks)
     ..insertAll(db.bloomRows, b.blooms)
+    ..insertAll(db.understoodRows, b.understood)
     ..insertAll(db.prayerRows, b.prayers)
     ..insertAll(db.dhikrRows, b.dhikr)
     ..insertAll(db.customDhikrRows, b.customDhikr)

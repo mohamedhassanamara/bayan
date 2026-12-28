@@ -3,6 +3,7 @@ import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../data/clock.dart';
+import '../../data/lesson.dart';
 import '../../data/progress.dart';
 import '../../data/quran.dart';
 import '../../design/tokens.dart';
@@ -15,6 +16,7 @@ import '../../domain/orchard.dart';
 import '../../domain/srs.dart';
 import '../../services/audio.dart';
 import '../../services/feedback.dart';
+import '../lesson/check.dart';
 import '../lesson/complete.dart';
 import '../lesson/stages.dart';
 
@@ -33,6 +35,9 @@ class _ReviewState extends ConsumerState<ReviewScreen> {
   int? _level;
   Gain? _gain;
 
+  /// A question about the meaning after the recitation, now and then.
+  var _wants = false, _asked = false, _stage = 0;
+
   @override
   void initState() {
     super.initState();
@@ -50,6 +55,12 @@ class _ReviewState extends ConsumerState<ReviewScreen> {
 
   void _prepare() {
     _gain = null;
+    _asked = false;
+    if (_i < _queue.length) {
+      final p = ref.read(progressProvider);
+      _stage = p.ayahs[_queue[_i]]!.schedule.stage;
+      _wants = !p.understood.containsKey(_queue[_i]) || _stage % MeaningRules.every == 0;
+    }
     _reciting = _i < _queue.length && ref.read(progressProvider).ayahs[_queue[_i]]!.schedule.reviewLevel == 100;
   }
 
@@ -81,6 +92,8 @@ class _ReviewState extends ConsumerState<ReviewScreen> {
     final level = ref.watch(progressProvider).ayahs[r]!.schedule.reviewLevel;
     final play = ref.watch(recitationProvider);
     final playing = play.isOn(r) && play.active;
+    final plan = ref.watch(lessonPlanProvider((r: r, ar: context.isArabic, attempt: _stage + 1))).value;
+    final question = _wants && !_asked ? plan?.pick : null;
     return Scaffold(
       appBar: BayanAppBar(
         close: true, onBack: leave, title: context.d(l.reviewOf(_i + 1, _queue.length)),
@@ -94,7 +107,7 @@ class _ReviewState extends ConsumerState<ReviewScreen> {
               duration: context.motion(Motion.base),
               layoutBuilder: (now, before) => Stack(alignment: Alignment.topCenter, children: [...before, ?now]),
               child: SingleChildScrollView(
-                key: ValueKey('$_i$_reciting${_gain != null}'),
+                key: ValueKey('$_i$_reciting${_gain != null}$_asked'),
                 padding: const EdgeInsets.fromLTRB(20, 10, 20, 24),
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -106,6 +119,13 @@ class _ReviewState extends ConsumerState<ReviewScreen> {
                       if (r.ayah > 1) VerseText(s.text(r.ayah - 1), size: 21, color: context.c.inkSoft, ayah: r.ayah - 1),
                       const SizedBox(height: 18),
                       if (_reciting) ReciteCard(r: r, onRate: _rate) else FillBoard(r: r, level: level, onDone: (_) => Future.delayed(const Duration(milliseconds: 900), () => mounted ? setState(() => _reciting = true) : null)),
+                    ] else if (question case final pick?) ...[
+                      const SizedBox(height: 10),
+                      StageTitle(l.pickTitle, l.pickHelp),
+                      PickMeaning(r: r, options: pick, onDone: (first) {
+                        if (first) ref.read(progressProvider.notifier).markUnderstood(r);
+                        Future.delayed(const Duration(milliseconds: 1400), () => mounted ? setState(() => _asked = true) : null);
+                      }),
                     ] else ...[
                       const SizedBox(height: 14),
                       VerseText(q.text(r), ayah: r.ayah),
@@ -117,7 +137,7 @@ class _ReviewState extends ConsumerState<ReviewScreen> {
               ),
             ),
           ),
-          if (_gain != null)
+          if (_gain != null && question == null)
             SafeArea(
               top: false,
               child: Padding(
@@ -169,7 +189,7 @@ class _ReviewState extends ConsumerState<ReviewScreen> {
                   child: SingleChildScrollView(
                     child: Column(
                       children: [
-                        SizedBox(height: 260, child: TreeView(surah: s.n, slots: slots, night: context.isDark ? .6 : 0, states: [for (final x in slots) slotState(x, (a) => p.isLearned(s.n, a), (a) => p.isMastered(s.n, a))])),
+                        SizedBox(height: 260, child: TreeView(surah: s.n, slots: slots, night: context.isDark ? .6 : 0, states: [for (final x in slots) p.slot(s.n, x)])),
                         const SizedBox(height: 16),
                         Text(l.reviewDoneTitle, style: context.t.displayMedium, textAlign: TextAlign.center),
                         Text(context.d(l.reviewDoneBody(_queue.length)), style: context.t.bodyLarge!.copyWith(color: context.c.inkSoft)),

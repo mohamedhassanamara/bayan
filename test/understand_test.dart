@@ -2,6 +2,7 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:bayan/domain/config.dart';
+import 'package:bayan/domain/lesson.dart';
 import 'package:bayan/domain/quran/letters.dart';
 import 'package:bayan/domain/quran/scramble.dart';
 import 'package:bayan/domain/quran/similar.dart';
@@ -105,4 +106,65 @@ void main() {
       expect(none, lessThan(30));
     });
   }
+
+  // ---- lessons -------------------------------------------------------------
+  final words = [for (final t in flat) coreWords(t)];
+  final ends = {for (var s = 0; s < 114; s++) starts[s] + surahs[s].length - 1};
+
+  for (final ar in [true, false]) {
+    test('every ayah of the Quran has a complete lesson, ${ar ? 'Arabic' : 'English'}', () {
+      var built = 0, matches = 0, picks = 0, challenges = 0, unchecked = 0;
+      for (var s = 1; s <= 114; s++) {
+        final meanings = ((load('published/mukhtasar-${ar ? 'ar' : 'en'}/${nnn(s)}.json') as Map)['texts'] as List).cast<String?>();
+        final all = ar ? (load('published/word-meanings/${nnn(s)}.json') as Map)['texts'] as List : load('words/${nnn(s)}.json') as List;
+        for (var a = 1; a <= meanings.length; a++) {
+          final i = at(s, a), where = '$s:$a';
+          final p = buildLesson(
+            surah: s, ayah: a, index: i, text: flat[i], wordMeanings: (all[a - 1] as List?)?.cast<String?>(), meanings: meanings, similar: similar[i],
+            words: (x) => words[x], last: ends.contains,
+          );
+          built++;
+          // 1 understand: a published meaning, and a check
+          expect(meanings[a - 1], isNotEmpty, reason: where);
+          if (p.match != null) matches++;
+          if (p.pick != null) {
+            picks++;
+            expect(p.pick, contains(a - 1), reason: where);
+          }
+          if (!p.hasCheck) unchecked++;
+          // 2 rebuild: the rounds cover every word once
+          expect([for (final r in p.rounds) ...r.tiles], List.generate(words[i].length, (x) => x), reason: where);
+          // 3 fade: at 100% nothing is left
+          expect(p.hidden, hasLength(4), reason: where);
+          expect(p.hidden.last, hasLength(words[i].length), reason: where);
+          expect(p.hidden.first, isNotEmpty, reason: where);
+          // 4 challenge: one right answer, and every other one reads differently
+          if (p.challenge case final c?) {
+            challenges++;
+            expect(c.right, isNonNegative, reason: where);
+            expect(c.options.length, inInclusiveRange(2, CheckRules.options), reason: where);
+            String read(Piece x) {
+              expect(x.from >= 0 && x.from <= x.to && x.to < words[x.ayah].length, isTrue, reason: where);
+              return words[x.ayah].sublist(x.from, x.to + 1).join(' ');
+            }
+
+            expect(c.options.map(read).toSet(), hasLength(c.options.length), reason: where);
+            expect(c.gap.ayah, c.kind == Likeness.same ? i + 1 : i, reason: where);
+          }
+        }
+      }
+      expect(built, 6236);
+      expect(unchecked, 0);
+      printOnFailure('$matches $picks $challenges');
+      expect(challenges, greaterThan(2000));
+    });
+  }
+
+  test('a lesson without word meanings or similar ayahs is still whole', () {
+    final p = buildLesson(surah: 15, ayah: 7, index: at(15, 7), text: flat[at(15, 7)], wordMeanings: null, meanings: const ['one two', null, null, null, null, null, 'three four'], similar: const [], words: (x) => words[x], last: ends.contains);
+    expect(p.match, isNull);
+    expect(p.pick, unorderedEquals([0, 6]));
+    expect(p.challenge, isNull);
+    expect(p.rounds, isNotEmpty);
+  });
 }

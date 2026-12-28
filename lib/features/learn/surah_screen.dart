@@ -50,6 +50,7 @@ class _Header extends ConsumerWidget {
                 const SizedBox(height: 6),
                 Text(context.d('${s.meccan ? context.l.meccan : context.l.medinan} · ${context.l.ayahCount(s.count)}'), style: context.t.bodySmall),
                 Text(context.d(line), style: context.t.bodySmall),
+                if (p.understoodIn(s.n) case final n when n > 0) Text(context.d(context.l.understoodOf(n, s.count)), style: context.t.bodySmall!.copyWith(color: context.c.progress)),
               ],
             ),
           ),
@@ -57,7 +58,7 @@ class _Header extends ConsumerWidget {
             label: context.l.navGarden, onTap: () => context.push('/garden/${s.n}'),
             child: SizedBox(
               width: 116, height: 124,
-              child: Hero(tag: 'tree-${s.n}', child: TreeView(surah: s.n, slots: slots, night: context.isDark ? .6 : 0, states: [for (final x in slots) slotState(x, (a) => p.isLearned(s.n, a), (a) => p.isMastered(s.n, a))])),
+              child: Hero(tag: 'tree-${s.n}', child: TreeView(surah: s.n, slots: slots, night: context.isDark ? .6 : 0, states: [for (final x in slots) p.slot(s.n, x)])),
             ),
           ),
         ],
@@ -195,7 +196,7 @@ class _AyahPathState extends ConsumerState<_AyahPath> {
               return PathRow(
                 index: i, isFirst: i == 0, isLast: i == u.length - 1, grown: rec != null || a == active, grownNext: rec != null,
                 node: PathNode(
-                  look: look, mark: context.d(a), title: context.d(l.ayahN(a)), subtitle: sub, heroTag: 'ayah-${s.n}-$a',
+                  look: look, mark: context.d(a), title: context.d(l.ayahN(a)), subtitle: p.isUnderstood(s.n, a) ? [if (sub.isNotEmpty) sub, l.understoodLabel].join(' · ') : sub, understood: p.isUnderstood(s.n, a), heroTag: 'ayah-${s.n}-$a',
                   onTap: () => look == NodeLook.later && a != active ? _later(context, a) : context.push('/lesson/${s.n}/$a'),
                 ),
               );

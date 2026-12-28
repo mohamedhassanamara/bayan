@@ -19,6 +19,7 @@ Progress sampleProgress(Day today, {bool due = true}) {
   learn(112, 1, 2, 0, 1);
   return Progress(
     ayahs: ayahs, nurBase: 420,
+    understood: {for (final (s, a) in [(1, 1), (1, 2), (1, 5), (114, 1), (112, 1), (112, 3), (112, 4), (36, 1), (36, 2)]) (surah: s, ayah: a): today},
     days: {for (final d in [0, 1, 2, 4, 5, 6, 7]) addDays(today, -d): DayActivity(lessons: d == 0 ? 0 : 1, reviews: d == 0 ? 1 : 2, nur: 40)},
     kv: const {'lastRead': {'s': 18, 'a': 10}},
   );

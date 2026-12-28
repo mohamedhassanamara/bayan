@@ -78,7 +78,7 @@ class _CompleteState extends ConsumerState<LessonComplete> {
                       height: (MediaQuery.sizeOf(context).height * .38).clamp(180, 360),
                       child: Hero(
                         tag: 'tree-${s.n}',
-                        child: TreeView(surah: s.n, slots: slots, blooming: {if (_bloom) mine}, night: context.isDark ? .6 : 0, states: [for (final x in slots) slotState(x, (a) => p.isLearned(s.n, a), (a) => p.isMastered(s.n, a))]),
+                        child: TreeView(surah: s.n, slots: slots, blooming: {if (_bloom) mine}, night: context.isDark ? .6 : 0, states: [for (final x in slots) p.slot(s.n, x)]),
                       ),
                     ),
                     const SizedBox(height: 14),

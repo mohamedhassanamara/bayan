@@ -4406,6 +4406,265 @@ class ReportRowsCompanion extends UpdateCompanion<ReportRow> {
   }
 }
 
+class $UnderstoodRowsTable extends UnderstoodRows
+    with TableInfo<$UnderstoodRowsTable, UnderstoodRow> {
+  @override
+  final GeneratedDatabase attachedDatabase;
+  final String? _alias;
+  $UnderstoodRowsTable(this.attachedDatabase, [this._alias]);
+  static const VerificationMeta _surahMeta = const VerificationMeta('surah');
+  @override
+  late final GeneratedColumn<int> surah = GeneratedColumn<int>(
+    'surah',
+    aliasedName,
+    false,
+    type: DriftSqlType.int,
+    requiredDuringInsert: true,
+  );
+  static const VerificationMeta _ayahMeta = const VerificationMeta('ayah');
+  @override
+  late final GeneratedColumn<int> ayah = GeneratedColumn<int>(
+    'ayah',
+    aliasedName,
+    false,
+    type: DriftSqlType.int,
+    requiredDuringInsert: true,
+  );
+  static const VerificationMeta _dayMeta = const VerificationMeta('day');
+  @override
+  late final GeneratedColumn<String> day = GeneratedColumn<String>(
+    'day',
+    aliasedName,
+    false,
+    type: DriftSqlType.string,
+    requiredDuringInsert: true,
+  );
+  @override
+  List<GeneratedColumn> get $columns => [surah, ayah, day];
+  @override
+  String get aliasedName => _alias ?? actualTableName;
+  @override
+  String get actualTableName => $name;
+  static const String $name = 'understood_rows';
+  @override
+  VerificationContext validateIntegrity(
+    Insertable<UnderstoodRow> instance, {
+    bool isInserting = false,
+  }) {
+    final context = VerificationContext();
+    final data = instance.toColumns(true);
+    if (data.containsKey('surah')) {
+      context.handle(
+        _surahMeta,
+        surah.isAcceptableOrUnknown(data['surah']!, _surahMeta),
+      );
+    } else if (isInserting) {
+      context.missing(_surahMeta);
+    }
+    if (data.containsKey('ayah')) {
+      context.handle(
+        _ayahMeta,
+        ayah.isAcceptableOrUnknown(data['ayah']!, _ayahMeta),
+      );
+    } else if (isInserting) {
+      context.missing(_ayahMeta);
+    }
+    if (data.containsKey('day')) {
+      context.handle(
+        _dayMeta,
+        day.isAcceptableOrUnknown(data['day']!, _dayMeta),
+      );
+    } else if (isInserting) {
+      context.missing(_dayMeta);
+    }
+    return context;
+  }
+
+  @override
+  Set<GeneratedColumn> get $primaryKey => {surah, ayah};
+  @override
+  UnderstoodRow map(Map<String, dynamic> data, {String? tablePrefix}) {
+    final effectivePrefix = tablePrefix != null ? '$tablePrefix.' : '';
+    return UnderstoodRow(
+      surah: attachedDatabase.typeMapping.read(
+        DriftSqlType.int,
+        data['${effectivePrefix}surah'],
+      )!,
+      ayah: attachedDatabase.typeMapping.read(
+        DriftSqlType.int,
+        data['${effectivePrefix}ayah'],
+      )!,
+      day: attachedDatabase.typeMapping.read(
+        DriftSqlType.string,
+        data['${effectivePrefix}day'],
+      )!,
+    );
+  }
+
+  @override
+  $UnderstoodRowsTable createAlias(String alias) {
+    return $UnderstoodRowsTable(attachedDatabase, alias);
+  }
+}
+
+class UnderstoodRow extends DataClass implements Insertable<UnderstoodRow> {
+  final int surah;
+  final int ayah;
+  final String day;
+  const UnderstoodRow({
+    required this.surah,
+    required this.ayah,
+    required this.day,
+  });
+  @override
+  Map<String, Expression> toColumns(bool nullToAbsent) {
+    final map = <String, Expression>{};
+    map['surah'] = Variable<int>(surah);
+    map['ayah'] = Variable<int>(ayah);
+    map['day'] = Variable<String>(day);
+    return map;
+  }
+
+  UnderstoodRowsCompanion toCompanion(bool nullToAbsent) {
+    return UnderstoodRowsCompanion(
+      surah: Value(surah),
+      ayah: Value(ayah),
+      day: Value(day),
+    );
+  }
+
+  factory UnderstoodRow.fromJson(
+    Map<String, dynamic> json, {
+    ValueSerializer? serializer,
+  }) {
+    serializer ??= driftRuntimeOptions.defaultSerializer;
+    return UnderstoodRow(
+      surah: serializer.fromJson<int>(json['surah']),
+      ayah: serializer.fromJson<int>(json['ayah']),
+      day: serializer.fromJson<String>(json['day']),
+    );
+  }
+  @override
+  Map<String, dynamic> toJson({ValueSerializer? serializer}) {
+    serializer ??= driftRuntimeOptions.defaultSerializer;
+    return <String, dynamic>{
+      'surah': serializer.toJson<int>(surah),
+      'ayah': serializer.toJson<int>(ayah),
+      'day': serializer.toJson<String>(day),
+    };
+  }
+
+  UnderstoodRow copyWith({int? surah, int? ayah, String? day}) => UnderstoodRow(
+    surah: surah ?? this.surah,
+    ayah: ayah ?? this.ayah,
+    day: day ?? this.day,
+  );
+  UnderstoodRow copyWithCompanion(UnderstoodRowsCompanion data) {
+    return UnderstoodRow(
+      surah: data.surah.present ? data.surah.value : this.surah,
+      ayah: data.ayah.present ? data.ayah.value : this.ayah,
+      day: data.day.present ? data.day.value : this.day,
+    );
+  }
+
+  @override
+  String toString() {
+    return (StringBuffer('UnderstoodRow(')
+          ..write('surah: $surah, ')
+          ..write('ayah: $ayah, ')
+          ..write('day: $day')
+          ..write(')'))
+        .toString();
+  }
+
+  @override
+  int get hashCode => Object.hash(surah, ayah, day);
+  @override
+  bool operator ==(Object other) =>
+      identical(this, other) ||
+      (other is UnderstoodRow &&
+          other.surah == this.surah &&
+          other.ayah == this.ayah &&
+          other.day == this.day);
+}
+
+class UnderstoodRowsCompanion extends UpdateCompanion<UnderstoodRow> {
+  final Value<int> surah;
+  final Value<int> ayah;
+  final Value<String> day;
+  final Value<int> rowid;
+  const UnderstoodRowsCompanion({
+    this.surah = const Value.absent(),
+    this.ayah = const Value.absent(),
+    this.day = const Value.absent(),
+    this.rowid = const Value.absent(),
+  });
+  UnderstoodRowsCompanion.insert({
+    required int surah,
+    required int ayah,
+    required String day,
+    this.rowid = const Value.absent(),
+  }) : surah = Value(surah),
+       ayah = Value(ayah),
+       day = Value(day);
+  static Insertable<UnderstoodRow> custom({
+    Expression<int>? surah,
+    Expression<int>? ayah,
+    Expression<String>? day,
+    Expression<int>? rowid,
+  }) {
+    return RawValuesInsertable({
+      if (surah != null) 'surah': surah,
+      if (ayah != null) 'ayah': ayah,
+      if (day != null) 'day': day,
+      if (rowid != null) 'rowid': rowid,
+    });
+  }
+
+  UnderstoodRowsCompanion copyWith({
+    Value<int>? surah,
+    Value<int>? ayah,
+    Value<String>? day,
+    Value<int>? rowid,
+  }) {
+    return UnderstoodRowsCompanion(
+      surah: surah ?? this.surah,
+      ayah: ayah ?? this.ayah,
+      day: day ?? this.day,
+      rowid: rowid ?? this.rowid,
+    );
+  }
+
+  @override
+  Map<String, Expression> toColumns(bool nullToAbsent) {
+    final map = <String, Expression>{};
+    if (surah.present) {
+      map['surah'] = Variable<int>(surah.value);
+    }
+    if (ayah.present) {
+      map['ayah'] = Variable<int>(ayah.value);
+    }
+    if (day.present) {
+      map['day'] = Variable<String>(day.value);
+    }
+    if (rowid.present) {
+      map['rowid'] = Variable<int>(rowid.value);
+    }
+    return map;
+  }
+
+  @override
+  String toString() {
+    return (StringBuffer('UnderstoodRowsCompanion(')
+          ..write('surah: $surah, ')
+          ..write('ayah: $ayah, ')
+          ..write('day: $day, ')
+          ..write('rowid: $rowid')
+          ..write(')'))
+        .toString();
+  }
+}
+
 abstract class _$AppDatabase extends GeneratedDatabase {
   _$AppDatabase(QueryExecutor e) : super(e);
   $AppDatabaseManager get managers => $AppDatabaseManager(this);
@@ -4427,6 +4686,7 @@ abstract class _$AppDatabase extends GeneratedDatabase {
     this,
   );
   late final $ReportRowsTable reportRows = $ReportRowsTable(this);
+  late final $UnderstoodRowsTable understoodRows = $UnderstoodRowsTable(this);
   @override
   Iterable<TableInfo<Table, Object?>> get allTables =>
       allSchemaEntities.whereType<TableInfo<Table, Object?>>();
@@ -4446,6 +4706,7 @@ abstract class _$AppDatabase extends GeneratedDatabase {
     customDhikrRows,
     duaFavouriteRows,
     reportRows,
+    understoodRows,
   ];
 }
 
@@ -7032,6 +7293,179 @@ typedef $$ReportRowsTableProcessedTableManager =
       ReportRow,
       PrefetchHooks Function()
     >;
+typedef $$UnderstoodRowsTableCreateCompanionBuilder =
+    UnderstoodRowsCompanion Function({
+      required int surah,
+      required int ayah,
+      required String day,
+      Value<int> rowid,
+    });
+typedef $$UnderstoodRowsTableUpdateCompanionBuilder =
+    UnderstoodRowsCompanion Function({
+      Value<int> surah,
+      Value<int> ayah,
+      Value<String> day,
+      Value<int> rowid,
+    });
+
+class $$UnderstoodRowsTableFilterComposer
+    extends Composer<_$AppDatabase, $UnderstoodRowsTable> {
+  $$UnderstoodRowsTableFilterComposer({
+    required super.$db,
+    required super.$table,
+    super.joinBuilder,
+    super.$addJoinBuilderToRootComposer,
+    super.$removeJoinBuilderFromRootComposer,
+  });
+  ColumnFilters<int> get surah => $composableBuilder(
+    column: $table.surah,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<int> get ayah => $composableBuilder(
+    column: $table.ayah,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<String> get day => $composableBuilder(
+    column: $table.day,
+    builder: (column) => ColumnFilters(column),
+  );
+}
+
+class $$UnderstoodRowsTableOrderingComposer
+    extends Composer<_$AppDatabase, $UnderstoodRowsTable> {
+  $$UnderstoodRowsTableOrderingComposer({
+    required super.$db,
+    required super.$table,
+    super.joinBuilder,
+    super.$addJoinBuilderToRootComposer,
+    super.$removeJoinBuilderFromRootComposer,
+  });
+  ColumnOrderings<int> get surah => $composableBuilder(
+    column: $table.surah,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<int> get ayah => $composableBuilder(
+    column: $table.ayah,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<String> get day => $composableBuilder(
+    column: $table.day,
+    builder: (column) => ColumnOrderings(column),
+  );
+}
+
+class $$UnderstoodRowsTableAnnotationComposer
+    extends Composer<_$AppDatabase, $UnderstoodRowsTable> {
+  $$UnderstoodRowsTableAnnotationComposer({
+    required super.$db,
+    required super.$table,
+    super.joinBuilder,
+    super.$addJoinBuilderToRootComposer,
+    super.$removeJoinBuilderFromRootComposer,
+  });
+  GeneratedColumn<int> get surah =>
+      $composableBuilder(column: $table.surah, builder: (column) => column);
+
+  GeneratedColumn<int> get ayah =>
+      $composableBuilder(column: $table.ayah, builder: (column) => column);
+
+  GeneratedColumn<String> get day =>
+      $composableBuilder(column: $table.day, builder: (column) => column);
+}
+
+class $$UnderstoodRowsTableTableManager
+    extends
+        RootTableManager<
+          _$AppDatabase,
+          $UnderstoodRowsTable,
+          UnderstoodRow,
+          $$UnderstoodRowsTableFilterComposer,
+          $$UnderstoodRowsTableOrderingComposer,
+          $$UnderstoodRowsTableAnnotationComposer,
+          $$UnderstoodRowsTableCreateCompanionBuilder,
+          $$UnderstoodRowsTableUpdateCompanionBuilder,
+          (
+            UnderstoodRow,
+            BaseReferences<_$AppDatabase, $UnderstoodRowsTable, UnderstoodRow>,
+          ),
+          UnderstoodRow,
+          PrefetchHooks Function()
+        > {
+  $$UnderstoodRowsTableTableManager(
+    _$AppDatabase db,
+    $UnderstoodRowsTable table,
+  ) : super(
+        TableManagerState(
+          db: db,
+          table: table,
+          createFilteringComposer: () =>
+              $$UnderstoodRowsTableFilterComposer($db: db, $table: table),
+          createOrderingComposer: () =>
+              $$UnderstoodRowsTableOrderingComposer($db: db, $table: table),
+          createComputedFieldComposer: () =>
+              $$UnderstoodRowsTableAnnotationComposer($db: db, $table: table),
+          updateCompanionCallback:
+              ({
+                Value<int> surah = const Value.absent(),
+                Value<int> ayah = const Value.absent(),
+                Value<String> day = const Value.absent(),
+                Value<int> rowid = const Value.absent(),
+              }) => UnderstoodRowsCompanion(
+                surah: surah,
+                ayah: ayah,
+                day: day,
+                rowid: rowid,
+              ),
+          createCompanionCallback:
+              ({
+                required int surah,
+                required int ayah,
+                required String day,
+                Value<int> rowid = const Value.absent(),
+              }) => UnderstoodRowsCompanion.insert(
+                surah: surah,
+                ayah: ayah,
+                day: day,
+                rowid: rowid,
+              ),
+          withReferenceMapper: (p0) => p0
+              .map(
+                (e) => (
+                  e.readTable<$UnderstoodRowsTable, UnderstoodRow>(table),
+                  BaseReferences<
+                    _$AppDatabase,
+                    $UnderstoodRowsTable,
+                    UnderstoodRow
+                  >(db, table, e),
+                ),
+              )
+              .toList(),
+          prefetchHooksCallback: null,
+        ),
+      );
+}
+
+typedef $$UnderstoodRowsTableProcessedTableManager =
+    ProcessedTableManager<
+      _$AppDatabase,
+      $UnderstoodRowsTable,
+      UnderstoodRow,
+      $$UnderstoodRowsTableFilterComposer,
+      $$UnderstoodRowsTableOrderingComposer,
+      $$UnderstoodRowsTableAnnotationComposer,
+      $$UnderstoodRowsTableCreateCompanionBuilder,
+      $$UnderstoodRowsTableUpdateCompanionBuilder,
+      (
+        UnderstoodRow,
+        BaseReferences<_$AppDatabase, $UnderstoodRowsTable, UnderstoodRow>,
+      ),
+      UnderstoodRow,
+      PrefetchHooks Function()
+    >;
 
 class $AppDatabaseManager {
   final _$AppDatabase _db;
@@ -7064,4 +7498,6 @@ class $AppDatabaseManager {
       $$DuaFavouriteRowsTableTableManager(_db, _db.duaFavouriteRows);
   $$ReportRowsTableTableManager get reportRows =>
       $$ReportRowsTableTableManager(_db, _db.reportRows);
+  $$UnderstoodRowsTableTableManager get understoodRows =>
+      $$UnderstoodRowsTableTableManager(_db, _db.understoodRows);
 }

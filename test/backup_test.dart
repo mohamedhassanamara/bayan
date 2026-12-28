@@ -85,7 +85,7 @@ void main() {
   test('bad files are refused before anything is written', () {
     expect(problem('hello'), BackupProblem.notBayan);
     expect(problem('{"app":"other"}'), BackupProblem.notBayan);
-    expect(problem('{"app":"bayan","version":6}'), BackupProblem.newer);
+    expect(problem('{"app":"bayan","version":${backupVersion + 1}}'), BackupProblem.newer);
     expect(problem(jsonEncode(legacy(5))), BackupProblem.newer);
     final bad = legacy(4);
     ((bad['state'] as Map)['ayahs'] as Map)['112:9'] = ((bad['state'] as Map)['ayahs'] as Map)['112:1'];

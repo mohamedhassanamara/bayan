@@ -2642,4 +2642,103 @@ class AppLocalizationsEn extends AppLocalizations {
   String nOfM(int n, int m) {
     return '$n of $m';
   }
+
+  @override
+  String get toMeaning => 'Read the meaning';
+
+  @override
+  String get toWords => 'Explore the words';
+
+  @override
+  String get toCheck => 'A short check';
+
+  @override
+  String get toChallenge => 'A similar ayah';
+
+  @override
+  String get hearTitle => 'Listen first';
+
+  @override
+  String get hearHelp => 'Follow the words as you hear them.';
+
+  @override
+  String get wordsTitle => 'Word by word';
+
+  @override
+  String get wordsHelp => 'Swipe or tap to move from word to word.';
+
+  @override
+  String get checkTitle => 'A short check';
+
+  @override
+  String get checkNone => 'This ayah has no fair question, so there is none.';
+
+  @override
+  String get matchTitle => 'Match the words';
+
+  @override
+  String get matchHelp => 'Tap a word, then its meaning.';
+
+  @override
+  String get pickTitle => 'Which meaning is it?';
+
+  @override
+  String get pickHelp =>
+      'One belongs to this ayah. The others belong to other ayahs of the surah.';
+
+  @override
+  String belongsTo(int n) {
+    return 'This is the meaning of ayah $n';
+  }
+
+  @override
+  String get checkPassed => 'You understood this ayah';
+
+  @override
+  String get checkAgainBody =>
+      'Read the meaning once more whenever you like. The lesson goes on.';
+
+  @override
+  String get checkAgain => 'Other questions';
+
+  @override
+  String get checkMe => 'Check my understanding';
+
+  @override
+  String get checkDone => 'Understood. Check again';
+
+  @override
+  String get challengeTitle => 'Ayahs like this one';
+
+  @override
+  String get challengeWords => 'Which words belong here?';
+
+  @override
+  String get challengeNext =>
+      'These words come more than once in the Quran. What follows them here?';
+
+  @override
+  String get cueShow => 'Recite from the meaning';
+
+  @override
+  String get cueHide => 'Hide the meaning';
+
+  @override
+  String get understoodLabel => 'Understood';
+
+  @override
+  String understoodOf(int n, int m) {
+    return '$n of $m understood';
+  }
+
+  @override
+  String get statsUnderstood => 'Ayahs understood';
+
+  @override
+  String understoodCount(int n) {
+    return '$n understood';
+  }
+
+  @override
+  String get chooseMeaning => 'Choose this meaning';
 }

@@ -153,7 +153,7 @@ class _PlacementState extends ConsumerState<PlacementScreen> {
               child: ListView(
                 padding: const EdgeInsets.fromLTRB(20, 20, 20, 12),
                 children: [
-                  if (pass) SizedBox(height: 250, child: TreeView(surah: _s.n, slots: slots, night: context.isDark ? .6 : 0, states: [for (final x in slots) slotState(x, (a) => p.isLearned(_s.n, a), (a) => p.isMastered(_s.n, a))])),
+                  if (pass) SizedBox(height: 250, child: TreeView(surah: _s.n, slots: slots, night: context.isDark ? .6 : 0, states: [for (final x in slots) p.slot(_s.n, x)])),
                   const SizedBox(height: 12),
                   Text(pass ? l.testPassed : l.testMissed, textAlign: pass ? TextAlign.center : TextAlign.start, style: context.t.displayMedium),
                   const SizedBox(height: 8),

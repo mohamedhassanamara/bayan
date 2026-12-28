@@ -34,20 +34,24 @@ List<OliveSlot> slotsFor(int surah, int ayahCount, List<UnitDef> units) {
 }
 
 class SlotState {
-  const SlotState(this.learned, this.mastered, this.total);
+  const SlotState(this.learned, this.mastered, this.total, [this.understood = 0]);
   final int learned;
   final int mastered;
   final int total;
+
+  /// Ayahs whose meaning check was passed.
+  final int understood;
   bool get golden => total > 0 && mastered == total;
 }
 
-SlotState slotState(OliveSlot s, bool Function(int) isLearned, bool Function(int) isMastered) {
-  var l = 0, m = 0;
+SlotState slotState(OliveSlot s, bool Function(int) isLearned, bool Function(int) isMastered, [bool Function(int)? isUnderstood]) {
+  var l = 0, m = 0, u = 0;
   for (var a = s.from; a <= s.to; a++) {
     if (isLearned(a)) l++;
     if (isMastered(a)) m++;
+    if (isUnderstood?.call(a) ?? false) u++;
   }
-  return SlotState(l, m, s.to - s.from + 1);
+  return SlotState(l, m, s.to - s.from + 1, u);
 }
 
 /// Deterministic per-surah angle, 0 to 2π.

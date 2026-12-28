@@ -56,7 +56,7 @@ class ProseBlock extends ConsumerWidget {
 
 /// A published text with its credit. Long ones open with "Read more"; nothing is ever cut.
 class SourceTextView extends ConsumerStatefulWidget {
-  const SourceTextView(this.text, {super.key, required this.r, required this.field, this.part, this.title, this.credit = true, this.collapse = true});
+  const SourceTextView(this.text, {super.key, required this.r, required this.field, this.part, this.title, this.credit = true, this.collapse = true, this.lines = ProseRules.lines});
   final SourceText text;
 
   /// Where it belongs, for a report.
@@ -67,6 +67,9 @@ class SourceTextView extends ConsumerStatefulWidget {
   /// Name of the page a very long text opens on.
   final String? title;
   final bool credit, collapse;
+
+  /// Lines in sight before "Read more".
+  final int lines;
   @override
   ConsumerState<SourceTextView> createState() => _SourceTextState();
 }
@@ -76,13 +79,13 @@ class _SourceTextState extends ConsumerState<SourceTextView> {
   @override
   Widget build(BuildContext context) {
     final l = context.l, t = widget.text, ar = t.source.lang == 'ar';
-    final long = widget.collapse && t.raw.length > ProseRules.collapse;
+    final long = widget.collapse && t.raw.length > (widget.lines < ProseRules.lines ? ProseRules.optionCollapse : ProseRules.collapse);
     final page = t.raw.length > ProseRules.page;
     final base = proseStyle(context, ref, ar: ar);
     // a very long text is only laid out in full on its own page
     final blocks = page ? t.blocks.take(4).toList() : t.blocks;
     final body = Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [for (final b in blocks) ProseBlock(b, ar: ar)]);
-    final height = MediaQuery.textScalerOf(context).scale(base.fontSize!) * base.height! * ProseRules.lines;
+    final height = MediaQuery.textScalerOf(context).scale(base.fontSize!) * base.height! * widget.lines;
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [

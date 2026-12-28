@@ -1,6 +1,6 @@
 # Progress
 
-**Next action:** step 4 of "Published sources": the lesson without written commentary, `understood` tracking, database version 5.
+**Next action:** step 5 of "Published sources": the design pass.
 
 ## Phase 0: migrate
 - [x] 0.1 Audit of the web project
@@ -52,8 +52,8 @@ Replaced by "Published sources" below. The old version is on the branch `legacy-
 - [x] 0 State saved: commit 8c50dc9, branch `legacy-ai-content`
 - [x] 1 AI cards, pipeline, labels and unsourced explanations removed; empty pack 20 for older app versions; `docs/ai-text-audit.md`
 - [x] 2 Published data imported: `tool/import_sources.dart`, inspection, differences, word alignment; similar ayahs and check questions proven over all 6236 ayahs
-- [ ] 3 Ayah sheet, surah introduction, Understand switch, similar ayahs
-- [ ] 4 Lesson and reviews without written commentary
+- [x] 3 Ayah sheet, surah introduction, Understand switch, similar ayahs
+- [x] 4 Lesson and reviews without written commentary, `understood` apart from memorized, database version 5
 - [ ] 5 Design pass with screenshots
 - [ ] 6 Reports and landing page
 - [ ] 7 Credits

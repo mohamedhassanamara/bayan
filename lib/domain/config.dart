@@ -18,6 +18,9 @@ abstract final class Nur {
   static const reviewHesitant = 5;
   static const reviewMissed = 2;
   static const firstActivityOfDay = 5;
+
+  /// The first time an ayah's check is passed.
+  static const understood = 5;
 }
 
 abstract final class ReadRules {
@@ -137,12 +140,31 @@ abstract final class CheckRules {
   /// Two texts that share this much of their words are too alike for one question.
   static const alike = 0.5;
 
+  /// An opening of up to this many words before a colon names the word itself.
+  static const leadWords = 5;
+
   /// Slips after which the answer is shown.
   static const slips = 3;
 }
 
+/// "Which words belong to this ayah?" among ayahs like it.
+abstract final class ChallengeRules {
+  /// Words shown beside a shared part, from the ayah that follows a repeated one,
+  /// the longest gap, and the least that stays in sight.
+  static const words = 4, nextWords = 6, longest = 9, visible = 2;
+}
+
+/// Meaning questions during reviews.
+abstract final class MeaningRules {
+  /// An understood ayah is asked again at every second stage.
+  static const every = 2;
+}
+
 /// Explanations: longer ones open with "Read more", and very long ones on a page of their own.
 abstract final class ProseRules {
+  /// Lines shown of each answer in a question, before "Read more", and the letters that fill them.
+  static const optionLines = 4, optionCollapse = 170;
+
   static const collapse = 420, page = 2600;
 
   /// Height of a collapsed text, in lines.

@@ -4540,6 +4540,186 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'{n} of {m}'**
   String nOfM(int n, int m);
+
+  /// No description provided for @toMeaning.
+  ///
+  /// In en, this message translates to:
+  /// **'Read the meaning'**
+  String get toMeaning;
+
+  /// No description provided for @toWords.
+  ///
+  /// In en, this message translates to:
+  /// **'Explore the words'**
+  String get toWords;
+
+  /// No description provided for @toCheck.
+  ///
+  /// In en, this message translates to:
+  /// **'A short check'**
+  String get toCheck;
+
+  /// No description provided for @toChallenge.
+  ///
+  /// In en, this message translates to:
+  /// **'A similar ayah'**
+  String get toChallenge;
+
+  /// No description provided for @hearTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Listen first'**
+  String get hearTitle;
+
+  /// No description provided for @hearHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'Follow the words as you hear them.'**
+  String get hearHelp;
+
+  /// No description provided for @wordsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Word by word'**
+  String get wordsTitle;
+
+  /// No description provided for @wordsHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'Swipe or tap to move from word to word.'**
+  String get wordsHelp;
+
+  /// No description provided for @checkTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'A short check'**
+  String get checkTitle;
+
+  /// No description provided for @checkNone.
+  ///
+  /// In en, this message translates to:
+  /// **'This ayah has no fair question, so there is none.'**
+  String get checkNone;
+
+  /// No description provided for @matchTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Match the words'**
+  String get matchTitle;
+
+  /// No description provided for @matchHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'Tap a word, then its meaning.'**
+  String get matchHelp;
+
+  /// No description provided for @pickTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Which meaning is it?'**
+  String get pickTitle;
+
+  /// No description provided for @pickHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'One belongs to this ayah. The others belong to other ayahs of the surah.'**
+  String get pickHelp;
+
+  /// No description provided for @belongsTo.
+  ///
+  /// In en, this message translates to:
+  /// **'This is the meaning of ayah {n}'**
+  String belongsTo(int n);
+
+  /// No description provided for @checkPassed.
+  ///
+  /// In en, this message translates to:
+  /// **'You understood this ayah'**
+  String get checkPassed;
+
+  /// No description provided for @checkAgainBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Read the meaning once more whenever you like. The lesson goes on.'**
+  String get checkAgainBody;
+
+  /// No description provided for @checkAgain.
+  ///
+  /// In en, this message translates to:
+  /// **'Other questions'**
+  String get checkAgain;
+
+  /// No description provided for @checkMe.
+  ///
+  /// In en, this message translates to:
+  /// **'Check my understanding'**
+  String get checkMe;
+
+  /// No description provided for @checkDone.
+  ///
+  /// In en, this message translates to:
+  /// **'Understood. Check again'**
+  String get checkDone;
+
+  /// No description provided for @challengeTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Ayahs like this one'**
+  String get challengeTitle;
+
+  /// No description provided for @challengeWords.
+  ///
+  /// In en, this message translates to:
+  /// **'Which words belong here?'**
+  String get challengeWords;
+
+  /// No description provided for @challengeNext.
+  ///
+  /// In en, this message translates to:
+  /// **'These words come more than once in the Quran. What follows them here?'**
+  String get challengeNext;
+
+  /// No description provided for @cueShow.
+  ///
+  /// In en, this message translates to:
+  /// **'Recite from the meaning'**
+  String get cueShow;
+
+  /// No description provided for @cueHide.
+  ///
+  /// In en, this message translates to:
+  /// **'Hide the meaning'**
+  String get cueHide;
+
+  /// No description provided for @understoodLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Understood'**
+  String get understoodLabel;
+
+  /// No description provided for @understoodOf.
+  ///
+  /// In en, this message translates to:
+  /// **'{n} of {m} understood'**
+  String understoodOf(int n, int m);
+
+  /// No description provided for @statsUnderstood.
+  ///
+  /// In en, this message translates to:
+  /// **'Ayahs understood'**
+  String get statsUnderstood;
+
+  /// No description provided for @understoodCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{n} understood'**
+  String understoodCount(int n);
+
+  /// No description provided for @chooseMeaning.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose this meaning'**
+  String get chooseMeaning;
 }
 
 class _AppLocalizationsDelegate

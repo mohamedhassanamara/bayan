@@ -77,6 +77,10 @@ class _LearnState extends ConsumerState<LearnScreen> {
     final q = ref.watch(quranProvider);
     final learned = ref.watch(learnedCountsProvider);
     final mastered = ref.watch(masteredCountsProvider);
+    final known = <int, int>{};
+    for (final r in ref.watch(progressProvider.select((p) => p.understood)).keys) {
+      known[r.surah] = (known[r.surah] ?? 0) + 1;
+    }
     final due = ref.watch(dueProvider).length;
     final next = firstUnfinished(q.counts, ref.watch(progressProvider).isLearned);
     final active = next?.surah ?? 2;
@@ -104,9 +108,10 @@ class _LearnState extends ConsumerState<LearnScreen> {
           return PathRow(
             index: k, isFirst: k == 0, isLast: surah == 2, grown: st == SurahStatus.done || surah == active || st == SurahStatus.active, grownNext: st == SurahStatus.done || (surah == active && due > 0),
             node: PathNode(
-              look: look, mark: context.d(surah), title: s.name(ar), subtitle: surah == active ? context.d([l.ayahN(next!.ayah), l.learnedOf(n, s.count)].join(' · ')) : context.d(n > 0 && n < s.count ? l.learnedOf(n, s.count) : (ar ? l.ayahCount(s.count) : '${s.en} · ${l.ayahCount(s.count)}')),
+              understood: (known[surah] ?? 0) == s.count,
+              look: look, mark: context.d(surah), title: s.name(ar), subtitle: surah != active && n == 0 && known.containsKey(surah) ? context.d(l.understoodOf(known[surah]!, s.count)) : surah == active ? context.d([l.ayahN(next!.ayah), l.learnedOf(n, s.count)].join(' · ')) : context.d(n > 0 && n < s.count ? l.learnedOf(n, s.count) : (ar ? l.ayahCount(s.count) : '${s.en} · ${l.ayahCount(s.count)}')),
               progress: n / s.count, heroTag: 'surah-$surah',
-              semantics: context.d('${s.name(ar)}. ${statusLabel(l, look)}. ${l.learnedOf(n, s.count)}'),
+              semantics: context.d('${s.name(ar)}. ${statusLabel(l, look)}. ${l.learnedOf(n, s.count)}${known.containsKey(surah) ? '. ${l.understoodOf(known[surah]!, s.count)}' : ''}'),
               onTap: () => context.push('/surah/$surah'),
             ),
           );
@@ -127,7 +132,7 @@ class _LearnState extends ConsumerState<LearnScreen> {
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
                         Semantics(header: true, child: Text(l.learnTitle, style: context.t.titleLarge)),
-                        Text(context.d(l.learnedOf(learned.fold(0, (a, b) => a + b), 6236)), style: context.t.bodySmall),
+                        Text(context.d([l.learnedOf(learned.fold(0, (a, b) => a + b), 6236), if (known.isNotEmpty) l.understoodCount(known.values.fold(0, (a, b) => a + b))].join(' · ')), style: context.t.bodySmall),
                       ],
                     ),
                   ),

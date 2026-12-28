@@ -1600,5 +1600,59 @@
     "type": "int"
    }
   }
- }
+ },
+ "toMeaning": "Read the meaning",
+ "toWords": "Explore the words",
+ "toCheck": "A short check",
+ "toChallenge": "A similar ayah",
+ "hearTitle": "Listen first",
+ "hearHelp": "Follow the words as you hear them.",
+ "wordsTitle": "Word by word",
+ "wordsHelp": "Swipe or tap to move from word to word.",
+ "checkTitle": "A short check",
+ "checkNone": "This ayah has no fair question, so there is none.",
+ "matchTitle": "Match the words",
+ "matchHelp": "Tap a word, then its meaning.",
+ "pickTitle": "Which meaning is it?",
+ "pickHelp": "One belongs to this ayah. The others belong to other ayahs of the surah.",
+ "belongsTo": "This is the meaning of ayah {n}",
+ "@belongsTo": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "checkPassed": "You understood this ayah",
+ "checkAgainBody": "Read the meaning once more whenever you like. The lesson goes on.",
+ "checkAgain": "Other questions",
+ "checkMe": "Check my understanding",
+ "checkDone": "Understood. Check again",
+ "challengeTitle": "Ayahs like this one",
+ "challengeWords": "Which words belong here?",
+ "challengeNext": "These words come more than once in the Quran. What follows them here?",
+ "cueShow": "Recite from the meaning",
+ "cueHide": "Hide the meaning",
+ "understoodLabel": "Understood",
+ "understoodOf": "{n} of {m} understood",
+ "@understoodOf": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   },
+   "m": {
+    "type": "int"
+   }
+  }
+ },
+ "statsUnderstood": "Ayahs understood",
+ "understoodCount": "{n} understood",
+ "@understoodCount": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "chooseMeaning": "Choose this meaning"
 }

@@ -54,3 +54,14 @@
 - **"Understand" is on from the start when reading ayah by ayah** and off in pages and scroll, until the reader chooses. In pages it changes the page into a list, because a meaning cannot stand under an ayah inside a mushaf page.
 - **Covering the differences** in the similar-ayah comparison also stops drawing the covered word: a long tail can reach past the tile.
 - **Longer tafsirs are one file per work** with an index at the front, so one surah is read without opening the rest.
+
+## Lesson from published texts
+- **"Understood" is earned only by the check**: fewer than 3 slips when matching, and the right meaning at the first choice. It gives 5 points once, makes the day active, and is not a step of the daily goal. It never changes a review date, and a review rating never changes it.
+- **The Arabic word meanings often name the word first** ("word: meaning"). In the matching exercise that opening is covered, not cut, and shown once the pair is found.
+- **Options are fair by rule**: no two that are nearly the same, no word that stands twice with the same meaning, and no meaning of an ayah with the same words. Every one of the 6236 ayahs has at least one question in both languages (`test/understand_test.dart`).
+- **The similar-ayah challenge** asks for the words where two ayahs part. For ayahs repeated word for word it asks what follows, which is where memory takes the wrong turn. A wrong choice is told where those words belong.
+- **Reviews ask for the meaning** of ayahs not yet understood, and of the others at every second stage. The question comes after the rating, so it cannot change it.
+- **The surah introduction** comes before the first lesson of a surah, once (`introSeen`).
+- **A white flower** marks an understood ayah on the path and the tree. Olives still mean memorized.
+- **Old suggested actions** stay in the database and in backups, and are no longer shown.
+- **The database is at version 5** (`understood_rows`), backups at version 6. Older ones open.

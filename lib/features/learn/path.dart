@@ -13,8 +13,11 @@ enum NodeLook { mastered, done, active, partial, ready, later, review }
 double pathX(int k) => math.sin(k * .85);
 
 class PathNode {
-  const PathNode({required this.look, required this.mark, required this.title, this.subtitle = '', required this.onTap, this.onLongPress, this.progress = 0, this.heroTag, this.semantics});
+  const PathNode({required this.look, required this.mark, required this.title, this.subtitle = '', required this.onTap, this.onLongPress, this.progress = 0, this.heroTag, this.semantics, this.understood = false});
   final NodeLook look;
+
+  /// Its meaning check was passed: a small flower beside the olive.
+  final bool understood;
 
   /// Number (or empty for an icon) inside the olive.
   final String mark;
@@ -72,7 +75,7 @@ class PathRow extends StatelessWidget {
             ),
             child: Stack(
               children: [
-                Positioned(left: x - 40, top: nodeExtent / 2 - 44, width: 80, height: 88, child: Center(child: _Tappable(node: node, child: OliveNode(look: node.look, mark: node.mark, progress: node.progress, heroTag: node.heroTag)))),
+                Positioned(left: x - 40, top: nodeExtent / 2 - 44, width: 80, height: 88, child: Center(child: _Tappable(node: node, child: Stack(clipBehavior: Clip.none, children: [OliveNode(look: node.look, mark: node.mark, progress: node.progress, heroTag: node.heroTag), if (node.understood) PositionedDirectional(end: -7, top: -5, child: CustomPaint(size: const Size.square(26), painter: _Flower(context.isDark)))])))),
                 if (labelRight)
                   Positioned(left: x + 48, right: 12, top: 0, bottom: 0, child: ExcludeSemantics(child: GestureDetector(onTap: node.onTap, child: label)))
                 else
@@ -92,6 +95,15 @@ class _Tappable extends StatelessWidget {
   final Widget child;
   @override
   Widget build(BuildContext context) => Pressable(label: node.semantics ?? '${node.title}. ${node.subtitle}', onTap: node.onTap, onLongPress: node.onLongPress, scale: .92, child: child);
+}
+
+class _Flower extends CustomPainter {
+  _Flower(this.dark);
+  final bool dark;
+  @override
+  void paint(Canvas canvas, Size s) => drawBlossom(canvas, s.center(Offset.zero), s.width * .42, GroveColors.lerp(dark ? .6 : 0));
+  @override
+  bool shouldRepaint(_Flower o) => o.dark != dark;
 }
 
 class OliveNode extends StatefulWidget {

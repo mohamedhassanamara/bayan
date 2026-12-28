@@ -89,6 +89,7 @@ class _OliveState extends ConsumerState<_Olive> {
           spacing: 8, runSpacing: 8,
           children: [
             Pill(state, color: s == null ? null : (s.isMastered ? context.c.goldInk : context.c.progress), background: s == null ? null : (s.isMastered ? context.c.goldSoft : context.c.progressSoft)),
+            if (ref.watch(progressProvider.select((p) => p.understood.containsKey(r)))) Pill(l.understoodLabel, icon: Icons.local_florist_rounded, color: context.c.progress, background: context.c.progressSoft),
             if (s != null) Pill(l.oliveNext(dayText(context, s.due)), icon: Icons.replay_rounded),
             if (s?.lastReview case final d?) Pill(l.oliveLast(dayText(context, d))),
           ],

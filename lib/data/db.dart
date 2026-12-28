@@ -136,15 +136,24 @@ class ReportRows extends Table {
   Set<Column> get primaryKey => {id};
 }
 
+/// Ayahs whose check was passed (version 5). Apart from what is memorized.
+class UnderstoodRows extends Table {
+  IntColumn get surah => integer()();
+  IntColumn get ayah => integer()();
+  TextColumn get day => text()();
+  @override
+  Set<Column> get primaryKey => {surah, ayah};
+}
+
 @DriftDatabase(tables: [
   KvItems, AyahRows, ReviewRows, DayRows, BadgeRows, TestRows, DraftRows, MarkRows, BloomRows, PrayerRows, DhikrRows,
-  CustomDhikrRows, DuaFavouriteRows, ReportRows,
+  CustomDhikrRows, DuaFavouriteRows, ReportRows, UnderstoodRows,
 ])
 class AppDatabase extends _$AppDatabase {
   AppDatabase([QueryExecutor? e]) : super(e ?? driftDatabase(name: 'bayan'));
 
   @override
-  int get schemaVersion => 4;
+  int get schemaVersion => 5;
 
   @override
   MigrationStrategy get migration => MigrationStrategy(
@@ -158,6 +167,7 @@ class AppDatabase extends _$AppDatabase {
       }
       if (from < 3) await m.createTable(reportRows);
       if (from < 4) await m.addColumn(dayRows, dayRows.ayahs);
+      if (from < 5) await m.createTable(understoodRows);
     },
   );
 
