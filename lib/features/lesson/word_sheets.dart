@@ -3,89 +3,12 @@ import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../data/quran.dart';
-import '../../data/settings.dart';
 import '../../design/tokens.dart';
 import '../../design/verse.dart';
 import '../../design/widgets.dart';
 import '../../domain/quran/text.dart';
 import '../../domain/srs.dart';
 import '../../domain/tajweed/tajweed.dart';
-import '../../services/audio.dart';
-
-/// Meaning, root and base form of one word.
-Future<void> showWordSheet(BuildContext context, AyahRef r, int word) => showBayanSheet(
-  context,
-  builder: (context) => Consumer(
-    builder: (context, ref, _) {
-      final l = context.l;
-      final ar = context.isArabic;
-      final text = ref.watch(quranProvider).text(r);
-      final info = ref.watch(glossProvider(r.surah)).value?[r.ayah - 1];
-      final w = info != null && word < info.length ? info[word] : null;
-      final meaning = ar ? null : w;
-      final timed = ref.watch(timingsProvider((reciter: ref.pref(Prefs.reciter), surah: r.surah))).value?.containsKey(r.ayah) ?? false;
-      Widget line(String a, String? b) => b == null || b.isEmpty
-          ? const SizedBox()
-          : Padding(
-              padding: const EdgeInsets.symmetric(vertical: 8),
-              child: Row(children: [SizedBox(width: 110, child: Text(a, style: context.t.bodySmall)), Expanded(child: Text(b, style: context.t.bodyLarge))]),
-            );
-      return Column(
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: [
-          Center(child: Text(coreWords(text)[word], textDirection: TextDirection.rtl, style: verseStyle(context, 44))),
-          line(l.meaningLabel, meaning),
-          const SizedBox(height: 14),
-          if (timed) BayanButton(l.navLearnHear, kind: ButtonKind.soft, icon: Icons.volume_up_rounded, onTap: () => ref.read(recitationProvider.notifier).playAyah(r, fromWord: word, speed: ref.readPref(Prefs.speed))),
-        ],
-      );
-    },
-  ),
-);
-
-/// The words of an ayah with their meaning. The full word list exists only in
-/// English, so in Arabic this shows nothing.
-class WordByWord extends ConsumerWidget {
-  const WordByWord({super.key, required this.r});
-  final AyahRef r;
-  @override
-  Widget build(BuildContext context, WidgetRef ref) {
-    final ar = context.isArabic;
-    final words = coreWords(ref.watch(quranProvider).text(r));
-    final info = ref.watch(glossProvider(r.surah)).value?[r.ayah - 1];
-    if (ar) return const SizedBox(height: 8);
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: [
-        SectionTitle(context.l.wordByWord),
-        Directionality(
-          textDirection: TextDirection.rtl,
-          child: Wrap(
-            spacing: 6, runSpacing: 12,
-            children: [
-              for (var i = 0; i < words.length; i++)
-                Pressable(
-                  onTap: () => showWordSheet(context, r, i),
-                  onLongPress: () => ref.read(recitationProvider.notifier).playAyah(r, fromWord: i),
-                  child: ConstrainedBox(
-                    constraints: const BoxConstraints(minWidth: 64, maxWidth: 150),
-                    child: Column(
-                      mainAxisSize: MainAxisSize.min,
-                      children: [
-                        Text(words[i], style: verseStyle(context, 25)),
-                        const SizedBox(height: 4),
-                        Text(info?[i] ?? '', textDirection: TextDirection.ltr, textAlign: TextAlign.center, maxLines: 3, overflow: TextOverflow.ellipsis, style: context.t.bodySmall),
-                      ],
-                    ),
-                  ),
-                ),
-            ],
-          ),
-        ),
-      ],
-    );
-  }
-}
 
 /// The English translation.
 class TranslationLine extends ConsumerWidget {

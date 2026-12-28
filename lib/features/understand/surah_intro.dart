@@ -21,7 +21,7 @@ class SurahIntroScreen extends ConsumerWidget {
     final r = (surah: surah, ayah: 1);
     final reasons = [for (final e in (ref.watch(reasonsProvider).value ?? const {}).keys) if (e.surah == surah) e.ayah];
     Widget fact(String big, String small) => Expanded(
-      child: Column(children: [Text(context.d(big), textAlign: TextAlign.center, style: context.t.headlineMedium ?? context.t.titleLarge), Text(small, textAlign: TextAlign.center, style: context.t.bodySmall)]),
+      child: Column(children: [FittedBox(fit: BoxFit.scaleDown, child: Text(context.d(big), style: context.t.titleLarge)), Text(small, textAlign: TextAlign.center, style: context.t.bodySmall)]),
     );
     return Scaffold(
       appBar: BayanAppBar(close: onStart != null, actions: const [TextSizeButton()]),

@@ -88,7 +88,6 @@ class _MeaningState extends ConsumerState<MeaningStage> {
         children: [
           VerseText(text, size: n > 40 ? 22 : 27, ayah: r.ayah),
           const SizedBox(height: 10),
-          if (!context.isArabic) ...[TranslationLine(r: r), const SizedBox(height: 14), Divider(height: 1, color: context.c.line), const SizedBox(height: 14)],
           MeaningView(r: r),
         ],
       ),
@@ -132,7 +131,8 @@ class _MeaningState extends ConsumerState<MeaningStage> {
             child: Container(width: 72, height: 72, decoration: BoxDecoration(color: c.progressSoft, shape: BoxShape.circle), child: Icon(on ? Icons.stop_rounded : Icons.play_arrow_rounded, size: 38, color: c.progress)),
           ),
         ),
-        const SizedBox(height: 22),
+        const SizedBox(height: 18),
+        if (!context.isArabic) ...[TranslationLine(r: r), const SizedBox(height: 18)],
         Align(alignment: AlignmentDirectional.centerStart, child: Pill(l.tajweedColours, icon: colour ? Icons.palette_rounded : Icons.palette_outlined, selected: colour, onTap: () => ref.put(Prefs.tajweed, !colour))),
         if (colour && spans.isNotEmpty) Padding(padding: const EdgeInsets.only(top: 14), child: _Legend(spans)),
       ],

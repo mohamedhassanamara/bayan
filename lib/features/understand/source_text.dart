@@ -203,8 +203,15 @@ class CreditLine extends StatelessWidget {
                 children: [
                   Icon(Icons.menu_book_rounded, size: 16, color: context.c.inkSoft),
                   const SizedBox(width: 8),
-                  Flexible(child: Text(source.work(ar), style: context.t.bodySmall!.copyWith(decoration: TextDecoration.underline, decorationColor: context.c.line))),
-                  if (source.lang == 'ar' && !ar) const Padding(padding: EdgeInsetsDirectional.only(start: 8), child: ArabicOnly()),
+                  Flexible(
+                    child: Wrap(
+                      spacing: 8, runSpacing: 2, crossAxisAlignment: WrapCrossAlignment.center,
+                      children: [
+                        Text(source.work(ar), style: context.t.bodySmall!.copyWith(decoration: TextDecoration.underline, decorationColor: context.c.line)),
+                        if (source.lang == 'ar' && !ar) const ArabicOnly(),
+                      ],
+                    ),
+                  ),
                 ],
               ),
             ),
