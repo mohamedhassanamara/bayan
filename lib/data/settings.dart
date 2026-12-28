@@ -36,6 +36,8 @@ abstract final class Prefs {
   static const readTranslation = Pref('readTranslation', false);
   static const readTajweed = Pref('readTajweed', true);
   static const readSize = Pref('readSize', 0);
+  static const understand = Pref<bool?>('understand', null); // null = on in ayah by ayah only
+  static const textSize = Pref('textSize', 1); // explanations
   static const keepAwake = Pref('keepAwake', true);
   static const latitude = Pref<double?>('lat', null);
   static const longitude = Pref<double?>('lon', null);

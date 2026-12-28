@@ -36,6 +36,7 @@ import 'domain/report.dart';
 import 'features/review/review_screen.dart';
 import 'features/shell.dart';
 import 'features/tasbih/tasbih_screen.dart';
+import 'features/understand/surah_intro.dart';
 
 final rootKey = GlobalKey<NavigatorState>();
 
@@ -85,6 +86,7 @@ final routerProvider = Provider<GoRouter>((ref) {
       GoRoute(path: '/review', pageBuilder: (_, s) => risePage(s, const ReviewScreen())),
       GoRoute(path: '/known/:s', pageBuilder: (_, s) => risePage(s, surah(s, (x) => PlacementScreen(surah: x, unit: s.uri.queryParameters['unit'])))),
       GoRoute(path: '/reader/:s/:a', builder: (_, s) => ayah(s, (r) => ReaderScreen(start: r))),
+      GoRoute(path: '/intro/:s', builder: (_, s) => surah(s, (x) => SurahIntroScreen(surah: x))),
       GoRoute(path: '/search', builder: (_, _) => const SearchScreen()),
       GoRoute(path: '/garden/:s', builder: (_, s) => surah(s, (x) => TreeScreen(surah: x))),
       GoRoute(path: '/stats', builder: (_, _) => const StatsScreen()),
@@ -105,7 +107,7 @@ final routerProvider = Provider<GoRouter>((ref) {
       GoRoute(path: '/report', builder: (_, s) {
         final p = s.uri.queryParameters, n = int.tryParse(p['s'] ?? ''), a = int.tryParse(p['a'] ?? '');
         final ok = n != null && a != null && ref.read(quranProvider).isValid(n, a);
-        return ReportScreen(ayah: ok ? (surah: n, ayah: a) : null, field: ReportField.values.asNameMap()[p['field']]);
+        return ReportScreen(ayah: ok ? (surah: n, ayah: a) : null, field: ReportField.values.asNameMap()[p['field']], part: p['part'], work: p['work'], sum: p['sum']);
       }),
       GoRoute(path: '/about', builder: (_, _) => const AboutScreen()),
       GoRoute(path: '/dev', builder: (_, _) => const DevScreen()),

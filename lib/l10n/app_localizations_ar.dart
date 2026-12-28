@@ -2412,4 +2412,245 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get reportFExercise => 'تمرين';
+
+  @override
+  String get readMore => 'اقرأ المزيد';
+
+  @override
+  String get readLess => 'اعرض أقل';
+
+  @override
+  String get explanationSize => 'حجم نص الشرح';
+
+  @override
+  String get arabicOnly => 'بالعربية فقط';
+
+  @override
+  String get sourceLabel => 'المصدر';
+
+  @override
+  String get textMissing => 'تعذّر فتح هذا النص.';
+
+  @override
+  String get creditAuthor => 'المؤلف';
+
+  @override
+  String get creditPublisher => 'الناشر';
+
+  @override
+  String get creditVersion => 'الإصدار';
+
+  @override
+  String get creditLicence => 'الترخيص';
+
+  @override
+  String get creditChanges => 'ما غيّره بيان';
+
+  @override
+  String get creditChangesBody => 'تنسيق العرض فقط. الكلمات كما نُشرت.';
+
+  @override
+  String get creditOpen => 'افتح المصدر';
+
+  @override
+  String get wordNoMeaning =>
+      'تعذرت مطابقة كلمات هذه الآية مع المصدر يقينا، فلا يظهر لها معنى.';
+
+  @override
+  String wordTimes(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n مرة في القرآن',
+      few: '$n مرات في القرآن',
+      two: 'مرتان في القرآن',
+      one: 'مرة واحدة في القرآن',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String rootTimes(String a, int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n مرة',
+      few: '$n مرات',
+      two: 'مرتان',
+      one: 'مرة واحدة',
+    );
+    return 'الجذر $a، $_temp0';
+  }
+
+  @override
+  String wordPlaces(String a) {
+    return 'مواضع $a';
+  }
+
+  @override
+  String rootPlaces(String a) {
+    return 'الجذر $a';
+  }
+
+  @override
+  String placesCount(int n, int m) {
+    return 'المواضع: $n · الآيات: $m';
+  }
+
+  @override
+  String get glossSource => 'المعنى الإنجليزي للكلمة: Quran Foundation';
+
+  @override
+  String get previousWord => 'الكلمة السابقة';
+
+  @override
+  String get nextWord => 'الكلمة التالية';
+
+  @override
+  String wordOf(int n, int m) {
+    return 'الكلمة $n من $m';
+  }
+
+  @override
+  String get openAyah => 'افتح هذه الآية';
+
+  @override
+  String get similarTitle => 'الآيات المتشابهة';
+
+  @override
+  String similarCount(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n آية للمقارنة',
+      few: '$n آيات للمقارنة',
+      two: 'آيتان للمقارنة',
+      one: 'آية واحدة للمقارنة',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get likeSame => 'الكلمات نفسها مرة أخرى';
+
+  @override
+  String get likeNear => 'متقاربتان';
+
+  @override
+  String get likeOpening => 'تبدآن بالكلمات نفسها';
+
+  @override
+  String get likeEnding => 'تنتهيان بالكلمات نفسها';
+
+  @override
+  String get likePhrase => 'بينهما عبارة مشتركة';
+
+  @override
+  String get whatFollows => 'ما يليها';
+
+  @override
+  String get sharedWords => 'كلمات مشتركة';
+
+  @override
+  String get whereTheyPart => 'موضع الافتراق';
+
+  @override
+  String get differentWords => 'كلمات مختلفة';
+
+  @override
+  String get coverDifferences => 'غطِّ مواضع الاختلاف';
+
+  @override
+  String get showDifferences => 'أظهر مواضع الاختلاف';
+
+  @override
+  String get previousLabel => 'السابق';
+
+  @override
+  String get tafsirNoAddress => 'التنزيل غير مهيأ في هذا الإصدار من التطبيق.';
+
+  @override
+  String downloadSize(String a) {
+    return '$a م.ب';
+  }
+
+  @override
+  String get tafsirNothing => 'لا يوجد في هذا الكتاب نص مستقل لهذه الآية.';
+
+  @override
+  String get tafsirsTitle => 'تفاسير أطول';
+
+  @override
+  String introTitle(String a) {
+    return 'عن سورة $a';
+  }
+
+  @override
+  String get introPlace => 'مكان النزول';
+
+  @override
+  String get introOrder => 'ترتيب النزول';
+
+  @override
+  String get introAyahs => 'عدد الآيات';
+
+  @override
+  String get introAims => 'مقاصد السورة';
+
+  @override
+  String get introMore => 'المزيد عن السورة';
+
+  @override
+  String get introNames => 'أسماؤها';
+
+  @override
+  String get introRevelation => 'نزولها';
+
+  @override
+  String get introVirtues => 'فضائلها';
+
+  @override
+  String get introStart => 'ابدأ الآية الأولى';
+
+  @override
+  String get reasonsTitle => 'أسباب النزول';
+
+  @override
+  String get reasonTitle => 'سبب النزول';
+
+  @override
+  String benefitsTitle(int n) {
+    return 'فوائد الصفحة $n';
+  }
+
+  @override
+  String benefitsNote(String a, String b) {
+    return 'هذه فوائد الصفحة كلها (من $a إلى $b)، لا هذه الآية وحدها.';
+  }
+
+  @override
+  String get tabMeaning => 'المعنى';
+
+  @override
+  String get tabWords => 'الكلمات';
+
+  @override
+  String get tabMore => 'المزيد';
+
+  @override
+  String get tabNotes => 'ملاحظاتي';
+
+  @override
+  String get notePrivate => 'على هذا الهاتف فقط.';
+
+  @override
+  String get understandSwitch => 'الفهم';
+
+  @override
+  String get understandHelp => 'المعنى تحت كل آية. المس كلمة لترى معناها.';
+
+  @override
+  String nOfM(int n, int m) {
+    return '$n من $m';
+  }
 }

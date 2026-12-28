@@ -66,6 +66,13 @@ class _Header extends ConsumerWidget {
   }
 }
 
+class _About extends StatelessWidget {
+  const _About(this.s);
+  final Surah s;
+  @override
+  Widget build(BuildContext context) => RowGroup(children: [RowItem(title: context.l.introTitle(s.name(context.isArabic)), leading: Icon(Icons.info_outline_rounded, color: context.c.progress), chevron: true, onTap: () => context.push('/intro/${s.n}'))]);
+}
+
 /// Every Rub' part of a long surah on one surface.
 class _Parts extends ConsumerWidget {
   const _Parts({required this.s});
@@ -88,6 +95,7 @@ class _Parts extends ConsumerWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
+                _About(s),
                 SectionTitle(l.partsTitle),
                 RowGroup(
                   children: [
@@ -170,6 +178,7 @@ class _AyahPathState extends ConsumerState<_AyahPath> {
         controller: _scroll,
         slivers: [
           SliverToBoxAdapter(child: _Header(s: s, line: s.isShort ? l.learnedOf(learned, u.length) : '${l.ayahRange(u.from, u.to)} · ${l.learnedOf(learned, u.length)}')),
+          if (u.from == 1) SliverToBoxAdapter(child: Padding(padding: const EdgeInsets.fromLTRB(20, 0, 20, 12), child: _About(s))),
           SliverFixedExtentList.builder(
             itemExtent: nodeExtent,
             itemCount: u.length,

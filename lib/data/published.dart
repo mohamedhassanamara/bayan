@@ -6,6 +6,7 @@ import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../domain/published.dart';
+import '../domain/quran/similar.dart';
 import '../domain/quran/text.dart';
 import '../domain/srs.dart';
 import '../services/content_pack.dart';
@@ -173,4 +174,10 @@ final wordIndexProvider = FutureProvider<WordIndex>((ref) async => WordIndex(ref
 final placesProvider = FutureProvider.autoDispose.family<List<Place>, ({bool root, int id})>((ref, k) async {
   final w = await ref.watch(wordIndexProvider.future);
   return k.root ? w.placesOfRoot(k.id) : w.placesOfForm(k.id);
+});
+
+/// Similar ayahs of a surah, by ayah - 1. Built from the Quran text by tool/build_similar.dart.
+final similarProvider = FutureProvider.family<List<List<Similar>>, int>((ref, s) async {
+  final j = jsonDecode(await rootBundle.loadString('assets/similar/${_nnn(s)}.json', cache: false)) as List;
+  return [for (final a in j) [for (final x in a as List) Similar.fromJson(x as List)]];
 });

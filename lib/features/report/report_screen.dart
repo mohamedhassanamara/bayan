@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../data/clock.dart';
+import '../../data/published.dart';
 import '../../data/quran.dart';
 import '../../design/tokens.dart';
 import '../../design/tree.dart';
@@ -20,9 +21,12 @@ import '../more/about_screen.dart' show versionProvider;
 
 /// Tell us what is wrong, about one ayah or about the app.
 class ReportScreen extends ConsumerStatefulWidget {
-  const ReportScreen({super.key, this.ayah, this.field});
+  const ReportScreen({super.key, this.ayah, this.field, this.part, this.work, this.sum});
   final AyahRef? ayah;
   final ReportField? field;
+
+  /// The exact text the reader was looking at.
+  final String? part, work, sum;
   @override
   ConsumerState<ReportScreen> createState() => _ReportState();
 }
@@ -31,7 +35,8 @@ class _ReportState extends ConsumerState<ReportScreen> {
   late AyahRef? _r = widget.ayah;
   late ReportField? _field = widget.field;
   var _app = false, _more = false, _busy = false;
-  String? _part, _problem;
+  late String? _part = widget.part, _work = widget.work, _sum = widget.sum;
+  String? _problem;
   (Report, bool)? _done;
   final _text = TextEditingController(), _fix = TextEditingController(), _source = TextEditingController(), _contact = TextEditingController();
 
@@ -50,17 +55,50 @@ class _ReportState extends ConsumerState<ReportScreen> {
     if (r == null || !mounted) return;
     setState(() {
       _r = r;
-      _part = null;
+      _part = _work = _sum = null;
     });
+  }
+
+  /// The published text behind this kind of report, as the app holds it now.
+  Future<(String?, String?)> _inApp() async {
+    final r = _r;
+    if (r == null) return (null, null);
+    try {
+      SourceText? t;
+      switch (_field) {
+        case ReportField.meaning:
+          t = (await ref.read(meaningsProvider((surah: r.surah, ar: context.isArabic)).future))[r.ayah - 1];
+        case ReportField.words:
+          final w = int.tryParse(_part?.split(':').last ?? '');
+          final list = (await ref.read(wordMeaningsProvider(r.surah).future))[r.ayah - 1];
+          if (w == null || list == null) return (null, null);
+          t = (await ref.read(sourcesProvider.future)).text('word-meanings', '${r.surah}:${r.ayah}', list[w]);
+        case ReportField.benefits:
+          final b = (await ref.read(benefitsProvider.future))[ref.read(quranProvider).pageOf(r) - 1];
+          _part ??= 'benefit:1';
+          t = b[int.parse(_part!.split(':').last) - 1];
+        default:
+          return (null, null);
+      }
+      return (t?.edition, t?.sum);
+    } on Object {
+      return (null, null);
+    }
   }
 
   Future<void> _send() async {
     final l = context.l, lang = context.isArabic ? 'ar' : 'en';
     final version = await ref.read(versionProvider.future).catchError((_) => '');
     if (!mounted) return;
+    if (!_app && _sum == null) {
+      final (work, sum) = await _inApp();
+      _work = work ?? _work;
+      _sum = sum;
+    }
+    if (!mounted) return;
     final r = Report(
       ref: newReference(), created: ref.read(nowProvider)(), lang: lang, app: version, content: ref.read(contentVersionProvider),
-      text: _text.text.trim(), surah: _app ? null : _r!.surah, ayah: _app ? null : _r!.ayah, field: _app ? null : _field, part: _app ? null : _part,
+      text: _text.text.trim(), surah: _app ? null : _r!.surah, ayah: _app ? null : _r!.ayah, field: _app ? null : _field, part: _app ? null : _part, work: _app ? null : _work, sum: _app ? null : _sum,
       fix: _fix.text.trim(), source: _source.text.trim(), contact: _contact.text.trim(),
     );
     if (r.problem != null) return setState(() => _problem = l.reportTooShort);
@@ -126,11 +164,13 @@ class _ReportState extends ConsumerState<ReportScreen> {
                     for (final f in names.keys)
                       Pill(names[f]!, selected: _field == f, onTap: () => setState(() {
                         _field = f;
-                        _part = null;
+                        _part = _work = _sum = null;
                       })),
                   ],
                 ),
-                if (_r != null) grow(const {ReportField.text, ReportField.tajweed, ReportField.words}.contains(_field), _Words(r: _r!, glosses: _field == ReportField.words, value: _part, onPick: (p) => setState(() => _part = _part == p ? null : p))),
+                if (_work case final w? when !_app)
+                  if (ref.watch(sourcesProvider).value?.all[w.split('@').first] case final src?) Padding(padding: const EdgeInsets.only(top: 10), child: Text('${src.work(context.isArabic)} · ${l.creditVersion} ${src.version}', style: context.t.bodySmall)),
+                if (_r != null) grow(const {ReportField.text, ReportField.tajweed, ReportField.words}.contains(_field), _Words(r: _r!, glosses: _field == ReportField.words, value: _part, onPick: (p) => setState(() => (_part = _part == p ? null : p, _work = null, _sum = null)))),
               ],
             )),
           ],

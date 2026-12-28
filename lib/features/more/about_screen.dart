@@ -20,7 +20,6 @@ final versionProvider = FutureProvider<String>((_) async {
 List<(String, String, String)> sources(AppLocalizations l) => [
   (l.srcText, 'Tanzil', 'https://tanzil.net'),
   (l.srcTajweed, 'alquran.cloud', 'https://alquran.cloud'),
-  (l.srcRoots, 'Quranic Arabic Corpus', 'https://corpus.quran.com'),
   (l.srcTranslation, 'Quran Foundation, Saheeh International', 'https://quran.foundation'),
   (l.srcTafsir, 'Tafsir Center for Quranic Studies, CC BY 4.0', 'https://tafsir.net'),
   (l.srcAudio, 'EveryAyah', 'https://everyayah.com'),

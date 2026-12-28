@@ -48,3 +48,9 @@
 - **The database is at version 4**: `day_rows.ayahs`. Older databases and backups open with 0.
 - **Tajweed colours are on by default in the reader** (the owner's request), in all three layouts, with the switch still in the reading options. Ayah by ayah, a coloured letter opens its rule as in lessons, so the bar below the ayah opens bookmark, note and share.
 
+
+## Understanding screens
+- **The ayah sheet has four tabs** (meaning, words, more, my notes) above the verse, so they stay in reach on the longest ayah.
+- **"Understand" is on from the start when reading ayah by ayah** and off in pages and scroll, until the reader chooses. In pages it changes the page into a list, because a meaning cannot stand under an ayah inside a mushaf page.
+- **Covering the differences** in the similar-ayah comparison also stops drawing the covered word: a long tail can reach past the tile.
+- **Longer tafsirs are one file per work** with an index at the front, so one surah is read without opening the rest.

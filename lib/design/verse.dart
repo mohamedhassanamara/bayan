@@ -1,5 +1,6 @@
 import 'dart:ui' as ui;
 
+import 'package:flutter/foundation.dart' show setEquals;
 import 'package:flutter/gestures.dart';
 import 'package:flutter/rendering.dart';
 import 'package:material_ui/material_ui.dart';
@@ -59,7 +60,7 @@ class _SignPainter extends CustomPainter {
 /// Quran text exactly as published. Colours and highlights are laid over it
 /// by position; the characters are never touched and never move.
 class VerseText extends StatefulWidget {
-  const VerseText(this.text, {super.key, this.size = 30, this.spans = const [], this.underline = false, this.highlightWord, this.highlightRange, this.selectedSpan, this.onWordTap, this.onWordLongPress, this.onSpanTap, this.ayah, this.align = TextAlign.center, this.color});
+  const VerseText(this.text, {super.key, this.size = 30, this.spans = const [], this.underline = false, this.highlightWord, this.highlightRange, this.marks = const {}, this.covers = const {}, this.strength = 1, this.selectedSpan, this.onWordTap, this.onWordAt, this.onWordLongPress, this.onSpanTap, this.ayah, this.align = TextAlign.center, this.color});
   final String text;
   final double size;
   final List<TajweedSpan> spans;
@@ -68,7 +69,14 @@ class VerseText extends StatefulWidget {
 
   /// Words of a chosen loop range, inclusive.
   final (int, int)? highlightRange;
+  /// Words with a calm colour behind them, and words hidden under a tile.
+  /// [strength] fades these colours; the text itself never changes.
+  final Set<int> marks, covers;
+  final double strength;
   final TajweedSpan? selectedSpan;
+
+  /// Like [onWordTap], with the word's place on the screen. Wins over [onSpanTap].
+  final void Function(int word, Rect place)? onWordAt;
   final ValueChanged<int>? onWordTap, onWordLongPress;
   final ValueChanged<TajweedSpan>? onSpanTap;
   final int? ayah;
@@ -85,6 +93,17 @@ class _VerseTextState extends State<VerseText> {
   RenderParagraph? get _para {
     RenderObject? r = _key.currentContext?.findRenderObject();
     return r is RenderParagraph ? r : null;
+  }
+
+  Rect _place(int word) {
+    final para = _para!, words = ayahWords(widget.text).words;
+    var o = 0;
+    for (var i = 0; i < word; i++) {
+      o += words[i].length + 1;
+    }
+    final boxes = para.getBoxesForSelection(TextSelection(baseOffset: o, extentOffset: o + words[word].length));
+    final r = boxes.isEmpty ? Rect.zero : boxes.map((b) => b.toRect()).reduce((a, b) => a.expandToInclude(b));
+    return para.localToGlobal(r.topLeft) & r.size;
   }
 
   int? _wordAt(Offset p) {
@@ -144,7 +163,18 @@ class _VerseTextState extends State<VerseText> {
     final guide = VerseScope.of(context);
     final dark = context.isDark;
     final children = <InlineSpan>[];
-    if (widget.spans.isEmpty || guide == null) {
+    if (widget.covers.isNotEmpty) {
+      // a long tail or a vowel can reach past the tile: the hidden word itself is not drawn
+      final words = widget.text.split(' ');
+      final core = ayahWords(widget.text).words;
+      if (words.length == core.length) {
+        for (final (i, w) in words.indexed) {
+          children.add(TextSpan(text: i == 0 ? w : ' $w', style: widget.covers.contains(i) ? const TextStyle(color: Colors.transparent) : null));
+        }
+      } else {
+        children.add(TextSpan(text: widget.text));
+      }
+    } else if (widget.spans.isEmpty || guide == null) {
       children.add(TextSpan(text: widget.text));
     } else {
       final words = runsByWord(widget.text, widget.spans);
@@ -168,7 +198,7 @@ class _VerseTextState extends State<VerseText> {
       }
     }
     if (widget.ayah != null) children.add(ayahSign(context, widget.ayah!, widget.size));
-    final interactive = widget.onWordTap != null || widget.onSpanTap != null || widget.onWordLongPress != null;
+    final interactive = widget.onWordTap != null || widget.onWordAt != null || widget.onSpanTap != null || widget.onWordLongPress != null;
     return Semantics(
       attributedLabel: AttributedString(widget.text, attributes: [LocaleStringAttribute(range: TextRange(start: 0, end: widget.text.length), locale: const Locale('ar'))]),
       excludeSemantics: true,
@@ -183,6 +213,10 @@ class _VerseTextState extends State<VerseText> {
                     ..onTap = () {
                       final p = _down;
                       if (p == null) return;
+                      if (widget.onWordAt != null) {
+                        if (_wordAt(p) case final w?) widget.onWordAt!(w, _place(w));
+                        return;
+                      }
                       if (widget.onSpanTap != null) {
                         if (_spanAt(p) case final s?) {
                           widget.onSpanTap!(s);
@@ -201,6 +235,7 @@ class _VerseTextState extends State<VerseText> {
               },
         child: CustomPaint(
           painter: _HighlightPainter(this, context.c.highlight, context.c.progressSoft),
+          foregroundPainter: widget.covers.isEmpty ? null : _HighlightPainter(this, context.c.line, context.c.line, over: true),
           child: RichText(key: _key, textDirection: TextDirection.rtl, textAlign: widget.align, textScaler: MediaQuery.textScalerOf(context).clamp(maxScaleFactor: 1.4), text: TextSpan(style: style, children: children)),
         ),
       ),
@@ -209,7 +244,8 @@ class _VerseTextState extends State<VerseText> {
 }
 
 class _HighlightPainter extends CustomPainter {
-  _HighlightPainter(this.s, this.color, this.rangeColor) : w = s.widget;
+  _HighlightPainter(this.s, this.color, this.rangeColor, {this.over = false}) : w = s.widget;
+  final bool over;
   final _VerseTextState s;
   final VerseText w;
   final Color color, rangeColor;
@@ -245,6 +281,15 @@ class _HighlightPainter extends CustomPainter {
       return o;
     }
 
+    if (over) {
+      for (final i in w.covers) {
+        _draw(canvas, para, start(i), start(i) + words[i].length, color);
+      }
+      return;
+    }
+    for (final i in w.marks) {
+      _draw(canvas, para, start(i), start(i) + words[i].length, color.withValues(alpha: color.a * w.strength));
+    }
     if (w.highlightRange case (final a, final b)) _draw(canvas, para, start(a), start(b) + words[b].length, rangeColor);
     if (w.highlightWord case final h? when h >= 0 && h < words.length) _draw(canvas, para, start(h), start(h) + words[h].length, color);
     if (w.selectedSpan case final x?) {
@@ -254,7 +299,7 @@ class _HighlightPainter extends CustomPainter {
   }
 
   @override
-  bool shouldRepaint(_HighlightPainter o) => o.w.highlightWord != w.highlightWord || o.w.highlightRange != w.highlightRange || o.w.selectedSpan != w.selectedSpan || o.color != color || o.w.text != w.text || o.w.size != w.size;
+  bool shouldRepaint(_HighlightPainter o) => o.w.highlightWord != w.highlightWord || o.w.highlightRange != w.highlightRange || !setEquals(o.w.marks, w.marks) || !setEquals(o.w.covers, w.covers) || o.w.strength != w.strength || o.w.selectedSpan != w.selectedSpan || o.color != color || o.w.text != w.text || o.w.size != w.size;
 }
 
 /// Gives verses the tajweed colours without passing them through every widget.

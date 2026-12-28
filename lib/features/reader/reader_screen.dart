@@ -19,11 +19,16 @@ import '../../domain/srs.dart';
 import '../../domain/tajweed/tajweed.dart';
 import '../../services/audio.dart';
 import '../lesson/word_sheets.dart';
+import '../understand/meaning.dart';
+import '../understand/words.dart';
 import 'ayah_sheet.dart';
 import 'mushaf_text.dart';
 import 'reader_sheets.dart';
 
 const readerSizes = [24.0, 28.0, 32.0, 38.0];
+
+/// The meaning under each ayah. On from the start when reading ayah by ayah.
+bool understands(WidgetRef ref) => ref.pref(Prefs.understand) ?? ref.pref(Prefs.readLayout) == 'ayah';
 
 class ReaderScreen extends ConsumerStatefulWidget {
   const ReaderScreen({super.key, required this.start});
@@ -104,7 +109,7 @@ class _ReaderState extends ConsumerState<ReaderScreen> {
 
   Future<void> _ayah(AyahRef r) async {
     setState(() => _selected = r);
-    await showAyahSheet(context, r, actions: _layout == 'ayah');
+    await showAyahSheet(context, r);
     if (mounted) setState(() => _selected = null);
   }
 
@@ -242,7 +247,7 @@ class MushafPage extends ConsumerWidget {
     final step = (ref.pref(Prefs.readSize) + (MediaQuery.textScalerOf(context).scale(10) >= 14 ? 1 : 0)).clamp(0, 3);
     final play = ref.watch(recitationProvider);
     final on = play.mode == PlayMode.read;
-    if (translate) {
+    if (translate || understands(ref)) {
       return ListView(
         padding: const EdgeInsets.fromLTRB(20, 4, 20, 28),
         children: [for (final r in refs) AyahBlock(r: r, size: readerSizes[step], selected: selected == r, onTap: onAyah)],
@@ -326,6 +331,7 @@ class AyahBlock extends ConsumerWidget {
     final en = translation ?? ref.pref(Prefs.readTranslation) ? ref.watch(translationProvider).value : null;
     final mine = spans?[r.ayah - 1] ?? const <TajweedSpan>[];
     final mark = ref.watch(progressProvider.select((p) => p.marks[r]));
+    final understand = understands(ref);
     final c = context.c;
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -341,8 +347,9 @@ class AyahBlock extends ConsumerWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
-                VerseText(q.text(r), size: size, ayah: r.ayah, align: TextAlign.start, spans: mine, underline: onRule != null && ref.pref(Prefs.underline), selectedSpan: rule, onSpanTap: onRule == null || mine.isEmpty ? null : (s) => onRule!(mine, s), highlightWord: word >= 0 ? word : null, onWordTap: (_) => onTap(r), onWordLongPress: (w) => _fromWord(ref, r, w)),
+                VerseText(q.text(r), size: size, ayah: r.ayah, align: TextAlign.start, spans: mine, underline: onRule != null && ref.pref(Prefs.underline), selectedSpan: rule, onSpanTap: onRule == null || mine.isEmpty ? null : (s) => onRule!(mine, s), highlightWord: word >= 0 ? word : null, onWordTap: (_) => onTap(r), onWordAt: understand ? (w, place) => showWordBubble(context, r, w, place, onAyah: () => onTap(r)) : null, onWordLongPress: (w) => _fromWord(ref, r, w)),
                 if (en != null) Text(en[r.surah - 1][r.ayah - 1], textDirection: TextDirection.ltr, style: context.t.bodyLarge!.copyWith(color: c.inkSoft, height: 1.5)),
+                if (understand) Padding(padding: const EdgeInsets.only(top: 12), child: MeaningView(r: r)),
                 if (mark?.bookmarked ?? false) Align(alignment: AlignmentDirectional.centerEnd, child: Icon(Icons.bookmark_rounded, size: 18, color: c.gold)),
               ],
             ),
@@ -451,7 +458,14 @@ class _AyahPageState extends ConsumerState<AyahPage> {
         r: widget.r, size: readerSizes[ref.pref(Prefs.readSize).clamp(0, 3)], onTap: widget.onTap, translation: !context.isArabic || ref.pref(Prefs.readTranslation),
         onRule: _explain, rule: _rule,
       ),
-      WordByWord(r: widget.r),
+      const SizedBox(height: 8),
+      Wrap(
+        alignment: WrapAlignment.center, spacing: 8, runSpacing: 8,
+        children: [
+          Pill(context.l.tabWords, icon: Icons.text_snippet_outlined, onTap: () => showAyahSheet(context, widget.r, tab: AyahTab.words)),
+          Pill(context.l.tabMore, icon: Icons.menu_book_rounded, onTap: () => showAyahSheet(context, widget.r, tab: AyahTab.more)),
+        ],
+      ),
     ],
   );
 }

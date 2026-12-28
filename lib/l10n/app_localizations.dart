@@ -4156,6 +4156,390 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'An exercise'**
   String get reportFExercise;
+
+  /// No description provided for @readMore.
+  ///
+  /// In en, this message translates to:
+  /// **'Read more'**
+  String get readMore;
+
+  /// No description provided for @readLess.
+  ///
+  /// In en, this message translates to:
+  /// **'Show less'**
+  String get readLess;
+
+  /// No description provided for @explanationSize.
+  ///
+  /// In en, this message translates to:
+  /// **'Explanation text size'**
+  String get explanationSize;
+
+  /// No description provided for @arabicOnly.
+  ///
+  /// In en, this message translates to:
+  /// **'Arabic only'**
+  String get arabicOnly;
+
+  /// No description provided for @sourceLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Source'**
+  String get sourceLabel;
+
+  /// No description provided for @textMissing.
+  ///
+  /// In en, this message translates to:
+  /// **'This text could not be opened.'**
+  String get textMissing;
+
+  /// No description provided for @creditAuthor.
+  ///
+  /// In en, this message translates to:
+  /// **'Author'**
+  String get creditAuthor;
+
+  /// No description provided for @creditPublisher.
+  ///
+  /// In en, this message translates to:
+  /// **'Publisher'**
+  String get creditPublisher;
+
+  /// No description provided for @creditVersion.
+  ///
+  /// In en, this message translates to:
+  /// **'Version'**
+  String get creditVersion;
+
+  /// No description provided for @creditLicence.
+  ///
+  /// In en, this message translates to:
+  /// **'Licence'**
+  String get creditLicence;
+
+  /// No description provided for @creditChanges.
+  ///
+  /// In en, this message translates to:
+  /// **'What Bayan changed'**
+  String get creditChanges;
+
+  /// No description provided for @creditChangesBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Display formatting only. The words are as published.'**
+  String get creditChangesBody;
+
+  /// No description provided for @creditOpen.
+  ///
+  /// In en, this message translates to:
+  /// **'Open the source'**
+  String get creditOpen;
+
+  /// No description provided for @wordNoMeaning.
+  ///
+  /// In en, this message translates to:
+  /// **'The words of this ayah could not be matched to the source with certainty, so no meaning is shown.'**
+  String get wordNoMeaning;
+
+  /// No description provided for @wordTimes.
+  ///
+  /// In en, this message translates to:
+  /// **'{n, plural, =1{Once in the Quran} other{{n} times in the Quran}}'**
+  String wordTimes(int n);
+
+  /// No description provided for @rootTimes.
+  ///
+  /// In en, this message translates to:
+  /// **'{a} root, {n, plural, =1{once} other{{n} times}}'**
+  String rootTimes(String a, int n);
+
+  /// No description provided for @wordPlaces.
+  ///
+  /// In en, this message translates to:
+  /// **'Where {a} appears'**
+  String wordPlaces(String a);
+
+  /// No description provided for @rootPlaces.
+  ///
+  /// In en, this message translates to:
+  /// **'Root {a}'**
+  String rootPlaces(String a);
+
+  /// No description provided for @placesCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{n, plural, =1{1 place} other{{n} places}} in {m, plural, =1{1 ayah} other{{m} ayahs}}'**
+  String placesCount(int n, int m);
+
+  /// No description provided for @glossSource.
+  ///
+  /// In en, this message translates to:
+  /// **'English word meaning: Quran Foundation'**
+  String get glossSource;
+
+  /// No description provided for @previousWord.
+  ///
+  /// In en, this message translates to:
+  /// **'Previous word'**
+  String get previousWord;
+
+  /// No description provided for @nextWord.
+  ///
+  /// In en, this message translates to:
+  /// **'Next word'**
+  String get nextWord;
+
+  /// No description provided for @wordOf.
+  ///
+  /// In en, this message translates to:
+  /// **'Word {n} of {m}'**
+  String wordOf(int n, int m);
+
+  /// No description provided for @openAyah.
+  ///
+  /// In en, this message translates to:
+  /// **'Open this ayah'**
+  String get openAyah;
+
+  /// No description provided for @similarTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Similar ayahs'**
+  String get similarTitle;
+
+  /// No description provided for @similarCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{n, plural, =1{1 to compare} other{{n} to compare}}'**
+  String similarCount(int n);
+
+  /// No description provided for @likeSame.
+  ///
+  /// In en, this message translates to:
+  /// **'The same words again'**
+  String get likeSame;
+
+  /// No description provided for @likeNear.
+  ///
+  /// In en, this message translates to:
+  /// **'Nearly the same'**
+  String get likeNear;
+
+  /// No description provided for @likeOpening.
+  ///
+  /// In en, this message translates to:
+  /// **'They begin alike'**
+  String get likeOpening;
+
+  /// No description provided for @likeEnding.
+  ///
+  /// In en, this message translates to:
+  /// **'They end alike'**
+  String get likeEnding;
+
+  /// No description provided for @likePhrase.
+  ///
+  /// In en, this message translates to:
+  /// **'They share a phrase'**
+  String get likePhrase;
+
+  /// No description provided for @whatFollows.
+  ///
+  /// In en, this message translates to:
+  /// **'What comes next'**
+  String get whatFollows;
+
+  /// No description provided for @sharedWords.
+  ///
+  /// In en, this message translates to:
+  /// **'Shared words'**
+  String get sharedWords;
+
+  /// No description provided for @whereTheyPart.
+  ///
+  /// In en, this message translates to:
+  /// **'Where they part'**
+  String get whereTheyPart;
+
+  /// No description provided for @differentWords.
+  ///
+  /// In en, this message translates to:
+  /// **'Different words'**
+  String get differentWords;
+
+  /// No description provided for @coverDifferences.
+  ///
+  /// In en, this message translates to:
+  /// **'Cover the differences'**
+  String get coverDifferences;
+
+  /// No description provided for @showDifferences.
+  ///
+  /// In en, this message translates to:
+  /// **'Show the differences'**
+  String get showDifferences;
+
+  /// No description provided for @previousLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Previous'**
+  String get previousLabel;
+
+  /// No description provided for @tafsirNoAddress.
+  ///
+  /// In en, this message translates to:
+  /// **'Downloads are not set up in this version of the app.'**
+  String get tafsirNoAddress;
+
+  /// No description provided for @downloadSize.
+  ///
+  /// In en, this message translates to:
+  /// **'{a} MB'**
+  String downloadSize(String a);
+
+  /// No description provided for @tafsirNothing.
+  ///
+  /// In en, this message translates to:
+  /// **'This work has no separate text for this ayah.'**
+  String get tafsirNothing;
+
+  /// No description provided for @tafsirsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Longer tafsirs'**
+  String get tafsirsTitle;
+
+  /// No description provided for @introTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'About {a}'**
+  String introTitle(String a);
+
+  /// No description provided for @introPlace.
+  ///
+  /// In en, this message translates to:
+  /// **'revealed'**
+  String get introPlace;
+
+  /// No description provided for @introOrder.
+  ///
+  /// In en, this message translates to:
+  /// **'in order of revelation'**
+  String get introOrder;
+
+  /// No description provided for @introAyahs.
+  ///
+  /// In en, this message translates to:
+  /// **'ayahs'**
+  String get introAyahs;
+
+  /// No description provided for @introAims.
+  ///
+  /// In en, this message translates to:
+  /// **'Aims of the surah'**
+  String get introAims;
+
+  /// No description provided for @introMore.
+  ///
+  /// In en, this message translates to:
+  /// **'More about the surah'**
+  String get introMore;
+
+  /// No description provided for @introNames.
+  ///
+  /// In en, this message translates to:
+  /// **'Its names'**
+  String get introNames;
+
+  /// No description provided for @introRevelation.
+  ///
+  /// In en, this message translates to:
+  /// **'Its revelation'**
+  String get introRevelation;
+
+  /// No description provided for @introVirtues.
+  ///
+  /// In en, this message translates to:
+  /// **'Its virtues'**
+  String get introVirtues;
+
+  /// No description provided for @introStart.
+  ///
+  /// In en, this message translates to:
+  /// **'Start the first ayah'**
+  String get introStart;
+
+  /// No description provided for @reasonsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Reasons of revelation'**
+  String get reasonsTitle;
+
+  /// No description provided for @reasonTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Reason of revelation'**
+  String get reasonTitle;
+
+  /// No description provided for @benefitsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Benefits of page {n}'**
+  String benefitsTitle(int n);
+
+  /// No description provided for @benefitsNote.
+  ///
+  /// In en, this message translates to:
+  /// **'These are for the whole page ({a} to {b}), not for this ayah alone.'**
+  String benefitsNote(String a, String b);
+
+  /// No description provided for @tabMeaning.
+  ///
+  /// In en, this message translates to:
+  /// **'Meaning'**
+  String get tabMeaning;
+
+  /// No description provided for @tabWords.
+  ///
+  /// In en, this message translates to:
+  /// **'Words'**
+  String get tabWords;
+
+  /// No description provided for @tabMore.
+  ///
+  /// In en, this message translates to:
+  /// **'More'**
+  String get tabMore;
+
+  /// No description provided for @tabNotes.
+  ///
+  /// In en, this message translates to:
+  /// **'My notes'**
+  String get tabNotes;
+
+  /// No description provided for @notePrivate.
+  ///
+  /// In en, this message translates to:
+  /// **'Only on this phone.'**
+  String get notePrivate;
+
+  /// No description provided for @understandSwitch.
+  ///
+  /// In en, this message translates to:
+  /// **'Understand'**
+  String get understandSwitch;
+
+  /// No description provided for @understandHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'The meaning under each ayah. Tap a word for its meaning.'**
+  String get understandHelp;
+
+  /// No description provided for @nOfM.
+  ///
+  /// In en, this message translates to:
+  /// **'{n} of {m}'**
+  String nOfM(int n, int m);
 }
 
 class _AppLocalizationsDelegate

@@ -18,26 +18,35 @@ import '../../domain/quran/text.dart';
 import '../../domain/srs.dart';
 import '../../services/audio.dart';
 import '../lesson/word_sheets.dart';
+import '../understand/meaning.dart';
+import '../understand/more.dart';
+import '../understand/words.dart';
 
-/// [actions] leaves out what the ayah-by-ayah reader already shows below the verse.
-Future<void> showAyahSheet(BuildContext context, AyahRef r, {bool actions = false}) => showBayanSheet(context, builder: (_) => _AyahSheet(r: r, actions: actions));
+enum AyahTab { meaning, words, more, notes }
+
+/// Everything about one ayah: its meaning, its words, more from the sources, and private notes.
+Future<void> showAyahSheet(BuildContext context, AyahRef r, {AyahTab tab = AyahTab.meaning, int word = 0}) => showBayanSheet(context, builder: (_) => _AyahSheet(r: r, tab: tab, word: word));
 
 class _AyahSheet extends ConsumerStatefulWidget {
-  const _AyahSheet({required this.r, required this.actions});
+  const _AyahSheet({required this.r, required this.tab, required this.word});
   final AyahRef r;
-  final bool actions;
+  final AyahTab tab;
+  final int word;
   @override
   ConsumerState<_AyahSheet> createState() => _AyahSheetState();
 }
 
 class _AyahSheetState extends ConsumerState<_AyahSheet> {
-  late final _note = TextEditingController(text: ref.read(progressProvider).marks[widget.r]?.note ?? '');
-  late var _writing = _note.text.isNotEmpty;
+  late final TextEditingController _note;
+  late var _tab = widget.tab;
+  late var _word = widget.word;
   late final ProgressStore _store;
   @override
   void initState() {
     super.initState();
     _store = ref.read(progressProvider.notifier);
+    // made here: dispose saves it, also when the notes were never opened
+    _note = TextEditingController(text: ref.read(progressProvider).marks[widget.r]?.note ?? '');
   }
 
   @override
@@ -50,64 +59,66 @@ class _AyahSheetState extends ConsumerState<_AyahSheet> {
 
   @override
   Widget build(BuildContext context) {
-    final l = context.l, r = widget.r, c = context.c;
+    final l = context.l, r = widget.r;
     final q = ref.watch(quranProvider);
     final s = q.surah(r.surah);
     final text = q.text(r);
-    final mark = ref.watch(progressProvider.select((p) => p.marks[r]));
-    final words = coreWords(text);
-    final saved = mark?.bookmarked ?? false;
-    Widget action(IconData i, String t, VoidCallback f, {bool on = false}) => Expanded(
-      child: Pressable(
-        onTap: f, selected: on,
-        child: Column(
-          children: [
-            AnimatedContainer(duration: context.motion(Motion.quick), width: 50, height: 50, decoration: BoxDecoration(color: on ? c.goldSoft : c.card, shape: BoxShape.circle), child: Icon(i, color: on ? c.goldInk : c.ink)),
-            const SizedBox(height: 6),
-            Text(t, maxLines: 2, textAlign: TextAlign.center, overflow: TextOverflow.ellipsis, style: context.t.bodySmall),
-          ],
-        ),
-      ),
-    );
+    final saved = ref.watch(progressProvider.select((p) => p.marks[r]?.bookmarked)) ?? false;
+    void leave(void Function(GoRouter router) then) {
+      final router = GoRouter.of(context);
+      Navigator.of(context, rootNavigator: true).popUntil((x) => x.settings is Page || x.isFirst);
+      then(router);
+    }
+
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        Text('${l.readingFrom(s.name(context.isArabic), r.ayah)} · ${l.pageN(q.pageOf(r))}', style: context.t.bodySmall),
-        if (q.sajda.contains(r)) Padding(padding: const EdgeInsets.only(top: 6), child: Align(alignment: AlignmentDirectional.centerStart, child: Pill(l.sajdaHere, color: c.goldInk, background: c.goldSoft))),
-        VerseText(text, size: words.length > 40 ? 24 : 28, ayah: r.ayah, onWordTap: (w) => showWordSheet(context, r, w)),
-        const SizedBox(height: 8),
-        if (!widget.actions) TranslationLine(r: r),
-        const SizedBox(height: 18),
-        BayanButton(l.memorizeThis, icon: Icons.spa_rounded, onTap: () {
-          final router = GoRouter.of(context);
-          Navigator.pop(context);
-          ref.read(recitationProvider.notifier).stop();
-          router.push('/lesson/${r.surah}/${r.ayah}');
-        }),
-        const SizedBox(height: 18),
         Row(
-          crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            action(Icons.play_arrow_rounded, l.playFromHere, () {
-              Navigator.pop(context);
-              ref.read(recitationProvider.notifier).playFrom(r);
-            }),
-            action(saved ? Icons.bookmark_rounded : Icons.bookmark_border_rounded, saved ? l.bookmarked : l.bookmark, () => _store.setMark(r, bookmarked: !saved), on: saved),
-            action(Icons.edit_note_rounded, l.noteLabel, () => setState(() => _writing = !_writing), on: _writing),
-            action(Icons.ios_share_rounded, l.shareImage, () => showShareSheet(context, r)),
+            Expanded(child: Text(context.d('${l.readingFrom(s.name(context.isArabic), r.ayah)} · ${l.pageN(q.pageOf(r))}'), style: context.t.bodySmall)),
+            IconTap(Icons.play_arrow_rounded, label: l.playFromHere, onTap: () => leave((_) => ref.read(recitationProvider.notifier).playFrom(r))),
+            IconTap(saved ? Icons.bookmark_rounded : Icons.bookmark_border_rounded, label: saved ? l.bookmarked : l.bookmark, color: saved ? context.c.gold : null, onTap: () => _store.setMark(r, bookmarked: !saved)),
+            IconTap(Icons.ios_share_rounded, label: l.shareImage, onTap: () => showShareSheet(context, r)),
           ],
         ),
+        if (q.sajda.contains(r)) Align(alignment: AlignmentDirectional.centerStart, child: Pill(l.sajdaHere, color: context.c.goldInk, background: context.c.goldSoft)),
+        const SizedBox(height: 4),
+        Segmented(values: {AyahTab.meaning: l.tabMeaning, AyahTab.words: l.tabWords, AyahTab.more: l.tabMore, AyahTab.notes: l.tabNotes}, value: _tab, onChanged: (v) => setState(() => _tab = v)),
+        const SizedBox(height: 6),
+        // the words tab shows the verse itself, a few words at a time
         AnimatedSize(
-          duration: context.motion(Motion.base), curve: Motion.curve,
-          child: _writing ? Padding(padding: const EdgeInsets.only(top: 16), child: TextField(controller: _note, minLines: 2, maxLines: 6, maxLength: 2000, decoration: InputDecoration(hintText: l.noteHint, counterText: ''))) : const SizedBox(width: double.infinity),
+          duration: context.motion(Motion.base), curve: Motion.curve, alignment: Alignment.topCenter,
+          child: _tab == AyahTab.words || (_tab != AyahTab.meaning && splitWords(text).length > 40)
+              ? const SizedBox(width: double.infinity)
+              : VerseText(text, size: splitWords(text).length > 80 ? 22 : (splitWords(text).length > 40 ? 24 : 28), ayah: r.ayah, onWordTap: (w) => setState(() => (_word = w, _tab = AyahTab.words))),
         ),
-        if (!widget.actions) WordByWord(r: r),
-        const SizedBox(height: 18),
-        BayanButton(l.reportIssue, kind: ButtonKind.text, icon: Icons.flag_outlined, onTap: () {
-          final router = GoRouter.of(context);
-          Navigator.pop(context);
-          router.push('/report?s=${r.surah}&a=${r.ayah}');
-        }),
+        const SizedBox(height: 10),
+        AnimatedSwitcher(
+          duration: context.motion(Motion.quick),
+          layoutBuilder: (now, before) => now ?? const SizedBox(),
+          child: KeyedSubtree(
+            key: ValueKey(_tab),
+            child: switch (_tab) {
+              AyahTab.meaning => Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [if (!context.isArabic) ...[TranslationLine(r: r), const SizedBox(height: 14), Divider(height: 1, color: context.c.line), const SizedBox(height: 14)], MeaningView(r: r)]),
+              AyahTab.words => WordExplorer(key: ValueKey(_word), r: r, start: _word),
+              AyahTab.more => MoreView(r: r),
+              AyahTab.notes => Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  TextField(controller: _note, minLines: 4, maxLines: 10, maxLength: 2000, decoration: InputDecoration(hintText: l.noteHint, counterText: '')),
+                  const SizedBox(height: 8),
+                  Text(l.notePrivate, style: context.t.bodySmall),
+                ],
+              ),
+            },
+          ),
+        ),
+        const SizedBox(height: 22),
+        BayanButton(l.memorizeThis, icon: Icons.spa_rounded, onTap: () => leave((router) {
+          ref.read(recitationProvider.notifier).stop();
+          router.push('/lesson/${r.surah}/${r.ayah}');
+        })),
+        BayanButton(l.reportIssue, kind: ButtonKind.text, icon: Icons.outlined_flag_rounded, onTap: () => leave((router) => router.push('/report?s=${r.surah}&a=${r.ayah}'))),
       ],
     );
   }

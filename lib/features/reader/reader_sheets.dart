@@ -12,6 +12,8 @@ import '../../domain/srs.dart';
 import '../../services/audio.dart';
 import '../home/home_screen.dart' show clockText;
 import '../learn/learn_screen.dart' show SurahPicker;
+import '../understand/source_text.dart' show TextSizePicker;
+import 'reader_screen.dart' show understands;
 
 Future<void> showReaderOptions(BuildContext context) => showBayanSheet(
   context,
@@ -26,8 +28,10 @@ Future<void> showReaderOptions(BuildContext context) => showBayanSheet(
           Padding(padding: const EdgeInsets.only(bottom: 16), child: Segmented(values: {'ayah': l.layoutAyah, 'pages': l.layoutPages, 'scroll': l.layoutScroll}, value: ref.pref(Prefs.readLayout), onChanged: (v) => ref.put(Prefs.readLayout, v))),
           block(l.readingTheme, Segmented(values: {'app': l.themeApp, 'sepia': l.themeSepia, 'dark': l.themeDark}, value: ref.pref(Prefs.readTheme), onChanged: (v) => ref.put(Prefs.readTheme, v))),
           block(l.textSize, Segmented(values: const {0: 'S', 1: 'M', 2: 'L', 3: 'XL'}, value: ref.pref(Prefs.readSize), onChanged: (v) => ref.put(Prefs.readSize, v))),
+          if (understands(ref)) block(l.explanationSize, const TextSizePicker()),
           RowGroup(
             children: [
+              SwitchRow(title: l.understandSwitch, subtitle: l.understandHelp, value: understands(ref), onChanged: (v) => ref.put(Prefs.understand, v)),
               // ayah by ayah always shows the English meaning in English
               if (context.isArabic || ref.pref(Prefs.readLayout) != 'ayah') SwitchRow(title: l.translation, value: ref.pref(Prefs.readTranslation), onChanged: (v) => ref.put(Prefs.readTranslation, v)),
               SwitchRow(title: l.tajweedColours, value: ref.pref(Prefs.readTajweed), onChanged: (v) => ref.put(Prefs.readTajweed, v)),

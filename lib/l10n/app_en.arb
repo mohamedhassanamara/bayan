@@ -1437,5 +1437,168 @@
  "reportFBenefits": "Page benefits",
  "reportFSurah": "About the surah",
  "reportFSimilar": "Similar ayahs",
- "reportFExercise": "An exercise"
+ "reportFExercise": "An exercise",
+ "readMore": "Read more",
+ "readLess": "Show less",
+ "explanationSize": "Explanation text size",
+ "arabicOnly": "Arabic only",
+ "sourceLabel": "Source",
+ "textMissing": "This text could not be opened.",
+ "creditAuthor": "Author",
+ "creditPublisher": "Publisher",
+ "creditVersion": "Version",
+ "creditLicence": "Licence",
+ "creditChanges": "What Bayan changed",
+ "creditChangesBody": "Display formatting only. The words are as published.",
+ "creditOpen": "Open the source",
+ "wordNoMeaning": "The words of this ayah could not be matched to the source with certainty, so no meaning is shown.",
+ "wordTimes": "{n, plural, =1{Once in the Quran} other{{n} times in the Quran}}",
+ "@wordTimes": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "rootTimes": "{a} root, {n, plural, =1{once} other{{n} times}}",
+ "@rootTimes": {
+  "placeholders": {
+   "a": {
+    "type": "String"
+   },
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "wordPlaces": "Where {a} appears",
+ "@wordPlaces": {
+  "placeholders": {
+   "a": {
+    "type": "String"
+   }
+  }
+ },
+ "rootPlaces": "Root {a}",
+ "@rootPlaces": {
+  "placeholders": {
+   "a": {
+    "type": "String"
+   }
+  }
+ },
+ "placesCount": "{n, plural, =1{1 place} other{{n} places}} in {m, plural, =1{1 ayah} other{{m} ayahs}}",
+ "@placesCount": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   },
+   "m": {
+    "type": "int"
+   }
+  }
+ },
+ "glossSource": "English word meaning: Quran Foundation",
+ "previousWord": "Previous word",
+ "nextWord": "Next word",
+ "wordOf": "Word {n} of {m}",
+ "@wordOf": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   },
+   "m": {
+    "type": "int"
+   }
+  }
+ },
+ "openAyah": "Open this ayah",
+ "similarTitle": "Similar ayahs",
+ "similarCount": "{n, plural, =1{1 to compare} other{{n} to compare}}",
+ "@similarCount": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "likeSame": "The same words again",
+ "likeNear": "Nearly the same",
+ "likeOpening": "They begin alike",
+ "likeEnding": "They end alike",
+ "likePhrase": "They share a phrase",
+ "whatFollows": "What comes next",
+ "sharedWords": "Shared words",
+ "whereTheyPart": "Where they part",
+ "differentWords": "Different words",
+ "coverDifferences": "Cover the differences",
+ "showDifferences": "Show the differences",
+ "previousLabel": "Previous",
+ "tafsirNoAddress": "Downloads are not set up in this version of the app.",
+ "downloadSize": "{a} MB",
+ "@downloadSize": {
+  "placeholders": {
+   "a": {
+    "type": "String"
+   }
+  }
+ },
+ "tafsirNothing": "This work has no separate text for this ayah.",
+ "tafsirsTitle": "Longer tafsirs",
+ "introTitle": "About {a}",
+ "@introTitle": {
+  "placeholders": {
+   "a": {
+    "type": "String"
+   }
+  }
+ },
+ "introPlace": "revealed",
+ "introOrder": "in order of revelation",
+ "introAyahs": "ayahs",
+ "introAims": "Aims of the surah",
+ "introMore": "More about the surah",
+ "introNames": "Its names",
+ "introRevelation": "Its revelation",
+ "introVirtues": "Its virtues",
+ "introStart": "Start the first ayah",
+ "reasonsTitle": "Reasons of revelation",
+ "reasonTitle": "Reason of revelation",
+ "benefitsTitle": "Benefits of page {n}",
+ "@benefitsTitle": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "benefitsNote": "These are for the whole page ({a} to {b}), not for this ayah alone.",
+ "@benefitsNote": {
+  "placeholders": {
+   "a": {
+    "type": "String"
+   },
+   "b": {
+    "type": "String"
+   }
+  }
+ },
+ "tabMeaning": "Meaning",
+ "tabWords": "Words",
+ "tabMore": "More",
+ "tabNotes": "My notes",
+ "notePrivate": "Only on this phone.",
+ "understandSwitch": "Understand",
+ "understandHelp": "The meaning under each ayah. Tap a word for its meaning.",
+ "nOfM": "{n} of {m}",
+ "@nOfM": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   },
+   "m": {
+    "type": "int"
+   }
+  }
+ }
 }

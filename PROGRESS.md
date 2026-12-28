@@ -1,6 +1,6 @@
 # Progress
 
-**Next action:** step 3 of "Published sources": the ayah sheet and `lib/features/understand/`.
+**Next action:** step 4 of "Published sources": the lesson without written commentary, `understood` tracking, database version 5.
 
 ## Phase 0: migrate
 - [x] 0.1 Audit of the web project

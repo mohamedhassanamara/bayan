@@ -140,3 +140,14 @@ abstract final class CheckRules {
   /// Slips after which the answer is shown.
   static const slips = 3;
 }
+
+/// Explanations: longer ones open with "Read more", and very long ones on a page of their own.
+abstract final class ProseRules {
+  static const collapse = 420, page = 2600;
+
+  /// Height of a collapsed text, in lines.
+  static const lines = 7;
+
+  /// Words shown together in the word explorer.
+  static const wordsAtOnce = 12;
+}

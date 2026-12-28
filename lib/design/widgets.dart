@@ -283,7 +283,7 @@ class Segmented<T> extends StatelessWidget {
                           duration: context.motion(Motion.quick),
                           textAlign: TextAlign.center,
                           style: context.t.labelLarge!.copyWith(color: k == value ? c.onPrimary : c.inkSoft, fontWeight: FontWeight.w600),
-                          child: Text(values[k]!),
+                          child: FittedBox(fit: BoxFit.scaleDown, child: Text(values[k]!)),
                         ),
                       ),
                     ),

@@ -2392,4 +2392,254 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get reportFExercise => 'An exercise';
+
+  @override
+  String get readMore => 'Read more';
+
+  @override
+  String get readLess => 'Show less';
+
+  @override
+  String get explanationSize => 'Explanation text size';
+
+  @override
+  String get arabicOnly => 'Arabic only';
+
+  @override
+  String get sourceLabel => 'Source';
+
+  @override
+  String get textMissing => 'This text could not be opened.';
+
+  @override
+  String get creditAuthor => 'Author';
+
+  @override
+  String get creditPublisher => 'Publisher';
+
+  @override
+  String get creditVersion => 'Version';
+
+  @override
+  String get creditLicence => 'Licence';
+
+  @override
+  String get creditChanges => 'What Bayan changed';
+
+  @override
+  String get creditChangesBody =>
+      'Display formatting only. The words are as published.';
+
+  @override
+  String get creditOpen => 'Open the source';
+
+  @override
+  String get wordNoMeaning =>
+      'The words of this ayah could not be matched to the source with certainty, so no meaning is shown.';
+
+  @override
+  String wordTimes(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n times in the Quran',
+      one: 'Once in the Quran',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String rootTimes(String a, int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n times',
+      one: 'once',
+    );
+    return '$a root, $_temp0';
+  }
+
+  @override
+  String wordPlaces(String a) {
+    return 'Where $a appears';
+  }
+
+  @override
+  String rootPlaces(String a) {
+    return 'Root $a';
+  }
+
+  @override
+  String placesCount(int n, int m) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n places',
+      one: '1 place',
+    );
+    String _temp1 = intl.Intl.pluralLogic(
+      m,
+      locale: localeName,
+      other: '$m ayahs',
+      one: '1 ayah',
+    );
+    return '$_temp0 in $_temp1';
+  }
+
+  @override
+  String get glossSource => 'English word meaning: Quran Foundation';
+
+  @override
+  String get previousWord => 'Previous word';
+
+  @override
+  String get nextWord => 'Next word';
+
+  @override
+  String wordOf(int n, int m) {
+    return 'Word $n of $m';
+  }
+
+  @override
+  String get openAyah => 'Open this ayah';
+
+  @override
+  String get similarTitle => 'Similar ayahs';
+
+  @override
+  String similarCount(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n to compare',
+      one: '1 to compare',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get likeSame => 'The same words again';
+
+  @override
+  String get likeNear => 'Nearly the same';
+
+  @override
+  String get likeOpening => 'They begin alike';
+
+  @override
+  String get likeEnding => 'They end alike';
+
+  @override
+  String get likePhrase => 'They share a phrase';
+
+  @override
+  String get whatFollows => 'What comes next';
+
+  @override
+  String get sharedWords => 'Shared words';
+
+  @override
+  String get whereTheyPart => 'Where they part';
+
+  @override
+  String get differentWords => 'Different words';
+
+  @override
+  String get coverDifferences => 'Cover the differences';
+
+  @override
+  String get showDifferences => 'Show the differences';
+
+  @override
+  String get previousLabel => 'Previous';
+
+  @override
+  String get tafsirNoAddress =>
+      'Downloads are not set up in this version of the app.';
+
+  @override
+  String downloadSize(String a) {
+    return '$a MB';
+  }
+
+  @override
+  String get tafsirNothing => 'This work has no separate text for this ayah.';
+
+  @override
+  String get tafsirsTitle => 'Longer tafsirs';
+
+  @override
+  String introTitle(String a) {
+    return 'About $a';
+  }
+
+  @override
+  String get introPlace => 'revealed';
+
+  @override
+  String get introOrder => 'in order of revelation';
+
+  @override
+  String get introAyahs => 'ayahs';
+
+  @override
+  String get introAims => 'Aims of the surah';
+
+  @override
+  String get introMore => 'More about the surah';
+
+  @override
+  String get introNames => 'Its names';
+
+  @override
+  String get introRevelation => 'Its revelation';
+
+  @override
+  String get introVirtues => 'Its virtues';
+
+  @override
+  String get introStart => 'Start the first ayah';
+
+  @override
+  String get reasonsTitle => 'Reasons of revelation';
+
+  @override
+  String get reasonTitle => 'Reason of revelation';
+
+  @override
+  String benefitsTitle(int n) {
+    return 'Benefits of page $n';
+  }
+
+  @override
+  String benefitsNote(String a, String b) {
+    return 'These are for the whole page ($a to $b), not for this ayah alone.';
+  }
+
+  @override
+  String get tabMeaning => 'Meaning';
+
+  @override
+  String get tabWords => 'Words';
+
+  @override
+  String get tabMore => 'More';
+
+  @override
+  String get tabNotes => 'My notes';
+
+  @override
+  String get notePrivate => 'Only on this phone.';
+
+  @override
+  String get understandSwitch => 'Understand';
+
+  @override
+  String get understandHelp =>
+      'The meaning under each ayah. Tap a word for its meaning.';
+
+  @override
+  String nOfM(int n, int m) {
+    return '$n of $m';
+  }
 }
