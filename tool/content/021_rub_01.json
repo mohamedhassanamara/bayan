@@ -1,0 +1,1269 @@
+{
+ "1": {
+  "theme": {
+   "en": "People's reckoning for their deeds on the Day of Resurrection has drawn near, yet they are unmindful and turn away from the Hereafter, busy with this world and not preparing for that Day.",
+   "ar": "قرب للناس وقت محاسبتهم على أعمالهم يوم القيامة، ومع ذلك هم غافلون معرضون عن الآخرة، منشغلون بالدنيا ولا يستعدون لذلك اليوم.",
+   "src": [
+    "M1",
+    "K3"
+   ]
+  },
+  "note": {
+   "en": "Al-Tabari explains that this reckoning covers both people's deeds and the blessings Allah gave them in their bodies, food, drink and clothing, and whether they obeyed Him in them or disobeyed.",
+   "ar": "يوضح الطبري أن هذا الحساب يشمل أعمال الناس والنعم التي أنعم الله بها عليهم في أبدانهم وطعامهم وشرابهم وملابسهم، وهل أطاعوه فيها أم عصوه.",
+   "src": [
+    "T3"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir links this reminder of the Hour drawing near to {{ayah:16:1:0-4}} and {{ayah:54:1:0-3}}.",
+   "ar": "يربط ابن كثير هذا التنبيه على اقتراب الساعة بقوله تعالى {{ayah:16:1:0-4}} وقوله {{ayah:54:1:0-3}}.",
+   "src": [
+    "K3",
+    "K4"
+   ]
+  },
+  "reflection": {
+   "en": "Which daily habit keeps the Day of Reckoning present in your mind?",
+   "ar": "أي عادة يومية تبقي يوم الحساب حاضرا في ذهنك؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "drew near, came close",
+    "ar": "اقترب: دنا وقرب",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "their reckoning, being called to account for their deeds",
+    "ar": "حسابهم: محاسبتهم على أعمالهم",
+    "src": [
+     "M1",
+     "B3"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "heedlessness, unmindfulness",
+    "ar": "غفلة: سهو وعدم انتباه",
+    "src": [
+     "N1",
+     "T4"
+    ]
+   }
+  ]
+ },
+ "2": {
+  "theme": {
+   "en": "Whenever a newly revealed portion of the Quran comes to Quraysh and disbelievers like them from their Lord, they only listen to it playfully and mockingly, not benefiting from it or caring about what it contains.",
+   "ar": "كلما أتى قريشا ومن شابههم من الكفار شيء حديث النزول من القرآن من ربهم، لم يستمعوا إليه إلا استماع لعب واستهزاء، لا ينتفعون به ولا يبالون بما فيه.",
+   "src": [
+    "M1",
+    "N1",
+    "K2"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di notes that this fresh reminder tells them what benefits them and urges them toward it, and warns them of what harms them, yet their playful listening only establishes the proof against them.",
+   "ar": "يذكر السعدي أن هذا التذكير المتجدد يبين لهم ما ينفعهم ويحثهم عليه، ويحذرهم مما يضرهم، غير أن استماعهم اللاعب لا يزيد إلا إقامة الحجة عليهم.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "action": {
+   "en": "Listen to a short Quran recitation with your phone aside, giving it your full attention.",
+   "ar": "استمع إلى تلاوة قصيرة من القرآن واضعا هاتفك جانبا، معطيا إياها كامل انتباهك.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "a reminder, here a revelation from the Quran",
+    "ar": "ذكر: موعظة وتذكير، والمراد هنا ما ينزل من القرآن",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "newly revealed, fresh in its coming down",
+    "ar": "محدث: حديث النزول جديده",
+    "src": [
+     "M1",
+     "K2"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "they play, here listening in mockery without taking heed",
+    "ar": "يلعبون: يلهون، والمراد هنا الاستماع باستهزاء دون اتعاظ",
+    "src": [
+     "B2",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "3": {
+  "theme": {
+   "en": "Those wrongdoers from Quraysh listen with heedless hearts, and privately whisper to one another that Muhammad is only a human being like them and that the Quran he brings is magic, asking how people can follow him while seeing this.",
+   "ar": "يستمع أولئك الظالمون من قريش وقلوبهم غافلة، ويتناجون فيما بينهم خفية قائلين إن محمدا ليس إلا بشرا مثلهم وإن ما جاء به من القرآن سحر، متسائلين كيف يتبعه الناس وهم يرون ذلك.",
+   "src": [
+    "M1",
+    "M2",
+    "N2",
+    "K2"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di contrasts their state with what people ought to do: turn their hearts to Allah's command and prohibition, listen to understand what is meant, and keep the Resurrection and reckoning in mind.",
+   "ar": "يقابل السعدي حالهم بما ينبغي للناس: أن تقبل قلوبهم على أمر الله ونهيه، ويستمعوه استماعا يفقهون به المراد، ويجعلوا القيامة والحساب على بال.",
+   "src": [
+    "S1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "distracted, heedless",
+    "ar": "لاهية: ساهية غافلة",
+    "src": [
+     "B1",
+     "T1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "and they concealed, spoke in secret",
+    "ar": "وأسروا: وأخفوا وتحدثوا خفية",
+    "src": [
+     "M1",
+     "K2"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "private talk, whispered counsel",
+    "ar": "النجوى: الحديث الخفي بين القوم",
+    "src": [
+     "M1",
+     "T5"
+    ]
+   },
+   {
+    "w": 11,
+    "en": "will you then come, here meaning follow",
+    "ar": "أفتأتون: أفتجيئون، والمراد هنا أفتتبعون",
+    "src": [
+     "M2",
+     "N2"
+    ]
+   }
+  ]
+ },
+ "4": {
+  "theme": {
+   "en": "Answering their secret talk, Muhammad declares that his Lord knows every word spoken in the heaven and the earth, and that He is the All-Hearing of their sayings and the All-Knowing of their deeds and states. This carries a threat and warning to them.",
+   "ar": "ردا على حديثهم الخفي، يعلن محمد أن ربه يعلم كل قول يقال في السماء والأرض، وأنه السميع لأقوالهم والعليم بأعمالهم وأحوالهم. وفي هذا تهديد لهم ووعيد.",
+   "src": [
+    "M1",
+    "N1",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "Al-Tabari notes two readings of the opening verb: as an imperative, telling Muhammad to declare that his Lord knows every word, and as a statement reporting that he gave this answer.",
+   "ar": "يذكر الطبري قراءتين للفعل الأول: بصيغة الأمر لمحمد بأن يذكر علم ربه بكل قول، وبصيغة الخبر عن إجابته لهم بهذا القول.",
+   "src": [
+    "T1",
+    "T2",
+    "T3",
+    "T4"
+   ]
+  },
+  "prayer": {
+   "en": "Speak quietly to Allah about what weighs on you, knowing He hears every word.",
+   "ar": "ناج الله بصوت خافت بما يثقل صدرك، عالما أنه يسمع كل كلمة.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "every saying, both secret and open",
+    "ar": "القول: كل كلام، خفيا كان أو جليا",
+    "src": [
+     "S1",
+     "T2"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "the All-Hearing, who hears all voices and sayings",
+    "ar": "السميع: الذي يسمع جميع الأصوات والأقوال",
+    "src": [
+     "S2",
+     "M1"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "the All-Knowing, who knows inner thoughts and states",
+    "ar": "العليم: الذي يعلم الضمائر والأحوال",
+    "src": [
+     "S3",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "5": {
+  "theme": {
+   "en": "Rather, the disbelievers wavered and differed over the Quran: some called it jumbled dreams, some claimed Muhammad fabricated it, and some called him a poet, demanding he bring a visible miracle like earlier messengers such as Salih and Musa.",
+   "ar": "بل تردد الكفار واختلفوا في وصف القرآن: فقال بعضهم إنه أخلاط أحلام، وقال بعضهم إن محمدا اختلقه، وقال آخرون إنه شاعر، وطالبوه بأن يأتي بمعجزة محسوسة كالرسل السابقين مثل صالح وموسى.",
+   "src": [
+    "M1",
+    "N1",
+    "K2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "jumbled mixtures",
+    "ar": "أضغاث: أخلاط مختلطة",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "he fabricated it, made it up",
+    "ar": "افتراه: اختلقه من عند نفسه",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "with a miracle and proof of his truth",
+    "ar": "بآية: بمعجزة ودلالة على صدقه",
+    "src": [
+     "M1",
+     "T5"
+    ]
+   }
+  ]
+ },
+ "6": {
+  "theme": {
+   "en": "No town before the disbelievers of Makkah that asked for miracles and was given them believed; instead they denied them and Allah destroyed them. Will the disbelievers of Makkah then believe if the miracles they demanded come? No, they will not.",
+   "ar": "ما آمنت قبل كفار مكة قرية طلب أهلها المعجزات وأعطوها، بل كذبوا بها فأهلكهم الله. أفيؤمن كفار مكة إذا جاءتهم المعجزات التي طلبوها؟ كلا، لن يؤمنوا.",
+   "src": [
+    "M1",
+    "N1",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains Allah's way: when a people demand a specific sign and receive it yet still refuse to believe, punishment comes swiftly upon them. He adds that the closing question is a firm denial that they would believe.",
+   "ar": "يبين السعدي سنة الله فيمن طلب آية مقترحة فحصلت له ثم لم يؤمن، وهي أن يعاجله بالعقوبة. ويضيف أن الاستفهام في آخر الآية بمعنى النفي، أي لا يكون منهم الإيمان.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "a town, here meaning its people",
+    "ar": "قرية: بلدة، والمراد هنا أهلها",
+    "src": [
+     "B1",
+     "T1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "We destroyed it with punishment",
+    "ar": "أهلكناها: عذبنا أهلها بالهلاك",
+    "src": [
+     "B1",
+     "T1"
+    ]
+   }
+  ]
+ },
+ "7": {
+  "theme": {
+   "en": "Answering their objection that Muhammad is human, Allah states He sent only human men with revelation before him, never angels, and tells Makkah's disbelievers to ask scholars of earlier scriptures, also explained as knowledgeable people of the Quran, if they do not know.",
+   "ar": "ردا على اعتراضهم بأن محمدا بشر، يبين الله أنه لم يرسل قبله إلا رجالا من البشر يوحي إليهم لا ملائكة، ويأمر كفار مكة أن يسألوا أهل العلم بالكتب السابقة، وقيل المؤمنين العالمين من أهل القرآن، إن كانوا يجهلون ذلك.",
+   "src": [
+    "M1",
+    "N1",
+    "B1",
+    "B2"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di notes that although this command was first about asking regarding earlier messengers, it applies generally to every matter of religion: whoever lacks knowledge should ask those who know, which also obliges scholars to teach and answer what they know.",
+   "ar": "يذكر السعدي أن هذه الآية وإن كان سببها خاصا بالسؤال عن الرسل السابقين، فإنها عامة في كل مسألة من مسائل الدين لمن لا علم له بأن يسأل من يعلمها، وفي ذلك وجوب التعليم والإجابة على أهل العلم.",
+   "src": [
+    "S6"
+   ]
+  },
+  "action": {
+   "en": "When a religious question comes up that you do not know, ask a knowledgeable person instead of guessing.",
+   "ar": "عندما تعرض لك مسألة دينية لا تعرفها، اسأل عالما بها بدلا من التخمين.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "men, here human men as opposed to angels",
+    "ar": "رجالا: بشرا من الرجال لا ملائكة",
+    "src": [
+     "M1",
+     "K2"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "the earlier scriptures; also explained as the Quran",
+    "ar": "الذكر: الكتب المنزلة السابقة، وقيل القرآن",
+    "src": [
+     "B1",
+     "B2",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "8": {
+  "theme": {
+   "en": "Allah did not make the messengers sent before Muhammad bodies that have no need of food, but human beings who ate as others eat; nor were they immortal, remaining in this world without dying.",
+   "ar": "لم يجعل الله الرسل الذين أرسلهم قبل محمد أجسادا لا تحتاج إلى الطعام، بل جعلهم بشرا يأكلون كما يأكل غيرهم، ولم يكونوا خالدين يبقون في الدنيا بلا موت.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi and al-Tabari point out that \"body\" appears in the singular though it describes all the messengers, because it names the general kind or created nature.",
+   "ar": "ينبه البغوي والطبري إلى أن لفظ \"جسدا\" جاء مفردا مع وصفه للرسل جميعا، لأنه اسم جنس يدل على الخلقة.",
+   "src": [
+    "B1",
+    "T3"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir links this to {{ayah:25:20:0-11}}, noting that earning a living and eating neither harmed the messengers nor lessened their standing.",
+   "ar": "يربط ابن كثير هذا بقوله تعالى {{ayah:25:20:0-11}}، مبينا أن الأكل والتكسب لا يضران الرسل ولا ينقصان من قدرهم.",
+   "src": [
+    "K2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "a body, created form",
+    "ar": "جسدا: بدنا وخلقا",
+    "src": [
+     "T1",
+     "T3"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "remaining in this world without dying",
+    "ar": "خالدين: باقين في الدنيا لا يموتون",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "9": {
+  "theme": {
+   "en": "Then Allah fulfilled what He promised His messengers of help and deliverance: He saved them and whomever He willed among the believers, and destroyed those who went beyond all bounds by disbelieving in Allah and committing sins.",
+   "ar": "ثم أنجز الله لرسله ما وعدهم به من النصر والنجاة، فأنقذهم وأنقذ من يشاء من المؤمنين، وأهلك المتجاوزين للحد بكفرهم بالله وارتكابهم المعاصي.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di notes that this answers the objectors decisively: they already acknowledge earlier human messengers, so raising objections against Muhammad for being human contradicts what they accept.",
+   "ar": "يبين السعدي أن في هذا إلزاما واضحا للمكذبين بمحمد، فإنهم يقرون بإخوانه المرسلين من البشر قبله، فإقامتهم الشبه على إنكار رسالته تناقض يبطل حججهم.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "prayer": {
+   "en": "Ask Allah to count you among those He saves and keeps firm in faith.",
+   "ar": "اسأل الله أن يجعلك ممن ينجيهم ويثبتهم على الإيمان.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "We fulfilled for them",
+    "ar": "صدقناهم: حققنا وأنجزنا لهم",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "so We saved them, delivered them from destruction",
+    "ar": "فأنجيناهم: فأنقذناهم من الهلاك",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "those who exceed the limit, here disbelievers and sinners",
+    "ar": "المسرفين: المتجاوزين للحد، والمراد هنا الكفار والعصاة",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "10": {
+  "theme": {
+   "en": "Allah tells those addressed that He has sent down to them the Quran, containing what scholars explain as their honor if they believe and act on it, their account, or what they need of their religion, asking whether they do not understand.",
+   "ar": "يخبر الله المخاطبين أنه أنزل إليهم القرآن، وفيه ما فسره العلماء بشرفهم وعزهم إن آمنوا به وعملوا بما فيه، أو بحديثهم، أو بما يحتاجون إليه من دينهم، متسائلا: أفلا تعقلون؟",
+   "src": [
+    "M1",
+    "N1",
+    "B2",
+    "B3"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir connects this reminder of the Quran's honor with {{ayah:43:44:0-5}}.",
+   "ar": "يربط ابن كثير هذا التنبيه على شرف القرآن بقوله تعالى {{ayah:43:44:0-5}}.",
+   "src": [
+    "K2",
+    "K5"
+   ]
+  },
+  "reflection": {
+   "en": "In what area of your life has a Quranic teaching lifted your conduct?",
+   "ar": "في أي جانب من حياتك ارتقى تعليم قرآني بسلوكك؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 5,
+    "en": "your honor; also explained as your account or your religion",
+    "ar": "ذكركم: شرفكم، وقيل حديثكم، وقيل دينكم",
+    "src": [
+     "K2",
+     "K3",
+     "K4"
+    ]
+   }
+  ]
+ },
+ "11": {
+  "theme": {
+   "en": "How many towns whose people wronged themselves by disbelieving in Allah and His messengers has Allah wiped out with total destruction, and brought into being another people after them!",
+   "ar": "ما أكثر القرى التي كان أهلها ظالمين بكفرهم بالله ورسله فأبادها الله بعذاب شامل، وأوجد بعدها قوما آخرين.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Tabari notes that the verb used for destroying them originally means breaking or snapping, as in breaking someone's back, and that the verse speaks of the town while meaning its people.",
+   "ar": "يوضح الطبري أن أصل القصم الكسر، كما يقال قصم ظهره، وأن الكلام أجري على القرية والمراد أهلها.",
+   "src": [
+    "T2",
+    "T3",
+    "T9"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "We broke, here meaning We utterly destroyed",
+    "ar": "قصمنا: كسرنا، والمراد هنا أهلكنا بعذاب مستأصل",
+    "src": [
+     "T2",
+     "T4",
+     "S1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "and We brought into being, created",
+    "ar": "وأنشأنا: وخلقنا وأوجدنا",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "12": {
+  "theme": {
+   "en": "When those unjust people saw Allah's severe, uprooting punishment coming down upon them, they suddenly hurried in flight away from their town.",
+   "ar": "فلما رأى أولئك الظالمون عذاب الله الشديد المستأصل نازلا بهم، إذا هم يسرعون هاربين من قريتهم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "they perceived, saw with their eyes",
+    "ar": "أحسوا: عاينوا وأدركوا بحاسة البصر",
+    "src": [
+     "B1",
+     "T2"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "Our severe punishment",
+    "ar": "بأسنا: عذابنا الشديد",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "they run swiftly, flee in haste",
+    "ar": "يركضون: يسرعون هاربين",
+    "src": [
+     "B1",
+     "K2"
+    ]
+   }
+  ]
+ },
+ "13": {
+  "theme": {
+   "en": "Those fleeing townspeople were called mockingly: do not flee, return to the luxuries you enjoyed and your homes, so that you may be asked, explained mockingly as being asked for worldly favors as before, or being questioned about gratitude for your blessings.",
+   "ar": "نودي أولئك الهاربون على وجه السخرية: لا تهربوا، وارجعوا إلى ما كنتم فيه من النعيم وإلى مساكنكم، لعلكم تسألون؛ وقد فسر ذلك بالسخرية من طلب حوائج الدنيا منهم كما كانوا، أو بمساءلتهم عن شكر ما كانوا فيه من النعم.",
+   "src": [
+    "M1",
+    "N1",
+    "S1",
+    "K4"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 5,
+    "en": "you lived in luxury and pleasures",
+    "ar": "أترفتم: نعمتم بالملذات",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "and your homes",
+    "ar": "ومساكنكم: ومنازلكم",
+    "src": [
+     "E1",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "14": {
+  "theme": {
+   "en": "Those people hit by punishment had no answer left except to confess their guilt, crying: woe and ruin to us, we were indeed wrongdoers through our disbelief in Allah.",
+   "ar": "لم يبق لأولئك الذين نزل بهم العذاب جواب إلا الاعتراف بذنبهم وقولهم: يا هلاكنا وخسراننا، إنا كنا ظالمين بكفرنا بالله.",
+   "src": [
+    "M1",
+    "N1",
+    "T1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir notes that they confessed their sins only when confession could no longer help them, and al-Sa'di adds that their worldly honor and comfort had already gone, leaving only regret.",
+   "ar": "يذكر ابن كثير أنهم اعترفوا بذنوبهم حين لم يعد ينفعهم الاعتراف، ويضيف السعدي أن عزهم ودنياهم قد ذهبا ولم يبق لهم إلا الندم والتحسر.",
+   "src": [
+    "K2",
+    "S1"
+   ]
+  },
+  "action": {
+   "en": "If you have wronged someone, admit it and put it right while there is still time.",
+   "ar": "إن كنت قد أخطأت في حق أحد، فاعترف بذلك وأصلحه ما دام في الوقت متسع.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "woe and destruction to us",
+    "ar": "يا ويلنا: يا هلاكنا وخسراننا",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "wrongdoers, here through disbelief",
+    "ar": "ظالمين: جانين على أنفسهم، والمراد هنا بالكفر",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "15": {
+  "theme": {
+   "en": "That cry of ruin and confession of wrongdoing remained their repeated words until Allah made those destroyed people like mown-down crops, lifeless and still.",
+   "ar": "لم تزل تلك المقالة من الدعاء على أنفسهم بالهلاك والاعتراف بالظلم ترديدهم المستمر، حتى صيرهم الله كالزرع المحصود، ميتين لا حركة فيهم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di points out that this ends as a warning to those addressed by the Quran not to persist in rejecting the Messenger, lest what befell those past nations befall them too.",
+   "ar": "ينبه السعدي إلى أن في ذلك تحذيرا للمخاطبين بالقرآن من الاستمرار في تكذيب الرسول، لئلا يحل بهم ما حل بتلك الأمم السابقة.",
+   "src": [
+    "N2",
+    "S1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "their cry, the words they kept repeating",
+    "ar": "دعواهم: الكلمة والدعاء الذي يرددونه",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "like harvested crops",
+    "ar": "حصيدا: كالزرع المحصود",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "dead, with their movements and voices stilled",
+    "ar": "خامدين: ميتين سكنت حركاتهم وأصواتهم",
+    "src": [
+     "M1",
+     "K2",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "16": {
+  "theme": {
+   "en": "Allah did not create the heaven, the earth, and all that lies between them in play or in vain, but to show His power and establish proof for people so they recognize that worship belongs to Him alone.",
+   "ar": "لم يخلق الله السماء والأرض وما بينهما لعبا وعبثا، بل خلقهما دلالة على قدرته وإقامة للحجة على الناس ليعلموا أن العبادة لا تصلح إلا له وحده.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di adds that the vastness and greatness of the heavens and the earth also point to Allah's ability to bring bodies back to life after death to repay both those who do good and those who do evil.",
+   "ar": "يضيف السعدي أن سعة السماوات والأرض وعظمهما يدلان أيضا على قدرة الله على إعادة الأجساد بعد موتها، ليجازي المحسن بإحسانه والمسيء بإساءته.",
+   "src": [
+    "S1"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir pairs this denial of vain creation with {{ayah:38:27:0-15}}.",
+   "ar": "يقرن ابن كثير نفي خلق السماء والأرض باطلا بقوله تعالى {{ayah:38:27:0-15}}.",
+   "src": [
+    "K2"
+   ]
+  },
+  "reflection": {
+   "en": "What detail in the world around you reminds you that creation has a wise purpose?",
+   "ar": "أي تفصيل في العالم من حولك يذكرك بأن للخلق غاية حكيمة؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 6,
+    "en": "in play, in vain and without benefit",
+    "ar": "لاعبين: عابثين بلا فائدة",
+    "src": [
+     "B1",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "17": {
+  "theme": {
+   "en": "If Allah had willed to take amusement, explained by scholars as a spouse or child, He would have taken it from what is with Him; yet He would never do so, for He is far above what does not befit Him.",
+   "ar": "لو شاء الله اتخاذ لهو، وقد فسره العلماء بالصاحبة أو الولد، لاتخذه من عنده؛ لكنه سبحانه ما كان ليفعل ذلك، لأنه منزه عما لا يليق به.",
+   "src": [
+    "M1",
+    "N1",
+    "S1",
+    "B1",
+    "B4"
+   ]
+  },
+  "note": {
+   "en": "Al-Tabari notes that in some Yemeni speech the word for amusement meant a woman. Al-Baghawi adds that the closing phrase is explained either as a denial, 'We would never do so', or as a condition, 'if We were among those who do so'.",
+   "ar": "يذكر الطبري أن اللهو في بعض لغة أهل اليمن يطلق على المرأة. ويضيف البغوي أن ختم الآية فسر إما بالنفي أي ما كنا فاعلين، وإما بالشرط أي إن كنا ممن يفعل ذلك.",
+   "src": [
+    "T6",
+    "T7",
+    "B3",
+    "B4"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir notes that this passage declares Allah free of taking a child, just as in {{ayah:39:4:0-11}}.",
+   "ar": "يبين ابن كثير أن الآية تنزه الله عن اتخاذ الولد مطلقا، كما في قوله تعالى {{ayah:39:4:0-11}}.",
+   "src": [
+    "K6"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "amusement; here also explained as a spouse or child",
+    "ar": "لهوا: عبثا ولعبا، وفسر هنا بالمرأة أو الولد",
+    "src": [
+     "S1",
+     "B1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "Our presence, with Us",
+    "ar": "لدنا: عندنا",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "18": {
+  "theme": {
+   "en": "Rather, Allah casts the truth He reveals upon falsehood and crushes it, so falsehood vanishes away. And ruin and punishment in the Hereafter await those who describe Allah with what does not befit Him, such as a spouse or child.",
+   "ar": "بل يقذف الله بالحق الذي يوحيه على الباطل فيدحضه ويزيله، فإذا الباطل ذاهب مضمحل. وللذين يصفون الله بما لا يليق به كالصاحبة والولد الهلاك والعذاب في الآخرة.",
+   "src": [
+    "M1",
+    "N1",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "Al-Tabari and al-Baghawi explain that the verb translated \"crushes\" originally means striking the head so deeply that the blow reaches the brain, leaving no life afterward, picturing how truth completely finishes falsehood.",
+   "ar": "يبين الطبري والبغوي أن أصل الدمغ شج الرأس حتى تبلغ الضربة الدماغ فلا تبقى بعده حياة، تصويرا لكيفية إبطال الحق للباطل إبطالا تاما.",
+   "src": [
+    "B1",
+    "T2"
+   ]
+  },
+  "prayer": {
+   "en": "Ask Allah to make the truth clear to you and keep you away from falsehood.",
+   "ar": "اسأل الله أن يبين لك الحق ويبعدك عن الباطل.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "We cast, hurl",
+    "ar": "نقذف: نرمي ونسلط",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "so it crushes and destroys it",
+    "ar": "فيدمغه: فيدحضه ويهلكه",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "vanishing, perishing",
+    "ar": "زاهق: ذاهب مضمحل فان",
+    "src": [
+     "M1",
+     "S2"
+    ]
+   },
+   {
+    "w": 12,
+    "en": "you describe; also explained as you lie",
+    "ar": "تصفون: تنسبون من الصفات، وقيل تكذبون",
+    "src": [
+     "T8",
+     "T10"
+    ]
+   }
+  ]
+ },
+ "19": {
+  "theme": {
+   "en": "To Allah alone belongs everyone in the heavens and the earth. The angels in His presence are neither too proud to worship Him nor do they grow weary or bored of worshipping Him.",
+   "ar": "لله وحده ملك كل من في السماوات والأرض، والملائكة الذين عنده لا يتكبرون عن عبادته ولا يتعبون منها ولا يملونها.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Tabari notes the argument here: everyone in the heavens and earth is Allah's owned servant, and a father does not enslave his child or spouse, refuting the claim that Allah took a child. Al-Sa'di adds that the angels never tire because of their deep longing, full love and strength.",
+   "ar": "يبين الطبري وجه الحجة هنا: كل من في السماوات والأرض عبيد لله، والوالد لا يستعبد ولده ولا صاحبته، مما يبطل دعوى الولد. ويضيف السعدي أن الملائكة لا يملون لشدة رغبتهم وكمال محبتهم وقوة أبدانهم.",
+   "src": [
+    "T1",
+    "S3"
+   ]
+  },
+  "reflection": {
+   "en": "What helps you return to worship with gladness when your energy is low?",
+   "ar": "ما الذي يعينك على العودة إلى العبادة بإقبال حين تضعف همتك؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 8,
+    "en": "they act proudly, disdain",
+    "ar": "يستكبرون: يأنفون ويتعظمون",
+    "src": [
+     "B1",
+     "K2"
+    ]
+   },
+   {
+    "w": 12,
+    "en": "they grow weary, tire or become bored",
+    "ar": "يستحسرون: يتعبون ويعيون ويملون",
+    "src": [
+     "B1",
+     "K3"
+    ]
+   }
+  ]
+ },
+ "20": {
+  "theme": {
+   "en": "The angels continually glorify Allah and declare Him free of every imperfection by night and by day, never weakening, slacking, or growing tired, with no moment of their time empty of His worship.",
+   "ar": "يواظب الملائكة على تسبيح الله وتنزيهه ليلا ونهارا باستمرار، لا يضعفون ولا يملون ولا يخلو وقت من أوقاتهم من عبادته.",
+   "src": [
+    "M1",
+    "N1",
+    "S1"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir compares their constant obedience to {{ayah:66:6:14-21}}.",
+   "ar": "يقرن ابن كثير دوام طاعتهم بقوله تعالى {{ayah:66:6:14-21}}.",
+   "src": [
+    "K2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "they remember Allah and declare Him free of imperfection",
+    "ar": "يسبحون: يذكرون الله وينزهونه",
+    "src": [
+     "N1",
+     "M1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "they weaken and grow weary",
+    "ar": "يفترون: يضعفون ويسأمون",
+    "src": [
+     "N1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "21": {
+  "theme": {
+   "en": "Allah rebukes the polytheists for taking powerless gods from the earth besides Him: can those gods bring the dead back to life? They cannot do any of that, so how do they worship them alongside Him?",
+   "ar": "ينكر الله على المشركين اتخاذهم آلهة عاجزة من الأرض من دونه: هل تقدر تلك الآلهة على إحياء الموتى؟ إنها لا تقدر على شيء من ذلك، فكيف يعبدونها معه؟",
+   "src": [
+    "M1",
+    "N1",
+    "K2"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi explains that \"from the earth\" refers to idols made of wood and stone, both taken from the earth, and that only the One able to give life, bring into being from nothing, and bestow blessings deserves worship.",
+   "ar": "يوضح البغوي أن المراد بالآلهة من الأرض الأصنام المصنوعة من الخشب والحجارة، وكلاهما من الأرض، وأنه لا يستحق الألوهية إلا من يقدر على الإحياء والإيجاد من العدم والإنعام.",
+   "src": [
+    "B1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 6,
+    "en": "they revive the dead, raise them from the earth",
+    "ar": "ينشرون: يحيون الأموات ويبعثونهم من الأرض",
+    "src": [
+     "B1",
+     "K2"
+    ]
+   }
+  ]
+ },
+ "22": {
+  "theme": {
+   "en": "If there were other gods besides Allah managing the heavens and the earth, their order would collapse from the gods disputing over rule. Far above and free is Allah, Lord of the Throne, from the partners and lies the polytheists attribute to Him.",
+   "ar": "لو كان في السماوات والأرض آلهة أخرى سوى الله تدبر شؤونهما لاختل نظامهما وفسدتا بتنازع الآلهة في الملك. فتنزه الله رب العرش وتقدس عما ينسبه إليه المشركون كذبا من الشركاء.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains why: if two controllers existed and one willed something while the other willed its opposite, both wills could not happen together, and if only one prevailed, that would prove the other powerless.",
+   "ar": "يوضح السعدي وجه ذلك: لو كان للكون مدبران فأراد أحدهما شيئا وأراد الآخر عدمه لاستحال وقوع مرادهما معا، وإن وقع مراد أحدهما دون الآخر دل ذلك على عجز الآخر.",
+   "src": [
+    "S2"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir links this proof of Allah's oneness to {{ayah:23:91:0-23}}.",
+   "ar": "يربط ابن كثير هذا الدليل على وحدانية الله بقوله تعالى {{ayah:23:91:0-23}}.",
+   "src": [
+    "K2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 6,
+    "en": "both would have fallen into disorder and ruin",
+    "ar": "لفسدتا: لاختل نظامهما وخربتا",
+    "src": [
+     "N1",
+     "B1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "so far above and free of imperfection is",
+    "ar": "فسبحان: فتنزيه وتبرئة من كل نقص",
+    "src": [
+     "M1",
+     "T3"
+    ]
+   }
+  ]
+ },
+ "23": {
+  "theme": {
+   "en": "Allah is alone in His dominion and decree: no one can question Him about what He decrees and does in His creation, whereas He questions all His creatures about their deeds and repays them accordingly.",
+   "ar": "الله متفرد في ملكه وقضائه، فلا يسأله أحد عما يقضي به ويفعله في خلقه، بينما يسأل هو جميع خلقه عن أعمالهم ويجازيهم عليها.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Tabari explains that no one is above Allah to ask why He did or did not do something, since all creatures are His servants under His rule. Al-Sa'di adds that His perfect wisdom places everything in its right place with no flaw.",
+   "ar": "يبين الطبري أنه لا شيء فوق الله يسأله لم فعل أو لم لم يفعل، لأن الخلق جميعا عبيده وفي سلطانه. ويضيف السعدي أن كمال حكمته يضع الأشياء في مواضعها بلا خلل.",
+   "src": [
+    "S1",
+    "T1",
+    "T2"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir compares this to {{ayah:23:88:6-10}}.",
+   "ar": "يشبه ابن كثير هذا بقوله تعالى {{ayah:23:88:6-10}}.",
+   "src": [
+    "K2"
+   ]
+  },
+  "reflection": {
+   "en": "How does trusting Allah's complete wisdom change the way you meet a decree you do not understand?",
+   "ar": "كيف يغير وثوقك بحكمة الله الكاملة طريقتك في استقبال قضاء لا تدرك حكمته؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 5,
+    "en": "they are questioned and held to account",
+    "ar": "يسألون: يتعرضون للمساءلة والمحاسبة",
+    "src": [
+     "M1",
+     "T3"
+    ]
+   }
+  ]
+ },
+ "24": {
+  "theme": {
+   "en": "Allah tells the Prophet to demand proof from the polytheists for their gods: neither the Quran nor earlier books support them, also explained as the Quran telling of his followers and past nations. Most do not know the truth and turn away.",
+   "ar": "يأمر الله النبي بأن يطلب من المشركين حجتهم على آلهتهم: فليس في القرآن ولا في الكتب السابقة دليل لهم، وقيل إن المعنى أن في القرآن خبر أتباعه وخبر الأمم قبله. بل معظمهم يجهلون الحق فينصرفون عنه.",
+   "src": [
+    "M1",
+    "N2",
+    "B2",
+    "B3"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di notes that their ignorance of the truth is not because it is hidden or obscure, but because they simply imitate their ancestors and turn away; if they gave it the slightest attention, truth would stand clearly apart from falsehood.",
+   "ar": "ينبه السعدي إلى أن عدم علمهم بالحق ليس لخفائه وغموضه، وإنما لتقليدهم لأسلافهم وإعراضهم عنه، ولو التفتوا إليه أدنى التفات لتبين لهم الحق من الباطل بوضوح.",
+   "src": [
+    "S4"
+   ]
+  },
+  "action": {
+   "en": "Before repeating a claim about religion, pause to check whether it has real proof.",
+   "ar": "قبل أن تردد قولا في الدين، توقف لتتأكد هل يقوم عليه دليل صحيح.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 6,
+    "en": "bring forward, present",
+    "ar": "هاتوا: قدموا وأحضروا",
+    "src": [
+     "M1",
+     "N2"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "your proof, clear evidence",
+    "ar": "برهانكم: حجتكم ودليلكم وبينتكم",
+    "src": [
+     "M1",
+     "K2",
+     "T4"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "here explained as revealed scripture, or as news",
+    "ar": "ذكر: فسر هنا بالكتاب المنزل، وقيل بالخبر",
+    "src": [
+     "K2",
+     "B2"
+    ]
+   }
+  ]
+ },
+ "25": {
+  "theme": {
+   "en": "Every messenger Allah sent before Muhammad received the same core revelation: there is no deity truly worthy of worship except Allah alone, so worship Him sincerely and associate no partners with Him.",
+   "ar": "كل رسول أرسله الله قبل محمد أوحى إليه أصل الرسالات كلها: أنه لا معبود بحق إلا الله وحده، فأخلصوا العبادة له وحده ولا تشركوا به شيئا.",
+   "src": [
+    "M1",
+    "N1",
+    "S1"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir links this shared call of all messengers to {{ayah:16:36:0-10}}.",
+   "ar": "يربط ابن كثير هذه الدعوة المشتركة لجميع الرسل بقوله تعالى {{ayah:16:36:0-10}}.",
+   "src": [
+    "K3"
+   ]
+  },
+  "prayer": {
+   "en": "Ask Allah to keep your worship sincere for Him alone.",
+   "ar": "اسأل الله أن يجعل عبادتك خالصة له وحده.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 11,
+    "en": "deity, one fit to be worshipped",
+    "ar": "إله: معبود تصلح له العبادة",
+    "src": [
+     "T1",
+     "M1"
+    ]
+   },
+   {
+    "w": 14,
+    "en": "so worship Me alone, sincerely",
+    "ar": "فاعبدون: فأخلصوا لي العبادة ووحدوني",
+    "src": [
+     "N1",
+     "T2",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "26": {
+  "theme": {
+   "en": "The polytheists falsely claimed that the Most Merciful took children, alleging that the angels are His daughters. Far above such a lie is Allah; rather, the angels are His honored servants, brought close to Him and favored with virtues.",
+   "ar": "زعم المشركون كذبا أن الرحمن اتخذ ولدا بقولهم إن الملائكة بنات الله. تنزه الله وتقدس عن هذا الكذب، بل الملائكة عباده المكرمون المقربون إليه المخصصون بالفضائل.",
+   "src": [
+    "M1",
+    "N1",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi reports that this came down about the tribe of Khuza'ah, who claimed the angels were Allah's daughters. Al-Sa'di explains that the angels are honored because Allah favored them with virtues, purified them from faults, and they show utmost reverence to Him.",
+   "ar": "يذكر البغوي أن الآية نزلت في قبيلة خزاعة الذين قالوا إن الملائكة بنات الله. ويوضح السعدي أن الملائكة مكرمون لأن الله خصهم بالفضائل وطهرهم من الرذائل، ولأنهم في غاية الأدب معه.",
+   "src": [
+    "B1",
+    "S2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "far above and pure of that is He",
+    "ar": "سبحانه: تنزيها له وتقديسا عما قالوا",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "honored, brought near in high stations with Allah",
+    "ar": "مكرمون: معظمون مقربون في منازل عالية عند الله",
+    "src": [
+     "M1",
+     "K2"
+    ]
+   }
+  ]
+ },
+ "27": {
+  "theme": {
+   "en": "In their complete obedience, the angels never speak ahead of their Lord, saying nothing until He commands them, and they act strictly by His command, never opposing Him in any order.",
+   "ar": "في حسن طاعة الملائكة، لا يتقدمون ربهم بقول، فلا يتكلمون إلا بما يأمرهم به، وهم يعملون بأمره ولا يخالفون له أمرا.",
+   "src": [
+    "M1",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di notes that they do not speak beforehand regarding the running of creation out of complete respect and knowledge of Allah's perfect wisdom, and they never act on personal desire outside His command.",
+   "ar": "يوضح السعدي أنهم لا يقولون قولا فيما يتعلق بتدبير الملك حتى يقول الله، لكمال أدبهم وعلمهم بكمال حكمته، ولا يكون لهم عمل بأهواء أنفسهم من دون أمره.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "reflection": {
+   "en": "Where in your week can you put obeying Allah ahead of your own impulse?",
+   "ar": "أين يمكنك في أسبوعك أن تقدم طاعة الله على هوى نفسك؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "they go ahead of Him",
+    "ar": "يسبقونه: يتقدمونه",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "28": {
+  "theme": {
+   "en": "Allah knows all the angels' past and future deeds, also explained as what existed before them and comes after them. They intercede only with His permission for whom He approves, and they remain cautious out of fear of Him, never opposing His command or prohibition.",
+   "ar": "يعلم الله سابق أعمال الملائكة ولاحقها، وقيل ما كان قبل خلقهم وما يكون بعده. ولا يشفعون إلا بإذنه لمن يرضى له الشفاعة، وهم من خوفه حذرون لا يخالفون له أمرا ولا نهيا.",
+   "src": [
+    "M1",
+    "N1",
+    "B1",
+    "B2"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir links this condition on intercession to {{ayah:2:255:19-25}} and {{ayah:34:23:0-7}}.",
+   "ar": "يربط ابن كثير هذا الشرط في الشفاعة بقوله تعالى {{ayah:2:255:19-25}} وقوله {{ayah:34:23:0-7}}.",
+   "src": [
+    "K3",
+    "K4"
+   ]
+  },
+  "prayer": {
+   "en": "Ask Allah to make you among those He is pleased with and to fill your heart with fear of Him.",
+   "ar": "اسأل الله أن يجعلك ممن يرضى عنهم وأن يملأ قلبك خشية منه.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 7,
+    "en": "they intercede for others before Allah",
+    "ar": "يشفعون: يتوسطون لغيرهم عند الله",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "He was pleased with",
+    "ar": "ارتضى: رضي عنه",
+    "src": [
+     "B2",
+     "T11"
+    ]
+   },
+   {
+    "w": 13,
+    "en": "fear and dread of Him",
+    "ar": "خشيته: خوفه ورهبته",
+    "src": [
+     "M1",
+     "K4"
+    ]
+   },
+   {
+    "w": 14,
+    "en": "wary and fearful",
+    "ar": "مشفقون: حذرون خائفون",
+    "src": [
+     "M1",
+     "S3"
+    ]
+   }
+  ]
+ }
+}

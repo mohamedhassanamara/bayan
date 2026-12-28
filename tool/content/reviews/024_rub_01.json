@@ -1,0 +1,420 @@
+{
+ "1.theme.3fa77d0831cef44c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "1.note.-47f458dfa4f311af": {
+  "verdict": "supported",
+  "id": "B4"
+ },
+ "1.reflection.-124f01631ec2f87a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "1.vocab2.55b94f5ca740fc6d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "1.vocab5.0881391adbe4adfa": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "EN includes \"verses\" which AR omits, while AR adds \"وعلامات\" which is neither in EN nor in the cited passages M1 and N1. EN: \"signs, indications\" AR: \"آيات: دلالات\" SRC: N1"
+ },
+ "1.vocab6.-29bec4da19ff304f": {
+  "verdict": "supported",
+  "id": "K5"
+ },
+ "1.vocab8.-3d232311cf1d3c44": {
+  "verdict": "supported",
+  "id": "B6"
+ },
+ "2.theme.39126809be862721": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "Strength mismatch between EN and AR: EN states a strict prohibition (\"Pity must not lead...\"), whereas AR softens it to \"ولا ينبغي\" (\"should not\"), which is also weaker than M1 and N2. EN: \"Unmarried, free, sane adult fornicators receive a hundred lashes each. Pity must not lead to dropping or lightening the punishment, if you believe in Allah and the Last Day, and let a group of believers witness it to deter them and others.\" AR: \"عقوبة الزانية والزاني الحرين البالغين العاقلين البكرين مئة جلدة لكل منهما، ولا يجوز أن تحمل الرقة على ترك الحد أو تخفيفه إن كنتم مصدقين بالله وباليوم الآخر، وليحضر إقامة الحد جمع من المؤمنين ردعا لهما ولغيرهما.\""
+ },
+ "2.note.-2401a7d096885498": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "2.vocab2.5f26d90a3a0ea555": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "2.vocab11.0be177744cd94c7b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "2.vocab21.1968c9a45c9942a7": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "2.vocab23.4beda27c2d7c7676": {
+  "verdict": "supported",
+  "id": "S4"
+ },
+ "3.theme.-2202160dedc49b4f": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "3.note.-2ca260275573c8df": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "3.vocab2.4cb1e119af621305": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "3.vocab14.-5a21087d2c0bc669": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "4.theme.7a78b0eeca79cfbd": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "4.note.70267747b2ab942a": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "4.vocab2.30b9c51aa8258140": {
+  "verdict": "supported",
+  "id": "B4"
+ },
+ "4.vocab7.7cb1908c146f676c": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "4.vocab18.-75b2a244b60fa005": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "5.theme.0f9dbc1192ee40a4": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "5.note.-4adcec9ecf92942b": {
+  "verdict": "supported",
+  "id": "K4"
+ },
+ "5.prayer.-2234031acb6fca3d": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "5.vocab2.-4df006a61a537b4": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "5.vocab6.-15df5842d36d536c": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "6.theme.-7f5ccf809c70726a": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "6.note.-69fa290dc927c35f": {
+  "verdict": "partly",
+  "id": "S2",
+  "why": "S2's point is that a husband would rarely accuse his wife of what also disgraces him (preserved in AR \"بما يدنسه\"), whereas EN says \"bring disgrace upon his own wife\", missing that point and diverging from AR; EN also adds \"he has a direct concern\" which AR omits. EN: \"Al-Sa'di notes that this applies to free wives, and explains why a husband's oaths stand in place of witnesses: a man would rarely accuse his wife of what also disgraces him unless truthful, and out of fear that children not his own be attributed to him.\" AR: \"يبين السعدي أن هذا الحكم في الزوجات الحرائر، ويوضح لماذا نابت شهادات الزوج مناب الشهود: فالأغلب أن الزوج لا يقدم على رمي زوجته بما يدنسه أيضا إلا إذا كان صادقا، وخوفا من إلحاق أولاد ليسوا منه به.\""
+ },
+ "6.vocab1.-6a547fed3d0cd70d": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "6.vocab2.-4024c708b80ee712": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "7.theme.208d629a7e9c7a48": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "7.note.16f4baed09a427f6": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "7.vocab0.731b6af2fb481501": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "8.theme.-5ccf561d7aef0423": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "8.note.7b94d1f17571393a": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "8.vocab0.-607b3271b2875dbf": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "8.vocab2.262c2718a59bd9d8": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "9.theme.-476fcfe67e3d68a2": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "9.note.-753f76f781e49c3a": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "9.vocab0.549e1ec75b89a753": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "10.theme.6e1cfba0463601cb": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "10.note.15f57af8c2ba9334": {
+  "verdict": "partly",
+  "id": "B1",
+  "why": "EN says \"provided a way out through li'an\", which is vaguer than both B1 (\"ودفع عنكم الحد باللعان\") and AR (\"ودفع الحد باللعان\"), creating a meaning difference between EN and AR. EN: \"Al-Baghawi and al-Tabari point out that the outcome of \\\"were it not\\\" is left unstated because the listener already understands it: instead of hastening punishment, Allah concealed sins out of mercy and warded off the prescribed punishment through li'an.\" AR: \"ينبه البغوي والطبري إلى أن جواب «لولا» محذوف لمعرفة السامع بالمراد: فبدل تعجيل العقوبة ستر الله الذنوب رحمة منه، ودفع الحد باللعان.\""
+ },
+ "10.reflection.5f6840305dbd3601": {
+  "verdict": "misleading",
+  "id": "",
+  "why": "Starts with \"When have you...\" (\"متى شعرت...\") and presumes a failing on the reader's part (\"a mistake you made\" / \"خطأ وقعت فيه\") instead of asking an open question. EN: \"Have you ever felt grateful for Allah's mercy in concealing faults rather than exposing them?\" AR: \"هل شعرت يوما بالامتنان لرحمة الله في ستر العيوب بدل فضحها؟\""
+ },
+ "10.vocab7.-573fd4d35f1cff05": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "11.theme.-5300cfed829aaf76": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "EN \"Each earns their share of sin\" omits \"who took part\" (leaving \"Each\" ambiguous right after addressing the believers) and omits \"penalty/consequence\" (\"جزاء\"), diverging from AR (\"ولكل من شارك فيه جزاء ما اكتسبه من الإثم\") and M1. EN: \"Those who slandered Aishah, Mother of the Believers, are a group linked to you. Do not think it bad; it is good, bringing her vindication, reward and testing. Each participant gets the penalty for the sin earned, and whoever bore the greater part faces a great punishment.\" AR: \"الذين جاؤوا بالبهتان على عائشة أم المؤمنين جماعة تنتسب إليكم. لا تظنوه سوءا لكم، وإنما هو خير لما فيه من تبرئتها والثواب وتمحيص المؤمنين. ولكل من شارك فيه جزاء ما اكتسبه من الإثم، وللذي تحمل معظمه عذاب عظيم.\""
+ },
+ "11.note.4e87118a24924c32": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "11.reflection.078a1b6c591bfba1": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "11.vocab3.-120b8d39e2935c07": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "The printed word is بِٱلْإِفْكِ with the preposition بِـ, which both EN and AR omit; also EN \"the grave lie\" is weaker than AR \"وأشنع الكذب\" (\"the worst lie\", from N1). EN: \"with the slander, the worst lie\" AR: \"بالإفك: بالبهتان وأشنع الكذب\""
+ },
+ "11.vocab4.1483f86cfebd9d27": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "11.vocab23.-43ba842402b99f85": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "12.theme.-211493ab836fcc8d": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "12.note.-47c4fdcb13b6fbc5": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "12.action.-36366edc1f00a5d4": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "12.vocab0.-1b445112ace31219": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "12.vocab6.55a5865956f21928": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "12.vocab11.35557120e86ed25f": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "13.theme.73dc51cb54cc318e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "13.note.-51c24da3f06da765": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "13.vocab4.4e49808b0887fc20": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "13.vocab5.0991d3a72db90c64": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "14.theme.-127c930dd2fcd337": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "14.note.-293b828e706c788": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "14.vocab8.-441b308fa3de611a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "14.vocab11.7596edf7baa8cc4d": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "15.theme.18cf172418b0cbd9": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "15.note.11cb0a61400081ab": {
+  "verdict": "supported",
+  "id": "S5"
+ },
+ "15.reflection.-1003312e33050dbd": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "15.vocab1.-4d939a3d0acc871c": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "15.vocab11.-5debca184e06e37e": {
+  "verdict": "supported",
+  "id": "K4"
+ },
+ "16.theme.52b0bbfdd3c58977": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "16.note.-34a25bb5a1c213a7": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "16.action.418f740e731e06ff": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "16.vocab10.491be52e1c0c2b45": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "16.vocab12.0954404483b91fdc": {
+  "verdict": "partly",
+  "id": "B1",
+  "why": "Both EN (\"huge\") and AR (\"عظيم\") include the meaning of the neighbouring word 13 (عَظِيمٌ), whereas the gloss must cover only word 12 (بُهْتَٰنٌ). EN: \"a lie that stuns and bewilders\" AR: \"بهتان: كذب يبهت ويحير\""
+ },
+ "17.theme.5c1c236198f29ae0": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "17.note.-66e7e87feaf1f269": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "17.vocab0.-520f2c8dec0ce8ee": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "18.theme.-27eae03faad9d292": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "18.note.68c3b063d15a9698": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "18.prayer.-4447464184d5439": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "18.vocab0.79924688ceda57d5": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "18.vocab3.-6ff12542de480d6f": {
+  "verdict": "partly",
+  "id": "T1",
+  "why": "EN gives the basic meaning (\"the verses\") followed by \"here...\", whereas AR omits both the basic sense and \"المراد هنا\", creating an EN/AR mismatch; citing M1 also supports \"the verses\". EN: \"the verses, here Allah's proofs in His commands and prohibitions\" AR: \"الآيات: آيات الله، والمراد هنا حججه في أمره ونهيه\" SRC: M1, T1, B1"
+ },
+ "19.theme.482dafc0f51ab6f1": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "19.note.-2789a838d9403fba": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "19.vocab4.426cf3667a01af44": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "19.vocab5.4a527d5d5a53691c": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "19.vocab11.162e1e3bea8782da": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "20.theme.-2bf4a7c2da440092": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "20.note.2d2a15790bfeb16b": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "20.prayer.3a760513f7e4067d": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "20.vocab7.051a4a2cff23b01b": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "1.vocab5.154492d11d7b4796": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "2.theme.-82104dd4bb27b92": {
+  "verdict": "partly",
+  "id": "B1",
+  "why": "In English, 'Unmarried' widens the fiqh condition to include divorced or widowed people, whereas B1 specifies 'بكرين غير محصنين' (never-married) and the Arabic states 'البكرين'. EN: \"Never-married, free, sane adult fornicators receive a hundred lashes each. Pity must not lead to dropping or lightening the punishment, if you believe in Allah and the Last Day, and let a group of believers witness it to deter them and others.\" AR: \"عقوبة الزانية والزاني الحرين البالغين العاقلين البكرين مئة جلدة لكل منهما، ولا يجوز أن تحمل الرقة على ترك الحد أو تخفيفه إن كنتم مصدقين بالله وباليوم الآخر، وليحضر إقامة الحد جمع من المؤمنين ردعا لهما ولغيرهما.\""
+ },
+ "6.note.-1aa01873963fcd0f": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "10.note.-59a41b19b9653ddc": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "10.reflection.3f7e494850ad9d14": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "11.theme.-573768ee41611dff": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "11.vocab3.-2b2912258577ff1b": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "16.vocab12.13349cfc4745dac8": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "18.vocab3.0a986e5a56925a39": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "2.theme.07db88ac05854394": {
+  "verdict": "supported",
+  "id": "M1"
+ }
+}

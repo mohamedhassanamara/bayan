@@ -1,0 +1,636 @@
+{
+ "1.theme.63608cb79e7b9dd4": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "1.note.06c728ab8bbf9b1e": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "1.reflection.6dddfddf2a67cbfc": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "1.similar.-270bf9055622eb92": {
+  "verdict": "supported",
+  "id": "K4"
+ },
+ "1.vocab0.79fdf01573baaf56": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "1.vocab2.3c2e7d213474287d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "1.vocab5.46c4110ba60040d8": {
+  "verdict": "partly",
+  "id": "T4",
+  "why": "AR uses لهو (amusement/play), which is not in N1 (لاهين عن هذه الحقيقة) and differs in meaning from EN 'heedlessness, unmindfulness' and from غفلة. EN: \"heedlessness, unmindfulness\" AR: \"غفلة: سهو وعدم انتباه\""
+ },
+ "2.theme.0fe527be8ea31b62": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "AR says نزل شيء جديد من القرآن على قريش (revealed upon Quraysh), whereas the Quran was revealed to the Prophet (K2) and comes/is recited to Quraysh (M1, N1), differing from EN 'comes to Quraysh' and risking confusion about revelation. EN: \"Whenever a newly revealed portion of the Quran comes to Quraysh and disbelievers like them from their Lord, they only listen to it playfully and mockingly, not benefiting from it or caring about what it contains.\" AR: \"كلما أتى قريشا ومن شابههم من الكفار شيء حديث النزول من القرآن من ربهم، لم يستمعوا إليه إلا استماع لعب واستهزاء، لا ينتفعون به ولا يبالون بما فيه.\""
+ },
+ "2.note.60caa934d998a671": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "2.action.3b30d748c8cf704d": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "2.vocab3.-f02ab74fec0dffa": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "2.vocab6.-2bd21893bf71edc9": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "2.vocab10.0a01e31a50b02269": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "3.theme.-4e54c286d619173": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "3.note.-7b29c58167e2b170": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "3.vocab0.-20d39183fd37a421": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "3.vocab2.30842addd2b96165": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "3.vocab3.21d89d926c70ed38": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "3.vocab11.-692dabedb783ae3c": {
+  "verdict": "partly",
+  "id": "N2",
+  "why": "AR puts the contextual sense (أفتتبعون) before the basic meaning (تجيئون) and ends with a dangling preposition (إلى), leaving an incomplete phrase; EN also ends the first clause with a dangling 'to'. EN: \"will you then come, here meaning follow\" AR: \"أفتأتون: أفتجيئون، والمراد هنا أفتتبعون\""
+ },
+ "4.theme.-18bcc76f48b2a7ed": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "4.note.-4b30ccd9b7305fa0": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "4.prayer.58633cdfd52aef3a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "4.vocab3.79787464a8fc15fc": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "4.vocab8.-5df36cf1020301a1": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "4.vocab9.49f4a2a6a3325d26": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "5.theme.1b9ca268118a07e6": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "5.vocab2.-109be12b2d97da69": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "5.vocab5.0deb8af5b9914a57": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "5.vocab10.-23f1834950c1bb8": {
+  "verdict": "supported",
+  "id": "T5"
+ },
+ "6.theme.0124321902734d22": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "6.note.503103f954510bcf": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "6.vocab4.-21d2d72d716061d3": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "6.vocab5.-702e6d14f87828f7": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "7.theme.-22d9bf234d47f29": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "Presents أهل الذكر as settled to mean only scholars of earlier scriptures, omitting the second view in B2 (Ibn Zayd: knowledgeable believers among the people of the Quran), which vocab9 itself notes. EN: \"Answering their objection that Muhammad is human, Allah states He sent only human men with revelation before him, never angels, and tells Makkah's disbelievers to ask scholars of earlier scriptures, also explained as knowledgeable people of the Quran, if they do not know.\" AR: \"ردا على اعتراضهم بأن محمدا بشر، يبين الله أنه لم يرسل قبله إلا رجالا من البشر يوحي إليهم لا ملائكة، ويأمر كفار مكة أن يسألوا أهل العلم بالكتب السابقة، وقيل المؤمنين العالمين من أهل القرآن، إن كانوا يجهلون ذلك.\" SRC: M1,N1,B1,B2"
+ },
+ "7.note.6179e18678568ca4": {
+  "verdict": "supported",
+  "id": "S6"
+ },
+ "7.action.4b563ffd41d6f191": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "7.vocab4.-5955549a0a4a622": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "7.vocab9.5b7f3d30a8f5c29d": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "8.theme.18c11811887c8ec0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "8.note.-496514088141c617": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "8.similar.-4295e6e8097db7ba": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "8.vocab2.3ffaa6db91e7d359": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "8.vocab8.1f549fffd91dd389": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "9.theme.0665b92dff52c67b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "9.note.-2a2dc088fa7897e1": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "9.prayer.-2301418f22f19f3f": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "9.vocab1.7c3e6c4f1b930cbc": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "9.vocab3.-465dfc11f7488e88": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "9.vocab7.246b98659886b0b2": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "10.theme.47c409740f9f299c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "10.reflection.-6ddbda262e4bc75a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "10.similar.3e052d54c2812e4f": {
+  "verdict": "supported",
+  "id": "K5"
+ },
+ "10.vocab5.-6db88aca3b9c9446": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "11.theme.-2abe522c1f81e744": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "11.note.-68084c5030cdeb61": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "11.vocab1.-575cee604860d2d7": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "11.vocab6.64882138570649bf": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "12.theme.1acc8fecc96178f4": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "12.vocab1.-5fd06caaa2e8761f": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "12.vocab2.-367a058bbd2ec29": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "12.vocab6.488f6df2fabcc405": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "13.theme.-4034627a8cf0a931": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "13.reflection.2920f68cb980826e": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "13.vocab5.-6cb97894de8e784": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "13.vocab7.-5bb78e783e0734a7": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "14.theme.22d49b7d0a72f11e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "14.note.-616ba630047a4857": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "14.action.78bf04bab22e18fd": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "14.vocab1.-445d471176e0af7d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "14.vocab4.-40f6b2a75cda8527": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "15.theme.-3fd56a9eb6c98064": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "15.note.-3f244ac9f7266277": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "15.vocab3.-1dc2f543d71c453f": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "15.vocab6.-7ac7e207434c1182": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "AR adds بالمناجل (with sickles), which is absent from EN and from Ayah 15's passages (sickles appeared in Ayah 14's T3, whereas Ayah 15's T3 only says حتى دمر الله عليهم وأهلكهم). EN: \"like harvested crops\" AR: \"حصيدا: كالزرع المحصود\" SRC: M1,N1"
+ },
+ "15.vocab7.-7af9f3eb41151ab1": {
+  "verdict": "partly",
+  "id": "K2",
+  "why": "EN adds 'extinguished' (from Ayah 14's T5, absent from AR and Ayah 15's M1, K2, T5 where T5 only says حتى هلكوا), while AR includes وأصواتهم (absent from EN) and سكنت (from S1). EN: \"dead, with their movements and voices stilled\" AR: \"خامدين: ميتين سكنت حركاتهم وأصواتهم\" SRC: M1,K2,S1"
+ },
+ "16.theme.78bb0ed3996c44a0": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "16.note.6e69c54ea06a3ace": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "16.reflection.4276b9cc7973b46a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "16.similar.-5bdcc45acb6412c3": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "16.vocab6.6f72f925415847ee": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "17.theme.530a6acde608ce53": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "EN renders من لدنا as 'from Himself', which differs from the cited passages (من عندنا, from what is with Us) and could mislead a learner about belief; AR also adds وحده (alone), which is not in the cited passages. EN: \"If Allah had willed to take amusement, explained by scholars as a spouse or child, He would have taken it from what is with Him; yet He would never do so, for He is far above what does not befit Him.\" AR: \"لو شاء الله اتخاذ لهو، وقد فسره العلماء بالصاحبة أو الولد، لاتخذه من عنده؛ لكنه سبحانه ما كان ليفعل ذلك، لأنه منزه عما لا يليق به.\""
+ },
+ "17.note.-7009767bd7945827": {
+  "verdict": "partly",
+  "id": "T6",
+  "why": "The qualifier 'in some Yemeni speech' / في بعض لغة أهل اليمن comes from T7 rather than the cited T6 (بلغة أهل اليمن), and EN says 'a wife' while AR and T6/T7 say المرأة (a woman). EN: \"Al-Tabari notes that in some Yemeni speech the word for amusement meant a woman. Al-Baghawi adds that the closing phrase is explained either as a denial, 'We would never do so', or as a condition, 'if We were among those who do so'.\" AR: \"يذكر الطبري أن اللهو في بعض لغة أهل اليمن يطلق على المرأة. ويضيف البغوي أن ختم الآية فسر إما بالنفي أي ما كنا فاعلين، وإما بالشرط أي إن كنا ممن يفعل ذلك.\" SRC: T6,T7,B3,B4"
+ },
+ "17.similar.-3a4497a6f1bcfc89": {
+  "verdict": "supported",
+  "id": "K6"
+ },
+ "17.vocab4.-8a7734bee94f102": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "17.vocab7.58ba31794dc3ed0a": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "18.theme.7d72dc3114705506": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "18.note.-71f125e9931b8f44": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "18.prayer.77a9d81b06658371": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "18.vocab1.-5e05cc2827b78b78": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "18.vocab5.6d7c49c66c90111f": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "18.vocab8.-6ef07ecac25b7f7e": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "18.vocab12.4c6d6a4e8697cd5d": {
+  "verdict": "supported",
+  "id": "T10"
+ },
+ "19.theme.489de8f891911736": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "19.note.4bc738e689b3dc52": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "19.reflection.-520c813ec83616d6": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "19.vocab8.1dd7dc5ee32ab8ce": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "19.vocab12.-3bf2cb758d2a71af": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "20.theme.-77ddb2405a422fa3": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "20.note.1f59dc5e6ea5b769": {
+  "verdict": "partly",
+  "id": "K6",
+  "why": "In K6, speaking and walking while breathing refers to humans, whereas EN ('continuing as they speak and walk') and AR (يستمر مع كلامهم ومشيهم) attach speaking and walking to the angels' glorification. EN: \"Al-Baghawi and Ibn Kathir relate Ka'b al-Ahbar's comparison: Allah made glorifying Him for the angels like breathing for humans, which continues even while a person speaks and walks.\" AR: \"ينقل البغوي وابن كثير تشبيه كعب الأحبار بأن الله جعل التسبيح للملائكة كالنفس لبني آدم، الذي لا ينقطع حين يتكلم الإنسان أو يمشي.\""
+ },
+ "20.action.-7ac4d537113f3763": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "20.similar.-219b63f4c7ed5904": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "20.vocab0.-e98ef8a025b2d3a": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "20.vocab4.-14c565320276cf41": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "21.theme.415abefa70665acd": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "21.note.-4817cfc1929dcb46": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "21.vocab6.-1fc4063a0cdfb43b": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "22.theme.3dd7a21f93b73a42": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "22.note.-5ad362560f35cfd0": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "22.similar.489df20ab3ccced3": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "22.vocab6.-30d231f40483c440": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "22.vocab7.063ae6ef0449252f": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "23.theme.-4afa6af89f2579a9": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "23.note.-1ef8c4c884f91878": {
+  "verdict": "partly",
+  "id": "T1",
+  "why": "The detail 'or did not do' / أو لم لم يفعل is in T2 (ولم لم تفعل), which is not cited alongside S1 and T1. EN: \"Al-Tabari explains that no one is above Allah to ask why He did or did not do something, since all creatures are His servants under His rule. Al-Sa'di adds that His perfect wisdom places everything in its right place with no flaw.\" AR: \"يبين الطبري أنه لا شيء فوق الله يسأله لم فعل أو لم لم يفعل، لأن الخلق جميعا عبيده وفي سلطانه. ويضيف السعدي أن كمال حكمته يضع الأشياء في مواضعها بلا خلل.\" SRC: S1,T1,T2"
+ },
+ "23.reflection.5185ac4f1564776e": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "23.similar.054c9b612f73b462": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "23.vocab5.-5f0f3304f10e03d0": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "24.theme.-2fd5f73d2830783a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "24.note.-6d900511672ad2d3": {
+  "verdict": "supported",
+  "id": "S4"
+ },
+ "24.action.6afc8ef39e315f6e": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "24.vocab6.-3c411df0065b9cc1": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "24.vocab7.2f4cd350a6fbe67b": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "24.vocab9.-685bb16027f868a9": {
+  "verdict": "partly",
+  "id": "B2",
+  "why": "Glosses ذكر as bare 'scripture' / كتاب without 'here', while putting 'here' only on news/خبر, presenting كتاب (not even qualified as revealed scripture as in K2) as the basic sense of ذكر. EN: \"here explained as revealed scripture, or as news\" AR: \"ذكر: فسر هنا بالكتاب المنزل، وقيل بالخبر\""
+ },
+ "25.theme.-5187279ab6046383": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "25.prayer.47323af588292d2c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "25.similar.-2702c8b109b5b9ce": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "25.vocab11.1c97fc08806abea7": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "25.vocab14.-33e7db3cc9e547ad": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "26.theme.0ef1302796c5b623": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "26.note.24863f6032746b06": {
+  "verdict": "partly",
+  "id": "S2",
+  "why": "Unvowelled AR وحسن أدبهم reads two ways (verb vs noun), and both EN ('noble conduct') and AR drop مع الله (toward/with Allah) from S2's في غاية الأدب مع الله. EN: \"Al-Baghawi reports that this came down about the tribe of Khuza'ah, who claimed the angels were Allah's daughters. Al-Sa'di explains that the angels are honored because Allah favored them with virtues, purified them from faults, and they show utmost reverence to Him.\" AR: \"يذكر البغوي أن الآية نزلت في قبيلة خزاعة الذين قالوا إن الملائكة بنات الله. ويوضح السعدي أن الملائكة مكرمون لأن الله خصهم بالفضائل وطهرهم من الرذائل، ولأنهم في غاية الأدب معه.\""
+ },
+ "26.vocab4.3688d052dc0345dd": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "26.vocab7.00357bdbe96f600b": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "27.theme.739d6aaa40fd0c26": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "27.note.-2140d16690446fef": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "27.reflection.-17b2e717377e0160": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "27.vocab1.-69c913640f18edf2": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "28.theme.-234db4cb7e87512c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "28.prayer.-2875579538d5c85e": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "28.similar.3303bf796f87f4e4": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "28.vocab7.7ad14279366b0f8a": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "28.vocab10.45e5cc766197e5b3": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "28.vocab13.-7e07f073291a42c3": {
+  "verdict": "supported",
+  "id": "K4"
+ },
+ "28.vocab14.2e66cff241708ff4": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "1.vocab5.6629682c4c1fb941": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "2.theme.747a878b75ff9b30": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "3.vocab11.45bc235fedcc80e1": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "7.theme.-1e6f5a16a70f63a3": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "15.vocab6.0b76d677d19f433a": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "15.vocab7.1309b692d7de398a": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "17.theme.36a0a51fa43e3d34": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "17.note.4f34dc211089cbf7": {
+  "verdict": "supported",
+  "id": "B4"
+ },
+ "20.note.-8b300aae8b83ca6": {
+  "verdict": "partly",
+  "id": "B1",
+  "why": "The cited sentences B1 and K6 do not mention the angels (stated in K4), and K6 alone does not identify the speaker as Ka'b al-Ahbar (stated in K3). EN: \"Al-Baghawi and Ibn Kathir relate Ka'b al-Ahbar's comparison: Allah made glorifying Him for the angels like breathing for humans, which continues even while a person speaks and walks.\" AR: \"ينقل البغوي وابن كثير تشبيه كعب الأحبار بأن الله جعل التسبيح للملائكة كالنفس لبني آدم، الذي لا ينقطع حين يتكلم الإنسان أو يمشي.\" SRC: B1,K3,K4,K6"
+ },
+ "23.note.7eaa9b0dde23e1a6": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "24.vocab9.09b4519f61057814": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "26.note.-257313529d5e713d": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "20.note.-64b14c62973219f1": {
+  "verdict": "partly",
+  "id": "K6",
+  "why": "Al-Baghawi and Ibn Kathir are not named in the cited sentences (and B1 does not contain the speaking/walking detail), violating the rule against scholar names not in the cited sentence; unvowelled كالنفس in AR reads two ways (soul vs. breathing), and EN has 'speaks and walks' while AR has 'أو' (or). EN: \"In a reported comparison from Ka'b al-Ahbar, Allah made glorifying Him for the angels like breathing for humans, which continues while a person speaks or walks.\" AR: \"جاء في تشبيه منقول عن كعب الأحبار أن الله جعل التسبيح للملائكة كالتنفس لبني آدم، الذي لا ينقطع حين يتكلم الإنسان أو يمشي.\""
+ }
+}

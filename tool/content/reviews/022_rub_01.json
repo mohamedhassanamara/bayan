@@ -1,0 +1,409 @@
+{
+ "1.theme.-3292c82a961aeef": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "1.note.-7cfafee8eb3fa4da": {
+  "verdict": "supported",
+  "id": "B6"
+ },
+ "1.prayer.318208fbcd240e8a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "1.vocab2.-52cd758fadde7df9": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "1.vocab5.-7c4b14ea71bfe3dc": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "2.theme.7e6ce2faae51424c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "2.note.748534804703c1df": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "2.vocab2.-62969e0f0d3f2fde": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "2.vocab14.2166956f67a837dc": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "3.theme.350d00ae4e089eb1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "3.note.72cfbc08ebb4cd8e": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "3.reflection.31b06c90d1647386": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "3.vocab3.-6cbefa2f20d324ab": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "3.vocab11.-2e47c9da5b52c273": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "4.theme.1e96276f5f775c74": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "4.note.-769f23bed592d593": {
+  "verdict": "supported",
+  "id": "T13"
+ },
+ "4.vocab0.7c7f1df5fcc4af03": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "4.vocab4.-1a68f9f985af5f21": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "4.vocab10.-51fc765f30ea21b6": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "5.theme.-259636d344b617ff": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "5.note.000-fe7210177fd9": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "5.action.14c6a931e556cb91": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "5.vocab17.28685205a777760b": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "5.vocab20.-4b2c0a5ec8d67607": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "5.vocab57.-28abf6981a48aa29": {
+  "verdict": "supported",
+  "id": "N3"
+ },
+ "5.vocab68.-4bc6da01193e0aaa": {
+  "verdict": "supported",
+  "id": "N3"
+ },
+ "6.theme.-1dfdf6d0700ce30d": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "6.note.2e6395b6ef11cfb1": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "6.vocab4.2ed27341b6cfdb2a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "6.vocab12.10fa3adfa4c59611": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "7.theme.36f2679df75da347": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "7.reflection.-612c92896dded12a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "7.vocab2.2f36374db60ddf51": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "7.vocab4.696c65954db177dc": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "7.vocab8.-308759ed301b887d": {
+  "verdict": "supported",
+  "id": "K1"
+ },
+ "8.theme.496d104657e192b1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "8.note.-18e0694eb3e9bce": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "8.vocab9.-512c7e4508f794f0": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "8.vocab12.1e3c284419ad6d78": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "9.theme.045b8db929b07f47": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "9.note.-4a5c1057874559a1": {
+  "verdict": "supported",
+  "id": "B5"
+ },
+ "9.vocab0.-6136eacea6d79267": {
+  "verdict": "supported",
+  "id": "B5"
+ },
+ "9.vocab1.-6ee6fa6894f06d90": {
+  "verdict": "supported",
+  "id": "B5"
+ },
+ "9.vocab9.-62024ed0688da902": {
+  "verdict": "supported",
+  "id": "B6"
+ },
+ "9.vocab14.20c204e3623912e4": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "10.theme.46182e277f9f37a7": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "10.note.4cc20d00ba995e7e": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "10.vocab2.-79a9826a511527a0": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "10.vocab7.-788705a9c83259fa": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "11.theme.3a08efe25f500aa6": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "11.note.-640b434ce57c4c04": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "11.reflection.3e941a1fab61a939": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "11.vocab6.-5933f950dde0ca79": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "11.vocab10.-708b31052a4594d2": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "11.vocab14.-1886507d24dcc435": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "11.vocab24.226b8f168b4a35d3": {
+  "verdict": "supported",
+  "id": "S4"
+ },
+ "12.theme.4e4da22f340b899a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "12.note.4a685e87224ed64c": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "12.vocab0.1219e182f25a0871": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "12.vocab12.-70037d38c178f46": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "13.theme.-53661589126c1972": {
+  "verdict": "partly",
+  "id": "K3",
+  "why": "Presents a disputed referent as settled: K3 reports that while Mujahid (and others) took the wretched protector and companion to be the idol, Ibn Jarir chose that it refers to the wavering worshipper. EN: \"This disbeliever calls upon an idol whose certain harm is closer than its absent benefit. How wretched that deity is as a helper and companion; Ibn Jarir also explained this blame as referring to the wavering worshipper.\" AR: \"يدعو هذا الكافر صنما ضرره المحقق أقرب من نفعه المفقود. فساء ذلك المعبود نصيرا وصاحبا، واختار ابن جرير أن الذم يعود على ذلك العابد المتردد.\" SRC: M1,N3,K3"
+ },
+ "13.note.-5155684b5836a9a4": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "13.similar.-f51a16e30c0eac8": {
+  "verdict": "partly",
+  "id": "B5",
+  "why": "EN shifts B5's \"ما لا يكون أصلا\" (what does not happen at all), which AR renders accurately, into \"the impossible\", creating an EN/AR mismatch and a misleading framing of 50:3 on resurrection. EN: \"Al-Baghawi compares calling what does not happen at all far with {{ayah:50:3:4-6}}.\" AR: \"يقارن البغوي وصف ما لا يكون أصلا بالبعيد بقوله تعالى: {{ayah:50:3:4-6}}.\""
+ },
+ "13.vocab7.-4a59001f95b85faf": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "13.vocab9.-2763ba9d9e9a4a34": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "14.theme.1504f0ba65265bbb": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "14.note.-494a8e51d2ebd073": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "14.prayer.-73324c3021e9974f": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "14.vocab6.-7846e62b13ec05d8": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "14.vocab7.443cb6af4564d442": {
+  "verdict": "partly",
+  "id": "S2",
+  "why": "EN \"abundant orchards\" means plentiful orchards rather than orchards dense with trees (AR \"بساتين كثيرة الأشجار\"), mismatching AR and S2, where abundance refers to the trees and plants inside the gardens. EN: \"gardens, orchards dense with trees\" AR: \"جنات: بساتين كثيرة الأشجار\""
+ },
+ "15.theme.-516cad56aa0d9b19": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "15.note.-6372c95570745928": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "15.vocab11.7d2676b8ba630a69": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "15.vocab19.-418cdcfde7effca5": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "15.vocab21.-39cd8ae5308f34c0": {
+  "verdict": "supported",
+  "id": "K6"
+ },
+ "16.theme.37dc4ba3b0d0eeeb": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "16.note.100fe85f23b255c2": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "16.prayer.22ef702d2d3fe8e2": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "16.vocab3.-7cee06ae5cf2af49": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "16.vocab6.2feaacbe135f457f": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "17.theme.143fa13705fb4cf2": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "17.note.-2b67f2ff6bdcde17": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "17.vocab7.-5694fded0ee0a09c": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "17.vocab12.-1f43439540ecf76a": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "17.vocab21.-1d76c626ec8b71cf": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "18.theme.37e6551a6eda6b90": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "AR omits the predicate (يسجدون لله) for those in the heavens and earth, sun, moon, stars, mountains, trees, and animals, leaving the sentence incomplete, and uses ungrammatical \"وكثيرا آخرين\"; EN also widens \"those in the heavens and earth\" (M1/N1) to \"all in the heavens and earth\". EN: \"The Messenger is asked: do you not know that those in the heavens and earth, the sun, moon, stars, mountains, trees, animals and many people prostrate to Allah, while many others deserve punishment for disbelief? Whomever Allah humiliates has none to honor him; He does what He wills.\" AR: \"يسأل الله رسوله: ألم تعلم أن أهل السماوات والأرض، ومعهم الشمس والقمر والنجوم، والجبال والأشجار والدواب، وكثيرين من الناس يسجدون لله، بينما وجب العذاب على كثيرين غيرهم لكفرهم؟ ومن يهنه الله فلا أحد يكرمه، وهو سبحانه يفعل كل ما يشاء.\""
+ },
+ "18.note.502e20b58602f69f": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "18.prayer.25fd0653245d9c7c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "18.similar.-6a0a2e3767d4778f": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "18.vocab17.4fb8541a742267de": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "Glosses \"الدواب\" too broadly as \"creatures\" (المخلوقات), which includes angels, trees, and mountains and is unsupported by M1 (which only repeats \"الدواب في الأرض\") and S1 (which glosses it as \"يشمل الحيوانات كلها\"). EN: \"all animals on earth\" AR: \"الدواب: الحيوانات كلها في الأرض\""
+ },
+ "18.vocab22.-3f2f1a2d2fe89055": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "18.vocab26.-4cd5f60126b92da8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "3.note.-46e99df6b9a9fa4e": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "13.theme.-663f365de54d1550": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "13.similar.0-517d89e25fa828": {
+  "verdict": "partly",
+  "id": "B5",
+  "why": "Names Al-Baghawi, who is not named in B5, and drops B5's attribution (قيل) by presenting a reported explanation as Al-Baghawi's own comparison; also leaves the link to the idol's absent benefit unstated. EN: \"One explanation notes that Arabs call what does not happen at all far, as in {{ayah:50:3:4-6}}, so since the idol has no benefit at all, its harm is called closer.\" AR: \"في أحد الأقوال أن العرب تقول لما لا يكون أصلا بعيد، كما في قوله تعالى: {{ayah:50:3:4-6}}، ولما لم يكن في الصنم نفع أصلا قيل إن ضره أقرب.\""
+ },
+ "14.vocab7.-1531fbe5da5e1df7": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "18.theme.-498ecf5343538163": {
+  "verdict": "partly",
+  "id": "S2",
+  "why": "English softens the punishment clause to \"deserve punishment\", weaker than Arabic \"وجب العذاب على\" and cited S2 (وجب وكتب) and M1 (فحق عليهم عذاب الله); also English uses passive \"The Messenger is asked\" while Arabic uses active \"يسأل الله رسوله\". EN: \"Allah asks His Messenger: do you not know that those in the heavens and earth, sun, moon, stars, mountains, trees, animals and many people prostrate to Him, while punishment is decreed upon many for disbelief? Whomever He humiliates has none to honor him; He does what He wills.\" AR: \"يسأل الله رسوله: ألم تعلم أن أهل السماوات والأرض يسجدون لله، وتسجد له الشمس والقمر والنجوم، وكذلك الجبال والأشجار والدواب، وكثيرون من الناس، بينما وجب العذاب على كثيرين لكفرهم؟ ومن يهنه الله فلا أحد يكرمه، وهو سبحانه يفعل ما يشاء.\""
+ },
+ "18.vocab17.61784c47f485c055": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "13.similar.4587aea825d4ec9c": {
+  "verdict": "supported",
+  "id": "B5"
+ },
+ "18.theme.3af92ff69de8d289": {
+  "verdict": "supported",
+  "id": "M1"
+ }
+}

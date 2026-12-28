@@ -1,0 +1,833 @@
+{
+ "36.theme.0955b9b97590d06f": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The cited passages (M1, N1, T2) do not mention 'disbelieving leaders' (الأشراف الكافرون) or say resurrection is 'impossible' (that appears only in uncited S2); English 'impossible' is also stronger than Arabic 'أمر بعيد جدا'. EN: \"They dismissed what they were promised as utterly far-fetched, saying it is very far from happening that they will come out of their graves alive after dying and turning into dust and decayed bones.\" AR: \"استبعدوا ما يوعدون به استبعادا شديدا، وقالوا إن خروجهم أحياء من قبورهم بعد موتهم ومصيرهم ترابا وعظاما بالية أمر بعيد جدا.\""
+ },
+ "36.note.63644e3f27235827": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "36.vocab0.6e550fdaa62b9f93": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "37.theme.-2f01d1262c9731be": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "Neither M1 nor N1 mentions 'Those leaders' (أولئك الأشراف), and the card presents one explanation of 'we die and we live' as settled even though B1-B3 give multiple explanations. EN: \"They claimed there is no life beyond this world and insisted they will not be brought out after death for reckoning. In one explanation of their words, some people die while others are born and live.\" AR: \"زعموا أنه لا حياة إلا الحياة الدنيا، وأكدوا أنهم لن يخرجوا بعد موتهم للحساب. ومن معاني قولهم إن أحياء يموتون ويولد آخرون فيحيون.\""
+ },
+ "37.note.-601bb622b55d8851": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "37.reflection.0ffe9c799acc3ac5": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "37.vocab9.-3a2128a3e0edd05a": {
+  "verdict": "supported",
+  "id": "B4"
+ },
+ "38.theme.-6096f2b0e7b85d3f": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "Neither M1 nor N1 mentions 'The disbelieving leaders' (الأشراف الكافرون); English 'never believe' is also stronger than M1/N1 ('لسنا بمصدقين') and Arabic 'لن يصدقوا'. EN: \"They accused the messenger calling them to faith of merely inventing a lie against Allah, declaring they did not believe what he told them.\" AR: \"اتهموا الداعي لهم إلى الإيمان بأنه مجرد رجل اختلق كذبا على الله، وأعلنوا أنهم غير مصدقين لما قاله لهم.\""
+ },
+ "38.vocab4.-1538bd37d5cb754c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "38.vocab11.0fb18e430218a015": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "39.theme.69244e4318d2e3cd": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "The opening clause 'Seeing their stubborn rejection' (لما أصر قومه على التكذيب) is not in cited M1 or N1. EN: \"Their messenger called upon his Lord in duaa, asking Him to grant him victory over them because they denied him.\" AR: \"دعا رسولهم ربه أن ينصره عليهم بسبب تكذيبهم له.\""
+ },
+ "39.vocab2.2c1757299973276a": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "40.theme.43723fd188e0c11f": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "40.prayer.-726be6303fdddf61": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "40.vocab3.-1d21beb43fce0279": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "41.theme.7d302f628bbf7356": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "Cited M1, N1, S1 do not mention 'dry' (اليابس, which is in uncited S2/B2) or 'disbelief' (كفرهم, which is in uncited T2/K2). EN: \"A severe blast seized them justly because of their disbelief and wrongdoing, leaving them destroyed like the dry debris of a flood, far removed from Allah's mercy.\" AR: \"أخذتهم صيحة شديدة مهلكة بعدل الله بسبب كفرهم وظلمهم، فصيرهم الله هلكى كغثاء السيل اليابس، مبعدين عن رحمة الله.\" SRC: M1, N1, S1, S2, T2"
+ },
+ "41.note.-66551315af94dc29": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "41.vocab1.23b6ee798f64e337": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "41.vocab4.-4e98084cf5b61447": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "41.vocab5.6092db35d3db5364": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "42.theme.-28ced9d44e4f387f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "42.vocab4.4e3e314f7213c63b": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "43.theme.-26878aaf10f6f95d": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "43.note.-134543c56e5b7848": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "43.reflection.42a932dae801dcc3": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "43.vocab4.1293b75aa4e5f366": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "43.vocab6.-736b0909009368ec": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "44.theme.35c913e8db2a2be3": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "English adds 'far from mercy' which is not in M1 or N1 (both say ruin/destruction, فهلاكا) and differs from Arabic 'فهلاكا لقوم لا يؤمنون'. EN: \"Allah sent His messengers one after another to those nations, yet whenever a messenger came to his people they rejected him. So Allah destroyed them in succession and left only stories about them as a lesson, and ruin for people who do not believe.\" AR: \"أرسل الله رسله إلى تلك الأمم متتابعين واحدا بعد آخر، فكلما جاء رسول أمته كذبوه، فأهلكهم الله تباعا ولم يبق منهم إلا أخبارهم يتحدث بها الناس للعبرة، فهلاكا لقوم لا يؤمنون.\""
+ },
+ "44.note.5522ac125de411c9": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "44.vocab3.47b04d548c73a011": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "44.vocab14.-3ec179e1cf270509": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "45.theme.2349ccb2747ab0e8": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "English adds 'glowing' before 'hand', which is absent from M1, N1, and Arabic; English 'the plagues' also differs from Arabic 'الآيات المرسلة على قوم فرعون'. EN: \"Then Allah sent Musa and his brother Harun with His nine signs, including the staff, the hand, locusts, frogs, flood, and drought, along with clear proof.\" AR: \"ثم أرسل الله موسى وأخاه هارون بالآيات التسع، ومنها العصا واليد والجراد والضفادع والطوفان والسنون، مع حجة واضحة.\""
+ },
+ "45.vocab6.-15a2e3c8e23bbcab": {
+  "verdict": "partly",
+  "id": "B1",
+  "why": "Word 6 is وسلطان alone; adding 'clear' (واضحة) bleeds in the next word مبين (glossed in vocab7). EN: \"and proof, compelling authority\" AR: \"وسلطان: وحجة وبرهان\" SRC: B1, M1, K2"
+ },
+ "45.vocab7.-219dd88db419e21c": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "46.theme.-1b9d611d88ac205": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "46.reflection.-1f12d86f118e9017": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "46.vocab2.21a53f7ca2c88d05": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "46.vocab6.-6e887254b33a52a3": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "47.theme.054720f67b2aae49": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "47.note.-7f6c8905b7e3692": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "47.vocab6.-7128496c0f5e418a": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "48.theme.-2e3bdcfde1c9a5b5": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "48.vocab3.-727d1e2f2f2cc4ff": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "49.theme.-6fd9db41c9a71779": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "49.action.6fb5e211c13774c3": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "49.similar.715c53a6359afc6a": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "49.vocab1.116be802be5d47de": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "49.vocab3.-25a0157d342e991c": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "50.theme.-49f700a70fb1695d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "50.note.7c2b1eb865b24657": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "50.prayer.-7bd2d94dbcd2f579": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "50.vocab5.-1f9a6945299b6749": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "50.vocab7.-25190f66487b4045": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "50.vocab10.-6b2c57ea90409e91": {
+  "verdict": "partly",
+  "id": "B9",
+  "why": "Neither B9, K7, nor Arabic mentions 'spring'; B9 specifically defines معين as visible flowing water seen by the eye. EN: \"and flowing water visible to the eye\" AR: \"ومعين: وماء جار ظاهر تراه العيون\""
+ },
+ "51.theme.0db022f7e2c30b9d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "51.note.-258fe425e2dd619": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "51.action.-117db12319a212c1": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "51.vocab4.2c72ec7de188b76c": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "52.theme.5584900f48c5abc0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "52.reflection.2e5a13cefab504c4": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "52.vocab2.76c5e3026b6b9aa1": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "The basic meaning of أمتكم is 'your community' (which S1 uses here: جماعتكم), while M1 and N1 interpret it as 'your religion/creed'; the gloss should state the basic meaning first and mark the disputed sense with 'here'. EN: \"your community, here also explained as your religion\" AR: \"أمتكم: جماعتكم، وقيل هنا ملتكم ودينكم\" SRC: M1, N1, S1"
+ },
+ "52.vocab7.66afc2fcb2a60c00": {
+  "verdict": "partly",
+  "id": "B2",
+  "why": "English softens B2's فاحذرون to 'be mindful of Me, guard against My displeasure' and omits 'obey My commands', whereas Arabic says 'فامتثلوا أوامري واحذروني'. EN: \"so fear Me and obey My commands\" AR: \"فاتقون: فاحذروني وامتثلوا أوامري\""
+ },
+ "53.theme.-17f017b281080579": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "53.note.4b13c0dade8e34fb": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "53.action.175a0ad0dfe9587e": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "53.vocab3.66bb9424bc2259a3": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "53.vocab5.2d96dfb601729d6d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "53.vocab8.0-dc3c7f4f0e80a9": {
+  "verdict": "supported",
+  "id": "B4"
+ },
+ "54.theme.-b29c74b8f599572": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "English says 'heedlessness and confusion', whereas neither M1 nor N1 says heedlessness (غفلتهم is in uncited B1), and English omits 'ignorance' and 'misguidance' (جهلهم وضلالهم) present in Arabic and M1/N1. EN: \"Allah tells the Messenger to leave those divided people in their ignorance, misguidance, and confusion until punishment arrives.\" AR: \"يأمر الله الرسول أن يترك أولئك المتفرقين في جهلهم وضلالهم وحيرتهم إلى وقت نزول العذاب بهم.\""
+ },
+ "54.note.-6bf7495e05e6d7f6": {
+  "verdict": "partly",
+  "id": "B1",
+  "why": "The first explanation 'until punishment overtakes them' (إلى حين نزول العذاب بهم) is not in cited B1 or K2; it is in M1 and N1. EN: \"Commentators explain 'until a time' as until punishment overtakes them, until death comes to them, or until their destruction.\" AR: \"يفسر المفسرون المدة المذكورة بأنها إلى حين نزول العذاب بهم، أو إلى أن يموتوا، أو إلى حين هلاكهم.\" SRC: M1, B1, K2"
+ },
+ "54.vocab0.303ad986c60bf950": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "54.vocab2.01235d85162cc9d5": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "English and Arabic differ: English says 'heedlessness and confusion' (omitting ignorance and misguidance), while Arabic says 'جهلهم وحيرتهم وضلالهم' (omitting heedlessness). EN: \"their overwhelming ignorance, confusion, and misguidance\" AR: \"غمرتهم: ما غمرهم من الجهل والحيرة والضلال\""
+ },
+ "55.theme.-6e07ee3387cf380e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "55.vocab0.-76a089f94768336b": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "55.vocab2.-5df6be8a63f47f0f": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "56.theme.-14723d160b1cf9ad": {
+  "verdict": "partly",
+  "id": "M2",
+  "why": "English softens استدراجا (gradually drawing them toward punishment/ruin) to 'gradual test', weaker than Arabic 'فتنة واستدراجا' and M2/N2; 'out of favour' (لفضلهم) also shifts M1's 'يستحقونه' (because they deserve it). EN: \"It is not that Allah is hastening good to them because they deserve it; rather, He gives them respite as a trial drawing them step by step toward punishment, though they do not perceive it.\" AR: \"ليس الأمر تعجيلا للخير لهم لاستحقاقهم ذلك، بل يمهلهم الله فتنة واستدراجا لهم، ولكنهم لا يحسون بذلك.\""
+ },
+ "56.reflection.1019e113e557214b": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "56.similar.1bb6ec5f7aa8b8b5": {
+  "verdict": "supported",
+  "id": "K4"
+ },
+ "56.vocab0.-535a2c71694790e3": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "56.vocab6.43e2248f3153e1a6": {
+  "verdict": "partly",
+  "id": "E1",
+  "why": "M1 does not cover يشعرون at all; the corresponding Arabic phrase 'لا يحسون بذلك' is in M2. EN: \"they perceive, realise\" AR: \"يشعرون: يحسون ويدركون\" SRC: M2, E1"
+ },
+ "57.theme.0db79016e04e4d15": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "Cited M1 and N1 do not mention 'By contrast, those who truly hasten to good' (that is in uncited B1 and S1), and English adds 'in awe' which is neither in M1/N1 nor in Arabic 'خائفون وجلون'. EN: \"By contrast, those who truly hasten to good are the believers who, despite their faith and good deeds, remain deeply fearful of their Lord and what He has warned them to fear.\" AR: \"على خلاف ذلك، فإن المسارعين حقا إلى الخير هم الذين مع إيمانهم وإحسانهم خائفون وجلون من ربهم ومما خوفهم به.\" SRC: M1, N1, B1"
+ },
+ "57.note.-32b04bda439a08fa": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "57.reflection.-54b490ec258597e5": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "57.vocab4.086810ecefd1c653": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "57.vocab6.150bc481d3590bba": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "58.theme.3e63b618dc8b204c": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "58.note.-21b3a2fffe2d7bd0": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "58.action.-7ff7c01cc9358f1d": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "58.vocab4.-4bba52164a4bfc36": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "59.theme.6893514b31f7d2d9": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "59.note.704568f06840c2f3": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "59.prayer.0c8645dd13d15021": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "59.vocab4.2816cef66a7f16ed": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "60.theme.114aab733c611bdf": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "60.note.-4b0b8a2c9cf36e6f": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "60.prayer.34be35da39fe8dd8": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "60.vocab1.618352cc598e0687": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "60.vocab5.25bbe4cca420afb5": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "English adds 'anxious in awe', whereas N1, S1, and Arabic state only 'fearful' (خائفة). EN: \"fearful, afraid\" AR: \"وجلة: خائفة\""
+ },
+ "61.theme.532849389954ddcc": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "Presents one interpretation of وهم لها سابقون ('arrive ahead of others') as settled, whereas B1 and T3 report Ibn Abbas's view that happiness from Allah preceded for them first, which T3 prefers. EN: \"Those who hold these traits hasten eagerly toward every good deed, explained either as outstripping others to good or as having happiness decreed for them first by Allah.\" AR: \"أولئك المتصفون بهذه الصفات يبادرون إلى كل عمل صالح، وقيل إنهم يسبقون غيرهم إلى الخيرات، وقيل إن السعادة سبقت لهم من الله أولا.\" SRC: M1, N1, B1"
+ },
+ "61.note.1842d74ca35c7001": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "61.action.-37a0d107e1764050": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "61.vocab1.1d81e58ab319d853": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "61.vocab6.-4730589a5bc7faca": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "Arabic adds 'إليها' (bleeding in the preceding word لها), which is absent from word 6 سابقون and from English. EN: \"going ahead, outstripping others\" AR: \"سابقون: متقدمون غيرهم\""
+ },
+ "62.theme.-5babf9a662a6419e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "62.note.-1252619a386139ca": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "62.reflection.-76298abd1217c1cc": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "62.vocab4.-48fa5824c7757b48": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "62.vocab7.4f90a8a6597a4543": {
+  "verdict": "partly",
+  "id": "B1",
+  "why": "Arabic adds 'بالصدق' (with truth), bleeding in the next word بالحق and diverging from English 'speaks clearly, states plainly'. EN: \"speaks, states plainly\" AR: \"ينطق: يتكلم ويبين\""
+ },
+ "63.theme.7eb5f6aef272749a": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "English softens Arabic 'غفلة وضلال غامر' (and N1 'ضلال غامر') to 'deep heedlessness', dropping misguidance. EN: \"Rather, the hearts of the disbelievers are sunk in heedlessness and overwhelming misguidance from this Quran and the record of truth, and besides their disbelief they have other evil deeds they will commit before meeting Allah's punishment.\" AR: \"بل قلوب الكفار في غفلة وضلال غامر عن هذا القرآن وعن كتاب الحق، ولهم مع كفرهم أعمال سيئة أخرى يعملونها فينالون عقاب الله.\""
+ },
+ "63.note.129953534e447c55": {
+  "verdict": "partly",
+  "id": "B1",
+  "why": "The ranking 'Most commentators say' (يرى أكثر المفسرين) comes from uncited B2, not B1, B3, or K3; also B1 ('unlike the deeds of believers') and K3 ('besides shirk') are two distinct explanations of ذلك and should not be merged as one. EN: \"Most commentators say this describes the disbelievers, who have sinful deeds unlike the deeds of believers, or in another explanation besides their idolatry. Qatadah took the second part to refer to Muslims doing other good deeds beyond those listed.\" AR: \"يرى أكثر المفسرين أن الآية في الكفار، فلهم معاص مخالفة لأعمال المؤمنين، وقيل غير شركهم. وذهب قتادة إلى أن الشطر الثاني في المسلمين ولهم أعمال صالحة أخرى سوى ما ذكر.\" SRC: B1, B2, B3, K3"
+ },
+ "63.vocab3.-4a26bf98017dae77": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "64.theme.-5947ff7b3c5c4516": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "64.note.-4357acb20db7ce5f": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "64.vocab3.-271ca8282ce28b6f": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "64.vocab7.1408749319d314c6": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "65.theme.-1afc68d634c13a97": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "65.vocab1.-36bace8927b55d4a": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "65.vocab6.06e9c667d006fca6": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "66.theme.27eb093a586b334a": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "66.note.-6623477e334b7dc8": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "66.action.-249229e88ad934f5": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "66.vocab2.57d746dae976d3c2": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "66.vocab8.-7c13971675918f24": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "67.theme.-485d5633b4fd63cb": {
+  "verdict": "supported",
+  "id": "K5"
+ },
+ "67.vocab2.187bf6c374cb356d": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "67.vocab3.3448a743d08324ef": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "68.theme.3eff07ef1e91224a": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "English says 'immediate ancestors', which contradicts M1 ('أسلافهم من قبلهم'), N1, and Arabic ('آباءهم الأولين', earlier forefathers). EN: \"Allah asks whether those polytheists failed to ponder the Quran so they might recognise its truth, or whether they rejected faith because a messenger and scripture came to them unlike what had reached their earlier forefathers.\" AR: \"يتساءل الله منكرا: أفلم يتأمل هؤلاء المشركون القرآن ليعرفوا صدقه، أم أنكروا الإيمان لأن رسولا وكتابا جاءهم ولم يأت آباءهم الأولين مثله؟\""
+ },
+ "68.note.-74d0f0821990b26d": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "68.action.-442ffada98600af8": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "68.vocab1.-15f6f75cb64fe82c": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "68.vocab2.-3ebd85d67c3c8d50": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "69.theme.067e2213db6cb6fe": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "69.note.482b6a569eb1cb60": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "69.reflection.-76ac74a121bbd73c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "69.vocab6.-5eb2c695d4e35fd2": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "70.theme.-6fc2fffb7a7b0458": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "70.note.1560c6e6cad119e7": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "70.vocab3.2cf83878d9cfd466": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "70.vocab9.6b5abccad40436b4": {
+  "verdict": "partly",
+  "id": "M2",
+  "why": "English 'disliking, averse to' is weaker than Arabic 'مبغضون ساخطون عليه' (hating, resentful) and M2/T3; Arabic 'عليه' also pulls in the preceding word للحق. EN: \"hating, deeply averse\" AR: \"كارهون: مبغضون ساخطون\""
+ },
+ "71.theme.-61a07f2a94888ff3": {
+  "verdict": "partly",
+  "id": "B1",
+  "why": "'and reminder' (وذكرهم) is not in cited M1, N1, or B1; it comes from uncited B2 ('بما يذكرهم'). EN: \"If Allah, or in another view the Quran, had followed their desires, the heavens, the earth, and everyone in them would fall into ruin. Rather, Allah brought them the Quran, which holds their honour and reminder, yet they turn away from it.\" AR: \"لو دبر الله الأمور، أو نزل القرآن في قول آخر، وفق أهوائهم لاختل نظام السماوات والأرض وفسد من فيهما. بل جاءهم الله بالقرآن الذي فيه عزهم وشرفهم وذكرهم، لكنهم يعرضون عنه.\" SRC: M1, N1, B1, B2"
+ },
+ "71.note.-751ad30edf50e208": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "71.reflection.2b86ccf0d6408335": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "71.similar.16308f778cf57169": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "71.vocab3.6d3d367ac2db5f0a": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "71.vocab11.152cdbcb33a5ca85": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "72.theme.306152c6a9229c3e": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "72.action.2eecedf6ead2cb3a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "72.similar.-1e2c4c3f2b5b87e9": {
+  "verdict": "partly",
+  "id": "K3",
+  "why": "Cited K3 quotes only one verse (34:47, addressed to Muhammad); the other verses showing the messengers sought reward only from Allah (including 36:20-21) are in uncited K4. EN: \"Ibn Kathir compares this to other verses showing the messengers sought reward only from Allah, including {{ayah:34:47:0-11}}.\" AR: \"يقرن ابن كثير هذا بآيات أخرى تبين أن الرسل لا يطلبون الأجر إلا من الله، ومنها قوله تعالى: {{ayah:34:47:0-11}}.\" SRC: K3, K4"
+ },
+ "72.vocab2.1526967728c36e54": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "72.vocab3.5ab569fd964d9c26": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "73.theme.-972bca3e812b9fd": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "73.note.-75e340a5058df369": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "73.prayer.-4766afd5a9e50b4c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "73.vocab3.3e8788afcf4c4620": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "73.vocab4.6217e28a36f36a92": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "74.theme.2da58d2f01aa4871": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "74.vocab7.3b119c7c1569a38a": {
+  "verdict": "partly",
+  "id": "B1",
+  "why": "Arabic adds 'عن الطريق', bleeding in neighboring words 5-6 (عن الصراط) and diverging from English 'surely veering off, deviating'. EN: \"surely veering off, deviating\" AR: \"لناكبون: لمائلون عادلون منحرفون\""
+ },
+ "36.theme.117c73acc342512f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "37.theme.3ca7ebb72bb1f32d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "38.theme.-211654be01081c5a": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "39.theme.-6bda3acfaf50ad63": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "39.vocab2.290d1ea7952b87b2": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "Neither M1 nor N1 glosses the word as 'aid me and give me victory' (N1 repeats it, M1 explains it as avenging him against them), and in unvowelled Arabic 'غلبني' reads as 'he defeated me' while 'أعني' also reads as 'I mean'. EN: \"aid me against them, here by taking vengeance for me\" AR: \"انصرني: أغثني عليهم، وهنا بأن تنتقم لي منهم\" SRC: M1,E2,T4"
+ },
+ "41.theme.-37d78509e2e3bf2b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "44.theme.-69e1218ce2e1a03a": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "45.theme.-4a4c41f899318499": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "45.vocab6.-13dd5a98813e2b7d": {
+  "verdict": "partly",
+  "id": "K2",
+  "why": "EN 'compelling authority' differs from AR 'برهان' (decisive evidence) and none of B1, M1, or K2 glosses sultan here as authority. EN: \"and proof, decisive evidence\" AR: \"وسلطان: وحجة وبرهان قاطع\""
+ },
+ "50.vocab10.-14ff51a9668f5504": {
+  "verdict": "supported",
+  "id": "B9"
+ },
+ "52.vocab2.12ac01b2634aa8f6": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "52.vocab7.-3d3a977c8013b18a": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "EN 'fear Me' differs from AR 'احذروني' (be wary of Me, B2), and both omit avoiding prohibitions, which is half of M1's explanation of taqwa. EN: \"so be wary of Me, obeying My commands and avoiding My prohibitions\" AR: \"فاتقون: فاحذروني بامتثال أوامري واجتناب زواجري\" SRC: N1,B2"
+ },
+ "54.theme.169a1477f73e059b": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "'Those divided people' (أولئك المتفرقين) is not in M1 or N1, and stating 'until punishment arrives' alone treats one explanation of 'until a time' as settled when B1 also gives 'until they die'. EN: \"Allah tells the Messenger to leave them in their ignorance, misguidance, and confusion until a time, explained as until punishment descends on them or until they die.\" AR: \"يأمر الله الرسول أن يتركهم في جهلهم وضلالهم وحيرتهم إلى حين، قيل إلى نزول العذاب بهم، وقيل إلى أن يموتوا.\" SRC: M1,N1,B1"
+ },
+ "54.note.-200bb5777816832a": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "54.vocab2.-314516b8d5735cc2": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "56.theme.-33e63b01ba66d5af": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "56.reflection.7ed79138a00a7524": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "56.vocab6.5d8a1b1f528fbdf3": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "57.theme.4710cd88f06d1a56": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "60.vocab5.-79ad243beac9d61f": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "61.theme.-4e3c9b1852dd8a78": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "61.vocab6.27af7038c9710ae9": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "62.vocab7.-384c7a2dbf9ba988": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "63.theme.3aa259a8dbc1d9b6": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "Presents 'besides their disbelief' as settled when the packet gives other views (unlike believers' deeds as the majority view in B1-B2, and Qatadah's view in B3), and EN 'before meeting Allah's punishment' differs from AR 'فينالون عقاب الله' (and N1). EN: \"Rather, the disbelievers' hearts are sunk in heedlessness and overwhelming misguidance from this Quran. Most commentators say they also have evil deeds, explained as unlike the believers' deeds or besides their disbelief, that they will commit and incur Allah's punishment.\" AR: \"بل قلوب الكفار في غفلة وضلال غامر عن هذا القرآن. ويرى أكثر المفسرين أن لهم أعمالا سيئة، قيل غير أعمال المؤمنين وقيل مع كفرهم، يعملونها فينالون عقاب الله.\" SRC: M1,N1,B1,B2"
+ },
+ "63.note.-693cde2e159d6422": {
+  "verdict": "partly",
+  "id": "B3",
+  "why": "B3 reports Qatadah as saying they have 'other deeds besides the good deeds they have done' (أعمالا سوى ما عملوا من الخيرات), not 'other good deeds beyond those listed' (أعمال صالحة أخرى سوى ما ذكر). EN: \"Most commentators say this describes the disbelievers, who have sinful deeds unlike the deeds of believers, or in another explanation besides associating partners with Allah. Qatadah took the second clause to refer to Muslims having other deeds besides the good deeds they have done.\" AR: \"يرى أكثر المفسرين أن الآية في الكفار، فلهم معاص غير أعمال المؤمنين، وقيل غير شركهم. وذهب قتادة إلى أن الجملة الثانية في المسلمين وأن لهم أعمالا أخرى سوى ما عملوا من الخيرات.\""
+ },
+ "68.theme.-52f81e3b9da526fb": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "AR uses 'يتساءل الله' (Allah wonders/inquires), which is inappropriate to attribute to Allah and can mislead a learner, and adds 'منكرا' (from K2, not M1/N1) which is absent in EN. EN: \"Allah rebukes those polytheists for failing to ponder the Quran so they might recognise its truth, asking whether what kept them from faith was that a messenger and scripture came to them unlike what had reached their predecessors before them.\" AR: \"ينكر الله على هؤلاء المشركين تركهم تدبر القرآن ليعرفوا صدقه، وهل منعهم من الإيمان أنه جاءهم رسول وكتاب لم يأت أسلافهم من قبلهم مثله؟\" SRC: M1,N1,K2"
+ },
+ "68.action.13fb4bfa5d157628": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "70.vocab9.-6fb516388df9224a": {
+  "verdict": "partly",
+  "id": "M2",
+  "why": "EN 'deeply averse' does not match AR 'ساخطون' (resentful/displeased, from T3). EN: \"hating, resentful\" AR: \"كارهون: مبغضون ساخطون\""
+ },
+ "71.theme.106f82e231cff25f": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "72.similar.3fd1ae368e383a99": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "74.vocab7.-18dc3401206c6bb8": {
+  "verdict": "partly",
+  "id": "K2",
+  "why": "Without 'عن الطريق', unvowelled 'عادلون' reads as 'just/fair' in modern Arabic, which can mislead a learner and does not match the English gloss. EN: \"surely veering off, deviating\" AR: \"لناكبون: لمائلون منحرفون\""
+ },
+ "39.vocab2.61694e0f78032e01": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "45.vocab6.-518cefb0c14d970b": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "52.vocab7.5fc01444847d1947": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "54.theme.459ac99fe572db6f": {
+  "verdict": "partly",
+  "id": "T1",
+  "why": "The cited passages do not say \"divided their religion\" (فرقوا دينهم); T1 only quotes {تقطعوا أمرهم بينهم زبرا} without glossing أمرهم as religion, and \"tells\" is softer than يأمر. EN: \"Allah commands the Messenger to leave them in their ignorance, misguidance, and confusion until a time, explained as until punishment descends on them or until they die.\" AR: \"يأمر الله الرسول أن يتركهم في جهلهم وضلالهم وحيرتهم إلى حين، قيل إلى نزول العذاب بهم، وقيل إلى أن يموتوا.\" SRC: M1,N1,B1"
+ },
+ "55.theme.622abb23e87fe74f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "63.theme.56dfa4d550cdef45": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "63.note.-18f6767aaca8df36": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "68.theme.-306e4faebf73c466": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "EN \"unlike what had reached their predecessors\" implies something different had reached them, differing from AR (لم يأت أسلافهم من قبلهم مثله) and clashing with K2 (no scripture or warner reached their fathers). EN: \"Allah rebukes those polytheists for failing to ponder the Quran so they might recognise its truth, asking whether what kept them from faith was that a messenger and scripture came to them such as had not come to their predecessors before them.\" AR: \"ينكر الله على هؤلاء المشركين تركهم تدبر القرآن ليعرفوا صدقه، وهل منعهم من الإيمان أنه جاءهم رسول وكتاب لم يأت أسلافهم من قبلهم مثله؟\""
+ },
+ "70.vocab9.-f864237c9740d47": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "74.vocab7.7a83563c0e5d6d1c": {
+  "verdict": "supported",
+  "id": "K2"
+ }
+}

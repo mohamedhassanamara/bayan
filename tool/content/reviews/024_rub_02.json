@@ -1,0 +1,381 @@
+{
+ "21.theme.424dd6220c731bd3": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "21.note.5ff0a9775078bb70": {
+  "verdict": "partly",
+  "id": "B3",
+  "why": "EN adds 'for all believers' where B2 and AR only say 'generally' (عام), and renders 'ما طهر من هذا الذنب' (B3) as 'cleared' (implying exoneration rather than purification from the sin), differing from AR. EN: \"Al-Sa'di says Satan's footsteps include all sins of the heart, tongue and body. Al-Baghawi notes two views on who is addressed about purification: some interpreters take it generally, while others say it refers to those who spoke in the slander, meaning none would be purified from that sin without Allah's mercy.\" AR: \"يذكر السعدي أن خطوات الشيطان تشمل سائر المعاصي المتعلقة بالقلب واللسان والبدن. وينقل البغوي قولين في المقصود بالخطاب في التزكية: فعند بعض المفسرين هو عام، وقال آخرون إنه للذين خاضوا في الإفك، بمعنى ما طهر أحد منهم من هذا الذنب لولا رحمة الله.\""
+ },
+ "21.prayer.-271422f57b1efe00": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "21.vocab5.43ccf553266bc363": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "EN adds 'the' not on the indefinite construct word or in AR, and gives a metaphorical/disputed tafsir sense ('whispers', alongside other views in K3-K6) without marking 'here'. EN: \"here, paths and whispers\" AR: \"خطوات: هنا طرق ووساوس\""
+ },
+ "21.vocab13.-6b696357ba76828": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "21.vocab21.-65f78163bc68d7e8": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "22.theme.-1711ea64abaad743": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "22.note.54bdf66e41edb3d1": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "22.action.-3e8135a3def4453d": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "22.vocab1.03c81b62f02d2cc1": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "22.vocab7.-3148df98759dd1f7": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "22.vocab15.68f083da6e208531": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "23.theme.-40c2acb8f18f299c": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "EN omits what the women are accused of ('accuse chaste, believing women') while AR specifies 'يقذفون بالزنى'; AR also uses 'الفجور' from uncited S1 instead of 'ذلك' from cited N1. EN: \"Those who accuse chaste, believing women of adultery, when it never even crosses their minds, are cast out from Allah's mercy in this world and the next, and for them is a great punishment in the Hellfire.\" AR: \"الذين يقذفون بالزنى النساء العفيفات المؤمنات الغافلات اللاتي لم يخطر ذلك بقلوبهن، مطرودون من رحمة الله في هذه الدنيا وفي الآخرة، ولهم في نار جهنم عذاب عظيم.\""
+ },
+ "23.note.-665ea0f1098976ef": {
+  "verdict": "partly",
+  "id": "B4",
+  "why": "The view restricting the warning to Aishah alone ('specifically to Aishah or to all the Prophet's wives') is in uncited B3, not in B4, K3, K5, or K6. EN: \"Scholars differ on the scope of this warning: some said it applies specifically to Aishah or to all the Prophet's wives, while Ibn Kathir notes that although Aishah was the occasion of revelation, the ruling is general while the Mothers of the Believers are foremost in it.\" AR: \"اختلف العلماء في عموم هذا الوعيد: فقال بعضهم إنه خاص بعائشة أو بأزواج النبي خاصة، بينما يوضح ابن كثير أن عائشة كانت سبب النزول، وأن الحكم عام وأمهات المؤمنين أولى بالدخول فيه من كل محصنة.\" SRC: B3,B4,K3,K5,K6"
+ },
+ "23.vocab4.-57ed6ea82b7c86ec": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "23.vocab6.-8ed64cc9c127544": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "24.theme.1d0e10ed756979ad": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "24.note.5d65ac89fc5cca0c": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "24.reflection.0c6793ba9fd7bf0c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "24.vocab1.-56c3c4ce076a4780": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "AR pulls in the neighbouring clause ('بما كانوا يعملون') by adding 'بالعمل', going beyond the printed word 'تشهد' and differing from EN. EN: \"they testify, speak out\" AR: \"تشهد: تتكلم وتنطق\""
+ },
+ "25.theme.-773fd3135430cdad": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "25.note.21e7a5266acd0237": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "25.vocab1.-6bc016d3a9da7570": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "25.vocab3.-5a6454fe0a64dcde": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "25.vocab10.6e078edaf4684615": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "26.theme.-26747a67732a0e5f": {
+  "verdict": "partly",
+  "id": "K4",
+  "why": "EN says 'while others include women and men', whereas K4 and AR ('جعله في النساء والرجال') apply the verse specifically to women and men; also 'in Paradise' ('في الجنة') comes from uncited N1 while M1 says 'وهو الجنة'. EN: \"Corrupt speech, deeds or people fit the corrupt, and good ones fit the good; some explain this of words, while others apply it to women and men. Those good people are cleared of what evil people say, and have forgiveness from Allah and noble provision in Paradise.\" AR: \"كل خبيث من القول أو العمل أو الناس يناسب الخبيثين، وكل طيب يناسب الطيبين؛ فمن المفسرين من قصر ذلك على الأقوال، ومنهم من جعله في النساء والرجال. وأولئك الطيبون مبرؤون مما يقوله الخبيثون، ولهم مغفرة من الله ورزق كريم في الجنة.\" SRC: M1,N1,B2,K2,K4"
+ },
+ "26.note.-20b6d0e584856a22": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "26.vocab0.-60a72d55ba4c9b17": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "26.vocab4.-4422e6fa949ec647": {
+  "verdict": "supported",
+  "id": "T7"
+ },
+ "26.vocab9.-5314db2a9259733f": {
+  "verdict": "partly",
+  "id": "K3",
+  "why": "AR pulls in the neighbouring words ('مما يقولون') with 'عما قيل فيهم', going beyond the printed word 'مبرؤون' and differing from EN. EN: \"declared innocent, cleared\" AR: \"مبرؤون: منزهون ثابتة براءتهم\""
+ },
+ "27.theme.-74933310990b68ea": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "27.note.3cece48397e80c90": {
+  "verdict": "supported",
+  "id": "B8"
+ },
+ "27.action.6bd54968b1889973": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "27.vocab9.314fa99f2d9eba3f": {
+  "verdict": "partly",
+  "id": "K2",
+  "why": "Gives only one explanation ('seek permission before entering') as settled without 'here' or the basic sense, though B1-B4 report several explanations including seeking familiarity and checking whether anyone is inside. EN: \"you seek familiarity; here, seek permission before entering, or check who is inside\" AR: \"تستأنسوا: تطلبوا الأنس، والمراد هنا تستأذنوا قبل الدخول، وقيل تنظروا هل في البيت إنسان\" SRC: M1,K2,B2"
+ },
+ "27.vocab12.4c6e0da9846fe0b1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "28.theme.0bdb935384bc375d": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "28.note.-58c8720471ceec7a": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "28.reflection.319ab948a38109e4": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "28.vocab16.4cab944582ac2e1f": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "29.theme.-38963e16d08adf5d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "29.note.28665f80a49d0773": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "29.vocab2.3f83194b188e99c1": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "29.vocab9.6ad739aa683733b3": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "29.vocab14.-57e2d6af4f666d8a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "29.vocab16.-7962fc7db462c5c5": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "30.theme.-5b2a858f1709e941": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "30.note.-1057b80d561c17e5": {
+  "verdict": "partly",
+  "id": "B3",
+  "why": "Presents one reported view in B3 ('وقيل') as settled without attributing it or noting the other view in B2 ('من' as an added particle, 'صلة'); EN also omits 'protective measures' ('أسباب تحفظه', S4/AR) while AR omits naming 'gaze and modesty'. EN: \"Al-Baghawi mentions an explanation that 'some of their gaze' means turning away only from what is unlawful, not lawful sights, while another view takes 'some of' as an added particle. Al-Sa'di says calling it 'guarding' shows gaze and modesty require watchfulness, effort and protective measures, like anything kept safe.\" AR: \"ينقل البغوي قولا إن لفظ «من أبصارهم» يدل على أن الأمر بالكف خاص بما لا يحل النظر إليه لا بما يحل، وقيل إن «من» صلة. ويوضح السعدي أن تسميته حفظا تدل على أن حفظ البصر والفرج يحتاج إلى مراقبة واجتهاد وأسباب تحفظه ككل شيء محفوظ.\" SRC: B2,B3,S3,S4"
+ },
+ "30.reflection.121a869afd90bb4c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "30.vocab2.02f31b333a230b81": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "30.vocab8.-437bfa67debbbf3c": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "30.vocab12.058d1e9c6ae0a8b7": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "31.theme.787baa9257229786": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "31.note.21fb9780607b6a2b": {
+  "verdict": "supported",
+  "id": "B5"
+ },
+ "31.vocab15.-698ce0447a833e69": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "31.vocab17.1c3acffb4b5f0cc1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "31.vocab22.-91b3bbf191af07f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "31.vocab51.789fa0838c9db1e9": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "32.theme.-5b1353dbd6f3e98f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "32.note.35f9c50b9c472d08": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "32.vocab0.479e1177a86d2db2": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "32.vocab1.-2395323d7d9a0e4c": {
+  "verdict": "supported",
+  "id": "K6"
+ },
+ "32.vocab15.-70f8fa347d305830": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "33.theme.-5f1a635d2334ce77": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "33.note.-262797b507ddf275": {
+  "verdict": "partly",
+  "id": "M2",
+  "why": "Omits T2's condition that the scholarly dispute over freedom contracts applies to a servant known to have good in him ('الذي قد علم فيه خيرا'), and AR turns M2's example ('كما فعل') into an occasion of revelation ('نزل فيما فعله'), differing from M2 and EN. EN: \"Al-Tabari notes scholars differ on whether granting a freedom contract to a servant known to have good in him is obligatory or recommended. Al-Baghawi reports that verse came down when Huwaytib ibn Abd al-Uzza refused his servant one. Al-Mukhtasar mentions Abdullah ibn Ubayy's forcing of his two female servants.\" AR: \"يذكر الطبري اختلاف العلماء في مكاتبة العبد الذي علم فيه خير: هل هي واجبة أم مستحبة؟ ويروي البغوي أن آيتها نزلت حين طلب غلام لحويطب بن عبد العزى المكاتبة فأبى عليه. ويذكر المختصر في النهي عن الإكراه على الزنى ما فعله عبد الله بن أبي بأمتيه.\""
+ },
+ "33.vocab0.7a30613350d375a8": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "33.vocab12.1ab76ca5840ae95d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "33.vocab31.-2c55eb4167e3a7c9": {
+  "verdict": "partly",
+  "id": "M2",
+  "why": "Cited T1 in Ayah 33 does not mention 'البغاء' or 'الزنى' (al-Tabari's gloss appears under Ayah 34's T1); also EN adds 'prostitution' while AR and M2/N3 gloss the word simply as 'الزنى'. EN: \"fornication\" AR: \"البغاء: الزنى\" SRC: M2,N3"
+ },
+ "33.vocab34.-4025dd358e921afd": {
+  "verdict": "partly",
+  "id": "N3",
+  "why": "Cited T2 in Ayah 33 discusses freedom contracts and does not mention 'تحصنا' or chastity (al-Tabari's gloss appears under Ayah 34's T2); 'staying away from indecency' ('التعفف والبعد عن الفاحشة') is in uncited M2, not T2 or N3. EN: \"chastity, staying away from indecency\" AR: \"تحصنا: تعففا وبعدا عن الفاحشة\" SRC: M2,N3"
+ },
+ "34.theme.4b26bc85887e0b57": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "34.note.-9726bfe92d79f2b": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "34.reflection.-2c3cefd97b1a6c42": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "34.vocab4.-10c4bcea12076614": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "34.vocab5.6f3ad08a22178ff9": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "Pulls in the neighbouring phrase ('من الذين خلوا من قبلكم') with 'from past accounts' / 'من أخبار السابقين', and AR omits the basic meaning 'example' ('مثالا') found in EN and N1/S2. EN: \"and an example, a lesson\" AR: \"ومثلا: ومثالا وعبرة\""
+ },
+ "34.vocab8.7fe3b4aadb887e4d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "21.note.68bf1996114a475a": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "21.vocab5.-1c7ef330b861c461": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "Omits the basic meaning of the printed word ('footsteps') before giving the contextual sense ('here, paths and whispers'). EN: \"footsteps; here, paths and whispers\" AR: \"خطوات: خطوات السير، والمراد هنا طرق ووساوس\""
+ },
+ "22.theme.-39846e51c8919f80": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "23.theme.752b2a2a3a4e9e7a": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "23.note.-2ebc13fbfd8af58": {
+  "verdict": "supported",
+  "id": "K5"
+ },
+ "24.vocab1.-71814a66596cbd44": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "26.theme.-2687736fb4dbd9a2": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "26.vocab9.65630a94f9984d3f": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "27.vocab9.-52c9456c54259107": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "30.note.-1d645ccc342dd012": {
+  "verdict": "supported",
+  "id": "S4"
+ },
+ "31.theme.-31496242c739a379": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "33.note.-5208548d52a096d5": {
+  "verdict": "partly",
+  "id": "M2",
+  "why": "The English omits what Abdullah ibn Ubayy forced his two female servants into ('fornication'), leaving the final sentence incomplete and mismatched with the Arabic ('في النهي عن الإكراه على الزنى'). EN: \"Al-Tabari notes scholars differ on whether granting a freedom contract to a servant known to have good in him is obligatory or recommended. Al-Baghawi reports this came down when Huwaytib ibn Abd al-Uzza refused his servant one. On forbidding coercion into fornication, al-Mukhtasar mentions Abdullah ibn Ubayy forcing his two female servants.\" AR: \"يذكر الطبري اختلاف العلماء في مكاتبة العبد الذي يعلم سيده فيه خيرا: هل هي واجبة أم مستحبة؟ ويروي البغوي أن ذلك نزل حين طلب غلام لحويطب بن عبد العزى المكاتبة فأبى عليه. ويذكر المختصر في النهي عن الإكراه على الزنى ما فعله عبد الله بن أبي بأمتيه.\""
+ },
+ "33.vocab31.-53506aaca2fa10d7": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "33.vocab34.-ed484e3df76350a": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "34.vocab5.-220604de6f20fc1b": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "21.vocab5.05bfc8267c66acfd": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "33.note.-695ab5b51ba93baa": {
+  "verdict": "supported",
+  "id": "T2"
+ }
+}

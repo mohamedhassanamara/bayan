@@ -1,0 +1,399 @@
+{
+ "35.theme.-5969602d2fd1c88f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "35.note.270f6e1009f38175": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "35.prayer.-4d64fbfa2ce16df8": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "35.vocab6.5c4dd5afc283d02e": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "35.vocab15.-559e6187258cafdd": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "35.vocab42.-6ef059f3ebe61c2d": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "36.theme.6fe80971d7d2f112": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "36.note.-6f11f85fd493a2b": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "36.action.32e4a835b888b0fc": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "36.vocab2.3b3d16e96d7959c1": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "36.vocab5.4b669a87dd205325": {
+  "verdict": "partly",
+  "id": "K4",
+  "why": "The sense of تُرْفَعَ is disputed in the passages (built, honoured, purified, kept from idle talk): EN properly gives the basic meaning and marks 'here', while AR omits 'here' (المراد هنا), renders 'built' as يعلو بناؤها, and folds purity into the unmarked gloss. EN: \"they are raised; here built, honoured and kept pure\" AR: \"ترفع: تعلو، والمراد هنا أن تبنى ويعظم قدرها وتطهر\""
+ },
+ "36.vocab12.0289795f8875d53b": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "36.vocab13.019d718fb42d025f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "37.theme.0fd1d5649de08a25": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "Two problems: (1) 'Those who glorify Allah in the mosques' (المسبحون في المساجد) is not in cited M1 or N1 (it is in S1); (2) EN says 'neither trade nor selling' (from N1) while AR says 'لا يشغلهم بيع ولا شراء' (neither selling nor buying, from M1), creating a meaning mismatch between the two languages. EN: \"Those who glorify Allah in the mosques are men whom neither trade nor selling distracts from remembering Allah, performing prayer completely and giving zakat to its recipients. They fear the Day of Resurrection, when hearts shift between hope and fear and eyes look for their destination.\" AR: \"المسبحون في المساجد رجال لا تشغلهم تجارة ولا بيع عن ذكر الله، وأداء الصلاة على أكمل وجه، وإعطاء الزكاة لمستحقيها. وهم يخافون يوم القيامة، حين تتقلب القلوب بين الرجاء والخوف وتنظر الأبصار إلى أي مصير تصير.\" SRC: M1,N1,S1"
+ },
+ "37.note.-7666d8f7eaacf1b4": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "37.reflection.4c0a3ab62755852e": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "37.vocab2.776746a5c9982bce": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "37.vocab11.-520d0d47a7c1cb3": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "37.vocab15.-5d8eb5627159fb87": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "In the verse, تَتَقَلَّبُ governs both hearts (between hope and fear) and eyes (looking around for their destination), as M1 and N1 state; restricting the gloss to 'between fear and hope' narrows the verb to the hearts alone and in AR merges the basic sense into that narrowed gloss. EN: \"they turn about; here hearts shift between hope and fear, eyes look around\" AR: \"تتقلب: تتحول وتدور؛ هنا القلوب بين الرجاء والخوف والأبصار تنظر إلى أي مصير تكون\""
+ },
+ "38.theme.-3c63e273dd485fd1": {
+  "verdict": "partly",
+  "id": "K2",
+  "why": "EN 'overlooking their shortcomings' softens AR 'ويتجاوز عن مساوئهم' (and K2's 'سيئاتهم', bad deeds/sins), creating a strength mismatch between the languages; also AR adds 'الصالحة' which is in S1 rather than the cited passages or EN. EN: \"They act in this way so that Allah will reward them for the best of their deeds, overlooking their bad deeds, and multiply His reward out of His grace. Allah provides for whom He wills without measure, giving far beyond what their deeds would earn.\" AR: \"فعلوا ذلك ليثيبهم الله على أحسن أعمالهم ويتجاوز عن سيئاتهم، ويضاعف لهم الأجر من فضله. فالله سبحانه يعطي من يشاء بغير عد ولا كيل، فيمنحهم من الأجر ما لا يبلغه عملهم.\""
+ },
+ "38.note.2ed53bbcbb28760d": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "38.prayer.-334ce37782fbb0d": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "38.vocab0.-b0109f9474cb7e3": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "38.vocab13.33b9769db5e56d31": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "39.theme.-47c224ea34b78740": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "39.note.1cb941ea4251d443": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "39.vocab3.-802528d789b1fc3": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "39.vocab4.272983aa9414bcb7": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "39.vocab6.-5d53453cf1ee3c39": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "40.theme.-61dbd813ee7006bc": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "EN 'can scarcely see it' is weaker than AR 'لم يقارب رؤيتها' (does not even come close to seeing it, from N1) and conflicts with vocab21 ('he comes close to'); also AR adds 'يهتدي به' which EN omits. EN: \"Or disbelievers' deeds are like layered darkness in a deep sea, under waves upon waves and thick clouds, so dark one holding out a hand does not come close to seeing it. Whoever Allah does not grant light from His Book has no guide or light.\" AR: \"أو تكون أعمال الكافرين كظلمات متراكمة في بحر عميق يعلوه موج وفوقه موج آخر وسحاب كثيف، فإذا أخرج الإنسان يده لم يقارب رؤيتها من شدة الظلمة. ومن لا يمنحه الله نورا من كتابه فليس له هاد ولا نور.\""
+ },
+ "40.note.-15088ddcf23154ee": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "40.vocab4.-cbe05d907aac4e5": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "40.vocab5.-2330dee4ee0b9573": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "40.vocab21.1b67c5519ca31274": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "41.theme.-72500c9f47b28fd2": {
+  "verdict": "supported",
+  "id": "B4"
+ },
+ "41.note.-23265c5857c677c6": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "41.reflection.2e16376160f8a44b": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "41.vocab11.-301f31affddb79bc": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "42.theme.-4590dc7a7696afe1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "42.note.4d261ac6c18f9280": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "42.vocab1.38a8be69ee3c1639": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "42.vocab6.140e2a1036066736": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "43.theme.-76fb9eb3b7a361f4": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "43.note.-2e4bd3db1aa6251": {
+  "verdict": "supported",
+  "id": "K5"
+ },
+ "43.action.65ad46b22f36d2c3": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "43.vocab4.-12faeb1f90ef4c73": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "43.vocab11.-57ce58cad1a1396d": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "43.vocab13.-3373c04e7db2d4f7": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "43.vocab34.-6a9759cebf4746cc": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "44.theme.5363e0b3b7d7dccc": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "44.note.-e55144ca56b5c59": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "44.reflection.-5be3a13e50dcd760": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "44.vocab0.-7f06208fbdac27ea": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "44.vocab7.-49ad66d74a6034f0": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "44.vocab9.53af635adc98b818": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "45.theme.-52f5dd4107a9465f": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "45.note.-631945809991a59a": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "45.vocab3.-1d8093c18ebbfc46": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "45.vocab30.-5a9d83922e7a5ff0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "46.theme.6c43df332aae0b81": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "46.note.561497887df0fee4": {
+  "verdict": "supported",
+  "id": "S4"
+ },
+ "46.prayer.-1f65291a432f990": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "46.vocab3.7f53bd135e2b2cdb": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "46.vocab9.4d017667784f2c59": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "47.theme.-50714c0d8057acc7": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "47.note.2063e86e9490707f": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "47.vocab6.-4013bbafaba3552": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "47.vocab7.3f3c6f8ae3745e7f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "48.theme.-2b36b0c46357ddf5": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "EN specifies 'these hypocrites' while AR only says 'دعوتهم' without identifying the hypocrites, leaving the group unnamed on a standalone Arabic card; AR also specifies 'حكم الله ورسوله' and 'الذي لا شك فيه' while EN omits both. EN: \"When these hypocrites are called in their disputes to Allah's Book and His Messenger so he may judge between them, a group of them immediately turns away and refuses to accept the judgment of Allah and His Messenger, though it is the undoubted truth.\" AR: \"وعند دعوة هؤلاء المنافقين في خصوماتهم إلى كتاب الله وإلى رسوله ليقضي بينهم، إذا بطائفة منهم تعرض ولا تقبل حكم الله ورسوله، مع أنه الحق الذي لا شك فيه.\""
+ },
+ "48.note.-1b7d4bf91d8a3862": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "48.vocab10.69a75911e69a414f": {
+  "verdict": "partly",
+  "id": "T2",
+  "why": "EN gives the basic sense ('turning away, refusing to accept') without 'the truth and judgment', while AR omits the basic sense and adds 'الحق والحكم', causing EN and AR to differ and AR to skip the basic meaning. EN: \"turning away; here refusing to accept the truth and judgment\" AR: \"معرضون: منصرفون؛ والمراد هنا رافضون لقبول الحق والحكم\""
+ },
+ "49.theme.-2a051d3e5eff47fb": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "49.note.-304449da66e2b247": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "49.reflection.12ee252fde091480": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "49.vocab6.3e2f82eb00a9bce9": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "50.theme.-75b034958d70b561": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "50.note.-53d4860bfc62ecd4": {
+  "verdict": "partly",
+  "id": "T5",
+  "why": "The final clause ('though the judgment is delivered by the Messenger' / مع أن المراد حكم الرسول بينهم) is not in cited T3, T4, or T5, which only mention fairness/unfairness (أن يحيف رسول الله عليهم); al-Tabari's statement that the Messenger alone delivers the judgment (فأفرد الرسول بالحكم) is in T7 and T8, which are not cited. EN: \"Al-Sa'di explains heart sickness as an ailment that ruins the heart's health so it turns from what benefits it toward what harms it, while Allah's and His Messenger's judgment is complete justice. Al-Tabari adds that Allah is mentioned before His Messenger out of reverence, though the Messenger delivers the judgment.\" AR: \"يوضح السعدي أن مرض القلب علة تخرجه عن صحته فيعرض عما ينفعه ويقبل على ما يضره، أما حكم الله ورسوله ففي غاية العدالة. ويضيف الطبري أن الآية بدأت بذكر الله تعظيما له مع أن الرسول هو الذي يحكم بينهم.\" SRC: S1,S3,T3,T4,T5,T7,T8"
+ },
+ "50.vocab4.44432a0c17baf173": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "50.vocab8.5a019f4ece4c12d0": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "51.theme.11bd020691e8cc73": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "51.note.7b350e5931b29eb9": {
+  "verdict": "partly",
+  "id": "T1",
+  "why": "Al-Tabari's point about instruction/etiquette (وتأديب منه آخرين غيرهم) is in T2, which is not cited; T1 alone stops at rebuke (تأنيب). EN: \"Al-Baghawi and al-Tabari point out that the past-tense phrasing is not merely a report of a past event, but an instruction on the etiquette and attitude believers ought to have. Al-Sa'di adds that this obedience applies whether the judgment matches their wishes or goes against them.\" AR: \"ينبه البغوي والطبري إلى أن صيغة الماضي هنا ليست مجرد خبر عن أمر مضى، بل هي تعليم وتأديب لما ينبغي أن يكون عليه المؤمنون. ويضيف السعدي أن هذه الطاعة تكون سواء وافق الحكم أهواءهم أم خالفها.\" SRC: B1,S2,T1,T2"
+ },
+ "51.action.-796c33f1e4b47916": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "51.vocab17.-2a067081a19e7255": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "52.theme.7eedbf3480e4a995": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "52.note.189d8ecf70017f4b": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "52.vocab4.-29be3b4cdca59cc8": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "52.vocab9.01a05f1d5908b099": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "36.vocab5.-1c738847a388ff34": {
+  "verdict": "supported",
+  "id": "K4"
+ },
+ "37.theme.0e69242827e73735": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "37.vocab15.-366e111c383c41c6": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "38.theme.7928182203b73492": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "40.theme.-64a4788c60f4eaab": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "43.action.-284f35892401d57a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "48.theme.-1329b8390a5de467": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "48.vocab10.-156935bd527a1509": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "50.note.6d6e62d8397533e0": {
+  "verdict": "supported",
+  "id": "T5"
+ },
+ "51.note.7c7b17824f1091e9": {
+  "verdict": "supported",
+  "id": "B1"
+ }
+}

@@ -1,0 +1,809 @@
+{
+ "35": {
+  "theme": {
+   "en": "Allah is the Light of the heavens and earth and Guide of those in them. His light in a believer's heart is like a lamp in pearl-bright glass inside a niche, lit by pure olive oil nearly glowing without fire. He guides whom He wills to His light.",
+   "ar": "الله تعالى نور السماوات كلها والأرض وهادي من فيهما. وشبه نوره في قلب المؤمن بمصباح داخل زجاجة تضيء كالدر في كوة غير نافذة، يوقد بزيت زيتون صاف يكاد يشع بلا نار. والله يهدي إلى نوره من أراد.",
+   "src": [
+    "M1",
+    "M2",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "Early scholars explained Allah being Light of the heavens and earth in several ways: Ibn Abbas said Guide of their inhabitants, al-Dahhak said Illuminator, and Mujahid said Manager of their affairs. Al-Muyassar explains the olive tree as neither strictly eastern nor western, standing where sun reaches it morning and evening.",
+   "ar": "فسر السلف كون الله نورا للسماوات والأرض بعدة معان: فقال ابن عباس هادي أهلهما، وقال الضحاك منورهما، وقال مجاهد مدبر الأمور فيهما. ويوضح الميسر أن شجرة الزيتون متوسطة لا شرقية فقط ولا غربية فقط، فتصيبها الشمس أول النهار وآخره.",
+   "src": [
+    "B1",
+    "B2",
+    "B3",
+    "N2"
+   ]
+  },
+  "prayer": {
+   "en": "Ask Allah to fill your heart with the light of guidance and the Quran.",
+   "ar": "اسأل الله أن يملأ قلبك بنور الهداية والقرآن.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 6,
+    "en": "like a closed niche in a wall",
+    "ar": "كمشكاة: ككوة غير نافذة في الحائط",
+    "src": [
+     "M1",
+     "N2"
+    ]
+   },
+   {
+    "w": 15,
+    "en": "shining like a pearl",
+    "ar": "دري: مضيء كالدر",
+    "src": [
+     "M1",
+     "S5"
+    ]
+   },
+   {
+    "w": 42,
+    "en": "the parables, likenesses",
+    "ar": "الأمثال: التشبيهات والأشباه",
+    "src": [
+     "M2",
+     "N4"
+    ]
+   }
+  ]
+ },
+ "36": {
+  "theme": {
+   "en": "This light is found in mosques, which Allah has commanded to be built, elevated in status and kept pure, and in which His name is remembered through prayer, Quran recitation and glorification. Worshippers glorify and pray to Him there in the morning and the evening.",
+   "ar": "هذا النور في المساجد التي أمر الله ببنائها ورفع شأنها وتطهيرها، وذكر اسمه فيها بالصلاة وتلاوة القرآن والتسبيح. وفيها يصلي العباد ويسبحون لله في الصباح والمساء.",
+   "src": [
+    "M1",
+    "N1",
+    "K4"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di notes that caring for mosques has two parts: building and maintaining them, and filling them with prayer, Quran, remembrance and learning, which is the nobler part. Ibn Abbas explained \"to be raised\" as also forbidding idle talk inside them.",
+   "ar": "يوضح السعدي أن عمارة المساجد قسمان: عمارة بنيان وصيانة، وعمارة بالصلاة والقرآن والذكر وتعلم العلم، وهو أشرف القسمين. وفسر ابن عباس رفعها أيضا بأن الله نهى عن اللغو فيها.",
+   "src": [
+    "S3",
+    "K3"
+   ]
+  },
+  "action": {
+   "en": "On your next visit to a mosque, leave the space tidy and spend a quiet moment in remembrance of Allah.",
+   "ar": "في زيارتك القادمة للمسجد، اترك المكان مرتبا واقض لحظة هادئة في ذكر الله.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "He commanded, directed",
+    "ar": "أذن: أمر ووصى",
+    "src": [
+     "M1",
+     "S2"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "they are raised; here built, honoured and kept pure",
+    "ar": "ترفع: تعلو، والمراد هنا بناؤها وتعظيم قدرها وتطهيرها",
+    "src": [
+     "M1",
+     "K4"
+    ]
+   },
+   {
+    "w": 12,
+    "en": "in the mornings, the start of the day",
+    "ar": "بالغدو: في الصباح وأول النهار",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 13,
+    "en": "and the evenings, the end of the day",
+    "ar": "والآصال: والمساء وآخر النهار",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "37": {
+  "theme": {
+   "en": "Those who glorify Allah in the mosques are men whom neither trade nor selling distracts from remembering Allah, performing prayer completely and giving zakat to its recipients. They fear the Day of Resurrection, when hearts shift between hope and fear and eyes look for their destination.",
+   "ar": "المسبحون في المساجد رجال لا تشغلهم التجارة ولا البيع عن ذكر ربهم، وأداء الصلاة على أكمل وجه، وإعطاء الزكاة لمستحقيها. وهم يخافون يوم القيامة، حين تتقلب القلوب بين الرجاء والخوف وتنظر الأبصار إلى أي مصير تصير.",
+   "src": [
+    "M1",
+    "N1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di notes that trading, buying and selling are completely permissible; what is praised is never placing them ahead of obeying Allah. Ibn Kathir relates that Ibn Umar saw market traders close their shops and enter the mosque when prayer was called, and said this verse came down about people like them.",
+   "ar": "يوضح السعدي أن التجارة والبيع والشراء لا حرج فيها، وإنما الممدوح ألا يقدموها على طاعة الله. ويروي ابن كثير أن ابن عمر كان في السوق فأقيمت الصلاة فأغلق أهل السوق حوانيتهم ودخلوا المسجد، فقال إن هذه الآية نزلت فيهم.",
+   "src": [
+    "S3",
+    "K4"
+   ]
+  },
+  "reflection": {
+   "en": "During a busy workday, how do you protect your time for prayer and remembrance?",
+   "ar": "في يوم عمل مزدحم، كيف تحفظ وقتك للصلاة وذكر الله؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "it distracts them, occupies them",
+    "ar": "تلهيهم: تشغلهم",
+    "src": [
+     "N1",
+     "B1"
+    ]
+   },
+   {
+    "w": 11,
+    "en": "and giving",
+    "ar": "وإيتاء: وإعطاء",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 15,
+    "en": "they turn about; here hearts shift between hope and fear, eyes look around",
+    "ar": "تتقلب: تتحول وتدور؛ هنا القلوب بين الرجاء والخوف والأبصار تنظر إلى أي مصير تكون",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "38": {
+  "theme": {
+   "en": "They act in this way so that Allah will reward them for the best of their deeds, overlooking their bad deeds, and multiply His reward out of His grace. Allah provides for whom He wills without measure, giving far beyond what their deeds would earn.",
+   "ar": "فعلوا ذلك ليثيبهم الله على أحسن أعمالهم ويتجاوز عن سيئاتهم، ويضاعف لهم الأجر من فضله. فالله سبحانه يعطي من يشاء بغير عد ولا كيل، فيمنحهم من الأجر ما لا يبلغه عملهم.",
+   "src": [
+    "M1",
+    "N1",
+    "N2",
+    "K2"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains that \"the best of what they did\" means their righteous deeds, since people also do merely permissible acts while reward is for good deeds, and that providing \"without measure\" means giving a reward beyond what one's actions or even one's hopes could reach.",
+   "ar": "يوضح السعدي أن المراد بأحسن أعمالهم هو أعمالهم الصالحة، لأنهم يعملون المباحات وغيرها والثواب إنما هو على العمل الحسن، وأن الرزق بلا حساب يعني عطاء من الأجر لا يبلغه عمل العبد ولا حتى أمنيته.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "prayer": {
+   "en": "Ask Allah to accept the best of your deeds and grant you from His boundless grace.",
+   "ar": "اسأل الله أن يتقبل أحسن أعمالك وأن يزيدك من فضله الواسع.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "so that He may reward them",
+    "ar": "ليجزيهم: ليثيبهم",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 13,
+    "en": "counting, measuring",
+    "ar": "حساب: عد وكيل",
+    "src": [
+     "N2",
+     "S2"
+    ]
+   }
+  ]
+ },
+ "39": {
+  "theme": {
+   "en": "Disbelievers' deeds bring no reward, like a mirage on a flat plain that a thirsty person mistakes for water until, reaching it, they find nothing. On Resurrection Day the disbeliever finds no reward, only their Lord settling their account in full; Allah is swift in reckoning.",
+   "ar": "أعمال الكافرين بالله لا ثواب لها، فهي كالسراب على أرض مستوية يظنه العطشان ماء، حتى إذا وصل إليه لم يجد شيئا. وكذلك الكافر يوم القيامة لا يجد لأعماله ثوابا، بل يجد ربه أمامه فيوفيه حساب عمله كاملا، وهو سبحانه سريع في محاسبة العباد.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir notes this first parable portrays those who call to disbelief thinking their deeds and beliefs amount to something, while in reality they amount to nothing. Al-Sa'di adds that the disbeliever reaches the Day of Recompense needing those deeds as desperately as the thirsty needs water, only to find them lost.",
+   "ar": "يوضح ابن كثير أن هذا المثل الأول للكفار الدعاة إلى كفرهم الذين يحسبون أنهم على شيء من الأعمال والاعتقادات، وليسوا في الحقيقة على شيء. ويضيف السعدي أن الكافر يقدم يوم الجزاء مضطرا إلى أعماله كاضطرار الظمآن للماء، فيجدها ضائعة.",
+   "src": [
+    "S2",
+    "S3",
+    "K3"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "like a mirage shimmering like water in midday heat",
+    "ar": "كسراب: كشعاع يشاهد كالماء في شدة الحر نصف النهار",
+    "src": [
+     "N1",
+     "B1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "on a wide, flat plain",
+    "ar": "بقيعة: بأرض مستوية منبسطة واسعة",
+    "src": [
+     "M1",
+     "B2"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "the intensely thirsty person",
+    "ar": "الظمآن: شديد العطش",
+    "src": [
+     "M1",
+     "S2"
+    ]
+   }
+  ]
+ },
+ "40": {
+  "theme": {
+   "en": "Or disbelievers' deeds are like layered darkness in a deep sea, under waves upon waves and thick clouds, so dark one holding out a hand does not come close to seeing it. Whoever Allah does not grant light from His Book has no guide or light.",
+   "ar": "أو تكون أعمال الكافرين كظلمات متراكمة في بحر عميق يعلوه موج وفوقه موج آخر وسحاب كثيف، فإذا أخرج الإنسان يده لم يقارب رؤيتها من شدة الظلمة. ومن لا يمنحه الله نورا من كتابه فليس له هاد ولا نور.",
+   "src": [
+    "M1",
+    "N1",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir explains this second parable as the state of the ignorant disbeliever who blindly follows others without knowing where he is going. Al-Baghawi mentions an explanation that maps each layer: the deep sea is his heart, the waves are ignorance, doubt and confusion, and the clouds are the seal upon it.",
+   "ar": "يوضح ابن كثير أن هذا المثل الثاني لحال الكافر الجاهل المقلد الذي يتبع غيره ولا يدري إلى أين يذهب. ويذكر البغوي تفسيرا لكل طبقة: فالبحر العميق قلبه، والموج ما يغشاه من الجهل والشك والحيرة، والسحاب الختم والطبع على قلبه.",
+   "src": [
+    "K2",
+    "B2",
+    "B3"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "deep, vast with abundant water",
+    "ar": "لجي: عميق كثير الماء",
+    "src": [
+     "B1",
+     "T2"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "it rises over it, covers it",
+    "ar": "يغشاه: يعلوه",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 21,
+    "en": "he comes close to",
+    "ar": "يكد: يقارب",
+    "src": [
+     "N1",
+     "K2"
+    ]
+   }
+  ]
+ },
+ "41": {
+  "theme": {
+   "en": "Everyone in the heavens and earth glorifies Allah, as do birds with wings outspread in flight. Interpreters explain the next clause either as Allah knowing each creature's prayer and glorification, or each creature knowing its own by His guidance. Allah knows all they do.",
+   "ar": "يسبح لله جميع من يسكن السماوات والأرض، وتسبحه الطيور باسطات أجنحتها في الهواء. ويفسر العلماء الجملة التالية بمعنيين: أن الله علم صلاة كل مخلوق وتسبيحه، أو أن كل مخلوق عرف كيف يصلي ويسبح بإرشاد الله له. والله عليم بكل ما يفعلون.",
+   "src": [
+    "M1",
+    "N2",
+    "B1",
+    "B4",
+    "B5"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir notes that this glorification includes angels, humans, jinn, animals and even inanimate things. Al-Baghawi mentions a view that birds were named separately because they fly between sky and earth, and quotes Mujahid explaining prayer as belonging to humans and glorification to the rest of creation.",
+   "ar": "يذكر ابن كثير أن هذا التسبيح يشمل الملائكة والإنس والجن والحيوان حتى الجماد. ويذكر البغوي قولا إن الآية خصت الطير بالذكر لأنه يكون بين السماء والأرض، وينقل عن مجاهد أن الصلاة لبني آدم والتسبيح لسائر الخلق.",
+   "src": [
+    "B2",
+    "K2"
+   ]
+  },
+  "reflection": {
+   "en": "Next time you see birds in flight, how might remembering their glorification of Allah change that moment?",
+   "ar": "حين ترى الطيور محلقة في المرة القادمة، كيف يغير تذكر تسبيحها لله تلك اللحظة؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 11,
+    "en": "spreading their wings in flight",
+    "ar": "صافات: باسطات أجنحتهن في الهواء",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "42": {
+  "theme": {
+   "en": "To Allah alone belongs the sovereignty and authority over the heavens and the earth, and to Him alone is the return on the Day of Resurrection for reckoning and recompense.",
+   "ar": "لله وحده السلطان والتصرف في السماوات والأرض، وإليه وحده يرجع الخلق يوم القيامة للحساب والجزاء.",
+   "src": [
+    "M1",
+    "N1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di links this to the previous verse: after showing all creatures need Allah in worship, this verse shows they need Him in sovereignty, provision and governance. Al-Tabari adds that because the treasuries of heaven and earth are in His hand and all return to Him, people should fear Him and strive in good deeds.",
+   "ar": "يربط السعدي هذه الآية بما قبلها: فبعد بيان افتقار الخلق إلى الله في العبادة، تبين افتقارهم إليه في السلطان والرزق والتدبير. ويضيف الطبري أن خزائن السماوات والأرض بيده وإليه المعاد، فعلى الناس أن يرهبوه ويجتهدوا في طاعته وصالح الأعمال.",
+   "src": [
+    "S1",
+    "T2",
+    "T3"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "sovereignty, dominion",
+    "ar": "ملك: سلطان وتصرف",
+    "src": [
+     "N1",
+     "T2",
+     "S1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "the return, final destination",
+    "ar": "المصير: المرجع والمآل",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "43": {
+  "theme": {
+   "en": "Allah drives clouds, joins them together and piles them into layers, so rain emerges from them. He sends down hail, striking whom He wills and averting it from whom He wills, while the intense flash of its lightning nearly takes away sight.",
+   "ar": "يسوق الله السحاب ثم يجمع أجزاءه بعد تفرقها ويجعله متراكما، فيخرج المطر من بينه. وينزل البرد فيصيب به من أراد ويصرفه عمن أراد، ويكاد ضوء برقه الشديد يذهب بأبصار الناظرين.",
+   "src": [
+    "M1",
+    "N1",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di notes rain emerges in separate drops so it brings benefit without harm, reviving the earth. On the verse's mention of mountains and hail, Ibn Kathir notes two explanations: either \"mountains\" refers figuratively to towering clouds, or there are mountains of hail in the sky from which Allah sends it down.",
+   "ar": "ينبه السعدي إلى أن المطر يخرج نقطا متفرقة ليحصل النفع دون ضرر وتنبت الأرض. وفي ذكر الجبال والبرد يذكر ابن كثير قولين: إما أن الجبال كناية عن السحاب، وإما أن في السماء جبال برد ينزل الله منها البرد.",
+   "src": [
+    "S1",
+    "K5",
+    "K6"
+   ]
+  },
+  "action": {
+   "en": "When rain falls, pause for a moment to reflect on Allah's power in gathering the clouds and sending it down.",
+   "ar": "عند نزول المطر، توقف لحظة لتتأمل قدرة الله في جمع السحاب وإنزال المطر.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "He drives",
+    "ar": "يزجي: يسوق",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 11,
+    "en": "piled up in layers",
+    "ar": "ركاما: متراكما بعضه فوق بعض",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 13,
+    "en": "the rain",
+    "ar": "الودق: المطر",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 34,
+    "en": "light, gleam",
+    "ar": "سنا: ضوء",
+    "src": [
+     "M1",
+     "N2"
+    ]
+   }
+  ]
+ },
+ "44": {
+  "theme": {
+   "en": "Allah alternates the night and the day, bringing one after the other and varying their length. In that alternation is a clear lesson and proof of Allah's power and oneness for people of insight.",
+   "ar": "يعاقب الله بين الليل والنهار، بمجيء أحدهما بعد الآخر واختلافهما طولا وقصرا. وفي هذا التعاقب دلالة وعظة لأصحاب البصائر على قدرة الله ووحدانيته.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di contrasts two ways of looking at creation: a person of insight looks with reflection to see what it points to, while a heedless person looks without thinking. Al-Tabari adds that the clouds, rain, hail and alternating day and night all point to a Manager and Disposer unlike anything else.",
+   "ar": "يقابل السعدي بين نظرين إلى المخلوقات: فذو البصيرة ينظر إليها نظر تفكر وتدبر ليعرف المراد منها، بينما ينظر الغافل إليها نظر غفلة. ويضيف الطبري أن السحاب والمطر والبرد وتقليب الليل والنهار تدل كلها على أن لها مدبرا ومصرفا لا يشبهه شيء.",
+   "src": [
+    "S2",
+    "T3"
+   ]
+  },
+  "reflection": {
+   "en": "When night gives way to day, what turns a routine change of hours into a moment of reflection for you?",
+   "ar": "حين يتعاقب الليل والنهار، ما الذي يحول هذا التغير المعتاد إلى لحظة تفكر عندك؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "He alternates, turns one into the other",
+    "ar": "يقلب: يعاقب ويصرف بينهما",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "surely a lesson, a proof",
+    "ar": "لعبرة: لعظة ودلالة",
+    "src": [
+     "M1",
+     "B2"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "eyesight, here discerning insight and minds",
+    "ar": "الأبصار: العيون، والمراد هنا البصائر والعقول",
+    "src": [
+     "S2",
+     "B2"
+    ]
+   }
+  ]
+ },
+ "45": {
+  "theme": {
+   "en": "Allah created every moving creature on earth from water: some crawl on their bellies like snakes, some walk on two legs like humans and birds, and some walk on four like livestock. Allah creates whatever He wills, and He is Able to do all things.",
+   "ar": "خلق الله كل ما يدب على الأرض من ماء: فبعضها يزحف على بطنه كالحيات، وبعضها يسير على قدمين كالإنسان والطير، وبعضها يسير على أربع كالأنعام. وهو سبحانه يخلق ما أراد، وقادر على كل شيء.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di notes that creatures share water as a single origin yet differ widely in form, showing Allah's will and power. Al-Baghawi explains why the verse uses the pronoun normally reserved for rational beings (\"who\") for all these creatures: because humans are included among them, Arabic gives precedence to rational beings.",
+   "ar": "ينبه السعدي إلى أن أصل هذه المخلوقات واحد وهو الماء، ومع ذلك اختلفت صورها كثيرا، مما يدل على نفوذ مشيئة الله وقدرته. ويوضح البغوي سبب استعمال «من» التي للعاقل هنا: لأن لفظ الدابة شمل الناس وغيرهم، وإذا اجتمع العاقل وغيره جعلت العربية الغلبة لمن يعقل.",
+   "src": [
+    "S1",
+    "S2",
+    "B3"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "a living creature that moves on earth",
+    "ar": "دابة: ما يدب على وجه الأرض من الحيوان",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 30,
+    "en": "able, capable of all things",
+    "ar": "قدير: قادر لا يعجزه شيء",
+    "src": [
+     "N2",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "46": {
+  "theme": {
+   "en": "Allah has revealed clear verses in the Quran that point unmistakably to the truth, and He guides whom He wills among His servants to the straight path of Islam, free of crookedness, leading to Paradise.",
+   "ar": "لقد أنزل الله في القرآن آيات واضحات دالات على الحق، وهو سبحانه يوفق من أراد من عباده إلى الطريق المستقيم الذي لا اعوجاج فيه، وهو الإسلام، فيوصله إلى الجنة.",
+   "src": [
+    "M1",
+    "N1",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di observes a balance in the verse: Allah made the clear explanation universal for all people out of His justice, leaving no excuse, while He singles out whom He wills for the blessing of guidance out of His grace, knowing best where to place His favour.",
+   "ar": "ينبه السعدي إلى معنى دقيق في الآية: فقد عمم الله البيان التام لجميع الخلق عدلا منه وقطعا للحجة، وخص بالهداية من يشاء فضلا وإحسانا، وهو أعلم بمواقع إحسانه.",
+   "src": [
+    "S4"
+   ]
+  },
+  "prayer": {
+   "en": "Ask Allah to guide you steadily along His straight path.",
+   "ar": "اسأل الله أن يهديك ويثبتك على صراطه المستقيم.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "clear, guiding plainly to truth",
+    "ar": "مبينات: واضحات مرشدات إلى الحق",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "a path, a way",
+    "ar": "صراط: طريق",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   }
+  ]
+ },
+ "47": {
+  "theme": {
+   "en": "The hypocrites claim with their tongues that they believe in Allah and His Messenger and obey them, yet a group of them then turns away and refuses obedience and the Messenger's judgment. Despite their claim, those who turn away are not believers.",
+   "ar": "يزعم المنافقون بألسنتهم أنهم آمنوا بالله وبالرسول وأطاعوهما، ثم تعرض طائفة منهم بعد ذلك عن الطاعة ولا تقبل حكم الرسول. وليس أولئك المعرضون بمؤمنين وإن ادعوا الإيمان.",
+   "src": [
+    "M1",
+    "N1",
+    "K2"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir notes this exposes those whose actions contradict their words. Al-Baghawi mentions an occasion for the verse: a hypocrite named Bishr disputed land with a Jewish man; the Jewish man suggested going to the Prophet for judgment, while Bishr wanted Ka'b ibn al-Ashraf, claiming the Prophet would be unfair to him.",
+   "ar": "يوضح ابن كثير أن الآية تكشف من يخالفون أقوالهم بأعمالهم. ويذكر البغوي في سبب نزولها خصومة في أرض بين المنافق بشر ورجل من اليهود، فطلب اليهودي التحاكم إلى النبي، وأراد المنافق التحاكم إلى كعب بن الأشرف زاعما أن النبي سيحيف عليه.",
+   "src": [
+    "B2",
+    "K2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 6,
+    "en": "turns away",
+    "ar": "يتولى: يعرض",
+    "src": [
+     "N1",
+     "B1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "a group, party",
+    "ar": "فريق: طائفة",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   }
+  ]
+ },
+ "48": {
+  "theme": {
+   "en": "When these hypocrites are called in their disputes to Allah's Book and His Messenger so he may judge between them, a group of them immediately turns away and refuses to accept the judgment of Allah and His Messenger, though it is the undoubted truth.",
+   "ar": "وعند دعوة هؤلاء المنافقين في خصوماتهم إلى كتاب الله وإلى رسوله ليقضي بينهم، إذا بطائفة منهم تعرض ولا تقبل حكم الله ورسوله، مع أنه الحق الذي لا شك فيه.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains that they turn away and prefer non-Islamic laws because they know the truth is against them and Allah's law only rules according to reality. Al-Tabari explains their turning away as refusing to accept the truth and be content with the Messenger's judgment.",
+   "ar": "يوضح السعدي أنهم يعرضون ويفضلون القوانين غير الشرعية لعلمهم أن الحق عليهم، وأن الشرع لا يحكم إلا بما يطابق الواقع. ويفسر الطبري إعراضهم برفضهم قبول الحق والرضا بحكم الرسول.",
+   "src": [
+    "S1",
+    "T2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 10,
+    "en": "turning away; here refusing to accept the truth and judgment",
+    "ar": "معرضون: منصرفون؛ والمراد هنا رافضون لقبول الحق والحكم",
+    "src": [
+     "N1",
+     "T2"
+    ]
+   }
+  ]
+ },
+ "49": {
+  "theme": {
+   "en": "Yet if those who turn away from the Messenger's judgment know that the right is on their side and he will rule in their favour, they come to him willingly and submissively, knowing he judges with truth.",
+   "ar": "أما إذا علم الذين يعرضون عن حكم الرسول أن الحق في جانبهم وأنه سيقضي لصالحهم، فإنهم يأتون إليه طائعين منقادين لحكمه، لعلمهم أنه يقضي بالحق.",
+   "src": [
+    "M1",
+    "N1",
+    "T1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di and Ibn Kathir point out that coming submissively here is not praiseworthy, because it stems from self-interest rather than belief in the truth. A true servant of Allah follows the truth both when it pleases and when it goes against personal desire.",
+   "ar": "يوضح السعدي وابن كثير أن إذعانهم هنا ليس محمودا لأنه موافق لأهوائهم لا عن اعتقاد بأنه الحق. فالعبد الحق هو من يتبع الحق فيما يسره وفيما يخالف هواه.",
+   "src": [
+    "S1",
+    "S2",
+    "K2"
+   ]
+  },
+  "reflection": {
+   "en": "How do you respond when the fair outcome of a disagreement goes against what you wanted?",
+   "ar": "كيف يكون موقفك حين تكون النتيجة العادلة في خلاف ما على غير ما كنت ترغب؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 6,
+    "en": "submissive, willingly compliant",
+    "ar": "مذعنين: منقادين طائعين غير مكرهين",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   }
+  ]
+ },
+ "50": {
+  "theme": {
+   "en": "The verse questions those who turn away from the Messenger's judgment: is there a sickness of hypocrisy in their hearts, or do they doubt he is Allah's Messenger, or fear that Allah and His Messenger will judge them unfairly? Rather, they themselves are the wrongdoers.",
+   "ar": "تسأل الآية المعرضين عن حكم الرسول: هل في قلوبهم مرض النفاق، أم شكوا في أنه رسول الله، أم يخافون أن يجور الله ورسوله عليهم في الحكم؟ بل هم أنفسهم الظالمون.",
+   "src": [
+    "M1",
+    "N1",
+    "N2",
+    "T2"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains heart sickness as an ailment that ruins the heart's health so it turns from what benefits it toward what harms it, while Allah's and His Messenger's judgment is complete justice. Al-Tabari adds that Allah is mentioned before His Messenger out of reverence, though the Messenger delivers the judgment.",
+   "ar": "يوضح السعدي أن مرض القلب علة تخرجه عن صحته فيعرض عما ينفعه ويقبل على ما يضره، أما حكم الله ورسوله ففي غاية العدالة. ويضيف الطبري أن الآية بدأت بذكر الله تعظيما له مع أن الرسول هو الذي يحكم بينهم.",
+   "src": [
+    "S1",
+    "S3",
+    "T3",
+    "T4",
+    "T5",
+    "T7",
+    "T8"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "they doubted",
+    "ar": "ارتابوا: شكوا",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "he acts unjustly, wrongs",
+    "ar": "يحيف: يجور ويحكم بظلم",
+    "src": [
+     "M1",
+     "S3"
+    ]
+   }
+  ]
+ },
+ "51": {
+  "theme": {
+   "en": "In contrast, the response of true believers when called in their disputes to Allah's Book and His Messenger to judge between them is to accept and say: we hear and we obey. They are the ones who succeed in this world and the next.",
+   "ar": "أما المؤمنون حقا فموقفهم عند دعوتهم في خصوماتهم إلى كتاب الله وإلى رسوله ليقضي بينهم أن يقبلوا الحكم ويقولوا: سمعنا قوله وأطعنا أمره. وأولئك هم الفائزون في الدنيا والآخرة.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi and al-Tabari point out that the past-tense phrasing is not merely a report of a past event, but an instruction on the etiquette and attitude believers ought to have. Al-Sa'di adds that this obedience applies whether the judgment matches their wishes or goes against them.",
+   "ar": "ينبه البغوي والطبري إلى أن صيغة الماضي هنا ليست مجرد خبر عن أمر مضى، بل هي تعليم وتأديب لما ينبغي أن يكون عليه المؤمنون. ويضيف السعدي أن هذه الطاعة تكون سواء وافق الحكم أهواءهم أم خالفها.",
+   "src": [
+    "B1",
+    "S2",
+    "T1",
+    "T2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 17,
+    "en": "the successful, those who attain good and are saved from harm",
+    "ar": "المفلحون: الفائزون بنيل المطلوب والسلامة من المرهوب",
+    "src": [
+     "M1",
+     "K3"
+    ]
+   }
+  ]
+ },
+ "52": {
+  "theme": {
+   "en": "Whoever obeys Allah and His Messenger in their commands and prohibitions, fears the consequences of disobedience, and guards against Allah's punishment by obeying Him, those alone are the triumphant ones who win the good of this world and the next, and the bliss of Paradise.",
+   "ar": "من يلتزم طاعة الله وطاعة رسوله في الأمر والنهي، ويخف عواقب المعاصي، ويحذر عذاب الله بامتثال أمره واجتناب نهيه، فأولئك وحدهم هم الفائزون بخيري الدنيا والآخرة وبالنعيم في الجنة.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains that fearing Allah here is fear joined with knowledge of Him, and guarding against Him means avoiding what is forbidden. Ibn Abbas and Ibn Kathir also distinguish the two by time: fearing Allah for past sins, and being mindful of Him in what lies ahead.",
+   "ar": "يوضح السعدي أن خشية الله هنا خوف مقرون بمعرفة، وأن تقواه تعني توقي عذابه بترك المحظور. كما يفرق ابن عباس وابن كثير بينهما بالزمن: فيخشى الله على ما مضى من ذنوبه، ويتقيه فيما يستقبل.",
+   "src": [
+    "S1",
+    "B1",
+    "B2",
+    "K2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "and he fears (with knowledge of Allah)",
+    "ar": "ويخش: ويخاف خوفا مقرونا بالمعرفة",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "the triumphant, saved from punishment and attaining Allah's pleasure",
+    "ar": "الفائزون: الناجون الآمنون من عذاب الله، المدركون رضاه",
+    "src": [
+     "B2",
+     "T2"
+    ]
+   }
+  ]
+ }
+}

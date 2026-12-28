@@ -1,0 +1,501 @@
+{
+ "29.theme.-2813835eb6736000": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "29.similar.2aa0ff6c3100ec5c": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "29.vocab8.58f00f7e43d661be": {
+  "verdict": "partly",
+  "id": "E1",
+  "why": "Includes context from the preceding clause ('for what he says' / 'على قوله') that is not part of the printed word نجزيه. EN: \"We punish him\" AR: \"نجزيه: نعاقبه\""
+ },
+ "29.vocab12.0-a3a9883fde08b2": {
+  "verdict": "partly",
+  "id": "B1",
+  "why": "EN and AR differ: AR starts directly with 'المشركين' (polytheists, absent from EN) without giving the basic meaning of wrongdoing or marking the contextual sense ('here'), while EN omits polytheists. EN: \"the wrongdoers, here polytheists who put divinity and worship in the wrong place\" AR: \"الظالمين: أهل الظلم، والمراد هنا المشركون الواضعون الإلهية والعبادة في غير موضعها\""
+ },
+ "30.theme.4c26dc8bcd876d88": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "30.note.-39bf89c0d441ac4c": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "30.action.7b20df881b78066b": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "30.vocab8.-363e2455965b4f46": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "30.vocab9.00d31061651287aa": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "31.theme.7d623ae5caf29321": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "31.note.7758cff0dab78e8f": {
+  "verdict": "supported",
+  "id": "T8"
+ },
+ "31.reflection.64458bb458d09a38": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "31.vocab3.-12c6c0e5b56a31c1": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "31.vocab5.71ac035b86faf250": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "31.vocab9.-c994bcafe4d1d3e": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "32.theme.-481e88f29131882c": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "32.similar.-3cc829a1e62d84c3": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "32.vocab3.-60ffad6f624a9694": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "32.vocab6.-7183f3bdbbcea259": {
+  "verdict": "supported",
+  "id": "T8"
+ },
+ "33.theme.-420acc65e957e03e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "33.note.1fc73f607698e521": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "33.action.01e32ac8bb996325": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "33.similar.558ab2ce0e4a95ba": {
+  "verdict": "supported",
+  "id": "K4"
+ },
+ "33.vocab9.-1cf71c8e1688f397": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "33.vocab10.-3390a3fdf45cfc4e": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "34.theme.-56551e9b79a74d94": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "34.note.-15d24ca2b4c9ef20": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "34.similar.-168f9bbfa51afb39": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "34.vocab5.2223186af0872619": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "35.theme.-2cb060c9088ded6a": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "35.note.-66f950b2d4d0486": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "35.reflection.-f6aa28db30df843": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "35.vocab4.55cde13671889c65": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "35.vocab7.-7bfc3bcb4f4c632e": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "36.theme.-1d429e6032f9faeb": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "36.note.-6251066f02f8f072": {
+  "verdict": "supported",
+  "id": "S5"
+ },
+ "36.vocab7.-6d2b0f87bbbec6ad": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "36.vocab10.018be0e59630d125": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "37.theme.-11aab141a11b4bbf": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "Presents the meaning of خلق الإنسان من عجل as settled, though B1 and T3 explicitly note a dispute between humankind's hasty nature and Adam being created swiftly (which the card's own note also records). EN: \"Humankind was created from haste, explained as being hasty by nature, rushing things before their time, or as Adam being created swiftly. As Quraysh demanded punishment, Allah warns them He will show them the punishment they seek, so they should not try to hasten it.\" AR: \"خلق الإنسان من عجل، وفسر ذلك بأنه طبع على العجلة واستعجال الأشياء قبل أوانها، أو بأن آدم خلق على عجل. ولما استعجلت قريش العذاب أنذرهم الله بأنه سيريهم ما يستعجلونه منه، فلا يطلبوا تعجيله.\" SRC: M1,N1,N2,B1,B3"
+ },
+ "37.note.-5973290a19e2887e": {
+  "verdict": "supported",
+  "id": "K5"
+ },
+ "37.action.393faee0698dc37e": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "37.similar.5d510d39a07c044d": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "37.vocab3.-36118a1af593de47": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "37.vocab7.-10229d67bc7af3b8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "38.theme.628e737cec768a59": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "38.note.19e0f74e10bb4425": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "38.vocab3.27e1c0e5e2c5c1d9": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "39.theme.696a4cd776498be5": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "39.note.6e4449cc287d35c9": {
+  "verdict": "partly",
+  "id": "B2",
+  "why": "EN adds 'for effect' and 'mockingly', which are neither in B2 nor in AR, and drops 'nor hasten [punishment]' (ولا استعجلوا) which is in B2 and AR. EN: \"Al-Baghawi points out that the result clause of 'if they knew' is omitted, meaning they would not persist in disbelief, hasten punishment, or ask when this promise will be. Al-Tabari adds that they would hurry to repent and believe.\" AR: \"يوضح البغوي أن جواب لو محذوف، وتقديره أنهم لو علموا لما أقاموا على كفرهم، ولا استعجلوا، ولا قالوا: متى هذا الوعد. ويضيف الطبري أنهم كانوا سيسارعون إلى التوبة والإيمان.\""
+ },
+ "39.vocab6.-747f4868d6eb56b5": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "39.vocab15.670201d29efb760d": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "40.theme.-683b573b04bb7b3a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "40.note.-7b66f7c79e07a322": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "40.prayer.-15321e4e3787e587": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "40.vocab2.581c3aab4d912496": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "40.vocab3.-3a14a7d13dedfe98": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "40.vocab9.307af1321fb5ee0a": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "41.theme.7d020800a7eeecbd": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "41.reflection.67a168aecb7ad453": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "41.similar.3e31ffa2e01a2001": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "41.vocab5.63aa6f67658b71d7": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "42.theme.-7d87e0aa2aabbed0": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "42.note.-78d101586fe08c7d": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "Widens the subject of S1 from those who took gods besides Allah to 'people' (العباد), making the pronoun 'them' in the second clause refer to all people as having fallen into shirk; also EN 'their senses rest' softens S1/AR 'تذهب حواسهم'. EN: \"Al-Sa'di highlights how helpless those who took other gods are and how deeply they need the Most Merciful, who guards them while asleep at night when their senses leave them and busy by day; turning from remembering Him is what led them to associate partners with Him.\" AR: \"يبين السعدي عجز من اتخذوا من دون الله آلهة وشدة حاجتهم إلى ربهم الرحمن الذي يحرسهم ليلا حين ينامون وتذهب حواسهم، ونهارا وقت انتشارهم وغفلتهم؛ ويذكر أن إعراضهم عن ذكر ربهم هو الذي أوقعهم في الشرك.\""
+ },
+ "42.prayer.32c6e9ae1ee53e82": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "42.vocab2.76ade63b7a1b83ec": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "43.theme.-a2e282b305b0882": {
+  "verdict": "supported",
+  "id": "M3"
+ },
+ "43.vocab3.-7b990a1a5c48ad44": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "43.vocab13.3a2be0a38ec305cc": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "44.theme.-3a65de408a0541d6": {
+  "verdict": "partly",
+  "id": "B3",
+  "why": "'They are not the victors' (فليسوا هم الغالبين) is in M2/K4 and 'destroying nations' (إهلاك الأمم) is in K4 (K2 only quotes destroying surrounding towns), neither of which is cited; also EN 'Islam's spread' differs from AR 'فتح ديار الشرك' (conquering polytheist lands, B3). EN: \"Rather, Allah let these disbelievers and their ancestors enjoy worldly blessings and long lives, so they grew deluded. Do they not see Allah reducing the earth from its borders, explained as destroying denying nations, conquering polytheist lands, or people passing away? They are not the victors.\" AR: \"بل أمتع الله هؤلاء الكفار وآباءهم بنعم الدنيا وطول الأعمار فاغتروا بذلك. أفلا يرون أن الله ينقص الأرض من جوانبها، وقد فسر ذلك بإهلاك الأمم المكذبة أو بفتح ديار الشرك أو بفناء أهلها بالموت؟ فليسوا هم الغالبين.\" SRC: M1,M2,N1,S2,B3,K4"
+ },
+ "44.note.13edb6807ab4d2dd": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "44.reflection.5454edf73efcf347": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "44.vocab1.73b6461acf481a28": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "44.vocab15.067e4269f89c5fcc": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "45.theme.3ffcf33feb98c214": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "45.note.-57d7a8dd583e91fb": {
+  "verdict": "partly",
+  "id": "B1",
+  "why": "In unvowelled Arabic, 'لا تسمع الصم الدعاء' reads ambiguously as 'you do not hear / do not listen to' instead of the causative 'you do not make the deaf hear' explained in B1; also B1 does not include 'cannot'. EN: \"Al-Sa'di explains that hearing requires both a sound and a receptive ear; similarly, revelation revives hearts, yet a heart closed to guidance is like a deaf ear. Al-Baghawi also notes another reading addressed to the Prophet: you do not make the deaf hear the call.\" AR: \"يوضح السعدي أن السماع يحتاج مع الصوت إلى محل قابل له؛ وكذلك الوحي يحيي القلوب، غير أن القلب غير القابل للهدى كالأصم عن الأصوات. ويذكر البغوي قراءة أخرى بالخطاب للنبي بمعنى أنك لا تجعل الصم يسمعون الدعاء.\""
+ },
+ "45.vocab2.6ffc4e134380a625": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "45.vocab6.5e9a3d5d9ef759f9": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "46.theme.-617dc3edc3ebf3d3": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "46.note.-46b19bcfcbaa6cfb": {
+  "verdict": "partly",
+  "id": "T2",
+  "why": "Misattributes all three explanations to al-Tabari (T2 only gives 'portion and share', while B1-B3 give all three); EN also calls nafhah 'the word for a light touch' (not in the citations and differing from AR 'النفحة') and adds unsupported adjectives 'small', 'tiny', and 'swift' (and AR adds 'اليسير' not in B1). EN: \"Al-Baghawi notes three explanations of the word nafhah: an edge of punishment, a share, from giving someone a share of wealth (which al-Tabari also mentions), or a strike, like an animal kicking with its foot.\" AR: \"يذكر البغوي ثلاثة أوجه في معنى النفحة: الطرف من العذاب، أو النصيب والحظ من قولهم نفح له من ماله وهو ما يذكره الطبري أيضا، أو الضربة من قولهم نفحت الدابة برجلها.\""
+ },
+ "46.vocab1.-33b3cabc6c67924f": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "46.vocab2.-29e02f04297c934": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "47.theme.-340cdc0d72919fdf": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "47.note.-5a2a24141663628b": {
+  "verdict": "partly",
+  "id": "T2",
+  "why": "Adds an unsupported rhetorical conclusion ('entirely just' / 'في غاية العدل') to T2, which makes a grammatical point that القسط stays singular like verbal nouns such as عدل ورضا ونظر. EN: \"Ibn Kathir notes that most scholars hold there is one scale, mentioned in the plural because of the many deeds weighed on it. Al-Tabari adds that the word 'justice' appears in the singular as an attribute of the plural scales, like similar verbal nouns in Arabic.\" AR: \"يذكر ابن كثير أن الأكثر على أنه ميزان واحد، وإنما جمع لتعدد الأعمال الموزونة فيه. ويضيف الطبري أن لفظ القسط جاء مفردا نعتا للموازين الجمع، على مذهب ألفاظ مثل عدل ورضا.\""
+ },
+ "47.action.-2f12e4ebfa9d329a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "47.similar.-7f467a086b1e1957": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "47.vocab2.0-548d51812488c3": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "47.vocab11.3e93c7c2069cd4c2": {
+  "verdict": "supported",
+  "id": "B5"
+ },
+ "47.vocab19.-7f32cd8c2de781db": {
+  "verdict": "supported",
+  "id": "B6"
+ },
+ "48.theme.3995ebc7049e97af": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "48.note.-2aba0946acf2bda1": {
+  "verdict": "partly",
+  "id": "T8",
+  "why": "Neither T8 nor S2 mentions 'victory' or 'Pharaoh'; T8 only refers back to Ibn Zayd's view in T5 (and B2 glosses Ibn Zayd's view as victory). EN: \"Al-Tabari favors Ibn Zayd's view reading 'the Criterion' as victory separating Musa and Harun from Pharaoh, because of the 'and' before 'light', making 'light' refer to the Torah illuminating their religion. Al-Sa'di adds that the God-conscious are singled out because they benefit from it in knowledge and action.\" AR: \"يرجح الطبري قول ابن زيد إن الفرقان هو النصر الذي فرق الله به بين موسى وهارون وفرعون، وذلك لدخول الواو على الضياء، فتكون التوراة هي الضياء الذي أنار لهم أمر دينهم. ويضيف السعدي أن الله خص المتقين بالذكر لأنهم المنتفعون بذلك علما وعملا.\" SRC: B2,T5,T8,S2"
+ },
+ "48.similar.217392c808c0b425": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "48.vocab4.-2118dd30d7031425": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "48.vocab5.01b833262ee58df7": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "48.vocab6.7e7c6f8931c845ce": {
+  "verdict": "supported",
+  "id": "K6"
+ },
+ "49.theme.-3bc864d7ee996f5f": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "49.note.72b455fa2b9e4f59": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "49.reflection.17596c395840cc64": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "49.similar.675b4fe0a067254a": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "49.vocab1.51d2ac9122ac0e0b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "49.vocab3.19af692330d2f4f6": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "49.vocab7.2d48388754d5d4f3": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "50.theme.53ce1916f13bbc39": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "50.note.52e250d8730732d5": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "50.action.275e52058ed19d72": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "50.vocab1.42f7f6e3407da707": {
+  "verdict": "partly",
+  "id": "T1",
+  "why": "Omits the basic meaning of ذكر ('a reminder' / 'تذكير'), which is in M1 and T1, and uses 'lesson' (عبرة), which is not in M1 or T1. EN: \"a reminder and admonition for whoever takes heed\" AR: \"ذكر: تذكير وموعظة لمن يتذكر ويتعظ به\""
+ },
+ "50.vocab2.-4b4b6460f803b02c": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "50.vocab6.6d8320c8088523e8": {
+  "verdict": "partly",
+  "id": "B1",
+  "why": "Includes the pronoun 'it' (به) from the preceding word له (word 5) rather than glossing only the printed word منكرون (word 6). EN: \"deniers, refusing to acknowledge\" AR: \"منكرون: جاحدون غير مقرين\""
+ },
+ "29.vocab8.2775784ced6475d1": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The basic meaning of نجزيه is to recompense or repay (not exclusively punish); the punishment sense comes from the following word جهنم (M1 keeps نجزيه with بعذاب جهنم, while E1 freely translates the whole phrase as punish with Hellfire). Give the basic meaning first in both languages. EN: \"We recompense him, here punishing him\" AR: \"نجزيه: نجازيه، والمراد هنا نعاقبه\""
+ },
+ "29.vocab12.3c17a2706f6094b4": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "37.theme.-77a364158d123728": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "39.note.-6312e4cfc43ea7a2": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "42.note.3ee3ee5afb412ff4": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "EN omits وغفلتهم (heedlessness by day), which is present in AR and S1, and narrows ذكر ربهم to 'remembering Him' (S3 pairs it with receiving His counsel/reminder); also cite S2 (لا حافظ إلا هو) to explicitly anchor 'who guards them'. EN: \"Al-Sa'di highlights how helpless those who took other gods are and how deeply they need the Most Merciful, who guards them while asleep at night when their senses leave them and by day when busy and heedless; turning from their Lord's reminder is what led them to associate partners with Him.\" AR: \"يبين السعدي عجز من اتخذوا من دون الله آلهة وشدة حاجتهم إلى ربهم الرحمن الذي يحرسهم ليلا حين ينامون وتذهب حواسهم، ونهارا وقت انتشارهم وغفلتهم؛ ويذكر أن إعراضهم عن ذكر ربهم هو الذي أوقعهم في الشرك.\" SRC: S1,S2,S3"
+ },
+ "44.theme.-4079baab0acabd0e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "45.note.-71430e653a8c0632": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "46.note.-7d1a02362d41451c": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "47.note.-25921afeb35e6ac1": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "48.note.68f6d9b907eb96a5": {
+  "verdict": "supported",
+  "id": "T8"
+ },
+ "50.vocab1.-13bda4993b42d979": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "50.vocab6.4a4425d119bfca66": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "29.vocab8.-7d08c6de4cd71ced": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "42.note.-4256db59b36949e7": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "Names Al-Sa'di even though the scholar's name is not in the cited sentences (S1-S3); presents the reading of 'from the Most Merciful' as 'other than Him' (S1-S2, K2) with factive framing instead of marking it as one explanation alongside protection from His punishment (M1, N1, B1, T3); EN drops attribution on the final clause while AR keeps it ('ويذكر أن'), omits 'their Lord' before 'the Most Merciful', and renders 'انتشارهم' as 'busy'. EN: \"On one explanation, the verse shows the helplessness of those who took other gods and their deep need for their Lord, the Most Merciful: no one else guards them asleep at night as their senses leave, or by day going about heedlessly, and turning from His reminder led them to associate partners with Him.\" AR: \"في أحد القولين، تبين الآية عجز من اتخذوا من دون الله آلهة وشدة حاجتهم إلى ربهم الرحمن؛ فلا حافظ لهم غيره ليلا حين ينامون وتذهب حواسهم، ولا نهارا وقت انتشارهم وغفلتهم، وقد أوقعهم إعراضهم عن ذكره في الشرك.\""
+ }
+}

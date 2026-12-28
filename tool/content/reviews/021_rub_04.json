@@ -1,0 +1,654 @@
+{
+ "83.theme.5f236502ccd6a19b": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "83.note.-6fcfe48228575a13": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "83.prayer.4af96ca4347e563c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "83.vocab5.-5aa6d69858363426": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "83.vocab6.-28f6e05fedf1440c": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "84.theme.-3948bdc050299077": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "84.note.-5a5e6424e7712e70": {
+  "verdict": "partly",
+  "id": "B3",
+  "why": "B3 specifies the equivalent came from the offspring of his restored wealth and family, not just equivalent offspring; EN also says 'lost children' instead of 'family and children' from B2. EN: \"Al-Baghawi notes two views on restoring his family: most commentators say Allah brought his family and children back to life and gave him as many again, while al-Hasan said He gave him equivalent increase from his restored wealth and family. Al-Sa'di adds that worshippers take Ayyub as a model in hardship.\" AR: \"يذكر البغوي قولين في رد أهله: فأكثر المفسرين على أن الله أحيا له أهله وأولاده بأعيانهم وأعطاه مثلهم معهم، وقال الحسن إنه آتاه المثل من نسل ماله وأهله الذين ردهم الله إليه. ويضيف السعدي أن العابدين يتخذونه قدوة عند الضر.\""
+ },
+ "84.reflection.4016757d5cc4fb7c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "84.similar.-135078e4a38ee94d": {
+  "verdict": "supported",
+  "id": "S4"
+ },
+ "84.vocab2.016bc558c4d07cde": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "84.vocab14.6c3c2b8ae392b5c2": {
+  "verdict": "partly",
+  "id": "S4",
+  "why": "EN starts with 'and a reminder' which is in uncited M1 rather than N1 or S4, while AR omits 'تذكيرا'. EN: \"and a reminder, a lesson and example\" AR: \"وذكرى: وتذكيرا وعبرة وقدوة\" SRC: M1,N1,S4"
+ },
+ "85.theme.099b9fd0da752f10": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "85.note.3aa5b03eb30430f9": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "85.reflection.28733b680f35b67a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "85.vocab6.-3502b2b7fcc695e7": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "EN omits refraining from sin while AR includes all three areas ('وعن المعصية'). EN: \"the patient, restraining themselves in obedience, from sin, and through decrees\" AR: \"الصابرين: الحابسين أنفسهم على الطاعة وعن المعصية وعلى الأقدار\""
+ },
+ "86.theme.2f173fccad130484": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "86.note.-6fc03f93ec036e56": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "86.vocab5.-8fc452d24bd4c50": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "87.theme.-5084bdf123956aa1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "87.note.6eb939d4a6af9afd": {
+  "verdict": "partly",
+  "id": "K2",
+  "why": "Ibn Kathir's statement that Allah lifted the punishment is in uncited K3, not K2; also AR adds 'لعصيانهم' (not in T7 or EN) and 'بعد ما وعدهم به' (absent from EN). EN: \"Ibn Kathir notes Yunus was sent to Nineveh; when he warned them of punishment and left, they repented and Allah lifted it. Al-Tabari records two views on his anger: one says he was angry with his people, another says he was angry when the punishment was lifted after his warning.\" AR: \"يذكر ابن كثير أن الله أرسل يونس إلى نينوى، فلما أنذرهم بالعذاب وخرج تابوا إلى الله فرفع عنهم العذاب. وينقل الطبري قولين في غضبه: قيل غضب على قومه، وقيل غضب لرفع العذاب عنهم بعد ما وعدهم به.\" SRC: T7,T9,K2,K3"
+ },
+ "87.prayer.-70fbd084336159cf": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "87.similar.-5b20eda7fd31b4e9": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "87.vocab1.3430ab79f4af10fc": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "87.vocab8.-6c2400f936434f3": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "87.vocab12.096fc40deb8df8dd": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "88.theme.-19764b30230af384": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "88.note.148102638138a37f": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "88.vocab4.4b861a8e2d3e2f9c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "89.theme.2006e5342fc03c9e": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "89.note.010127e0387b30bf": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "89.vocab6.-70c161b9868ec3d4": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "89.vocab7.-4a3b85926f3898cb": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "89.vocab10.-1ab377dc6127c657": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "90.theme.1aae8238ce8e5376": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "90.action.-50b750d99327da78": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "90.vocab10.-7a821133f0afab40": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "90.vocab14.-c04146ef288ff36": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "90.vocab15.-73de093999987464": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "90.vocab18.0faaeae96706a2df": {
+  "verdict": "supported",
+  "id": "S4"
+ },
+ "91.theme.-f6db30bdc7e7243": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "91.note.327bb70343b39175": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "91.reflection.1b943c77b1e5a6c0": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "91.similar.-3b080f40c1015b0a": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "91.vocab1.409d06b550a9374b": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "91.vocab9.-39eedac65e7e208c": {
+  "verdict": "supported",
+  "id": "K4"
+ },
+ "92.theme.1cc070d1becd20f1": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "92.note.-1dec956a28dc0c66": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "92.action.7dbf11e25d526631": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "92.similar.-2b9e7dc44adde41f": {
+  "verdict": "supported",
+  "id": "K4"
+ },
+ "92.vocab2.-474075df88498147": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "93.theme.-663b73e74a019014": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "93.vocab0.-cf963b66766dbcb": {
+  "verdict": "partly",
+  "id": "B1",
+  "why": "Word 0 is only وتقطعوا, without neighboring words أمرهم بينهم; AR glosses the neighbor words ('دينهم بينهم') while EN does not. EN: \"and they split apart, divided up\" AR: \"وتقطعوا: وتفرقوا واختلفوا\" SRC: M1,B1,T6"
+ },
+ "94.theme.-55e587516d075c70": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "94.reflection.-43ddb06c48d030c7": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "94.similar.-e766280c3d1321e": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "94.vocab7.76e130ec4fbc083b": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "Withholding of reward ('حرمان من الثواب') is in uncited T2, not cited M1 or T4; EN also includes 'ingratitude' which AR omits. EN: \"ingratitude, denial and withholding of reward\" AR: \"كفران: جحود وإنكار وحرمان من الثواب\" SRC: M1,T2,T4"
+ },
+ "94.vocab8.-577589d5fc60dde2": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "95.theme.173120c63c328823": {
+  "verdict": "partly",
+  "id": "K2",
+  "why": "Combining 'ممتنع' and 'مقدر' before 'ألا يرجعوا' creates a double negative in AR (impossible not to return), and 'decreed ... to return' reverses polarity in EN. EN: \"It is impossible for the people of any town Allah destroyed for disbelief to return to this world before the Resurrection to repent or make up what they neglected, as firmly decreed; another report explains it as meaning they do not turn back in repentance.\" AR: \"ممتنع على أهل كل قرية أهلكها الله بسبب كفرها أن يرجعوا إلى الدنيا قبل يوم القيامة ليتوبوا ويستدركوا ما فرطوا فيه، فقد قدر الله ألا يرجعوا؛ وفي رواية أخرى أن المعنى أنهم لا يرجعون بالتوبة.\""
+ },
+ "95.note.517562725d8b1775": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "95.vocab0.-51280c0d614974a3": {
+  "verdict": "partly",
+  "id": "K2",
+  "why": "Impossible (M1/N1) and decreed/obligatory (K2) are two distinct scholarly explanations of حرام here, not synonyms, and AR omits 'forbidden' while adding 'قضاؤه'. EN: \"and forbidden, impossible; also explained as decreed\" AR: \"وحرام: وممتنع ومستحيل، وقيل وواجب مقدر\""
+ },
+ "96.theme.45b65603fcf4052c": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "Saying 'Destroyed peoples will not return until' ('لا يرجعون حتى') is not in cited M1, N1, or S1 and misleadingly implies destroyed peoples return when Ya'juj and Ma'juj's barrier opens. EN: \"At the end of time, the barrier holding back Ya'juj and Ma'juj, two great human tribes walled in by Dhul-Qarnayn, will be opened, and they will rush swiftly from every high place across the earth.\" AR: \"في آخر الزمان ينفتح سد يأجوج ومأجوج، وهما قبيلتان عظيمتان من بني آدم سد عليهما ذو القرنين، فينطلقون من كل مكان مرتفع مسرعين منتشرين في الأرض.\""
+ },
+ "96.note.1874a001b537845d": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "96.vocab8.43b8200549e85f05": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "96.vocab9.5e5f140a4c3e2196": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "97.theme.5adce8abdfff648c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "97.vocab5.-4084cf96fe52b9db": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "98.theme.3cfc85f525204805": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "98.note.11a7ed74728033eb": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "98.similar.-fcfeb514246e528": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "98.vocab6.-7aa79739bd001c37": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "98.vocab10.6089208308589d3f": {
+  "verdict": "partly",
+  "id": "B5",
+  "why": "Word 10 is only واردون, without neighbor word 9 لها; both 'into it' and 'فيها' gloss the neighbor word. EN: \"entering, going in\" AR: \"واردون: داخلون\""
+ },
+ "99.theme.64d6575964353540": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "Idols ('الأصنام') is not in cited M1 or N1; K2 must be cited to support specifying idols. EN: \"If those idols and false deities worshipped besides Allah were truly gods deserving worship, they would never enter Hellfire with their worshippers; instead, both the worshippers and what they worshipped will remain in Hell forever, never leaving it.\" AR: \"لو كانت هذه الأصنام والمعبودات من دون الله آلهة حقيقية تستحق العبادة ما دخلت نار جهنم مع عابديها؛ بل إن العابدين ومعبوداتهم جميعا ماكثون في النار أبدا لا يخرجون منها.\" SRC: M1,N1,K2"
+ },
+ "99.note.4b4ac28f8b6196bd": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "EN softens S1's 'عذابهم' (torment) to 'distress' while AR adds 'حسرتهم' (not in S1), and EN softens T2's 'يقدر على ما يشاء' to 'does what He wills'. EN: \"Al-Sa'di explains why lifeless idols enter Hell though they bear no guilt: to expose the falsehood of those who took them as gods and increase their torment. Al-Tabari adds that true deity belongs only to One who has power over whatever He wills and nothing can overpower Him.\" AR: \"يوضح السعدي الحكمة من دخول الأصنام النار وهي جماد لا ذنب عليه: بيان كذب من اتخذها آلهة وزيادة عذابهم. ويضيف الطبري أن الألوهية لا تصلح إلا لمن يقدر على ما يشاء ولا يقهره شيء.\""
+ },
+ "99.vocab5.5e23de53b0be812b": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "99.vocab8.-70768e8cc162cb6e": {
+  "verdict": "partly",
+  "id": "T4",
+  "why": "Word 8 is only خالدون, without neighbor word 7 فيها; AR includes 'فيها' from the neighbor word while EN omits it. EN: \"abiding forever without end\" AR: \"خالدون: ماكثون أبدا بلا نهاية\""
+ },
+ "100.theme.3d51e38d9689c702": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "100.note.5d0653072a04dab2": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "100.similar.55d05b45dd1a8d3e": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "100.vocab2.-2ed5eb30820afc8a": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "101.theme.077ab7b788379cec": {
+  "verdict": "partly",
+  "id": "T5",
+  "why": "EN says 'unjustly worshipped' while AR and T5 specify that they were obedient to Allah and disliked being worshipped ('وهم كارهون لذلك'). EN: \"Those for whom Allah's prior decree of good fortune and Paradise has gone forth are kept far away from Hellfire, never entering or nearing it; this covers obedient beings worshipped besides Allah against their will, like Isa and the angels, and everyone destined for Paradise.\" AR: \"إن الذين سبق لهم في علم الله الفوز بالسعادة والجنة مبعدون عن نار جهنم، لا يدخلونها ولا يقربونها؛ ويشمل ذلك الطائعين الذين عبدهم الناس من دون الله وهم كارهون لذلك كعيسى والملائكة، وكل من سبقت له السعادة.\""
+ },
+ "101.prayer.-18a8d7eee496cb2b": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "101.similar.-7e17c85558cac74": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "101.vocab5.3af89de29495206d": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "101.vocab8.-d02f344f8100710": {
+  "verdict": "partly",
+  "id": "S2",
+  "why": "Word 8 is only مبعدون, without neighbor word 7 عنها; both EN ('it') and AR ('عنها ... لا يدخلونها ولا يقربونها') pull in the neighbor word, and AR adds 'لا يدخلونها' absent from EN. EN: \"kept far away, kept distant\" AR: \"مبعدون: مقصون بعيدون\""
+ },
+ "102.theme.043a746bb0966b84": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "102.similar.-7a996bd90920d6de": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "102.vocab2.-2dbe0a86056e8a77": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "103.theme.2ea76fe6b2cd1a98": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "103.note.33b40bd1ca85eeb9": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "103.similar.1b2e678fa38f6be4": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "103.vocab2.-50210ac4929d8622": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "103.vocab4.799400f37b587537": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "104.theme.53c04e034d9aebff": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "104.note.4030860797f14263": {
+  "verdict": "supported",
+  "id": "T15"
+ },
+ "104.reflection.-46c37a9b5332558f": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "104.similar.3e18f588edaf8507": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "104.vocab1.-4115efd02aec9fb2": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "104.vocab4.-2dc7e901b59c8935": {
+  "verdict": "supported",
+  "id": "T15"
+ },
+ "105.theme.7210a7eac1cc200c": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "105.similar.-71389d5cb1e7d4af": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "105.vocab3.-96fdb5f5982a067": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "105.vocab6.64cebe881d4e5fcc": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "106.theme.1998bdc4f1ebc88c": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "106.note.-6535edb107715d7f": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "106.action.71b9c711d49cc952": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "106.vocab3.-158e3b22aaf488f5": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "Provision ('وزادا') is in uncited B3, not cited M1, B1, or B2; EN also has 'message' (from uncited E1) and omits 'benefit' ('منفعة') present in AR. EN: \"surely a sufficient benefit and provision reaching the goal\" AR: \"لبلاغا: لكفاية ومنفعة وزادا يبلغ الغاية\" SRC: M1,B1,B2,B3"
+ },
+ "107.theme.7e3336d9746ee5b4": {
+  "verdict": "partly",
+  "id": "B2",
+  "why": "B2 names only Ibn Abbas while B1 names Ibn Zayd; calling B2 'scholars note' ('ويذكر علماء') and B1 'though one view' ('قول آخر') exaggerates B2 and ranks two unranked views. EN: \"Allah sent Muhammad solely as a mercy to all worlds: whoever accepts it and believes finds happiness and salvation in both worlds. One view adds that non-believers received earthly mercy by being spared total destruction, while another restricts this mercy to believers.\" AR: \"ما أرسل الله محمدا إلا رحمة للعالمين: فمن قبل هذه الرحمة وآمن سعد ونجا في الدنيا والآخرة. وفي قول إنها شملت غير المؤمنين في الدنيا برفع عذاب الاستئصال عنهم، وفي قول آخر إنها خاصة بالمؤمنين.\""
+ },
+ "107.action.-1a91b5907c132e8e": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "107.vocab3.20b8e16b34c8f496": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "EN omits the basic meaning of رحمة ('mercy') at the start of the gloss. EN: \"a mercy, a blessing of guidance and rescue from punishment\" AR: \"رحمة: نعمة وهداية وإنقاذا من العذاب\""
+ },
+ "108.theme.0f43f1e27a2895e0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "108.vocab10.63981afc56c1c421": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "109.theme.744c2ffd962fa7ad": {
+  "verdict": "partly",
+  "id": "B1",
+  "why": "EN omits 'and war' ('والحرب') present in AR, B1, and K2; AR also adds 'بلا غدر', switches to 3rd person ('تنتظرهم') inside direct speech, and drops 'promised'. EN: \"If they turn away from Islam, Allah tells Muhammad to say: I have warned you openly so we stand equal in knowledge, also explained as declaring an open break and war; and I do not know whether the promised punishment or Resurrection is near or far.\" AR: \"إن أعرض هؤلاء عن الإسلام، يأمر الله محمدا أن يقول لهم: قد أنذرتكم علانية حتى استوينا في العلم به، وقيل أعلمتكم بالمفاصلة والحرب بيننا؛ ولا أعلم أقريب أم بعيد ما توعدون به من العذاب أو القيامة.\""
+ },
+ "109.similar.5992a601d62219ce": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "109.vocab3.12f6bf1a1118c527": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "109.vocab5.-5adc59644e713a09": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "110.theme.-20b4399b42fe73c9": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "110.reflection.587503ffbe172bcd": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "110.vocab2.-3d3fe0ee9e4e8056": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "110.vocab7.34e4e45950ca007c": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "111.theme.01829cd5772f0fdb": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "EN omits 'استدراج' (drawing them on, in M1/N1/AR), softens 'عقوبتهم أعظم' (greater punishment) to 'reckoning will be even heavier', and says 'brief' instead of 'temporary'. EN: \"Muhammad adds that he does not know why the punishment they demanded is delayed: perhaps this respite is a test drawing them on and a temporary worldly enjoyment until their appointed time ends, after which their punishment will be even greater.\" AR: \"يضيف محمد أنه لا يدري سبب تأخير العذاب الذي استعجلوه: فلعل هذا الإمهال اختبار واستدراج لهم وتمتع مؤقت بالدنيا حتى تنقضي آجالهم، ثم تكون عقوبتهم أعظم.\""
+ },
+ "111.vocab3.440c27a51382283b": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "111.vocab5.42ac0ef6ae0224b0": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "Word 5 is only ومتاع, without neighbor words إلى حين; 'temporary' ('مؤقت') glosses the neighbor words, and 'in this world' ('في الدنيا') is in uncited N1 rather than M1 or B1. EN: \"and worldly enjoyment\" AR: \"ومتاع: وتمتيع في الدنيا\" SRC: M1,N1,B1"
+ },
+ "112.theme.-57ec0bd685c87e22": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "112.note.-18ab10298774e10f": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "112.prayer.3df40f845ae91e79": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "112.similar.-29b874524237ef79": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "112.vocab2.5e7e8666c1ee8a81": {
+  "verdict": "partly",
+  "id": "B1",
+  "why": "Word 2 is only احكم, without neighbor word 3 بالحق; AR pulls in 'بالقضاء الحق' from word 3 while EN pulls in 'between us', so EN and AR also mismatch. EN: \"judge, decide decisively\" AR: \"احكم: افصل واقض\""
+ },
+ "112.vocab6.-7be031ec38ac119": {
+  "verdict": "partly",
+  "id": "S2",
+  "why": "AR adds 'والنصر' (victory), which is neither in EN ('help and aid') nor in cited M1 or S2. EN: \"the One sought for help and aid\" AR: \"المستعان: الذي يطلب منه العون والمساعدة\""
+ },
+ "83.prayer.7f5f8aafa57cb0ff": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "84.note.2519a50a82dbcaf4": {
+  "verdict": "partly",
+  "id": "B2",
+  "why": "B2 lists al-Hasan among most commentators holding the first view, while B3 is al-Hasan explaining where the added like came from (the offspring of his restored wealth and family), not a rival view on restoring his family; EN also loosens offspring (نسل) to equivalent increase. EN: \"Al-Baghawi notes commentators differed on restoring Ayyub's family and as many again; most, including al-Hasan, say Allah revived his family and children and gave him as many again, and al-Hasan said the like came from the offspring of his restored wealth and family. Al-Sa'di adds worshippers take him as a model in hardship.\" AR: \"يذكر البغوي اختلاف المفسرين في رد أهل أيوب ومثلهم معهم؛ فأكثرهم، ومنهم الحسن، على أن الله أحيا له أهله وأولاده وأعطاه مثلهم معهم، وقال الحسن إن المثل من نسل ماله وأهله الذين ردهم الله إليه. ويضيف السعدي أن العابدين يتخذونه قدوة عند الضر.\""
+ },
+ "84.vocab14.652ed8b169d2ff2e": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "85.vocab6.-33882b9ebcb9e54e": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "87.note.23643343f8e0e0e3": {
+  "verdict": "supported",
+  "id": "T7"
+ },
+ "93.vocab0.624b0c8349375f18": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "94.vocab7.-4aa632541e1693c6": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "95.theme.-208cf6e640efdda4": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "95.vocab0.-2e805120a28a8f54": {
+  "verdict": "partly",
+  "id": "K2",
+  "why": "حرام has a disputed non-standard sense in this verse, so the gloss should say \"here\" (هنا) rather than presenting impossible or decreed as its general meaning; EN also omits binding from AR's واجب مقدر. EN: \"and here: impossible; also explained as binding and decreed\" AR: \"وحرام: وهنا ممتنع ومستحيل، وقيل واجب مقدر\""
+ },
+ "96.theme.01a86488248a2d58": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "B1-B2 records a dispute over who \"they\" rushing from every high place refers to (Ya'juj and Ma'juj vs all creation rising from their graves), which the theme presents as settled. EN: \"At the end of time, the barrier of Ya'juj and Ma'juj, two great human tribes walled in by Dhul-Qarnayn, will be opened, and they will rush swiftly from every high place across the earth; another view says this rushing refers to all creation rising from their graves.\" AR: \"في آخر الزمان ينفتح سد يأجوج ومأجوج، وهما قبيلتان عظيمتان من بني آدم سد عليهما ذو القرنين، فينطلقون من كل مكان مرتفع مسرعين منتشرين في الأرض؛ وفي قول آخر إن المراد بمن يسرعون جميع الخلق يخرجون من قبورهم.\" SRC: M1,N1,S1,B2"
+ },
+ "98.vocab10.175a7f33564c40a0": {
+  "verdict": "supported",
+  "id": "B5"
+ },
+ "99.theme.265be5374a682df3": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "99.note.-1c85028ef7072878": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "99.vocab8.-3cf7e49e090f772": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "101.theme.-61badf7bc3cc80be": {
+  "verdict": "partly",
+  "id": "T5",
+  "why": "B1-B2 and T2-T5 report two differing views on who is meant (all granted prior bliss vs obedient beings worshipped besides Allah against their will), which the theme blends as settled without attributing them; EN also shifts في علم الله to prior decree and سبقت له السعادة to destined for Paradise. EN: \"Those whom Allah knew beforehand to be people of bliss and Paradise are kept far from Hellfire, never entering or nearing it. One view says this applies to all granted prior bliss; another says it means obedient beings worshipped against their will, like Isa and the angels.\" AR: \"إن الذين سبق في علم الله أنهم من أهل السعادة والجنة مبعدون عن نار جهنم، لا يدخلونها ولا يقربونها. فقيل: الآية عامة في كل من سبقت له السعادة، وقيل: المراد من عبد من دون الله وهو طائع له وكاره لعبادتهم، كعيسى والملائكة.\""
+ },
+ "101.vocab8.-5fb3bfbfd945c955": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "106.vocab3.-1e30301daf7594c9": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "107.theme.-44c22c1e58683e0": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "107.vocab3.-5ee58a6b540ba344": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "109.theme.0c4b7f25db905323": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "111.theme.64aaf3ba249f8bdd": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "111.vocab5.23a76713ba84eda1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "112.vocab2.4a3709c65a53ef71": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "112.vocab6.0951affc74ae72c3": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "84.note.7d843c34ca049667": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "95.vocab0.-38b6b4fabce31f2d": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "EN omits the basic meaning of وحرام (and forbidden), jumping straight to 'and here: impossible', while AR echoes the printed word ('وحرام:') instead of glossing its basic meaning, duplicates the conjunction 'و' ('وحرام: وهنا'), and adds 'ممتنع' without an EN counterpart. EN: \"and forbidden; here: precluded and impossible, also explained as binding and decreed\" AR: \"وممنوع؛ هنا ممتنع ومستحيل، وقيل: واجب مقدر\""
+ },
+ "96.theme.2b2a0bb52ee92ce4": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "101.theme.229cce9789bbb452": {
+  "verdict": "supported",
+  "id": "N1"
+ }
+}

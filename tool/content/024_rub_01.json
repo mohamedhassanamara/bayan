@@ -1,0 +1,858 @@
+{
+ "1": {
+  "theme": {
+   "en": "This is a surah Allah sent down, making it obligatory to act on its rulings, and in it He revealed clear verses so that believers may remember its rulings and act on them.",
+   "ar": "هذه سورة أنزلها الله، وأوجب العمل بأحكامها، وأنزل فيها آيات واضحات ليتذكر المؤمنون ما فيها من الأحكام ويعملوا به.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi notes two readings of the verb for making it binding: without doubling, it means making its rulings obligatory or setting out its prescribed punishments; with doubling, one explanation is spelling them out clearly, and another is stressing the abundance of obligations in it.",
+   "ar": "يذكر البغوي قراءتين في الفعل: فبالتخفيف يعني إيجاب أحكامها أو تقدير ما فيها من الحدود، وبالتشديد قيل يعني تفصيلها وبيانها، وقيل للتكثير لكثرة ما فيها من الفرائض.",
+   "src": [
+    "B3",
+    "B4",
+    "B5"
+   ]
+  },
+  "reflection": {
+   "en": "Which clear guidance in the Quran has stayed with you the longest?",
+   "ar": "أي هداية واضحة في القرآن بقيت راسخة في نفسك أطول مدة؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "and We made obligatory; also explained as We set out",
+    "ar": "وفرضناها: وأوجبنا العمل بها، وقيل قدرنا ما فيها",
+    "src": [
+     "M1",
+     "B4"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "signs, indications",
+    "ar": "آيات: دلالات",
+    "src": [
+     "N1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "clear, plain",
+    "ar": "بينات: واضحات مفسرات",
+    "src": [
+     "B6",
+     "K5"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "you take heed",
+    "ar": "تذكرون: تتعظون",
+    "src": [
+     "B6"
+    ]
+   }
+  ]
+ },
+ "2": {
+  "theme": {
+   "en": "Never-married, free, sane adult fornicators receive a hundred lashes each. Pity must not lead to dropping or lightening the punishment, if you believe in Allah and the Last Day, and let a group of believers witness it to deter them and others.",
+   "ar": "عقوبة الزانية والزاني الحرين البالغين العاقلين البكرين مئة جلدة لكل منهما، ولا يجوز أن تحمل الرقة على ترك الحد أو تخفيفه إن كنتم مصدقين بالله وباليوم الآخر، وليحضر إقامة الحد جمع من المؤمنين ردعا لهما ولغيرهما.",
+   "src": [
+    "M1",
+    "B1",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi explains that pity is a feeling in the heart that is not itself forbidden because a person does not choose it. Rather, as some scholars noted in al-Tabari, what is forbidden is letting that pity stop the prescribed punishment from being carried out.",
+   "ar": "يوضح البغوي أن الرأفة معنى في القلب ليس منهيا عنه لأنه ليس باختيار الإنسان، وإنما المنهي عنه كما قال بعض العلماء عند الطبري أن تمنع هذه الرأفة من إقامة حد الله.",
+   "src": [
+    "B2",
+    "T4"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "then flog, strike",
+    "ar": "فاجلدوا: فاضربوا",
+    "src": [
+     "B1",
+     "M1"
+    ]
+   },
+   {
+    "w": 11,
+    "en": "pity, tender mercy",
+    "ar": "رأفة: رقة ورحمة",
+    "src": [
+     "M1",
+     "T3"
+    ]
+   },
+   {
+    "w": 21,
+    "en": "and let them witness, attend",
+    "ar": "وليشهد: وليحضر",
+    "src": [
+     "M1",
+     "N2"
+    ]
+   },
+   {
+    "w": 23,
+    "en": "a group",
+    "ar": "طائفة: جماعة",
+    "src": [
+     "S4",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "3": {
+  "theme": {
+   "en": "Scholars differ on the meaning here: one explanation is that a fornicator only desires to marry a fornicatress or a polytheist woman, and likewise for a fornicatress; another is that it refers to the act of fornication itself. That is forbidden to believers.",
+   "ar": "اختلف العلماء في معنى الآية: فقيل إن الزاني لا يرغب في الزواج إلا من زانية أو مشركة وكذلك الزانية لا ترغب إلا في زان أو مشرك، وقيل إن المراد فعل الزنى نفسه. وذلك محرم على المؤمنين.",
+   "src": [
+    "M1",
+    "B1",
+    "K3",
+    "K5"
+   ]
+  },
+  "note": {
+   "en": "One report in al-Baghawi says it came down when some poor Emigrants in Madinah asked to marry polytheist women known for prostitution so they would support them. Al-Muyassar adds that on the marriage reading, marrying an unrepentant fornicator is forbidden until they repent.",
+   "ar": "يذكر البغوي رواية أنها نزلت حين أراد بعض فقراء المهاجرين في المدينة الزواج من بغايا مشركات لينفقن عليهم. ويضيف الميسر أن الآية على معنى الزواج تدل على تحريم نكاح الزاني أو الزانية حتى يتوبا.",
+   "src": [
+    "B1",
+    "B2",
+    "N2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "he marries; also explained as he commits fornication with",
+    "ar": "ينكح: يتزوج، وقيل يجامع في الزنى",
+    "src": [
+     "M1",
+     "K3"
+    ]
+   },
+   {
+    "w": 14,
+    "en": "and it was made forbidden",
+    "ar": "وحرم: وصار محرما وممنوعا",
+    "src": [
+     "M1",
+     "K5"
+    ]
+   }
+  ]
+ },
+ "4": {
+  "theme": {
+   "en": "Those who accuse chaste, free, adult women or men of fornication without bringing four upright witnesses must be flogged by the authorities with eighty lashes, their testimony must never be accepted, and they are those who depart from Allah's obedience.",
+   "ar": "الذين يتهمون النساء الحرائر البالغات العفائف، ومثلهن الرجال، بالزنى دون أن يأتوا بأربعة شهود عدول، على الحكام أن يجلدوهم ثمانين جلدة، وألا يقبلوا شهادتهم أبدا، وهم الخارجون عن طاعة الله.",
+   "src": [
+    "M1",
+    "N1",
+    "K2"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi lists five conditions for the accused to be counted chaste here: Islam, sanity, adulthood, freedom and chastity from fornication. If the accuser is enslaved, the flogging is forty lashes; if the accused lacks these conditions, a discretionary penalty applies. The punishment drops if the accused confesses or four witnesses testify.",
+   "ar": "يذكر البغوي خمسة شروط لإحصان المقذوف هنا: الإسلام والعقل والبلوغ والحرية والعفة من الزنى. فإن كان القاذف عبدا فعليه أربعون جلدة، وإن لم يكن المقذوف محصنا فعلى القاذف التعزير، ويسقط الحد إذا أقر المقذوف أو شهد أربعة شهود.",
+   "src": [
+    "B1",
+    "B2",
+    "B3"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "free, chaste women",
+    "ar": "المحصنات: النساء الحرائر العفائف",
+    "src": [
+     "S1",
+     "B4"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "upright witnesses",
+    "ar": "شهداء: شهود عدول",
+    "src": [
+     "N1",
+     "S2"
+    ]
+   },
+   {
+    "w": 18,
+    "en": "those who depart from Allah's obedience",
+    "ar": "الفاسقون: الخارجون عن طاعة الله",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "5": {
+  "theme": {
+   "en": "An exception is made for those who repent after making such an accusation and mend their ways, for Allah is Forgiving and Merciful. Scholars differ on whether repentance also restores acceptance of their testimony or only removes the status of disobedience.",
+   "ar": "وفي الآية استثناء للذين تابوا بعد القذف وأصلحوا أعمالهم، فإن الله غفور رحيم. وقد اختلف العلماء: هل تعيد التوبة قبول شهادتهم أم ترفع عنهم صفة الفسق فقط؟",
+   "src": [
+    "N1",
+    "K2",
+    "K4",
+    "K5"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir notes that scholars agree the flogging is already carried out and not affected. Malik, al-Shafi'i and Ahmad held that repentance restores their testimony, Abu Hanifah held their testimony remains rejected, and al-Sha'bi and al-Dahhak required them to admit their accusation was false.",
+   "ar": "يذكر ابن كثير أن العلماء متفقون على أن الجلد قد مضى ولا يتغير. وذهب مالك والشافعي وأحمد إلى أن التوبة تعيد قبول الشهادة، ورأى أبو حنيفة أنها تبقى مردودة، واشترط الشعبي والضحاك أن يعترف القاذف بأنه قال البهتان.",
+   "src": [
+    "K4",
+    "K5",
+    "K6"
+   ]
+  },
+  "prayer": {
+   "en": "Ask Allah to accept your repentance and help you mend any wrong you have done.",
+   "ar": "اسأل الله أن يتقبل توبتك وأن يعينك على إصلاح ما أخطأت فيه.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "they repented, turned back in remorse",
+    "ar": "تابوا: ندموا ورجعوا عن الذنب",
+    "src": [
+     "N1",
+     "M1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "and they improved their actions, replacing wrong with good",
+    "ar": "وأصلحوا: وأحسنوا أعمالهم وبدلوا إساءتهم إحسانا",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "6": {
+  "theme": {
+   "en": "Husbands who accuse their wives of fornication with no witnesses other than themselves have a way out before a judge: the husband testifies four times by Allah, in place of four witnesses, that he is truthful in his accusation.",
+   "ar": "الرجال الذين يتهمون زوجاتهم بالزنى وليس لهم شهود غير أنفسهم لهم مخرج أمام القاضي: فيشهد الواحد منهم أربع شهادات بالله، مقام أربعة شهود، أنه لصادق فيما رماها به.",
+   "src": [
+    "M1",
+    "N1",
+    "K2"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di notes that this applies to free wives, and explains why a husband's oaths stand in place of witnesses: a man would rarely accuse his wife of what also disgraces him unless truthful, and out of fear that children not his own be attributed to him.",
+   "ar": "يبين السعدي أن هذا الحكم في الزوجات الحرائر، ويوضح لماذا نابت شهادات الزوج مناب الشهود: فالأغلب أن الزوج لا يقدم على رمي زوجته بما يدنسه أيضا إلا إذا كان صادقا، وخوفا من إلحاق أولاد ليسوا منه به.",
+   "src": [
+    "S2",
+    "S3"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "they accuse of fornication",
+    "ar": "يرمون: يقذفون بالزنى",
+    "src": [
+     "B1",
+     "N1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "their wives",
+    "ar": "أزواجهم: نساءهم",
+    "src": [
+     "B1",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "7": {
+  "theme": {
+   "en": "In his fifth testimony, the husband confirms his oaths by calling Allah's curse upon himself if he is lying in what he accused his wife of. Once he completes this oath procedure, the punishment for false accusation drops from him.",
+   "ar": "في الشهادة الخامسة يؤكد الزوج شهاداته الأربع بالدعاء على نفسه بلعنة الله إن كان كاذبا فيما رماها به. فإذا أتم هذا اللعان سقط عنه حد القذف.",
+   "src": [
+    "M1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir notes that according to al-Shafi'i and many scholars, once the husband completes this li'an, the wife is permanently separated from him and he gives her her dowry.",
+   "ar": "يذكر ابن كثير أنه عند الشافعي وطائفة كثيرة من العلماء، إذا أتم الزوج هذا اللعان بانت منه زوجته وحرمت عليه أبدا، ويعطيها مهرها.",
+   "src": [
+    "K2",
+    "K3"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "and the fifth testimony, following the four",
+    "ar": "والخامسة: والشهادة التي تلي الأربع",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "8": {
+  "theme": {
+   "en": "The wife wards off the punishment that follows her husband's oaths by answering with four testimonies of her own by Allah that he is lying in what he accused her of.",
+   "ar": "تدفع الزوجة عن نفسها العقوبة المترتبة على شهادات زوجها بأن تقابلها بأربع شهادات بالله إنه لكاذب فيما رماها به.",
+   "src": [
+    "M1",
+    "S1",
+    "T1"
+   ]
+  },
+  "note": {
+   "en": "Al-Tabari notes that scholars differ on what punishment her oaths ward off: some say it is the prescribed punishment for fornication, while others say it is imprisonment.",
+   "ar": "يذكر الطبري أن العلماء اختلفوا في المراد بالعذاب الذي تدفعه شهاداتها: فقال بعضهم إنه حد الزنى، وقال آخرون إنه الحبس.",
+   "src": [
+    "T1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "and it wards off, repels",
+    "ar": "ويدرأ: ويدفع",
+    "src": [
+     "S1",
+     "B1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "the punishment, here the prescribed penalty or, in another view, imprisonment",
+    "ar": "العذاب: العقوبة، والمراد هنا الحد، وقيل الحبس",
+    "src": [
+     "N1",
+     "T1"
+    ]
+   }
+  ]
+ },
+ "9": {
+  "theme": {
+   "en": "In her fifth testimony, the wife calls Allah's anger upon herself if her husband is truthful in his accusation. Once both spouses complete the procedure, permanent separation takes place between them.",
+   "ar": "في الشهادة الخامسة تدعو الزوجة على نفسها بغضب الله إن كان زوجها صادقا فيما رماها به. فإذا تم اللعان بينهما وقعت الفرقة بينهما إلى الأبد.",
+   "src": [
+    "M1",
+    "N1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi notes that her oaths only ward off the punishment, and do not drop it if the husband establishes proof. Scholars also differ if a husband refuses the oaths: some hold he is imprisoned until he swears, while others hold he receives the punishment for false accusation.",
+   "ar": "يذكر البغوي أن لعان المرأة لا يترتب عليه إلا سقوط الحد عنها، ولا يسقطه إذا أقام الزوج بينة. كما اختلف العلماء في الزوج إذا امتنع عن اللعان: فقيل يكون جزاؤه الحبس حتى يلاعن، وقيل عليه حد القذف.",
+   "src": [
+    "B2",
+    "B3",
+    "B4"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "and the fifth testimony, following the four",
+    "ar": "والخامسة: والشهادة التي تلي الأربع",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   }
+  ]
+ },
+ "10": {
+  "theme": {
+   "en": "Were it not for Allah's grace and mercy upon you, and that He accepts repentance and is Wise in His laws, He would have hastened punishment and exposure for sins, or, in another explanation, brought upon the lying spouse what they invoked.",
+   "ar": "لولا فضل الله عليكم ورحمته بكم، وأنه تواب يقبل التوبة وحكيم في شرعه، لعاجلكم بالعقوبة على الذنوب وفضحكم بها، أو، على قول آخر، لأحل بالكاذب من المتلاعنين ما دعا به على نفسه.",
+   "src": [
+    "M1",
+    "N1",
+    "T1"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi and al-Tabari point out that the outcome of \"were it not\" is left unstated because the listener already understands it: instead of hastening punishment, Allah concealed sins out of mercy and warded off the prescribed punishment through li'an.",
+   "ar": "ينبه البغوي والطبري إلى أن جواب «لولا» محذوف لمعرفة السامع بالمراد: فبدل تعجيل العقوبة ستر الله الذنوب رحمة منه، ودفع الحد باللعان.",
+   "src": [
+    "B1",
+    "T1",
+    "T2"
+   ]
+  },
+  "reflection": {
+   "en": "Have you ever felt grateful for Allah's mercy in concealing faults rather than exposing them?",
+   "ar": "هل شعرت يوما بالامتنان لرحمة الله في ستر العيوب بدل فضحها؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 7,
+    "en": "ever-accepting of repentance, turning with mercy to those who return",
+    "ar": "تواب: يقبل التوبة ويعود بالرحمة على من يرجع عن المعاصي",
+    "src": [
+     "B1",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "11": {
+  "theme": {
+   "en": "Those who slandered Aishah, Mother of the Believers, are a group linked to you. Do not think it bad; it is good, bringing her vindication, reward and testing. Each participant gets the penalty for the sin earned, and whoever bore the greater part faces a great punishment.",
+   "ar": "الذين جاؤوا بالبهتان على عائشة أم المؤمنين جماعة تنتسب إليكم. لا تظنوه سوءا لكم، وإنما هو خير لما فيه من تبرئتها والثواب وتمحيص المؤمنين. ولكل من شارك فيه جزاء ما اكتسبه من الإثم، وللذي تحمل معظمه عذاب عظيم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "During a military expedition, Aishah lost her necklace and stayed behind to find it; the army marched on without noticing. Safwan ibn al-Mu'attal found her and led her on his mount back to the camp without speaking. Abdullah ibn Ubayy, leader of the hypocrites, spread slander about it until the Quran cleared her.",
+   "ar": "في إحدى الغزوات انقطع عقد عائشة فانحبست في طلبه، فرحل الجيش ولم يفقدوها. فرآها صفوان بن المعطل فأركبها راحلته وجاء يقودها إلى الجيش دون كلام بينهما. فأشاع عبد الله بن أبي رأس المنافقين الإفك حول ذلك حتى نزل القرآن ببراءتها.",
+   "src": [
+    "S1",
+    "S2",
+    "K2",
+    "K3"
+   ]
+  },
+  "reflection": {
+   "en": "Can you recall a difficult moment that later brought an unexpected good?",
+   "ar": "هل تذكر وقتا صعبا مر بك ثم جلب خيرا لم تكن تتوقعه؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "with the slander, the worst lie",
+    "ar": "بالإفك: بالبهتان وأشنع الكذب",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "a group",
+    "ar": "عصبة: جماعة",
+    "src": [
+     "M1",
+     "K2"
+    ]
+   },
+   {
+    "w": 23,
+    "en": "the greater part of it",
+    "ar": "كبره: معظمه",
+    "src": [
+     "M1",
+     "N2"
+    ]
+   }
+  ]
+ },
+ "12": {
+  "theme": {
+   "en": "Believers are reproved for what crossed their minds when they heard the slander against Aishah: why did believing men and women not think well of their fellow believers, assuming them free of that accusation, and say that this is a clear lie?",
+   "ar": "يعاتب الله المؤمنين على ما وقع في أنفسهم حين سمعوا الإفك في عائشة: هلا ظن المؤمنون والمؤمنات بإخوانهم المؤمنين خيرا، وهو السلامة من تلك التهمة، وقالوا إن هذا كذب واضح؟",
+   "src": [
+    "M1",
+    "N1",
+    "T1"
+   ]
+  },
+  "note": {
+   "en": "Why does the verse say \"of themselves\"? Al-Hasan explained that believers are like a single self, so it refers to their fellow believers. Ibn Kathir also explains it as measuring the claim against oneself: if one would not do such a thing, the Mother of the Believers is even further above it.",
+   "ar": "لماذا قالت الآية «بأنفسهم»؟ فسر الحسن ذلك بأن المؤمنين كنفس واحدة، فالمراد أهل دينهم وإخوانهم. وفسرها ابن كثير أيضا بقياس الكلام على النفس: فما دام لا يليق بهم، فأم المؤمنين أولى بالبراءة منه.",
+   "src": [
+    "B1",
+    "K2"
+   ]
+  },
+  "action": {
+   "en": "When you hear a troubling rumour about someone, think well of them and refuse to pass it on.",
+   "ar": "إذا سمعت إشاعة سيئة عن أحد، فأحسن به الظن وامتنع عن نقلها.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "why not",
+    "ar": "لولا: هلا",
+    "src": [
+     "B1",
+     "K2"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "of themselves, here meaning of their fellow believers",
+    "ar": "بأنفسهم: بذواتهم، والمراد هنا بإخوانهم المؤمنين",
+    "src": [
+     "B1",
+     "M1"
+    ]
+   },
+   {
+    "w": 11,
+    "en": "clear, plain",
+    "ar": "مبين: واضح بين",
+    "src": [
+     "M1",
+     "B3"
+    ]
+   }
+  ]
+ },
+ "13": {
+  "theme": {
+   "en": "Why did those who accused Aishah not bring four upright witnesses to confirm their claim? Since they failed to bring witnesses, they are counted as liars in Allah's judgment.",
+   "ar": "هلا أتى المفترون على عائشة بأربعة شهود عدول يثبتون صحة قولهم؟ فلما لم يأتوا بالشهود فهم في حكم الله كاذبون.",
+   "src": [
+    "M1",
+    "N1",
+    "K2"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di notes the phrasing \"with Allah\": even if accusers felt certain in their own minds, Allah's judgment counts them as liars because speaking without four witnesses is forbidden, to protect a Muslim's honour. Al-Baghawi adds another view: in Aishah's case, it also means liars in Allah's knowledge.",
+   "ar": "ينبه السعدي إلى قوله «عند الله»: فحتى لو تيقن القاذفون ذلك في أنفسهم، فإنهم كاذبون في حكم الله لأنه حرم التكلم به دون أربعة شهود، تعظيما لحرمة عرض المسلم. ويضيف البغوي قولا آخر في شأن عائشة: أنهم كاذبون في علم الله وغيبه.",
+   "src": [
+    "S1",
+    "B2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "upright witnesses",
+    "ar": "شهداء: شهود عدول",
+    "src": [
+     "N1",
+     "S1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "so since, when",
+    "ar": "فإذ: فحين",
+    "src": [
+     "N1",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "14": {
+  "theme": {
+   "en": "Were it not for Allah's grace and mercy toward the believers in this world and the next, not hastening their punishment and accepting their repentance, a great punishment would have touched them for delving into the slander against the Mother of the Believers.",
+   "ar": "لولا فضل الله على المؤمنين ورحمته بهم في الدنيا والآخرة، فلم يعاجلهم بالعقوبة وتاب على من تاب منهم، لأصابهم عذاب عظيم بسبب ما خاضوا فيه من الإفك على أم المؤمنين.",
+   "src": [
+    "M1",
+    "N1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir explains that this mercy refers to believers who slipped into the talk and were granted repentance, such as Mistah, Hassan and Hamnah bint Jahsh, not to the hypocrites like Abdullah ibn Ubayy who had no faith or righteous deeds to outweigh it.",
+   "ar": "يوضح ابن كثير أن هذه الآية فيمن كان عنده إيمان فرزقه الله التوبة، كمسطح وحسان وحمنة بنت جحش، وليس المراد بها المنافقين كعبد الله بن أبي بن سلول؛ لأنه ليس عندهم من الإيمان والعمل الصالح ما يقابل ذلك.",
+   "src": [
+    "K2",
+    "K3"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 8,
+    "en": "it would surely have afflicted you",
+    "ar": "لمسكم: لأصابكم",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 11,
+    "en": "you delved into",
+    "ar": "أفضتم: خضتم",
+    "src": [
+     "S1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "15": {
+  "theme": {
+   "en": "That warning was for passing the false slander from one tongue to another and repeating with your mouths what you had no knowledge of. You thought it an easy, light matter, while in the sight of Allah it is grave.",
+   "ar": "كان ذلك حين كنتم تروون هذا الإفك الباطل بعضكم عن بعض، وترددون بأفواهكم كلاما لا علم لكم به، وتظنونه أمرا سهلا يسيرا، مع أنه عظيم عند الله.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di highlights two forbidden acts here: speaking falsehood and speaking without knowledge, warning that treating a sin lightly does not lessen its penalty but doubles it and makes repeating it easier. Ibn Kathir also notes a reading of the first verb from Aishah meaning persistent lying.",
+   "ar": "ينبه السعدي إلى محظورين هنا: التكلم بالباطل والقول بلا علم، ويحذر من أن التهاون بالذنب لا يخفف عقوبته بل يضاعفه ويسهل الوقوع فيه مرة أخرى. ويذكر ابن كثير أيضا قراءة لعائشة في الفعل الأول بمعنى الكذب الذي يستمر عليه صاحبه.",
+   "src": [
+    "S2",
+    "S5",
+    "K2"
+   ]
+  },
+  "reflection": {
+   "en": "What kind of everyday talk do people treat lightly even though it harms others?",
+   "ar": "ما الكلام اليومي الذي يتهاون به الناس مع أنه يؤذي غيرهم؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "you pass it on from one to another",
+    "ar": "تلقونه: يرويه بعضكم عن بعض",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 11,
+    "en": "easy, light",
+    "ar": "هينا: يسيرا سهلا",
+    "src": [
+     "K4",
+     "B2"
+    ]
+   }
+  ]
+ },
+ "16": {
+  "theme": {
+   "en": "Believers are told they should have rejected the slander upon hearing it, saying: it is not lawful or right for us to speak of this; glory be to You, our Lord, this accusation against the Prophet's wife is a great lie.",
+   "ar": "يوجه الله المؤمنين إلى ما كان ينبغي لهم عند سماع الإفك، وهو أن يقولوا: ما يحل ولا يصح لنا الكلام بهذا الأمر، تنزيها لك ربنا، إن هذا القول في زوجة رسولك كذب عظيم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi explains that saying \"glory be to You\" here expresses astonishment, and that the word for slander describes a lie so huge it leaves the listener stunned. One report he mentions says the verse agreed with what Abu Ayyub al-Ansari said when he heard the rumours.",
+   "ar": "يوضح البغوي أن لفظ «سبحانك» هنا للتعجب، وأن البهتان هو الكذب العظيم الذي يبهت السامع ويحيره من عظمته. ويذكر في بعض الأخبار أن الآية نزلت على وفق ما قاله أبو أيوب الأنصاري حين سمع كلام الناس.",
+   "src": [
+    "B1",
+    "B2",
+    "B3"
+   ]
+  },
+  "action": {
+   "en": "If someone starts speaking ill of an absent person, steer the conversation away or step back.",
+   "ar": "إذا بدأ أحد بالطعن في شخص غائب، فاصرف الحديث إلى غيره أو اعتزله.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 10,
+    "en": "glory be to You, declaring You free of imperfection; here also showing astonishment",
+    "ar": "سبحانك: تنزيها لك ربنا، والمراد هنا أيضا التعجب",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 12,
+    "en": "a lie that stuns and bewilders",
+    "ar": "بهتان: كذب يبهت ويحير",
+    "src": [
+     "B1",
+     "S2"
+    ]
+   }
+  ]
+ },
+ "17": {
+  "theme": {
+   "en": "Allah reminds, advises and forbids the believers from ever returning to the like of this false accusation against an innocent person, if they believe in Him.",
+   "ar": "يذكر الله المؤمنين وينصحهم وينهاهم عن العودة أبدا إلى مثل هذا الاتهام الكاذب لبريء، إن كانوا مؤمنين به.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di notes that the closing condition shows sincere faith restrains a believer from committing forbidden acts, and that Allah's admonitions should be met with acceptance, submission and gratitude. Ibn Kathir adds that the warning is addressed to believers, while disbelievers have a different ruling.",
+   "ar": "ينبه السعدي إلى أن الشرط في ختام الآية يدل على أن الإيمان الصادق يمنع صاحبه من الإقدام على المحرمات، وأن مواعظ الله ينبغي مقابلتها بالقبول والتسليم والشكر. ويضيف ابن كثير أن هذا الخطاب للمؤمنين، أما الكفار فلهم حكم آخر.",
+   "src": [
+    "S1",
+    "S2",
+    "K2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "He admonishes you, advises and forbids you",
+    "ar": "يعظكم: يذكركم وينصحكم وينهاكم",
+    "src": [
+     "M1",
+     "N1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "18": {
+  "theme": {
+   "en": "Allah makes clear to you the verses containing His legal rulings and admonitions. He is All-Knowing of your deeds, nothing of them is hidden from Him and He will repay you for them, and Wise in His legislation and management.",
+   "ar": "يوضح الله لكم الآيات المشتملة على أحكامه الشرعية ومواعظه. وهو عليم بأفعالكم لا يخفى عليه منها شيء وسيجازيكم عليها، حكيم في شرعه وتدبيره.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di notes that from Allah's complete knowledge and wisdom, He teaches His servants from His knowledge, though the benefit returns to them at all times. Ibn Kathir explains that He knows what sets His servants right, and is Wise in His laws and His decree.",
+   "ar": "يذكر السعدي أن من تمام علم الله وحكمته أنه يعلم عباده من علمه، مع أن نفع ذلك يعود لمصالحهم في كل وقت. ويوضح ابن كثير أنه عليم بما يصلح عباده، حكيم في شرعه وقدره.",
+   "src": [
+    "S2",
+    "K2"
+   ]
+  },
+  "prayer": {
+   "en": "Ask Allah for clear understanding of His verses and wisdom in acting upon them.",
+   "ar": "اسأل الله فهما واضحا لآياته وحكمة في العمل بها.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "and He makes clear, explains",
+    "ar": "ويبين: ويوضح",
+    "src": [
+     "M1",
+     "K2"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "the verses, here Allah's proofs in His commands and prohibitions",
+    "ar": "الآيات: آيات الله، والمراد هنا حججه في أمره ونهيه",
+    "src": [
+     "M1",
+     "T1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "19": {
+  "theme": {
+   "en": "Those who love for immorality or slander to spread among believers face a painful punishment in this world, through the prescribed penalty, and the Fire in the next unless they repent. Allah knows their lies and what benefits His servants, while you do not.",
+   "ar": "الذين يحبون أن تنتشر الفواحش أو القذف بين المؤمنين لهم عذاب موجع في الدنيا بإقامة الحد عليهم، وعذاب النار في الآخرة إن لم يتوبوا. والله يعلم كذبهم وما فيه مصلحة عباده، وأنتم لا تعلمون ذلك.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di observes that if this severe warning applies to merely wishing in the heart for indecency to become widely known among believers, speaking of it and spreading it is even graver. This protects believers' honour just as Allah protected their lives and property.",
+   "ar": "ينبه السعدي إلى أنه إذا كان هذا الوعيد لمجرد محبة شيوع الفاحشة بالقلب، فإن إظهارها ونقلها أعظم جرما. وفي هذا صيانة لأعراض المؤمنين كما صان الله دماءهم وأموالهم.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "it spreads, becomes widely known",
+    "ar": "تشيع: تنتشر وتذيع",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "immorality, disgraceful acts",
+    "ar": "الفاحشة: الأمور الشنيعة والمنكرات",
+    "src": [
+     "S1",
+     "M1"
+    ]
+   },
+   {
+    "w": 11,
+    "en": "painful",
+    "ar": "أليم: موجع",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "20": {
+  "theme": {
+   "en": "Were it not for Allah's grace and mercy upon those who fell into the slander, and that He is Compassionate and Merciful, He would have hastened punishment upon them and not explained these rulings and admonitions.",
+   "ar": "لولا فضل الله على من وقع في حديث الإفك ورحمته بهم، وأنه رؤوف رحيم، لعاجلهم بالعقوبة ولما بين لهم هذه الأحكام والمواعظ.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi and al-Tabari note that the outcome of \"were it not\" is left unstated because the listener understands it. Ibn Abbas said it refers to Mistah, Hassan and Hamnah, and Ibn Kathir adds that Allah accepted the repentance of those who turned back and purified those punished by the prescribed penalty.",
+   "ar": "يذكر البغوي والطبري أن جواب «لولا» محذوف لمعرفة السامع بالمراد. وقال ابن عباس إن المراد مسطح وحسان وحمنة، ويضيف ابن كثير أن الله تاب على من تاب منهم وطهر بالحد من نالته العقوبة.",
+   "src": [
+    "B1",
+    "K2",
+    "T1"
+   ]
+  },
+  "prayer": {
+   "en": "Thank Allah for His compassion and ask Him to keep you within His mercy.",
+   "ar": "اشكر الله على رأفته واسأله أن يبقيك في رحمته.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 7,
+    "en": "compassionate, of wide mercy",
+    "ar": "رؤوف: ذو رحمة واسعة",
+    "src": [
+     "N1",
+     "M1"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,835 @@
+{
+ "19": {
+  "theme": {
+   "en": "Here are two disputing groups arguing about their Lord, each claiming to be right: the believers and the disbelievers. Fire will surround those who disbelieved just as garments surround the wearer, and scalding hot water will pour down over their heads.",
+   "ar": "هذان فريقان متخاصمان في ربهما، كل منهما يدعي أنه محق: فريق الإيمان وفريق الكفر. فأما الذين كفروا فتحيط بهم النار مثل إحاطة الثياب بلابسها، وينصب من فوق رؤوسهم ماء متناه في الحرارة.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Scholars differed on these two disputing parties: one report says they are the believers and Quraysh polytheists who duelled at Badr (Ali, Hamzah and Ubaydah against Utbah, Shaybah and al-Walid), another says the Muslims and People of the Book, and another says believers and disbelievers generally.",
+   "ar": "اختلف المفسرون في المراد بالخصمين: فقيل هما المؤمنون ومشركو قريش الذين تبارزوا يوم بدر (علي وحمزة وعبيدة، وعتبة وشيبة والوليد)، وقيل هما المسلمون وأهل الكتاب، وقيل هما المؤمنون والكافرون عموما.",
+   "src": [
+    "K2",
+    "K3",
+    "K4",
+    "T1",
+    "T9"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "two disputing parties",
+    "ar": "خصمان: فريقان متخاصمان",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 16,
+    "en": "the scalding, intensely hot water",
+    "ar": "الحميم: الماء المتناهي في الحرارة",
+    "src": [
+     "M1",
+     "S2"
+    ]
+   }
+  ]
+ },
+ "20": {
+  "theme": {
+   "en": "With that scalding water poured over the disbelievers in the Fire, everything inside their bellies is melted from its intense heat, and its heat reaches their skins, roasting and melting them.",
+   "ar": "بذلك الماء الشديد الحرارة المنصب على الكفار في النار يذوب ما في بطونهم من الأحشاء لشدة حره، ويصل حره إلى جلودهم فيذيبها ويشويها.",
+   "src": [
+    "M1",
+    "N1",
+    "B1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "is melted by intense heat",
+    "ar": "يصهر: تذيبه الحرارة الشديدة",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "21": {
+  "theme": {
+   "en": "The disbelievers in the Fire will also face iron hammers held by stern, harsh angels, who strike their heads and beat them down with them.",
+   "ar": "وللكفار في النار أيضا مطارق من حديد بيد الملائكة الغلاظ الشداد، يضربون بها رؤوسهم ويقمعونهم بها.",
+   "src": [
+    "M1",
+    "N1",
+    "S1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "hammers, whips for harsh striking",
+    "ar": "مقامع: مطارق وسياط للضرب العنيف",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "22": {
+  "theme": {
+   "en": "Whenever these disbelievers try to leave the Fire out of intense distress and anguish, its keepers return them to it and say in rebuke: taste the punishment of the burning Fire.",
+   "ar": "كلما حاول هؤلاء الكفار الخروج من النار لشدة الغم والكرب، يعيدهم خزنتها إليها ويقولون لهم توبيخا: ذوقوا عذاب النار المحرق.",
+   "src": [
+    "M1",
+    "N2",
+    "S1",
+    "T2",
+    "T4"
+   ]
+  },
+  "prayer": {
+   "en": "Ask Allah for His mercy and protection from the Fire, and turn to Him in repentance.",
+   "ar": "اسأل الله رحمته ووقايته من النار، وأقبل عليه بالتوبة.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 6,
+    "en": "intense distress, choking anguish",
+    "ar": "غم: كرب شديد يأخذ بالأنفاس",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 11,
+    "en": "the burning fire",
+    "ar": "الحريق: النار المحرقة",
+    "src": [
+     "M1",
+     "B3",
+     "T7"
+    ]
+   }
+  ]
+ },
+ "23": {
+  "theme": {
+   "en": "As for the party of faith, Allah admits those who believe and do righteous deeds into gardens of lasting bliss with rivers flowing beneath their palaces and trees. There Allah adorns them with bracelets of gold and pearls, and their garments are silk, for both men and women.",
+   "ar": "أما فريق الإيمان، فيدخل الله الذين آمنوا وعملوا الصالحات جنات دائمة النعيم تجري الأنهار من تحت قصورها وأشجارها. ويزينهم الله فيها بأساور من ذهب ولؤلؤ، ويكون لباسهم فيها الحرير، للرجال والنساء جميعا.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi notes that silk, forbidden to men in this world, is worn by the people of Paradise. He and al-Tabari also note two accepted readings of the word for pearls: one linking it to gold, the other placing it alongside bracelets as adornment.",
+   "ar": "يذكر البغوي أن الحرير الذي حرمه الله على الرجال في الدنيا يكون لباس أهل الجنة. كما يشير هو والطبري إلى قراءتين في لفظ اللؤلؤ: قراءة بالخفض عطفا على الذهب، وقراءة بالنصب عطفا على موضع الأساور.",
+   "src": [
+    "B1",
+    "B2",
+    "T2",
+    "T4"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 12,
+    "en": "they are adorned with jewelry",
+    "ar": "يحلون: يتزينون بالحلي",
+    "src": [
+     "M1",
+     "K3"
+    ]
+   },
+   {
+    "w": 15,
+    "en": "bracelets that adorn the hands",
+    "ar": "أساور: جمع سوار يزين اليد",
+    "src": [
+     "B1",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "24": {
+  "theme": {
+   "en": "Allah guided these believers in this world to good speech, such as the testimony of faith and praising Allah, and guided them to the praiseworthy path of Islam that leads to Paradise.",
+   "ar": "هدى الله هؤلاء المؤمنين في الدنيا إلى القول الطيب، مثل كلمة التوحيد وحمد الله والثناء عليه، وهداهم إلى طريق الإسلام المحمود الموصل إلى الجنة.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Scholars explained good speech as the testimony of faith, words of remembrance, the Quran, or the believers' praise in Paradise. Al-Sa'di notes that {{ayah:22:24:7-8}} can mean either the praiseworthy path of Islam or the path leading to Allah, the Praiseworthy.",
+   "ar": "فسر العلماء القول الطيب بكلمة التوحيد، أو الذكر، أو القرآن، أو حمد أهل الجنة لربهم. ويوضح السعدي أن {{ayah:22:24:7-8}} يحتمل معنيين: الصراط المحمود وهو الإسلام، أو صراط الله الحميد الموصل إليه.",
+   "src": [
+    "B1",
+    "B2",
+    "B3",
+    "S2",
+    "S3"
+   ]
+  },
+  "reflection": {
+   "en": "When a conversation turns tense or rushed, how do you choose words that stay truthful and good?",
+   "ar": "حين يشتد حديث أو يتسارع، كيف تختار كلمات تبقى صادقة وطيبة؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 7,
+    "en": "path, way, here meaning the religion",
+    "ar": "صراط: طريق، والمراد هنا الدين",
+    "src": [
+     "M1",
+     "T6"
+    ]
+   }
+  ]
+ },
+ "25": {
+  "theme": {
+   "en": "Those who disbelieve, block people from Islam and bar believers from the Sacred Mosque, as the polytheists did at al-Hudaybiyah, face painful punishment. Allah made that Mosque equal for Makkah's residents and outside visitors, and whoever deliberately intends sinful wrongdoing there will taste painful punishment.",
+   "ar": "الذين كفروا ويصدون الناس عن الإسلام ويمنعون المؤمنين من المسجد الحرام، كما فعل المشركون عام الحديبية، لهم عذاب أليم. فقد جعل الله هذا المسجد سواء لأهل مكة المقيمين فيه والقادمين من خارجها، ومن يرد فيه ميلا عن الحق بالمعصية عامدا يذقه الله عذابا أليما.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di highlights the exceptional sanctity of the Sacred Mosque: elsewhere a person is punished only for carrying out wrongdoing, whereas in the Haram even intending wrongdoing brings punishment, showing how deeply it must be revered.",
+   "ar": "يبرز السعدي شدة حرمة المسجد الحرام: ففي غيره لا يستحق العبد العقوبة إلا بفعل الظلم، أما في الحرم فمجرد إرادة الظلم والإلحاد موجبة للعذاب، مما يدل على وجوب تعظيمه واحترامه.",
+   "src": [
+    "S2",
+    "S4"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 13,
+    "en": "the resident",
+    "ar": "العاكف: المقيم",
+    "src": [
+     "M1",
+     "B5"
+    ]
+   },
+   {
+    "w": 15,
+    "en": "the visitor arriving from outside",
+    "ar": "الباد: الطارئ القادم من غير أهله",
+    "src": [
+     "M1",
+     "B5"
+    ]
+   },
+   {
+    "w": 19,
+    "en": "with deviation from the truth",
+    "ar": "بإلحاد: بميل عن الحق",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "26": {
+  "theme": {
+   "en": "Remember when Allah showed and prepared the site of the Sacred House for Ibrahim after it was unknown, commanding him to associate nothing with Him and to purify His House from physical impurities and polytheism for those who circle it and pray there.",
+   "ar": "اذكر حين بين الله لإبراهيم مكان البيت وهيأه له بعد أن كان مجهولا، وأمره ألا يشرك به شيئا، وأن يطهر بيته من الأنجاس الحسية والشرك للطائفين به والمصلين فيه.",
+   "src": [
+    "M1",
+    "N1",
+    "S2"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di notes that Allah called the Ka'bah My House to honor it and deepen love for it in people's hearts, and that purifying it also includes keeping it free of idle or loud voices that disturb those praying and circling.",
+   "ar": "ينبه السعدي إلى أن الله أضاف البيت إلى نفسه لشرفه ولتعظم محبته في القلوب، وأن من تطهيره أيضا تنزيهه عن الأصوات اللاغية والمرتفعة التي تشوش على المصلين والطائفين.",
+   "src": [
+    "S2",
+    "S4"
+   ]
+  },
+  "action": {
+   "en": "Next time you are in a mosque, keep your voice low and avoid idle talk so others can pray in peace.",
+   "ar": "في زيارتك القادمة للمسجد، اخفض صوتك وتجنب اللغو حتى يصلي الآخرون في هدوء.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "we showed and prepared",
+    "ar": "بوأنا: بينا وهيأنا",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 12,
+    "en": "for those who circle the House",
+    "ar": "للطائفين: للذين يطوفون بالبيت",
+    "src": [
+     "B5",
+     "M1"
+    ]
+   },
+   {
+    "w": 13,
+    "en": "and those who pray, or in one view the residents",
+    "ar": "والقائمين: والمصلين، وقيل المقيمين",
+    "src": [
+     "N1",
+     "B5"
+    ]
+   }
+  ]
+ },
+ "27": {
+  "theme": {
+   "en": "Allah commanded Ibrahim to proclaim Hajj among the people: they will come to the Sacred House on foot and riding lean camels thinned by travel, arriving from every distant road.",
+   "ar": "أمر الله إبراهيم أن ينادي في الناس ويدعوهم إلى الحج؛ فيأتوا إلى البيت مشاة على أرجلهم، وركبانا على كل بعير ضامر خف لحمه من السير، تأتي بهم من كل طريق بعيد.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Some reports tell that Ibrahim asked how his voice could reach everyone, and Allah told him to make the call while He would convey it. Al-Sa'di notes that Allah's promise came true: people arrive on foot and riding from east and west.",
+   "ar": "تذكر بعض الروايات أن إبراهيم سأل كيف يبلغ صوته الناس، فأجابه الله: ناد وعلينا البلاغ. ويبين السعدي أن وعد الله قد تحقق، فأتى الناس البيت مشاة وركبانا من مشارق الأرض ومغاربها.",
+   "src": [
+    "K2",
+    "K3",
+    "S3"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "proclaim, call out",
+    "ar": "أذن: ناد وأعلم",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "walking on foot",
+    "ar": "رجالا: مشاة على أرجلهم",
+    "src": [
+     "M1",
+     "S2"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "a lean camel thinned by travel",
+    "ar": "ضامر: بعير خفيف اللحم من السير",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 12,
+    "en": "a road, a path",
+    "ar": "فج: طريق ومسلك",
+    "src": [
+     "M1",
+     "T6"
+    ]
+   }
+  ]
+ },
+ "28": {
+  "theme": {
+   "en": "Pilgrims come for religious and worldly benefits like forgiveness, reward and trade, and mention Allah's name in gratitude over the livestock He provided during the known days. They are commanded to eat from these sacrifices as a recommended act and feed the severely poor.",
+   "ar": "يحضر الحجاج لمنافع دينية ودنيوية كالمغفرة والثواب والتجارة، وليذكروا اسم الله شكرا على ما رزقهم من الأنعام في أيام معلومات، وهم مأمورون بالأكل من هذه الهدايا استحبابا وإطعام شديد الفقر.",
+   "src": [
+    "M1",
+    "N1",
+    "N2",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "Scholars differed on what the known days are: most explained them as the first ten days of Dhu al-Hijjah, while others said the Day of Sacrifice and the three days after it, since that is when sacrificial animals are slaughtered.",
+   "ar": "اختلف العلماء في المراد بالأيام المعلومات: فقال أكثر المفسرين هي الأيام العشرة الأولى من ذي الحجة، وقال آخرون هي يوم النحر وثلاثة أيام بعده، لأن نحر الهدايا يقع فيها.",
+   "src": [
+    "B3",
+    "B5",
+    "B8",
+    "K4"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "so that they witness, attend",
+    "ar": "ليشهدوا: ليحضروا",
+    "src": [
+     "B1",
+     "M1"
+    ]
+   },
+   {
+    "w": 1,
+    "en": "religious and worldly benefits",
+    "ar": "منافع: فوائد دينية ودنيوية",
+    "src": [
+     "S1",
+     "K2"
+    ]
+   },
+   {
+    "w": 14,
+    "en": "livestock: camels, cattle and sheep",
+    "ar": "الأنعام: الإبل والبقر والغنم",
+    "src": [
+     "M1",
+     "B7"
+    ]
+   }
+  ]
+ },
+ "29": {
+  "theme": {
+   "en": "Then the pilgrims should complete their remaining Hajj rites and exit ihram by shaving their hair, trimming their nails and removing accumulated dirt. They should fulfill the vows of Hajj, Umrah or sacrifice they bound themselves to, and perform tawaf around the Ancient House.",
+   "ar": "ثم ليكمل الحجاج ما بقي من مناسك حجهم ويتحللوا من الإحرام بحلق الشعر وقص الأظفار وإزالة الوسخ المتراكم، وليوفوا بما أوجبوه على أنفسهم من حج أو عمرة أو هدي، وليطوفوا بالبيت القديم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "their accumulated dirt and unkempt state from ihram",
+    "ar": "تفثهم: وسخهم وشعثهم المتراكم بسبب الإحرام",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "the ancient, freed from tyrants",
+    "ar": "العتيق: القديم المعتق من تسلط الجبابرة",
+    "src": [
+     "N1",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "30": {
+  "theme": {
+   "en": "Whoever honors Allah's sacred limits and rites will find it better for him with his Lord. Livestock are lawful for you, except what the Quran recites as forbidden like carrion and blood, overturning what the Arabs forbade of them. So shun the filth of idols and false speech.",
+   "ar": "من يعظم حرمات الله ومناسكه فذلك خير له عند ربه. وقد أحل الله لكم أكل الأنعام إلا ما حرمه فيما يتلى في القرآن كالميتة والدم، إبطالا لما كانت العرب تحرمه منها. فاجتنبوا القذارة التي هي الأوثان واجتنبوا قول الكذب والباطل.",
+   "src": [
+    "M1",
+    "M2",
+    "N1",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains that Allah's sacred things include every act of worship and boundary Allah commanded people to respect, such as the Hajj rites, the Haram and ihram. Honoring them means holding them in love and awe in the heart and performing them fully without laziness.",
+   "ar": "يوضح السعدي أن حرمات الله تشمل كل ما أمر الله باحترامه من عبادة أو غيرها، كالمناسك والحرم والإحرام. وتعظيمها يكون بإجلالها بالقلب ومحبتها وأدائها كاملة بلا تهاون ولا تكاسل.",
+   "src": [
+    "S2"
+   ]
+  },
+  "reflection": {
+   "en": "Which act of worship would look different if you approached it with unhurried care instead of habit?",
+   "ar": "أي عبادة سيتغير حالها لو أقبلت عليها بعناية وتمهل بدلا من العادة؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "sacred bounds that must not be violated",
+    "ar": "حرمات: ما لا يحل انتهاكه ويجب احترامه",
+    "src": [
+     "B3",
+     "S2"
+    ]
+   },
+   {
+    "w": 18,
+    "en": "the filth, the impurity",
+    "ar": "الرجس: القذر والقذارة",
+    "src": [
+     "M2",
+     "N2"
+    ]
+   },
+   {
+    "w": 23,
+    "en": "falsehood, lies",
+    "ar": "الزور: الكذب والباطل",
+    "src": [
+     "M2",
+     "N2"
+    ]
+   }
+  ]
+ },
+ "31": {
+  "theme": {
+   "en": "Be devoted solely to Allah, turning away from falsehood and associating no partner with Him. Whoever associates partners with Allah is like one who falls from the sky: either birds snatch him away, or the wind hurls him into a far-off place.",
+   "ar": "كونوا مخلصين العبادة لله وحده منحرفين عن الباطل، غير مشركين به شيئا. ومن يشرك بالله فكأنما سقط من السماء، فإما أن تخطفه الطير أو تقذفه الريح في مكان بعيد أشد البعد.",
+   "src": [
+    "M1",
+    "N1",
+    "K2"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di compares faith to a high, protected sky: leaving it exposes a person to harm like someone falling from the heights, whom devils tear at from every side. Al-Baghawi adds that the image shows how far the polytheist falls from reaching truth.",
+   "ar": "يشبه السعدي الإيمان بالسماء المرفوعة المحفوظة، فمن تركه صار كالساقط منها عرضة للبليات تتخطفه الشياطين من كل جانب. ويضيف البغوي أن المثل يبين شدة بعد المشرك عن بلوغ الحق.",
+   "src": [
+    "S3",
+    "B3"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "sincerely devoted, turning from falsehood to truth",
+    "ar": "حنفاء: مخلصون منحرفون عن الباطل إلى الحق",
+    "src": [
+     "K2",
+     "B1"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "fell down",
+    "ar": "خر: سقط",
+    "src": [
+     "M1",
+     "B2"
+    ]
+   },
+   {
+    "w": 12,
+    "en": "snatches him swiftly",
+    "ar": "فتخطفه: فتستلبه وتأخذه بسرعة",
+    "src": [
+     "B2",
+     "S2"
+    ]
+   },
+   {
+    "w": 20,
+    "en": "very distant, far-off",
+    "ar": "سحيق: بعيد أشد البعد",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "32": {
+  "theme": {
+   "en": "Such is what Allah has commanded of pure monotheism and avoiding idols and falsehood. Whoever honors Allah's symbols of religion, including the rites of Hajj and the sacrificial animals, shows that this reverence springs from the mindfulness of hearts that fear Allah.",
+   "ar": "ذلك ما أمر الله به من توحيده واجتناب الأوثان وقول الزور. ومن يعظم معالم دين الله، ومنها مناسك الحج والهدايا، فإن تعظيمها صادر من تقوى القلوب وخشيتها لربها.",
+   "src": [
+    "M1",
+    "M2",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "Ibn Abbas explained Allah's symbols here as the sacrificial animals, honored by choosing healthy, fine ones; another view takes the term to cover all landmarks of the religion. Al-Sa'di notes that honoring them proves the heart's mindfulness because it flows from honoring Allah.",
+   "ar": "فسر ابن عباس شعائر الله هنا بالبدن والهدي، وتعظيمها باستسمانها واستحسانها، وقيل إنها أعلام الدين كلها. ويبين السعدي أن تعظيمها برهان على تقوى القلب، لأنه تابع لتعظيم الله وإجلاله.",
+   "src": [
+    "B1",
+    "B2",
+    "S5"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "the outward symbols and landmarks of religion",
+    "ar": "شعائر: أعلام الدين الظاهرة ومعالمه",
+    "src": [
+     "M2",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "33": {
+  "theme": {
+   "en": "You may draw benefits from these sacrificial animals, such as milk, wool and riding, until an appointed time, explained as either their designation as sacrifices or the time of their slaughter; then their final place of sacrifice is the Sacred Precinct of the Ancient House.",
+   "ar": "لكم في هذه الهدايا منافع كاللبن والصوف والركوب إلى أجل محدد، قيل هو تسميتها هديا وقيل هو وقت ذبحها، ثم يكون موضع ذبحها في الحرم عند البيت العتيق.",
+   "src": [
+    "M1",
+    "N1",
+    "B1",
+    "B2"
+   ]
+  },
+  "note": {
+   "en": "Jurists differed over riding a designated sacrificial animal: some said its use ends once it is designated, others allowed riding it only out of necessity, and others permitted benefiting from it in ways that do not harm it until slaughter.",
+   "ar": "اختلف أهل العلم في ركوب الهدي بعد إيجابه: فمنهم من منع الانتفاع به بعد تسميته هديا، ومنهم من لم يجز ركوبه إلا عند الاضطرار، ومنهم من أجاز الانتفاع به بما لا يضره حتى وقت ذبحه.",
+   "src": [
+    "B1",
+    "B2",
+    "B3",
+    "B5",
+    "B6",
+    "N1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 5,
+    "en": "fixed, appointed",
+    "ar": "مسمى: محدد مقدر موقت",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "its place of ending, here its place of slaughter",
+    "ar": "محلها: موضع انتهائها، وهنا موضع ذبحها",
+    "src": [
+     "K4",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "34": {
+  "theme": {
+   "en": "For every past believing community, Allah appointed rites of sacrifice so they would mention His name in gratitude over the livestock He provided. Your God is one God with no partner, so submit to Him alone, and give glad tidings, O Prophet, to the humble and submissive.",
+   "ar": "جعل الله لكل أمة مؤمنة سلفت مناسك للذبح؛ ليذكروا اسم الله شكرا على ما أنعم به عليهم من الأنعام. فإلهكم إله واحد لا شريك له، فانقادوا له وحده، وبشر أيها النبي المتواضعين الخاضعين لربهم.",
+   "src": [
+    "M1",
+    "N1",
+    "N2",
+    "N3"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di and Ibn Kathir note that even though the detailed laws varied across earlier nations, all prophets called to the same foundation: worshipping the one God alone. Al-Baghawi adds that {{ayah:22:34:3-3}} is read in two ways, meaning either the act of sacrifice or its place.",
+   "ar": "يبين السعدي وابن كثير أنه رغم اختلاف الشرائع بين الأمم، فقد اتفق جميع الأنبياء على أصل واحد هو عبادة الله وحده لا شريك له. ويضيف البغوي أن في {{ayah:22:34:3-3}} قراءتين: بمعنى الذبح أو بمعنى موضع القربان.",
+   "src": [
+    "B1",
+    "S2",
+    "K6"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "a rite of sacrifice, or in another reading a place of sacrifice",
+    "ar": "منسكا: ذبح قربان، وفي قراءة موضع القربان",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 17,
+    "en": "submit and yield in obedience",
+    "ar": "أسلموا: انقادوا واستسلموا بالطاعة",
+    "src": [
+     "M1",
+     "S2"
+    ]
+   },
+   {
+    "w": 19,
+    "en": "the humble, tranquil and submissive to Allah",
+    "ar": "المخبتين: المتواضعين المطمئنين الخاضعين لربهم",
+    "src": [
+     "B4",
+     "B5",
+     "S3"
+    ]
+   }
+  ]
+ },
+ "35": {
+  "theme": {
+   "en": "Those humble believers are the ones whose hearts feel fear when Allah is mentioned, keeping them from disobeying Him; who endure hardship with patience hoping for His reward; who perform prayer completely; and who spend from what Allah provided them in obligatory and voluntary ways.",
+   "ar": "هؤلاء المخبتون هم الذين تخاف قلوبهم عند ذكر الله فيجتنبون مخالفة أمره، ويصبرون على ما يصيبهم من الشدة مؤملين ثواب الله، ويؤدون الصلاة تامة، وينفقون مما رزقهم الله في النفقات الواجبة والمستحبة.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di points to the word from in spending from what Allah provided: it shows the ease of what Allah asks, since it is only a small part of a provision that a person could not even obtain without Allah making it easy.",
+   "ar": "يلفت السعدي إلى دلالة «من» التبعيضية في الإنفاق مما رزقهم الله: فهي تبين سهولة ما أمر الله به، وأنه جزء يسير من رزق لم يكن للعبد قدرة على تحصيله لولا تيسير الله له.",
+   "src": [
+    "S5"
+   ]
+  },
+  "reflection": {
+   "en": "Among these four traits of the humble, a heart that fears Allah when He is mentioned, patience in hardship, complete prayer and giving, which one do you most want to strengthen now?",
+   "ar": "من بين هذه الصفات الأربع للمخبتين: خوف القلب عند ذكر الله، والصبر على البلاء، وإقامة الصلاة، والإنفاق، أي صفة تحب أن تعتني بتقويتها الآن؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "felt fear",
+    "ar": "وجلت: خافت",
+    "src": [
+     "M1",
+     "K2"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "those who perform completely",
+    "ar": "المقيمي: المؤدين على وجه تام كامل",
+    "src": [
+     "M1",
+     "S3"
+    ]
+   }
+  ]
+ },
+ "36": {
+  "theme": {
+   "en": "Allah made large sacrificial animals among His symbols, bringing good. Mention His name when slaughtering them standing; once they fall on their sides, eat and feed the poor who do not ask and those who do. Thus He subjected them so you may give thanks.",
+   "ar": "جعل الله البدن المهداة من شعائر دينه، وفيها خير لكم. فاذكروا اسم الله عند نحرها قائمة؛ فإذا سقطت على جنوبها فكلوا منها وأطعموا الفقير المتعفف عن السؤال والذي يسأل لحاجته. كذلك سخرها لكم لعلكم تشكرون.",
+   "src": [
+    "M1",
+    "M2",
+    "N1",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "Scholars agree that the word for large sacrifices applies to camels, and differed on whether it also covers cattle. Al-Sa'di reflects on Allah's mercy in making such huge creatures docile: without His subjecting them, people would not have the strength to manage them.",
+   "ar": "أجمع العلماء على أن لفظ البدن يطلق على الإبل، واختلفوا هل يشمل البقر أيضا. ويلفت السعدي إلى رحمة الله في تسخير هذه المخلوقات الضخمة، فلولا تذليله لها لما كانت للناس بها طاقة.",
+   "src": [
+    "K3",
+    "B1",
+    "S5"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "large sacrificial camels, and cattle in one view",
+    "ar": "البدن: الإبل الضخمة المهداة، وتشمل البقر على قول",
+    "src": [
+     "M1",
+     "B1",
+     "K3",
+     "S1"
+    ]
+   },
+   {
+    "w": 13,
+    "en": "standing on three lined-up legs with one tied",
+    "ar": "صواف: قائمات على ثلاث قوائم وإحدى اليدين مربوطة",
+    "src": [
+     "M1",
+     "B3"
+    ]
+   },
+   {
+    "w": 20,
+    "en": "the poor person who refrains from begging",
+    "ar": "القانع: الفقير المتعفف الذي لا يسأل",
+    "src": [
+     "N2",
+     "S4"
+    ]
+   },
+   {
+    "w": 21,
+    "en": "the poor person who asks out of need",
+    "ar": "المعتر: الفقير الذي يسأل لحاجته",
+    "src": [
+     "N2",
+     "S4"
+    ]
+   }
+  ]
+ },
+ "37": {
+  "theme": {
+   "en": "Neither the meat nor blood of these sacrifices reaches Allah; what reaches Him is your mindfulness and sincerity in seeking Him alone. Thus He subjected them so you may magnify and thank Him for guiding you. And give glad tidings to those who do good.",
+   "ar": "لن يصل إلى الله شيء من لحوم هذه الذبائح ولا دمائها، وإنما يصل إليه تقواكم وإخلاصكم فيها لوجهه وحده. كذلك سخرها لكم لتعظموه وتشكروا له على ما هداكم، وبشر المحسنين بما يسرهم.",
+   "src": [
+    "M1",
+    "N1",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi mentions that in pre-Islamic times people smeared the Ka'bah with sacrificial blood seeking closeness to Allah, so this ayah came down. Al-Sa'di adds that all acts of worship without sincerity and mindfulness are like husks without a kernel or a body without a soul.",
+   "ar": "يذكر البغوي أن أهل الجاهلية كانوا يلطخون الكعبة بدماء البدن تقربا إلى الله، فنزلت هذه الآية. ويضيف السعدي أن سائر العبادات بلا إخلاص وتقوى تكون كالقشور بلا لب والجسد بلا روح.",
+   "src": [
+    "B1",
+    "B2",
+    "S1",
+    "S2"
+   ]
+  },
+  "reflection": {
+   "en": "Before starting a good deed, what helps you check that your intention is solely for Allah rather than habit or being seen?",
+   "ar": "قبل أن تبدأ عملا صالحا، ما الذي يعينك على التأكد من أن نيتك خالصة لله وحده لا مجرد عادة أو مراءاة؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "reaches, attains",
+    "ar": "ينال: يصل ويبلغ",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   },
+   {
+    "w": 13,
+    "en": "so that you magnify and revere",
+    "ar": "لتكبروا: لتعظموا وتجلوا",
+    "src": [
+     "N1",
+     "S3"
+    ]
+   },
+   {
+    "w": 19,
+    "en": "those who excel in worship and in treating others well",
+    "ar": "المحسنين: المتقنين لعبادة ربهم والمحسنين إلى خلقه",
+    "src": [
+     "M1",
+     "N2"
+    ]
+   }
+  ]
+ }
+}

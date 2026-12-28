@@ -1,0 +1,700 @@
+{
+ "21": {
+  "theme": {
+   "en": "Believers are forbidden to follow Satan's paths, for he commands indecent acts and what Allah's law rejects. Were it not for Allah's grace and mercy, none would ever be purified from sin, but Allah purifies whom He wills. He hears what people say and knows what they do.",
+   "ar": "ينهى الله المؤمنين عن سلوك طرق الشيطان، لأنه يأمر بقبيح الأفعال وما ينكره الشرع. ولولا فضل الله ورحمته ما طهر أحد من دنس ذنبه أبدا، ولكن الله يطهر من يشاء. وهو سميع للأقوال، عليم بالأفعال.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di says Satan's footsteps include all sins of the heart, tongue and body. Al-Baghawi notes two views on who is addressed about purification: some interpreters take it generally, while others say it refers to those who spoke in the slander, meaning none would be purified from that sin without Allah's mercy.",
+   "ar": "يذكر السعدي أن خطوات الشيطان تشمل سائر المعاصي المتعلقة بالقلب واللسان والبدن. وينقل البغوي قولين في المقصود بالخطاب في التزكية: فعند بعض المفسرين هو عام، وقال آخرون إنه للذين خاضوا في الإفك، بمعنى ما طهر أحد منهم من هذا الذنب لولا رحمة الله.",
+   "src": [
+    "B2",
+    "B3",
+    "S2"
+   ]
+  },
+  "prayer": {
+   "en": "Ask Allah to protect you from Satan's paths and to purify you by His grace.",
+   "ar": "اسأل الله أن يقيك طرق الشيطان وأن يطهرك بفضله.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 5,
+    "en": "footsteps; here, paths and whispers",
+    "ar": "خطوات: خطوات السير، والمراد هنا طرق ووساوس",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 13,
+    "en": "indecent, shameful deeds",
+    "ar": "الفحشاء: القبائح من الأفعال",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 21,
+    "en": "became pure; also explained as became upright",
+    "ar": "زكى: طهر، وقيل صلح",
+    "src": [
+     "B1",
+     "B2"
+    ]
+   }
+  ]
+ },
+ "22": {
+  "theme": {
+   "en": "Those of religious virtue and financial means must not swear to stop supporting their poor relatives and Emigrants because of a wrong they committed. Rather, they should pardon and overlook. Do they not love for Allah to forgive them? Allah is Forgiving and Merciful to His servants.",
+   "ar": "لا يجوز لأهل الفضل في الدين والسعة في المال أن يحلفوا على قطع النفقة عن أقربائهم الفقراء والمهاجرين بسبب ذنب فعلوه، بل عليهم أن يتجاوزوا عن إساءتهم ويصفحوا. ألا يحبون أن يتجاوز الله عنهم؟ والله غفور بعباده رحيم بهم.",
+   "src": [
+    "M1",
+    "N1",
+    "N2",
+    "N4"
+   ]
+  },
+  "note": {
+   "en": "This verse came down regarding Abu Bakr al-Siddiq when he swore to stop spending on his poor relative Mistah ibn Uthathah for joining in the slander; upon hearing it, Abu Bakr affirmed he loved Allah's forgiveness and resumed his support. Another report says several Companions with Abu Bakr had sworn similarly.",
+   "ar": "نزلت الآية في أبي بكر الصديق حين حلف ألا ينفق على قريبه الفقير مسطح بن أثاثة لمشاركته في الإفك، فلما سمعها قال إنه يحب مغفرة الله له، وأعاد النفقة إلى مسطح. وفي رواية أخرى أن جماعة من الصحابة فيهم أبو بكر كانوا قد أقسموا على ذلك.",
+   "src": [
+    "M3",
+    "S1",
+    "S2",
+    "B4"
+   ]
+  },
+  "action": {
+   "en": "Keep up a kindness toward someone even if they recently hurt or disappointed you.",
+   "ar": "واصل إحسانك إلى شخص حتى وإن كان قد آذاك أو خذلك مؤخرا.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "he swears an oath",
+    "ar": "يأتل: يحلف ويقسم",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "they give",
+    "ar": "يؤتوا: يعطوا",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 15,
+    "en": "and let them pardon, overlook the offence",
+    "ar": "وليعفوا: وليتجاوزوا عن الإساءة",
+    "src": [
+     "N1",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "23": {
+  "theme": {
+   "en": "Those who accuse chaste, believing women of adultery, when it never even crosses their minds, are cast out from Allah's mercy in this world and the next, and for them is a great punishment in the Hellfire.",
+   "ar": "الذين يقذفون بالزنى النساء العفيفات المؤمنات الغافلات اللاتي لم يخطر ذلك بقلوبهن، مطرودون من رحمة الله في هذه الدنيا وفي الآخرة، ولهم في نار جهنم عذاب عظيم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Scholars differ on the scope of this warning: some said it applies specifically to Aishah or to all the Prophet's wives, while Ibn Kathir notes that although Aishah was the occasion of revelation, the ruling is general while the Mothers of the Believers are foremost in it.",
+   "ar": "اختلف العلماء في عموم هذا الوعيد: فقال بعضهم إنه خاص بعائشة أو بأزواج النبي خاصة، بينما يوضح ابن كثير أن عائشة كانت سبب النزول، وأن الحكم عام وأمهات المؤمنين أولى بالدخول فيه من كل محصنة.",
+   "src": [
+    "B3",
+    "B4",
+    "K3",
+    "K5",
+    "K6"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "innocent, unaware of immorality, it never crossing their minds",
+    "ar": "الغافلات: اللاتي لم يخطر الفجور بقلوبهن",
+    "src": [
+     "N1",
+     "S1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "they were cast out from Allah's mercy",
+    "ar": "لعنوا: صاروا مطرودين من رحمة الله",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "24": {
+  "theme": {
+   "en": "That punishment arrives on the Day of Resurrection, when their own tongues testify to the falsehood they spoke, and their hands and feet speak of what they did. Every limb is made to speak by the One who makes all things speak, leaving no room for denial.",
+   "ar": "يقع ذلك العذاب يوم القيامة، حين تنطق ألسنتهم شهادة عليهم بما قالوه من الباطل، وتتكلم أيديهم كما تتكلم أرجلهم بما فعلت. فكل جارحة ينطقها الذي أنطق كل شيء، فلا يمكنهم الإنكار.",
+   "src": [
+    "M1",
+    "N1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi mentions two explanations for the tongue testifying: either it speaks before mouths are sealed, or their tongues testify against one another. Qatadah reminded people that they carry trustworthy witnesses within their own bodies, urging them to be mindful of Allah in private and in public.",
+   "ar": "يذكر البغوي وجهين في شهادة الألسنة: إما أن ذلك قبل الختم على الأفواه، وإما أن تشهد ألسنة بعضهم على بعض. وقد نبه قتادة إلى أن في بدن الإنسان شهودا غير متهمة، ودعاه إلى مراقبتهم وتقوى الله في السر والعلن.",
+   "src": [
+    "B1",
+    "B2",
+    "K5"
+   ]
+  },
+  "reflection": {
+   "en": "How does remembering that your own limbs witness your actions shape the way you use your hands and tongue?",
+   "ar": "كيف يؤثر تذكر شهادة جوارحك على أعمالك في طريقة استعمالك ليديك ولسانك؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "they testify, speak out",
+    "ar": "تشهد: تتكلم وتنطق",
+    "src": [
+     "N1",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "25": {
+  "theme": {
+   "en": "On that Day, Allah will give them their full, just recompense for their deeds. They will then know that Allah is the Clear Truth: His word, promise and warning are all manifestly true without doubt, and He wrongs no one.",
+   "ar": "في ذلك اليوم يعطيهم الله جزاءهم كاملا على أعمالهم بالعدل، وعندئذ يدركون أن الله سبحانه هو الحق الواضح، فكل ما يصدر عنه من خبر أو وعد أو وعيد حق لا شك فيه، ولا يظلم أحدا.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Abbas explained the word for \"their due\" here as their reckoning, and Ibn Kathir notes that the standard reading makes \"just\" describe that recompense, while Mujahid read it as describing Allah. Al-Tabari adds that on that Day, doubt will leave the hypocrites who questioned Allah's warning.",
+   "ar": "فسر ابن عباس «دينهم» هنا بحسابهم، ويذكر ابن كثير أن قراءة الجمهور تجعل «الحق» صفة للجزاء، بينما قرأها مجاهد بالرفع صفة لله. ويضيف الطبري أنه في ذلك اليوم يزول الشك عن أهل النفاق الذين كانوا يمترون فيما توعدهم الله به في الدنيا.",
+   "src": [
+    "B2",
+    "K2",
+    "T3"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "He pays them in full",
+    "ar": "يوفيهم: يعطيهم كاملا دون نقص",
+    "src": [
+     "N1",
+     "S1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "their recompense; also explained as their reckoning",
+    "ar": "دينهم: جزاؤهم، وقيل حسابهم",
+    "src": [
+     "M1",
+     "K2"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "the clear, who makes the truth plain",
+    "ar": "المبين: الواضح الذي يظهر الحقائق",
+    "src": [
+     "M1",
+     "T3"
+    ]
+   }
+  ]
+ },
+ "26": {
+  "theme": {
+   "en": "Corrupt speech, deeds or people fit the corrupt, and good ones fit the good; some explain this of words, while others apply it to women and men. Those good people are cleared of what evil people say, and have forgiveness from Allah and noble provision in Paradise.",
+   "ar": "كل خبيث من القول أو العمل أو الناس يناسب الخبيثين، وكل طيب يناسب الطيبين؛ فمن المفسرين من قصر ذلك على الأقوال، ومنهم من جعله في النساء والرجال. وأولئك الطيبون مبرؤون مما يقوله الخبيثون، ولهم مغفرة من الله ورزق كريم في الجنة.",
+   "src": [
+    "M1",
+    "N1",
+    "B2",
+    "K2",
+    "K4"
+   ]
+  },
+  "note": {
+   "en": "Ibn Abbas said this verse came down about Aishah and those who slandered her, meaning ugly speech belongs to ugly people while she is worthy of innocence and honour. Al-Sa'di adds that as the Prophet's wife, only a pure and good woman could be suited to him.",
+   "ar": "قال ابن عباس إن الآية نزلت في عائشة وأهل الإفك، فالكلام القبيح أولى بأهل القبح، أما هي فأولى بالبراءة والنزاهة. ويضيف السعدي أن كونها زوجة للرسول يدل على أنها لا تكون إلا طيبة طاهرة.",
+   "src": [
+    "K2",
+    "K3",
+    "S2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "evil, ugly words, deeds or women",
+    "ar": "الخبيثات: القبيح من الأقوال أو الأفعال أو النساء",
+    "src": [
+     "M1",
+     "K2"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "good words, deeds or women",
+    "ar": "الطيبات: الحسن من الأقوال أو الأفعال أو النساء",
+    "src": [
+     "M1",
+     "T7"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "declared innocent, cleared",
+    "ar": "مبرؤون: منزهون ثابتة براءتهم",
+    "src": [
+     "K3",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "27": {
+  "theme": {
+   "en": "Believers are commanded not to enter homes other than their own until they ask permission from the residents and greet them with peace. Seeking permission is better for them than entering suddenly, so that they may remember Allah's commands and obey them.",
+   "ar": "يأمر الله المؤمنين ألا يدخلوا بيوتا ليست بيوتهم حتى يستأذنوا ساكنيها ويلقوا عليهم السلام. فهذا الاستئذان خير لهم من الدخول المفاجئ، ليتذكروا أوامر الله فيطيعوها.",
+   "src": [
+    "M1",
+    "M2",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains that the verse calls asking permission \"seeking familiarity\" because it puts residents at ease, whereas entering without it causes discomfort. Al-Baghawi notes that scholars differ on whether to ask permission or greet first, with the majority holding that the greeting of peace comes first.",
+   "ar": "يوضح السعدي أن الآية سمت الاستئذان استئناسا لأن به يحصل الأنس، وبعدمه تحصل الوحشة. ويذكر البغوي أن العلماء اختلفوا هل يبدأ بالاستئذان أم بالسلام، والأكثرون على البدء بالسلام أولا.",
+   "src": [
+    "S3",
+    "B6",
+    "B7",
+    "B8"
+   ]
+  },
+  "action": {
+   "en": "Before entering someone else's room or home, pause to ask permission and offer the greeting of peace.",
+   "ar": "قبل أن تدخل غرفة غيرك أو بيته، توقف للاستئذان وألق عليه السلام.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 9,
+    "en": "you seek familiarity; here, seek permission before entering, or check who is inside",
+    "ar": "تستأنسوا: تطلبوا الأنس، والمراد هنا تستأذنوا قبل الدخول، وقيل تنظروا هل في البيت إنسان",
+    "src": [
+     "M1",
+     "K2",
+     "B2"
+    ]
+   },
+   {
+    "w": 12,
+    "en": "its inhabitants, residents",
+    "ar": "أهلها: ساكنيها",
+    "src": [
+     "M1"
+    ]
+   }
+  ]
+ },
+ "28": {
+  "theme": {
+   "en": "If you find no one inside another person's home who can grant entry, do not enter until permission is given. If the household asks you to turn back, go back without insisting, for returning is purer for you, as people have private situations. Allah knows all you do.",
+   "ar": "إن لم تجدوا في بيوت الآخرين أحدا يأذن لكم فلا تدخلوها حتى تحصلوا على الإذن ممن يملكه، وإن قال لكم أهلها ارجعوا فارجعوا دون إلحاح، فالرجوع أطهر لكم لأن للناس أحوالا يكرهون اطلاع أحد عليها. والله عليم بكل ما تعملون.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains that a visitor should neither resent nor feel pride when turned away, since letting someone in is a host's voluntary choice, not a right owed. Ibn Kathir relates that an Emigrant longed his whole life to be told to go back so he could return happily obeying this verse.",
+   "ar": "يوضح السعدي أن الزائر لا ينبغي أن يغضب أو يأخذه الكبر إذا قال له صاحب البيت ارجع، لأن صاحب البيت متبرع بالإذن ولم يمنعه حقا واجبا. وينقل ابن كثير عن بعض المهاجرين أنه تمنى عمره كله أن يقول له أحد إخوانه ارجع فيرجع مغتبطا عملا بهذه الآية.",
+   "src": [
+    "S1",
+    "K3"
+   ]
+  },
+  "reflection": {
+   "en": "How can you respond calmly and without taking offence when someone is not ready to receive you?",
+   "ar": "كيف يمكنك أن تستجيب بهدوء ومن غير ضيق حين لا يكون أحد مستعدا لاستقبالك؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 16,
+    "en": "purer, better",
+    "ar": "أزكى: أطهر وأصلح",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "29": {
+  "theme": {
+   "en": "There is no sin in entering uninhabited places without permission when they hold a benefit or belongings for you, such as wayside shelters or market shops. Allah knows all that you show openly and all that you keep hidden, and will repay you for it.",
+   "ar": "لا إثم عليكم في الدخول دون استئذان إلى أماكن غير مسكونة لكم فيها منفعة أو متاع، كالمنازل المعدة للمسافرين أو حوانيت الأسواق. والله يعلم ما تظهرونه من أحوالكم وما تخفونه، وسيجازيكم عليه.",
+   "src": [
+    "M1",
+    "N1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "Interpreters give several examples of such places: inns and shelters built for travellers, merchants' shops in markets, guest quarters once initial permission is given, or even ruins used for relieving oneself. Ibn Kathir notes this verse narrows the general rule in the previous verses.",
+   "ar": "يذكر المفسرون أمثلة متعددة لهذه الأماكن: كالخانات والمنازل المبنية للمسافرين، وحوانيت التجار في الأسواق، والبيت المعد للضيف إذا كان صاحبه قد أذن له أول مرة، أو البيوت الخربة لقضاء الحاجة. ويوضح ابن كثير أن هذه الآية تخص العموم السابق.",
+   "src": [
+    "B2",
+    "B3",
+    "B6",
+    "K2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "sin, blame",
+    "ar": "جناح: إثم وحرج",
+    "src": [
+     "S1",
+     "M1"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "a benefit, a need",
+    "ar": "متاع: منفعة وحاجة",
+    "src": [
+     "B1",
+     "N1"
+    ]
+   },
+   {
+    "w": 14,
+    "en": "you show openly",
+    "ar": "تبدون: تظهرون",
+    "src": [
+     "M1",
+     "N2"
+    ]
+   },
+   {
+    "w": 16,
+    "en": "you hide, conceal",
+    "ar": "تكتمون: تخفون",
+    "src": [
+     "M1",
+     "N2"
+    ]
+   }
+  ]
+ },
+ "30": {
+  "theme": {
+   "en": "Allah commands the Prophet to tell believing men to restrain their gaze from unlawful sights and to guard their private parts from forbidden acts and exposure. That is purer for them with Allah, and He is fully aware of everything they do and will repay them.",
+   "ar": "يأمر الله النبي أن يقول للمؤمنين إن عليهم أن يكفوا أبصارهم عما لا يحل لهم النظر إليه، وأن يحفظوا فروجهم من الفاحشة ومن كشف العورات. فذلك أطهر لهم عند الله، وهو خبير بكل ما يصنعون وسيجازيهم عليه.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi mentions an explanation that 'some of their gaze' means turning away only from what is unlawful, not lawful sights, while another view takes 'some of' as an added particle. Al-Sa'di says calling it 'guarding' shows gaze and modesty require watchfulness, effort and protective measures, like anything kept safe.",
+   "ar": "ينقل البغوي قولا إن لفظ «من أبصارهم» يدل على أن الأمر بالكف خاص بما لا يحل النظر إليه لا بما يحل، وقيل إن «من» صلة. ويوضح السعدي أن تسميته حفظا تدل على أن حفظ البصر والفرج يحتاج إلى مراقبة واجتهاد وأسباب تحفظه ككل شيء محفوظ.",
+   "src": [
+    "B2",
+    "B3",
+    "S3",
+    "S4"
+   ]
+  },
+  "reflection": {
+   "en": "What practical habit helps you stay watchful over what you look at each day?",
+   "ar": "ما العادة العملية التي تعينك على مراقبة ما تنظر إليه في يومك؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "they lower, restrain",
+    "ar": "يغضوا: يكفوا",
+    "src": [
+     "M1",
+     "T2"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "purer, better",
+    "ar": "أزكى: أطهر وأفضل",
+    "src": [
+     "M1",
+     "T3"
+    ]
+   },
+   {
+    "w": 12,
+    "en": "fully aware",
+    "ar": "خبير: عليم لا يخفى عليه شيء",
+    "src": [
+     "B3",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "31": {
+  "theme": {
+   "en": "Believing women are told to restrain their gaze, guard their modesty, draw headcoverings over their necklines, display hidden adornment only before husbands, named relatives and listed groups, and not strike their feet to reveal hidden ornaments. All believers are called to repent so they may succeed.",
+   "ar": "يأمر الله المؤمنات بكف أبصارهن وحفظ فروجهن، وإلقاء أغطية الرؤوس على فتحات أعلى الثياب، وألا يظهرن الزينة الخفية إلا للأزواج والأقارب المذكورين والفئات المحددة، وألا يضربن بأرجلهن لإظهار ما يسترن من زينة. ويدعو المؤمنين جميعا إلى التوبة ليفوزوا.",
+   "src": [
+    "M1",
+    "M2",
+    "N1",
+    "N3"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi explains that hidden adornments include items such as anklets, bracelets, earrings and necklaces, and that the verse refers to the places where they are worn. Interpreters also differ on the exception for \"their women\": al-Mukhtasar includes trustworthy non-Muslim women, while al-Muyassar restricts it to Muslim women.",
+   "ar": "يوضح البغوي أن الزينة الخفية تشمل مثل الخلخال والسوار والقرط والقلائد، والمراد مواضع الزينة. كما يختلف المفسرون في المراد بلفظ «نسائهن»: فيشمل في المختصر النساء المأمونات مسلمات كن أو كافرات، بينما يقصره الميسر على المسلمات دون الكافرات.",
+   "src": [
+    "M2",
+    "N2",
+    "B5"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 15,
+    "en": "their headcoverings",
+    "ar": "بخمرهن: بأغطية رؤوسهن",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 17,
+    "en": "their necklines, the upper openings of their garments",
+    "ar": "جيوبهن: فتحات أعلى ثيابهن",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 22,
+    "en": "for their husbands",
+    "ar": "لبعولتهن: لأزواجهن",
+    "src": [
+     "M1",
+     "S5"
+    ]
+   },
+   {
+    "w": 51,
+    "en": "desire, need for women",
+    "ar": "الإربة: الغرض والحاجة في النساء",
+    "src": [
+     "M2",
+     "N2"
+    ]
+   }
+  ]
+ },
+ "32": {
+  "theme": {
+   "en": "Believers are directed to marry off the unmarried free men and women among them, and the righteous among their male and female servants. If they are poor, Allah will enrich them from His vast grace. He is Vast in provision and Knows His servants' conditions.",
+   "ar": "يأمر الله المؤمنين بتزويج من لا زوج له من الأحرار والحرائر، وتزويج الصالحين من عبيدهم وإمائهم. وإن كانوا فقراء يغنيهم الله من واسع فضله ورزقه، فالله واسع العطاء، عليم بأحوال عباده.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Scholars differ on the ruling of this command: al-Baghawi says it is a recommendation, while Ibn Kathir notes a group of scholars held marriage obligatory for anyone able. Al-Sa'di adds that \"righteous\" for servants may mean upright in religion, fit and ready for marriage, or both.",
+   "ar": "اختلف العلماء في حكم هذا الأمر: فالبغوي يراه للندب والاستحباب، بينما يذكر ابن كثير أن طائفة من العلماء ذهبت إلى وجوب الزواج على كل قادر. ويضيف السعدي أن المراد بالصالحين من العبيد والإماء يحتمل صلاح الدين، أو الصلاحية والحاجة للزواج، أو المعنيين معا.",
+   "src": [
+    "B1",
+    "K4",
+    "S2",
+    "S3"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "and marry off",
+    "ar": "وأنكحوا: وزوجوا",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   },
+   {
+    "w": 1,
+    "en": "unmarried men and women, whether never married or previously married",
+    "ar": "الأيامى: من لا زوج له من الرجال والنساء، سواء سبق له الزواج أم لم يسبق",
+    "src": [
+     "B1",
+     "K6"
+    ]
+   },
+   {
+    "w": 15,
+    "en": "vast in provision and goodness",
+    "ar": "واسع: كثير الخير عظيم الفضل والرزق",
+    "src": [
+     "M1",
+     "N2"
+    ]
+   }
+  ]
+ },
+ "33": {
+  "theme": {
+   "en": "Those unable to marry must stay chaste until Allah enriches them. Allah directs masters to grant freedom contracts to capable, upright servants seeking them and help them financially. Forcing female servants into prostitution is forbidden; Allah forgives the coerced, and the sin falls on the coercer.",
+   "ar": "على من لا يقدر على الزواج أن يطلب العفة حتى يغنيه الله من فضله. ويوجه الله الأسياد إلى مكاتبة من يطلب الحرية من عبيدهم إن علموا فيهم صلاحا وقدرة على الأداء، وإعطائهم من المال. كما يحرم إكراه الإماء على الزنى، فالله غفور للمكرهات والإثم على من أكرههن.",
+   "src": [
+    "M1",
+    "M2",
+    "N1",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "Al-Tabari notes scholars differ on whether granting a freedom contract to a servant known to have good in him is obligatory or recommended. Al-Baghawi reports this came down when Huwaytib ibn Abd al-Uzza refused his servant one. On forbidding coercion into fornication, al-Mukhtasar mentions Abdullah ibn Ubayy forcing his two female servants.",
+   "ar": "يذكر الطبري اختلاف العلماء في مكاتبة العبد الذي يعلم سيده فيه خيرا: هل هي واجبة أم مستحبة؟ ويروي البغوي أن ذلك نزل حين طلب غلام لحويطب بن عبد العزى المكاتبة فأبى عليه. ويذكر المختصر في النهي عن الإكراه على الزنى ما فعله عبد الله بن أبي بأمتيه.",
+   "src": [
+    "M2",
+    "B2",
+    "T2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "and let him seek chastity from the unlawful",
+    "ar": "وليستعفف: وليطلب العفة عن الحرام",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 12,
+    "en": "a contract of freedom for a payment",
+    "ar": "الكتاب: المكاتبة على مال للتحرر",
+    "src": [
+     "B2",
+     "M1"
+    ]
+   },
+   {
+    "w": 31,
+    "en": "fornication",
+    "ar": "البغاء: الزنى",
+    "src": [
+     "M2",
+     "N3"
+    ]
+   },
+   {
+    "w": 34,
+    "en": "chastity, staying away from indecency",
+    "ar": "تحصنا: تعففا وبعدا عن الفاحشة",
+    "src": [
+     "M2",
+     "N3"
+    ]
+   }
+  ]
+ },
+ "34": {
+  "theme": {
+   "en": "Allah has sent down to humanity clear verses distinguishing truth from falsehood, an example from the reports of earlier believers and disbelievers to learn from, and an admonition taken to heart by those who are mindful of Allah and avoid what He forbids.",
+   "ar": "لقد أنزل الله إلى الناس آيات واضحات تفصل الحق من الباطل، ومثلا وعبرة من أخبار الأمم السابقة من مؤمنين وكافرين، وموعظة يتعظ بها من يتقي الله ويجتنب نواهيه.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di says this verse magnifies the rulings just given so people recognize their worth: the verses leave no confusion, the accounts of earlier peoples show that like deeds bring like outcomes, and the admonition moves the mindful away from what Allah dislikes toward what He loves.",
+   "ar": "يوضح السعدي أن الآية تعظم هذه الأحكام ليعرف العباد قدرها: فآياتها واضحة لا إشكال فيها، وأخبار الأولين عبرة بأن من عمل مثل أعمالهم جازاه الله بمثل جزائهم، وموعظتها تصرف المتقين عما يكرهه الله إلى ما يحبه.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  "reflection": {
+   "en": "Which story of an earlier people in the Quran has left the clearest lesson with you?",
+   "ar": "أي قصة من قصص الأمم السابقة في القرآن تركت في نفسك أوضح عبرة؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "clear, plainly distinguishing truth from falsehood",
+    "ar": "مبينات: واضحات مفسرات تفصل الحق من الباطل",
+    "src": [
+     "M1",
+     "K2"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "and an example, a lesson",
+    "ar": "ومثلا: ومثالا وعبرة",
+    "src": [
+     "N1",
+     "S2"
+    ]
+   },
+   {
+    "w": 8,
+    "en": "they passed away, went before",
+    "ar": "خلوا: مضوا",
+    "src": [
+     "M1",
+     "K2"
+    ]
+   }
+  ]
+ }
+}

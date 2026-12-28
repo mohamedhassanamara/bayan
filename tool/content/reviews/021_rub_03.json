@@ -1,0 +1,550 @@
+{
+ "51.theme.3c2bf8f74f4cf306": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "51.prayer.665946c8cb920f61": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "51.similar.1d8201b36edbb0d9": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "51.vocab3.20cf14807b483056": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "52.theme.393f5916657c8596": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The opening claim 'This guidance showed when...' ('ظهر ذلك حين...') is not supported by the cited M1 or N1 (it comes from K2, which is not cited), and EN names 'This guidance' while AR only says vague 'ذلك'. Also M1 and N1 speak of 'idols' ('الأصنام') rather than 'statues and idols'. EN: \"This guidance showed when Ibrahim asked his father Azar and his people: what are these idols you crafted with your own hands, to whose worship you remain constantly devoted?\" AR: \"ظهر هذا الرشد حين قال إبراهيم لأبيه آزر وقومه: ما هذه الأصنام التي صنعتموها بأيديكم، والتي تقيمون على عبادتها ملازمين لها؟\" SRC: M1,N1,K2"
+ },
+ "52.note.42ce3ee3bc0f7f8c": {
+  "verdict": "supported",
+  "id": "S4"
+ },
+ "52.vocab6.-633435fa60f8c9ce": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "52.vocab10.-187d51ecc45c88c9": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "53.theme.-4a9939929f990809": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "53.note.-28dc56869ecc23f": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "53.reflection.29bc94eb5ea187c6": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "53.vocab2.606598ad4d632a00": {
+  "verdict": "supported",
+  "id": "E1"
+ },
+ "54.theme.-25ab796636eae84e": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "54.vocab6.4bdc8584a749c036": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "54.vocab7.0957f6a519fc17b9": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "55.theme.2421f6a932c2a085": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "55.vocab2.-503111070e084f8b": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "55.vocab6.557aa5f64a627f64": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "56.theme.51b1c1e2abcd23e7": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "56.note.565fe9d2966a5a18": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "S1 states that Ibrahim combined rational proof and revealed/transmitted proof ('الدليل العقلي والدليل السمعي'), not 'personal witness' ('الشهادة'). EN also omits 'المدبر' ('Disposer of affairs'), which is in S2 and AR. EN: \"Al-Sa'di notes that Ibrahim combined rational and revealed proof: even his opponents knew that Allah alone is the Creator of all creatures, so how could anyone with reason worship a powerless created thing instead of the Creator, Provider, and Disposer of affairs?\" AR: \"يبين السعدي أن إبراهيم جمع بين الدليل العقلي والدليل السمعي؛ فحتى خصومه يعلمون أن الله وحده خالق جميع المخلوقات، فكيف يرضى ذو عقل بأن يعبد مخلوقا عاجزا ويترك عبادة الخالق الرازق المدبر؟\""
+ },
+ "56.vocab7.-71187d14b99b2cb0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "57.theme.1cdbeafeb7f45fa5": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "57.vocab1.54250d3aeeb2e7a4": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "57.vocab5.62e8c926fb538fc4": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "57.vocab6.-41093bcbfdced803": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "58.theme.7ccbceea77f93288": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "58.note.-425d3b9326389b2a": {
+  "verdict": "supported",
+  "id": "S5"
+ },
+ "58.similar.-a36f4aabd8ffec8": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "58.vocab1.0a1af9ba4f379907": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "59.theme.3e97bcc5975c2f0b": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "59.note.-63a6c665dcb1072a": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "59.vocab7.0-7f77cd0bbed7d9": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "60.theme.-47a2fceb5f221bfc": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "60.reflection.5d1d290aa643dea5": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "60.vocab2.-5e21988a6fa0b245": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "60.vocab3.-2bd28bd57a1001b": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The gloss omits the basic meaning of the printed word ('mentions them') before giving its contextual sense here, and AR ('يعيبهم ويسبهم', reviles/insults them) is stronger than EN ('speaks ill of them, finds fault with them'). EN: \"mentions them; here, speaks ill of them and finds fault with them\" AR: \"يذكرهم: يتحدث عنهم، والمراد هنا يذكرهم بسوء ويعيبهم\""
+ },
+ "61.theme.-7cd8f094934c80c4": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "61.note.-41def6d7a0bf296c": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "61.vocab4.54567c0d9dce0e1b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "61.vocab7.54e0906f4999afb0": {
+  "verdict": "supported",
+  "id": "T12"
+ },
+ "62.theme.-3956b23626230ad3": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "62.vocab4.0d15f05c94c9f0d6": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "63.theme.-494a16c5f594b1f0": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "63.note.400cc686347665d3": {
+  "verdict": "partly",
+  "id": "S3",
+  "why": "EN mentions 'the intact one' ('والصنم الذي لم يكسر'), which is in S2 rather than the cited S1 or S3, and is also absent from AR ('للأصنام'). EN: \"Al-Sa'di explains that Ibrahim spoke this way to establish proof against his opponents before everyone: if the idols could speak, they would answer, yet everyone knew they could neither speak, benefit, harm, nor defend themselves.\" AR: \"يوضح السعدي أن إبراهيم قال ذلك لإلزام خصومه وإقامة الحجة عليهم أمام الجميع: فلو كان للأصنام نطق لأجابت، لكن الجميع يعلمون أنها لا تتكلم ولا تنفع ولا تضر ولا تدفع عن نفسها أذى.\""
+ },
+ "63.vocab8.-275df04b85c3bcc7": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "64.theme.-7539bc5139cf4d58": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "64.reflection.424450133e64f3df": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "64.vocab0.67f86dce884294f1": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "The gloss pulls in the neighboring phrase 'إلى أنفسهم' ('within themselves' / 'بقلوبهم وعادوا إلى عقولهم'); AR omits the basic meaning ('فعادوا') first and differs from EN ('وعادوا إلى عقولهم' vs 'reflected within themselves'). EN: \"so they returned, turned back (here, in reflection)\" AR: \"فرجعوا: فعادوا، والمراد هنا بالتفكر والتأمل\""
+ },
+ "65.theme.-5180ed918eb3dae4": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "65.vocab1.56aea9a6e022dea6": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "66.theme.3515120cec847ddd": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "66.vocab7.76f9704be0d27ffb": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "66.vocab10.19488250e14c3096": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "67.theme.43387f9702c51228": {
+  "verdict": "partly",
+  "id": "T2",
+  "why": "EN ('declared shame and disgust upon them and the idols') is stronger than AR ('استقبح إبراهيم حالهم وحال الأصنام', which softens the direct rebuke into deeming their state ugly), and 'disgust' ('قذرا') comes from uncited B1 rather than cited M1, N2, T2, T3. EN: \"Ibrahim declared shame upon them and the idols they worshipped besides Allah, asking whether they had no sense to recognize the ugliness of worshipping what neither harms nor benefits and leave it to worship Allah alone.\" AR: \"قال إبراهيم لهم وللأصنام التي يعبدونها من دون الله: قبحا لكم ولها، متسائلا: أفلا تعقلون قبح عبادة ما لا يضر ولا ينفع فتتركوها وتخلصوا العبادة لله وحده؟\""
+ },
+ "67.vocab0.42f5152e48403124": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "68.theme.59cbe226dcd8a77c": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "68.note.50180742e2010bcf": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "68.vocab1.2af60bf7a61582c9": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "69.theme.015081ce99ef95bc": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "69.note.-547ff1b4a0f80f63": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "69.prayer.0-ededb16a8c9958": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "69.vocab3.1583e675b6069660": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "69.vocab4.2b3e0f5ca69e74c5": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "70.theme.-537c06dcfeb6c350": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "70.note.3f6e0a99034a5ff0": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "70.vocab2.5af2567d3619bd4b": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "70.vocab4.1979cbd13504ea28": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "71.theme.-234a0a11f25edc61": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "71.note.49c8922faf61786e": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "71.vocab5.-78bd6cd55f3fb522": {
+  "verdict": "partly",
+  "id": "B1",
+  "why": "AR includes 'فيها' from the neighboring word 'فِيهَا', omits the basic meaning of blessing ('جعلنا البركة'), and adds 'الخصب' (fertility) which is absent from EN. EN: \"We blessed, filled with abundant goodness and fertility\" AR: \"باركنا: جعلنا البركة وأكثرنا الخيرات والخصب\""
+ },
+ "72.theme.193b2c6e87a08a1a": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "72.prayer.-6e70c39cd7e749f7": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "72.similar.6eb9a4166bb3e4eb": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "72.vocab4.1f22949acdce96c4": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "72.vocab7.-776a7a9d31f763fc": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "73.theme.-119b575408ff2a7d": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "73.note.-421ebd5b12a4e07f": {
+  "verdict": "partly",
+  "id": "S3",
+  "why": "S3 calls prayer and zakat 'the best of deeds' fulfilling Allah's right and showing kindness to creation ('أفضل الأعمال التي فيها حقه...'). AR drops 'الأعمال' and inaccurately says prayer is 'أفضل حقوق الله' ('the best of Allah's rights'), while EN drops 'best' ('أفضل') altogether, causing both an EN/AR strength mismatch and a misstatement of S3. EN: \"Al-Sa'di notes that true religious leadership guides by Allah's command, not personal whim, and that prayer and zakat are singled out after good deeds as the finest deeds fulfilling Allah's right and showing kindness to creation. Ibn Kathir adds that they practiced what they called others to do.\" AR: \"يوضح السعدي أن الإمامة الحقة تكون بالهداية بأمر الله لا بالهوى، وأن الله خص الصلاة والزكاة بعد الخيرات لأنهما أفضل الأعمال في أداء حق الله والإحسان لخلقه. ويضيف ابن كثير أنهم كانوا يعملون بما يأمرون الناس به.\""
+ },
+ "73.action.-773e1e54044b3a93": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "73.vocab1.7076aa6bd262d9a0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "73.vocab10.-73acdbd929830922": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "74.theme.-14c453e2ac186af4": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "74.similar.012b98ff308c05a9": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "74.vocab2.-547ac12de873288f": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "74.vocab10.5bf547d1b46e5473": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "74.vocab15.-6435a703a49c3b5b": {
+  "verdict": "supported",
+  "id": "T7"
+ },
+ "75.theme.-2de96560b6089a0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "75.note.-674199c06924c54b": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "75.reflection.312a582533924fcc": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "75.vocab5.229302e25858c11c": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "76.theme.0b92915adc3d6fd9": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "76.prayer.-3eee3d5d5cc629e0": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "76.similar.-744fbb44eadbd833": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "76.vocab2.02933f76a714f068": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "76.vocab10.2a636d619d50af44": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "77.theme.6743a6c53eff9910": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "77.vocab0.-555199facf1781ef": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "77.vocab10.75a242596a65d50e": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "78.theme.3695b5d7d419a7ac": {
+  "verdict": "partly",
+  "id": "T10",
+  "why": "'Vines' ('كرما') does not appear in the cited M1, N1, T10, or T12 (T10 says 'زرعا' or 'غرسا', whereas 'كرما' is in uncited B1 and T6/T8). Cite B1 (and T1 for addressing Muhammad by name) to support it. EN: \"Allah tells Muhammad to remember Dawud and his son Sulayman when they judged a dispute over cultivated land, whether crops or vines, into which another people's sheep strayed at night and ruined it; Allah was witness to their judgment, nothing hidden from Him.\" AR: \"يأمر الله محمدا أن يذكر داود وابنه سليمان حين حكما في قضية أرض مزروعة، زرعا كانت أم كرما، انتشرت فيها غنم قوم آخرين ليلا فأتلفتها، وكان الله شاهدا على حكمهم لا يخفى عليه منه شيء.\" SRC: M1,N1,B1,T1,T10,T12"
+ },
+ "78.note.52cb17de25d42b92": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "78.vocab5.-4c4c5b4089236970": {
+  "verdict": "supported",
+  "id": "T10"
+ },
+ "78.vocab7.6d37671668aff298": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "79.theme.1b9668794eff2bd8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "79.note.-48fa68d13a3ab360": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "79.action.-f9385213da30118": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "79.vocab0.-4ebdcc3e4687928f": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "79.vocab6.73611c04084e8ccb": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "80.theme.2b432aaf6d33153a": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "Presents the addressee of 'فهل أنتم شاكرون' as settled ('humankind' / 'الناس'), whereas B2 and B3 give two other explanations: Dawud and his household ('لداود وأهل بيته') or the people of Makkah ('لأهل مكة'). EN: \"Allah specifically taught Dawud the craft of making linked coats of mail to protect people from weapons in battle, then asks whether they are grateful for this blessing through Dawud, explained as addressing people generally, Dawud's household, or the people of Makkah.\" AR: \"خص الله داود بتعليم صناعة الدروع المتشابكة الحلق لحماية الناس من وقع السلاح في القتال، ثم يسألهم: هل أنتم شاكرون لهذه النعمة التي أجراها على يد داود؟ وقد فسر الخطاب للناس عامة، أو لداود وأهل بيته، أو لأهل مكة.\" SRC: M1,N1,B2,B3,K3"
+ },
+ "80.note.615b6bca7dd5478e": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "80.reflection.-12ac9fcba45a7153": {
+  "verdict": "misleading",
+  "id": "",
+  "why": "Presumes a failing on the reader's part ('have you not paused to thank Allah for?' / 'ولم تتوقف بعد لشكر الله عليها؟'); reflections must be open questions that never presume a failing. EN: \"What everyday craft or skill that protects people could you pause to thank Allah for?\" AR: \"ما الحرفة أو المهارة اليومية التي تحمي الناس ويمكنك أن تتوقف لشكر الله عليها؟\""
+ },
+ "80.similar.-127e974264bbd5c9": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "80.vocab2.-3091149862d3f53": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "80.vocab4.67405e947393269c": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "80.vocab6.238b50250909ad4e": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "81.theme.-278bd1f6e80fb2b8": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "81.note.-5184ed94f7024c58": {
+  "verdict": "partly",
+  "id": "B2",
+  "why": "EN adds 'when he wished speed' and 'when he wished calm', which appear neither in B1/B2 nor in AR; also B2 introduces this reconciliation with 'قيل' ('it is said'). EN: \"Al-Baghawi reports a reconciliation between calling the wind strong here and gentle in another verse: the wind was under Sulayman's command, blowing strongly when he wished it strong and gently when he wished it gentle.\" AR: \"ينقل البغوي جمعا بين وصف الريح هنا بالعاصفة وفي موضع آخر بالرخاء: بأنها كانت تحت أمر سليمان، إن أراد أن تشتد اشتدت، وإن أراد أن تلين لانت.\""
+ },
+ "81.similar.3198c0071e56e6b2": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "81.vocab2.-37ad05211cd4614": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "82.theme.-2bcb110f2fdc6157": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "82.action.3cde3407989d63a9": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "82.similar.6aaaa6d707216de9": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "82.vocab3.-3852e1d207ff5968": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "82.vocab7.3dacb8f9de27dd5b": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "52.theme.-11ad8eb35a73a66c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "56.note.-60d1d1a17adfc3f6": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "60.vocab3.-44341d516d124e37": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "63.note.636ee10a04f5eccb": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "64.vocab0.48361b94debd28fb": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "67.theme.68c097974e321a29": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "71.vocab5.62413dd23ce739b3": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "73.note.7568eccbcd7b2a76": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "78.theme.-52fb09272b2dd518": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "80.theme.-fa54cda42c28858": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "80.reflection.550a7fe2dc9c0a1e": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "81.note.-6e596ed2291c7baa": {
+  "verdict": "supported",
+  "id": "B2"
+ }
+}

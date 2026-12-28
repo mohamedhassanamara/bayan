@@ -1,0 +1,965 @@
+{
+ "38": {
+  "theme": {
+   "en": "Allah defends those who believe from the aggression of disbelievers and the evil of enemies. Allah does not love any treacherous person who betrays his trust or anyone deeply ungrateful for Allah's blessings; rather, He despises him.",
+   "ar": "يدفع الله عن الذين آمنوا شر أعدائهم وعدوان الكفار. وإن الله لا يحب كل خائن لأمانته، ولا كل شديد الجحود لنعم الله لا يشكرها، بل يبغضه.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di notes that Allah defends believers from all harm according to the measure of their faith, including disbelievers, devilish whispers and hardships, and that the closing words imply Allah loves every trustworthy person who fulfills their trust and gives thanks to their Lord.",
+   "ar": "يوضح السعدي أن مدافعة الله عن المؤمنين تشمل كل شر بحسب إيمانهم، من شر الكفار ووسوسة الشيطان والمكاره، وأن مفهوم ختام الآية يدل على أن الله يحب كل أمين قائم بأمانته شكور لمولاه.",
+   "src": [
+    "S1",
+    "S4"
+   ]
+  },
+  "action": {
+   "en": "Fulfill a small trust or promise someone is counting on you for, and thank Allah for a blessing you may overlook.",
+   "ar": "أد أمانة صغيرة أو وعدا يعتمد فيه أحد عليك، واشكر الله على نعمة قد تغفل عنها.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "defends, wards off harm",
+    "ar": "يدافع: يدفع الشر والغائلة",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 11,
+    "en": "deeply treacherous in trust",
+    "ar": "خوان: كثير الخيانة لأمانته",
+    "src": [
+     "M1",
+     "S2"
+    ]
+   },
+   {
+    "w": 12,
+    "en": "deeply ungrateful, denying blessings",
+    "ar": "كفور: شديد الجحود للنعم، لا يشكر عليها",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "39": {
+  "theme": {
+   "en": "After enduring harm in Makkah, the believers fought by the polytheists were granted permission by Allah to fight because they were wronged. Allah is fully able to grant them victory even without fighting, yet His wisdom willed to test them through it.",
+   "ar": "بعد أن صبر المؤمنون على الأذى في مكة، أذن الله للمؤمنين الذين يقاتلهم المشركون بالقتال بسبب ما وقع عليهم من الظلم. والله قادر على نصرهم حتى من غير قتال، لكن حكمته اقتضت أن يختبرهم بذلك.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Commentators report that this was the first ayah granting permission to fight, revealed in Madinah after the early Muslims endured severe harm in Makkah. Al-Baghawi notes two readings of {{ayah:22:39:2-2}}: one meaning those whom the polytheists fight, and the other meaning those who fight the polytheists.",
+   "ar": "يذكر المفسرون أن هذه أول آية نزل فيها الإذن بالقتال، ونزلت بالمدينة بعد ما لقيه المسلمون من أذى شديد في مكة. ويشير البغوي إلى قراءتين في {{ayah:22:39:2-2}}: قراءة بمعنى الذين يقاتلهم المشركون، وقراءة بمعنى الذين يقاتلون المشركين.",
+   "src": [
+    "B1",
+    "B2",
+    "K2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "permission was given",
+    "ar": "أذن: وقع الإذن والسماح",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 4,
+    "en": "were wronged and oppressed",
+    "ar": "ظلموا: وقع عليهم الظلم والعدوان والأذى",
+    "src": [
+     "M1",
+     "N1",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "40": {
+  "theme": {
+   "en": "Disbelievers drove these believers from their homes unjustly only for saying Allah is their Lord. Without Allah checking people by each other, monasteries, churches, synagogues and mosques where Allah is remembered much would be destroyed. Allah will surely aid whoever aids His religion; He is Strong, Mighty.",
+   "ar": "أخرج الكفار هؤلاء المؤمنين من ديارهم ظلما، لا لشيء إلا لقولهم إن ربهم الله. ولولا دفع الله بعض الناس ببعض لتهدمت صوامع الرهبان وكنائس النصارى ومعابد اليهود ومساجد المسلمين التي يكثر فيها ذكر الله. وسينصر الله من ينصر دينه لا محالة، وهو قوي عزيز.",
+   "src": [
+    "M1",
+    "N1",
+    "N2",
+    "N3"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi explains that the ayah refers to places of worship in each prophet's era: had Allah not repelled some people by others, synagogues would have been destroyed in the time of Musa, churches and monasteries in the time of Isa, and mosques in the time of Prophet Muhammad.",
+   "ar": "يوضح البغوي أن الآية تشير إلى دور العبادة في شريعة كل نبي: فلولا دفع الله بعض الناس ببعض لتهدمت معابد اليهود في زمن موسى، والكنائس والصوامع في زمن عيسى، والمساجد في زمن النبي محمد.",
+   "src": [
+    "B3",
+    "B4"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 18,
+    "en": "monasteries of monks",
+    "ar": "صوامع: معابد الرهبان",
+    "src": [
+     "M1",
+     "B2"
+    ]
+   },
+   {
+    "w": 19,
+    "en": "Christian churches",
+    "ar": "وبيع: وكنائس النصارى",
+    "src": [
+     "M1",
+     "B3"
+    ]
+   },
+   {
+    "w": 20,
+    "en": "Jewish synagogues",
+    "ar": "وصلوات: ومعابد اليهود وكنائسهم",
+    "src": [
+     "M1",
+     "B3"
+    ]
+   },
+   {
+    "w": 34,
+    "en": "Mighty, invincible, whom none can overcome",
+    "ar": "عزيز: غالب لا يغالبه أحد ولا يرام",
+    "src": [
+     "M1",
+     "N4"
+    ]
+   }
+  ]
+ },
+ "41": {
+  "theme": {
+   "en": "Those promised Allah's aid are believers who, when established in the land, perform prayer fully, pay zakah to those entitled to it, enjoin what Allah commanded and forbid what He prohibited. To Allah alone belongs the final outcome of all affairs.",
+   "ar": "هؤلاء الموعودون بنصر الله هم المؤمنون الذين إذا نالوا التمكين في الأرض أقاموا الصلاة كاملة في أوقاتها، وأعطوا زكاة أموالهم لأهلها، وأمروا بما أمر الله به، ونهوا عما نهى عنه. ولله وحده مصير الأمور كلها.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir records Umar ibn Abd al-Aziz's remark that this ayah is not for the ruler alone, but for both ruler and ruled: the ruler must uphold Allah's rights and justice among people, and the people owe sincere obedience.",
+   "ar": "ينقل ابن كثير قول عمر بن عبد العزيز إن هذه الآية ليست على الوالي وحده، بل على الوالي والرعية: فعلى الوالي إقامة حقوق الله والعدل بين الناس، وعلى الرعية الطاعة الصادقة.",
+   "src": [
+    "K2",
+    "K3",
+    "K4"
+   ]
+  },
+  "reflection": {
+   "en": "When you gain a little more influence or comfort in a setting, how do you use it to encourage what is good?",
+   "ar": "حين تنال قدرا أكبر من التمكن أو السعة في مكان ما، كيف تستعمل ذلك في الدعوة إلى الخير؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "We established them in authority, by giving them victory over their enemies",
+    "ar": "مكناهم: جعلنا لهم السلطة بنصرهم على عدوهم",
+    "src": [
+     "M1",
+     "S1",
+     "B1"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "with what is right and commanded by Allah",
+    "ar": "بالمعروف: بما حسنه الشرع وأمر الله به",
+    "src": [
+     "M1",
+     "S3"
+    ]
+   },
+   {
+    "w": 15,
+    "en": "the final outcome, the return",
+    "ar": "عاقبة: مرجع ومصير",
+    "src": [
+     "M1",
+     "N2"
+    ]
+   }
+  ]
+ },
+ "42": {
+  "theme": {
+   "en": "Allah consoles Prophet Muhammad: if the polytheists of your people reject you, be patient, for you are not the first messenger denied by his people. Before them, the people of Nuh rejected Nuh, Ad rejected Hud, and Thamud rejected Salih.",
+   "ar": "يسلي الله نبيه محمدا: إن كذبك المشركون من قومك فاصبر، فلست أول رسول كذبه قومه؛ فقد كذب قبلهم قوم نوح نوحا، وكذبت عاد هودا، وكذبت ثمود صالحا.",
+   "src": [
+    "M1",
+    "S1",
+    "T1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "they reject you as a liar",
+    "ar": "يكذبوك: ينكروا صدقك فيما جئت به",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   }
+  ]
+ },
+ "43": {
+  "theme": {
+   "en": "Continuing the list of earlier nations who rejected their messengers, the people of Ibrahim rejected Ibrahim and the people of Lut rejected Lut.",
+   "ar": "وتتابع الآية ذكر الأمم التي كذبت رسلها من قبل؛ فقد كذب قوم إبراهيم إبراهيم، وكذب قوم لوط لوطا.",
+   "src": [
+    "M1",
+    "N1",
+    "T2"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir notes that Allah recounts how these earlier peoples rejected their messengers in order to comfort Prophet Muhammad when those of his own people denied him.",
+   "ar": "يوضح ابن كثير أن الله يذكر تكذيب هذه الأمم السابقة لرسلها تسلية للنبي محمد عما يلاقيه من تكذيب المخالفين من قومه.",
+   "src": [
+    "K2",
+    "T2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "and the people, community",
+    "ar": "وقوم: وأمة وجماعة",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "44": {
+  "theme": {
+   "en": "The people of Madyan rejected Shuayb, and Pharaoh and his people rejected Musa. Allah granted those disbelieving nations respite rather than punishing them at once, then seized them with destruction. Consider how severe was His reproach of them, turning their blessings into ruin.",
+   "ar": "وكذب أصحاب مدين شعيبا، وكذب فرعون وقومه موسى. ولم يعاجل الله تلك الأمم الكافرة بالعقوبة، بل أمهلهم مدة ثم أخذهم بالعذاب والهلاك. فتأمل كيف كان إنكاره عليهم وتبديله نعمهم هلاكا.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Tabari explains that this warns the deniers of Quraysh and reassures Prophet Muhammad: even if Allah grants them respite until their appointed time, He will fulfill His promise just as He saved earlier messengers and destroyed those who rejected them.",
+   "ar": "يوضح الطبري أن في هذا تحذيرا لمكذبي قريش وتثبيتا للنبي محمد: فمهما أمهلهم الله إلى آجالهم، فإنه منجز وعده فيهم كما أنجى رسله السابقين وأهلك من كذبهم.",
+   "src": [
+    "B1",
+    "T5"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "so I granted respite, delayed punishment",
+    "ar": "فأمليت: فأمهلت وأخرت العقوبة",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "I seized them with punishment",
+    "ar": "أخذتهم: عاقبتهم بالعذاب",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "My reproach, My changing blessings into ruin",
+    "ar": "نكير: إنكاري وتغييري النعمة إلى هلاك",
+    "src": [
+     "M1",
+     "N1",
+     "T4"
+    ]
+   }
+  ]
+ },
+ "45": {
+  "theme": {
+   "en": "How many towns wronging themselves through disbelief Allah destroyed completely! Their homes now lie collapsed and empty of inhabitants, their wells stand abandoned with none coming to draw from them, and their lofty, decorated palaces could not shield their people from punishment.",
+   "ar": "ما أكثر القرى التي أهلك الله أهلها وهي ظالمة بكفرها! فديارها مهدمة خالية من سكانها، وآبارها متروكة لا يردها أحد، وقصورها العالية المزخرفة لم تحم أهلها من العذاب.",
+   "src": [
+    "M1",
+    "N1",
+    "K4"
+   ]
+  },
+  "note": {
+   "en": "Scholars explained {{ayah:22:45:13-13}} in three ways: plastered with gypsum, tall and lofty, or strongly fortified. Ibn Kathir notes that all three harmonize, since neither height, solid construction nor fortification shielded those peoples from Allah's punishment.",
+   "ar": "فسر العلماء {{ayah:22:45:13-13}} بثلاثة معان: مطلي بالجص، أو مرتفع عال، أو منيع حصين. ويذكر ابن كثير أنها متقاربة لا تنافي بينها، إذ لم يحم أهلها ارتفاع البناء ولا إحكامه ولا حصانته من عذاب الله.",
+   "src": [
+    "B1",
+    "B2",
+    "K5"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "so how many",
+    "ar": "فكأين: فكم",
+    "src": [
+     "S1",
+     "B1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "collapsed and empty",
+    "ar": "خاوية: ساقطة خالية من السكان",
+    "src": [
+     "B1",
+     "T4"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "its roofs",
+    "ar": "عروشها: سقوفها",
+    "src": [
+     "B1",
+     "T6"
+    ]
+   },
+   {
+    "w": 11,
+    "en": "abandoned, unused",
+    "ar": "معطلة: متروكة لا يردها أحد",
+    "src": [
+     "B1",
+     "K4"
+    ]
+   }
+  ]
+ },
+ "46": {
+  "theme": {
+   "en": "Have those who deny the Messenger not travelled the land to see the ruins of destroyed peoples, so their hearts might reflect and their ears listen to take heed? For ruinous blindness is not blindness of the eyes, but blindness of insight in the hearts.",
+   "ar": "ألم يسر هؤلاء المكذبون للرسول في الأرض ليروا آثار القرى المهلكة، فتتفكر قلوبهم ويسمعوا أخبارها سماع تدبر واعتبار؟ فإن العمى المهلك ليس عمى الأبصار، وإنما هو عمى البصيرة في القلوب.",
+   "src": [
+    "M1",
+    "M2",
+    "N1",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di notes that travelling, seeing and hearing without reflection brings no real benefit. Both he and al-Baghawi add that blindness of the eyes only touches worldly life, while the truly harmful blindness is a heart blind to truth.",
+   "ar": "ينبه السعدي إلى أن مجرد السير والنظر والسماع بلا تفكر واعتبار لا يجدي نفعا. ويضيف هو والبغوي أن عمى البصر إنما ينقص متعة دنيوية، أما العمى الضار حقا فعمى القلب عن الحق.",
+   "src": [
+    "S1",
+    "S2",
+    "B1",
+    "B2"
+   ]
+  },
+  "reflection": {
+   "en": "When you read history or walk past old places, what draws you from casual looking into genuine reflection?",
+   "ar": "حين تقرأ في التاريخ أو تمر بآثار قديمة، ما الذي ينقلك من مجرد النظر العابر إلى التفكر الحقيقي؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 7,
+    "en": "reflect and understand",
+    "ar": "يعقلون: يتفكرون ويتأملون للاعتبار",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 15,
+    "en": "becomes blind, unable to perceive",
+    "ar": "تعمى: تفقد الإبصار والإدراك",
+    "src": [
+     "M2",
+     "S2"
+    ]
+   }
+  ]
+ },
+ "47": {
+  "theme": {
+   "en": "The disbelievers of Quraysh demand that the Prophet hasten the punishment warned of, yet Allah never breaks His promise, as seen at Badr. And one day with your Lord is like a thousand years of human reckoning, explained either as a day of the Hereafter or of creation.",
+   "ar": "يستعجل كفار قريش النبي بالعذاب الذي أنذرهم به، ولن يخلف الله وعده، وقد حل بهم منه يوم بدر. واليوم الواحد عند ربك يعدل ألف سنة مما يحسبه الناس، قيل هو يوم من أيام الآخرة وقيل من أيام خلق السماوات والأرض.",
+   "src": [
+    "M1",
+    "N1",
+    "B3",
+    "B4",
+    "T3",
+    "T4",
+    "T8"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi reports this came down about al-Nadr ibn al-Harith, who asked Allah to rain stones from the sky if the message was truly from Him. Al-Sa'di adds as a possible meaning that it shows Allah's forbearance: He grants long respite yet never neglects wrongdoers.",
+   "ar": "يذكر البغوي أنها نزلت في النضر بن الحارث حين سأل الله إنزال حجارة من السماء إن كان هذا الحق من عنده. ويضيف السعدي احتمالا آخر أن في الآية دلالة على حلم الله، فهو يمهل المدد الطويلة ولا يهمل الظالمين.",
+   "src": [
+    "B1",
+    "S3"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "they demand you hasten",
+    "ar": "ويستعجلونك: ويستحثونك على التعجيل",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "fails to fulfill",
+    "ar": "يخلف: يترك الوفاء ولا ينجز",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "48": {
+  "theme": {
+   "en": "How many towns persisted in wrongdoing through disbelief, and Allah granted them respite without hastening punishment until they grew deluded; then He seized them with punishment in this world, and to Him alone is their return on the Day of Resurrection to punish them as they deserve.",
+   "ar": "ما أكثر القرى التي أصرت على الظلم بالكفر فأمهلها الله ولم يعاجلها بالعقوبة حتى اغتر أهلها، ثم أخذها بالعذاب في الدنيا، وإليه وحده مرجعهم يوم القيامة ليعذبهم بما يستحقون.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di notes that Allah does not always punish wrongdoing right away, so wrongdoers must not be deceived by His respite; beyond any punishment in this world, they still return to Allah to be punished for their sins.",
+   "ar": "ينبه السعدي إلى أن الله لا يعاجل الظالمين بالعقوبة دائما، فلا ينبغي لهم أن يغتروا بالإمهال، فمع عذابهم في الدنيا سيعودون إلى الله ليعذبهم بذنوبهم.",
+   "src": [
+    "S1"
+   ]
+  },
+  "prayer": {
+   "en": "Ask Allah not to let ease or delay ever make you heedless, and turn back to Him quickly when you slip.",
+   "ar": "اسأل الله ألا تجعلك السعة أو الإمهال غافلا، وبادر بالرجوع إليه كلما زللت.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "I granted respite for a long time",
+    "ar": "أمليت: أمهلت مدة طويلة",
+    "src": [
+     "M1",
+     "S1"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "the final return",
+    "ar": "المصير: المرجع",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "49": {
+  "theme": {
+   "en": "When the disbelievers demanded that punishment be hastened, Allah told Prophet Muhammad to say: O people, I am only a plain warner sent to convey Allah's message clearly to you; bringing punishment or delaying it belongs to Allah alone.",
+   "ar": "حين استعجل الكفار العذاب، أمر الله النبي محمدا أن يقول لهم: يا أيها الناس ما أنا إلا منذر واضح أبلغكم رسالة الله، وأما تعجيل العذاب أو تأخيره فإلى الله وحده.",
+   "src": [
+    "M1",
+    "N1",
+    "K2",
+    "T2"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains that the Prophet's warning is called clear because he presented bright proofs of its truth. Al-Tabari adds that although only warning is named here, the glad tidings for believers are implied and appear immediately in the next ayah.",
+   "ar": "يوضح السعدي أن إنذار النبي جاء موصوفا بالمبين لأنه أقام البراهين الساطعة على صدق ما أنذر به. ويضيف الطبري أن الآية وإن اقتصرت على ذكر النذارة، فقد تضمنت البشارة التي جاء تفصيلها في الآية التالية.",
+   "src": [
+    "S2",
+    "T3"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 6,
+    "en": "a warner alerting of danger",
+    "ar": "نذير: منذر يحذر مما يخاف منه",
+    "src": [
+     "M1",
+     "S2"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "clear, plain in his warning",
+    "ar": "مبين: واضح بين في إنذاره",
+    "src": [
+     "M1",
+     "S2"
+    ]
+   }
+  ]
+ },
+ "50": {
+  "theme": {
+   "en": "Those who believe firmly in Allah and His Messenger and do righteous deeds will have forgiveness from Allah covering their past sins, and an honorable, unending provision in Paradise.",
+   "ar": "فالذين آمنوا بالله ورسوله إيمانا راسخا وعملوا الصالحات، لهم من الله مغفرة تستر ذنوبهم، ورزق كريم لا ينقطع في الجنة.",
+   "src": [
+    "M1",
+    "N2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 5,
+    "en": "forgiveness that conceals sins",
+    "ar": "مغفرة: عفو وستر للذنوب",
+    "src": [
+     "N2",
+     "K2"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "good, here unending",
+    "ar": "كريم: حسن، والمراد هنا دائم لا ينقطع",
+    "src": [
+     "M1",
+     "N2",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "51": {
+  "theme": {
+   "en": "Those who strive to invalidate Allah's verses by denying them, opposing them or imagining they can escape Allah's grasp, are the permanent companions of the blazing Fire.",
+   "ar": "والذين يجتهدون في إبطال آيات الله بالتكذيب، مشاقين معاندين أو ظانين أنهم يفوتون الله فلا يعذبهم، أولئك هم أهل الجحيم الملازمون لها.",
+   "src": [
+    "M1",
+    "N3",
+    "B1",
+    "B2"
+   ]
+  },
+  "note": {
+   "en": "Scholars noted two readings of {{ayah:22:51:4-4}}: one meaning stubborn opposition or thinking they can escape Allah's power, and the other meaning discouraging people from following the Messenger and believing in the Quran.",
+   "ar": "ذكر العلماء قراءتين في {{ayah:22:51:4-4}}: إحداهما بمعنى المعاندة أو الظن بأنهم يفوتون الله فلا يقدر عليهم، والأخرى بمعنى تثبيط الناس عن اتباع الرسول والإيمان بالقرآن.",
+   "src": [
+    "B1",
+    "B2",
+    "T5",
+    "T7",
+    "T10",
+    "T11"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "strove, worked hard",
+    "ar": "سعوا: عملوا واجتهدوا",
+    "src": [
+     "N3",
+     "B1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "the blazing, intensely hot fire of severe punishment",
+    "ar": "الجحيم: النار الموقدة الحارة الشديدة العذاب",
+    "src": [
+     "N3",
+     "K2"
+    ]
+   }
+  ]
+ },
+ "52": {
+  "theme": {
+   "en": "Whenever any messenger or prophet before Prophet Muhammad recited revelation, the devil cast doubts and confusion into his recitation to mislead people. Yet Allah abolishes what the devil casts and preserves His verses pure. Allah is All-Knowing of all things and Wise in His decree and command.",
+   "ar": "كل رسول ونبي بعثه الله قبل النبي محمد، كان الشيطان إذا قرأ الوحي يلقي في قراءته الوساوس والشبهات ليلبس على الناس، فيبطل الله ما يلقيه الشيطان ويحفظ آياته خالصة. والله عليم بكل شيء حكيم في تقديره وأمره.",
+   "src": [
+    "M1",
+    "N1",
+    "N2",
+    "S2",
+    "S3"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di stresses that Allah protects His messengers in conveying revelation and keeps His verses from being mixed with anything else; any interference by the devil is passing and swiftly erased. Ibn Kathir also notes that the Gharaniq story cited by many commentators here has no sound connected chain.",
+   "ar": "يؤكد السعدي أن الله عصم رسله فيما يبلغونه وحفظ وحيه أن يختلط بغيره، وأن إلقاء الشيطان عارض يزول سريعا. كما ينبه ابن كثير إلى أن قصة الغرانيق التي ذكرها كثير من المفسرين هنا كلها مرسلة لم يرها مسندة من وجه صحيح.",
+   "src": [
+    "S1",
+    "K2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 10,
+    "en": "here, recited",
+    "ar": "تمنى: هنا بمعنى قرأ وتلا",
+    "src": [
+     "M1",
+     "N1",
+     "S1"
+    ]
+   },
+   {
+    "w": 15,
+    "en": "abolishes, removes and invalidates",
+    "ar": "فينسخ: فيبطل ويزيل ويذهب",
+    "src": [
+     "M1",
+     "S2"
+    ]
+   },
+   {
+    "w": 21,
+    "en": "establishes firmly and preserves",
+    "ar": "يحكم: يثبت ويتقن ويحفظ",
+    "src": [
+     "M1",
+     "S3"
+    ]
+   }
+  ]
+ },
+ "53": {
+  "theme": {
+   "en": "Allah permits that interference by the devil to serve as a test for those with doubt and hypocrisy in their hearts and for the hard-hearted polytheists untouched by admonition. Those wrongdoers remain in deep hostility toward Allah and His Messenger, far from truth and right guidance.",
+   "ar": "إنما جعل الله ما يلقيه الشيطان اختبارا للذين في قلوبهم شك ونفاق، وللمشركين قساة القلوب الذين لا يؤثر فيهم الزجر. وإن الظالمين منهم لفي عداوة شديدة لله ورسوله وبعد عن الحق والصواب.",
+   "src": [
+    "M1",
+    "N1",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains how the test exposes both groups: weak hearts are shaken by the smallest doubt that arises, while hard hearts take what the devil casts as an excuse to argue for falsehood, bringing out what was already hidden inside them.",
+   "ar": "يوضح السعدي كيف يكشف هذا الاختبار حال الطائفتين: فالقلوب المريضة الضعيفة تتأثر بأدنى شبهة تطرأ عليها، والقلوب القاسية تتخذ مما ألقاه الشيطان حجة لباطلها، فيظهر ما كان كامنا فيها.",
+   "src": [
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 8,
+    "en": "sickness, here weakness, doubt and hypocrisy",
+    "ar": "مرض: ضعف وشك ونفاق",
+    "src": [
+     "N1",
+     "S1",
+     "B1"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "hard, unyielding to truth",
+    "ar": "والقاسية: والغليظة الجافية عن قبول الحق",
+    "src": [
+     "S2",
+     "B1"
+    ]
+   },
+   {
+    "w": 14,
+    "en": "hostility, stubborn opposition",
+    "ar": "شقاق: عداوة شديدة ومخالفة ومعاندة للحق",
+    "src": [
+     "M1",
+     "N2",
+     "S2"
+    ]
+   }
+  ]
+ },
+ "54": {
+  "theme": {
+   "en": "And so that those given knowledge recognize with certainty that the Quran revealed to the Prophet is the truth from his Lord with no doubt in it, growing in faith as their hearts humble themselves to it. Allah surely guides the believers to a clear, straight path.",
+   "ar": "وليتيقن أهل العلم أن القرآن المنزل على النبي هو الحق من ربه لا شبهة فيه، فيزداد إيمانهم به وتخضع وتخشع له قلوبهم. وإن الله لهادي الذين آمنوا إلى طريق الحق الواضح المستقيم.",
+   "src": [
+    "M1",
+    "N1",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di notes that the same test is a mercy for people of knowledge: their learning lets them distinguish lasting truth from passing falsehood, deepening their faith. Ibn Kathir adds that Allah guides believers to truth in this world and to Paradise in the next.",
+   "ar": "يوضح السعدي أن هذا الابتلاء نفسه رحمة بأهل العلم، إذ يميزون بعلمهم بين الحق المستقر والباطل العارض فيزداد إيمانهم. ويضيف ابن كثير أن الله يهدي المؤمنين إلى الحق في الدنيا وإلى درجات الجنات في الآخرة.",
+   "src": [
+    "S1",
+    "S2",
+    "K3"
+   ]
+  },
+  "prayer": {
+   "en": "Ask Allah for knowledge that strengthens your faith, a humble heart before the Quran, and steady guidance on the straight path.",
+   "ar": "اسأل الله علما يزيد إيمانك، وقلبا خاشعا للقرآن، وهداية ثابتة على الصراط المستقيم.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 10,
+    "en": "so they become humble and tranquil",
+    "ar": "فتخبت: فتخضع وتخشع وتسكن",
+    "src": [
+     "M1",
+     "B2"
+    ]
+   },
+   {
+    "w": 20,
+    "en": "straight, upright, with no crookedness",
+    "ar": "مستقيم: قويم لا اعوجاج فيه",
+    "src": [
+     "M1",
+     "B2"
+    ]
+   }
+  ]
+ },
+ "55": {
+  "theme": {
+   "en": "Those who disbelieve remain in constant doubt about the Quran until the Hour overtakes them suddenly, or the punishment of a barren day with no good in it reaches them, explained as either the Day of Resurrection or the Day of Badr.",
+   "ar": "ويستمر الكفار في شك دائم من القرآن حتى تأتيهم الساعة فجأة، أو يحل بهم عذاب يوم عقيم لا خير فيه لهم، قيل هو يوم القيامة وقيل هو يوم بدر.",
+   "src": [
+    "M1",
+    "N1",
+    "B5",
+    "B6",
+    "K6"
+   ]
+  },
+  "note": {
+   "en": "Scholars differed on what the barren day refers to: many identified it as the Day of Badr, while others including Ibn Kathir preferred the Day of Resurrection, a day with no night following it. Al-Baghawi notes that aqim means cut off from any good, like a dry wind bringing no rain.",
+   "ar": "اختلف العلماء في المراد باليوم العقيم: فرأى كثيرون أنه يوم بدر، ورجح آخرون ومنهم ابن كثير أنه يوم القيامة الذي لا ليل بعده. ويذكر البغوي أن العقيم هو الممنوع من الخير، كالريح العقيم التي لا تأتي بمطر.",
+   "src": [
+    "B5",
+    "B6",
+    "B7",
+    "K6"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 5,
+    "en": "doubt, skepticism",
+    "ar": "مرية: شك",
+    "src": [
+     "M1",
+     "K2"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "suddenly, without warning",
+    "ar": "بغتة: فجأة",
+    "src": [
+     "M1",
+     "K4"
+    ]
+   },
+   {
+    "w": 15,
+    "en": "barren, devoid of any good or mercy",
+    "ar": "عقيم: لا خير فيه ولا رحمة، ممنوع من الخير",
+    "src": [
+     "M1",
+     "N1",
+     "B7"
+    ]
+   }
+  ]
+ },
+ "56": {
+  "theme": {
+   "en": "On the Day of Resurrection, sovereignty and authority belong to Allah alone with no rival. He will judge justly between the believers and the disbelievers: those who believed and did righteous deeds will dwell in gardens of lasting bliss that never ends.",
+   "ar": "الملك والسلطان يوم القيامة لله وحده لا منازع له فيه، وهو يقضي بالعدل بين المؤمنين والكافرين. فالذين آمنوا وعملوا الأعمال الصالحة لهم النعيم المقيم في الجنات لا ينقطع أبدا.",
+   "src": [
+    "M1",
+    "N1",
+    "N2",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "Al-Tabari observes that in this world there were kings called by this title, whereas on that Day no one will be called a king besides Allah. Al-Sa'di adds that the bliss of those gardens fills heart, soul and body beyond what words can describe.",
+   "ar": "ينبه الطبري إلى أن في الدنيا ملوكا يسمون بهذا الاسم، أما يومئذ فلا يسمى أحد ملكا سوى الله. ويضيف السعدي أن نعيم تلك الجنات يعم القلب والروح والبدن بما لا يصفه الواصفون.",
+   "src": [
+    "T1",
+    "T2",
+    "S2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 0,
+    "en": "sovereignty, supreme authority",
+    "ar": "الملك: السلطان والحكم",
+    "src": [
+     "N1",
+     "T1"
+    ]
+   },
+   {
+    "w": 11,
+    "en": "everlasting bliss for heart, soul and body",
+    "ar": "النعيم: التمتع الدائم للقلب والروح والبدن",
+    "src": [
+     "M1",
+     "S2"
+    ]
+   }
+  ]
+ },
+ "57": {
+  "theme": {
+   "en": "As for those who disbelieved in Allah's oneness, denied His Messenger and rejected the verses revealed in the Quran, they will face a humiliating punishment that disgraces them in Hell.",
+   "ar": "أما الذين جحدوا وحدانية الله وكذبوا رسوله وأنكروا آيات القرآن المنزلة، فلهم عذاب مذل يخزيهم ويهينهم في جهنم.",
+   "src": [
+    "M1",
+    "N3"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di and Ibn Kathir point out the fitting nature of this recompense: because they looked down on Allah's messengers and verses in arrogance, Allah punishes them with humiliation.",
+   "ar": "يشير السعدي وابن كثير إلى مناسبة هذا الجزاء: فكما استكبروا واستهانوا برسل الله وآياته، يعاقبهم الله بعذاب مهين.",
+   "src": [
+    "S1",
+    "K2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 7,
+    "en": "humiliating, disgracing",
+    "ar": "مهين: مذل ومخز",
+    "src": [
+     "M1",
+     "N3"
+    ]
+   }
+  ]
+ },
+ "58": {
+  "theme": {
+   "en": "Those who left their homes and homelands seeking Allah's pleasure and supporting His religion, whether they were killed while striving in His path or died naturally without battle, Allah will surely grant them an excellent, unending provision in Paradise. Truly Allah is the best of providers.",
+   "ar": "والذين تركوا ديارهم وأوطانهم طلبا لمرضاة الله ونصرة لدينه، سواء استشهدوا قتلى في الجهاد أو ماتوا من غير قتال، سيرزقهم الله في الجنة رزقا حسنا دائما لا ينقطع. والله سبحانه خير من يرزق عباده.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Tabari reports that some Companions differed over whether one who died in Allah's path equalled in reward one killed in it, and this ayah clarified their equality in reward. Al-Sa'di adds that the good provision refers to Paradise and may also mean generous provision in this world.",
+   "ar": "يذكر الطبري أن بعض الصحابة اختلفوا هل يستوي في الثواب من مات في سبيل الله ومن مات قتيلا فيها، فنزلت الآية تبين استواءهما في الثواب. ويضيف السعدي أن الرزق الحسن هو رزق الجنة، ويحتمل أيضا رزق الدنيا الواسع.",
+   "src": [
+    "T4",
+    "T5",
+    "T6",
+    "S2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "emigrated, left their homelands",
+    "ar": "هاجروا: فارقوا ديارهم وأوطانهم",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 17,
+    "en": "the providers, those who bestow sustenance",
+    "ar": "الرازقين: الذين يبسطون الرزق والفضل",
+    "src": [
+     "T3",
+     "S2"
+    ]
+   }
+  ]
+ },
+ "59": {
+  "theme": {
+   "en": "Allah will surely admit those emigrants into a place they love and are pleased with, namely Paradise. Allah is All-Knowing of their deeds and intentions, and Forbearing, not hastening punishment upon those who disobey Him or fall short.",
+   "ar": "سيدخل الله هؤلاء المهاجرين مدخلا يحبونه ويرضونه وهو الجنة. وإن الله لعليم بأعمالهم ونياتهم، حليم لا يعاجل من عصاه أو فرط بالعقوبة.",
+   "src": [
+    "M1",
+    "N1",
+    "N2",
+    "T1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di reflects on Allah's forbearance: even with His complete power, people disobey Him with grave sins, yet He does not hasten punishment upon them; instead He continues to provide for them and extend His grace.",
+   "ar": "يتأمل السعدي في اسم الله الحليم: فمع كمال اقتداره يعصيه الخلائق بالعظائم، ومع ذلك لا يعاجلهم بالعقوبة، بل يواصل لهم رزقه ويسدي إليهم فضله.",
+   "src": [
+    "S4"
+   ]
+  },
+  "reflection": {
+   "en": "How does remembering Allah's patience and forbearance with His servants shape the way you respond when someone makes a mistake around you?",
+   "ar": "كيف يؤثر تذكر حلم الله بعباده في طريقة تعاملك حين يخطئ أحد من حولك؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "an entrance, a place to enter",
+    "ar": "مدخلا: موضعا يدخلونه",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "Forbearing, not hastening punishment despite complete power",
+    "ar": "حليم: لا يعاجل بالعقوبة مع كمال قدرته",
+    "src": [
+     "M1",
+     "S4"
+    ]
+   }
+  ]
+ }
+}

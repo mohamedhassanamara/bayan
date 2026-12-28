@@ -1,0 +1,364 @@
+{
+ "53.theme.3cd56a9bf7b5d7bc": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "EN omits attribution of the second view ('in another view'), making 'or real obedience is better than oaths' read as part of the Messenger's spoken reply, unlike AR ('أو على قول آخر'). EN: \"The hypocrites swear their strongest oaths by Allah to go to jihad if the Messenger orders them. Allah tells him to reply: do not swear; your obedience is known as mere words, or in another view, sincere obedience is better than oaths. Allah knows all you do.\" AR: \"يحلف المنافقون بالله أغلظ الأيمان أنهم سيخرجون للجهاد إن أمرهم الرسول. فيأمره الله أن يقول لهم: لا تحلفوا، فطاعتكم معروفة بأنها كلام فحسب، أو على قول آخر: طاعة بنية خالصة خير من الحلف. والله خبير بكل ما تعملون.\""
+ },
+ "53.note.71b6bf7246c5bd4e": {
+  "verdict": "partly",
+  "id": "B3",
+  "why": "EN omits 'lying' (كذبهم) from Mujahid's view (present in B2 and AR) and turns B3's comparative ('sincere obedience is better than an oath not matched by action', as in AR) into an imperative ('calling for sincere obedience', which is actually B4's uncited view). EN: \"Al-Baghawi explains that the strongest oath is swearing by Allah, since no oath is above it. On \\\"known obedience\\\", Mujahid said it means their lying and saying what they do not do is well known, while another view takes it to mean sincere obedience is better than an oath unmatched by action.\" AR: \"يوضح البغوي أن جهد اليمين هو الحلف بالله لأنه لا حلف فوقه. وفي قوله «طاعة معروفة» قال مجاهد إن المراد أن كذبهم وقولهم ما لا يفعلون أمر معروف، بينما يرى قول آخر أن المراد أن الطاعة بنية خالصة أفضل من يمين لا يوافقها فعل.\""
+ },
+ "53.reflection.-4e6497078e16a70d": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "53.vocab2.-3e6c9c118c5c6e1d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "54.theme.4def6df400391c41": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "AR says 'فعليه وحده ما كلفه الله من تبليغ الرسالة' ('upon him alone'), restricting who bears the duty instead of restricting what his duty is ('إنما عليه ما حمل' / EN 'he is charged only with delivering the message'). EN: \"Allah commands the Messenger to call people to obey Allah and His Messenger. If they turn away, he is charged only with delivering the message, and they with obeying it. If they obey him they are guided to the truth; his only duty is clear delivery.\" AR: \"يأمر الله الرسول أن يدعو الناس إلى طاعة الله وطاعة الرسول. فإن أعرضوا فما عليه إلا ما كلف به من تبليغ الرسالة، وعليهم هم ما كلفوا به من الامتثال. وإن يطيعوه يرشدوا إلى الحق، وليس على الرسول إلا التبليغ الواضح.\""
+ },
+ "54.note.-3497cdac8d455276": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "54.vocab6.-635f1e6e360fa8e": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "54.vocab16.-2803720b93d40ae4": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "54.vocab21.-6348c7e5ddf23e43": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "55.theme.-1afeec4354dfae78": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "55.note.-6cc971136e731349": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "55.prayer.-750798f84e69b470": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "55.vocab7.7041a43e6affdff4": {
+  "verdict": "partly",
+  "id": "T3",
+  "why": "AR pulls in the neighbouring word 'الأرض' (word 9, not word 7) while EN omits it, and neither language starts with the basic meaning of ليستخلفنهم ('make them successors' / 'يجعلهم خلفاء' in N1). EN: \"He will surely make them successors and rulers\" AR: \"ليستخلفنهم: ليجعلهم خلفاء وساسة\""
+ },
+ "55.vocab37.-34f0785c0ff4eb56": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "56.theme.-348a8a58c6126b0c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "56.note.-6354eaeaaf8c71df": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "Attributes 'prayer and zakat are the greatest acts of obedience' to both al-Sa'di and Ibn Kathir, whereas only al-Sa'di (S1) states this (K2 does not); also EN says 'the greatest' while AR softens to 'من أجل الطاعات' ('among the greatest'). EN: \"Al-Sa'di calls prayer and zakat the greatest acts of obedience, combining devotion to Allah with kindness to people, which Ibn Kathir explains as worshipping Allah alone and caring for the poor and weak. Al-Sa'di adds that these three duties are the path to Allah's mercy, not empty wishes without them.\" AR: \"يذكر السعدي أن الصلاة والزكاة أكبر الطاعات وأجلها، تجمعان بين الإخلاص لله والإحسان إلى الخلق، ويفسرهما ابن كثير بعبادة الله وحده والإحسان إلى الضعفاء والفقراء. ويضيف السعدي أن هذه الأعمال الثلاثة هي طريق الرحمة، لا الأماني الكاذبة من دونها.\""
+ },
+ "56.action.764b8e074475c6f4": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "56.vocab0.-5e2cb259e91a1fb9": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "56.vocab2.-3ee0ae08f8b05594": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "57.theme.-6257fae43491b114": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "57.note.-36cc8dd0d04ef24d": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "57.vocab4.-140188b542675ec0": {
+  "verdict": "partly",
+  "id": "B1",
+  "why": "Neither cited passage (M1, B1) mentions 'Allah's power' (قدرة الله), and AR adds 'وعذابه' ('and His punishment') which EN omits. EN: \"escaping, eluding Allah's punishment\" AR: \"معجزين: فائتين من عذاب الله\""
+ },
+ "57.vocab7.-2bbbb0ff5f1b3be6": {
+  "verdict": "partly",
+  "id": "N1",
+  "why": "In K2, المآل and القرار gloss المصير (word 10), not ومأواهم (word 7); EN 'resting place' is unsupported and misleadingly gentle for the Fire, and differs from AR 'مرجعهم ومآلهم وقرارهم'. EN: \"and their abode, place of return\" AR: \"ومأواهم: ومقرهم ومرجعهم\" SRC: E3,N1"
+ },
+ "57.vocab9.-40375db2285387c4": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "58.theme.087d26f981b51f23": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "Omits the verse's condition for midday (when laying aside clothes for midday rest), and widens the outside-times exemption to 'household members' (أهل البيت), which is not in M1/M2/N1/N2 and blurs adult household members (who must always ask permission per Ayah 59) with enslaved servants and pre-pubescent children. EN: \"Believers are told to have their enslaved servants and free pre-pubescent children ask permission at three private times: before dawn prayer, when removing clothes for midday rest, and after night prayer. Outside these, entering without permission carries no blame, as they move frequently around one another.\" AR: \"يأمر الله المؤمنين أن يستأذنهم عبيدهم وإماؤهم والأطفال الأحرار قبل البلوغ في ثلاثة أوقات للخصوصية: قبل صلاة الصبح، وحين يخلعون ثيابهم للقيلولة في الظهيرة، وبعد صلاة العشاء. ولا حرج في دخولهم دون إذن خارج هذه الأوقات؛ لكثرة تطوافهم وتردد بعضهم على بعض.\""
+ },
+ "58.note.2e1ff144f5d222f8": {
+  "verdict": "partly",
+  "id": "B1",
+  "why": "K2 refers to relatives (الأقارب) and servants/children rather than generic 'close household members' (أهل البيت), and EN and AR diverge on Umar's report: EN says the boy was 'sent to call Umar' and 'entered unexpectedly' (omitting that he saw Umar in a state he disliked, B1's point), while AR omits 'sent to call him' and includes 'في حال كرهها'. EN: \"Ibn Kathir notes that earlier verses addressed outsiders entering homes, while this verse covers relatives and household servants. Al-Baghawi mentions two occasion reports: an Ansari boy sent to call Umar ibn al-Khattab at midday saw him in a state he disliked, and Asma bint Marthad complained that servants entered at unwelcome times.\" AR: \"يوضح ابن كثير أن الآيات السابقة تناولت استئذان الأجانب، بينما تتناول هذه الآية استئذان الأقارب والخدم. ويذكر البغوي روايتين في سبب نزولها: أن غلاما من الأنصار أرسل ليدعو عمر بن الخطاب وقت الظهيرة فرأى منه حالا كرهها، وأن أسماء بنت مرثد شكت دخول خدمها في أوقات تكرهها.\""
+ },
+ "58.vocab10.-16242624a918591c": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "AR adds 'والتكليف' ('and legal accountability'), which is not in Ayah 58's cited passages M1 or N1 (only 'سن الاحتلام' appears) and is absent from EN. EN: \"puberty\" AR: \"الحلم: سن الاحتلام\""
+ },
+ "58.vocab22.-17b868b33b175c92": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "58.vocab28.47d7c7727c093a7e": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "58.vocab36.6b19c12cfaf8a01d": {
+  "verdict": "partly",
+  "id": "S2",
+  "why": "EN says 'to serve' (which is from uncited N2 'للخدمة' and narrows the sense to servants), whereas AR follows S2 ('لقضاء الأشغال والحوائج', to attend to tasks and needs). EN: \"frequently coming and going to attend to tasks and needs\" AR: \"طوافون: كثيرو التطواف والتردد لقضاء الأشغال والحوائج\""
+ },
+ "59.theme.-407c6eabac8b55eb": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "59.note.12b0286155904d19": {
+  "verdict": "supported",
+  "id": "S4"
+ },
+ "59.action.-6f3b80fd6d3505e6": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "59.vocab5.69bcaec389cb557f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "60.theme.-11c4e171256377af": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "'knows all intentions and deeds' (عليم بالنيات والأعمال) cites only M1 and N1, but 'intentions' (نياتكم) appears only in N2 (not cited); also EN omits 'menstruation' while AR includes 'الحيض والحمل'. EN: \"Elderly women past menstruation and childbearing who have no hope of marriage have no sin in laying aside some outer garments, without displaying adornment. Yet keeping them on in modesty is better for them. Allah hears all words and knows all intentions and deeds.\" AR: \"العجائز من النساء اللاتي انقطع عنهن الحيض والحمل ولا يطمعن في الزواج لا إثم عليهن في وضع بعض ثيابهن الظاهرة، بشرط ألا يظهرن زينة. غير أن بقاءهن على تلك الثياب سترا وتعففا أفضل لهن. والله سميع للأقوال، عليم بالنيات والأعمال.\" SRC: M1,N1,N2"
+ },
+ "60.note.641acce597d322fd": {
+  "verdict": "partly",
+  "id": "S2",
+  "why": "On al-Sa'di's view (S2), EN collapses 'كالخمار' (headcovering) and 'يكشفن وجوههن' (uncovering their faces) into 'including the veil over the face', diverging from S2 and AR ('كالخمار وكشف الوجه'); also groups Ibn Mas'ud and Ibn Abbas with B3's explicit statement not to remove the headcovering when K4 only reports 'الجلباب أو الرداء' from them. EN: \"Interpreters differ on which garments are meant: Ibn Mas'ud, Ibn Abbas and al-Baghawi explain it as an outer cloak or wrap over clothes, with al-Baghawi adding the headcovering itself stays on; al-Sa'di explains it as outer coverings like the headcovering, allowing uncovering the face when safe from harm.\" AR: \"يختلف المفسرون في الثياب المقصودة: فابن مسعود وابن عباس والبغوي يفسرونها بالجلباب أو الرداء فوق الثياب، ويؤكد البغوي عدم جواز وضع الخمار نفسه، بينما يفسرها السعدي بالثياب الظاهرة كالخمار ونحوه مع جواز كشف الوجه لأمن المحذور.\""
+ },
+ "60.vocab0.-2db817fb33cbfe01": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "60.vocab14.4a7ef78064266360": {
+  "verdict": "partly",
+  "id": "B3",
+  "why": "Pulls in the neighbouring word بِزِينَةٍ (word 15, 'adornment' / الزينة), and EN says 'openly' instead of 'that should be concealed' (ما ينبغي ستره, in AR and B3). EN: \"displaying beauty that should be concealed\" AR: \"متبرجات: مظهرات من محاسنهن ما ينبغي ستره\""
+ },
+ "60.vocab17.51b9df45f9ec4499": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "AR omits the basic meaning of يستعففن (seeking/maintaining modesty or chastity) and starts directly with the contextual paraphrase 'يبقين تلك الثياب سترا', unlike EN. EN: \"they seek modesty by keeping those garments on\" AR: \"يستعففن: يطلبن العفة بإبقاء تلك الثياب سترا\" SRC: M1,N1,S4"
+ },
+ "61.theme.-5683722644bd726b": {
+  "verdict": "partly",
+  "id": "T2",
+  "why": "Saying 'no blame on the blind, lame or sick... or in another view, in eating with them' attaches the second view's removed blame to the blind/lame/sick rather than to the Muslims eating with them (T2); also 'relatives' (الأقارب) widens the verse's specific list of named close relatives. EN: \"There is no blame on the blind, lame or sick regarding duties beyond them, or in another view, on Muslims eating with them. Believers may eat at named close relatives', friends' or entrusted homes, together or apart, and when entering homes should offer Allah's blessed, pleasant greeting.\" AR: \"لا إثم على الأعمى أو الأعرج أو المريض فيما يعجزون عنه من التكاليف، أو على قول آخر لا إثم على المسلمين في الأكل معهم. ولا حرج على المؤمنين في الأكل من بيوت الأقارب المذكورين أو الأصدقاء أو البيوت التي وكلوا بحفظها، مجتمعين أو فرادى، وعند دخول البيوت فليسلموا بتحية الله المباركة الطيبة.\""
+ },
+ "61.note.5b7f06800814e49a": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "61.reflection.-63f5a2f49f353acc": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "61.vocab56.19242ede3da670f8": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "61.vocab67.-23dee0de7a7036df": {
+  "verdict": "partly",
+  "id": "M2",
+  "why": "AR omits the basic meaning of مباركة ('blessed' / ذات بركة) and gives only the explanation ('تنمي المودة والألفة'), unlike EN ('blessed, spreading love and affection'). EN: \"blessed, spreading love and affection\" AR: \"مباركة: ذات بركة، تنشر المودة والألفة\""
+ },
+ "62.theme.-41d03d559908aba4": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "'and Merciful' (رحيم) is not in either cited passage (M1 cuts off before رحيم and N1 does not include the closing divine names); N2 must be cited. EN: \"True believers, when gathered with the Prophet for a collective Muslim affair, do not leave until they ask his permission. When they ask to leave for a need, Allah tells him to permit whom he wishes and seek forgiveness for them; Allah is Forgiving and Merciful.\" AR: \"المؤمنون الصادقون حين يجتمعون مع النبي في أمر يجمعهم لمصلحة المسلمين لا ينصرفون حتى يطلبوا إذنه. فإذا طلبوا الإذن لبعض حاجتهم يأمر الله نبيه أن يأذن لمن شاء منهم ويطلب لهم المغفرة، فالله غفور رحيم.\" SRC: M1,N1,N2"
+ },
+ "62.note.-75196f0e5bf983e2": {
+  "verdict": "partly",
+  "id": "B1",
+  "why": "EN softens B1's 'حرب حضرت' ('war') to 'defence' while AR keeps 'الحرب', and renders 'صلاة ... جماعة' ('congregational prayers') as 'congregational gatherings'. EN: \"Al-Baghawi explains that a \\\"collective affair\\\" includes war, Friday, Eid or congregational prayers, or consultation on a matter that arises. Al-Sa'di notes two conditions for granting leave: having a real need or excuse, and that permitting it serves the interest without harm when their counsel or courage is not needed.\" AR: \"يوضح البغوي أن الأمر الجامع يشمل الحرب أو صلاة الجمعة أو العيد أو الجماعة أو التشاور في أمر نزل. ويذكر السعدي شرطين للإذن: أن يكون لصاحبه عذر وشغل، وأن تقتضي المصلحة الإذن دون مضرة حين لا تكون في بقائه حاجة لرأيه أو شجاعته.\""
+ },
+ "62.vocab11.-3050e2a5d35202b7": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "EN pulls in the neighbouring word أَمْرٍ (word 10, 'affair') and omits the examples ('كالصلاة أو المشورة أو الحرب') that AR includes. EN: \"collective, bringing them together for a common good\" AR: \"جامع: يجمعهم لمصلحة مشتركة\""
+ },
+ "62.vocab27.09246d191a2a0966": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "63.theme.15e1713dbee91c7c": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "63.note.2c2d73de658877ae": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "63.vocab12.367f4a2a8787b945": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "63.vocab14.-6bd190b08c9843d2": {
+  "verdict": "partly",
+  "id": "B2",
+  "why": "AR misreads B2's 'خيفة' ('fear') as 'خفية' ('secrecy') and adds 'ويذهب في خفية' ('and going away secretly'), which belongs to word 12 (يتسللون) and is absent from EN. EN: \"taking cover behind one another\" AR: \"لواذا: يستر بعضهم بعضا ويلوذ بعضهم ببعض\""
+ },
+ "63.vocab22.356e297e8a6df2dd": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "64.theme.689112a7a3e5ba66": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "64.note.487a2490f2912f36": {
+  "verdict": "partly",
+  "id": "T3",
+  "why": "EN says 'witnesses' (from uncited K4 'مشاهد له') rather than K2's 'knows' (AR 'عالم'); both EN and AR add 'not mere possibility' / 'لا للتقليل' (not in K2/K3 and mismatched); and summarizing T3's ruling omits the condition 'إذا كنتم معه على أمر جامع' ('during a collective affair'). EN: \"Ibn Kathir notes that the particle before \\\"knows\\\" expresses certainty and confirmation: Allah truly knows what His servants do in secret and openly. Al-Tabari links this ending to the previous verses: since Allah owns all creation, people must obey Him and not leave His Messenger during a collective affair without leave.\" AR: \"يوضح ابن كثير أن حرف «قد» قبل الفعل للتحقيق والثبوت، فالله عالم حقا بما يفعله العباد سرا وجهرا. ويربط الطبري هذا الختام بما قبله: فما دام الله مالك كل شيء فلا يصلح للناس مخالفته ولا الانصراف عن رسوله في أمر جامع دون إذن.\""
+ },
+ "64.prayer.6c1118d98b8b0ee6": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "64.vocab15.2c6e59994319ceed": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "53.theme.-2870e674261ed24c": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "53.note.-6b71554a07f93309": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "54.theme.2d91dd49a240a3bd": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "55.vocab7.6810d59fe5bd83d4": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "56.note.-5f9110d19f60f462": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "57.vocab4.-26551b6bb705fff8": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "57.vocab7.7c42eb70177d2cd8": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "58.theme.-575896cfef543d6b": {
+  "verdict": "partly",
+  "id": "M1",
+  "why": "T1 reports a scholarly dispute over whether 'those your right hands possess' includes female servants or only men, yet the Arabic specifies both ('عبيدهم وإماؤهم') as settled while the English uses the neutral 'enslaved servants'; Arabic also shortens 'صلاة العشاء' to 'العشاء'. Using 'مماليكهم' (from S1) aligns both languages and avoids settling the dispute. EN: \"Believers are told to have their enslaved servants and free pre-pubescent children ask permission at three private times: before dawn prayer, when removing clothes for midday rest, and after night prayer. Outside these, entering without permission carries no blame, as they move frequently around one another.\" AR: \"يأمر الله المؤمنين أن يستأذنهم مماليكهم والأطفال الأحرار قبل البلوغ في ثلاثة أوقات للخصوصية: قبل صلاة الصبح، وحين يخلعون ثيابهم للقيلولة في الظهيرة، وبعد صلاة العشاء. ولا حرج في دخولهم دون إذن خارج هذه الأوقات؛ لكثرة تطوافهم وتردد بعضهم على بعض.\" SRC: M1,M2,N1,N2,S1"
+ },
+ "58.note.-3b18bbd3348e0dae": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "58.vocab10.359c56390aa2636d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "58.vocab36.-7f99cdc718b9ebad": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "60.theme.777f9ed59321abb8": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "60.note.4c549395ebb24d9c": {
+  "verdict": "partly",
+  "id": "B3",
+  "why": "The English softens al-Baghawi's prohibition ('فأما الخمار فلا يجوز وضعه') to 'the headcovering stays on' while the Arabic intensifies it with 'يؤكد... عدم جواز', and the English turns al-Sa'di's rationale ('لأمن المحذور', because harm is absent) into a condition ('when safe from harm'). EN: \"Interpreters differ on the garments meant: Ibn Mas'ud, Ibn Abbas and al-Baghawi explain it as an outer cloak or wrap over clothes, with al-Baghawi stating the headcovering may not be removed; al-Sa'di explains it as outer coverings like the headcovering, allowing uncovering the face since harm is absent.\" AR: \"يختلف المفسرون في الثياب المقصودة: فابن مسعود وابن عباس والبغوي يفسرونها بالجلباب أو الرداء فوق الثياب، ويذكر البغوي أنه لا يجوز وضع الخمار نفسه، بينما يفسرها السعدي بالثياب الظاهرة كالخمار ونحوه مع جواز كشف الوجه لأمن المحذور.\""
+ },
+ "60.vocab14.36b4cebdc7a52c95": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "60.vocab17.4faa81a760072c3d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "61.theme.-abd66a0be160e79": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "61.vocab3.-3b1b69694fa07280": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "61.vocab67.5b89e15d36743430": {
+  "verdict": "supported",
+  "id": "M2"
+ },
+ "62.theme.-21b2d29095c54ef8": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "62.note.-69bc6027f1deb478": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "62.vocab11.1315f54c9efebae2": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "63.note.2c0a0046d0048789": {
+  "verdict": "partly",
+  "id": "B1",
+  "why": "Saying 'both explanations' ('القولين') implies only two views exist when M1 and S1 also explain the opening as the Messenger's summons; English also drops 'against them' from Ibn Abbas's warning ('دعاء الرسول عليكم') and omits 'humility' ('وتواضع') present in the Arabic. EN: \"Al-Baghawi records two views on the opening: Mujahid and Qatadah said to address him with gentleness and humility as 'O Prophet of Allah' or 'O Messenger of Allah', while Ibn Abbas warned against provoking his prayer against them. Reports on slipping away mention hypocrites sneaking out during the digging of the Trench or Friday sermons.\" AR: \"يذكر البغوي قولين في صدر الآية: فقال مجاهد وقتادة إن المراد أن ينادوه بلين وتواضع قائلين: يا نبي الله، ويا رسول الله، وحذر ابن عباس من التعرض لدعائه عليهم. وفي التسلل لواذا تذكر الروايات خروج المنافقين خفية أثناء حفر الخندق أو عند خطبة الجمعة.\""
+ },
+ "63.vocab14.551608a627153ccd": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "64.note.-5fd14fad5fb46f44": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "58.theme.-33bd940573e7414": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "60.note.766169d1f2a8c483": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "63.note.-349b50f6ca0a2421": {
+  "verdict": "partly",
+  "id": "B1",
+  "why": "In B1, Ibn Abbas is explaining what Allah's verse means (يقول احذروا...), not issuing a warning of his own; saying 'Ibn Abbas warned against provoking his duaa against them' / 'وحذر ابن عباس من التعرض لدعائه عليهم' attributes the warning to Ibn Abbas rather than his interpretation of the verse (EN also drops 'explained it as' for Mujahid and Qatadah, leaves 'him' without a noun referent, and uses untranslated 'duaa'). EN: \"Al-Baghawi records two views on the opening: Mujahid and Qatadah explained it as addressing the Messenger gently and humbly as 'O Prophet of Allah' or 'O Messenger of Allah', and Ibn Abbas as warning against his supplication against them. On slipping away, reports mention hypocrites leaving secretly during digging the Trench or Friday sermons.\" AR: \"يذكر البغوي قولين في صدر الآية: ففسرها مجاهد وقتادة بمناداة الرسول بلين وتواضع قائلين: يا نبي الله أو يا رسول الله، وفسرها ابن عباس بالتحذير من دعائه عليهم. وفي التسلل تذكر الروايات خروج المنافقين خفية أثناء حفر الخندق أو عند خطبة الجمعة.\""
+ }
+}

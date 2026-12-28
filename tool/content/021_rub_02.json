@@ -1,0 +1,983 @@
+{
+ "29": {
+  "theme": {
+   "en": "Speaking conditionally, Allah declares that if any of the angels were to claim to be a god besides Him, He would repay him with Hell, just as He repays all wrongdoers who associate partners with Him; one view says this specifically means Iblis.",
+   "ar": "يقرر الله على سبيل الشرط والافتراض أن من يدع من الملائكة أنه إله من دونه فإن الله يجزيه جهنم، ومثل ذلك يجزي كل ظالم مشرك؛ وفي قول إن المراد بذلك إبليس خاصة.",
+   "src": [
+    "M1",
+    "N1",
+    "K2",
+    "B1",
+    "T10"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir explains that a conditional statement does not mean the act will happen, comparing it to {{ayah:39:65:7-10}}.",
+   "ar": "يبين ابن كثير أن الشرط لا يلزم منه وقوع الأمر، ويشبهه بقوله تعالى {{ayah:39:65:7-10}}.",
+   "src": [
+    "K2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 8,
+    "en": "We recompense him, here punishing him",
+    "ar": "نجزيه: نجازيه، والمراد هنا نعاقبه",
+    "src": [
+     "M1",
+     "E1"
+    ]
+   },
+   {
+    "w": 12,
+    "en": "the wrongdoers, here polytheists who put divinity and worship in the wrong place",
+    "ar": "الظالمين: أهل الظلم، والمراد هنا المشركون الواضعون الإلهية والعبادة في غير موضعها",
+    "src": [
+     "N1",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "30": {
+  "theme": {
+   "en": "Do the disbelievers not see that the heavens and the earth were once closed together, explained as joined as one or withholding rain and growth, until Allah split them open, and that He made every living thing from water? Will they not then believe?",
+   "ar": "أولم يعلم الكفار أن السماوات والأرض كانتا مسدودتين، وفسر ذلك بالتصاقهما أو بمنع المطر والنبات، حتى شقهما الله، وأنه أوجد كل كائن حي من الماء؟ أفلا يؤمنون؟",
+   "src": [
+    "M1",
+    "N1",
+    "B1",
+    "B4"
+   ]
+  },
+  "note": {
+   "en": "Scholars explain the joining and splitting in three ways: the heavens and earth were one mass separated by air; each was one layer split into seven heavens and seven earths; or the sky gave no rain and the earth no plants until Allah opened both.",
+   "ar": "يفسر العلماء الرتق والفتق على ثلاثة أوجه: كانت السماوات والأرض شيئا واحدا ففصل الله بينهما بالهواء؛ أو كانت كل منهما طبقة واحدة فجعلهما الله سبع سماوات وسبع أرضين؛ أو كانت السماء لا تمطر والأرض لا تنبت ففتحهما الله بالمطر والنبات.",
+   "src": [
+    "B1",
+    "B3",
+    "B4"
+   ]
+  },
+  "action": {
+   "en": "Pause over a glass of water before drinking, and thank Allah for making it the source of life.",
+   "ar": "توقف لحظة أمام كوب الماء قبل شربه، واشكر الله على أنه جعل الماء أصل الحياة.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 8,
+    "en": "closed shut, sealed together",
+    "ar": "رتقا: سدا والتصاقا",
+    "src": [
+     "B1",
+     "M1"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "so We split and separated them",
+    "ar": "ففتقناهما: فشقَقناهما وفصلناهما",
+    "src": [
+     "B1",
+     "T6"
+    ]
+   }
+  ]
+ },
+ "31": {
+  "theme": {
+   "en": "Allah placed firm mountains in the earth so it would not shake and sway with those upon it, and made wide passes and roads through it so people might find their way to their destinations and be guided to their Creator's oneness.",
+   "ar": "جعل الله في الأرض جبالا ثابتة حتى لا تضطرب بمن عليها، وجعل فيها مسالك وطرقا واسعة ليهتدي الناس إلى مقاصدهم في أسفارهم، وإلى توحيد خالقهم.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Tabari notes a view from Ibn Abbas that the wide passes are placed specifically within the mountain ranges themselves, and al-Sa'di explains that without these easy passes, tall connected mountains would have cut off travel between lands.",
+   "ar": "يذكر الطبري عن ابن عباس أن الله جعل المسالك الواسعة في الجبال نفسها، ويوضح السعدي أنه لولا هذه الطرق السهلة لتعطل الاتصال بين كثير من البلدان بسبب تواصل الجبال الشامخة.",
+   "src": [
+    "S3",
+    "T8"
+   ]
+  },
+  "reflection": {
+   "en": "What overlooked feature of the earth quietly makes your daily movement and work possible?",
+   "ar": "ما الميزة التي لا نلتفت إليها في الأرض لكنها تيسر حركتك وعملك اليومي بهدوء؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "firm, firmly set mountains",
+    "ar": "رواسي: جبالا ثوابت",
+    "src": [
+     "B1",
+     "T1"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "it shakes, sways and tilts",
+    "ar": "تميد: تضطرب وتتكفأ",
+    "src": [
+     "M1",
+     "T3"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "wide paths and passes between mountains",
+    "ar": "فجاجا: طرقا ومسالك واسعة بين الجبال",
+    "src": [
+     "B1",
+     "B2"
+    ]
+   }
+  ]
+ },
+ "32": {
+  "theme": {
+   "en": "Allah made the sky a protected canopy over the earth without pillars, guarded from falling and from devils eavesdropping, yet the disbelievers turn away from its signs such as the sun, moon, and stars, failing to reflect on them.",
+   "ar": "جعل الله السماء سقفا للأرض بلا عمد، محفوظة من السقوط ومن اختراق الشياطين واستراقهم للسمع، ومع ذلك يعرض الكفار عن آياتها كالشمس والقمر والنجوم ولا يتفكرون فيها.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "similar": {
+   "en": "Al-Baghawi connects the sky's protection from falling to {{ayah:22:65:14-21}}, and its protection from devils to {{ayah:15:17:0-4}}.",
+   "ar": "يربط البغوي حفظ السماء من السقوط بقوله تعالى {{ayah:22:65:14-21}}، وحفظها من الشياطين بقوله {{ayah:15:17:0-4}}.",
+   "src": [
+    "B1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "guarded, kept safe from falling and from devils",
+    "ar": "محفوظا: محروسا من السقوط ومن الشياطين",
+    "src": [
+     "B1",
+     "K3"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "its signs and proofs, such as the sun, moon and stars",
+    "ar": "آياتها: دلائلها وحججها، كالشمس والقمر والنجوم",
+    "src": [
+     "B1",
+     "T8",
+     "T9"
+    ]
+   }
+  ]
+ },
+ "33": {
+  "theme": {
+   "en": "Allah alone created the night for people to rest and the day to seek their livelihood, and created the sun as a sign of the day and the moon of the night; each glides smoothly along its own orbit without turning aside.",
+   "ar": "الله وحده هو الذي خلق الليل ليسكن الناس فيه ويستريحوا، والنهار ليكسبوا معاشهم، وخلق الشمس علامة للنهار والقمر علامة لليل، وكل منهما يجري في مداره الخاص لا ينحرف عنه.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi explains that the Arabic word for orbit denotes anything round, like the whorl of a spindle, and notes that the plural verb normally used for rational beings is used here because the verse attributes swift gliding motion to them.",
+   "ar": "يوضح البغوي أن الفلك في كلام العرب كل شيء مستدير كفلكة المغزل، وأن الفعل جاء بصيغة جمع العقلاء \"يسبحون\" لإسناد الجري والسبح إليها.",
+   "src": [
+    "B1",
+    "B2"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir compares this ordered course of night, sun, and moon to {{ayah:6:96:0-11}}.",
+   "ar": "يقرن ابن كثير هذا الانتظام في الليل والشمس والقمر بقوله تعالى {{ayah:6:96:0-11}}.",
+   "src": [
+    "K4"
+   ]
+  },
+  "action": {
+   "en": "Use the quiet of night to rest well and set one clear, honest goal for the daytime ahead.",
+   "ar": "اغتنم سكون الليل لترتاح جيدا، وضع لنفسك هدفا واضحا وصادقا تسعى إليه في النهار.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 9,
+    "en": "a circular orbit, rounded course",
+    "ar": "فلك: مدار مستدير",
+    "src": [
+     "B2",
+     "M1"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "they move swiftly and revolve",
+    "ar": "يسبحون: يجرون بسرعة ويدورون",
+    "src": [
+     "B1",
+     "K2"
+    ]
+   }
+  ]
+ },
+ "34": {
+  "theme": {
+   "en": "Allah tells Muhammad that He did not grant permanent life in this world to any human being before him; he will die as earlier messengers did. If he dies, will the polytheists then live forever after him? No, they too will die.",
+   "ar": "يخبر الله محمدا أنه لم يجعل لأحد من البشر قبله دوام البقاء في الدنيا، فسيوافيه الموت كما مات من قبله من الرسل. أفإن مات فهل يبقى هؤلاء المشركون خالدين بعده؟ كلا، بل هم ميتون أيضا.",
+   "src": [
+    "M1",
+    "N1",
+    "T1",
+    "T2",
+    "T3"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi reports this came down when Muhammad's enemies said they would wait for death to overtake him. Ibn Kathir notes that scholars also cite this verse to argue that al-Khidr has died, since he was a human being.",
+   "ar": "يذكر البغوي أن الآية نزلت حين قال أعداء الرسول إنهم يتربصون به الموت. ويشير ابن كثير إلى أن علماء استدلوا بها على أن الخضر قد مات لأنه بشر.",
+   "src": [
+    "S1",
+    "B2",
+    "K2"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir links this universal mortality of earthly life to {{ayah:55:26:0-3}} and {{ayah:55:27:0-5}}.",
+   "ar": "يربط ابن كثير فناء أهل الدنيا جميعا بقوله تعالى {{ayah:55:26:0-3}} وقوله {{ayah:55:27:0-5}}.",
+   "src": [
+    "K2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 5,
+    "en": "immortality, lasting life in this world",
+    "ar": "الخلد: دوام البقاء في الدنيا",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "35": {
+  "theme": {
+   "en": "Every soul, believing or disbelieving, will inevitably taste death. Life in this world is a test through commands, prohibitions, and shifting states of hardship and blessing, after which everyone returns to Allah alone for reckoning and recompense.",
+   "ar": "كل نفس مؤمنة أو كافرة ستذوق الموت لا محالة. وما الحياة الدنيا إلا اختبار بالتكاليف أمرا ونهيا، وبتقلب الأحوال بين الشدة والنعمة، ثم يكون المرجع بعد ذلك إلى الله وحده للحساب والجزاء.",
+   "src": [
+    "M1",
+    "N1",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi and Ibn Kathir explain that Allah tests people with both hardship and ease, sickness and health, poverty and wealth, to see who gives thanks in what they love and who stays patient in what they dislike.",
+   "ar": "يبين البغوي وابن كثير أن الله يختبر الناس بالشدة والرخاء، والسقم والصحة، والفقر والغنى، لينظر كيف شكرهم فيما يحبون وصبرهم فيما يكرهون.",
+   "src": [
+    "B1",
+    "K7"
+   ]
+  },
+  "reflection": {
+   "en": "Do you find it harder to stay grateful in ease or to stay patient in hardship?",
+   "ar": "هل تجد الأصعب عليك أن تحفظ الشكر في الرخاء أم أن تحفظ الصبر في الشدة؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "and We test you, put you to trial",
+    "ar": "ونبلوكم: ونختبركم",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "as a trial and test",
+    "ar": "فتنة: ابتلاء واختبارا",
+    "src": [
+     "B1",
+     "T10"
+    ]
+   }
+  ]
+ },
+ "36": {
+  "theme": {
+   "en": "Whenever the disbelievers see Muhammad, they make him an object of mockery, pointing to him and asking if this is the one who speaks ill of their gods, even while they themselves reject the Most Merciful, His blessings, and His revelation.",
+   "ar": "كلما رأى الكفار محمدا اتخذوه سخرية، مشيرين إليه قائلين: أهذا هو الذي يسب آلهتكم؟ مع أنهم هم الجاحدون بالرحمن وبنعمه وبما أنزله من الوحي.",
+   "src": [
+    "M1",
+    "M2",
+    "N1",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "Al-Tabari points out that the Arabic verb \"mention\" is used here for speaking ill of something, exposing the irony that they object to criticizing powerless idols while rejecting the Most Merciful. Al-Sa'di adds that using the name al-Rahman highlights how ugly it is to meet all His blessings with disbelief.",
+   "ar": "يوضح الطبري أن الذكر يستعمل هنا بمعنى الذم والعيب، مبرزا التناقض في تعجبهم من ذم آلهة لا تنفع بينما يكفرون بالرحمن. ويضيف السعدي أن ذكر اسم الرحمن يبين قبح مقابلة نعمه كلها بالكفر.",
+   "src": [
+    "T3",
+    "T4",
+    "S5"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 7,
+    "en": "an object of mockery, ridicule",
+    "ar": "هزوا: سخرية واستهزاء",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 10,
+    "en": "mentions, here speaks ill of and criticizes",
+    "ar": "يذكر: يتحدث عن، والمراد هنا يعيب ويسب",
+    "src": [
+     "M1",
+     "B1",
+     "T3"
+    ]
+   }
+  ]
+ },
+ "37": {
+  "theme": {
+   "en": "Allah speaks of humankind's creation with haste, explained as being hasty by nature, rushing things before their time, or as Allah creating Adam swiftly. As Quraysh demanded punishment, Allah warns them He will show them the punishment they seek, so they should not hasten it.",
+   "ar": "أخبر الله عن خلق الإنسان بالعجلة، وفسر ذلك بأنه طبع على استعجال الأشياء قبل أوانها، أو بأن الله أسرع في خلق آدم. ولما استعجلت قريش العذاب أنذرهم الله بأنه سيريهم ما يستعجلونه منه، فلا يطلبوا تعجيله.",
+   "src": [
+    "M1",
+    "N1",
+    "N2",
+    "B1",
+    "B3"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir notes the link to the previous verse: after hearing how the disbelievers mocked the Messenger, souls naturally wish for swift retribution, yet Allah grants respite before seizing wrongdoers. Al-Baghawi also records another explanation: that Adam was created swiftly near the end of Friday.",
+   "ar": "يوضح ابن كثير الصلة بالآية السابقة: حين ذكر استهزاء الكفار بالرسول، استعجلت النفوس الانتقام منهم، غير أن الله يمهل الظالم ثم يأخذه. ويذكر البغوي قولا آخر بأن المراد التعجيل في خلق آدم آخر نهار يوم الجمعة.",
+   "src": [
+    "B3",
+    "K5"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir compares this description of human haste to {{ayah:17:11:5-7}}.",
+   "ar": "يقرن ابن كثير هذا الوصف لعجلة الإنسان بقوله تعالى {{ayah:17:11:5-7}}.",
+   "src": [
+    "K2"
+   ]
+  },
+  "action": {
+   "en": "When you feel rushed to react to an irritating delay, take a breath and wait before answering.",
+   "ar": "حين تشعر بالعجلة للرد على تأخير يضايقك، خذ نفسا وتمهل قبل أن تجيب.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "haste, impatience",
+    "ar": "عجل: عجلة ومبادرة",
+    "src": [
+     "B1",
+     "N1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "you ask Me to hasten it",
+    "ar": "تستعجلون: تطلبون مني تعجيله",
+    "src": [
+     "M1",
+     "N2"
+    ]
+   }
+  ]
+ },
+ "38": {
+  "theme": {
+   "en": "Mocking and rushing what they are warned of, the disbelievers ask Muhammad and the believers: when will this promised punishment or resurrection take place, if you are truthful in what you claim?",
+   "ar": "يقول الكفار مستعجلين ومستهزئين لمحمد والمؤمنين: متى يقع ما تعدوننا به من العذاب أو البعث إن كنتم صادقين فيما تقولون؟",
+   "src": [
+    "M1",
+    "N1",
+    "T7"
+   ]
+  },
+  "note": {
+   "en": "Al-Tabari notes that the word \"promise\" here means the promised event itself, because listeners already understand what is meant.",
+   "ar": "ينبه الطبري إلى أن لفظ \"الوعد\" هنا بمعنى الموعود نفسه، لمعرفة السامعين بالمراد.",
+   "src": [
+    "T4",
+    "T5"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "what has been promised, here punishment or resurrection",
+    "ar": "الوعد: ما قيل إنه سيقع، والمراد هنا العذاب أو البعث",
+    "src": [
+     "M1",
+     "T3",
+     "T4"
+    ]
+   }
+  ]
+ },
+ "39": {
+  "theme": {
+   "en": "If those disbelievers truly knew the time when they will be unable to ward off the Fire neither from their faces nor from their backs, with no helper to save them, they would neither persist in disbelief nor hasten their punishment.",
+   "ar": "لو يعلم هؤلاء الكفار حقا الوقت الذي لا يستطيعون فيه دفع النار عن وجوههم ولا عن ظهورهم، ولا يجدون ناصرا ينقذهم، لما أقاموا على كفرهم ولا استعجلوا عذابهم.",
+   "src": [
+    "M1",
+    "N1",
+    "B2"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi points out that the result clause of 'if they knew' is omitted, meaning they would not persist in disbelief, hasten punishment, or ask when this promise will be. Al-Tabari adds that they would hurry to repent and believe.",
+   "ar": "يوضح البغوي أن جواب لو محذوف، وتقديره أنهم لو علموا لما أقاموا على كفرهم، ولا استعجلوا، ولا قالوا: متى هذا الوعد. ويضيف الطبري أنهم كانوا سيسارعون إلى التوبة والإيمان.",
+   "src": [
+    "B2",
+    "T2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 6,
+    "en": "they ward off, push back",
+    "ar": "يكفون: يردون ويدفعون",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 15,
+    "en": "they are helped, rescued from punishment",
+    "ar": "ينصرون: يجدون من يمنعهم وينقذهم من العذاب",
+    "src": [
+     "B2",
+     "T2"
+    ]
+   }
+  ]
+ },
+ "40": {
+  "theme": {
+   "en": "Rather, the Fire, also explained as the Hour, will come upon those disbelievers suddenly, stunning and bewildering them so they cannot push it back, nor will they have any respite to repent or make excuses.",
+   "ar": "بل تأتيهم النار، وقيل الساعة، فجأة، فتدهشهم وتحيرهم فلا يستطيعون دفعها عن أنفسهم، ولا تكون لهم مهلة لتوبة أو اعتذار.",
+   "src": [
+    "M1",
+    "N1",
+    "B1"
+   ]
+  },
+  "note": {
+   "en": "Al-Tabari explains why no delay is given then: that moment is no longer a time for action, repentance, or turning back, but the hour of recompense.",
+   "ar": "يوضح الطبري سبب عدم إمهالهم حينئذ: لأن ذلك الوقت لم يعد وقت عمل وتوبة وإنابة، بل هو وقت المجازاة.",
+   "src": [
+    "T4"
+   ]
+  },
+  "prayer": {
+   "en": "Ask Allah to grant you sincere repentance while life and opportunity remain.",
+   "ar": "اسأل الله أن يرزقك توبة صادقة ما دام في العمر متسع وفرصة.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "suddenly",
+    "ar": "بغتة: فجأة",
+    "src": [
+     "M1",
+     "K2"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "so it stuns, bewilders, and terrifies them",
+    "ar": "فتبهتهم: فتدهشهم وتحيرهم وتذعرهم",
+    "src": [
+     "M1",
+     "B1",
+     "K2"
+    ]
+   },
+   {
+    "w": 9,
+    "en": "they are given respite, delayed",
+    "ar": "ينظرون: يحصلون على مهلة وتأخير",
+    "src": [
+     "S3",
+     "B1"
+    ]
+   }
+  ]
+ },
+ "41": {
+  "theme": {
+   "en": "Comforting Muhammad against the mockery of the polytheists, Allah reminds him that messengers before him were mocked too, and the very punishment the mockers ridiculed and thought unlikely came down and surrounded them.",
+   "ar": "تسلية لمحمد عما يلقاه من سخرية المشركين، يذكره الله بأن رسلا من قبله تعرضوا للاستهزاء أيضا، فنزل بالساخرين وأحاط بهم العذاب الذي كانوا يستهزئون به ويستبعدونه.",
+   "src": [
+    "M1",
+    "N1",
+    "K2"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir links this comfort for the Messenger to {{ayah:6:34:0-21}}.",
+   "ar": "يربط ابن كثير هذه التسلية للرسول بقوله تعالى {{ayah:6:34:0-21}}.",
+   "src": [
+    "K2"
+   ]
+  },
+  "reflection": {
+   "en": "When people dismiss something you know is right, how do you stay steady without turning bitter?",
+   "ar": "حين يستهين الناس بشيء تعرف أنه حق، كيف تثبت عليه دون أن يمتلئ قلبك مرارة؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 5,
+    "en": "so it engulfed and descended upon",
+    "ar": "فحاق: فأحاط ونزل",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "42": {
+  "theme": {
+   "en": "Allah tells the Prophet to ask those rushing punishment: who guards you by night and day from the punishment of the Most Merciful, also explained as who guards you instead of Him? Yet they turn away from the Quran and their Lord's reminders.",
+   "ar": "يأمر الله النبي بأن يسأل المستعجلين بالعذاب: من يحرسكم بالليل والنهار من عذاب الرحمن، وقيل من يحفظكم بدلا منه؟ بل هم منصرفون عن القرآن ومواعظ ربهم.",
+   "src": [
+    "M1",
+    "N1",
+    "N2",
+    "S1",
+    "K2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "guards and protects you",
+    "ar": "يكلؤكم: يحفظكم ويحرسكم",
+    "src": [
+     "N1",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "43": {
+  "theme": {
+   "en": "Do those disbelievers have gods besides Allah to shield them from His punishment? Those gods cannot even help themselves by bringing benefit or warding off harm, nor will they be given refuge from Allah's punishment, also explained as receiving no help or good from Him.",
+   "ar": "هل لأولئك الكفار آلهة من دون الله تمنعهم من عذابه؟ إن تلك الآلهة لا تقدر حتى على نصر أنفسها بجلب نفع أو دفع ضر، ولا تجد جوارا من عذاب الله، وقيل لا تنال منه عونا ولا خيرا.",
+   "src": [
+    "M1",
+    "M2",
+    "M3",
+    "S2",
+    "T5"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 3,
+    "en": "protect and guard them from punishment",
+    "ar": "تمنعهم: تحرسهم وتدفع عنهم العذاب",
+    "src": [
+     "M1",
+     "K2"
+    ]
+   },
+   {
+    "w": 13,
+    "en": "they receive protection and refuge; also explained as receiving help or good",
+    "ar": "يصحبون: ينالون الجوار والحماية، وقيل ينالون العون أو الخير",
+    "src": [
+     "B2",
+     "S2",
+     "T7"
+    ]
+   }
+  ]
+ },
+ "44": {
+  "theme": {
+   "en": "Rather, Allah let these disbelievers and their ancestors enjoy worldly blessings and long lives, so they grew deluded. Do they not see Allah reducing the earth from its borders, explained as destroying denying nations, conquering polytheist lands, or people passing away? They are not the victors.",
+   "ar": "بل أمتع الله هؤلاء الكفار وآباءهم بنعم الدنيا وطول الأعمار فاغتروا بذلك. أفلا يرون أن الله ينقص الأرض من جوانبها، وقد فسر ذلك بإهلاك الأمم المكذبة أو بفتح ديار الشرك أو بفناء أهلها بالموت؟ فليسوا هم الغالبين.",
+   "src": [
+    "M1",
+    "M2",
+    "N1",
+    "S2",
+    "B3",
+    "K4"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di and al-Tabari observe that prolonged ease with wealth, children, and long lives hardened their hearts and made them forget gratitude, blinding them to the passing generations around them.",
+   "ar": "يذكر السعدي والطبري أن طول التمتع بالأموال والبنين والأعمار قسى قلوبهم وأنساهم موضع الشكر، فغفلوا عن القرون المتتابعة على الهلاك من حولهم.",
+   "src": [
+    "S1",
+    "T1"
+   ]
+  },
+  "reflection": {
+   "en": "How can a long stretch of comfort stay a reason for gratitude rather than complacency?",
+   "ar": "كيف تبقى مدة طويلة من الرخاء سببا للشكر لا للغفلة والاغترار؟",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "We extended blessings and respite",
+    "ar": "متعنا: بسطنا النعم وأمهلنا",
+    "src": [
+     "M1",
+     "B1",
+     "B2"
+    ]
+   },
+   {
+    "w": 15,
+    "en": "its sides, borders",
+    "ar": "أطرافها: جوانبها ونواحيها",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   }
+  ]
+ },
+ "45": {
+  "theme": {
+   "en": "Allah tells Muhammad to say to the people: I warn you of punishment only through the revelation Allah sends me, the Quran; yet those deaf to the truth do not listen with acceptance or reflection when warned.",
+   "ar": "يأمر الله محمدا أن يقول للناس: إنما أخوفكم من العذاب بالوحي الذي ينزله الله علي وهو القرآن؛ ولكن الصم عن الحق لا يستمعون إليه سماع قبول وتدبر عندما يصلهم الإنذار.",
+   "src": [
+    "M1",
+    "N1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains that hearing requires both a sound and a receptive ear; similarly, revelation revives hearts, yet a heart closed to guidance is like a deaf ear. Al-Baghawi also notes another reading addressed to the Prophet: you do not make the deaf hear the call.",
+   "ar": "يوضح السعدي أن السماع يحتاج مع الصوت إلى محل قابل له؛ وكذلك الوحي يحيي القلوب، غير أن القلب غير القابل للهدى كالأصم عن الأصوات. ويذكر البغوي قراءة أخرى بالخطاب للنبي بمعنى أنك لا تجعل الصم يسمعون الدعاء.",
+   "src": [
+    "S2",
+    "S3",
+    "B1"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "I warn you of punishment",
+    "ar": "أنذركم: أخوفكم من العذاب",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "the deaf, here those closed off from truth and guidance",
+    "ar": "الصم: الذين لا يسمعون، والمراد هنا من أغلقوا قلوبهم عن الحق والهدى",
+    "src": [
+     "M1",
+     "S2",
+     "S3"
+    ]
+   }
+  ]
+ },
+ "46": {
+  "theme": {
+   "en": "If even the slightest share of your Lord's punishment were to touch these disbelievers who demand it in haste, they would surely cry out in ruin and confess that they wronged themselves by associating partners with Allah and rejecting Muhammad.",
+   "ar": "لو أصاب هؤلاء الكفار المستعجلين بالعذاب أدنى نصيب من عذاب ربك، لصرخوا بالدعاء على أنفسهم بالهلاك واعترفوا بأنهم ظلموا أنفسهم بالشرك بالله وتكذيب محمد.",
+   "src": [
+    "M1",
+    "N1",
+    "K2"
+   ]
+  },
+  "note": {
+   "en": "Al-Baghawi notes three explanations of the word nafhah: an edge of punishment, a share, from giving someone a share of wealth (which al-Tabari also mentions), or a strike, like an animal kicking with its foot.",
+   "ar": "يذكر البغوي ثلاثة أوجه في معنى النفحة: الطرف من العذاب، أو النصيب والحظ من قولهم نفح له من ماله وهو ما يذكره الطبري أيضا، أو الضربة من قولهم نفحت الدابة برجلها.",
+   "src": [
+    "B1",
+    "B2",
+    "B3",
+    "T2"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "touched them, afflicted them",
+    "ar": "مستهم: أصابتهم",
+    "src": [
+     "B1",
+     "T3"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "a slight share, tiny part",
+    "ar": "نفحة: طرف يسير ونصيب قليل",
+    "src": [
+     "B1",
+     "B2",
+     "S1"
+    ]
+   }
+  ]
+ },
+ "47": {
+  "theme": {
+   "en": "Allah sets up just scales for the Day of Resurrection to weigh deeds. No soul will be wronged at all by losing good deeds or gaining bad ones; even a mustard seed's weight is brought forth, and Allah suffices to reckon and repay all deeds.",
+   "ar": "ينصب الله الموازين العادلة ليوم القيامة لوزن الأعمال، فلا يظلم الله نفسا شيئا بنقص حسناتها أو زيادة سيئاتها؛ وحتى ما كان بوزن حبة خردل يحضره الله، وكفى به محصيا للأعمال ومجازيا عليها.",
+   "src": [
+    "M1",
+    "N1",
+    "N2"
+   ]
+  },
+  "note": {
+   "en": "Ibn Kathir notes that most scholars hold there is one scale, mentioned in the plural because of the many deeds weighed on it. Al-Tabari adds that the word 'justice' appears in the singular as an attribute of the plural scales, like similar verbal nouns in Arabic.",
+   "ar": "يذكر ابن كثير أن الأكثر على أنه ميزان واحد، وإنما جمع لتعدد الأعمال الموزونة فيه. ويضيف الطبري أن لفظ القسط جاء مفردا نعتا للموازين الجمع، على مذهب ألفاظ مثل عدل ورضا.",
+   "src": [
+    "K2",
+    "T2"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir links bringing forth even a mustard seed's weight to Luqman's words in {{ayah:31:16:0-23}}.",
+   "ar": "يربط ابن كثير إحضار مثقال حبة الخردل بقول لقمان في {{ayah:31:16:0-23}}.",
+   "src": [
+    "K3"
+   ]
+  },
+  "action": {
+   "en": "Do one small, unnoticed kindness for someone, knowing Allah counts even the tiniest good deed.",
+   "ar": "اعمل معروفا صغيرا لا ينتبه له أحد، عالما أن الله يحصي حتى أصغر الحسنات.",
+   "from": "theme"
+  },
+  "vocab": [
+   {
+    "w": 2,
+    "en": "just, fair (literally: justice)",
+    "ar": "القسط: العدل، أي العادلة",
+    "src": [
+     "B1",
+     "T1"
+    ]
+   },
+   {
+    "w": 11,
+    "en": "weight, measure",
+    "ar": "مثقال: زنة ومقدار",
+    "src": [
+     "B5",
+     "M1"
+    ]
+   },
+   {
+    "w": 19,
+    "en": "reckoners, knowing, recording, and counting deeds",
+    "ar": "حاسبين: محصين عالمين حافظين للأعمال",
+    "src": [
+     "B6",
+     "M1"
+    ]
+   }
+  ]
+ },
+ "48": {
+  "theme": {
+   "en": "Allah gave Musa and Harun the Criterion, explained as the Torah separating truth from falsehood and lawful from unlawful, or as victory over their enemy, along with a light by which the God-conscious are guided and a reminder for them.",
+   "ar": "أعطى الله موسى وهارون الفرقان، وقد فسر بالتوراة الفارقة بين الحق والباطل والحلال والحرام، أو بالنصر على عدوهما، مع نور يهتدي به المتقون وتذكير لهم.",
+   "src": [
+    "M1",
+    "N1",
+    "B2",
+    "T8"
+   ]
+  },
+  "note": {
+   "en": "Al-Tabari favors Ibn Zayd's view reading 'the Criterion' as victory separating Musa and Harun from Pharaoh, because of the 'and' before 'light', making 'light' refer to the Torah illuminating their religion. Al-Sa'di adds that the God-conscious are singled out because they benefit from it in knowledge and action.",
+   "ar": "يرجح الطبري قول ابن زيد إن الفرقان هو النصر الذي فرق الله به بين موسى وهارون وفرعون، وذلك لدخول الواو على الضياء، فتكون التوراة هي الضياء الذي أنار لهم أمر دينهم. ويضيف السعدي أن الله خص المتقين بالذكر لأنهم المنتفعون بذلك علما وعملا.",
+   "src": [
+    "B2",
+    "T5",
+    "T8",
+    "S2"
+   ]
+  },
+  "similar": {
+   "en": "Explaining \"the Criterion\" as victory, al-Baghawi and al-Tabari cite {{ayah:8:41:19-24}}, referring to the Day of Badr.",
+   "ar": "عند تفسير الفرقان بالنصر، يستشهد البغوي والطبري بقوله تعالى {{ayah:8:41:19-24}}، في إشارة إلى يوم بدر.",
+   "src": [
+    "B2",
+    "T6"
+   ]
+  },
+  "vocab": [
+   {
+    "w": 4,
+    "en": "the Criterion separating truth from falsehood; also explained as victory",
+    "ar": "الفرقان: الكتاب المفرق بين الحق والباطل، وقيل النصر",
+    "src": [
+     "B1",
+     "B2"
+    ]
+   },
+   {
+    "w": 5,
+    "en": "and light, guidance",
+    "ar": "وضياء: ونورا وهداية",
+    "src": [
+     "S1",
+     "N1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "and a reminder, admonition",
+    "ar": "وذكرا: وتذكيرا وعظة",
+    "src": [
+     "B3",
+     "K6"
+    ]
+   }
+  ]
+ },
+ "49": {
+  "theme": {
+   "en": "Those mindful of Allah are the ones who fear their Lord and His punishment though they have not seen Him, also explained as fearing Him when unseen by people, and who are fearful and anxious of the Hour.",
+   "ar": "هؤلاء المتقون هم الذين يخافون ربهم وعقابه مع أنهم لم يروه، وقيل يخافونه في خلوتهم حيث لا يراهم الناس، وهم من الساعة خائفون وجلون.",
+   "src": [
+    "M1",
+    "N1",
+    "S1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di notes that fearing Allah in private, when no one is watching, makes a person refrain from what He forbade and fulfill what He enjoined, and is even stronger in public; thus they combine good conduct with fear.",
+   "ar": "يوضح السعدي أن خشية الله في غيبة الناس تجعل العبد يتورع عما حرم الله ويقوم بما أوجب، وهو في العلن أولى، فيجمعون بذلك بين الإحسان والخوف.",
+   "src": [
+    "S1",
+    "S2"
+   ]
+  },
+  "similar": {
+   "en": "Ibn Kathir links this description of those who fear their Lord unseen to {{ayah:67:12:0-8}}.",
+   "ar": "يربط ابن كثير هذا الوصف للذين يخشون ربهم بالغيب بقوله تعالى {{ayah:67:12:0-8}}.",
+   "src": [
+    "K3"
+   ]
+  },
+  "reflection": {
+   "en": "How does your conduct stay the same when no one else is watching?",
+   "ar": "كيف تحافظ على استقامة سلوكك حين لا يراك أحد؟",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "they fear",
+    "ar": "يخشون: يخافون",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   },
+   {
+    "w": 3,
+    "en": "unseen, without seeing Him; also explained as in private away from people",
+    "ar": "بالغيب: دون أن يروه، وقيل في غيبتهم عن أعين الناس",
+    "src": [
+     "B1",
+     "S1"
+    ]
+   },
+   {
+    "w": 7,
+    "en": "fearful, wary and anxious",
+    "ar": "مشفقون: خائفون وجلون حذرون",
+    "src": [
+     "S2",
+     "T1"
+    ]
+   }
+  ]
+ },
+ "50": {
+  "theme": {
+   "en": "And this Quran that Allah sent down to Muhammad is a blessed reminder and admonition, rich in goodness and benefit for whoever takes heed and acts by it. Will the people of Makkah still deny it when it is so clear?",
+   "ar": "وهذا القرآن الذي أنزله الله على محمد تذكير وموعظة مباركة، كثير الخير وعظيم النفع لمن اتعظ به وعمل بما فيه. أفينكره أهل مكة مع كونه في غاية الوضوح؟",
+   "src": [
+    "M1",
+    "N1",
+    "B1"
+   ]
+  },
+  "note": {
+   "en": "Al-Sa'di explains that the Quran's blessing lies in its abundant, growing good in religion, this life, and the Hereafter, and that a person draws out its blessing by accepting it, giving thanks for it, and learning both its words and its meanings.",
+   "ar": "يبين السعدي أن بركة القرآن تعني كثرة خيره ونماءه في الدين والدنيا والآخرة، وأن العبد يستخرج بركته بقبوله وشكر الله عليه وتعلم ألفاظه ومعانيه.",
+   "src": [
+    "S2"
+   ]
+  },
+  "action": {
+   "en": "Read a short passage of the Quran slowly and study the meaning of one verse to draw from its blessing.",
+   "ar": "اقرأ مقطعا قصيرا من القرآن بتأن وتعلم معنى آية واحدة لتنال من بركته.",
+   "from": "note"
+  },
+  "vocab": [
+   {
+    "w": 1,
+    "en": "a reminder and admonition for whoever takes heed",
+    "ar": "ذكر: تذكير وموعظة لمن يتذكر ويتعظ به",
+    "src": [
+     "M1",
+     "T1"
+    ]
+   },
+   {
+    "w": 2,
+    "en": "blessed, abundant in goodness and benefit",
+    "ar": "مبارك: كثير الخير عظيم النفع",
+    "src": [
+     "M1",
+     "N1"
+    ]
+   },
+   {
+    "w": 6,
+    "en": "deniers, refusing to acknowledge",
+    "ar": "منكرون: جاحدون غير مقرين",
+    "src": [
+     "M1",
+     "B1"
+    ]
+   }
+  ]
+ }
+}

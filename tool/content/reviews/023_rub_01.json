@@ -1,0 +1,692 @@
+{
+ "1.theme.6ce7f6d0195f99d1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "1.note.6e86d7555e74139a": {
+  "verdict": "partly",
+  "id": "S2",
+  "why": "EN says \"praising the believers\" while AR weakens this to \"بذكر المؤمنين\"; both also add \"opens the surah\" (not stated in S2) and turn al-Sa'di's own advice (\"فليزن العبد نفسه\") into Allah's stated purpose (\"so a person can\" / \"ليعرض\"). EN: \"Al-Sa'di explains that Allah honours the believers here and mentions how they reached success, urging people to take on their traits; he adds that a servant should weigh himself against these verses to know his measure of faith.\" AR: \"يبين السعدي أن الله نوه بذكر المؤمنين وذكر ما وصلوا به إلى الفلاح حثا على الاتصاف بصفاتهم، ثم يدعو العبد إلى أن يزن نفسه على هذه الآيات ليعرف قدر إيمانه.\""
+ },
+ "1.vocab1.-7077e515f4e2f1da": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "1.vocab2.06607623878744b8": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "2.theme.-24de6a063c74197d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "2.note.-7278ea76e2f3bae3": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "2.prayer.-7b4a6083c0b37c2e": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "2.vocab4.1390e0f901880f93": {
+  "verdict": "supported",
+  "id": "T8"
+ },
+ "3.theme.-22e516264981aa26": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "3.action.-646e0972eafb3798": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "3.similar.61ce8982ffb74cb8": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "3.vocab3.32585808e91fe19c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "3.vocab4.-1d8eeaf3d72d58e5": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "4.theme.-726206c398c01639": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "4.note.-667e28299107d916": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "4.reflection.-20a5c0f0b10f00a5": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "4.vocab2.796009f327221756": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "4.vocab3.-1e027d528487578b": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "5.theme.-2349864dc8bc1fb3": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "5.note.-64672eef676ac656": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "5.vocab2.18a3900a74193983": {
+  "verdict": "partly",
+  "id": "B1",
+  "why": "\"keeping chaste\" / \"التعفف\" is the meaning of \"حفظ الفرج\" (combining word 2 with the neighbouring word \"حافظون\"), not of \"لِفُرُوجِهِمْ\" alone. EN: \"for their private parts\" AR: \"لفروجهم: لعوراتهم\" SRC: B1"
+ },
+ "5.vocab3.-51ea69e986c6a5c1": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "6.theme.242d57b6962a1fe4": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "6.note.42240b9f26b55ff4": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "6.vocab2.28de51873491ca90": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "6.vocab9.-33d195522b99a0b": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "7.theme.0-76e8be080b3441": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "7.vocab1.-391073f98d60359d": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "7.vocab2.067eee3950a865d0": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "7.vocab6.1568af25fa9d3a97": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "8.theme.5abc22d60427a9c9": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "8.note.-fdb18b82b0fa664": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "8.action.11006fcf17f0f546": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "8.vocab3.-3e5627c015535ef5": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "8.vocab4.-471ed25f8300e08c": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "9.theme.-12f07c31c97a708": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "9.note.000a544e9d4282c6": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "9.reflection.0b40e4a475e04a7c": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "9.vocab4.59193a3243602dd4": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "10.theme.-1a4ee1a12e8d0c76": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "10.note.-3038beaa2776e4b3": {
+  "verdict": "supported",
+  "id": "B4"
+ },
+ "10.vocab2.3bcde59b9e80af31": {
+  "verdict": "supported",
+  "id": "B4"
+ },
+ "11.theme.5a398c17114c13c0": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "11.prayer.5742c0f2b4673739": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "11.vocab2.-4ffaa1296dabb41d": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "11.vocab5.-2b59e34a2c35a347": {
+  "verdict": "supported",
+  "id": "T11"
+ },
+ "12.theme.-14d3dd079d68b169": {
+  "verdict": "partly",
+  "id": "B6",
+  "why": "Sentence 1 states the first disputed interpretation of \"الإنسان\" (\"Allah states that He created Adam...\") as settled before introducing the second view, whereas B1 and T3 take \"الإنسان\" as Adam's descendants. Both views should be attributed in both languages. EN: \"One explanation is that Allah created Adam from an extract of clay taken from the earth; another is that the verse refers to Adam's descendants, created from a drop traced back to the clay of Adam.\" AR: \"من أقوال المفسرين أن الله خلق آدم من خلاصة طين مأخوذة من الأرض، وفي قول آخر إن المراد بالإنسان بنو آدم، خلقوا من نطفة أصلها من طين آدم.\""
+ },
+ "12.vocab4.-2b2917f3155ad3d2": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "12.vocab6.31f9aeb9bbf8cadf": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "13.theme.34386a5f1f4fcc6d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "13.note.-6b8f5f79a1f5df06": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "13.vocab4.-234d8594aa02073e": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "13.vocab5.-5029e46c654a5095": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "14.theme.-13735a6ca1aa048b": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "14.note.62efa79ed8d48493": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "14.reflection.-4cbdef5edd412f9a": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "14.similar.-6ec87d67bf41e611": {
+  "verdict": "supported",
+  "id": "S5"
+ },
+ "14.vocab3.-3e1368e12c019a41": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "14.vocab6.1489071caa229b76": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "14.vocab10.-61593a070b85f889": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "14.vocab17.-12b1daf6235dee35": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "15.theme.-65516a90545c7f7f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "15.note.3903233c4ba0dc5c": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "15.action.20d1f0057b0706b3": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "15.vocab4.514320d4ac18a308": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "16.theme.-5520fb8196d25b2a": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "16.prayer.-7b2d5cb84705e617": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "16.vocab4.-44655623396cc8a2": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "17.theme.61834866d8acda12": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "17.note.4d14e0c7ebd4eafc": {
+  "verdict": "partly",
+  "id": "B1",
+  "why": "EN translates \"طرائق\" as \"paths\" even in the first explanation, saying \"calling the heavens paths is that they are layered\", which misrepresents B1 (\"سميت طرائق لتطارقها\", derived from layering) and differs from AR (\"تسمية السماوات طرائق\"). EN: \"One explanation for calling the heavens tara'iq is that they are layered one over another; another is that they are paths of the angels. Some also explain Allah's watchfulness as keeping the sky from falling on people, or not leaving them without command and prohibition.\" AR: \"مما قيل في تسمية السماوات طرائق أن بعضها فوق بعض، وقيل لأنها طرائق الملائكة. وفسر بعضهم عدم الغفلة بحفظ السماء من أن تقع على الناس، وقيل بعدم تركهم دون أمر ونهي.\""
+ },
+ "17.reflection.15a9683f4e227598": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "17.similar.4690e622cd4a1935": {
+  "verdict": "partly",
+  "id": "B3",
+  "why": "B3 speaks of protecting people from the sky falling on them (\"كنا لهم حافظين من أن تسقط السماء عليهم\"), whereas EN says \"protection of the heavens above people\" and AR says \"حفظ الله السماء فوق الناس\", shifting the object of protection from people to the sky. EN: \"Al-Baghawi links Allah's protecting people from the sky falling upon them to {{ayah:22:65:14-21}}.\" AR: \"يربط البغوي حفظ الله للناس من أن تسقط السماء عليهم بقوله تعالى: {{ayah:22:65:14-21}}.\""
+ },
+ "17.vocab4.-5f5a7badb6f07039": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "17.vocab9.-6b1181086dca0122": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "18.theme.338bc3a49ef0a7ce": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "18.note.-1be3e5943b12a417": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "18.action.-59868d59259006d8": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "18.similar.6c6a933b21c402fd": {
+  "verdict": "supported",
+  "id": "S3"
+ },
+ "18.vocab4.4e0648571582fb8c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "18.vocab5.-42121350dd6fab0d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "19.theme.4c23caf853699dbf": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "19.note.-234947edb2bb77cf": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "19.action.-372e4ed2c6fda659": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "19.vocab3.-152a75703734446a": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "19.vocab9.282de3be481965c3": {
+  "verdict": "supported",
+  "id": "K4"
+ },
+ "20.theme.-349fdbf492b14357": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "20.note.70936ca1dbcc11e7": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "20.vocab3.1723bc55de3424e7": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "20.vocab6.-36688431b3ea0f1": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "20.vocab7.-1d59f96b46377712": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "AR (\"وصبغ: وإدام يتناوله الآكلون\") pulls in the neighbouring word \"لِّلْـَٔاكِلِينَ\" (word 8), while EN says \"eaten with food\"; the gloss must cover only word 7 (\"وَصِبْغٍ\"). EN: \"and a condiment eaten with food\" AR: \"وصبغ: وإدام يؤتدم به\""
+ },
+ "21.theme.1e548e91df7321bc": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "21.reflection.-75a9f782b58402b6": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "21.vocab3.25f883ccd72b452c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "21.vocab4.-6e8012035524483c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "22.theme.-3ec6291ed6d7b328": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "22.note.-16dabb9f17f0a2ff": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "S1 does not specify \"camels\" (\"الإبل\"); it uses the pronoun \"ها\" referring to the livestock (\"الأنعام\") from the verse, so attributing \"camels\" specifically to al-Sa'di goes beyond the cited passage. EN: \"Al-Sa'di calls these animals ships of the land, noting that the One who grants such varied blessings deserves full gratitude and should not be disobeyed using His own favours.\" AR: \"يشبه السعدي هذه الأنعام بسفن البر، ويذكر أن من أنعم بهذه النعم المتنوعة يستحق كمال الشكر، ولا يليق بالعباد أن يستعينوا بنعمه على معصيته.\""
+ },
+ "22.action.46708bfc9f43ce99": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "22.vocab2.-20c936c488af3ea9": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "22.vocab3.-6cf15874c02201b2": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "23.theme.12d9b07d5ac76cf0": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "23.note.-24142d997056c56": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "23.vocab12.0e31333a48f98f6a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "23.vocab15.07cf9fbeaac6dfa1": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "24.theme.07b63815713cdce9": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "24.note.-59248a3e0700b21f": {
+  "verdict": "supported",
+  "id": "B2"
+ },
+ "24.reflection.3c40d8dbdb88aabe": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "24.similar.-43ca8cb2a26cb924": {
+  "verdict": "supported",
+  "id": "S4"
+ },
+ "24.vocab1.-33551f1fc4c0c79b": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "24.vocab13.-61b315de42031328": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "25.theme.5b7a15fd948cfc3b": {
+  "verdict": "supported",
+  "id": "N2"
+ },
+ "25.note.2823f76960c3f726": {
+  "verdict": "partly",
+  "id": "S2",
+  "why": "EN reflects S2's core point about intellect (\"clever enough to seek leadership\"), whereas AR drops \"عقلا\" and only says \"يريد السيادة عليهم\", weakening the contradiction; \"right after that\" / \"بعد ذلك مباشرة\" is also not in S2. EN: \"Al-Sa'di points out the contradiction in their claims: first they implied Nuh had the mind to scheme for leadership over them, and then they called him mad.\" AR: \"ينبه السعدي إلى تناقض كلامهم، فقد أثبتوا لنوح أولا عقلا يكيدهم به ليسود عليهم، ثم زعموا بعد ذلك أنه مجنون.\""
+ },
+ "25.vocab5.0-49bd0ad65c9fd8": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "25.vocab6.4d0432c39631f51c": {
+  "verdict": "supported",
+  "id": "T3"
+ },
+ "25.vocab9.25383ae7a58b8bd9": {
+  "verdict": "supported",
+  "id": "T4"
+ },
+ "26.theme.42fe69f3b3875df8": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "26.prayer.-33d07f52cc717b54": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "26.vocab2.6da6339ca776f95f": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "26.vocab4.1bd93ef5728ebe16": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "27.theme.-23f136ba833bd8b9": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "27.note.-7824fab5beb1fbbc": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "27.reflection.47e6bd3642c3d807": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "27.vocab10.693cb25722e2925c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "27.vocab11.2c994a8cc26032b2": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "27.vocab12.-74ac0d436e8b2fc9": {
+  "verdict": "supported",
+  "id": "T6"
+ },
+ "27.vocab26.-441561f973bcbb22": {
+  "verdict": "supported",
+  "id": "S4"
+ },
+ "28.theme.-1ef9f143d43aebe6": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "28.action.-661526f565db7ec3": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "28.similar.-304c80ae9ed5c08": {
+  "verdict": "supported",
+  "id": "K3"
+ },
+ "28.vocab1.-44cebd21a11e477f": {
+  "verdict": "supported",
+  "id": "T1"
+ },
+ "28.vocab11.461572fe7fb18524": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "29.theme.65acf802b8b332b3": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "29.note.-373625ff128efe85": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "29.prayer.-63f32cedbd7ea706": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "29.vocab2.-7728f40d5593eba8": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "29.vocab3.-5625c264aadefbc2": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "30.theme.1a470de16a3f0270": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "30.note.-7e5443d39dd84229": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "30.vocab3.310102e5d339bf70": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "30.vocab6.4bb80b8bb0287c62": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "31.theme.-64bcaa3ce2151186": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "31.note.48f5088f70ba2ada": {
+  "verdict": "supported",
+  "id": "K2"
+ },
+ "31.vocab4.-7e9ce6513f84f26c": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "32.theme.-4b23f8412692cd40": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "32.note.-1ad595e56c1e4f43": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "32.reflection.-5da77a5feaa5a9f8": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "32.vocab5.3586e5a348efc64d": {
+  "verdict": "partly",
+  "id": "T1",
+  "why": "Neither cited passage (S1, T1) mentions \"sincerely\" / \"أخلصوا\" (that belongs to Ayah 23 S1, not Ayah 32), and AR adds \"له\" (\"to Him\"), which belongs to the neighbouring word \"ٱللَّهَ\". EN: \"worship, obey\" AR: \"اعبدوا: أطيعوا\""
+ },
+ "33.theme.15a85469fb422c5d": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "33.reflection.-5f5fe34a52c95170": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "33.vocab6.6ef8b08765b6e8e2": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "33.vocab9.5968da3244c284bc": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "34.theme.-2b4366791c3bbe29": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "34.note.-383d85e1a7fc4524": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "34.vocab6.4bb41d871bfae8f6": {
+  "verdict": "supported",
+  "id": "T2"
+ },
+ "35.theme.-33b97acc03501ae5": {
+  "verdict": "supported",
+  "id": "N1"
+ },
+ "35.note.08dd42a1af258785": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "35.prayer.-4d24511bf34c2f26": {
+  "verdict": "follows",
+  "id": ""
+ },
+ "35.vocab8.-6f10a6e75061dc9a": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "1.note.6ecc1a61ffcffb3f": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "5.vocab2.-3e88ea3bebb741ad": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "12.theme.451eee0fcd898983": {
+  "verdict": "partly",
+  "id": "B6",
+  "why": "Cited B6 says the clay is Adam rather than the clay of Adam; the phrasing tracing the extract back to the clay of Adam relies on uncited B4 (طين آدم) and B5 (والسلالة تولدت من طين خلق آدم منه). Also align EN with AR's المراد بالإنسان. EN: \"One explanation is that Allah created Adam from an extract of clay taken from the earth; another is that the human being here means Adam's descendants, created from a drop originating from the clay of Adam.\" AR: \"من أقوال المفسرين أن الله خلق آدم من خلاصة طين مأخوذة من الأرض، وفي قول آخر إن المراد بالإنسان بنو آدم، خلقوا من نطفة أصلها من طين آدم.\" SRC: M1,N1,B1,B4,B5,B6"
+ },
+ "17.note.-e270db53d3812bb": {
+  "verdict": "supported",
+  "id": "B1"
+ },
+ "17.similar.-bc5834510e58876": {
+  "verdict": "supported",
+  "id": "B3"
+ },
+ "20.vocab7.-511dac5d20a508a0": {
+  "verdict": "supported",
+  "id": "S1"
+ },
+ "22.note.-3e5820078e920b9f": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "Arabic softens the strength with ولا يليق بالعباد (it is not befitting for servants) compared to both EN (should not be disobeyed) and S1 (يستحق ... وأن لا يستعان بنعمه على معاصيه); also EN says animals while AR says الأنعام (livestock). EN: \"Al-Sa'di calls these livestock ships of the land, noting that the One who grants such varied blessings deserves full gratitude and should not be disobeyed using His own favours.\" AR: \"يشبه السعدي هذه الأنعام بسفن البر، ويذكر أن من أنعم بهذه النعم المتنوعة يستحق كمال الشكر وألا يستعين العباد بنعمه على معصيته.\""
+ },
+ "25.note.398fa8a05b201347": {
+  "verdict": "supported",
+  "id": "S2"
+ },
+ "32.vocab5.183634cfbf61125a": {
+  "verdict": "partly",
+  "id": "T1",
+  "why": "EN (worship, obey) and AR (اعبدوا: أطيعوا) differ: AR drops the basic meaning (worship) and reduces اعبدوا to obey alone, whereas T1 pairs obedience with worship and a gloss must give the basic meaning first in both languages. EN: \"worship and obey\" AR: \"اعبدوا: قوموا بالعبادة وأطيعوا\""
+ },
+ "12.theme.023b863b2b66a0d1": {
+  "verdict": "supported",
+  "id": "M1"
+ },
+ "22.note.258690e55c643891": {
+  "verdict": "partly",
+  "id": "S1",
+  "why": "Names the scholar (Al-Sa'di / السعدي), which is not in S1 and is not needed, and shifts S1's statement that Allah made them ships on land into what Al-Sa'di calls or likens them to; also S1 alone does not name \"livestock\" (الأنعام), which comes from T2. EN: \"Allah made livestock as ships on land; the One who grants such varied blessings deserves full gratitude, and His favours should not be used to disobey Him.\" AR: \"جعل الله الأنعام سفنا في البر، والذي أنعم بهذه النعم المتنوعة يستحق كمال الشكر، وألا يستعان بنعمه على معاصيه.\" SRC: S1,T2"
+ },
+ "32.vocab5.7f99d02c26f6805e": {
+  "verdict": "partly",
+  "id": "T1",
+  "why": "The Arabic gloss repeats the printed word with a colon (\"اعبدوا: \") at the start, unlike the English gloss; remove the echoed headword so the Arabic is a clean gloss phrase. EN: \"worship and obey\" AR: \"قوموا بالعبادة وأطيعوا\""
+ }
+}
