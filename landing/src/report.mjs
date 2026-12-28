@@ -65,7 +65,7 @@ async function choose(s, a, field, part) {
     el('p', { className: 'tr', lang: 'en', dir: 'ltr', textContent: st.data.t[a - 1] }),
   );
   $('#picker').hidden = true; box.hidden = false; $('#what').hidden = false;
-  radios($('#fields'), 'field', FIELDS.map((f) => [f, T.fields[f], f === field]), showParts);
+  radios($('#fields'), 'field', [...FIELDS, 'app'].map((f) => [f, T.fields[f], f === field]), pickField);
   if (field) showParts(field, part);
   sync();
 }
@@ -89,6 +89,14 @@ function showParts(field, part) {
   if (words) box.querySelectorAll('span').forEach((s) => { s.lang = 'ar'; });
   $('#part').hidden = !list.length;
   sync();
+}
+
+// "The app itself" is about no ayah, so it moves to that side of the form.
+function pickField(field) {
+  if (field !== 'app') return showParts(field);
+  form.querySelector('[name=field]:checked').checked = false;
+  form.kind.value = 'app';
+  showParts('');
 }
 
 function sync() {

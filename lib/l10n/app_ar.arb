@@ -770,5 +770,6 @@
  "understoodOf": "فُهمت {n} من {m}",
  "statsUnderstood": "آيات مفهومة",
  "understoodCount": "فُهمت {n}",
- "chooseMeaning": "اختر هذا المعنى"
+ "chooseMeaning": "اختر هذا المعنى",
+ "reportFApp": "التطبيق نفسه"
 }

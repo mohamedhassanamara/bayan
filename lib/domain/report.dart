@@ -31,7 +31,8 @@ class Report {
   /// Null for a bug in the app itself.
   final ReportField? field;
 
-  /// `word:3` for a single word.
+  /// `word:3` for a single word, `benefit:2` for one benefit of the page, or
+  /// `goals`, `names`, `revelation`, `virtues` of a surah.
   final String? part;
 
   /// Which published text was on the screen: `id@version`, and the start of the

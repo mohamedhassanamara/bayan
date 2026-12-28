@@ -1,6 +1,6 @@
 # Progress
 
-**Next action:** step 6 of "Published sources": reports and the landing page.
+**Next action:** step 7 of "Published sources": credits and sources.
 
 ## Phase 0: migrate
 - [x] 0.1 Audit of the web project

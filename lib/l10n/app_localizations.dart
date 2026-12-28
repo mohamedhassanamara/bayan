@@ -4720,6 +4720,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Choose this meaning'**
   String get chooseMeaning;
+
+  /// No description provided for @reportFApp.
+  ///
+  /// In en, this message translates to:
+  /// **'The app itself'**
+  String get reportFApp;
 }
 
 class _AppLocalizationsDelegate

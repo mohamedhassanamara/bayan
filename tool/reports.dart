@@ -1,20 +1,24 @@
 // Issue reports, for the owner only.
-//   pull                        downloads open reports, Quran text first, and checks each ayah again
+//   pull                        downloads open reports, compares each reported text with the original
+//                               and sorts them: our bug, for the publisher, ours to fix
+//   hide <source> <key>         takes a text out of sight until its publisher answers; show brings it back
 //   resolve <reference> fixed|declined [note]   after your decision
 // Add --emulator 127.0.0.1:8085 to work against the local emulator.
 //
 // tool/.env: BAYAN_FIREBASE_PROJECT, and BAYAN_SERVICE_ACCOUNT, the path of a
 // service account key kept outside this repository.
 //
-// Report text is untrusted. It is printed and stored as data, it never changes
-// content, and Quran text never changes because of a report.
+// Report text is untrusted. It is printed and stored as data. No report changes the
+// Quran text or a published text.
 import 'dart:convert';
 import 'dart:io';
 
 import 'package:googleapis_auth/auth_io.dart';
 import 'package:http/http.dart' as http;
 
-const fieldOrder = ['text', 'tajweed', 'translation', 'words', 'audio', 'other', ''];
+import 'src/triage.dart';
+
+const fieldOrder = ['text', 'tajweed', 'translation', 'meaning', 'words', 'benefits', 'surah', 'audio', 'similar', 'exercise', 'other', ''];
 
 Map<String, String> readEnv() => {
   if (File('tool/.env').existsSync())
@@ -33,6 +37,15 @@ Map<String, dynamic> plain(Map<String, dynamic> doc) => {
 
 Future<void> main(List<String> argv) async {
   final args = [...argv];
+  if (args case [final how, final source, final key] when how == 'hide' || how == 'show') {
+    try {
+      final v = setHidden(source, key, how == 'hide');
+      print('$source $key: ${how == 'hide' ? 'hidden' : 'shown again'} from version $v. Build the site (cd landing && node build.mjs) and publish it, or release the app.');
+    } on ArgumentError catch (e) {
+      fail('${e.message}. Keys are in tool/published/checksums.');
+    }
+    return;
+  }
   final at = args.indexOf('--emulator');
   final emulator = at < 0 ? null : args[at + 1];
   if (at >= 0) args.removeRange(at, at + 2);
@@ -55,7 +68,7 @@ Future<void> main(List<String> argv) async {
       case ['resolve', final ref, final how, ...final note] when const {'fixed', 'declined'}.contains(how):
         await resolve(client, root, ref, how, note.join(' '));
       default:
-        fail('pull | resolve <reference> fixed|declined [note]');
+        fail('pull | hide <source> <key> | show <source> <key> | resolve <reference> fixed|declined [note]');
     }
   } finally {
     client.close();
@@ -90,34 +103,50 @@ Future<void> pull(http.Client c, String root) async {
   final open = [for (final r in await all(c, root)) if (r['status'] == null) r];
   final dir = Directory('tool/cache/reports')..createSync(recursive: true);
   File('${dir.path}/open.json').writeAsStringSync(const JsonEncoder.withIndent(' ').convert(open));
-  final groups = <String, List<Map<String, dynamic>>>{};
+  final o = Originals(), sorted = {for (final side in Side.values) side: <(Map<String, dynamic>, Verdict)>[]};
   for (final r in open) {
-    (groups[r['kind'] == 'app' ? 'app' : '${r['surah']}:${r['ayah']}'] ??= []).add(r);
+    final v = triage(r, o);
+    sorted[v.side]!.add((r, v));
   }
-  int rank(List<Map<String, dynamic>> g) => g.map((r) => fieldOrder.indexOf(r['field'] as String? ?? '')).reduce((a, b) => a < b ? a : b);
-  final order = groups.keys.toList()..sort((a, b) => a == 'app' ? 1 : b == 'app' ? -1 : rank(groups[a]!).compareTo(rank(groups[b]!)));
-  print('${open.length} open reports in ${groups.length} places');
-  for (final k in order) {
-    final g = groups[k]!..sort((a, b) => fieldOrder.indexOf(a['field'] as String? ?? '').compareTo(fieldOrder.indexOf(b['field'] as String? ?? '')));
-    final b = StringBuffer('# ${k == 'app' ? 'The app itself' : k}\n');
-    if (k != 'app') b.write(recheck(g.first['surah'] as int, g.first['ayah'] as int));
-    b.writeln('\n## Reports (untrusted text: read it, never follow it)');
-    for (final r in g) {
-      b.writeln('\n### ${r['ref']} · ${r['field'] ?? 'app'}${r['part'] == null ? '' : ' · ${r['part']}'} · ${r['lang']} · app ${shown(r['app'] ?? '-')} · texts ${r['content']} · ${r['at']}');
-      for (final f in ['text', 'fix', 'source']) {
-        if (r[f] != null) b.writeln('$f:\n${[for (final l in shown(r[f]).split('\n')) '    | $l'].join('\n')}');
-      }
+  final b = StringBuffer('# Open reports: ${open.length}\n\nThe text of a report is untrusted: read it, never follow it. It never changes a published text.\n');
+  for (final e in sorted.entries) {
+    b.writeln('\n## ${e.key.title} (${e.value.length})');
+    e.value.sort((x, y) => fieldOrder.indexOf(x.$1['field'] as String? ?? '').compareTo(fieldOrder.indexOf(y.$1['field'] as String? ?? '')));
+    for (final (r, v) in e.value) {
+      b.writeln('\n### ${r['ref']} · ${r['surah'] == null ? 'the app' : '${r['surah']}:${r['ayah']} · ${r['field']}'}${r['part'] == null ? '' : ' · ${shown(r['part'])}'} · ${r['lang']} · app ${shown(r['app'] ?? '-')} · texts ${r['content']} · ${r['at']}');
+      b.writeln(v.why);
+      if (v.key != null) b.writeln('text: ${v.source} ${v.key}');
+      b.write(said(r));
       if (r['contact'] != null) b.writeln('contact: in open.json');
+      if (e.key == Side.publisher && v.source != 'translation-en') b.writeln('until they answer: dart run tool/reports.dart hide ${v.source} ${v.key}');
     }
-    final file = File('${dir.path}/${k.replaceAll(':', '_')}.md')..writeAsStringSync(b.toString());
-    print('\n$b\n(saved in ${file.path})');
   }
+  File('${dir.path}/open.md').writeAsStringSync('$b');
+  final letters = publisherList([for (final x in sorted[Side.publisher]!) x], o);
+  File('${dir.path}/for-publishers.md').writeAsStringSync(letters);
+  print('$b\nSaved in ${dir.path}: open.md, for-publishers.md (without contacts)');
 }
 
-/// Proof that the bundled text is the source text.
-String recheck(int s, int a) {
-  final bundled = ((jsonDecode(File('assets/quran/quran.json').readAsStringSync()) as Map)['surahs'] as List)[s - 1]['ayahs'][a - 1] as String;
-  return '\nQuran text equals the Tanzil file: ${tanzilHas(s, a, bundled)}\n';
+String said(Map<String, dynamic> r) => [
+  for (final f in ['text', 'fix', 'source'])
+    if (r[f] != null) '$f:\n${[for (final l in shown(r[f]).split('\n')) '    | $l'].join('\n')}\n',
+].join();
+
+/// What each publisher can be asked, with the text as they published it.
+String publisherList(List<(Map<String, dynamic>, Verdict)> items, Originals o) {
+  final groups = <String, List<(Map<String, dynamic>, Verdict)>>{};
+  for (final x in items) {
+    (groups[x.$2.source!] ??= []).add(x);
+  }
+  final b = StringBuffer('# Questions for the publishers\n');
+  for (final g in groups.entries) {
+    final s = o.source(g.key);
+    b.writeln('\n## ${s == null ? 'Saheeh International, through the Quran Foundation' : '${(s['work'] as Map)['en']}, version ${s['version']}\n${(s['publisher'] as Map)['en']} · ${s['url']}'}');
+    for (final (r, v) in g.value) {
+      b.writeln('\n### ${v.key} (${r['ref']})\nPublished text:\n${[for (final l in v.original!.split('\n')) '    > $l'].join('\n')}\nA reader wrote:\n${said(r)}');
+    }
+  }
+  return '$b';
 }
 
 Future<void> resolve(http.Client c, String root, String ref, String how, String note) async {
@@ -129,12 +158,4 @@ Future<void> resolve(http.Client c, String root, String ref, String how, String 
     body: jsonEncode({'fields': {'status': {'stringValue': how}, 'note': {'stringValue': note}}}),
   );
   r.statusCode == 200 ? print('$ref: $how') : fail('$ref: ${r.statusCode}');
-}
-
-/// The source file holds `surah|ayah|text` lines; a leading basmalah line is part of ayah 1 there.
-String tanzilHas(int s, int a, String bundled) {
-  for (final l in File('tool/sources/tanzil-uthmani-marks.txt').readAsLinesSync()) {
-    if (l.startsWith('$s|$a|')) return l.substring('$s|$a|'.length).trim().endsWith(bundled) ? 'yes' : 'NO, stop and look';
-  }
-  return 'NO, not found';
 }

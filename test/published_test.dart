@@ -103,6 +103,12 @@ void main() {
     });
   }
 
+  test('the translation and the English word meanings are as we received them', () {
+    final en = jsonDecode(File('assets/quran/en.json').readAsStringSync()) as List;
+    expect({for (final (s, l) in en.indexed) for (final (a, t) in (l as List).indexed) '${s + 1}:${a + 1}': sha(t as String)}, sums('translation-en'));
+    expect({for (var s = 1; s <= 114; s++) '$s': '${sha256.convert(File('assets/words/${nnn(s)}.json').readAsBytesSync())}'}, sums('word-glosses-en'));
+  });
+
   test('Al-Mukhtasar is complete in both languages, word meanings miss one ayah', () {
     expect((texts('mukhtasar-ar').length, texts('mukhtasar-en').length, texts('word-meanings').length), (6236, 6236, 6235));
     expect(texts('reasons'), hasLength(201));

@@ -65,3 +65,9 @@
 - **A white flower** marks an understood ayah on the path and the tree. Olives still mean memorized.
 - **Old suggested actions** stay in the database and in backups, and are no longer shown.
 - **The database is at version 5** (`understood_rows`), backups at version 6. Older ones open.
+
+## Reports and the text pack
+- **A report is compared before it is read** (`tool/src/triage.dart`): with the checksum of what the reader saw, our own copy, and the checksum taken at import. It then stands under our bug, for the publisher, or ours to fix. Reports have a checksum only when they come from the app; without one, only our copy is compared, and the tool says so.
+- **`hide` takes a text out of sight** until its publisher answers, and `show` brings it back. The text is not touched. The version rises, so the next pack carries the change.
+- **The list for publishers has no contacts.** Contacts stay in `tool/cache/reports/open.json`.
+- **The site builds the text pack** (`texts.json`, schema 2) from `assets/published`. The old `manifest.json` stays for installed copies of the old app: it points to a pack without a single card.

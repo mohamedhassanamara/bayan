@@ -1,6 +1,7 @@
 // Builds dist/ from the app's own bundled data, so the site shows exactly what the app shows.
 import { createHash } from 'node:crypto';
-import { cpSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { cpSync, existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
+import { gzipSync } from 'node:zlib';
 import { strings } from './src/strings.mjs';
 import { page } from './src/template.mjs';
 
@@ -36,6 +37,13 @@ const stamp = (html) => html.replace(/\/media\/([a-z0-9-]+\.(?:webp|mp4))/g, (al
 const books = { bukhari: { en: 'Sahih al-Bukhari', ar: 'صحيح البخاري' } }, first = read('../assets/duas/duas.json').beads.find((b) => b.id === 'subhan');
 const bead = { ...first, source: books[first.book] };
 const published = read('../assets/published/sources.json');
+// The texts as one pack, so a corrected edition reaches phones without a new app version.
+// The app takes it only when its version is newer and its checksum fits (lib/services/content_pack.dart).
+const texts = new URL('../assets/published/', import.meta.url);
+const files = Object.fromEntries(readdirSync(texts, { recursive: true }).filter((f) => f.endsWith('.json')).sort().map((f) => [f, JSON.parse(readFileSync(new URL(f, texts)))]));
+const pack = gzipSync(JSON.stringify({ schema_version: published.schema_version, files }), { level: 9 }), packFile = `texts-${published.version}.json.gz`;
+write(`content/${packFile}`, pack);
+write('content/texts.json', JSON.stringify({ schema_version: published.schema_version, version: published.version, file: packFile, sha256: createHash('sha256').update(pack).digest('hex') }));
 const info = {
   config, bead, version: published.version,
   media: (f) => existsSync(new URL(`./public/media/${f}`, import.meta.url)),

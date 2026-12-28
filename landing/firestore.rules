@@ -11,7 +11,7 @@ service cloud.firestore {
         : d.surah is int && d.surah >= 1 && d.surah <= 114
           && d.ayah is int && d.ayah >= 1 && d.ayah <= counts()[d.surah - 1]
           && d.field in ['text', 'tajweed', 'translation', 'meaning', 'words', 'benefits', 'surah', 'audio', 'similar', 'exercise', 'other']
-          && (!('part' in d) || (d.part is string && d.part.matches('word:[0-9]{1,3}')))
+          && (!('part' in d) || (d.part is string && d.part.matches('(word|benefit):[0-9]{1,3}|goals|names|revelation|virtues')))
           && (!('work' in d) || (d.work is string && d.work.matches('[a-z0-9-]{1,40}@[A-Za-z0-9.-]{1,19}')))
           && (!('sum' in d) || (d.sum is string && d.sum.matches('[0-9a-f]{16}')));
     }

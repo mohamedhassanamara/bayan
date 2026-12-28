@@ -2,6 +2,8 @@
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import test from 'node:test';
+import { createHash } from 'node:crypto';
+import { gunzipSync } from 'node:zlib';
 import { execFileSync } from 'node:child_process';
 import { LIMITS, newReference, problem } from '../src/report-core.mjs';
 import { strings } from '../src/strings.mjs';
@@ -38,6 +40,26 @@ test('every picture is used, and the pages have no broken placeholders', () => {
 });
 test('no secrets', () => {
   for (const f of readdirSync(dist(''), { recursive: true })) if (/\.(html|m?js|json|css)$/.test(f)) assert.ok(!/BEGIN PRIVATE KEY|client_secret|APINEX|QF_PRO/i.test(read(f)), f);
+});
+test('the text pack is the app\'s own texts, whole and unchanged', () => {
+  const m = JSON.parse(read('content/texts.json')), raw = readFileSync(dist(`content/${m.file}`));
+  assert.equal(createHash('sha256').update(raw).digest('hex'), m.sha256);
+  assert.ok(raw.length < 12 * 1024 * 1024);
+  const { schema_version, files } = JSON.parse(gunzipSync(raw)), ids = files['sources.json'].sources.map((s) => s.id);
+  assert.deepEqual([schema_version, m.schema_version, m.version], [2, 2, files['sources.json'].version]);
+  assert.equal(Object.keys(files).length, 4 * 114 + 4);
+  for (const [f, j] of Object.entries(files)) {
+    assert.deepEqual(j, JSON.parse(readFileSync(new URL(`../assets/published/${f}`, root))));
+    if (f !== 'sources.json') assert.ok(ids.includes(j.source) && /^[a-z-]+(\/\d{3})?\.json$/.test(f), f);
+  }
+  for (const w of files['sources.json'].works) assert.equal(createHash('sha256').update(readFileSync(dist(`content/${w.file}`))).digest('hex'), w.sha256);
+});
+test('phones with the old app get a pack without a single card', () => {
+  const m = JSON.parse(read('content/manifest.json')), raw = readFileSync(dist(`content/${m.file}`));
+  assert.equal(m.schema_version, 1);
+  assert.equal(createHash('sha256').update(raw).digest('hex'), m.sha256);
+  const old = JSON.stringify(JSON.parse(gunzipSync(raw)));
+  assert.ok(!/understand|scenario|reflect|lesson_/i.test(old), old.slice(0, 300));
 });
 test('limits', () => {
   assert.equal(problem({ text: ' ab ' }), 'short');

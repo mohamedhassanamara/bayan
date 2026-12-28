@@ -71,12 +71,17 @@ class _ReportState extends ConsumerState<ReportScreen> {
         case ReportField.words:
           final w = int.tryParse(_part?.split(':').last ?? '');
           final list = (await ref.read(wordMeaningsProvider(r.surah).future))[r.ayah - 1];
-          if (w == null || list == null) return (null, null);
+          if (w == null || list == null) return ((await ref.read(sourcesProvider.future)).edition('word-meanings'), null);
           t = (await ref.read(sourcesProvider.future)).text('word-meanings', '${r.surah}:${r.ayah}', list[w]);
         case ReportField.benefits:
           final b = (await ref.read(benefitsProvider.future))[ref.read(quranProvider).pageOf(r) - 1];
-          _part ??= 'benefit:1';
-          t = b[int.parse(_part!.split(':').last) - 1];
+          final n = _part?.split(':').last;
+          if (n == null) return ((await ref.read(sourcesProvider.future)).edition('page-benefits'), null);
+          t = b.firstWhere((x) => x.key.endsWith('/$n'));
+        case ReportField.surah:
+          final i = await ref.read(surahInfoProvider(r.surah).future);
+          if (_part == null) return ((await ref.read(sourcesProvider.future)).edition('surah-info'), null);
+          t = [i.goals, i.names, i.revelation, i.virtues].nonNulls.firstWhere((x) => x.key.endsWith('/$_part'));
         default:
           return (null, null);
       }
@@ -166,6 +171,7 @@ class _ReportState extends ConsumerState<ReportScreen> {
                         _field = f;
                         _part = _work = _sum = null;
                       })),
+                    Pill(l.reportFApp, onTap: () => setState(() => _app = true)),
                   ],
                 ),
                 if (_work case final w? when !_app)

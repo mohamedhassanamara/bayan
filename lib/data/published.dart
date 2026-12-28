@@ -47,6 +47,8 @@ class Sources {
   final Set<String> hidden;
   final List<TafsirWork> works;
 
+  String? edition(String id) => switch (all[id]) { final s? => '$id@${s.version}', null => null };
+
   /// A text the app may show: it exists, its source is known and it is not hidden.
   SourceText? text(String source, String key, Object? raw) {
     final info = all[source];

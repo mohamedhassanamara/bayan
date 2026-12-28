@@ -1654,5 +1654,6 @@
    }
   }
  },
- "chooseMeaning": "Choose this meaning"
+ "chooseMeaning": "Choose this meaning",
+ "reportFApp": "The app itself"
 }

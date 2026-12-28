@@ -41,7 +41,7 @@ class MoreView extends ConsumerWidget {
           SectionTitle(context.d(l.benefitsTitle(page))),
           Text(context.d(l.benefitsNote('${first.first.surah}:${first.first.ayah}', '${first.last.surah}:${first.last.ayah}')), style: context.t.bodySmall),
           const SizedBox(height: 10),
-          for (final (i, b) in benefits.indexed) SourceTextView(b, r: r, field: ReportField.benefits, part: 'benefit:${i + 1}', collapse: false, credit: i == benefits.length - 1),
+          for (final (i, b) in benefits.indexed) SourceTextView(b, r: r, field: ReportField.benefits, part: 'benefit:${b.key.split('/').last}', collapse: false, credit: i == benefits.length - 1),
         ],
         SectionTitle(l.tafsirsTitle),
         TafsirList(r: r),

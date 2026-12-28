@@ -2749,4 +2749,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get chooseMeaning => 'اختر هذا المعنى';
+
+  @override
+  String get reportFApp => 'التطبيق نفسه';
 }

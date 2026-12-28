@@ -32,7 +32,7 @@ const en = {
   f: {
     about: 'What is it about?', ayah: 'An ayah', app: 'The app', chooseSurah: 'Choose the surah, or type 2:255', back: 'Other surah', ayahOf: 'choose the ayah (1-{n})', change: 'Change', none: 'Nothing matches that.',
     what: 'What looks wrong?', pickWord: 'Which word? (optional)', pickPart: 'Which part? (optional)',
-    fields: { text: 'Quran text', tajweed: 'Tajweed colour', translation: 'Translation', meaning: 'Meaning or tafsir', words: 'Word meaning', benefits: 'Page benefits', surah: 'About the surah', audio: 'Audio', similar: 'Similar ayahs', exercise: 'An exercise' },
+    fields: { text: 'Quran text', tajweed: 'Tajweed colour', translation: 'Translation', meaning: 'Meaning or tafsir', words: 'Word meaning', benefits: 'Page benefits', surah: 'About the surah', audio: 'Audio', similar: 'Similar ayahs', exercise: 'An exercise', app: 'The app itself' },
     describe: 'What did you notice?', hint: 'Write in Arabic or English.', appHint: 'What happened, and what did you expect?', fix: 'Suggested correction', source: 'Source, for example a book and page', contact: 'Email, only if you want an answer', optional: 'optional',
     send: 'Send report', short: 'A few more words will help us find it.', long: 'That is longer than we can receive. Please shorten it.', already: 'You already reported exactly this. Thank you.', closed: 'The report inbox is not open yet. Please try again later.', failed: 'The report did not arrive. Your text is still here, please try again.',
     thanks: 'Thank you for looking closely', number: 'Your reference', sent: 'Each report is checked against the sources before anything changes.', another: 'Report something else', nojs: 'The form needs JavaScript.',
@@ -72,7 +72,7 @@ const ar = {
   f: {
     about: 'عن ماذا البلاغ؟', ayah: 'آية', app: 'التطبيق', chooseSurah: 'اختر السورة، أو اكتب 2:255', back: 'سورة أخرى', ayahOf: 'اختر الآية (1-{n})', change: 'تغيير', none: 'لا نتائج.',
     what: 'ما الذي يبدو خطأ؟', pickWord: 'أي كلمة؟ (اختياري)', pickPart: 'أي جزء؟ (اختياري)',
-    fields: { text: 'نص القرآن', tajweed: 'لون التجويد', translation: 'الترجمة', meaning: 'المعنى أو التفسير', words: 'معنى كلمة', benefits: 'فوائد الصفحة', surah: 'معلومات السورة', audio: 'الصوت', similar: 'الآيات المتشابهة', exercise: 'تمرين' },
+    fields: { text: 'نص القرآن', tajweed: 'لون التجويد', translation: 'الترجمة', meaning: 'المعنى أو التفسير', words: 'معنى كلمة', benefits: 'فوائد الصفحة', surah: 'معلومات السورة', audio: 'الصوت', similar: 'الآيات المتشابهة', exercise: 'تمرين', app: 'التطبيق نفسه' },
     describe: 'ماذا لاحظت؟', hint: 'اكتب بالعربية أو الإنجليزية.', appHint: 'ماذا حدث، وماذا كنت تتوقع؟', fix: 'التصحيح المقترح', source: 'المصدر، مثل كتاب ورقم صفحة', contact: 'البريد، فقط إن أردت ردا', optional: 'اختياري',
     send: 'إرسال البلاغ', short: 'بضع كلمات أخرى تساعدنا على إيجاده.', long: 'النص أطول مما يمكن استقباله، نرجو اختصاره.', already: 'سبق أن أبلغت عن هذا بالضبط. شكرا لك.', closed: 'صندوق البلاغات لم يفتح بعد. نرجو المحاولة لاحقا.', failed: 'لم يصل البلاغ. نصك ما زال هنا، نرجو المحاولة من جديد.',
     thanks: 'شكرا على عنايتك', number: 'رقم البلاغ', sent: 'نراجع كل بلاغ على المصادر قبل تغيير أي شيء.', another: 'بلاغ آخر', nojs: 'يحتاج النموذج إلى JavaScript.',

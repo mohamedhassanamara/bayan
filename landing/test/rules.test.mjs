@@ -14,6 +14,7 @@ const edited = async (r, f) => { const b = await commitBody(P, r); f(b.writes[0]
 test('valid reports are stored', async () => {
   assert.equal(await send(base()), 200);
   assert.equal(await send({ ref: newReference(), lang: 'ar', content: 0, text: 'التطبيق توقف عند فتح الدرس ' + Math.random() }), 200);
+  for (const [field, part] of [['benefits', 'benefit:2'], ['surah', 'goals'], ['surah', 'virtues']]) assert.equal(await send({ ...base(), field, part, work: 'surah-info@dbbfa775', sum: '0123456789abcdef' }), 200);
   for (const field of ['text', 'tajweed', 'words']) assert.equal(await send({ ...base(), field, part: 'word:2' }), 200);
   assert.equal(await send({ ...base(), text: 'x'.repeat(1990) + Math.random().toString().slice(2, 10), fix: 'f'.repeat(1000), source: 's'.repeat(500), contact: 'c'.repeat(200) }), 200);
   assert.equal(await send({ ...base(), surah: 2, ayah: 286 }), 200);
@@ -28,7 +29,7 @@ test('the same report is stored once', async () => {
 test('invalid reports are refused', async () => {
   const cases = {
     'too short': { text: 'hi' }, 'too long': { text: 'x'.repeat(2001) }, 'long fix': { fix: 'x'.repeat(1001) }, 'long source': { source: 'x'.repeat(501) }, 'long contact': { contact: 'x'.repeat(201) },
-    'no such surah': { surah: 115 }, 'no such ayah': { ayah: 7 }, 'ayah 0': { ayah: 0 }, 'unknown field': { field: 'everything' }, 'odd part': { part: '<script>' }, 'bad language': { lang: 'xx' }, 'bad reference': { ref: 'hello' }, 'huge version': { content: 1e9 },
+    'no such surah': { surah: 115 }, 'no such ayah': { ayah: 7 }, 'ayah 0': { ayah: 0 }, 'unknown field': { field: 'everything' }, 'odd part': { part: '<script>' }, 'part with more': { part: 'goals; drop' }, 'odd work': { work: 'a b' }, 'odd checksum': { sum: 'xyz' }, 'bad language': { lang: 'xx' }, 'bad reference': { ref: 'hello' }, 'huge version': { content: 1e9 },
   };
   for (const [name, c] of Object.entries(cases)) assert.equal(await send({ ...base(), ...c }), 403, name);
   assert.equal(await edited(base(), (w) => { w.update.fields.admin = { booleanValue: true }; }), 403, 'extra field');
