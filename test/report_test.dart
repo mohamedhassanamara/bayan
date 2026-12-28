@@ -1,6 +1,7 @@
 import 'dart:convert';
 
 import 'package:bayan/data/db.dart';
+import 'package:bayan/domain/quran/text.dart';
 import 'package:bayan/domain/report.dart';
 import 'package:bayan/features/report/report_screen.dart';
 import 'package:bayan/services/reports.dart';
@@ -14,7 +15,7 @@ import 'package:package_info_plus/package_info_plus.dart';
 
 import 'support/harness.dart';
 
-Report report(String text, {String contact = ''}) => Report(ref: 'B-TEST23', created: DateTime(2026), lang: 'en', app: '1.0.0', content: 1, text: text, surah: 114, ayah: 4, field: ReportField.commentary, part: 'theme', contact: contact);
+Report report(String text, {String contact = ''}) => Report(ref: 'B-TEST23', created: DateTime(2026), lang: 'en', app: '1.0.0', content: 1, text: text, surah: 114, ayah: 4, field: ReportField.meaning, part: 'word:1', work: 'mukhtasar-en@1', sum: '0123456789abcdef', contact: contact);
 
 void main() {
   driftRuntimeOptions.dontWarnAboutMultipleDatabases = true;
@@ -23,7 +24,7 @@ void main() {
     expect(report('Wrong  Word ').id, report('wrong word').id);
     expect(reportId(surah: 1, ayah: 2, text: 'x'), isNot(reportId(surah: 1, ayah: 3, text: 'x')));
     // the same value as landing/src/report.js produces
-    expect(reportId(surah: 114, ayah: 4, field: 'commentary', part: 'theme', text: 'Wrong word'), '733b81191c2b0d1124e85bc4042db789913f2a3a');
+    expect(reportId(surah: 114, ayah: 4, field: 'meaning', part: 'word:1', text: 'Wrong word'), '53f5bf8f46054402ab59212a6806e483b20a1586');
   });
   test('limits', () {
     expect(report('hi').problem, ReportProblem.empty);
@@ -82,15 +83,15 @@ void main() {
     setUpAll(loadTestData);
     for (final look in Look.all) {
       testWidgets('report ${look.name}', (tester) async {
-        await pumpLook(tester, look, () => const ReportScreen(ayah: (surah: 114, ayah: 4), field: ReportField.commentary));
+        await pumpLook(tester, look, () => const ReportScreen(ayah: (surah: 114, ayah: 4), field: ReportField.meaning));
         await shoot(tester, 'report_${look.name}');
         expect(tester.takeException(), isNull);
       });
     }
     testWidgets('prefilled report is saved and gets a number', (tester) async {
       PackageInfo.setMockInitialValues(appName: 'Bayan', packageName: 'app.bayan.bayan', version: '1.2.3', buildNumber: '4', buildSignature: '');
-      final app = await pumpLook(tester, const Look('tall', size: Size(390, 2600)), () => const ReportScreen(ayah: (surah: 114, ayah: 4), field: ReportField.commentary));
-      await tester.tap(find.text('What this ayah says'));
+      final app = await pumpLook(tester, const Look('tall', size: Size(390, 2600)), () => const ReportScreen(ayah: (surah: 114, ayah: 4), field: ReportField.words));
+      await tester.tap(find.text(coreWords(quran.text((surah: 114, ayah: 4)))[1]));
       await settle(tester, 2);
       await tester.tap(find.text('Send report'));
       await settle(tester, 2);
@@ -101,7 +102,7 @@ void main() {
       expect(find.textContaining('B-'), findsOneWidget);
       expect(find.textContaining('not connected to our report inbox'), findsOneWidget);
       final row = await tester.runAsync(() => app.db.select(app.db.reportRows).getSingle());
-      expect(jsonDecode(row!.payload), allOf(containsPair('part', 'theme'), containsPair('app', '1.2.3 (4)')));
+      expect(jsonDecode(row!.payload), allOf(containsPair('part', 'word:1'), containsPair('app', '1.2.3 (4)')));
       await shoot(tester, 'report_sent');
     });
     testWidgets('from nothing: choose an ayah, then a field', (tester) async {

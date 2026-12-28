@@ -30,7 +30,7 @@ GitHub Pages: `.github/workflows/landing.yml` builds and publishes the page on e
 
 ## 3. App builds
 
-The app gets its Firebase values and the site address at build time. Without them it still works: reports wait on the phone and no content updates are looked for. Put them in a file outside git, for example `tool/release.env`:
+The app gets its Firebase values and the site address at build time. Without them it still works: reports wait on the phone and no text updates are looked for. Put them in a file outside git, for example `tool/release.env`:
 
 ```
 BAYAN_SITE=https://your-site
@@ -72,10 +72,10 @@ flutter run --release
 flutter build ipa --release --dart-define-from-file=tool/release.ios.env
 ```
 
-## 4. New commentary without an app release
+## 4. Newer editions of the texts without an app release
 
 ```bash
-dart run tool/build_pack.dart --bump
+dart run tool/import_sources.dart --fetch --bump
 ```
 
 Then build and deploy the landing page. The app looks for a newer pack, checks its SHA-256 and swaps it in whole.

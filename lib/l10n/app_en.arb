@@ -266,20 +266,8 @@
  "lemma": "Base form",
  "meaningLabel": "Meaning",
  "noRoot": "No root recorded",
- "themeLabel": "What this ayah says",
- "languageNote": "In the language",
- "similarNote": "Alike elsewhere",
- "reflectionLabel": "A thought to carry",
- "suggestionTag": "Suggestion",
- "foundMistake": "Found a mistake?",
  "reportIt": "Report it",
  "sourcesLabel": "Sources",
- "noCardNote": "Commentary for this ayah is coming soon. The lesson is complete without it.",
- "commentarySoon": "Commentary for this ayah is coming soon.",
- "genericQ1": "Which word stays with you, and why?",
- "genericQ2": "How would you put this ayah in your own words?",
- "genericQ3": "What does this ayah ask you to notice today?",
- "genericQ4": "When in your day could you remember this ayah?",
  "toOrder": "Put it in order",
  "toMemory": "On to memory",
  "toListen": "On to listening",
@@ -358,11 +346,7 @@
  "liveTitle": "Take it with you",
  "prayerAnchorTitle": "Recite it in a prayer",
  "prayerAnchorHelp": "Choose the prayer you will recite it in.",
- "actionsTitle": "One small act",
- "actionDefault1": "Recite this ayah to someone at home",
- "actionDefault2": "Say it slowly once before sleep",
- "actionDefault3": "Think about one word from it on the way out",
- "journalTitle": "A note for yourself",
+ "journalTitle": "A note for yourself (optional)",
  "journalHint": "What do you want to remember?",
  "leaveTitle": "Leave the lesson?",
  "leaveBody": "Your place is saved. You can pick up right here.",
@@ -412,8 +396,6 @@
  },
  "nextAyah": "Next ayah",
  "backToPath": "Back to the path",
- "ruleHowTo": "How to say it",
- "ruleMistake": "Common slip",
  "ruleLength": "Length",
  "ruleInAyah": "{n} of {m} in this ayah",
  "@ruleInAyah": {
@@ -596,14 +578,23 @@
    }
   }
  },
- "khatmaFinished": "Khatma complete. May it be accepted.",
+ "khatmaFinished": "Khatma complete.",
  "khatmaStop": "End this plan",
  "khatmaStopBody": "Your place in the Quran stays saved.",
  "readOptions": "Reading options",
  "layoutAyah": "Ayah by ayah",
  "ayahActions": "Bookmark, note or share",
  "ayahOf": "{n} of {m}",
- "@ayahOf": {"placeholders": {"n": {"type": "int"}, "m": {"type": "int"}}},
+ "@ayahOf": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   },
+   "m": {
+    "type": "int"
+   }
+  }
+ },
  "layoutPages": "Pages",
  "layoutScroll": "Scroll",
  "readingTheme": "Paper",
@@ -623,7 +614,6 @@
  "memorizeThis": "Memorize this",
  "shareImage": "Share as image",
  "reportIssue": "Report an issue",
- "commentary": "Commentary",
  "sleepTimer": "Sleep timer",
  "sleepOff": "Off",
  "sleepMinutes": "{n} minutes",
@@ -787,12 +777,6 @@
   }
  },
  "academyAgain": "Another round",
- "qalLetters": "The five echo letters",
- "qalLettersBody": "Qaf, Ta (the heavy one), Ba, Jim and Dal. Remember them as “qutbu jad”.",
- "qalLevels": "Three strengths",
- "qalLevelsBody": "Minor: inside a word or phrase, a light echo. Middle: when you stop on the letter with no shaddah, a clear echo. Major: when you stop on a letter that has a shaddah, the strongest echo.",
- "qalHow": "How to do it",
- "qalHowBody": "Close the letter fully, then release it with a small bounce of sound. Do not add a vowel; the echo is a spring, not an “a” or “e”.",
  "qalQuiz": "Does this letter echo?",
  "qalYes": "Yes, it echoes",
  "qalNo": "No, it has a vowel",
@@ -851,16 +835,14 @@
  },
  "aboutIntro": "Bayan helps you memorize the Quran through meaning, listening and gentle repetition.",
  "aboutMethod": "The method",
- "aboutStep1": "Understand: read the meaning and meet each word with its root.",
+ "aboutStep1": "Understand: listen, read the published meaning and meet each word.",
  "aboutStep2": "Order: rebuild the ayah word by word.",
  "aboutStep3": "Remember: recite as more and more of it disappears.",
  "aboutStep4": "Listen: repeat after a reciter at your own speed.",
- "aboutStep5": "Live it: choose a prayer to recite it in and one small act.",
+ "aboutStep5": "Live it: choose a prayer to recite it in, and write a note if you like.",
  "aboutReview": "An ayah returns after 2, 7, 14 and 30 days, then at longer gaps. You recite and judge yourself; the app never scores your voice.",
- "aboutAiTitle": "About the commentary",
- "aboutAi": "Commentary is written with AI from published tafsirs, which each card names. It has not been reviewed by scholars. Take questions of belief and practice to a qualified teacher.",
  "aboutPrivacy": "Privacy",
- "aboutPrivacyBody": "No account, no ads, no tracking. Your progress and your location stay on this phone. The app goes online only to play or download recitation, to check for new commentary, and to send a report you write.",
+ "aboutPrivacyBody": "No account, no ads, no tracking. Your progress and your location stay on this phone. The app goes online only to play or download recitation, to download a tafsir you choose, to check for updated texts, and to send a report you write.",
  "aboutSources": "Sources and thanks",
  "aboutLicences": "Open source licences",
  "aboutTeacher": "Ask a qualified teacher to hear your recitation.",
@@ -1110,7 +1092,7 @@
   }
  },
  "adDoneAll": "Done for now",
- "adDoneAllBody": "May Allah accept it from you.",
+ "adDoneAllBody": "You have gone through all of them.",
  "adAgain": "Go through again",
  "adSaveFav": "Add to favourites",
  "adDropFav": "Remove from favourites",
@@ -1314,8 +1296,8 @@
    }
   }
  },
- "ntMorningBody": "Begin the day with remembrance",
- "ntEveningBody": "Close the day with remembrance",
+ "ntMorningBody": "Your morning adhkar are here when you want them",
+ "ntEveningBody": "Your evening adhkar are here when you want them",
  "ntKhatma": "Your khatma portion",
  "ntKhatmaBody": "Today's pages are waiting in the reader",
  "ntKahf": "Al-Kahf on Friday",
@@ -1390,7 +1372,7 @@
  "srcDuas": "Duaa and adhkar",
  "srcHadith": "Hadith texts and numbers",
  "srcMagnet": "Magnetic north for the qibla",
- "contentLabel": "commentary {v}",
+ "contentLabel": "Texts {v}",
  "@contentLabel": {
   "placeholders": {
    "v": {
@@ -1398,22 +1380,19 @@
    }
   }
  },
- "srcTafsir": "Tafsir passages behind the commentary: al-Tabari, al-Baghawi, Ibn Kathir, al-Sa'di, al-Muyassar, al-Mukhtasar",
+ "srcTafsir": "Tafsirs",
  "reportAboutAyah": "An ayah",
  "reportAboutApp": "The app",
  "reportChooseAyah": "Choose the ayah",
  "reportChange": "Change",
  "reportWhat": "What looks wrong?",
- "reportFText": "Quran text",
+ "reportFText": "Quran text display",
  "reportFTajweed": "Tajweed colour",
  "reportFTranslation": "Translation",
  "reportFWords": "Word meaning",
- "reportFCommentary": "Commentary",
  "reportFAudio": "Audio",
  "reportFOther": "Something else",
  "reportPickWord": "Which word? (optional)",
- "reportPickPart": "Which part? (optional)",
- "reportNoCard": "This ayah has no commentary yet.",
  "reportDescribe": "What did you notice?",
  "reportDescribeHint": "Write in Arabic or English.",
  "reportAppHint": "What happened, and what did you expect?",
@@ -1430,7 +1409,7 @@
  "reportClosedBody": "Your report is saved on this phone. This version of the app is not connected to our report inbox yet; it will be sent once it is.",
  "reportNumber": "Reference",
  "reportCopied": "Reference copied",
- "reportPrivacy": "We receive only what is on this page, with the app version and the commentary version.",
+ "reportPrivacy": "We receive only what is on this page, with the app version and the version of the text.",
  "reportAyahOf": "Ayah (1-{n})",
  "@reportAyahOf": {
   "placeholders": {
@@ -1439,8 +1418,6 @@
    }
   }
  },
- "reportPAction": "Something to do",
- "reportPPrayer": "In prayer",
  "emptyPlace": "Empty place {n}",
  "@emptyPlace": {
   "placeholders": {
@@ -1448,5 +1425,17 @@
     "type": "int"
    }
   }
- }
+ },
+ "reflectAsk": "What does this ayah ask of me today?",
+ "reflectNotice": "What did I notice while reciting it?",
+ "reflectOwnWords": "What do I want to remember about it?",
+ "reflectCarry": "Where in my day can I return to it?",
+ "reflectOther": "Another question",
+ "aboutTextsTitle": "Where the explanations come from",
+ "aboutTexts": "Bayan does not write its own explanations of the Quran. Every explanation is copied unchanged from a named published work. Where a work has nothing for an ayah, nothing is shown. Take questions of belief and practice to a qualified teacher.",
+ "reportFMeaning": "Meaning or tafsir",
+ "reportFBenefits": "Page benefits",
+ "reportFSurah": "About the surah",
+ "reportFSimilar": "Similar ayahs",
+ "reportFExercise": "An exercise"
 }

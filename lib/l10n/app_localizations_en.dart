@@ -408,47 +408,10 @@ class AppLocalizationsEn extends AppLocalizations {
   String get noRoot => 'No root recorded';
 
   @override
-  String get themeLabel => 'What this ayah says';
-
-  @override
-  String get languageNote => 'In the language';
-
-  @override
-  String get similarNote => 'Alike elsewhere';
-
-  @override
-  String get reflectionLabel => 'A thought to carry';
-
-  @override
-  String get suggestionTag => 'Suggestion';
-
-  @override
-  String get foundMistake => 'Found a mistake?';
-
-  @override
   String get reportIt => 'Report it';
 
   @override
   String get sourcesLabel => 'Sources';
-
-  @override
-  String get noCardNote =>
-      'Commentary for this ayah is coming soon. The lesson is complete without it.';
-
-  @override
-  String get commentarySoon => 'Commentary for this ayah is coming soon.';
-
-  @override
-  String get genericQ1 => 'Which word stays with you, and why?';
-
-  @override
-  String get genericQ2 => 'How would you put this ayah in your own words?';
-
-  @override
-  String get genericQ3 => 'What does this ayah ask you to notice today?';
-
-  @override
-  String get genericQ4 => 'When in your day could you remember this ayah?';
 
   @override
   String get toOrder => 'Put it in order';
@@ -614,19 +577,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get prayerAnchorHelp => 'Choose the prayer you will recite it in.';
 
   @override
-  String get actionsTitle => 'One small act';
-
-  @override
-  String get actionDefault1 => 'Recite this ayah to someone at home';
-
-  @override
-  String get actionDefault2 => 'Say it slowly once before sleep';
-
-  @override
-  String get actionDefault3 => 'Think about one word from it on the way out';
-
-  @override
-  String get journalTitle => 'A note for yourself';
+  String get journalTitle => 'A note for yourself (optional)';
 
   @override
   String get journalHint => 'What do you want to remember?';
@@ -686,12 +637,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get backToPath => 'Back to the path';
-
-  @override
-  String get ruleHowTo => 'How to say it';
-
-  @override
-  String get ruleMistake => 'Common slip';
 
   @override
   String get ruleLength => 'Length';
@@ -953,7 +898,7 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get khatmaFinished => 'Khatma complete. May it be accepted.';
+  String get khatmaFinished => 'Khatma complete.';
 
   @override
   String get khatmaStop => 'End this plan';
@@ -1031,9 +976,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get reportIssue => 'Report an issue';
-
-  @override
-  String get commentary => 'Commentary';
 
   @override
   String get sleepTimer => 'Sleep timer';
@@ -1253,27 +1195,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get academyAgain => 'Another round';
 
   @override
-  String get qalLetters => 'The five echo letters';
-
-  @override
-  String get qalLettersBody =>
-      'Qaf, Ta (the heavy one), Ba, Jim and Dal. Remember them as “qutbu jad”.';
-
-  @override
-  String get qalLevels => 'Three strengths';
-
-  @override
-  String get qalLevelsBody =>
-      'Minor: inside a word or phrase, a light echo. Middle: when you stop on the letter with no shaddah, a clear echo. Major: when you stop on a letter that has a shaddah, the strongest echo.';
-
-  @override
-  String get qalHow => 'How to do it';
-
-  @override
-  String get qalHowBody =>
-      'Close the letter fully, then release it with a small bounce of sound. Do not add a vowel; the echo is a spring, not an “a” or “e”.';
-
-  @override
   String get qalQuiz => 'Does this letter echo?';
 
   @override
@@ -1417,7 +1338,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get aboutStep1 =>
-      'Understand: read the meaning and meet each word with its root.';
+      'Understand: listen, read the published meaning and meet each word.';
 
   @override
   String get aboutStep2 => 'Order: rebuild the ayah word by word.';
@@ -1431,25 +1352,18 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get aboutStep5 =>
-      'Live it: choose a prayer to recite it in and one small act.';
+      'Live it: choose a prayer to recite it in, and write a note if you like.';
 
   @override
   String get aboutReview =>
       'An ayah returns after 2, 7, 14 and 30 days, then at longer gaps. You recite and judge yourself; the app never scores your voice.';
 
   @override
-  String get aboutAiTitle => 'About the commentary';
-
-  @override
-  String get aboutAi =>
-      'Commentary is written with AI from published tafsirs, which each card names. It has not been reviewed by scholars. Take questions of belief and practice to a qualified teacher.';
-
-  @override
   String get aboutPrivacy => 'Privacy';
 
   @override
   String get aboutPrivacyBody =>
-      'No account, no ads, no tracking. Your progress and your location stay on this phone. The app goes online only to play or download recitation, to check for new commentary, and to send a report you write.';
+      'No account, no ads, no tracking. Your progress and your location stay on this phone. The app goes online only to play or download recitation, to download a tafsir you choose, to check for updated texts, and to send a report you write.';
 
   @override
   String get aboutSources => 'Sources and thanks';
@@ -1884,7 +1798,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get adDoneAll => 'Done for now';
 
   @override
-  String get adDoneAllBody => 'May Allah accept it from you.';
+  String get adDoneAllBody => 'You have gone through all of them.';
 
   @override
   String get adAgain => 'Go through again';
@@ -2184,10 +2098,10 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get ntMorningBody => 'Begin the day with remembrance';
+  String get ntMorningBody => 'Your morning adhkar are here when you want them';
 
   @override
-  String get ntEveningBody => 'Close the day with remembrance';
+  String get ntEveningBody => 'Your evening adhkar are here when you want them';
 
   @override
   String get ntKhatma => 'Your khatma portion';
@@ -2335,12 +2249,11 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String contentLabel(String v) {
-    return 'commentary $v';
+    return 'Texts $v';
   }
 
   @override
-  String get srcTafsir =>
-      'Tafsir passages behind the commentary: al-Tabari, al-Baghawi, Ibn Kathir, al-Sa\'di, al-Muyassar, al-Mukhtasar';
+  String get srcTafsir => 'Tafsirs';
 
   @override
   String get reportAboutAyah => 'An ayah';
@@ -2358,7 +2271,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get reportWhat => 'What looks wrong?';
 
   @override
-  String get reportFText => 'Quran text';
+  String get reportFText => 'Quran text display';
 
   @override
   String get reportFTajweed => 'Tajweed colour';
@@ -2370,9 +2283,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get reportFWords => 'Word meaning';
 
   @override
-  String get reportFCommentary => 'Commentary';
-
-  @override
   String get reportFAudio => 'Audio';
 
   @override
@@ -2380,12 +2290,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get reportPickWord => 'Which word? (optional)';
-
-  @override
-  String get reportPickPart => 'Which part? (optional)';
-
-  @override
-  String get reportNoCard => 'This ayah has no commentary yet.';
 
   @override
   String get reportDescribe => 'What did you notice?';
@@ -2440,7 +2344,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get reportPrivacy =>
-      'We receive only what is on this page, with the app version and the commentary version.';
+      'We receive only what is on this page, with the app version and the version of the text.';
 
   @override
   String reportAyahOf(int n) {
@@ -2448,13 +2352,44 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get reportPAction => 'Something to do';
-
-  @override
-  String get reportPPrayer => 'In prayer';
-
-  @override
   String emptyPlace(int n) {
     return 'Empty place $n';
   }
+
+  @override
+  String get reflectAsk => 'What does this ayah ask of me today?';
+
+  @override
+  String get reflectNotice => 'What did I notice while reciting it?';
+
+  @override
+  String get reflectOwnWords => 'What do I want to remember about it?';
+
+  @override
+  String get reflectCarry => 'Where in my day can I return to it?';
+
+  @override
+  String get reflectOther => 'Another question';
+
+  @override
+  String get aboutTextsTitle => 'Where the explanations come from';
+
+  @override
+  String get aboutTexts =>
+      'Bayan does not write its own explanations of the Quran. Every explanation is copied unchanged from a named published work. Where a work has nothing for an ayah, nothing is shown. Take questions of belief and practice to a qualified teacher.';
+
+  @override
+  String get reportFMeaning => 'Meaning or tafsir';
+
+  @override
+  String get reportFBenefits => 'Page benefits';
+
+  @override
+  String get reportFSurah => 'About the surah';
+
+  @override
+  String get reportFSimilar => 'Similar ayahs';
+
+  @override
+  String get reportFExercise => 'An exercise';
 }

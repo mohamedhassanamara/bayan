@@ -21,11 +21,6 @@ function radios(box, name, list, onPick) {
   }));
 }
 
-function fill(node, text) { // ⟦…⟧ marks Quran words taken from the text by index
-  text.split(/[⟦⟧]/).forEach((t, i) => node.append(i % 2 ? el('span', { className: 'q', lang: 'ar', textContent: t }) : t));
-  return node;
-}
-
 function surahs() {
   const raw = $('#find').value.trim(), m = raw.match(/^(\d+)\s*[:\s]\s*(\d+)$/), q = strip(raw);
   if (m && index[m[1] - 1]?.[3] >= +m[2] && +m[2] > 0) return choose(+m[1], +m[2]);
@@ -62,7 +57,6 @@ const name = (n) => (ar ? index[n - 1][1] : index[n - 1][2]);
 async function choose(s, a, field, part) {
   if (st.surah !== s || !st.data) st.data = await json(`./data/${String(s).padStart(3, '0')}.json`);
   st.surah = s; st.ayah = a;
-  const card = st.data.c[a];
   const box = $('#chosen');
   const change = el('button', { type: 'button', className: 'link', textContent: T.change, onclick: reopen });
   box.replaceChildren(
@@ -70,18 +64,11 @@ async function choose(s, a, field, part) {
     el('p', { className: 'verse', lang: 'ar', textContent: st.data.v[a - 1] }),
     el('p', { className: 'tr', lang: 'en', dir: 'ltr', textContent: st.data.t[a - 1] }),
   );
-  if (card) {
-    const d = el('details', {}, el('summary', { textContent: T.showCard }));
-    for (const k of Object.keys(T.parts)) if (card[k] && k !== 'vocab') d.append(fillItem(T.parts[k], card[k][ar ? 'ar' : 'en']));
-    if (card.vocab) for (const v of card.vocab) d.append(fillItem(T.parts.vocab, v[ar ? 'ar' : 'en']));
-    box.append(d);
-  } else box.append(el('p', { className: 'fine', textContent: T.noCard }));
   $('#picker').hidden = true; box.hidden = false; $('#what').hidden = false;
   radios($('#fields'), 'field', FIELDS.map((f) => [f, T.fields[f], f === field]), showParts);
   if (field) showParts(field, part);
   sync();
 }
-const fillItem = (h, t) => el('div', { className: 'c-item' }, el('b', { textContent: h }), fill(el('p'), t));
 
 function reopen() {
   st.surah = st.ayah = st.data = null;
@@ -92,11 +79,10 @@ function reopen() {
 }
 
 function showParts(field, part) {
-  const box = $('#parts'), card = st.data.c[st.ayah];
+  const box = $('#parts');
   let list = [];
   const words = ['text', 'tajweed', 'words'].includes(field);
   if (words) list = st.data.w[st.ayah - 1].map((w, i) => [`word:${i}`, w]);
-  else if (field === 'commentary' && card) list = Object.keys(T.parts).filter((k) => card[k]).map((k) => [k, T.parts[k]]);
   $('#part-title').textContent = words ? T.pickWord : T.pickPart;
   box.classList.toggle('words', words);
   radios(box, 'part', list.map(([v, l]) => [v, l, v === part]));
@@ -158,7 +144,7 @@ $('#find').addEventListener('input', () => (st.data ? ayahs() : surahs()));
 $('#find').addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); $('#list button')?.click(); } });
 $('#back').onclick = reopen;
 surahs();
-// Opened from the app: /report?s=114&a=4&field=commentary&part=theme&app=1.0.0&content=3
+// Opened from the app: /report?s=114&a=4&field=words&part=word:2&app=1.0.0&content=3
 const s = +from.get('s'), a = +from.get('a');
 if (from.get('app')) st.app = from.get('app').slice(0, 40);
 if (/^\d{1,5}$/.test(from.get('content') ?? '')) st.content = +from.get('content');

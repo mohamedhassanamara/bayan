@@ -2,13 +2,11 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
-import '../../data/commentary.dart';
 import '../../data/quran.dart';
 import '../../data/settings.dart';
 import '../../design/tokens.dart';
 import '../../design/verse.dart';
 import '../../design/widgets.dart';
-import '../../domain/commentary.dart';
 import '../../domain/quran/text.dart';
 import '../../domain/srs.dart';
 import '../../domain/tajweed/tajweed.dart';
@@ -24,8 +22,7 @@ Future<void> showWordSheet(BuildContext context, AyahRef r, int word) => showBay
       final text = ref.watch(quranProvider).text(r);
       final info = ref.watch(wordInfoProvider(r.surah)).value?[r.ayah - 1];
       final w = info != null && word < info.length ? info[word] : null;
-      final note = ref.watch(cardProvider((surah: r.surah, ayah: r.ayah))).value?.vocab.where((v) => v.word == word).firstOrNull;
-      final meaning = note?.meaning.of(ar) ?? (ar ? null : w?.gloss);
+      final meaning = ar ? null : w?.gloss;
       final timed = ref.watch(timingsProvider((reciter: ref.pref(Prefs.reciter), surah: r.surah))).value?.containsKey(r.ayah) ?? false;
       Widget line(String a, String? b, {bool verse = false}) => b == null || b.isEmpty
           ? const SizedBox()
@@ -38,7 +35,7 @@ Future<void> showWordSheet(BuildContext context, AyahRef r, int word) => showBay
         children: [
           Center(child: Text(coreWords(text)[word], textDirection: TextDirection.rtl, style: verseStyle(context, 44))),
           line(l.meaningLabel, meaning),
-          line(l.root, (note?.root ?? w?.root)?.split('').join(' ') ?? l.noRoot),
+          line(l.root, w?.root?.split('').join(' ') ?? l.noRoot),
           line(l.lemma, w?.lemma, verse: true),
           const SizedBox(height: 14),
           if (timed) BayanButton(l.navLearnHear, kind: ButtonKind.soft, icon: Icons.volume_up_rounded, onTap: () => ref.read(recitationProvider.notifier).playAyah(r, fromWord: word, speed: ref.readPref(Prefs.speed))),
@@ -49,7 +46,7 @@ Future<void> showWordSheet(BuildContext context, AyahRef r, int word) => showBay
 );
 
 /// The words of an ayah with their meaning. The full word list exists only in
-/// English, so in Arabic this shows the words the commentary explains, or nothing.
+/// English, so in Arabic this shows nothing.
 class WordByWord extends ConsumerWidget {
   const WordByWord({super.key, required this.r});
   final AyahRef r;
@@ -58,9 +55,7 @@ class WordByWord extends ConsumerWidget {
     final ar = context.isArabic;
     final words = coreWords(ref.watch(quranProvider).text(r));
     final info = ref.watch(wordInfoProvider(r.surah)).value?[r.ayah - 1];
-    final notes = {for (final v in ref.watch(cardProvider((surah: r.surah, ayah: r.ayah))).value?.vocab ?? const <VocabNote>[]) v.word: v.meaning.of(ar)};
-    final shown = [for (var i = 0; i < words.length; i++) if (!ar || notes.containsKey(i)) i];
-    if (shown.isEmpty) return const SizedBox(height: 8);
+    if (ar) return const SizedBox(height: 8);
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
@@ -70,7 +65,7 @@ class WordByWord extends ConsumerWidget {
           child: Wrap(
             spacing: 6, runSpacing: 12,
             children: [
-              for (final i in shown)
+              for (var i = 0; i < words.length; i++)
                 Pressable(
                   onTap: () => showWordSheet(context, r, i),
                   onLongPress: () => ref.read(recitationProvider.notifier).playAyah(r, fromWord: i),
@@ -81,7 +76,7 @@ class WordByWord extends ConsumerWidget {
                       children: [
                         Text(words[i], style: verseStyle(context, 25)),
                         const SizedBox(height: 4),
-                        Text(notes[i] ?? info?[i].gloss ?? '', textDirection: ar ? TextDirection.rtl : TextDirection.ltr, textAlign: TextAlign.center, maxLines: 3, overflow: TextOverflow.ellipsis, style: context.t.bodySmall),
+                        Text(info?[i].gloss ?? '', textDirection: TextDirection.ltr, textAlign: TextAlign.center, maxLines: 3, overflow: TextOverflow.ellipsis, style: context.t.bodySmall),
                       ],
                     ),
                   ),
@@ -94,18 +89,13 @@ class WordByWord extends ConsumerWidget {
   }
 }
 
-/// The English translation. In Arabic it gives way to commentary that explains the ayah.
+/// The English translation.
 class TranslationLine extends ConsumerWidget {
-  const TranslationLine({super.key, required this.r, this.style, this.alone = false});
+  const TranslationLine({super.key, required this.r, this.style});
   final AyahRef r;
-
-  /// No commentary below it: in Arabic the meaning takes the translation's place.
-  final bool alone;
   final TextStyle? style;
   @override
   Widget build(BuildContext context, WidgetRef ref) {
-    final theme = context.isArabic ? ref.watch(cardProvider((surah: r.surah, ayah: r.ayah))).value?.theme : null;
-    if (theme != null) return alone ? Text(theme.of(true), style: style ?? context.t.bodyLarge) : const SizedBox();
     return Text(ref.watch(translationProvider).value?[r.surah - 1][r.ayah - 1] ?? '', textDirection: TextDirection.ltr, style: style ?? context.t.bodyLarge);
   }
 }
@@ -161,8 +151,6 @@ class _RuleSheetState extends ConsumerState<_RuleSheet> {
         const SizedBox(height: 6),
         VerseText(part, size: 42, spans: [shown], underline: true),
         block(l.ruleLength, rule.counts(ar)),
-        block(l.ruleHowTo, rule.mechanism(ar)),
-        block(l.ruleMistake, rule.mistake(ar)),
         const SizedBox(height: 16),
         if (widget.spans.length > 1)
           Row(

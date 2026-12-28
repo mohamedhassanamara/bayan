@@ -1,6 +1,6 @@
 # Progress
 
-**Next action:** surahs 2, 3 and 4 are done. The user goes upwards, one surah at a time: wait until they name the next one (5). `tool/content.dart next` still counts down from 24, so choose the units yourself (`5/rub_01` ...); process in `tool/review/README.md`.
+**Next action:** step 2 of "Published sources": `tool/import_sources.dart`.
 
 ## Phase 0: migrate
 - [x] 0.1 Audit of the web project
@@ -35,8 +35,7 @@
 - [x] `_legacy_web/` deleted on 23 Dec 2026 with the owner's yes. Its git history stays in this repo under `legacy/*` branches
 
 ## Phase 5: content engine
-- [x] 5.1 Tool, checks, ledger  - [x] 5.2 Pilot (1, 112, 113, 114, 67:1-5)  - [x] 5.3 Surahs 111 to 78  - [x] 5.4 Content packs
-- [x] Whole-surah reading of 1, 67:1-5 and 78 to 114; `docs/content/N.md` for each
+Replaced by "Published sources" below. The old version is on the branch `legacy-ai-content`.
 
 ## Phase 6: full test pass
 - [x] Unit, widget and screenshot tests; names, tap sizes and contrast checked on every screen (light, dark, both languages)
@@ -49,29 +48,13 @@
 - [x] Site in both languages with real captures, report form, rules tested in the emulator, `tool/reports.dart`
 - [x] `docs/RELEASE.md` with the deploy commands. Nothing is deployed
 
-## Phase 8: remaining content (77 back to 2)
-Per unit (`dart run tool/content.dart next`): write from passages, `check` clean, `packet`, a fresh reviewer writes `tool/cache/review/<unit>.json`, `record`, fix at most twice or `drop`, whole-surah reading, `finish`, commit. New long surahs need their folder under `assets:` in `pubspec.yaml`. Then `dart run tool/build_pack.dart --bump` and rebuild the site.
-- [x] 67 to 77 (416 ayahs), reviewed, read whole, shipped in content pack 3
-- Process, briefs and helpers: `tool/review/README.md`. Drafts of a batch in progress stay uncommitted in `tool/content/` until the surah ships
-- [x] 50 to 66 (611 ayahs), reviewed, read whole, shipped in content pack 4
-- [x] 39 to 49 (572 ayahs), reviewed, read whole, shipped in content pack 5
-- [x] 38 (88 ayahs), drafted by another model, reviewed again and corrected. Shipped in content pack 6
-- [x] 37 (182 ayahs), reviewed, read whole, shipped in content pack 6
-- [x] 36 (83 ayahs), reviewed, read whole, shipped in content pack 7
-- [x] 35 (45 ayahs), reviewed, read whole, shipped in content pack 8
-- [x] 34 (54 ayahs), reviewed, read whole, shipped in content pack 9
-- [x] 33 (73 ayahs), reviewed, read whole, shipped in content pack 10
-- [x] 32, 31, 30 (124 ayahs), reviewed, read whole, shipped in content pack 11
-- [x] 29, 28 (157 ayahs), reviewed, read whole, shipped in content pack 12
-- [x] 27, 26 (318 of 320 ayahs), reviewed, read whole, shipped in content pack 13. 27:42 and 26:198 show the general lesson: their theme was turned down three times and dropped
-- [x] 25 (77 ayahs), drafts from another model, reviewed again in full (84 of 479 fields corrected), shipped in content pack 14
-- [x] 2 (all 286 ayahs), content packs 15 and 16. 107 of 1434 fields corrected after the first review, then rechecked; read whole once. 2:184 and 2:196 failed three times and were rewritten from scratch, shorter, at the user's request; both passed
-- [x] 3 (all 200 ayahs), content pack 17. 57 of 1055 fields corrected after the first review; read whole once (57 edits), then rechecked twice until all passed
-- [x] 4 (176 of 176 ayahs), content packs 18 and 19. 53 of 975 fields corrected after the first review; read whole once (36 edits), then rechecked. 4:19 came in with pack 19: its main text passed after six turn-downs
-- [ ] 5 to 24 (2186 ayahs), one surah at a time when the user asks
-
-## Reading with commentary
-- [x] Reader opens ayah by ayah with commentary, suggestions and word meanings; pages and scroll stay in the reading options
-- [x] Ayahs read count for the streak; a page finished ayah by ayah counts for the goal and the khatma
-- [x] "Coming soon" where there is no commentary; AI wording only in About, reporting stays on every card
-- [x] Tajweed colours on in the reader; a coloured letter opens its rule: see `dart run tool/content.dart status`
+## Published sources (replaces phases 5 and 8)
+- [x] 0 State saved: commit 8c50dc9, branch `legacy-ai-content`
+- [x] 1 AI cards, pipeline, labels and unsourced explanations removed; empty pack 20 for older app versions; `docs/ai-text-audit.md`
+- [ ] 2 Import the published data
+- [ ] 3 Ayah sheet, surah introduction, Understand switch, similar ayahs
+- [ ] 4 Lesson and reviews without written commentary
+- [ ] 5 Design pass with screenshots
+- [ ] 6 Reports and landing page
+- [ ] 7 Credits
+- [ ] 8 Tests and final checks

@@ -12,15 +12,15 @@ void main() {
   setUp(() => root = Directory.systemTemp.createTempSync('packs'));
   tearDown(() => root.deleteSync(recursive: true));
 
-  List<int> pack(int v, {String path = '114.json', Object schema = 1}) => gzip.encode(utf8.encode(jsonEncode({
-    'files': {
-      path: {'schema_version': schema, 'surah': 114, 'unit': '114', 'ayahs': {'1': {'theme': {'en': 'v$v', 'ar': 'v$v'}, 'sources': <dynamic>[]}}},
-    },
-  })));
-  ContentPacks packs(int v, List<int> body, {String? sum, int bundled = 1, int status = 200, List<int>? served}) => ContentPacks(
+  Map<String, dynamic> files(int v, {String path = 'mukhtasar-ar/114.json', Map<String, dynamic>? file, int schema = 2}) => {
+    'sources.json': {'schema_version': schema, 'version': v, 'sources': [{'id': 'mukhtasar-ar'}]},
+    path: file ?? {'source': 'mukhtasar-ar', 'texts': ['v$v']},
+  };
+  List<int> pack(int v, {int schema = 2, Map<String, dynamic>? of}) => gzip.encode(utf8.encode(jsonEncode({'schema_version': schema, 'version': v, 'files': of ?? files(v)})));
+  ContentPacks packs(int v, List<int> body, {String? sum, int bundled = 1, int status = 200, List<int>? served, int schema = 2}) => ContentPacks(
     root: root, bundled: bundled, base: 'https://x.test/content',
-    client: MockClient((r) async => r.url.path.endsWith('manifest.json')
-        ? http.Response(jsonEncode({'schema_version': 1, 'version': v, 'file': 'pack-$v.json.gz', 'sha256': sum ?? '${sha256.convert(body)}'}), status)
+    client: MockClient((r) async => r.url.path.endsWith('texts.json')
+        ? http.Response(jsonEncode({'schema_version': schema, 'version': v, 'file': 'texts-$v.json.gz', 'sha256': sum ?? '${sha256.convert(body)}'}), status)
         : http.Response.bytes(served ?? body, 200)),
   );
 
@@ -28,7 +28,7 @@ void main() {
     final a = packs(2, pack(2));
     expect(a.current(), (1, ''));
     final dir = await a.refresh();
-    expect(File('$dir/114.json').readAsStringSync(), contains('v2'));
+    expect(File('$dir/mukhtasar-ar/114.json').readAsStringSync(), contains('v2'));
     expect(a.current(), (2, dir));
     final b = packs(3, pack(3));
     await b.refresh();
@@ -43,8 +43,7 @@ void main() {
     for (final p in [
       packs(3, pack(3), sum: 'nope'),
       packs(3, pack(3), served: pack(3).sublist(0, 40)),
-      packs(3, pack(3, path: '../../evil.json')),
-      packs(3, pack(3, schema: 2)),
+      packs(3, pack(3, of: files(3, path: '../../evil.json'))),
       packs(3, pack(3), status: 500),
       packs(3, utf8.encode('not gzip')),
     ]) {
@@ -54,7 +53,41 @@ void main() {
     }
   });
 
-  test('content bundled with a newer app wins over an old download', () async {
+  test('the old commentary schema is refused at every level', () async {
+    final card = {'schema_version': 1, 'surah': 114, 'unit': '114', 'ayahs': {'1': {'theme': {'en': 'x', 'ar': 'x'}}}};
+    for (final p in [
+      packs(3, pack(3), schema: 1),
+      packs(3, pack(3, schema: 1)),
+      packs(3, pack(3, of: files(3, schema: 1))),
+      packs(3, pack(3, of: files(3, file: card))),
+      packs(3, pack(3, of: files(3, file: {...card, 'source': 'mukhtasar-ar'}))),
+      packs(3, pack(3, of: files(3, file: {'source': 'nobody', 'texts': ['x']}))),
+      packs(3, pack(3, of: {'114.json': card})),
+    ]) {
+      expect(await p.refresh(), isNull);
+      expect(p.current(), (1, ''));
+    }
+  });
+
+  test('cards an older version downloaded are deleted, nothing else is', () {
+    File('${root.path}/content/v19/114.json').createSync(recursive: true);
+    File('${root.path}/content/current').writeAsStringSync('19');
+    File('${root.path}/other/x').createSync(recursive: true);
+    deleteOldCards(root);
+    deleteOldCards(root);
+    expect(root.listSync().map((e) => e.path.split('/').last), ['other']);
+  });
+
+  test('the pack for older app versions is newer than their last one and has no card in it', () {
+    final m = jsonDecode(File('landing/public/content/manifest.json').readAsStringSync()) as Map<String, dynamic>;
+    final bytes = File('landing/public/content/${m['file']}').readAsBytesSync();
+    expect((m['schema_version'], m['version'], m['sha256']), (1, 20, '${sha256.convert(bytes)}'));
+    final f = (jsonDecode(utf8.decode(gzip.decode(bytes))) as Map<String, dynamic>)['files'] as Map<String, dynamic>;
+    expect(f, hasLength(193));
+    expect(f.values.every((x) => ((x as Map)['ayahs'] as Map).isEmpty), isTrue);
+  });
+
+  test('texts bundled with a newer app win over an old download', () async {
     await packs(2, pack(2)).refresh();
     expect(packs(2, pack(2), bundled: 5).current(), (5, ''));
   });

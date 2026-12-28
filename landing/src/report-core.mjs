@@ -1,5 +1,5 @@
 // The report format, shared by the page, its tests and (in Dart) the app.
-export const FIELDS = ['text', 'tajweed', 'translation', 'words', 'commentary', 'audio', 'other'];
+export const FIELDS = ['text', 'tajweed', 'translation', 'meaning', 'words', 'benefits', 'surah', 'audio', 'similar', 'exercise'];
 export const LIMITS = { textMin: 5, text: 2000, fix: 1000, source: 500, contact: 200 };
 
 export async function reportId({ surah = '', ayah = '', field = '', part = '', text }) {
@@ -27,7 +27,7 @@ export async function commitBody(project, r) {
   const fields = { ref: s(r.ref), kind: s(r.field ? 'content' : 'app'), lang: s(r.lang), content: i(r.content), via: s('web'), text: s(r.text.trim()) };
   if (r.app) fields.app = s(r.app);
   if (r.field) Object.assign(fields, { surah: i(r.surah), ayah: i(r.ayah), field: s(r.field) });
-  if (r.field && r.part) fields.part = s(r.part);
+  for (const k of ['part', 'work', 'sum']) if (r.field && r[k]) fields[k] = s(r[k]);
   for (const k of ['fix', 'source', 'contact']) if (r[k]?.trim()) fields[k] = s(r[k].trim());
   return {
     writes: [{

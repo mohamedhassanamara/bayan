@@ -58,7 +58,7 @@ abstract final class AudioRules {
 }
 
 abstract final class UnitRules {
-  /// Surahs from this number up have one unit and one commentary file.
+  /// Surahs from this number up have one unit.
   static const cutoffSurah = 78;
   static const minFragment = 8;
 
@@ -77,11 +77,16 @@ abstract final class ReminderRules {
   static const dailyMax = 4;
 }
 
-/// Commentary updates and reports. The addresses are given at build time; while
-/// they are empty the app uses its bundled content and keeps reports on the phone.
+/// Updates of the published texts, and reports. The addresses are given at build
+/// time; while they are empty the app uses its bundled texts and keeps reports on
+/// the phone.
 abstract final class ContentConfig {
   static const site = String.fromEnvironment('BAYAN_SITE');
   static const packBase = site == '' ? '' : '$site/content';
+  static const manifest = 'texts.json';
+
+  /// 1 was the old commentary. Files with another number are refused.
+  static const schema = 2;
   static const timeout = Duration(seconds: 20);
   static const maxBytes = 12 * 1024 * 1024;
 }

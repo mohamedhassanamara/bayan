@@ -1,5 +1,4 @@
 import 'dart:convert';
-import 'dart:io';
 
 import 'package:bayan/data/backup.dart';
 import 'package:bayan/data/db.dart';
@@ -11,7 +10,6 @@ import 'package:bayan/design/verse.dart';
 import 'package:bayan/domain/config.dart';
 import 'package:bayan/domain/dates.dart';
 import 'package:bayan/features/reader/reader_screen.dart';
-import 'package:bayan/features/lesson/commentary_view.dart';
 import 'package:drift/native.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -88,11 +86,11 @@ void main() {
     await v3.close();
   });
 
-  Finder card() => find.byType(CommentaryView);
+  Finder card() => find.byType(AyahPage);
 
   testWidgets('reader opens on one ayah, counts it, and turns to the next', (t) async {
     final app = await pumpLook(t, Look.light, () => const ReaderScreen(start: (surah: 67, ayah: 1)));
-    expect(t.widget<CommentaryView>(card()).ayah, (surah: 67, ayah: 1));
+    expect(t.widget<AyahPage>(card()).r, (surah: 67, ayah: 1));
     expect(find.text('1 of 30'), findsOneWidget);
     expect(find.textContaining('AI'), findsNothing);
     await t.pump(const Duration(seconds: ReadRules.ayahMaxSeconds));
@@ -108,21 +106,6 @@ void main() {
     app.container.read(settingsProvider.notifier).put(Prefs.readLayout, 'pages');
     await settle(t);
     expect(t.widget<MushafPage>(find.byType(MushafPage)).page, quran.pageOf((surah: 67, ayah: 2)));
-    await t.pumpWidget(const SizedBox());
-    await t.pump(const Duration(seconds: 1));
-  });
-
-  testWidgets('an ayah without commentary says it is coming soon', (t) async {
-    // the first ayah that has no shipped card at the moment
-    final shipped = {
-      for (final f in Directory('assets/commentary').listSync(recursive: true).whereType<File>().where((f) => RegExp(r'/\d{3}/rub_\d+\.json$').hasMatch(f.path)))
-        for (final Map<String, dynamic> j in [jsonDecode(f.readAsStringSync())])
-          for (final a in (j['ayahs'] as Map).keys) (surah: j['surah'] as int, ayah: int.parse(a as String)),
-    };
-    final open = [for (var s = 1; s <= 114; s++) for (var a = 1; a <= quran.surah(s).count; a++) if (!shipped.contains((surah: s, ayah: a))) (surah: s, ayah: a)];
-    if (open.isEmpty) return;
-    await pumpLook(t, Look.light, () => ReaderScreen(start: open.first));
-    expect(find.text('Commentary for this ayah is coming soon.'), findsOneWidget);
     await t.pumpWidget(const SizedBox());
     await t.pump(const Duration(seconds: 1));
   });

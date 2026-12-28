@@ -17,7 +17,7 @@ test('Quran text on the site is the app text, and words are cut from it', () => 
     const d = JSON.parse(read(`data/${String(s.n).padStart(3, '0')}.json`));
     assert.deepEqual(d.v, s.ayahs);
     d.w.forEach((w, i) => { let at = 0; for (const x of w) { at = s.ayahs[i].indexOf(x, at); assert.ok(at >= 0, `${s.n}:${i + 1}`); at += x.length; } n++; });
-    assert.ok(!JSON.stringify(d.c).includes('{{'));
+    assert.deepEqual(Object.keys(d), ['v', 't', 'w']);
   }
   assert.equal(n, 6236);
 });

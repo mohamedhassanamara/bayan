@@ -1,5 +1,12 @@
 # Decisions
 
+## Published sources instead of AI commentary (28 Dec 2026)
+- **No AI-written religious text.** Every sentence that explains the Quran is copied unchanged from a named published source. This replaces phases 5 and 8 of the first plan.
+- **The old version is on the branch `legacy-ai-content`**, commit 8c50dc9. The brief asked for `legacy`, but git cannot create that name while older branches such as `legacy/main` exist.
+- **Two content manifests.** Installed copies only read `manifest.json` with schema 1, so pack 20 lists every old file with no card in it, which makes them drop the cards. The new app reads `texts.json` with schema 2, refuses schema 1 everywhere, and deletes the old download folder when it starts.
+- **Suggested acts from old lessons** stay in the database and in backups, because they are the user's record, but they are no longer shown. Notes written in a lesson are shown as before.
+- **Tajweed** keeps rule names, counts and colours. The explanations were ours, so they are gone (`docs/ai-text-audit.md`).
+
 - **Tanzil export without the rub sign.** The default export writes the quarter mark as a separate token before 199 verses, which would become its own "word". Pause and sajdah signs are kept; the quarter mark is drawn from metadata.
 - **Core words.** A pause sign stays attached to the word before it. Comparisons, tiles and word banks use the word without the sign; the verse itself always shows it.
 - **Pause signs are never coloured** by a tajweed span that crosses a word boundary.
@@ -15,17 +22,8 @@
 - **Reminders** are rebuilt from scratch on every change: at most 59, prayers first, 30 days ahead, the last one asks to open the app.
 - **Tasbih phrases** are cut from the cited hadith; Bukhari 843 replaced 6318, whose wording differs.
 - **First activity points** go to the first lesson or review of a day. Reading earns none and no longer uses them up.
-- **Content layout**: one JSON per surah (78-114) or per part, keyed by ayah, without manifests: the part bounds come from the bundled index. `tool/src/content_files.dart` refuses anything malformed.
 - **Phase 4 checks passed on 22 Dec 2026** (features, data rebuild without differences, secrets, no references, both builds with the folder renamed). The owner said yes on 23 Dec 2026 and the folder was deleted; its commits stay under the `legacy/*` branches.
 - **Android emulator** `bayan_test` was created for this project; `spotter_android` belongs to another one.
-
-## Commentary
-- Passages come from the Tafsir Center dataset (CC BY 4.0), not from the Quran Foundation API or the APINEX gateway: clear licence, six works, works offline.
-- The pilot was written in the main session. The other launch surahs are drafted by writer agents following `docs/CONTENT.md`, then judged by separate reviewer agents that see only the passages and the card. A verdict is stored against a hash of the exact text, so an edited sentence always needs a new review.
-- Citation ids stay in `tool/content/`; the shipped files hold only text, sources and word indexes.
-- Update packs are one gzip file with a SHA-256 in a manifest. Without a site address the app makes no request at all.
-- **No hadith without a book and number**, also inside commentary. The passages often quote one without a number, so the checker refuses the sentence and it is left out.
-- **Whole-surah reading** of the launch set led to 85 changes (35 fields dropped, 50 reworded, each reworded field reviewed again).
 
 ## Landing page and reports
 - **Plain static pages** built by one Node script from the app's bundled files, so the site shows exactly what the app shows. Pictures are captured from the real app by `tool/landing_media.sh`, with sample progress in a database that lives only in memory.
@@ -37,27 +35,10 @@
 
 ## Release builds
 - **Android signing** reads `android/key.properties` (gitignored). Without it the APK is signed with the debug key and must not be published.
-- **A card may be a theme and vocabulary only.** Some short ayahs support no honest note or suggestion. What is there has passed review, so it ships; a theme alone does not.
 
 ## Reading ayah by ayah
-- **The reader opens on one ayah with its commentary** (the owner's request). Pages and scroll stay as choices, and a layout someone already picked is kept.
+- **The reader opens on one ayah with its meaning** (the owner's request). Pages and scroll stay as choices, and a layout someone already picked is kept.
 - **An ayah counts as read** after about a third of a second per word, between 3 and 20 seconds (`ReadRules`). One ayah makes the day active for the streak. It is not a step of the daily goal by itself: a page counts there, and in the khatma, once all its ayahs have been read, also over several days.
 - **The database is at version 4**: `day_rows.ayahs`. Older databases and backups open with 0.
-- **The AI wording is in About only**, not on each card (the owner's request). Every card keeps "Found a mistake? Report it". The landing page says where it is told.
-- **"Coming soon"** stands where an ayah has no commentary, including the ones whose card was dropped in review.
 - **Tajweed colours are on by default in the reader** (the owner's request), in all three layouts, with the switch still in the reading options. Ayah by ayah, a coloured letter opens its rule as in lessons, so the bar below the ayah opens bookmark, note and share.
 
-## Surah 3
-- 3:7: the saved passages only hold the reading that Allah alone knows the true meaning of the less clear verses, so the note names the two tafsirs that say it and does not present it as the only view.
-- 3:28: the note on the exception follows al-Sa'di alone. Quoting only half of al-Mukhtasar's sentence would have been misleading.
-- 3:112 and 3:78 are told in the past tense, about the people the tafsirs name.
-
-## Surah 4
-- 4:19 was left out of pack 18 and shipped in pack 19. Six reviews turned down its main text, over how to word the exception for clear indecency: it must be clear whose indecency is meant, "held" can sound like detention, and "only if ... may he reclaim them" turned the ban on pressuring a wife into a general rule about returning gifts. The next reviewer passed the wording that forbids keeping and pressuring her, with the exception attached to that. It was the user's decision to try again after each round of three. Al-Sa'di's limit (only if done justly, S4) is not on the card: a line about it in the note was turned down, so the earlier note was kept.
-- 4:34 names all three steps, each only if the one before fails, with the limit the tafsirs set on the last (no harm) and the ban on wronging her. No suggestion on this ayah.
-- 4:11-12 and 4:176 do not list the inheritance shares, so that no reader works out a real estate from half a list.
-- 4:29 has one gentle line about reaching out to someone trusted or a doctor. It is not from a tafsir, like every suggestion.
-- 4:88-91 are told in the past tense about particular hypocrites of that time, with the exceptions for treaty and peace beside them.
-- 4:93 names which tafsir says what about eternity in Hell. 4:159 gives both views on whose death is meant.
-- 4:105 tells the theft as a report from Ibn Abbas and leaves out the reports on what the Prophet intended.
-- "Bridal gift" is the word for mahr in this surah; seven places in other surahs still say "dowry".

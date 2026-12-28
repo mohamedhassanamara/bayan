@@ -421,47 +421,10 @@ class AppLocalizationsAr extends AppLocalizations {
   String get noRoot => 'لا جذر مسجّل';
 
   @override
-  String get themeLabel => 'ما تقوله الآية';
-
-  @override
-  String get languageNote => 'في اللغة';
-
-  @override
-  String get similarNote => 'ما يشبهها';
-
-  @override
-  String get reflectionLabel => 'فكرة ترافقك';
-
-  @override
-  String get suggestionTag => 'اقتراح';
-
-  @override
-  String get foundMistake => 'وجدت خطأ؟';
-
-  @override
   String get reportIt => 'أبلغ عنه';
 
   @override
   String get sourcesLabel => 'المصادر';
-
-  @override
-  String get noCardNote =>
-      'التعليق على هذه الآية قادم قريبا. الدرس كامل من دونه.';
-
-  @override
-  String get commentarySoon => 'التعليق على هذه الآية قادم قريبا.';
-
-  @override
-  String get genericQ1 => 'أي كلمة بقيت معك، ولماذا؟';
-
-  @override
-  String get genericQ2 => 'كيف تصوغ معنى هذه الآية بكلماتك؟';
-
-  @override
-  String get genericQ3 => 'إلى ماذا تلفت هذه الآية انتباهك اليوم؟';
-
-  @override
-  String get genericQ4 => 'متى في يومك يمكنك أن تتذكر هذه الآية؟';
 
   @override
   String get toOrder => 'رتّب الكلمات';
@@ -625,19 +588,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get prayerAnchorHelp => 'اختر الصلاة التي ستقرؤها فيها.';
 
   @override
-  String get actionsTitle => 'عمل صغير';
-
-  @override
-  String get actionDefault1 => 'اتلُ هذه الآية على أحد أهل بيتك';
-
-  @override
-  String get actionDefault2 => 'اقرأها بتأنٍّ مرة قبل النوم';
-
-  @override
-  String get actionDefault3 => 'تأمّل كلمة منها وأنت خارج';
-
-  @override
-  String get journalTitle => 'ملاحظة لنفسك';
+  String get journalTitle => 'ملاحظة لنفسك (اختياري)';
 
   @override
   String get journalHint => 'ماذا تريد أن تتذكر؟';
@@ -700,12 +651,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get backToPath => 'العودة إلى المسار';
-
-  @override
-  String get ruleHowTo => 'كيفية النطق';
-
-  @override
-  String get ruleMistake => 'خطأ شائع';
 
   @override
   String get ruleLength => 'المقدار';
@@ -975,7 +920,7 @@ class AppLocalizationsAr extends AppLocalizations {
   }
 
   @override
-  String get khatmaFinished => 'تمّت الختمة. تقبّل الله منك.';
+  String get khatmaFinished => 'تمّت الختمة.';
 
   @override
   String get khatmaStop => 'أنهِ هذه الخطة';
@@ -1053,9 +998,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get reportIssue => 'الإبلاغ عن خطأ';
-
-  @override
-  String get commentary => 'التعليق';
 
   @override
   String get sleepTimer => 'مؤقت النوم';
@@ -1276,27 +1218,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get academyAgain => 'جولة أخرى';
 
   @override
-  String get qalLetters => 'حروف القلقلة الخمسة';
-
-  @override
-  String get qalLettersBody =>
-      'القاف والطاء والباء والجيم والدال، ويجمعها قولهم: «قُطْبُ جَد».';
-
-  @override
-  String get qalLevels => 'ثلاث مراتب';
-
-  @override
-  String get qalLevelsBody =>
-      'الصغرى: في وسط الكلمة أو العبارة، اهتزاز خفيف. الوسطى: عند الوقف على الحرف دون تشديد، اهتزاز واضح. الكبرى: عند الوقف على حرف مشدّد، وهي أقوى القلقلة.';
-
-  @override
-  String get qalHow => 'كيف تؤديها';
-
-  @override
-  String get qalHowBody =>
-      'أغلق الحرف تمامًا ثم أطلقه باهتزاز صغير في الصوت. لا تُضِف حركة؛ القلقلة نبضة لا فتحة ولا كسرة.';
-
-  @override
   String get qalQuiz => 'هل يهتز هذا الحرف؟';
 
   @override
@@ -1437,7 +1358,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get aboutMethod => 'الطريقة';
 
   @override
-  String get aboutStep1 => 'افهم: اقرأ المعنى وتعرّف كل كلمة وجذرها.';
+  String get aboutStep1 => 'افهم: استمع، واقرأ المعنى المنشور، وتعرّف كل كلمة.';
 
   @override
   String get aboutStep2 => 'رتّب: أعد بناء الآية كلمة كلمة.';
@@ -1449,25 +1370,18 @@ class AppLocalizationsAr extends AppLocalizations {
   String get aboutStep4 => 'استمع: ردّد بعد القارئ بسرعتك.';
 
   @override
-  String get aboutStep5 => 'عِشها: اختر صلاة تتلوها فيها وعملًا صغيرًا.';
+  String get aboutStep5 => 'عِشها: اختر صلاة تتلوها فيها، واكتب ملاحظة إن شئت.';
 
   @override
   String get aboutReview =>
       'تعود الآية بعد 2 و7 و14 و30 يومًا، ثم على فترات أطول. أنت تتلو وتحكم على نفسك، والتطبيق لا يقيّم صوتك أبدًا.';
 
   @override
-  String get aboutAiTitle => 'عن التعليق';
-
-  @override
-  String get aboutAi =>
-      'التعليقات مكتوبة بالذكاء الاصطناعي من تفاسير منشورة تذكرها كل بطاقة. لم يراجعها علماء. ارجع في مسائل العقيدة والعبادة إلى معلّم مؤهل.';
-
-  @override
   String get aboutPrivacy => 'الخصوصية';
 
   @override
   String get aboutPrivacyBody =>
-      'لا حساب ولا إعلانات ولا تتبع. يبقى تقدّمك وموقعك على هذا الهاتف. لا يتصل التطبيق بالإنترنت إلا لتشغيل التلاوة أو تنزيلها، ولفحص التعليقات الجديدة، ولإرسال بلاغ تكتبه.';
+      'لا حساب ولا إعلانات ولا تتبع. يبقى تقدّمك وموقعك على هذا الهاتف. لا يتصل التطبيق بالإنترنت إلا لتشغيل التلاوة أو تنزيلها، ولتنزيل تفسير تختاره، ولفحص تحديث النصوص، ولإرسال بلاغ تكتبه.';
 
   @override
   String get aboutSources => 'المصادر والشكر';
@@ -1900,7 +1814,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get adDoneAll => 'تم';
 
   @override
-  String get adDoneAllBody => 'تقبل الله منك.';
+  String get adDoneAllBody => 'أتممتها كلها.';
 
   @override
   String get adAgain => 'أعد من البداية';
@@ -2202,10 +2116,10 @@ class AppLocalizationsAr extends AppLocalizations {
   }
 
   @override
-  String get ntMorningBody => 'ابدأ يومك بالذكر';
+  String get ntMorningBody => 'أذكار الصباح هنا متى شئت';
 
   @override
-  String get ntEveningBody => 'اختم يومك بالذكر';
+  String get ntEveningBody => 'أذكار المساء هنا متى شئت';
 
   @override
   String get ntKhatma => 'ورد الختمة';
@@ -2355,12 +2269,11 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String contentLabel(String v) {
-    return 'التعليقات $v';
+    return 'النصوص $v';
   }
 
   @override
-  String get srcTafsir =>
-      'نصوص التفسير التي بنيت عليها التعليقات: الطبري والبغوي وابن كثير والسعدي والميسر والمختصر';
+  String get srcTafsir => 'التفاسير';
 
   @override
   String get reportAboutAyah => 'آية';
@@ -2378,7 +2291,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get reportWhat => 'ما الذي يبدو خطأ؟';
 
   @override
-  String get reportFText => 'نص القرآن';
+  String get reportFText => 'عرض نص القرآن';
 
   @override
   String get reportFTajweed => 'لون التجويد';
@@ -2390,9 +2303,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get reportFWords => 'معنى كلمة';
 
   @override
-  String get reportFCommentary => 'التعليق';
-
-  @override
   String get reportFAudio => 'الصوت';
 
   @override
@@ -2400,12 +2310,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get reportPickWord => 'أي كلمة؟ (اختياري)';
-
-  @override
-  String get reportPickPart => 'أي جزء؟ (اختياري)';
-
-  @override
-  String get reportNoCard => 'لا يوجد تعليق على هذه الآية بعد.';
 
   @override
   String get reportDescribe => 'ماذا لاحظت؟';
@@ -2460,7 +2364,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get reportPrivacy =>
-      'يصلنا ما في هذه الصفحة فقط، مع رقم إصدار التطبيق وإصدار التعليقات.';
+      'لا يصلنا إلا ما في هذه الصفحة مع إصدار التطبيق وإصدار النص.';
 
   @override
   String reportAyahOf(int n) {
@@ -2468,13 +2372,44 @@ class AppLocalizationsAr extends AppLocalizations {
   }
 
   @override
-  String get reportPAction => 'شيء تفعله';
-
-  @override
-  String get reportPPrayer => 'في الصلاة';
-
-  @override
   String emptyPlace(int n) {
     return 'موضع فارغ $n';
   }
+
+  @override
+  String get reflectAsk => 'ماذا تطلب مني هذه الآية اليوم؟';
+
+  @override
+  String get reflectNotice => 'ما الذي لفت انتباهي وأنا أقرؤها؟';
+
+  @override
+  String get reflectOwnWords => 'ماذا أريد أن أتذكر عنها؟';
+
+  @override
+  String get reflectCarry => 'متى أعود إليها في يومي؟';
+
+  @override
+  String get reflectOther => 'سؤال آخر';
+
+  @override
+  String get aboutTextsTitle => 'من أين تأتي الشروح';
+
+  @override
+  String get aboutTexts =>
+      'لا يكتب بيان شروحا من عنده للقرآن. كل شرح منقول كما هو من كتاب منشور مذكور باسمه، وما لا شرح له في المصدر لا يظهر له شيء. ارجع في مسائل العقيدة والعبادة إلى معلّم مؤهل.';
+
+  @override
+  String get reportFMeaning => 'المعنى أو التفسير';
+
+  @override
+  String get reportFBenefits => 'فوائد الصفحة';
+
+  @override
+  String get reportFSurah => 'معلومات السورة';
+
+  @override
+  String get reportFSimilar => 'الآيات المتشابهة';
+
+  @override
+  String get reportFExercise => 'تمرين';
 }

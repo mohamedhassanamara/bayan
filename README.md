@@ -5,7 +5,7 @@ A Flutter app (iOS and Android) for memorizing and understanding the Quran, one 
 - `PROGRESS.md`: where the work stands and the next action
 - `docs/DESIGN.md`, `docs/decisions.md`: how it looks and why it is built this way
 - `docs/SOURCES.md`: every data source, its terms, and what to settle before a public release
-- `docs/CONTENT.md`: how the AI-written commentary is written and checked
+- `docs/source-inspection.md`, `docs/source-differences.md`, `docs/word-alignment.md`: what the published texts contain
 - `docs/RELEASE.md`: signing, Firebase, landing page, content packs
 
 ## Run
@@ -32,4 +32,12 @@ The end-to-end test clears Bayan's data on that device.
 
 ```bash
 dart run tool/build_data.dart
+```
+
+```bash
+dart run tool/import_sources.dart
+```
+
+```bash
+dart run tool/build_similar.dart
 ```

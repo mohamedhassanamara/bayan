@@ -18,7 +18,6 @@ import '../../domain/quran/text.dart';
 import '../../domain/srs.dart';
 import '../../domain/tajweed/tajweed.dart';
 import '../../services/audio.dart';
-import '../lesson/commentary_view.dart';
 import '../lesson/word_sheets.dart';
 import 'ayah_sheet.dart';
 import 'mushaf_text.dart';
@@ -354,7 +353,7 @@ class AyahBlock extends ConsumerWidget {
   }
 }
 
-/// One ayah at a time with its commentary. Turns in the direction of the app's
+/// One ayah at a time with its meaning. Turns in the direction of the app's
 /// language, like the buttons below it.
 class _AyahLayout extends ConsumerStatefulWidget {
   const _AyahLayout({super.key, required this.start, required this.onAyah, required this.onHere});
@@ -427,7 +426,7 @@ class _AyahLayoutState extends ConsumerState<_AyahLayout> {
   }
 }
 
-/// The verse, its meaning, the commentary and the words, on one scrolling page.
+/// The verse, its meaning and its words, on one scrolling page.
 class AyahPage extends ConsumerStatefulWidget {
   const AyahPage({super.key, required this.r, required this.onTap});
   final AyahRef r;
@@ -452,8 +451,6 @@ class _AyahPageState extends ConsumerState<AyahPage> {
         r: widget.r, size: readerSizes[ref.pref(Prefs.readSize).clamp(0, 3)], onTap: widget.onTap, translation: !context.isArabic || ref.pref(Prefs.readTranslation),
         onRule: _explain, rule: _rule,
       ),
-      SectionTitle(context.l.commentary),
-      CommentaryView(ayah: widget.r, reading: true),
       WordByWord(r: widget.r),
     ],
   );

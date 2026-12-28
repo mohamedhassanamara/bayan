@@ -3,13 +3,11 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../data/clock.dart';
-import '../../data/commentary.dart';
 import '../../data/quran.dart';
 import '../../design/tokens.dart';
 import '../../design/tree.dart';
 import '../../design/verse.dart';
 import '../../design/widgets.dart';
-import '../../domain/commentary.dart';
 import '../../domain/config.dart';
 import '../../domain/orchard.dart';
 import '../../domain/quran/text.dart';
@@ -18,7 +16,6 @@ import '../../domain/srs.dart';
 import '../../services/content_pack.dart';
 import '../../services/reports.dart';
 import '../learn/learn_screen.dart';
-import '../lesson/commentary_view.dart';
 import '../more/about_screen.dart' show versionProvider;
 
 /// Tell us what is wrong, about one ayah or about the app.
@@ -96,8 +93,8 @@ class _ReportState extends ConsumerState<ReportScreen> {
   Widget _form(BuildContext context) {
     final l = context.l, c = context.c;
     final names = {
-      ReportField.text: l.reportFText, ReportField.tajweed: l.reportFTajweed, ReportField.translation: l.reportFTranslation, ReportField.words: l.reportFWords,
-      ReportField.commentary: l.reportFCommentary, ReportField.audio: l.reportFAudio, ReportField.other: l.reportFOther,
+      ReportField.text: l.reportFText, ReportField.tajweed: l.reportFTajweed, ReportField.translation: l.reportFTranslation, ReportField.meaning: l.reportFMeaning,
+      ReportField.words: l.reportFWords, ReportField.benefits: l.reportFBenefits, ReportField.surah: l.reportFSurah, ReportField.audio: l.reportFAudio, ReportField.similar: l.reportFSimilar, ReportField.exercise: l.reportFExercise,
     };
     // nested size animations of no length get stuck, so without motion there are none
     Widget grow(bool open, Widget child) => context.reduceMotion ? (open ? child : const SizedBox(width: double.infinity)) : AnimatedSize(duration: context.motion(Motion.base), curve: Motion.curve, alignment: Alignment.topCenter, child: open ? child : const SizedBox(width: double.infinity));
@@ -126,7 +123,7 @@ class _ReportState extends ConsumerState<ReportScreen> {
                 Wrap(
                   spacing: 8, runSpacing: 8,
                   children: [
-                    for (final f in ReportField.values)
+                    for (final f in names.keys)
                       Pill(names[f]!, selected: _field == f, onTap: () => setState(() {
                         _field = f;
                         _part = null;
@@ -134,7 +131,6 @@ class _ReportState extends ConsumerState<ReportScreen> {
                   ],
                 ),
                 if (_r != null) grow(const {ReportField.text, ReportField.tajweed, ReportField.words}.contains(_field), _Words(r: _r!, glosses: _field == ReportField.words, value: _part, onPick: (p) => setState(() => _part = _part == p ? null : p))),
-                if (_r != null) grow(_field == ReportField.commentary, _Parts(r: _r!, value: _part, onPick: (p) => setState(() => _part = _part == p ? null : p))),
               ],
             )),
           ],
@@ -227,44 +223,6 @@ class _Words extends ConsumerWidget {
               ),
           ],
         ),
-      ],
-    );
-  }
-}
-
-/// The exact commentary of the ayah, part by part.
-class _Parts extends ConsumerWidget {
-  const _Parts({required this.r, required this.value, required this.onPick});
-  final AyahRef r;
-  final String? value;
-  final ValueChanged<String> onPick;
-  @override
-  Widget build(BuildContext context, WidgetRef ref) {
-    final l = context.l, ar = context.isArabic, c = context.c;
-    final async = ref.watch(cardProvider((surah: r.surah, ayah: r.ayah)));
-    final card = async.value;
-    if (card == null) return Padding(padding: const EdgeInsets.only(top: 18), child: Text(async.isLoading ? '' : l.reportNoCard, style: context.t.bodyLarge));
-    final parts = <(String, String, Bi?)>[
-      ('theme', l.themeLabel, card.theme), ('note', l.languageNote, card.note), ('similar', l.similarNote, card.similar), ('reflection', l.reflectionLabel, card.reflection),
-      ('action', l.reportPAction, card.action), ('prayer', l.reportPPrayer, card.prayer),
-    ];
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: [
-        Padding(padding: const EdgeInsets.only(top: 18, bottom: 10), child: Text(l.reportPickPart, style: context.t.bodySmall)),
-        for (final (id, name, b) in parts)
-          if (b != null)
-            Padding(
-              padding: const EdgeInsets.only(bottom: 8),
-              child: Pressable(
-                scale: .99, selected: value == id, onTap: () => onPick(id),
-                child: AnimatedContainer(
-                  duration: context.motion(Motion.quick), width: double.infinity, padding: const EdgeInsets.fromLTRB(16, 12, 16, 14),
-                  decoration: BoxDecoration(color: value == id ? c.goldSoft : c.card, borderRadius: BorderRadius.circular(16)),
-                  child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [Text(name, style: context.t.bodySmall), const SizedBox(height: 2), QuotedText(b.of(ar))]),
-                ),
-              ),
-            ),
       ],
     );
   }

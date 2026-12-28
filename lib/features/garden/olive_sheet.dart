@@ -83,7 +83,7 @@ class _OliveState extends ConsumerState<_Olive> {
         ),
         VerseText(q.text(r), size: q.text(r).length > 220 ? 23 : 28, ayah: r.ayah, highlightWord: play.isOn(r) && play.word >= 0 ? play.word : null),
         const SizedBox(height: 8),
-        TranslationLine(r: r, alone: true),
+        TranslationLine(r: r),
         const SizedBox(height: 16),
         Wrap(
           spacing: 8, runSpacing: 8,

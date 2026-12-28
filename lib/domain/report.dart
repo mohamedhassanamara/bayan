@@ -4,22 +4,23 @@ import 'dart:math';
 import 'package:crypto/crypto.dart';
 
 /// What can be wrong with an ayah. The names are shared with landing/ and the
-/// Firestore rules.
-enum ReportField { text, tajweed, translation, words, commentary, audio, other }
+/// Firestore rules. `other` is only for reports waiting from older versions.
+enum ReportField { text, tajweed, translation, meaning, words, benefits, surah, audio, similar, exercise, other }
 
 enum ReportProblem { empty, tooLong }
 
 /// Shared limits (landing/src/report.js and landing/firestore.rules).
 abstract final class ReportLimits {
-  static const textMin = 5, text = 2000, fix = 1000, source = 500, contact = 200;
+  static const textMin = 5, text = 2000, fix = 1000, source = 500, contact = 200, work = 60;
 }
 
 /// One report. Nothing about the person unless they typed a contact.
 class Report {
-  const Report({required this.ref, required this.created, required this.lang, required this.app, required this.content, required this.text, this.surah, this.ayah, this.field, this.part, this.fix = '', this.source = '', this.contact = ''});
+  const Report({required this.ref, required this.created, required this.lang, required this.app, required this.content, required this.text, this.surah, this.ayah, this.field, this.part, this.work, this.sum, this.fix = '', this.source = '', this.contact = ''});
   factory Report.fromJson(Map<String, dynamic> j) => Report(
     ref: j['ref'] as String, created: DateTime.parse(j['created'] as String), lang: j['lang'] as String, app: j['app'] as String, content: j['content'] as int, text: j['text'] as String,
-    surah: j['surah'] as int?, ayah: j['ayah'] as int?, field: ReportField.values.asNameMap()[j['field']], part: j['part'] as String?,
+    surah: j['surah'] as int?, ayah: j['ayah'] as int?, field: j['field'] == null ? null : ReportField.values.asNameMap()[j['field']] ?? ReportField.other,
+    part: j['field'] == 'commentary' ? null : j['part'] as String?, work: j['work'] as String?, sum: j['sum'] as String?,
     fix: j['fix'] as String? ?? '', source: j['source'] as String? ?? '', contact: j['contact'] as String? ?? '',
   );
   final String ref, lang, app, text, fix, source, contact;
@@ -30,8 +31,13 @@ class Report {
   /// Null for a bug in the app itself.
   final ReportField? field;
 
-  /// A card field such as `theme`, or `word:3`.
+  /// `word:3` for a single word.
   final String? part;
+
+  /// Which published text was on the screen: `id@version`, and the start of the
+  /// SHA-256 of what the app holds. With them a report can be compared with the
+  /// original before anyone reads it.
+  final String? work, sum;
   bool get aboutApp => field == null;
 
   ReportProblem? get problem {
@@ -45,7 +51,7 @@ class Report {
 
   Map<String, dynamic> toJson() => {
     'ref': ref, 'created': created.toIso8601String(), 'lang': lang, 'app': app, 'content': content, 'text': text,
-    'surah': ?surah, 'ayah': ?ayah, 'field': ?field?.name, 'part': ?part,
+    'surah': ?surah, 'ayah': ?ayah, 'field': ?field?.name, 'part': ?part, 'work': ?work, 'sum': ?sum,
     if (fix.isNotEmpty) 'fix': fix, if (source.isNotEmpty) 'source': source, if (contact.isNotEmpty) 'contact': contact,
   };
 
@@ -60,7 +66,7 @@ class Report {
             'name': 'projects/$project/databases/(default)/documents/reports/$id',
             'fields': {
               'ref': s(ref), 'kind': s(aboutApp ? 'app' : 'content'), 'lang': s(lang), 'app': s(app), 'content': i(content), 'via': s('app'), 'text': s(text.trim()),
-              if (surah != null) 'surah': i(surah!), if (ayah != null) 'ayah': i(ayah!), if (field != null) 'field': s(field!.name), if (part != null) 'part': s(part!),
+              if (surah != null) 'surah': i(surah!), if (ayah != null) 'ayah': i(ayah!), if (field != null) 'field': s(field!.name), if (part != null) 'part': s(part!), if (work != null) 'work': s(work!), if (sum != null) 'sum': s(sum!),
               if (fix.trim().isNotEmpty) 'fix': s(fix.trim()), if (source.trim().isNotEmpty) 'source': s(source.trim()), if (contact.trim().isNotEmpty) 'contact': s(contact.trim()),
             },
           },

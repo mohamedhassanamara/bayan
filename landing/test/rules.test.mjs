@@ -6,7 +6,7 @@ import { commitBody, newReference, reportId } from '../src/report-core.mjs';
 
 const host = process.env.FIRESTORE_EMULATOR_HOST ?? '127.0.0.1:8085', P = 'demo-bayan';
 const root = `http://${host}/v1/projects/${P}/databases/(default)/documents`;
-const base = () => ({ ref: newReference(), lang: 'en', content: 1, text: `Something is wrong ${Math.random()}`, surah: 114, ayah: 4, field: 'commentary', part: 'theme' });
+const base = () => ({ ref: newReference(), lang: 'en', content: 1, text: `Something is wrong ${Math.random()}`, surah: 114, ayah: 4, field: 'meaning', part: 'word:1' });
 const post = async (b, headers = {}) => (await fetch(`${root}:commit`, { method: 'POST', headers: { 'Content-Type': 'application/json', ...headers }, body: JSON.stringify(b) })).status;
 const send = async (r) => post(await commitBody(P, r));
 const edited = async (r, f) => { const b = await commitBody(P, r); f(b.writes[0]); return post(b); };
@@ -53,5 +53,5 @@ test('nobody can read, list, change or delete', async () => {
 });
 
 test('the id matches the app', async () => {
-  assert.equal(await reportId({ surah: 114, ayah: 4, field: 'commentary', part: 'theme', text: 'Wrong word' }), '733b81191c2b0d1124e85bc4042db789913f2a3a');
+  assert.equal(await reportId({ surah: 114, ayah: 4, field: 'meaning', part: 'word:1', text: 'Wrong word' }), '53f5bf8f46054402ab59212a6806e483b20a1586');
 });

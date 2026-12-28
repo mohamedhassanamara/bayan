@@ -193,10 +193,10 @@ void main() {
     await t.run();
 
     // --- report an issue
-    t.go('/report?s=114&a=4&field=commentary');
+    t.go('/report?s=114&a=4&field=words');
     await t.run(1500);
     expect(find.textContaining('114:4'), findsOneWidget);
-    await t.hit(find.text(l.themeLabel));
+    await t.hit(find.text(l.wordByWord));
     await t.ensureVisible(find.byType(TextField).first);
     await t.enterText(find.byType(TextField).first, 'Test report ${DateTime.now().millisecondsSinceEpoch}');
     await t.run(1500); // the keyboard slides in and the page makes room

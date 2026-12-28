@@ -86,10 +86,6 @@ class CategoryScreen extends ConsumerWidget {
     for (final it in items ?? const <TajweedItem>[]) {
       if (shown.where((x) => x.span.cls == it.span.cls).length < (classes.length > 2 ? 1 : 3) && it.text.length < 260) shown.add(it);
     }
-    Widget para(String t, String b) => Padding(
-      padding: const EdgeInsets.only(bottom: 16),
-      child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [Text(t, style: context.t.titleMedium), const SizedBox(height: 4), Text(b, style: context.t.bodyLarge)]),
-    );
     return Scaffold(
       appBar: const BayanAppBar(),
       body: ListView(
@@ -102,13 +98,9 @@ class CategoryScreen extends ConsumerWidget {
             if (g.rules[c] case final r?) ...[
               Text(r.name(ar), style: context.t.titleMedium!.copyWith(color: color)),
               const SizedBox(height: 4),
-              Text(r.mechanism(ar), style: context.t.bodyLarge),
-              const SizedBox(height: 6),
               Text.rich(TextSpan(children: [TextSpan(text: '${l.ruleLength}: ', style: const TextStyle(fontWeight: FontWeight.w700)), TextSpan(text: r.counts(ar))]), style: context.t.bodyLarge),
-              Text.rich(TextSpan(children: [TextSpan(text: '${l.ruleMistake}: ', style: const TextStyle(fontWeight: FontWeight.w700)), TextSpan(text: r.mistake(ar))]), style: context.t.bodyLarge!.copyWith(color: context.c.inkSoft)),
               const SizedBox(height: 22),
             ],
-          if (category == TajweedCategory.qalqalah) ...[para(l.qalLetters, l.qalLettersBody), para(l.qalLevels, l.qalLevelsBody), para(l.qalHow, l.qalHowBody)],
           if (category == TajweedCategory.tafkheemRaa) Text(l.academyNoExamples, style: context.t.bodyLarge!.copyWith(color: context.c.inkSoft)),
           if (shown.isNotEmpty) SectionTitle(l.academyExamples),
           for (final it in shown)

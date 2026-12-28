@@ -113,8 +113,6 @@ class RuleText {
   String _p(String k, bool ar) => _j['${k}_${ar ? 'ar' : 'en'}'] as String;
   String name(bool ar) => _p('name', ar);
   String counts(bool ar) => _p('counts', ar);
-  String mechanism(bool ar) => _p('mechanism', ar);
-  String mistake(bool ar) => _p('mistake', ar);
 }
 
 class TajweedColor {

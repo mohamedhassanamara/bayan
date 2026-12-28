@@ -6,7 +6,7 @@ on:
     paths:
       - landing/**
       - assets/quran/**
-      - assets/commentary/**
+      - assets/published/**
       - assets/duas/**
       - assets/icon.png
       - .github/workflows/landing.yml

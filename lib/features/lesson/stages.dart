@@ -9,7 +9,6 @@ import 'package:material_ui/material_ui.dart';
 import 'package:path_provider/path_provider.dart';
 import 'package:record/record.dart';
 
-import '../../data/commentary.dart';
 import '../../data/prayer.dart';
 import '../../data/quran.dart';
 import '../../data/settings.dart';
@@ -30,7 +29,6 @@ import '../../domain/reminders.dart';
 import '../../services/reminders.dart';
 import '../home/home_screen.dart' show clockText, prayerName;
 import '../reminders/reminders_screen.dart' show setReminders;
-import 'commentary_view.dart';
 import 'draft.dart';
 import '../reader/reader_sheets.dart' show ReciterList;
 import 'word_sheets.dart';
@@ -112,7 +110,6 @@ class _MeaningState extends ConsumerState<MeaningStage> {
         Pill(l.tajweedColours, icon: colour ? Icons.palette_rounded : Icons.palette_outlined, selected: colour, onTap: () => ref.put(Prefs.tajweed, !colour)),
         if (colour && spans.isNotEmpty) Padding(padding: const EdgeInsets.only(top: 14), child: _Legend(spans)),
         const SizedBox(height: 24),
-        CommentaryView(ayah: r),
         WordByWord(r: r),
       ],
     );
@@ -866,6 +863,7 @@ class LiveStage extends ConsumerStatefulWidget {
 class _LiveState extends ConsumerState<LiveStage> {
   late final _text = TextEditingController(text: widget.d.journal);
   Timer? _wait;
+  late var _ask = widget.r.ayah - 1;
   @override
   void dispose() {
     _wait?.cancel();
@@ -875,16 +873,13 @@ class _LiveState extends ConsumerState<LiveStage> {
 
   @override
   Widget build(BuildContext context) {
-    final l = context.l, d = widget.d, c = context.c;
+    final l = context.l, d = widget.d;
     final view = ref.watch(prayerProvider);
-    final card = ref.watch(cardProvider((surah: widget.r.surah, ayah: widget.r.ayah))).value;
-    final ar = context.isArabic;
-    final acts = card?.action != null ? [card!.action!.of(ar)] : [l.actionDefault1, l.actionDefault2, l.actionDefault3];
+    final asks = [l.reflectAsk, l.reflectNotice, l.reflectOwnWords, l.reflectCarry];
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        StageTitle(l.liveTitle, card?.prayer != null ? '' : l.prayerAnchorHelp),
-        if (card?.prayer case final p?) Padding(padding: const EdgeInsets.only(bottom: 16), child: QuotedText(p.of(ar))),
+        StageTitle(l.liveTitle, l.prayerAnchorHelp),
         Text(l.prayerAnchorTitle, style: context.t.titleMedium),
         const SizedBox(height: 10),
         Wrap(
@@ -911,46 +906,10 @@ class _LiveState extends ConsumerState<LiveStage> {
                   child: RowGroup(children: [SwitchRow(title: l.rmAnchorAsk(prayerName(l, PrayerId.values.byName(d.prayer!))), value: ref.watch(reminderConfigProvider).on(ReminderKind.anchor), onChanged: (v) => setReminders(ref, {'anchor.on': v}))]),
                 ),
         ),
-        SectionTitle(l.actionsTitle, trailing: card?.action != null ? Text(l.suggestionTag, style: context.t.bodySmall) : null),
-        RowGroup(
-          children: [
-            for (final a in acts)
-              Pressable(
-                selected: d.actions.contains(a),
-                scale: .99,
-                onTap: () {
-                  setState(() => d.actions.contains(a) ? d.actions.remove(a) : d.actions.add(a));
-                  Feel.light();
-                  widget.save();
-                },
-                child: Padding(
-                  padding: const EdgeInsets.all(16),
-                  child: Row(
-                    children: [
-                      AnimatedContainer(
-                        duration: context.motion(Motion.quick),
-                        width: 28,
-                        height: 28,
-                        decoration: BoxDecoration(
-                          shape: BoxShape.circle,
-                          color: d.actions.contains(a) ? c.progress : c.raised,
-                          border: Border.all(color: d.actions.contains(a) ? c.progress : c.line, width: 2),
-                        ),
-                        child: AnimatedScale(
-                          scale: d.actions.contains(a) ? 1 : 0,
-                          duration: context.motion(Motion.quick),
-                          child: Icon(Icons.check_rounded, size: 18, color: c.onPrimary),
-                        ),
-                      ),
-                      const SizedBox(width: 14),
-                      Expanded(child: QuotedText(a)),
-                    ],
-                  ),
-                ),
-              ),
-          ],
-        ),
         SectionTitle(l.journalTitle),
+        Text(asks[_ask % asks.length], style: context.t.bodyLarge),
+        Align(alignment: AlignmentDirectional.centerStart, child: BayanButton(l.reflectOther, kind: ButtonKind.text, dense: true, expand: false, icon: Icons.refresh_rounded, onTap: () => setState(() => _ask++))),
+        const SizedBox(height: 6),
         TextField(
           controller: _text,
           minLines: 3,

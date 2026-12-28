@@ -10,8 +10,6 @@ export function page(lang, t, info, kind) {
   const body = { home, report: () => `<header class="bar">${nav}</header><main id="main">${report('h1')}</main>`, missing: () => `<header class="bar">${nav}</header><main id="main"><section class="wrap"><h1>${t.missing}</h1><p style="margin-top:28px"><a class="btn" href="/">${t.home}</a></p></section></main>` }[kind]();
 
   function home() {
-    const c = info.sample.card;
-    const item = (k, v) => `<div class="c-item"><b>${t.parts[k]}</b><p>${esc(v[lang])}</p></div>`;
     const stack = (names, alt, eager) => `<div class="phone stack">${names.map((n, i) => `<img src="/media/${n}-${lang}.webp" alt="${i ? '' : esc(alt)}"${i ? ' aria-hidden="true"' : ' class="on"'} width="1206" height="2622"${eager && !i ? ' fetchpriority="high"' : ' loading="lazy"'}>`).join('')}</div>`;
     const stores = `<div class="get">${get(config.androidUrl, t.android, t.soonA)}${get(config.iosUrl, t.ios, t.soonI)}</div>`;
     const lesson = Array.from({ length: 13 }, (_, i) => `lesson-${String(i).padStart(2, '0')}`);
@@ -27,8 +25,7 @@ ${stack(t.day.map(([k]) => `home-${k}`), t.altHome, true)}</div><p class="hint" 
 <section class="scene" id="beside"><div class="pin"><div class="wrap"><h2>${t.besideH}</h2></div><div class="rail"><div class="track">${t.beside.map(([h, p, f, alt]) => `<figure>${shot(f, alt)}<figcaption><b>${h}</b>${p}</figcaption></figure>`).join('')}</div></div></div></section>
 <section class="tasbih"><div class="wrap two"><div class="rise"><h2>${t.beadH}</h2><p class="lead">${t.beadP}</p><p class="dhikr" lang="ar" dir="rtl">${bead.ar}</p><p class="fine">${ar ? '' : `${esc(bead.tr)}. ${esc(bead.en)}<br>`}${bead.source[lang]} ${bead.number}</p></div>
 <button type="button" id="beads" aria-label="${t.beadTap}" aria-describedby="bead-state"><svg viewBox="0 0 200 200" aria-hidden="true"><circle class="ripple" cx="100" cy="100" r="88"/>${beads}</svg><span id="bead-state" aria-live="polite"><b id="bead-n">0</b><span id="bead-of" data-done="${t.beadDone}">${t.beadOf(bead.target)}</span></span></button></div></section>
-<section class="made" id="commentary"><div class="wrap two"><div><h2>${t.madeH}</h2><p class="lead" style="margin-top:18px">${t.madeP}</p><ol class="how">${t.how.map(([a, b]) => `<li class="rise"><b>${a}</b><span>${b}</span></li>`).join('')}</ol><p class="count">${t.count(`<b data-count="${info.total}">${info.total}</b>`)}</p></div>
-<figure class="card"><figcaption class="fine">${t.sampleRef}</figcaption><p class="verse" lang="ar">${info.sample.verse}</p>${ar ? '' : `<p class="tr">${esc(info.sample.en)}</p>`}<div style="height:18px"></div>${['theme', 'note', 'reflection', 'action', 'prayer'].filter((k) => c[k]).map((k) => item(k, c[k])).join('')}<div class="label"><b>${t.ai}</b><ul>${c.sources.map((s) => `<li>${esc(s.name[lang])} (${s.ref})</li>`).join('')}</ul></div></figure></div></section>
+<section class="made" id="explanations"><div class="wrap two"><div><h2>${t.madeH}</h2><p class="lead" style="margin-top:18px">${t.madeP}</p><p class="count">${t.madeNote}</p></div><ol class="how">${t.how.map(([a, b]) => `<li class="rise"><b>${a}</b><span>${b}</span></li>`).join('')}</ol></div></section>
 ${report('h2')}
 <section id="privacy" style="padding-top:0"><div class="wrap plain"><div><h2>${t.privacyH}</h2><ul>${t.privacy.map((p) => `<li>${p}</li>`).join('')}</ul></div><div id="sources"><h2>${t.sourcesH}</h2><dl>${t.sources.map(([a, b, u]) => `<div><dt>${a}</dt><dd><a href="${u}">${b}</a></dd></div>`).join('')}</dl></div></div></section>
 <section class="end"><div class="wrap rise"><h2>${t.endH}</h2>${stores}</div></section>
@@ -50,7 +47,7 @@ ${field('fix', f.fix, 'textarea')}${field('source', f.source)}${field('contact',
 <label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
 <p class="err" id="error" role="alert" hidden></p><button class="btn" id="send">${f.send}</button></div>
 </form><noscript><p>${f.nojs}</p></noscript>
-<script type="application/json" id="report-text">${script({ ...f, parts: t.parts })}</script>
+<script type="application/json" id="report-text">${script(f)}</script>
 <script type="application/json" id="report-config">${script({ project, apiKey, appId, recaptchaKey, firebaseJs: config.firebaseJs, endpoint: config.endpoint ?? 'https://firestore.googleapis.com', content: info.version })}</script>`;
   }
 

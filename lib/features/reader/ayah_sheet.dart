@@ -17,7 +17,6 @@ import '../../design/widgets.dart';
 import '../../domain/quran/text.dart';
 import '../../domain/srs.dart';
 import '../../services/audio.dart';
-import '../lesson/commentary_view.dart';
 import '../lesson/word_sheets.dart';
 
 /// [actions] leaves out what the ayah-by-ayah reader already shows below the verse.
@@ -102,7 +101,7 @@ class _AyahSheetState extends ConsumerState<_AyahSheet> {
           duration: context.motion(Motion.base), curve: Motion.curve,
           child: _writing ? Padding(padding: const EdgeInsets.only(top: 16), child: TextField(controller: _note, minLines: 2, maxLines: 6, maxLength: 2000, decoration: InputDecoration(hintText: l.noteHint, counterText: ''))) : const SizedBox(width: double.infinity),
         ),
-        if (!widget.actions) ...[SectionTitle(l.commentary), CommentaryView(ayah: r, reading: true), WordByWord(r: r)],
+        if (!widget.actions) WordByWord(r: r),
         const SizedBox(height: 18),
         BayanButton(l.reportIssue, kind: ButtonKind.text, icon: Icons.flag_outlined, onTap: () {
           final router = GoRouter.of(context);

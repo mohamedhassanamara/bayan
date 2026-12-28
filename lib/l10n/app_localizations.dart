@@ -749,42 +749,6 @@ abstract class AppLocalizations {
   /// **'No root recorded'**
   String get noRoot;
 
-  /// No description provided for @themeLabel.
-  ///
-  /// In en, this message translates to:
-  /// **'What this ayah says'**
-  String get themeLabel;
-
-  /// No description provided for @languageNote.
-  ///
-  /// In en, this message translates to:
-  /// **'In the language'**
-  String get languageNote;
-
-  /// No description provided for @similarNote.
-  ///
-  /// In en, this message translates to:
-  /// **'Alike elsewhere'**
-  String get similarNote;
-
-  /// No description provided for @reflectionLabel.
-  ///
-  /// In en, this message translates to:
-  /// **'A thought to carry'**
-  String get reflectionLabel;
-
-  /// No description provided for @suggestionTag.
-  ///
-  /// In en, this message translates to:
-  /// **'Suggestion'**
-  String get suggestionTag;
-
-  /// No description provided for @foundMistake.
-  ///
-  /// In en, this message translates to:
-  /// **'Found a mistake?'**
-  String get foundMistake;
-
   /// No description provided for @reportIt.
   ///
   /// In en, this message translates to:
@@ -796,42 +760,6 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Sources'**
   String get sourcesLabel;
-
-  /// No description provided for @noCardNote.
-  ///
-  /// In en, this message translates to:
-  /// **'Commentary for this ayah is coming soon. The lesson is complete without it.'**
-  String get noCardNote;
-
-  /// No description provided for @commentarySoon.
-  ///
-  /// In en, this message translates to:
-  /// **'Commentary for this ayah is coming soon.'**
-  String get commentarySoon;
-
-  /// No description provided for @genericQ1.
-  ///
-  /// In en, this message translates to:
-  /// **'Which word stays with you, and why?'**
-  String get genericQ1;
-
-  /// No description provided for @genericQ2.
-  ///
-  /// In en, this message translates to:
-  /// **'How would you put this ayah in your own words?'**
-  String get genericQ2;
-
-  /// No description provided for @genericQ3.
-  ///
-  /// In en, this message translates to:
-  /// **'What does this ayah ask you to notice today?'**
-  String get genericQ3;
-
-  /// No description provided for @genericQ4.
-  ///
-  /// In en, this message translates to:
-  /// **'When in your day could you remember this ayah?'**
-  String get genericQ4;
 
   /// No description provided for @toOrder.
   ///
@@ -1139,34 +1067,10 @@ abstract class AppLocalizations {
   /// **'Choose the prayer you will recite it in.'**
   String get prayerAnchorHelp;
 
-  /// No description provided for @actionsTitle.
-  ///
-  /// In en, this message translates to:
-  /// **'One small act'**
-  String get actionsTitle;
-
-  /// No description provided for @actionDefault1.
-  ///
-  /// In en, this message translates to:
-  /// **'Recite this ayah to someone at home'**
-  String get actionDefault1;
-
-  /// No description provided for @actionDefault2.
-  ///
-  /// In en, this message translates to:
-  /// **'Say it slowly once before sleep'**
-  String get actionDefault2;
-
-  /// No description provided for @actionDefault3.
-  ///
-  /// In en, this message translates to:
-  /// **'Think about one word from it on the way out'**
-  String get actionDefault3;
-
   /// No description provided for @journalTitle.
   ///
   /// In en, this message translates to:
-  /// **'A note for yourself'**
+  /// **'A note for yourself (optional)'**
   String get journalTitle;
 
   /// No description provided for @journalHint.
@@ -1252,18 +1156,6 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Back to the path'**
   String get backToPath;
-
-  /// No description provided for @ruleHowTo.
-  ///
-  /// In en, this message translates to:
-  /// **'How to say it'**
-  String get ruleHowTo;
-
-  /// No description provided for @ruleMistake.
-  ///
-  /// In en, this message translates to:
-  /// **'Common slip'**
-  String get ruleMistake;
 
   /// No description provided for @ruleLength.
   ///
@@ -1682,7 +1574,7 @@ abstract class AppLocalizations {
   /// No description provided for @khatmaFinished.
   ///
   /// In en, this message translates to:
-  /// **'Khatma complete. May it be accepted.'**
+  /// **'Khatma complete.'**
   String get khatmaFinished;
 
   /// No description provided for @khatmaStop.
@@ -1834,12 +1726,6 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Report an issue'**
   String get reportIssue;
-
-  /// No description provided for @commentary.
-  ///
-  /// In en, this message translates to:
-  /// **'Commentary'**
-  String get commentary;
 
   /// No description provided for @sleepTimer.
   ///
@@ -2195,42 +2081,6 @@ abstract class AppLocalizations {
   /// **'Another round'**
   String get academyAgain;
 
-  /// No description provided for @qalLetters.
-  ///
-  /// In en, this message translates to:
-  /// **'The five echo letters'**
-  String get qalLetters;
-
-  /// No description provided for @qalLettersBody.
-  ///
-  /// In en, this message translates to:
-  /// **'Qaf, Ta (the heavy one), Ba, Jim and Dal. Remember them as “qutbu jad”.'**
-  String get qalLettersBody;
-
-  /// No description provided for @qalLevels.
-  ///
-  /// In en, this message translates to:
-  /// **'Three strengths'**
-  String get qalLevels;
-
-  /// No description provided for @qalLevelsBody.
-  ///
-  /// In en, this message translates to:
-  /// **'Minor: inside a word or phrase, a light echo. Middle: when you stop on the letter with no shaddah, a clear echo. Major: when you stop on a letter that has a shaddah, the strongest echo.'**
-  String get qalLevelsBody;
-
-  /// No description provided for @qalHow.
-  ///
-  /// In en, this message translates to:
-  /// **'How to do it'**
-  String get qalHow;
-
-  /// No description provided for @qalHowBody.
-  ///
-  /// In en, this message translates to:
-  /// **'Close the letter fully, then release it with a small bounce of sound. Do not add a vowel; the echo is a spring, not an “a” or “e”.'**
-  String get qalHowBody;
-
   /// No description provided for @qalQuiz.
   ///
   /// In en, this message translates to:
@@ -2498,7 +2348,7 @@ abstract class AppLocalizations {
   /// No description provided for @aboutStep1.
   ///
   /// In en, this message translates to:
-  /// **'Understand: read the meaning and meet each word with its root.'**
+  /// **'Understand: listen, read the published meaning and meet each word.'**
   String get aboutStep1;
 
   /// No description provided for @aboutStep2.
@@ -2522,7 +2372,7 @@ abstract class AppLocalizations {
   /// No description provided for @aboutStep5.
   ///
   /// In en, this message translates to:
-  /// **'Live it: choose a prayer to recite it in and one small act.'**
+  /// **'Live it: choose a prayer to recite it in, and write a note if you like.'**
   String get aboutStep5;
 
   /// No description provided for @aboutReview.
@@ -2530,18 +2380,6 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'An ayah returns after 2, 7, 14 and 30 days, then at longer gaps. You recite and judge yourself; the app never scores your voice.'**
   String get aboutReview;
-
-  /// No description provided for @aboutAiTitle.
-  ///
-  /// In en, this message translates to:
-  /// **'About the commentary'**
-  String get aboutAiTitle;
-
-  /// No description provided for @aboutAi.
-  ///
-  /// In en, this message translates to:
-  /// **'Commentary is written with AI from published tafsirs, which each card names. It has not been reviewed by scholars. Take questions of belief and practice to a qualified teacher.'**
-  String get aboutAi;
 
   /// No description provided for @aboutPrivacy.
   ///
@@ -2552,7 +2390,7 @@ abstract class AppLocalizations {
   /// No description provided for @aboutPrivacyBody.
   ///
   /// In en, this message translates to:
-  /// **'No account, no ads, no tracking. Your progress and your location stay on this phone. The app goes online only to play or download recitation, to check for new commentary, and to send a report you write.'**
+  /// **'No account, no ads, no tracking. Your progress and your location stay on this phone. The app goes online only to play or download recitation, to download a tafsir you choose, to check for updated texts, and to send a report you write.'**
   String get aboutPrivacyBody;
 
   /// No description provided for @aboutSources.
@@ -3278,7 +3116,7 @@ abstract class AppLocalizations {
   /// No description provided for @adDoneAllBody.
   ///
   /// In en, this message translates to:
-  /// **'May Allah accept it from you.'**
+  /// **'You have gone through all of them.'**
   String get adDoneAllBody;
 
   /// No description provided for @adAgain.
@@ -3782,13 +3620,13 @@ abstract class AppLocalizations {
   /// No description provided for @ntMorningBody.
   ///
   /// In en, this message translates to:
-  /// **'Begin the day with remembrance'**
+  /// **'Your morning adhkar are here when you want them'**
   String get ntMorningBody;
 
   /// No description provided for @ntEveningBody.
   ///
   /// In en, this message translates to:
-  /// **'Close the day with remembrance'**
+  /// **'Your evening adhkar are here when you want them'**
   String get ntEveningBody;
 
   /// No description provided for @ntKhatma.
@@ -4052,13 +3890,13 @@ abstract class AppLocalizations {
   /// No description provided for @contentLabel.
   ///
   /// In en, this message translates to:
-  /// **'commentary {v}'**
+  /// **'Texts {v}'**
   String contentLabel(String v);
 
   /// No description provided for @srcTafsir.
   ///
   /// In en, this message translates to:
-  /// **'Tafsir passages behind the commentary: al-Tabari, al-Baghawi, Ibn Kathir, al-Sa\'di, al-Muyassar, al-Mukhtasar'**
+  /// **'Tafsirs'**
   String get srcTafsir;
 
   /// No description provided for @reportAboutAyah.
@@ -4094,7 +3932,7 @@ abstract class AppLocalizations {
   /// No description provided for @reportFText.
   ///
   /// In en, this message translates to:
-  /// **'Quran text'**
+  /// **'Quran text display'**
   String get reportFText;
 
   /// No description provided for @reportFTajweed.
@@ -4115,12 +3953,6 @@ abstract class AppLocalizations {
   /// **'Word meaning'**
   String get reportFWords;
 
-  /// No description provided for @reportFCommentary.
-  ///
-  /// In en, this message translates to:
-  /// **'Commentary'**
-  String get reportFCommentary;
-
   /// No description provided for @reportFAudio.
   ///
   /// In en, this message translates to:
@@ -4138,18 +3970,6 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Which word? (optional)'**
   String get reportPickWord;
-
-  /// No description provided for @reportPickPart.
-  ///
-  /// In en, this message translates to:
-  /// **'Which part? (optional)'**
-  String get reportPickPart;
-
-  /// No description provided for @reportNoCard.
-  ///
-  /// In en, this message translates to:
-  /// **'This ayah has no commentary yet.'**
-  String get reportNoCard;
 
   /// No description provided for @reportDescribe.
   ///
@@ -4250,7 +4070,7 @@ abstract class AppLocalizations {
   /// No description provided for @reportPrivacy.
   ///
   /// In en, this message translates to:
-  /// **'We receive only what is on this page, with the app version and the commentary version.'**
+  /// **'We receive only what is on this page, with the app version and the version of the text.'**
   String get reportPrivacy;
 
   /// No description provided for @reportAyahOf.
@@ -4259,23 +4079,83 @@ abstract class AppLocalizations {
   /// **'Ayah (1-{n})'**
   String reportAyahOf(int n);
 
-  /// No description provided for @reportPAction.
-  ///
-  /// In en, this message translates to:
-  /// **'Something to do'**
-  String get reportPAction;
-
-  /// No description provided for @reportPPrayer.
-  ///
-  /// In en, this message translates to:
-  /// **'In prayer'**
-  String get reportPPrayer;
-
   /// No description provided for @emptyPlace.
   ///
   /// In en, this message translates to:
   /// **'Empty place {n}'**
   String emptyPlace(int n);
+
+  /// No description provided for @reflectAsk.
+  ///
+  /// In en, this message translates to:
+  /// **'What does this ayah ask of me today?'**
+  String get reflectAsk;
+
+  /// No description provided for @reflectNotice.
+  ///
+  /// In en, this message translates to:
+  /// **'What did I notice while reciting it?'**
+  String get reflectNotice;
+
+  /// No description provided for @reflectOwnWords.
+  ///
+  /// In en, this message translates to:
+  /// **'What do I want to remember about it?'**
+  String get reflectOwnWords;
+
+  /// No description provided for @reflectCarry.
+  ///
+  /// In en, this message translates to:
+  /// **'Where in my day can I return to it?'**
+  String get reflectCarry;
+
+  /// No description provided for @reflectOther.
+  ///
+  /// In en, this message translates to:
+  /// **'Another question'**
+  String get reflectOther;
+
+  /// No description provided for @aboutTextsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Where the explanations come from'**
+  String get aboutTextsTitle;
+
+  /// No description provided for @aboutTexts.
+  ///
+  /// In en, this message translates to:
+  /// **'Bayan does not write its own explanations of the Quran. Every explanation is copied unchanged from a named published work. Where a work has nothing for an ayah, nothing is shown. Take questions of belief and practice to a qualified teacher.'**
+  String get aboutTexts;
+
+  /// No description provided for @reportFMeaning.
+  ///
+  /// In en, this message translates to:
+  /// **'Meaning or tafsir'**
+  String get reportFMeaning;
+
+  /// No description provided for @reportFBenefits.
+  ///
+  /// In en, this message translates to:
+  /// **'Page benefits'**
+  String get reportFBenefits;
+
+  /// No description provided for @reportFSurah.
+  ///
+  /// In en, this message translates to:
+  /// **'About the surah'**
+  String get reportFSurah;
+
+  /// No description provided for @reportFSimilar.
+  ///
+  /// In en, this message translates to:
+  /// **'Similar ayahs'**
+  String get reportFSimilar;
+
+  /// No description provided for @reportFExercise.
+  ///
+  /// In en, this message translates to:
+  /// **'An exercise'**
+  String get reportFExercise;
 }
 
 class _AppLocalizationsDelegate
