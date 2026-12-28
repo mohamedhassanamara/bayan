@@ -71,3 +71,8 @@
 - **`hide` takes a text out of sight** until its publisher answers, and `show` brings it back. The text is not touched. The version rises, so the next pack carries the change.
 - **The list for publishers has no contacts.** Contacts stay in `tool/cache/reports/open.json`.
 - **The site builds the text pack** (`texts.json`, schema 2) from `assets/published`. The old `manifest.json` stays for installed copies of the old app: it points to a pack without a single card.
+
+## Credits
+- **One list for the app and the site**: `assets/published/sources.json` for the explanations, `assets/credits.json` for everything else.
+- **Al-Mukhtasar is credited to a group of tafsir scholars, supervised by the Tafsir Center**, as the book card of the third edition says. The database's own text names the King Fahd Complex, which neither the book nor QuranEnc.com supports.
+- **Rights are open questions, not settled ones.** They are listed in `docs/SOURCES.md` under "Before public release", among them the claim of Dar al-Mukhtasar on mokhtasr.com.

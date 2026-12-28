@@ -29,7 +29,7 @@ test('both languages have every string, and only normal digits', () => {
   assert.ok(!/[٠-٩۰-۹]/.test(JSON.stringify(strings.ar)));
 });
 test('every local link and file exists', () => {
-  for (const p of ['index.html', 'report.html', 'ar/index.html', 'ar/report.html', '404.html']) {
+  for (const p of ['index.html', 'report.html', 'sources.html', 'ar/index.html', 'ar/report.html', 'ar/sources.html', '404.html']) {
     for (const [, u] of read(p).matchAll(/(?:src|href|poster)="(\/[^"#?]*)/g)) assert.ok([u, `${u}.html`, `${u}/index.html`].some((x) => existsSync(dist(x.slice(1) || 'index.html'))), `${p}: ${u}`);
   }
 });
@@ -60,6 +60,13 @@ test('phones with the old app get a pack without a single card', () => {
   assert.equal(createHash('sha256').update(raw).digest('hex'), m.sha256);
   const old = JSON.stringify(JSON.parse(gunzipSync(raw)));
   assert.ok(!/understand|scenario|reflect|lesson_/i.test(old), old.slice(0, 300));
+});
+test('the sources page credits every work with publisher and licence', () => {
+  const j = (p) => JSON.parse(readFileSync(new URL(p, root))), all = [...j('../assets/published/sources.json').sources, ...j('../assets/credits.json')];
+  for (const [f, lang] of [['sources.html', 'en'], ['ar/sources.html', 'ar']]) {
+    const html = read(f);
+    for (const s of all) for (const x of [s.work[lang], s.publisher[lang], s.licence_url, s.url]) assert.ok(html.includes(x), `${f}: ${x}`);
+  }
 });
 test('limits', () => {
   assert.equal(problem({ text: ' ab ' }), 'short');

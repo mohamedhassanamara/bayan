@@ -1,34 +1,19 @@
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:package_info_plus/package_info_plus.dart';
-import 'package:url_launcher/url_launcher.dart';
 
 import '../../services/content_pack.dart';
 
 import '../../design/tokens.dart';
 import '../../design/widgets.dart';
-import '../../l10n/app_localizations.dart';
 
 final versionProvider = FutureProvider<String>((_) async {
   final i = await PackageInfo.fromPlatform();
   return '${i.version} (${i.buildNumber})';
 });
-
-/// What each source gives, its name and where it lives.
-List<(String, String, String)> sources(AppLocalizations l) => [
-  (l.srcText, 'Tanzil', 'https://tanzil.net'),
-  (l.srcTajweed, 'alquran.cloud', 'https://alquran.cloud'),
-  (l.srcTranslation, 'Quran Foundation, Saheeh International', 'https://quran.foundation'),
-  (l.srcTafsir, 'Tafsir Center for Quranic Studies, CC BY 4.0', 'https://tafsir.net'),
-  (l.srcAudio, 'EveryAyah', 'https://everyayah.com'),
-  (l.srcDuas, 'Hisn al-Muslim, hisnmuslim.com', 'https://www.hisnmuslim.com'),
-  (l.srcHadith, 'hadith-api', 'https://github.com/fawazahmed0/hadith-api'),
-  (l.srcMagnet, 'NOAA, World Magnetic Model', 'https://www.ncei.noaa.gov/products/world-magnetic-model'),
-  (l.srcCities, 'GeoNames, CC BY 4.0', 'https://www.geonames.org'),
-  (l.srcFonts, 'Amiri, IBM Plex Sans Arabic, Plus Jakarta Sans, SIL OFL', 'https://openfontlicense.org'),
-];
 
 void registerLicences() => LicenseRegistry.addLicense(() async* {
   yield LicenseEntryWithLineBreaks(const ['Amiri Quran', 'IBM Plex Sans Arabic', 'Plus Jakarta Sans'], await rootBundle.loadString('assets/fonts/OFL.txt'));
@@ -59,13 +44,8 @@ class AboutScreen extends ConsumerWidget {
           Text(l.aboutTexts, style: context.t.bodyLarge),
           SectionTitle(l.aboutPrivacy),
           Text(l.aboutPrivacyBody, style: context.t.bodyLarge),
-          SectionTitle(l.aboutSources),
-          RowGroup(
-            children: [
-              for (final (what, who, url) in sources(l))
-                RowItem(title: who, subtitle: what, trailing: Icon(Icons.open_in_new_rounded, size: 18, color: context.c.inkSoft), onTap: () => launchUrl(Uri.parse(url), mode: LaunchMode.externalApplication)),
-            ],
-          ),
+          const SizedBox(height: 20),
+          RowGroup(children: [RowItem(title: l.aboutSources, subtitle: l.sourcesRow, leading: Icon(Icons.menu_book_rounded, color: context.c.progress), chevron: true, onTap: () => context.push('/sources'))]),
           const SizedBox(height: 14),
           BayanButton(l.aboutLicences, kind: ButtonKind.soft, onTap: () => showLicensePage(context: context, applicationName: 'Bayan')),
           const SizedBox(height: 18),

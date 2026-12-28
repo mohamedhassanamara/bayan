@@ -12,8 +12,8 @@ Map<String, Object> _center4(String id, String lang, String en, String ar, {Stri
 };
 
 final sourceRecords = <Map<String, Object>>[
-  _center4('mukhtasar-ar', 'ar', 'Al-Mukhtasar fi Tafsir al-Quran al-Karim', 'المختصر في تفسير القرآن الكريم'),
-  _center4('mukhtasar-en', 'en', 'Al-Mukhtasar in Interpreting the Noble Quran (English)', 'المختصر في تفسير القرآن الكريم (بالإنجليزية)'),
+  _center4('mukhtasar-ar', 'ar', 'Al-Mukhtasar fi Tafsir al-Quran al-Karim', 'المختصر في تفسير القرآن الكريم', byEn: 'A group of tafsir scholars, supervised by the Tafsir Center', byAr: 'جماعة من علماء التفسير، بإشراف مركز تفسير'),
+  _center4('mukhtasar-en', 'en', 'Al-Mukhtasar in Interpreting the Noble Quran (English)', 'المختصر في تفسير القرآن الكريم (بالإنجليزية)', byEn: 'A group of tafsir scholars, supervised by the Tafsir Center', byAr: 'جماعة من علماء التفسير، بإشراف مركز تفسير'),
   _center4('word-meanings', 'ar', 'Meanings of the words of the Quran', 'معاني كلمات القرآن'),
   _center4('word-roots', 'ar', 'Roots and counts of the words of the Quran', 'جذور كلمات القرآن وعدد مرات ورودها'),
   _center4('surah-info', 'ar', 'About the surahs: aims, names, revelation, virtues', 'معلومات السور: المقاصد والأسماء والنزول والفضائل'),

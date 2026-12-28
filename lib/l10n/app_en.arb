@@ -1655,5 +1655,12 @@
   }
  },
  "chooseMeaning": "Choose this meaning",
- "reportFApp": "The app itself"
+ "reportFApp": "The app itself",
+ "creditTerms": "Terms of the source",
+ "creditLine": "Credit",
+ "sourcesRow": "Every work, its publisher, version and licence",
+ "sourcesIntro": "Every work in Bayan. Tap one for its version, its licence and what we changed.",
+ "sourcesPublished": "Explanations of the Quran",
+ "sourcesOther": "Everything else",
+ "sourcesNotEndorsed": "These publishers have not reviewed Bayan and do not endorse it."
 }

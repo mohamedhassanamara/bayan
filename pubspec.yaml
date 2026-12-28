@@ -66,6 +66,7 @@ flutter:
     - assets/sounds/
     - assets/geo/
     - assets/duas/
+    - assets/credits.json
     - assets/published/
     - assets/published/mukhtasar-ar/
     - assets/published/mukhtasar-en/

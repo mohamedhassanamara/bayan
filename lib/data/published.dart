@@ -18,13 +18,15 @@ class SourceInfo {
   final Map<String, dynamic> _j;
   String get id => _j['id'] as String;
   String get lang => _j['lang'] as String;
-  String get version => _j['version'] as String;
+  String? get version => _j['version'] as String?;
   String get licence => _j['licence'] as String;
   String get licenceUrl => _j['licence_url'] as String;
   String get url => _j['url'] as String;
   String _p(String k, bool ar) => (_j[k] as Map)[ar ? 'ar' : 'en'] as String;
   String work(bool ar) => _p('work', ar);
   String publisher(bool ar) => _p('publisher', ar);
+  /// What Bayan changed, where it is more than the display.
+  String? changes(bool ar) => _j['changes'] == null ? null : _p('changes', ar);
   String? author(bool ar) => _j['author'] == null ? null : _p('author', ar);
 }
 
@@ -84,6 +86,9 @@ Future<Map<String, dynamic>> _file(Ref ref, String name) async {
   }
   return jsonDecode(await rootBundle.loadString('assets/published/$name', cache: false)) as Map<String, dynamic>;
 }
+
+/// Everything else the app is built from: the Quran text, recitations, cities.
+final creditsProvider = FutureProvider<List<SourceInfo>>((_) async => [for (final j in jsonDecode(await rootBundle.loadString('assets/credits.json')) as List) SourceInfo(j as Map<String, dynamic>)]);
 
 final sourcesProvider = FutureProvider<Sources>((ref) async => Sources(await _file(ref, 'sources.json')));
 

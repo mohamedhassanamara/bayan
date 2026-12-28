@@ -242,9 +242,10 @@ class CreditBody extends StatelessWidget {
       children: [
         if (s.author(ar) case final a?) row(l.creditAuthor, a),
         row(l.creditPublisher, s.publisher(ar)),
-        row(l.creditVersion, s.version),
-        row(l.creditLicence, s.licence),
-        row(l.creditChanges, l.creditChangesBody),
+        if (s.version case final v?) row(l.creditVersion, v),
+        row(l.creditLicence, s.licence == 'Terms of the source' ? l.creditTerms : s.licence),
+        row(l.creditChanges, s.changes(ar) ?? l.creditChangesBody),
+        if (s.licence.startsWith('CC BY')) row(l.creditLine, '${s.work(ar)}, ${s.publisher(ar)}, ${s.url}, ${s.licence}'),
         Wrap(spacing: 8, runSpacing: 8, children: [link(l.creditLicence, s.licenceUrl), link(l.creditOpen, s.url)]),
       ],
     );

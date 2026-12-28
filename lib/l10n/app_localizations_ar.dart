@@ -2752,4 +2752,27 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get reportFApp => 'التطبيق نفسه';
+
+  @override
+  String get creditTerms => 'شروط المصدر';
+
+  @override
+  String get creditLine => 'النسبة';
+
+  @override
+  String get sourcesRow => 'كل كتاب ومصدر مع ناشره وإصداره ورخصته';
+
+  @override
+  String get sourcesIntro =>
+      'كل كتاب ومصدر في بيان. اضغط على أحدها لترى إصداره ورخصته وما غيرناه.';
+
+  @override
+  String get sourcesPublished => 'شروح القرآن';
+
+  @override
+  String get sourcesOther => 'بقية المصادر';
+
+  @override
+  String get sourcesNotEndorsed =>
+      'لم تراجع هذه الجهات تطبيق بيان، ولا يعني ذكرها أنها تؤيده.';
 }

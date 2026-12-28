@@ -45,15 +45,16 @@ const pack = gzipSync(JSON.stringify({ schema_version: published.schema_version,
 write(`content/${packFile}`, pack);
 write('content/texts.json', JSON.stringify({ schema_version: published.schema_version, version: published.version, file: packFile, sha256: createHash('sha256').update(pack).digest('hex') }));
 const info = {
-  config, bead, version: published.version,
+  config, bead, version: published.version, published: published.sources, credits: read('../assets/credits.json'),
   media: (f) => existsSync(new URL(`./public/media/${f}`, import.meta.url)),
 };
 for (const lang of ['en', 'ar']) {
   const t = strings[lang], base = lang === 'ar' ? 'ar/' : '';
   write(`${base}index.html`, inFolder(stamp(page(lang, t, info, 'home'))));
+  write(`${base}sources.html`, inFolder(page(lang, t, info, 'sources')));
   write(`${base}report.html`, inFolder(page(lang, t, info, 'report')));
 }
 write('404.html', inFolder(page('en', strings.en, info, 'missing')));
 write('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${config.site}/sitemap.xml\n`);
-write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${['', '/ar', '/report', '/ar/report'].map((p) => `<url><loc>${config.site}${p}</loc></url>`).join('')}</urlset>`);
+write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${['', '/ar', '/sources', '/ar/sources', '/report', '/ar/report'].map((p) => `<url><loc>${config.site}${p}</loc></url>`).join('')}</urlset>`);
 console.log(`dist/ ready: texts version ${info.version}`);

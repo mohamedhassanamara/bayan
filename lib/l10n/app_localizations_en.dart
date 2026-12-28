@@ -2744,4 +2744,27 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get reportFApp => 'The app itself';
+
+  @override
+  String get creditTerms => 'Terms of the source';
+
+  @override
+  String get creditLine => 'Credit';
+
+  @override
+  String get sourcesRow => 'Every work, its publisher, version and licence';
+
+  @override
+  String get sourcesIntro =>
+      'Every work in Bayan. Tap one for its version, its licence and what we changed.';
+
+  @override
+  String get sourcesPublished => 'Explanations of the Quran';
+
+  @override
+  String get sourcesOther => 'Everything else';
+
+  @override
+  String get sourcesNotEndorsed =>
+      'These publishers have not reviewed Bayan and do not endorse it.';
 }

@@ -4726,6 +4726,48 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'The app itself'**
   String get reportFApp;
+
+  /// No description provided for @creditTerms.
+  ///
+  /// In en, this message translates to:
+  /// **'Terms of the source'**
+  String get creditTerms;
+
+  /// No description provided for @creditLine.
+  ///
+  /// In en, this message translates to:
+  /// **'Credit'**
+  String get creditLine;
+
+  /// No description provided for @sourcesRow.
+  ///
+  /// In en, this message translates to:
+  /// **'Every work, its publisher, version and licence'**
+  String get sourcesRow;
+
+  /// No description provided for @sourcesIntro.
+  ///
+  /// In en, this message translates to:
+  /// **'Every work in Bayan. Tap one for its version, its licence and what we changed.'**
+  String get sourcesIntro;
+
+  /// No description provided for @sourcesPublished.
+  ///
+  /// In en, this message translates to:
+  /// **'Explanations of the Quran'**
+  String get sourcesPublished;
+
+  /// No description provided for @sourcesOther.
+  ///
+  /// In en, this message translates to:
+  /// **'Everything else'**
+  String get sourcesOther;
+
+  /// No description provided for @sourcesNotEndorsed.
+  ///
+  /// In en, this message translates to:
+  /// **'These publishers have not reviewed Bayan and do not endorse it.'**
+  String get sourcesNotEndorsed;
 }
 
 class _AppLocalizationsDelegate

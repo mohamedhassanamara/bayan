@@ -771,5 +771,12 @@
  "statsUnderstood": "آيات مفهومة",
  "understoodCount": "فُهمت {n}",
  "chooseMeaning": "اختر هذا المعنى",
- "reportFApp": "التطبيق نفسه"
+ "reportFApp": "التطبيق نفسه",
+ "creditTerms": "شروط المصدر",
+ "creditLine": "النسبة",
+ "sourcesRow": "كل كتاب ومصدر مع ناشره وإصداره ورخصته",
+ "sourcesIntro": "كل كتاب ومصدر في بيان. اضغط على أحدها لترى إصداره ورخصته وما غيرناه.",
+ "sourcesPublished": "شروح القرآن",
+ "sourcesOther": "بقية المصادر",
+ "sourcesNotEndorsed": "لم تراجع هذه الجهات تطبيق بيان، ولا يعني ذكرها أنها تؤيده."
 }

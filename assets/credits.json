@@ -1,0 +1,213 @@
+[
+ {
+  "id": "tanzil",
+  "lang": "",
+  "work": {
+   "en": "Quran text, Uthmani",
+   "ar": "نص القرآن بالرسم العثماني"
+  },
+  "publisher": {
+   "en": "Tanzil Project",
+   "ar": "مشروع تنزيل"
+  },
+  "version": "1.1",
+  "licence": "CC BY 3.0",
+  "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+  "url": "https://tanzil.net",
+  "changes": {
+   "en": "Nothing. The text is as published.",
+   "ar": "لا شيء. النص كما نشر."
+  }
+ },
+ {
+  "id": "tajweed",
+  "lang": "",
+  "work": {
+   "en": "Tajweed colours",
+   "ar": "ألوان التجويد"
+  },
+  "publisher": {
+   "en": "alquran.cloud, edition quran-tajweed",
+   "ar": "alquran.cloud، إصدار quran-tajweed"
+  },
+  "licence": "Terms of the source",
+  "licence_url": "https://alquran.cloud/terms-and-conditions",
+  "url": "https://alquran.cloud",
+  "changes": {
+   "en": "Only which letters are coloured is used, not the text.",
+   "ar": "يؤخذ منه مواضع الألوان فقط دون النص."
+  }
+ },
+ {
+  "id": "translation",
+  "lang": "",
+  "work": {
+   "en": "English translation",
+   "ar": "الترجمة الإنجليزية"
+  },
+  "publisher": {
+   "en": "Saheeh International, through the Quran Foundation",
+   "ar": "صحيح إنترناشونال، عبر مؤسسة القرآن"
+  },
+  "licence": "Terms of the source",
+  "licence_url": "https://api-docs.quran.foundation/legal/developer-terms/",
+  "url": "https://quran.foundation",
+  "changes": {
+   "en": "Footnote numbers are left out. The words are as received.",
+   "ar": "حذفت أرقام الحواشي، والكلمات كما وردت."
+  }
+ },
+ {
+  "id": "glosses",
+  "lang": "",
+  "work": {
+   "en": "English word meanings",
+   "ar": "معاني الكلمات بالإنجليزية"
+  },
+  "publisher": {
+   "en": "Quran Foundation",
+   "ar": "مؤسسة القرآن"
+  },
+  "licence": "Terms of the source",
+  "licence_url": "https://api-docs.quran.foundation/legal/developer-terms/",
+  "url": "https://quran.foundation",
+  "changes": {
+   "en": "Nothing. The text is as published.",
+   "ar": "لا شيء. النص كما نشر."
+  }
+ },
+ {
+  "id": "timings",
+  "lang": "",
+  "work": {
+   "en": "Times of each word in the recitations",
+   "ar": "توقيت الكلمات في التلاوات"
+  },
+  "publisher": {
+   "en": "Quran Foundation",
+   "ar": "مؤسسة القرآن"
+  },
+  "licence": "Terms of the source",
+  "licence_url": "https://api-docs.quran.foundation/legal/developer-terms/",
+  "url": "https://quran.foundation",
+  "changes": {
+   "en": "Nothing.",
+   "ar": "لا شيء."
+  }
+ },
+ {
+  "id": "audio",
+  "lang": "",
+  "work": {
+   "en": "Recitations",
+   "ar": "التلاوات"
+  },
+  "publisher": {
+   "en": "EveryAyah",
+   "ar": "EveryAyah"
+  },
+  "licence": "Terms of the source",
+  "licence_url": "https://everyayah.com",
+  "url": "https://everyayah.com",
+  "changes": {
+   "en": "Nothing. They are streamed or downloaded as they are.",
+   "ar": "لا شيء. تبث أو تنزل كما هي."
+  }
+ },
+ {
+  "id": "duas",
+  "lang": "",
+  "work": {
+   "en": "Duaa and adhkar, Hisn al-Muslim",
+   "ar": "الأدعية والأذكار، حصن المسلم"
+  },
+  "publisher": {
+   "en": "Sa‘id al-Qahtani, through hisnmuslim.com",
+   "ar": "سعيد القحطاني، عبر hisnmuslim.com"
+  },
+  "licence": "Terms of the source",
+  "licence_url": "https://www.hisnmuslim.com",
+  "url": "https://www.hisnmuslim.com",
+  "changes": {
+   "en": "Only items whose hadith could be found are included. Some phrases are cut from their hadith.",
+   "ar": "لا يعرض إلا ما وجد حديثه، وبعض العبارات مقتطعة من حديثها."
+  }
+ },
+ {
+  "id": "hadith",
+  "lang": "",
+  "work": {
+   "en": "Hadith numbers and texts",
+   "ar": "أرقام الأحاديث ونصوصها"
+  },
+  "publisher": {
+   "en": "hadith-api by fawazahmed0",
+   "ar": "hadith-api من fawazahmed0"
+  },
+  "licence": "Unlicense",
+  "licence_url": "https://github.com/fawazahmed0/hadith-api/blob/1/LICENSE",
+  "url": "https://github.com/fawazahmed0/hadith-api",
+  "changes": {
+   "en": "Nothing. The text is as published.",
+   "ar": "لا شيء. النص كما نشر."
+  }
+ },
+ {
+  "id": "magnet",
+  "lang": "",
+  "work": {
+   "en": "Magnetic north for the qibla",
+   "ar": "الشمال المغناطيسي للقبلة"
+  },
+  "publisher": {
+   "en": "NOAA, World Magnetic Model",
+   "ar": "NOAA، النموذج المغناطيسي العالمي"
+  },
+  "version": "2025",
+  "licence": "Public domain",
+  "licence_url": "https://www.ncei.noaa.gov/products/world-magnetic-model",
+  "url": "https://www.ncei.noaa.gov/products/world-magnetic-model",
+  "changes": {
+   "en": "Nothing.",
+   "ar": "لا شيء."
+  }
+ },
+ {
+  "id": "cities",
+  "lang": "",
+  "work": {
+   "en": "Cities",
+   "ar": "المدن"
+  },
+  "publisher": {
+   "en": "GeoNames",
+   "ar": "GeoNames"
+  },
+  "licence": "CC BY 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+  "url": "https://www.geonames.org",
+  "changes": {
+   "en": "Shortened to larger cities and the details the app needs.",
+   "ar": "اختصرت إلى المدن الكبرى وما يحتاجه التطبيق."
+  }
+ },
+ {
+  "id": "fonts",
+  "lang": "",
+  "work": {
+   "en": "Typefaces: Amiri Quran, IBM Plex Sans Arabic, Plus Jakarta Sans",
+   "ar": "الخطوط: Amiri Quran وIBM Plex Sans Arabic وPlus Jakarta Sans"
+  },
+  "publisher": {
+   "en": "Their designers, through Google Fonts",
+   "ar": "مصمموها، عبر Google Fonts"
+  },
+  "licence": "SIL OFL 1.1",
+  "licence_url": "https://openfontlicense.org",
+  "url": "https://fonts.google.com",
+  "changes": {
+   "en": "Nothing.",
+   "ar": "لا شيء."
+  }
+ }
+]

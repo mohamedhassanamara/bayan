@@ -8,6 +8,7 @@ import 'package:material_ui/material_ui.dart';
 import 'package:path_provider/path_provider.dart';
 import 'package:share_plus/share_plus.dart';
 
+import '../understand/tafsir_page.dart';
 import '../../data/backup.dart';
 import '../../data/clock.dart';
 import '../../data/progress.dart';
@@ -76,6 +77,8 @@ class SettingsScreen extends ConsumerWidget {
               SwitchRow(title: l.hapticsOn, value: ref.pref(Prefs.haptics), onChanged: (v) => ref.put(Prefs.haptics, v)),
             ],
           ),
+          SectionTitle(l.tafsirsTitle),
+          const TafsirList(),
           SectionTitle(l.dataTitle),
           Padding(padding: const EdgeInsets.only(bottom: 12), child: Text(l.dataNote, style: context.t.bodyLarge)),
           RowGroup(

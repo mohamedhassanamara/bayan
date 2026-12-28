@@ -1,6 +1,6 @@
 # Progress
 
-**Next action:** step 7 of "Published sources": credits and sources.
+**Next action:** step 8 of "Published sources": tests on the devices and final checks.
 
 ## Phase 0: migrate
 - [x] 0.1 Audit of the web project
@@ -54,7 +54,7 @@ Replaced by "Published sources" below. The old version is on the branch `legacy-
 - [x] 2 Published data imported: `tool/import_sources.dart`, inspection, differences, word alignment; similar ayahs and check questions proven over all 6236 ayahs
 - [x] 3 Ayah sheet, surah introduction, Understand switch, similar ayahs
 - [x] 4 Lesson and reviews without written commentary, `understood` apart from memorized, database version 5
-- [ ] 5 Design pass with screenshots
-- [ ] 6 Reports and landing page
-- [ ] 7 Credits
+- [x] 5 Design pass with screenshots
+- [x] 6 Reports and landing page
+- [x] 7 Credits
 - [ ] 8 Tests and final checks

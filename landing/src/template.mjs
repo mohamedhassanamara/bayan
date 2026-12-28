@@ -2,12 +2,14 @@ const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&l
 const script = (o) => JSON.stringify(o).replace(/</g, '\\u003c');
 
 export function page(lang, t, info, kind) {
-  const { config, media } = info, ar = lang === 'ar', root = ar ? '/ar' : '/', to = kind === 'report' ? '/report' : '';
+  const { config, media } = info, ar = lang === 'ar', root = ar ? '/ar' : '/', to = ['report', 'sources'].includes(kind) ? `/${kind}` : '';
   const shot = (name, alt, eager) => `<div class="phone"><img src="/media/${name}-${lang}.webp" alt="${esc(alt)}" width="1206" height="2622"${eager ? ' fetchpriority="high"' : ' loading="lazy"'}></div>`;
   const get = (url, label, soon) => (url ? `<a class="btn" href="${esc(url)}">${label}</a>` : `<span class="soon">${soon}<small>${t.soon}</small></span>`);
   const nav = `<nav class="wrap"><a class="brand" href="${root}"><img src="/icon.png" alt="" width="38" height="38">${t.foot}</a>${t.nav.map(([h, n]) => `<a href="${h.startsWith('#') && kind !== 'home' ? root + h : h}">${n}</a>`).join('')}<a class="lang" lang="${ar ? 'en' : 'ar'}" hreflang="${ar ? 'en' : 'ar'}" href="${ar ? to || '/' : `/ar${to}`}">${t.other}</a></nav>`;
   const report = (h) => `<section class="report" id="report"><div class="wrap two"><div><${h}${h === 'h1' ? ' style="font-size:clamp(32px,4.4vw,52px)"' : ''}>${t.reportH}</${h}><p class="lead" style="margin-top:18px">${t.reportP}</p><p class="lead" style="margin-top:14px">${t.reportP2}</p></div>${form(t.f)}</div></section>`;
-  const body = { home, report: () => `<header class="bar">${nav}</header><main id="main">${report('h1')}</main>`, missing: () => `<header class="bar">${nav}</header><main id="main"><section class="wrap"><h1>${t.missing}</h1><p style="margin-top:28px"><a class="btn" href="/">${t.home}</a></p></section></main>` }[kind]();
+  const credit = (s) => { const o = t.sourcesOf, terms = s.licence === 'Terms of the source' ? o.terms : esc(s.licence); return `<article class="credit"><h3>${esc(s.work[lang])}</h3><dl>${[s.author && [o.author, esc(s.author[lang])], [o.publisher, esc(s.publisher[lang])], s.version && [o.version, esc(s.version)], [o.licence, `<a href="${esc(s.licence_url)}">${terms}</a>`], [o.changes, esc(s.changes?.[lang] ?? o.none)]].filter(Boolean).map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl><p><a href="${esc(s.url)}">${o.open}</a>${s.lang === 'ar' && !ar ? ` <small>${o.arabic}</small>` : ''}</p></article>`; };
+  const sources = () => `<header class="bar">${nav}</header><main id="main"><section class="credits"><div class="wrap"><h1>${t.sourcesH}</h1><p class="lead">${t.sourcesIntro}</p><h2>${t.sourcesOf.published}</h2><div class="cards">${info.published.map(credit).join('')}</div><p class="count">${t.madeNote}</p><h2>${t.sourcesOf.other}</h2><div class="cards">${info.credits.map(credit).join('')}</div></div></section></main>`;
+  const body = { home, sources, report: () => `<header class="bar">${nav}</header><main id="main">${report('h1')}</main>`, missing: () => `<header class="bar">${nav}</header><main id="main"><section class="wrap"><h1>${t.missing}</h1><p style="margin-top:28px"><a class="btn" href="/">${t.home}</a></p></section></main>` }[kind]();
 
   function home() {
     const stack = (names, alt, eager) => `<div class="phone stack">${names.map((n, i) => `<img src="/media/${n}-${lang}.webp" alt="${i ? '' : esc(alt)}"${i ? ' aria-hidden="true"' : ' class="on"'} width="1206" height="2622"${eager && !i ? ' fetchpriority="high"' : ' loading="lazy"'}>`).join('')}</div>`;
@@ -27,7 +29,7 @@ ${stack(t.day.map(([k]) => `home-${k}`), t.altHome, true)}</div><p class="hint" 
 <button type="button" id="beads" aria-label="${t.beadTap}" aria-describedby="bead-state"><svg viewBox="0 0 200 200" aria-hidden="true"><circle class="ripple" cx="100" cy="100" r="88"/>${beads}</svg><span id="bead-state" aria-live="polite"><b id="bead-n">0</b><span id="bead-of" data-done="${t.beadDone}">${t.beadOf(bead.target)}</span></span></button></div></section>
 <section class="made" id="explanations"><div class="wrap two"><div><h2>${t.madeH}</h2><p class="lead" style="margin-top:18px">${t.madeP}</p><p class="count">${t.madeNote}</p></div><ol class="how">${t.how.map(([a, b]) => `<li class="rise"><b>${a}</b><span>${b}</span></li>`).join('')}</ol></div></section>
 ${report('h2')}
-<section id="privacy" style="padding-top:0"><div class="wrap plain"><div><h2>${t.privacyH}</h2><ul>${t.privacy.map((p) => `<li>${p}</li>`).join('')}</ul></div><div id="sources"><h2>${t.sourcesH}</h2><dl>${t.sources.map(([a, b, u]) => `<div><dt>${a}</dt><dd><a href="${u}">${b}</a></dd></div>`).join('')}</dl></div></div></section>
+<section id="privacy" style="padding-top:0"><div class="wrap plain"><div><h2>${t.privacyH}</h2><ul>${t.privacy.map((p) => `<li>${p}</li>`).join('')}</ul></div><div id="sources"><h2>${t.sourcesH}</h2><dl>${t.sources.map(([a, b, u]) => `<div><dt>${a}</dt><dd><a href="${u}">${b}</a></dd></div>`).join('')}</dl><p style="margin-top:22px"><a href="${ar ? '/ar' : ''}/sources">${t.sourcesLink}</a></p></div></div></section>
 <section class="end"><div class="wrap rise"><h2>${t.endH}</h2>${stores}</div></section>
 </main>`;
   }
@@ -52,9 +54,9 @@ ${field('fix', f.fix, 'textarea')}${field('source', f.source)}${field('contact',
   }
 
   const path = `${ar ? '/ar' : ''}${to}` || '/';
-  return `<!doctype html><html lang="${lang}" dir="${t.dir}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${kind === 'report' ? `${t.reportH} · ${t.foot}` : t.title}</title><meta name="description" content="${esc(t.desc)}">
+  return `<!doctype html><html lang="${lang}" dir="${t.dir}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${kind === 'report' ? `${t.reportH} · ${t.foot}` : kind === 'sources' ? `${t.sourcesH} · ${t.foot}` : t.title}</title><meta name="description" content="${esc(t.desc)}">
 <link rel="canonical" href="${config.site}${path}"><link rel="alternate" hreflang="en" href="${config.site}${to || '/'}"><link rel="alternate" hreflang="ar" href="${config.site}/ar${to}">
 <meta property="og:title" content="${esc(t.title)}"><meta property="og:description" content="${esc(t.desc)}"><meta property="og:image" content="${config.site}/icon.png"><meta name="theme-color" content="#1d3f2c"><link rel="icon" href="/icon.png">
-<link rel="preload" href="/fonts/${ar ? 'plex-Bold' : 'jakarta'}.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/style.css"><script type="module" src="/page.mjs"></script>${kind === 'missing' ? '' : '<script type="module" src="/report.mjs"></script>'}</head>
-<body><a class="skip" href="#main">${t.skip}</a>${body}<footer><div class="wrap"><span>${t.foot} ${config.version}</span><a href="${kind === 'home' ? '' : root}#privacy">${t.privacyH}</a><a href="${kind === 'home' ? '' : root}#sources">${t.sourcesH}</a><a href="${ar ? '/ar' : ''}/report">${t.nav[3][1]}</a></div></footer></body></html>`;
+<link rel="preload" href="/fonts/${ar ? 'plex-Bold' : 'jakarta'}.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/style.css"><script type="module" src="/page.mjs"></script>${['missing', 'sources'].includes(kind) ? '' : '<script type="module" src="/report.mjs"></script>'}</head>
+<body><a class="skip" href="#main">${t.skip}</a>${body}<footer><div class="wrap"><span>${t.foot} ${config.version}</span><a href="${kind === 'home' ? '' : root}#privacy">${t.privacyH}</a><a href="${ar ? '/ar' : ''}/sources">${t.sourcesH}</a><a href="${ar ? '/ar' : ''}/report">${t.nav[3][1]}</a></div></footer></body></html>`;
 }

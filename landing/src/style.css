@@ -258,3 +258,13 @@ footer span { margin-inline-end: auto; }
   }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+
+.credits h1 { font-size: clamp(32px, 4.4vw, 52px); }
+.credits .lead { margin-top: 18px; }
+.credits h2 { font-size: clamp(24px, 2.6vw, 32px); margin-top: 64px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr)); gap: 0 56px; margin-top: 18px; }
+.credit { padding: 26px 0; border-top: 1px solid var(--line); }
+.credit h3 { font-size: 20px; line-height: 1.4; }
+.credit dl { margin: 12px 0; display: grid; gap: 8px; }
+.credit dt { color: var(--soft); font-size: 14px; }
+.credit small { color: var(--soft); margin-inline-start: 10px; }

@@ -21,6 +21,7 @@ import 'features/lesson/lesson_screen.dart';
 import 'features/more/about_screen.dart';
 import 'features/more/more_screen.dart';
 import 'features/more/settings_screen.dart';
+import 'features/more/sources_screen.dart';
 import 'features/not_found.dart';
 import 'features/onboarding/onboarding_screen.dart';
 import 'features/placement/placement_screen.dart';
@@ -110,6 +111,7 @@ final routerProvider = Provider<GoRouter>((ref) {
         return ReportScreen(ayah: ok ? (surah: n, ayah: a) : null, field: ReportField.values.asNameMap()[p['field']], part: p['part'], work: p['work'], sum: p['sum']);
       }),
       GoRoute(path: '/about', builder: (_, _) => const AboutScreen()),
+      GoRoute(path: '/sources', builder: (_, _) => const SourcesScreen()),
       GoRoute(path: '/dev', builder: (_, _) => const DevScreen()),
       GoRoute(path: '/dev/gallery', builder: (_, _) => const GalleryScreen()),
     ],
