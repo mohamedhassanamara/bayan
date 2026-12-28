@@ -5,6 +5,8 @@ import 'package:bayan/data/db.dart';
 import 'package:bayan/data/quran.dart';
 import 'package:bayan/data/settings.dart';
 import 'package:bayan/domain/dates.dart';
+import 'package:bayan/features/shell.dart';
+import 'package:bayan/features/understand/similar.dart';
 import 'package:bayan/domain/quran/text.dart';
 import 'package:bayan/l10n/app_localizations.dart';
 import 'package:bayan/main.dart';
@@ -91,11 +93,21 @@ void main() {
         router.pop();
         await wait(500);
       }
+      openSimilar(t.element(find.byType(NavBar)), (surah: 2, ayah: 35));
+      await shot('similar');
+      rootKey.currentState!.pop();
+      await wait(700);
       // a lesson, picture by picture
       const r = (surah: 112, ayah: 3);
       router.push('/lesson/112/3');
+      if (find.text(l.introStart).evaluate().isNotEmpty) await tap(find.text(l.introStart), 900);
+      await tap(find.text(l.toMeaning), 900);
       await shot('lesson-00');
-      await tap(find.text(l.toOrder), 900);
+      router.pop();
+      await wait(900);
+      app.read(progressProvider.notifier).saveDraft(r, {'stage': 1, 'reached': 1});
+      router.push('/lesson/112/3');
+      await wait(900);
       await shot('lesson-01', 300);
       final words = coreWords(quran.text(r));
       for (final (i, w) in words.indexed) {

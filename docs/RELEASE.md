@@ -26,7 +26,7 @@ cd landing && firebase deploy --only firestore:rules,hosting --project YOUR_PROJ
 
 After changing `config.json` (a store link, for example), build and deploy again.
 
-GitHub Pages: `.github/workflows/landing.yml` builds and publishes the page on every push to `main` that changes it or its data. It takes the site address from the Pages settings, not from `config.json`. Pages ignores the headers in `firebase.json`.
+GitHub Pages: `.github/workflows/landing.yml` builds and publishes the page on every push to `main` that changes it or its data. It takes the site address from the Pages settings, not from `config.json`. Pages ignores the headers in `firebase.json`. **So a push publishes the site, with the text pack and the longer tafsirs.** Settle "Before public release" in `docs/SOURCES.md` before pushing, or turn the workflow off.
 
 ## 3. App builds
 
@@ -85,6 +85,14 @@ Create a service account with the role Cloud Datastore User, save its key **outs
 
 ```bash
 dart run tool/reports.dart pull
+```
+
+It compares each reported text with the original and sorts the reports: our bug, for the publisher, ours to fix. `tool/cache/reports/for-publishers.md` holds what to send to each publisher, without anyone's contact. Never edit a published text.
+
+To take a text out of sight until its publisher answers (`show` brings it back), then build and deploy the landing page:
+
+```bash
+dart run tool/reports.dart hide mukhtasar-ar 2:158
 ```
 
 ```bash

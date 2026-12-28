@@ -1,6 +1,6 @@
 # Progress
 
-**Next action:** step 8 of "Published sources": tests on the devices and final checks.
+**Next action:** settle "Before public release" in `docs/SOURCES.md`, first the rights in Al-Mukhtasar. Pushing to `main` publishes the site.
 
 ## Phase 0: migrate
 - [x] 0.1 Audit of the web project
@@ -57,4 +57,4 @@ Replaced by "Published sources" below. The old version is on the branch `legacy-
 - [x] 5 Design pass with screenshots
 - [x] 6 Reports and landing page
 - [x] 7 Credits
-- [ ] 8 Tests and final checks
+- [x] 8 Tests and final checks

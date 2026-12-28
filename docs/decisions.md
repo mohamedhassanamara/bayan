@@ -76,3 +76,7 @@
 - **One list for the app and the site**: `assets/published/sources.json` for the explanations, `assets/credits.json` for everything else.
 - **Al-Mukhtasar is credited to a group of tafsir scholars, supervised by the Tafsir Center**, as the book card of the third edition says. The database's own text names the King Fahd Complex, which neither the book nor QuranEnc.com supports.
 - **Rights are open questions, not settled ones.** They are listed in `docs/SOURCES.md` under "Before public release", among them the claim of Dar al-Mukhtasar on mokhtasr.com.
+
+## Device tests
+- **One navigator when the language changes.** The cross-fade kept two copies of the app for a moment, which broke the page stack. Only the new language fades in now (`test/status_bar_test.dart`).
+- **Android test device** `bayan_test` was gone and was made again from the installed Android 37.2 image. It is slow, so the end-to-end test may take 20 minutes.

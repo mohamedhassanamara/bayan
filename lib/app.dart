@@ -30,7 +30,8 @@ class BayanShell extends ConsumerWidget {
         guide: ref.watch(tajweedGuideProvider),
         child: AnnotatedRegion<SystemUiOverlayStyle>(
           value: Theme.of(context).brightness == Brightness.dark ? SystemUiOverlayStyle.light : SystemUiOverlayStyle.dark,
-          child: AnimatedSwitcher(duration: Motion.base, child: KeyedSubtree(key: ValueKey(Localizations.localeOf(context).languageCode), child: child!)),
+          // only the new language fades in: two copies of the navigator cannot stand side by side
+          child: AnimatedSwitcher(duration: Motion.base, layoutBuilder: (now, _) => now!, child: KeyedSubtree(key: ValueKey(Localizations.localeOf(context).languageCode), child: child!)),
         ),
       ),
     );

@@ -1,5 +1,9 @@
+import 'dart:convert';
+import 'dart:io';
+
 import 'package:bayan/data/lesson.dart';
 import 'package:bayan/data/progress.dart';
+import 'package:bayan/data/published.dart';
 import 'package:bayan/design/verse.dart';
 import 'package:bayan/design/widgets.dart';
 import 'package:bayan/domain/config.dart';
@@ -11,6 +15,7 @@ import 'package:bayan/features/lesson/check.dart';
 import 'package:bayan/features/lesson/draft.dart';
 import 'package:bayan/features/lesson/lesson_screen.dart';
 import 'package:bayan/features/review/review_screen.dart';
+import 'package:bayan/features/understand/source_text.dart';
 import 'package:bayan/features/lesson/stages.dart';
 import 'package:bayan/l10n/app_localizations_en.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -195,6 +200,22 @@ void main() {
     }
     expect(find.text(l.matchTitle), findsOneWidget);
     expect(find.text(l.toOrder), findsNothing);
+  });
+
+  testWidgets('a text hidden until its publisher answers is nowhere, and the lesson still goes on', (t) async {
+    const x = (surah: 109, ayah: 2);
+    final raw = jsonDecode(File('assets/published/sources.json').readAsStringSync()) as Map<String, dynamic>;
+    raw['hidden'] = ['mukhtasar-en 109:2', 'word-meanings 109:2'];
+    final app = await pumpLook(t, Look.light, () => const LessonScreen(r: x), progress: const Progress(kv: {'introSeen': [109]}), overrides: [sourcesProvider.overrideWith((_) async => Sources(raw))]);
+    final plan = await ready(t, app.container, (r: x, ar: false, attempt: 0));
+    expect(plan.pick, isNull);
+    for (final step in [l.toMeaning, l.toWords, l.toCheck]) {
+      await t.tap(find.text(step));
+      await settle(t, 6);
+      expect(find.byType(SourceTextView), findsNothing, reason: step);
+    }
+    expect(t.takeException(), isNull);
+    expect(plan.hasCheck || find.text(l.toOrder).evaluate().isNotEmpty, isTrue);
   });
 }
 
