@@ -67,6 +67,11 @@ flutter:
     - assets/geo/
     - assets/duas/
     - assets/published/
+    - assets/published/mukhtasar-ar/
+    - assets/published/mukhtasar-en/
+    - assets/published/word-meanings/
+    - assets/published/surah-info/
+    - assets/similar/
     - assets/fonts/OFL.txt
   fonts:
     - family: Amiri Quran

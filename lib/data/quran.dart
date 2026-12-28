@@ -104,9 +104,6 @@ class Quran {
   }
 }
 
-/// Root, lemma and English gloss of one word.
-typedef WordInfo = ({String? root, String? lemma, String? gloss});
-
 class RuleText {
   RuleText(Map<String, dynamic> j) : _j = j;
   final Map<String, dynamic> _j;
@@ -165,12 +162,10 @@ final spansProvider = FutureProvider.family<List<List<TajweedSpan>>, int>((ref, 
   return [for (final a in j) [for (final x in a as List) TajweedSpan.fromJson(x as List)]];
 });
 
-final wordInfoProvider = FutureProvider.family<List<List<WordInfo>>, int>((ref, s) async {
+/// English gloss of every word of a surah, by ayah - 1. Null where the source splits words another way.
+final glossProvider = FutureProvider.family<List<List<String?>>, int>((ref, s) async {
   final j = jsonDecode(await rootBundle.loadString('assets/words/${_nnn(s)}.json', cache: false)) as List;
-  return [
-    for (final a in j)
-      [for (final w in a as List) (root: w[0] as String?, lemma: w[1] as String?, gloss: w[2] as String?)],
-  ];
+  return [for (final a in j) (a as List).cast<String?>()];
 });
 
 final timingsProvider = FutureProvider.family<Map<int, WordTimings>, ({String reciter, int surah})>((ref, k) async {

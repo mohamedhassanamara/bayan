@@ -1,6 +1,6 @@
 # Progress
 
-**Next action:** step 2 of "Published sources": `tool/import_sources.dart`.
+**Next action:** step 3 of "Published sources": the ayah sheet and `lib/features/understand/`.
 
 ## Phase 0: migrate
 - [x] 0.1 Audit of the web project
@@ -51,7 +51,7 @@ Replaced by "Published sources" below. The old version is on the branch `legacy-
 ## Published sources (replaces phases 5 and 8)
 - [x] 0 State saved: commit 8c50dc9, branch `legacy-ai-content`
 - [x] 1 AI cards, pipeline, labels and unsourced explanations removed; empty pack 20 for older app versions; `docs/ai-text-audit.md`
-- [ ] 2 Import the published data
+- [x] 2 Published data imported: `tool/import_sources.dart`, inspection, differences, word alignment; similar ayahs and check questions proven over all 6236 ayahs
 - [ ] 3 Ayah sheet, surah introduction, Understand switch, similar ayahs
 - [ ] 4 Lesson and reviews without written commentary
 - [ ] 5 Design pass with screenshots

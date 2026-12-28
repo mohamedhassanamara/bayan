@@ -104,3 +104,39 @@ abstract final class ReportConfig {
   static const ready = project != '';
   static const url = emulator != '' ? 'http://$emulator/v1' : 'https://firestore.googleapis.com/v1';
 }
+
+/// When two ayahs count as similar (see `quran/similar.dart`).
+abstract final class SimilarRules {
+  /// Nearly the same ayah: this many shared words in order, and this share of both.
+  /// Longer ayahs may differ a little more, very short ones less.
+  static const nearWords = 4, nearShare = 0.7, nearShareShort = 0.75, nearWordsLong = 7, nearShareLong = 0.58;
+
+  /// Shared words at the start or the end, and anywhere inside.
+  static const edgeWords = 4, phraseWords = 5;
+
+  /// A run that stands in more ayahs than this is a stock phrase, not a trap.
+  static const stock = 25;
+
+  /// Word pairs in more ayahs than this are not worth following.
+  static const pairLimit = 400;
+
+  /// Most entries per ayah, without the word for word repeats.
+  static const most = 12;
+
+  /// Words marked on each side of a shared part.
+  static const beside = 2;
+}
+
+/// The short check after reading a meaning. Code builds it from published texts.
+abstract final class CheckRules {
+  static const pairs = 4, minPairs = 3, options = 3, minOptions = 2;
+
+  /// Longer word meanings do not fit a card, and nothing is ever cut.
+  static const pairLength = 90;
+
+  /// Two texts that share this much of their words are too alike for one question.
+  static const alike = 0.5;
+
+  /// Slips after which the answer is shown.
+  static const slips = 3;
+}

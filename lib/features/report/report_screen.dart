@@ -197,7 +197,7 @@ class _Words extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final c = context.c;
     final words = coreWords(ref.watch(quranProvider).text(r));
-    final all = ref.watch(wordInfoProvider(r.surah)).value;
+    final all = ref.watch(glossProvider(r.surah)).value;
     final info = glosses && !context.isArabic && all != null ? all[r.ayah - 1] : null;
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -216,7 +216,7 @@ class _Words extends ConsumerWidget {
                   child: Column(
                     children: [
                       Text(w, textDirection: TextDirection.rtl, style: verseStyle(context, 24, height: 1.9)),
-                      if (info?[i].gloss case final g?) Text(g, textDirection: TextDirection.ltr, style: context.t.bodySmall),
+                      if (info?[i] case final g?) Text(g, textDirection: TextDirection.ltr, style: context.t.bodySmall),
                     ],
                   ),
                 ),

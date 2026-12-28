@@ -1,1 +1,252 @@
-{"schema_version":2,"version":20,"sources":[],"hidden":[],"works":[]}
+{
+ "schema_version": 2,
+ "version": 20,
+ "sources": [
+  {
+   "id": "mukhtasar-ar",
+   "lang": "ar",
+   "work": {
+    "en": "Al-Mukhtasar fi Tafsir al-Quran al-Karim",
+    "ar": "المختصر في تفسير القرآن الكريم"
+   },
+   "publisher": {
+    "en": "Tafsir Center for Quranic Studies",
+    "ar": "مركز تفسير للدراسات القرآنية"
+   },
+   "version": "dbbfa775",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "url": "https://huggingface.co/datasets/tafsircenter/tafsir-mcp-data"
+  },
+  {
+   "id": "mukhtasar-en",
+   "lang": "en",
+   "work": {
+    "en": "Al-Mukhtasar in Interpreting the Noble Quran (English)",
+    "ar": "المختصر في تفسير القرآن الكريم (بالإنجليزية)"
+   },
+   "publisher": {
+    "en": "Tafsir Center for Quranic Studies",
+    "ar": "مركز تفسير للدراسات القرآنية"
+   },
+   "version": "dbbfa775",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "url": "https://huggingface.co/datasets/tafsircenter/tafsir-mcp-data"
+  },
+  {
+   "id": "word-meanings",
+   "lang": "ar",
+   "work": {
+    "en": "Meanings of the words of the Quran",
+    "ar": "معاني كلمات القرآن"
+   },
+   "publisher": {
+    "en": "Tafsir Center for Quranic Studies",
+    "ar": "مركز تفسير للدراسات القرآنية"
+   },
+   "version": "dbbfa775",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "url": "https://huggingface.co/datasets/tafsircenter/tafsir-mcp-data"
+  },
+  {
+   "id": "word-roots",
+   "lang": "ar",
+   "work": {
+    "en": "Roots and counts of the words of the Quran",
+    "ar": "جذور كلمات القرآن وعدد مرات ورودها"
+   },
+   "publisher": {
+    "en": "Tafsir Center for Quranic Studies",
+    "ar": "مركز تفسير للدراسات القرآنية"
+   },
+   "version": "dbbfa775",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "url": "https://huggingface.co/datasets/tafsircenter/tafsir-mcp-data"
+  },
+  {
+   "id": "surah-info",
+   "lang": "ar",
+   "work": {
+    "en": "About the surahs: aims, names, revelation, virtues",
+    "ar": "معلومات السور: المقاصد والأسماء والنزول والفضائل"
+   },
+   "publisher": {
+    "en": "Tafsir Center for Quranic Studies",
+    "ar": "مركز تفسير للدراسات القرآنية"
+   },
+   "version": "dbbfa775",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "url": "https://huggingface.co/datasets/tafsircenter/tafsir-mcp-data"
+  },
+  {
+   "id": "page-benefits",
+   "lang": "ar",
+   "work": {
+    "en": "Benefits of each page, from Al-Mukhtasar",
+    "ar": "فوائد الصفحات من المختصر في التفسير"
+   },
+   "publisher": {
+    "en": "Tafsir Center for Quranic Studies",
+    "ar": "مركز تفسير للدراسات القرآنية"
+   },
+   "version": "dbbfa775",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "url": "https://huggingface.co/datasets/tafsircenter/tafsir-mcp-data"
+  },
+  {
+   "id": "reasons",
+   "lang": "ar",
+   "work": {
+    "en": "Reasons of revelation",
+    "ar": "أسباب النزول"
+   },
+   "publisher": {
+    "en": "Tafsir Center for Quranic Studies",
+    "ar": "مركز تفسير للدراسات القرآنية"
+   },
+   "version": "dbbfa775",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "url": "https://huggingface.co/datasets/tafsircenter/tafsir-mcp-data"
+  },
+  {
+   "id": "tafsir-moyassar",
+   "lang": "ar",
+   "work": {
+    "en": "Al-Tafsir al-Muyassar",
+    "ar": "التفسير الميسر"
+   },
+   "publisher": {
+    "en": "King Fahd Glorious Quran Printing Complex, through QuranEnc.com",
+    "ar": "مجمع الملك فهد لطباعة المصحف الشريف، عبر موسوعة القرآن الكريم QuranEnc.com"
+   },
+   "version": "1.0.1",
+   "licence": "QuranEnc.com",
+   "licence_url": "https://quranenc.com/en/home",
+   "url": "https://quranenc.com/ar/browse/arabic_moyassar"
+  },
+  {
+   "id": "tafsir-saadi",
+   "lang": "ar",
+   "work": {
+    "en": "Tafsir al-Sa‘di",
+    "ar": "تفسير السعدي"
+   },
+   "author": {
+    "en": "Abd al-Rahman al-Sa‘di",
+    "ar": "عبد الرحمن السعدي"
+   },
+   "publisher": {
+    "en": "Tafsir Center for Quranic Studies",
+    "ar": "مركز تفسير للدراسات القرآنية"
+   },
+   "version": "dbbfa775",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "url": "https://huggingface.co/datasets/tafsircenter/tafsir-mcp-data"
+  },
+  {
+   "id": "tafsir-katheer",
+   "lang": "ar",
+   "work": {
+    "en": "Tafsir Ibn Kathir",
+    "ar": "تفسير ابن كثير"
+   },
+   "author": {
+    "en": "Ibn Kathir",
+    "ar": "ابن كثير"
+   },
+   "publisher": {
+    "en": "Tafsir Center for Quranic Studies",
+    "ar": "مركز تفسير للدراسات القرآنية"
+   },
+   "version": "dbbfa775",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "url": "https://huggingface.co/datasets/tafsircenter/tafsir-mcp-data"
+  },
+  {
+   "id": "tafsir-baghawy",
+   "lang": "ar",
+   "work": {
+    "en": "Tafsir al-Baghawi",
+    "ar": "تفسير البغوي"
+   },
+   "author": {
+    "en": "Al-Baghawi",
+    "ar": "البغوي"
+   },
+   "publisher": {
+    "en": "Tafsir Center for Quranic Studies",
+    "ar": "مركز تفسير للدراسات القرآنية"
+   },
+   "version": "dbbfa775",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "url": "https://huggingface.co/datasets/tafsircenter/tafsir-mcp-data"
+  },
+  {
+   "id": "tafsir-tabary",
+   "lang": "ar",
+   "work": {
+    "en": "Tafsir al-Tabari",
+    "ar": "تفسير الطبري"
+   },
+   "author": {
+    "en": "Al-Tabari",
+    "ar": "الطبري"
+   },
+   "publisher": {
+    "en": "Tafsir Center for Quranic Studies",
+    "ar": "مركز تفسير للدراسات القرآنية"
+   },
+   "version": "dbbfa775",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "url": "https://huggingface.co/datasets/tafsircenter/tafsir-mcp-data"
+  }
+ ],
+ "works": [
+  {
+   "source": "tafsir-moyassar",
+   "file": "tafsir-moyassar-68c137a0.bin",
+   "bytes": 612704,
+   "sha256": "68c137a0f6f6351d67d59d63d8c2d154218277266d763af73308bc305fd0b2e9",
+   "ayahs": 6236
+  },
+  {
+   "source": "tafsir-saadi",
+   "file": "tafsir-saadi-68ad494c.bin",
+   "bytes": 2133121,
+   "sha256": "68ad494c0047629b8003b84723e044147c201660a2bd520f09f639162db28c06",
+   "ayahs": 6236
+  },
+  {
+   "source": "tafsir-katheer",
+   "file": "tafsir-katheer-2fa038d1.bin",
+   "bytes": 5392939,
+   "sha256": "2fa038d18795e4a37f596230744d5991931ad07eb69989ee3db3ad6013318b2d",
+   "ayahs": 6236
+  },
+  {
+   "source": "tafsir-baghawy",
+   "file": "tafsir-baghawy-8803d1bd.bin",
+   "bytes": 3388964,
+   "sha256": "8803d1bddc62622875ddcfbe503b0c3353a3c1840ade24b9accd3403816bb741",
+   "ayahs": 6232
+  },
+  {
+   "source": "tafsir-tabary",
+   "file": "tafsir-tabary-dbbf9989.bin",
+   "bytes": 8728106,
+   "sha256": "dbbf9989cf105692efa16264a205fde56e23829223dc062fd70729b7060baf88",
+   "ayahs": 6229
+  }
+ ],
+ "hidden": []
+}

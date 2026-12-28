@@ -20,23 +20,21 @@ Future<void> showWordSheet(BuildContext context, AyahRef r, int word) => showBay
       final l = context.l;
       final ar = context.isArabic;
       final text = ref.watch(quranProvider).text(r);
-      final info = ref.watch(wordInfoProvider(r.surah)).value?[r.ayah - 1];
+      final info = ref.watch(glossProvider(r.surah)).value?[r.ayah - 1];
       final w = info != null && word < info.length ? info[word] : null;
-      final meaning = ar ? null : w?.gloss;
+      final meaning = ar ? null : w;
       final timed = ref.watch(timingsProvider((reciter: ref.pref(Prefs.reciter), surah: r.surah))).value?.containsKey(r.ayah) ?? false;
-      Widget line(String a, String? b, {bool verse = false}) => b == null || b.isEmpty
+      Widget line(String a, String? b) => b == null || b.isEmpty
           ? const SizedBox()
           : Padding(
               padding: const EdgeInsets.symmetric(vertical: 8),
-              child: Row(children: [SizedBox(width: 110, child: Text(a, style: context.t.bodySmall)), Expanded(child: Text(b, style: verse ? verseStyle(context, 22, height: 1.7) : context.t.bodyLarge))]),
+              child: Row(children: [SizedBox(width: 110, child: Text(a, style: context.t.bodySmall)), Expanded(child: Text(b, style: context.t.bodyLarge))]),
             );
       return Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           Center(child: Text(coreWords(text)[word], textDirection: TextDirection.rtl, style: verseStyle(context, 44))),
           line(l.meaningLabel, meaning),
-          line(l.root, w?.root?.split('').join(' ') ?? l.noRoot),
-          line(l.lemma, w?.lemma, verse: true),
           const SizedBox(height: 14),
           if (timed) BayanButton(l.navLearnHear, kind: ButtonKind.soft, icon: Icons.volume_up_rounded, onTap: () => ref.read(recitationProvider.notifier).playAyah(r, fromWord: word, speed: ref.readPref(Prefs.speed))),
         ],
@@ -54,7 +52,7 @@ class WordByWord extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final ar = context.isArabic;
     final words = coreWords(ref.watch(quranProvider).text(r));
-    final info = ref.watch(wordInfoProvider(r.surah)).value?[r.ayah - 1];
+    final info = ref.watch(glossProvider(r.surah)).value?[r.ayah - 1];
     if (ar) return const SizedBox(height: 8);
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -76,7 +74,7 @@ class WordByWord extends ConsumerWidget {
                       children: [
                         Text(words[i], style: verseStyle(context, 25)),
                         const SizedBox(height: 4),
-                        Text(info?[i].gloss ?? '', textDirection: TextDirection.ltr, textAlign: TextAlign.center, maxLines: 3, overflow: TextOverflow.ellipsis, style: context.t.bodySmall),
+                        Text(info?[i] ?? '', textDirection: TextDirection.ltr, textAlign: TextAlign.center, maxLines: 3, overflow: TextOverflow.ellipsis, style: context.t.bodySmall),
                       ],
                     ),
                   ),

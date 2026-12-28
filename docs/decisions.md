@@ -5,6 +5,12 @@
 - **The old version is on the branch `legacy-ai-content`**, commit 8c50dc9. The brief asked for `legacy`, but git cannot create that name while older branches such as `legacy/main` exist.
 - **Two content manifests.** Installed copies only read `manifest.json` with schema 1, so pack 20 lists every old file with no card in it, which makes them drop the cards. The new app reads `texts.json` with schema 2, refuses schema 1 everywhere, and deletes the old download folder when it starts.
 - **Suggested acts from old lessons** stay in the database and in backups, because they are the user's record, but they are no longer shown. Notes written in a lesson are shown as before.
+- **One edition per text.** Al-Mukhtasar in both languages comes from the Tafsir Center database: it is the publisher's own, marks the words of the ayah, and is the only place with the English. Al-Muyassar comes from QuranEnc.com 1.0.1. Every difference is in `docs/source-differences.md`; nothing was merged.
+- **Cut texts are left out**, not repaired: "revelation" for six surahs and al-Baghawi on four ayahs stop at the size limit of a spreadsheet cell.
+- **Equal words** show the published count only when the app can also find every place (76,284 of 77,425 words). Roots always can.
+- **Longer tafsirs** are one file each, packed per surah, so the app checks one checksum and opens one surah at a time.
+- **Roots** now come from the Tafsir Center, so the GPL word data is gone.
+- **Similar ayahs** ignore pause signs and how words join, and mark a changed vowel. A run of words in more than 25 ayahs is a stock phrase and not listed.
 - **Tajweed** keeps rule names, counts and colours. The explanations were ours, so they are gone (`docs/ai-text-audit.md`).
 
 - **Tanzil export without the rub sign.** The default export writes the quarter mark as a separate token before 199 verses, which would become its own "word". Pause and sajdah signs are kept; the quarter mark is drawn from metadata.
